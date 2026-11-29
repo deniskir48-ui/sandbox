@@ -1,0 +1,311 @@
+[
+  {
+    "name": "The American Academy Larnaca",
+    "name_ru": "Американская академия Ларнаки (American Academy Larnaca)",
+    "district": "Larnaca",
+    "city_area": "Larnaca (Leoforos Grigori Afxentiou; junior school postal P.O. Box 40112, 6301 Larnaka)",
+    "website": "https://www.academy.ac.cy/",
+    "moec_registered_names": [
+      "AMERIKANIKI AKADIMIA LARNAKAS (secondary)",
+      "AMERICAN ACADEMY JUNIOR SCHOOL LARNACA (primary)",
+      "AMERICAN ACADEMY LARNACA PRE-JUNIOR SCHOOL (pre-primary)"
+    ],
+    "ages_or_grades": "Nursery & Pre-School / Early Years (E2, E3), Junior School Grades 1–6, Senior School Years 1–7",
+    "language_of_instruction": "English (MoEC register); Senior School also has a Greek-language pathway («Ελληνική Σχολή») with Greek-language lessons from Year 4 to Year 7",
+    "curriculum": "Senior: Years 1–3 broad curriculum (incl. Modern Greek and Greek History); Years 4–5 GCSE/IGCSE (10 subjects); Years 6–7 A Levels (4 subjects); school Apolytirion on completing Year 7, stated as recognised by the Ministry of Education. Greek pathway prepares students for the Pancyprian exams. Junior: English-medium; exam boards not named on site.",
+    "ib_programmes": [],
+    "accreditations_memberships": null,
+    "founded_year": 1908,
+    "boarding": null,
+    "fees": {
+      "source": "Cyprus Ministry of Education (MoEC) official fee list",
+      "school_year": "2026–2027",
+      "currency": "EUR",
+      "senior_school_years_1_to_7": [
+        7220,
+        7030,
+        7330,
+        7450,
+        7440,
+        7450,
+        7470
+      ],
+      "junior_school_grades_1_to_6": [
+        5730,
+        5970,
+        6110,
+        6100,
+        5940,
+        5940
+      ],
+      "junior_school_other_fees": "admission exam €75, registration €150, uniform €250, 6 educational trips €310, PTA €30, books €250",
+      "pre_junior": "Early Years E2 €5,210; Early Years E3 €4,130; Nipiagogeio (kindergarten) €4,130; Pre-primary €4,470 (annual); extras: exam €75, registration €150, uniforms €250, books €250, trips €250, activities €310, PTA €30",
+      "range_summary": "€4,130–€7,470 per year (pre-junior to Year 7)"
+    },
+    "admission_notes": "Senior School: entry via entrance/placement exams, subject to available places; new students usually admitted to Years 2, 3, 4 and 6; separate Year 1 entrance exams for English-speaking and Greek-speaking primary pupils; Years 5 and 7 do not customarily admit new students. Greek pathway: interest expressed in Year 3, transfers possible up to Year 6 subject to criteria/exams.",
+    "school_bus": null,
+    "notable_facts": [
+      "Founded in 1908 by two missionaries of the Reformed Presbyterian Church of North America; run since the 1970s by the American Academy Alumni Foundation as a non-profit with charitable status (site gives 1973 on the history page and 1975 elsewhere).",
+      "Junior School founded in 1979; moved into its own purpose-built building in 2011."
+    ],
+    "sources": [
+      "https://www.academy.ac.cy/governance/history/",
+      "https://www.academy.ac.cy/our-school/",
+      "https://www.academy.ac.cy/senior-school/academics/curriculum/",
+      "https://www.academy.ac.cy/senior-school/admissions/",
+      "https://www.academy.ac.cy/senior-school/greek-pathway/",
+      "https://www.academy.ac.cy/junior-school/about-us/history/",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "Accreditations, bus and boarding not stated on official site. Site uses both 1973 and 1975 for the Alumni Foundation takeover."
+  },
+  {
+    "name": "Med High Private English School",
+    "name_ru": "Мед Хай (Med High Private English School)",
+    "district": "Larnaca",
+    "city_area": "Larnaca centre (10 Kilkis Street, 6015/6025 Larnaca); pre-school at 21 Spyrou Kyprianou, 6018 Larnaca per MoEC",
+    "website": "https://medhigh.com/",
+    "moec_registered_names": [
+      "MED HIGH (secondary)",
+      "MED HIGH JUNIOR SCHOOL (primary)",
+      "MED HIGH PRE-SCHOOL (pre-primary)"
+    ],
+    "ages_or_grades": "12 months to 18 years: Pre-School (Nursery, Pre-School, Kindergarten, Pre-Primary), Junior School Years 1–6, six-year High School (Years 1–6)",
+    "language_of_instruction": "English",
+    "curriculum": "UK National Curriculum (Junior); 'accelerated six-year' High School with IGCSEs/GCSEs and A Levels/IAL; School Leaving Certificate (Apolytirion) stated as accredited by the Cyprus Ministry of Education. Languages offered include French, Modern Greek, Greek and Russian (Russian in Years 1–2 and as GCSE in Years 3–4). Exam boards not named on site.",
+    "ib_programmes": [],
+    "accreditations_memberships": null,
+    "founded_year": 1995,
+    "boarding": null,
+    "fees": {
+      "source": "MoEC official fee list (school's own 2026–27 fee PDFs exist on medhigh.com/school-fees as flipbooks, not extracted)",
+      "school_year": "2026–2027",
+      "currency": "EUR",
+      "high_school_years_1_to_6": [
+        7300,
+        7550,
+        7900,
+        8150,
+        8500,
+        8850
+      ],
+      "junior_school_years_1_to_6": [
+        5800,
+        6000,
+        6200,
+        6400,
+        6600,
+        6800
+      ],
+      "pre_school": "Nursery €5,200; Pre-School €4,950; Kindergarten €4,800; Pre-Primary €5,000 (annual)",
+      "range_summary": "€4,800–€8,850 per year"
+    },
+    "admission_notes": null,
+    "school_bus": null,
+    "notable_facts": [
+      "Students can complete (I)GCSEs and A Levels in six years instead of seven; site states preparation for 23 (I)GCSEs and 20 A Levels.",
+      "Class sizes stated as up to 15 per (I)GCSE class and up to 10 per A Level class."
+    ],
+    "sources": [
+      "https://medhigh.com/learn-more/",
+      "https://medhigh.com/high-school/curriculum/",
+      "https://medhigh.com/junior-school/",
+      "https://medhigh.com/school-fees/",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "No admissions page, bus or boarding information found on official site. 'The Med' in the brief is assumed to refer to Med High; no other school with that name found in MoEC lists."
+  },
+  {
+    "name": "PASCAL Larnaka (PASCAL Private Kindergarten & Primary School Larnaka; PASCAL Private Secondary School Larnaka)",
+    "name_ru": "Паскаль Ларнака (PASCAL Larnaka)",
+    "district": "Larnaca",
+    "city_area": "Aradippou (2 Polytechniou Street, 7103 Aradippou, Larnaka district)",
+    "website": "https://www.pascal.ac.cy/larnaka/about-us",
+    "moec_registered_names": [
+      "PASCAL PRIVATE SECONDARY SCHOOL LARNAKA",
+      "PASCAL PRIVATE PRIMARY SCHOOL LARNAKA",
+      "PASCAL PRIVATE KINDERGARTEN LARNAKA"
+    ],
+    "ages_or_grades": "Ages 3–18: Kindergarten (3–5), Primary (6–12, Years 1–6), Secondary (12–18, Years 1–6)",
+    "language_of_instruction": "English",
+    "curriculum": "Primary: Cambridge Primary; Secondary: Apolytirion, IGCSEs, GCE A Levels, International A Levels, IB Diploma Programme",
+    "ib_programmes": [
+      "DP"
+    ],
+    "accreditations_memberships": "IB World School (DP); member of Globeducate (as stated on pascal.ac.cy)",
+    "founded_year": null,
+    "boarding": "no",
+    "fees": {
+      "source": "MoEC official fee list",
+      "school_year": "2026–2027",
+      "currency": "EUR",
+      "secondary": "Years 1–3 €9,440; Year 4 €8,865; Years 5–6 €8,865 (A Level route) or €10,470 (IBDP)",
+      "primary_years_1_to_6": [
+        8160,
+        8160,
+        8160,
+        7290,
+        7290,
+        7290
+      ],
+      "kindergarten": "€7,580 annual",
+      "other_fees": "registration €400, Parents' Association €50 (primary and kindergarten); secondary entrance exam registration €50 (school site)",
+      "range_summary": "€7,290–€10,470 per year"
+    },
+    "admission_notes": "Entrance exam for Year 1 secondary entry (2027/2028 intake) on Saturday 27 February 2027, common to PASCAL Lefkosia, Larnaka and Lemesos secondary schools; €50 registration fee; PASCAL primary pupils are exempt from the entrance exam.",
+    "school_bus": "yes (private bus service to/from Larnaka campus, from home or an agreed nearby point; also after Extended Day/All Day School)",
+    "notable_facts": [
+      "Kindergarten and primary moved to new on-campus premises in September 2024; eight more primary classrooms planned for September 2027.",
+      "Secondary school page states 540 pupils and 74 nationalities; the site describes PASCAL Larnaka as the only IB World School in Larnaka."
+    ],
+    "sources": [
+      "https://www.pascal.ac.cy/larnaka/about-us",
+      "https://www.pascal.ac.cy/larnaka/secondary-school",
+      "https://www.pascal.ac.cy/larnaka/school-services",
+      "https://www.pascal.ac.cy/larnaka/facilities",
+      "https://www.pascal.ac.cy/teaching-learning/boarding-school",
+      "https://www.pascal.ac.cy/admissions/entrance-exams",
+      "https://www.ibo.org/school/003083/",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "IB DP from IBO school page 003083 (as indexed by search: 'PASCAL Private Secondary School Larnaka', DP, authorised November 2006); ibo.org returned HTTP 403 to direct fetch, so authorisation date not re-checked live. PASCAL group states 'EST. 1978'; Larnaka campus founding year not stated. Boarding offered only at PASCAL Lefkosia."
+  },
+  {
+    "name": "Montessori Campus Larnaca (registered as Private Elementary School ACLM Montessori Campus Larnaca)",
+    "name_ru": "Монтессори Кампус Ларнака (Montessori Campus Larnaca)",
+    "district": "Larnaca",
+    "city_area": "Larnaca (20 Grigori Afxentiou, 6023 Larnaka)",
+    "website": "https://www.montessori-larnaca.com/",
+    "moec_registered_names": [
+      "PRIVATE ELEMENTARY SCHOOL ACLM MONTESSORI CAMPUS LARNACA (primary)",
+      "ACLM MONTESSORI CAMPOS LARNACA PRIVATE KINDERGARTEN (pre-primary)"
+    ],
+    "ages_or_grades": "Ages 3–12: Children's House / preschool (3–6) and Elementary (6–12)",
+    "language_of_instruction": "English (MoEC register); school describes itself as multilingual: English, Greek, Spanish and German",
+    "curriculum": "Montessori (Children's House and Elementary programmes); site states AMI-certified teachers",
+    "ib_programmes": [],
+    "accreditations_memberships": null,
+    "founded_year": null,
+    "boarding": "no",
+    "fees": {
+      "source": "MoEC official fee list (2026–2027) and school website fee table",
+      "currency": "EUR",
+      "moec_2026_2027": "Elementary €6,400/yr (registration €300; transport for educational trips €200/yr); Kindergarten €4,600/yr (until 16:00 €5,800; registration €300; trips/transport €200)",
+      "school_website": "Preschool: half day (8:00–13:00) €4,850, full day (8:00–16:00) €5,900; Elementary: half day €6,650, full day €7,900 per year; registration €300 (non-refundable), deposit €500, transportation €200 per year, lunch €3.90 per meal; sibling discounts 5%/10% (school year not labelled on the table; page refers to 2026–2027 eligibility)",
+      "range_summary": "€4,600–€7,900 per year depending on source and day length"
+    },
+    "admission_notes": "For 2026–2027 children must be born before September 2023; steps: application, questionnaire, interview with the child, payment, start; registration fee and deposit payable annually.",
+    "school_bus": null,
+    "notable_facts": [
+      "Operated by EXIBHU LTD (company no. HE 428022).",
+      "Weekly forest school/cultural outings, music, drama, art and cooking lessons listed on the site."
+    ],
+    "sources": [
+      "https://www.montessori-larnaca.com/",
+      "https://www.montessori-larnaca.com/admissions",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "Site is a JavaScript app; facts were read from the site's published bundle. The domain listed by MoEC (montessori-cyprus.com) did not resolve. Fees on the site differ from the MoEC list. 'Transportation €200' on the site is not explained; MoEC describes €200 as transport for educational trips, so school bus availability is not confirmed. Primary only; no secondary."
+  },
+  {
+    "name": "Xenion Education (Xenion Junior School incl. Preschool; Xenion High School; Xenion Boarding School)",
+    "name_ru": "Ксенион (Xenion Education), Паралимни",
+    "district": "Famagusta (free area)",
+    "city_area": "Paralimni (55, 1st April Avenue, 5281 Paralimni)",
+    "website": "https://www.xenion.ac.cy/",
+    "moec_registered_names": [
+      "XENION (secondary, Greek)",
+      "XENION HIGH SCHOOL (secondary, English)",
+      "XENION PRIVATE JUNIOR SCHOOL (primary, English)",
+      "XENION PRIVATE PRESCHOOL (pre-primary, English)"
+    ],
+    "ages_or_grades": "Preschool from age 4 (4–5), Junior School Years 1–6 (ages 6–11), High School Years 1–7 (generally 12–18)",
+    "language_of_instruction": "Bilingual Greek and English (school site); MoEC registers the secondary as two units, 'Xenion' (Greek) and 'Xenion High School' (English), and the junior school as English",
+    "curriculum": "Junior: modified curriculum combining the Cypriot National Curriculum and British Key Stages 1–2; Preschool references EYFS areas. High School: Apolytirion (stated as recognised by the Ministry of Education), 8 IGCSEs and 4–6 A Levels (Cambridge International and Pearson Edexcel named), second foreign language certificate (German, Russian or French)",
+    "ib_programmes": [],
+    "accreditations_memberships": "Describes itself as a 'Microsoft School' (official site)",
+    "founded_year": 1980,
+    "boarding": "yes (boarding house for High School students, generally ages 12–18)",
+    "fees": {
+      "source": "School website fee PDFs (2027–2028) and MoEC official fee list (2026–2027)",
+      "currency": "EUR",
+      "school_site_2027_2028": "High School Years 1–3 €7,000, Years 4–5 €7,100, Years 6–7 €7,200; Preschool €4,500; Junior Years 1–4 €5,500, Years 5–6 €5,550; admission fee €200 (preschool €150), entrance exam €100–€120, Parents' Association €60",
+      "moec_2026_2027": "Xenion / Xenion High School Years 1–7: €7,900, €7,900, €7,900, €8,500, €8,500, €8,600, €8,600; Junior Years 1–6: €5,400–€5,500 (+ registration €200, re-registration €60, PA €50); Preschool €4,300 (+ €150 registration, €50)",
+      "boarding": "Full boarding €23,000 per year incl. day-school tuition, books, transportation, activities, immigration arrangements and medical insurance (boarding FAQ; year not stated)",
+      "range_summary": "€4,300–€8,600 per year day school; €23,000 full boarding"
+    },
+    "admission_notes": "All applicants to Junior and High School are assessed in Maths, English and Greek (if applicable) and meet management before registering. High School entrance exams for 2027 on Tuesday 2 March; entrance exam fee €100 (admissions page) / €120 (2027–28 fee sheet).",
+    "school_bus": null,
+    "notable_facts": [
+      "Xenion Education states it has operated since 1980; Xenion Junior School's opening ceremony was conducted by the Minister of Education in 2014.",
+      "Boarding house with 36 en-suite single or shared rooms, pool, gym and tennis court."
+    ],
+    "sources": [
+      "https://www.xenion.ac.cy/high-school/about-us/",
+      "https://www.xenion.ac.cy/high-school/academic/",
+      "https://www.xenion.ac.cy/high-school/admissions/",
+      "https://www.xenion.ac.cy/high-school/wp-content/uploads/sites/3/2026/09/HIGH-SCHOOL-FEES-2027-2028-eng-1.pdf",
+      "https://www.xenion.ac.cy/junior-school/admissions/",
+      "https://www.xenion.ac.cy/junior-school/faqs/",
+      "https://www.xenion.ac.cy/junior-school/pre-school/",
+      "https://www.xenion.ac.cy/junior-school/wp-content/uploads/sites/2/2026/09/Junior-fees-2027-28.pdf",
+      "https://www.xenion.ac.cy/boarding-school/faqs/",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "1980 is the founding year of the Xenion Education group, not necessarily of the High School. The school's own 2027–28 High School fees are lower than the MoEC 2026–27 figures; both reported as published. Day-school bus not mentioned. Only private school (primary/secondary) in the Famagusta free area on MoEC lists; none found in Ayia Napa, Protaras or Deryneia."
+  },
+  {
+    "name": "King David School (Larnaca)",
+    "name_ru": "Школа «Кинг Дэвид» (King David School), Ларнака",
+    "district": "Larnaca",
+    "city_area": "Larnaca",
+    "website": null,
+    "moec_registered_names": [],
+    "ages_or_grades": "Primary (the Chief Rabbinate of Cyprus page mentions 'older primary schoolers'); exact grades not stated",
+    "language_of_instruction": null,
+    "curriculum": null,
+    "ib_programmes": [],
+    "accreditations_memberships": null,
+    "founded_year": null,
+    "boarding": null,
+    "fees": null,
+    "admission_notes": null,
+    "school_bus": null,
+    "notable_facts": [
+      "Described by the Chief Rabbinate of Cyprus as 'The King David private school is based in Larnaca' (Jewish community school); linked with the Wonderworld kindergarten."
+    ],
+    "sources": [
+      "https://rabbinatecyprus.org/en/king-david-school/"
+    ],
+    "registered_with_moec": "unknown",
+    "verification_notes": "UNVERIFIED: no school website found; not on MoEC private primary/secondary lists dated 12 Nov 2026 (could be registered under another name). Only source is a 2023 community-organisation page. Include only with a caveat, or omit."
+  }
+]

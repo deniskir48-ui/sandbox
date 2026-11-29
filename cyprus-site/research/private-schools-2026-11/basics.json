@@ -1,0 +1,346 @@
+{
+  "_meta": {
+    "compiled": "2026-11-29",
+    "note": "Только официальные/первичные источники. Где источник недоступен для автоматической загрузки (ibo.org, ucy.ac.cy, gov.cy/mof-tax отдают 403), факт взят из поисковой выдачи по официальной странице и помечен 'verify'. Ничего не домысливалось."
+  },
+  "registers": [
+    {
+      "text": "Министерство образования, спорта и молодёжи Кипра (МОСМ/ΥΠΑΝ) публикует официальные списки одобренных частных школ в PDF на странице 'Private Education'. Ссылки: дошкольные (Private Pre-Primary Schools), начальные (Private Primary Schools), средние (Private Secondary Schools), а также отдельный список зарегистрированных частных институтов/фронтистириев.",
+      "sources": [
+        "https://moec.gov.cy/en/private_education.html",
+        "https://sch.cy/mc/363/en_private_preprimary.pdf",
+        "https://sch.cy/mc/363/en_private_primary.pdf",
+        "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+        "https://sch.cy/mc/360/el_en_engkekrimena_idiotika_frontistiria.pdf"
+      ]
+    },
+    {
+      "text": "Актуальность и содержание списков: PDF начальных и средних школ датированы 12 ноября 2026 г. (в колонтитуле 'Cyprus Ministry of Education, Sport and Youth | 12 November 2026'). По каждой школе указаны: округ, название, директор (только для начальных), тип школы (Same / Similar / Different / Special Status), язык обучения, адрес, телефон, e-mail. Мой подсчёт строк в этих PDF: начальные школы — 43 (Никосия 14, Лимасол 20, Ларнака 4, Фамагуста 1, Пафос 4); средние школы — 40 (Никосия 15, Лимасол 16, Ларнака 3, Фамагуста 2, Пафос 4). Некоторые учреждения занесены несколькими строками (например, Island Private School of Limassol — отдельно Montessori, IB и Waldorf программы на начальном уровне; Xenion и Xenion High School — две записи).",
+      "sources": [
+        "https://sch.cy/mc/363/en_private_primary.pdf",
+        "https://sch.cy/mc/363/en_private_secondary_general.pdf"
+      ]
+    },
+    {
+      "text": "Официальная справочная страница министерства приводит иные (вероятно, не обновлявшиеся) цифры: 171 частный детский сад, 28 частных начальных и 38 частных средних школ. Они расходятся с текущими PDF-списками (43 и 40 записей) — для гайда лучше опираться на PDF-списки и указывать дату.",
+      "sources": [
+        "https://moec.gov.cy/idiotiki_ekpaidefsi/en/infoserv_priv_ed_general_information.html"
+      ]
+    },
+    {
+      "text": "Три типа частных школ по закону: (1) 'того же типа' (Same) — строго следует государственной программе и расписанию; (2) 'подобного типа' (Similar) — не менее 2/3 основных предметов государственной школы по времени и содержанию; (3) 'другого типа' (Different) — следует учебной системе другой страны. Большинство англоязычных школ в списках — 'Similar' или 'Different'; English School (Αγγλική Σχολή) в Никосии имеет 'Special Status'. Тип школы влияет на признание её аттестата (см. qualifications).",
+      "sources": [
+        "https://moec.gov.cy/idiotiki_ekpaidefsi/en/infoserv_priv_ed_general_information.html",
+        "https://www.moec.gov.cy/dde/en/private_primary.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Законодательство: Закон о частных школах 2019 г. (Ν. 147(Ι)/2019) с поправками 2020 (Ν. 168(Ι)/2020 — дистанционное обучение), 2024 (Ν. 29(Ι)/2024 — квалификация ранее нанятых учителей) и 2025 (Ν. 165(Ι)/2025 — отсутствие детей в детском саду). Все тексты выложены на странице законодательства Отдела частного образования. Ни одна школа не может работать без одобрения министра по рекомендации Консультативного комитета по частному образованию.",
+      "sources": [
+        "https://www.moec.gov.cy/idiotiki_ekpaidefsi/nomothesia.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://sch.cy/mc/688/2020_o_peri_idiotikon_scholeion_nomos_tropopoiitikos.pdf",
+        "https://sch.cy/mc/688/2024_o_peri_idiotikon_scholeion_nomos_tropopoiitikos.pdf",
+        "https://sch.cy/mc/688/2025_o_peri_idiotikon_scholeion_nomos_tropopoiitikos.pdf",
+        "https://moec.gov.cy/en/private_education.html"
+      ]
+    },
+    {
+      "text": "Плата за обучение публикуется официально. По ст. 16 Закона 2019 г. министерство публикует поданные школами тарифы (δίδακτρα, τέλη) по каждому классу. На странице 'Δίδακτρα' есть PDF за 2025-26 и 2026-27 для детских садов, начальных и средних школ (файл средних школ 2026-27 создан 23.11.2026). Министерство оговаривает, что фактическая сумма может отличаться из-за доп. платежей (внешние экзамены, книги, форма) или скидок (второй ребёнок, стипендии). В списке видны отдельные тарифы для A-Level (AL) и IB Diploma (IBDP/IB) в старших классах некоторых школ.",
+      "sources": [
+        "https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html",
+        "https://sch.cy/mc/698/didaktra_idiotikon_nipiagogeion_2026_2027.pdf",
+        "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+        "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Регулирование платы (ст. 16 Закона 2019): до первого зачисления школа обязана письменно согласовать с родителями общую сумму платы и всех сборов до окончания обучения, с подробной финансовой ведомостью, включая книги, форму, мероприятия, экскурсии; школа ежегодно до конца декабря подаёт в министерство тарифы на следующий год для новых учеников; министерство публикует их за 2 месяца до начала учебного года; любое повышение для новых учеников нужно обосновать документами; при поступлении в промежуточный класс плата не может превышать среднюю плату учеников этого класса; обязательны счёт и квитанция с порядковым номером. Нарушение — уголовное правонарушение (до 12 мес. лишения свободы и/или штраф до €15 000; после второй судимости суд может закрыть школу). Циркуляр МОСМ от 19.12.2025 требовал подать тарифы на 2026-27 до 30.01.2026 и напоминал о письменном договоре.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://enimerosi.moec.gov.cy/archeia/1/ypp19545a"
+      ]
+    },
+    {
+      "text": "Инспекции (ст. 17 Закона 2019): владельцы, директор и учителя обязаны допускать инспекторов министерства в школу и классы; проверяются условия лицензии, квалификация персонала, соблюдение программы и расписания, преподавание, внутренние правила, здания, соответствие закону. Инспекция проводится не реже одного раза в год, по итогам составляется отчёт министру. Отчёты об инспекциях публично не публикуются (на сайте министерства их нет).",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://www.moec.gov.cy/dde/en/private_primary.html"
+      ]
+    },
+    {
+      "text": "Прочее полезное для родителей от министерства: (а) циркуляры и объявления для частных школ — раздел enimerosi.moec.gov.cy/d/pvt; (б) ежегодное объявление с датами вступительных экзаменов в частные средние школы для учеников 6-го класса (на 2026-27: экзамены 7–21 февраля 2026, запись в 1-й класс гимназии частных средних школ 25–27 февраля 2026; приведён перечень школ с датами); по закону (ст. 37) экзамены и зачисление должны завершиться не позднее 15 мая; (в) учебники Организации учебников Греции выдаются частным начальным школам бесплатно; плату за частную начальную школу министерство не компенсирует (кроме субсидий для турок-киприотов и для латинян/маронитов в Terra Santa и St Mary's). Объявление на 2027-28 на дату подготовки не найдено.",
+      "sources": [
+        "https://enimerosi.moec.gov.cy/d/pvt",
+        "https://enimerosi.moec.gov.cy/archeia/1/ypp19403a",
+        "https://www.moec.gov.cy/dde/en/private_primary.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Контакты Отдела частного образования (средняя ступень): тел. +357 22809512 / 22809500, e-mail dme-idiotiki-ekp@schools.ac.cy.",
+      "sources": [
+        "https://moec.gov.cy/idiotiki_ekpaidefsi/en/infoserv_priv_ed_general_information.html"
+      ]
+    }
+  ],
+  "ib_schools": [
+    {
+      "text": "ВАЖНО: каталог IBO (Find an IB World School) и страницы школ на ibo.org блокируют автоматическую загрузку (HTTP 403). Список ниже собран по проиндексированным официальным страницам ibo.org/school/... и выдаче каталога; перед публикацией сверить вручную в https://www.ibo.org/programmes/find-an-ib-school/ (фильтр Cyprus). Страна 'Cyprus' в IBO включает и школы на севере острова (вне контроля Республики).",
+      "sources": [
+        "https://www.ibo.org/programmes/find-an-ib-school/"
+      ]
+    },
+    {
+      "text": "Итоговые цифры IBO по Кипру (страница страны, по индексированной версии; дата обновления не указана): PYP — 1 школа, MYP — 4, DP — 10, CP (IBCC) — 1; IB World School в стране с 1994 г. Цифра DP включает северные школы.",
+      "sources": [
+        "https://www.ibo.org/about-the-ib/the-ib-by-country-and-territory/c/cyprus/"
+      ]
+    },
+    {
+      "text": "American International School in Cyprus (Никосия), код IB 000752 — DP; IB World School с 20.01.1994.",
+      "sources": [
+        "https://www.ibo.org/en/school/000752",
+        "https://ibo.org/programmes/find-an-ib-school/ibaem/a/american-international-school-in-cyprus/"
+      ]
+    },
+    {
+      "text": "PASCAL English School Lefkosia (Лакатамия, Никосия), код 002284 — DP; IB с 24.05.2005.",
+      "sources": [
+        "https://www.ibo.org/en/school/002284"
+      ]
+    },
+    {
+      "text": "PASCAL Private Secondary (English) School Larnaka (Арадиппу, Ларнака), код 003083 — DP; IB с 16.11.2006.",
+      "sources": [
+        "https://www.ibo.org/en/school/003083",
+        "https://www.ibo.org/school/003083/"
+      ]
+    },
+    {
+      "text": "PASCAL Private Secondary School Lemesos (Лимасол) — DP по строке каталога IBO (дата авторизации в выдаче не видна; в пресс-релизах 2025 г. школа называла себя candidate school). Verify. В министерском прайс-листе 2026-27 у школы отдельный тариф IBDP для старших классов.",
+      "sources": [
+        "https://www.ibo.org/programmes/find-an-ib-school/?SearchFields.Region=ibaem&SearchFields.ProgrammePYP=true&SearchFields.ProgrammeDP=true&SearchFields.TypePublic=true&SearchFields.TypePrivate=true&SearchFields.Sort=ibcc&SearchFields.SortDirection=Desc&page=61",
+        "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf"
+      ]
+    },
+    {
+      "text": "The Island Private School of Limassol (Палодия, Лимасол), код 063078 — PYP (31.05.2024), MYP (05.07.2024), CP/IBCC (03.06.2025); строка каталога IBO показывает также DP (в отдельной выдаче — DP с 24.05.2024). IB World School с 24.05.2024. Наличие DP — verify. Единственная на Кипре школа с PYP и CP по данным IBO.",
+      "sources": [
+        "https://www.ibo.org/en/school/063078"
+      ]
+    },
+    {
+      "text": "Trinity Private School (Лимасол; в списке министерства — SP TRIADA PRIVATE SCHOOL / TRIADA PRIVATE SCHOOL PRIMARY), код 063444 — MYP (11.04.2025), DP (13.03.2026); языки обучения в MYP — английский и русский (по странице IBO).",
+      "sources": [
+        "https://www.ibo.org/school/063444"
+      ]
+    },
+    {
+      "text": "The Falcon School (Никосия), код 063475 — MYP; IB World School с 24.04.2025.",
+      "sources": [
+        "https://ibo.org/school/063475/"
+      ]
+    },
+    {
+      "text": "Lumio Private School (Ахелия, Пафос) — по сообщениям самой школы авторизована на DP (май 2026) и MYP (июнь 2026); запись на ibo.org не удалось проверить. Verify в каталоге IBO.",
+      "sources": [
+        "https://lumio.school/lumio-private-school-authorised-as-an-ib-world-school-offering-the-diploma-programme/",
+        "https://lumio.school/lumio-private-school-authorised-as-an-ib-world-school-offering-the-middle-years-programme-2/"
+      ]
+    },
+    {
+      "text": "На севере острова (не в зоне контроля Республики, в гайд не включать как 'кипрские частные школы', но они входят в счётчик IBO 'Cyprus'): The English School of Kyrenia, код 004596 (IB с 29.06.2012, DP); TED Northern Cyprus College, код 063026 (DP, с 04.06.2025).",
+      "sources": [
+        "https://www.ibo.org/en/school/004596",
+        "https://www.ibo.org/en/school/063026"
+      ]
+    },
+    {
+      "text": "Сверка: названные выше школы дают MYP = 4 (Falcon, Trinity, Island, Lumio) и PYP = 1, CP = 1, что совпадает с итогами IBO; по DP найдено 9 (7 на юге, включая Lumio и Pascal Lemesos, и 2 на севере) против 10 у IBO — одна DP-школа не идентифицирована. В министерском прайс-листе 2026-27 тариф '(IB)' указан также у PRIVATE SCHOOL T.J.S. SENIOR SCHOOL (Никосия) — статус авторизации IB этой школы по ibo.org не подтверждён.",
+      "sources": [
+        "https://www.ibo.org/about-the-ib/the-ib-by-country-and-territory/c/cyprus/",
+        "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf"
+      ]
+    }
+  ],
+  "ages_and_years": [
+    {
+      "text": "Обязательное обучение (Закон об обязательном обучении 1993–2024, ст. 3): обязательны дошкольное обязательное обучение (детский сад, включая подготовительный класс), начальная школа и гимназия — до окончания гимназического цикла или до 15 лет, что наступит раньше. Министерство: обучение в средней школе обязательно 'up to the age of 15 or completion of lower secondary school, whichever is the sooner'; лицей (3 года, примерно 15–18) не обязателен. Граждане Кипра 6–15 лет должны посещать одобренную министерством школу — государственную или частную.",
+      "sources": [
+        "https://sch.cy/mc/384/ypochreotiki_ekpaidefsi_nomoi_1993_2024_anepisimi_enopoiisi.pdf",
+        "https://moec.gov.cy/dme/en/infoserv_secondary_general_information.html",
+        "https://www.moec.gov.cy/dde/en/private_primary.html"
+      ]
+    },
+    {
+      "text": "Возраст начала обязательного дошкольного обучения постепенно снижается (возраст надо исполнить до 1 сентября): 2024-25 — 4 г. 6 мес.; 2025-26 — 4 г. 5 мес.; 2026-27 — 4 г. 4 мес.; 2027-28 — 4 г. 4 мес. (по странице министерства); 2028-29 — 4 г. 3 мес.; 2029-30 — 4 г. 2 мес.; 2030-31 — 4 г. 1 мес.; с 2031-32 — 4 года.",
+      "sources": [
+        "https://moec.gov.cy/dde/en/starting-age-for-compulsory-education.html",
+        "https://sch.cy/mc/384/ypochreotiki_ekpaidefsi_nomoi_1993_2024_anepisimi_enopoiisi.pdf"
+      ]
+    },
+    {
+      "text": "Начальная школа: по решению Совета министров ребёнок зачисляется в 1-й класс, только если до 1 сентября года зачисления ему исполнилось 6 лет; запись в государственные начальные школы — в январе. Начальная школа — 6 классов (Α΄–ΣΤ΄); ребёнок старше 13 лет на 1 сентября в начальную школу не зачисляется (продление на 1 год — с разрешения). По ст. 21 Закона о частных школах минимальный и максимальный возраст зачисления в частную школу определяются теми же правилами, что и для государственных школ.",
+      "sources": [
+        "https://www.moec.gov.cy/dde/en/enrolment.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Средняя школа: государственная средняя общая — для 12–18 лет, два трёхлетних цикла: гимназия (Γυμνάσιο, примерно 12–15) и лицей (Λύκειο). Закон о частных школах упоминает частные средние школы с 6-летним (εξατάξια) и 7-летним (επτατάξια) циклом; в 7-летних школах лицейский цикл — 4 года, и равноценный государственному аттестат выдаётся только после окончания 7-го года. В официальном прайс-листе министерства у ряда англоязычных школ есть классы Α΄–Ζ΄ (7 лет).",
+      "sources": [
+        "https://moec.gov.cy/dme/en/infoserv_secondary_general_information.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://sch.cy/mc/698/didaktra_idiotikon_mesi_ekpaidefsi_2026_27.pdf"
+      ]
+    },
+    {
+      "text": "Соответствие английских 'Year' возрасту и российским/греческим классам официально не определено: ни министерство, ни закон не приводят таблицу соответствия. Официально только: возраст на 1 сентября, 6 классов начальной школы с 6 лет, вступительные экзамены в частные средние школы сдают ученики 6-го класса (ΣΤ΄), т.е. вход в среднюю школу — примерно в 12 лет. Любую таблицу Year ↔ класс в гайде надо подавать как ориентир, а не официальную норму, и советовать уточнять в школе.",
+      "sources": [
+        "https://www.moec.gov.cy/dde/en/enrolment.html",
+        "https://enimerosi.moec.gov.cy/archeia/1/ypp19403a",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Учебный год: закон о частных школах определяет 'учебный год' (σχολικό έτος) как 12-месячный период, начинающийся 1 сентября. Конкретные даты начала/окончания занятий и каникул в частных (в т.ч. английских) школах министерство не публикует — их устанавливает каждая школа; проверять на сайте школы. (Справочник министерства 2009 г. про государственные школы устарел и не использовался.)",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    }
+  ],
+  "qualifications": [
+    {
+      "text": "Аттестаты частных школ Кипра (ст. 19(6) Закона 2019): аттестаты (απολυτήρια) одобренных частных школ 'равноценны' (ισότιμα) и/или 'соответствуют' (αντίστοιχα) аттестатам государственных школ в зависимости от типа школы. 'Ισοτιμία' — если школа внесена в Реестр МОСМ и её программы одобрены министерством; 'αντιστοιχία' — дополнительно требует, чтобы программа включала не менее 2/3 государственной программы (т.е. школы Same/Similar). Аттестат, равноценный государственному, нельзя получить, не окончив последний (6-й или 7-й) год. Отметка о знании греческого языка указывается на аттестате по правилам ст. 11. Министерство выдаёт письменную справку о посещении школы на основании данных, которые школы обязаны подавать.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Государственные университеты Кипра — общее правило Департамента высшего образования МОСМ: для поступления нужен аттестат о среднем образовании (Secondary School Leaving Certificate) или эквивалентная квалификация и подтверждённое место на программе. Основной путь в государственные университеты Кипра (и Греции) — Панкипрские экзамены (Παγκύπριες Εξετάσεις), проводятся Службой экзаменов МОСМ ежегодно в июне; сертификат и рейтинг действительны только для года сдачи.",
+      "sources": [
+        "https://highereducation.ac.cy/en/spoudes-cyprus/kritiria-eisdochis-1",
+        "https://www.moec.gov.cy/ypexams/en/examinations.html"
+      ]
+    },
+    {
+      "text": "Поступление с международными экзаменами (A-Level/IB) в государственные университеты Кипра — только по отдельным категориям сверх квоты. Cyprus University of Technology (CUT): до 3% мест, распределяемых по Панкипрским экзаменам на каждой программе, предлагаются сверхштатно по результатам международных экзаменов (GCE, IB и т.п.) для: киприотов из религиозных групп (армяне, марониты, латиняне), репатриантов, киприотов, постоянно живущих за рубежом, киприотов с двойным гражданством, иностранных граждан, греков диаспоры и детей сотрудников дипслужбы; нельзя в один год подаваться и по этому пути, и по Панкипрским экзаменам.",
+      "sources": [
+        "https://cut.ac.cy/studies/bachelor/Admission+requirements/Religion+groups+and+others/"
+      ]
+    },
+    {
+      "text": "University of Cyprus (UCY): по индексированным страницам университета (сайт отдаёт 403, verify) — 'overseas students', окончившие признанную школу и хорошо владеющие греческим, могут поступать по GCE/GCSE, IB или эквивалентным экзаменам либо по спецэкзаменам UCY; критерии задаются кафедрами (документ 'Entry requirements for overseas students based on international examinations 2025-26'); на программах UCY упоминается та же дополнительная квота 3% для тех же категорий; заявки по международным экзаменам — в апреле (1–30 апреля года поступления). Обычно требуется греческий на уровне IGCSE/GCE (мин. C) или сертификат очень хорошего знания греческого. Требования конкретных кафедр (например, три A-Level с минимальными оценками A,B,B) — смотреть в актуальном документе. Обычный гражданин Кипра, окончивший частную английскую школу, в общем случае поступает в UCY через Панкипрские экзамены; приём выпускников с A-Level/IB на оставшиеся вакантные места описан только в СМИ (Cyprus Mail, 2024), официального документа не найдено.",
+      "sources": [
+        "https://www.ucy.ac.cy/aasw/home/studies/undergraduate-studies/international_students/?lang=en",
+        "https://www.ucy.ac.cy/aasw/wp-content/uploads/sites/35/2025/06/EN-Criteria-for-foreign-undergraduate-st-2025-26.pdf",
+        "https://www.ucy.ac.cy/afn/admission-based-on-international-examinations/?lang=en"
+      ]
+    },
+    {
+      "text": "Частные университеты Кипра: по Департаменту высшего образования — аттестат о среднем образовании или эквивалент плюс требования программы из проспекта вуза. Заявления в базе признания IBO: University of Nicosia — принимает полный IB Diploma с любой комбинацией предметов (возможны требования программ); CP не признаётся. European University Cyprus — принимает выпускников IBDP и IBCP (CP с 3 HL), для медицины/стоматологии/ветеринарии — Biology HL + одна из Chemistry/Maths/Physics HL; English HL от 5. CUT (государственный): 'The IB diploma is considered'.",
+      "sources": [
+        "https://highereducation.ac.cy/en/spoudes-cyprus/kritiria-eisdochis-1",
+        "https://recognition.ibo.org/en-US/university-statements/?id=c8f97d8d-f4a1-ed11-aad1-000d3a85c377&university=University+of+Nicosia&countryID=83436145-efa1-ed11-aad1-000d3a85c377&country=Cyprus",
+        "https://recognition.ibo.org/en-US/university-statements/?id=cd09434b-f3a1-ed11-aad1-000d3a85c377&university=European+University+Cyprus&countryID=83436145-efa1-ed11-aad1-000d3a85c377&country=Cyprus",
+        "https://recognition.ibo.org/en-US/university-statements/?flag=&id=a95de494-f2a1-ed11-aad1-000d3a85c377&university=Cyprus+University+of+Technology+%28CUT%29&countryID=83436145-efa1-ed11-aad1-000d3a85c377&country=Cyprus&stateID=&state="
+      ]
+    },
+    {
+      "text": "IB Diploma в Европе: IBO указывает, что Лиссабонская конвенция о признании обязывает страны-участницы признавать иностранные квалификации, если не доказано существенное различие, а рекомендация комитета конвенции по международным квалификациям охватывает IB; при этом IBO подчёркивает, что признание конкретным вузом/страной не гарантировано и требования меняются. Пример жёстких национальных условий — Германия (соглашение KMK: требования к выбору предметов, минимальным оценкам; онлайн-курсы DP не признаются). Для выдачи Diploma нужно минимум 24 балла (включая не менее 12 на HL и 9 на SL). IBO относит Кипр к странам, где часто требуется легализация документов IB. База заявлений вузов — recognition.ibo.org.",
+      "sources": [
+        "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/guides-for-students-applying-to-university/",
+        "https://www.ibo.org/globalassets/new-structure/university-admission/pdfs/kmk-dp-recognition-agreement-germany.pdf",
+        "https://www.ibo.org/university-admission/recognition-of-the-ib-diploma-by-countries-and-universities/faqs/",
+        "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/requesting-and-sending-transcripts/legalization/",
+        "https://recognition.ibo.org/"
+      ]
+    },
+    {
+      "text": "Cambridge IGCSE / AS & A Level: по Cambridge International, они 'are accepted as equivalent to UK GCSE and AS & A Levels by leading universities worldwide'; независимое исследование UK NARIC признало их сопоставимыми с UK GCSE и AS & A Level. Политики конкретных вузов — в базе Cambridge 'Recognition and credit policy search' (там есть, например, European University Cyprus); Cambridge предупреждает, что требования каждого вуза надо проверять отдельно.",
+      "sources": [
+        "https://www.cambridgeinternational.org/why-choose-us/benefits-of-a-cambridge-education/international-recognition/",
+        "https://www.cambridgeinternational.org/recognition-search/",
+        "https://www.cambridgeinternational.org/programmes-and-qualifications/recognition-and-acceptance/schools-and-students/routes-to-university/"
+      ]
+    },
+    {
+      "text": "Pearson Edexcel International GCSE / International A Level (IAL): European Study Guide Pearson (июль 2025) описывает признание по странам (Бельгия, Дания, Франция, Германия, Исландия, Ирландия, Италия, Нидерланды, Норвегия, Испания, Швеция, Швейцария) с национальными условиями, например: Италия — CIMEA считает, что три International A level отвечают минимальным требованиям; Испания — для прямого доступа три International/UK A level + пять (I)GCSE на C/4 и выше; Германия — смотреть рекомендации KMK в базе ANABIN. Pearson заявляет, что IAL принимают все вузы Russell Group в Великобритании и более 500 вузов формально подтвердили приём IAL наравне с GCE A level.",
+      "sources": [
+        "https://qualifications.pearson.com/content/dam/pdf/Support/services/progress-to-university/pearson-study-guide-in-europe.pdf",
+        "https://qualifications.pearson.com/en/support/Services/progress-to-university/universities.html"
+      ]
+    },
+    {
+      "text": "Греческий Apolytirion: аттестат государственной школы Кипра (или частной школы того же/подобного типа с ισοτιμία/αντιστοιχία) — базовый документ о среднем образовании; для государственных вузов Кипра и Греции к нему нужны Панкипрские экзамены. Выпускник грекоязычной частной школы того же или подобного типа считается владеющим греческим на уровне выпускника государственной школы (для целей назначения на госслужбу). Официальных документов министерства о признании кипрского Apolytirion вузами других стран ЕС не найдено (в общем случае действует Лиссабонская конвенция).",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://www.moec.gov.cy/ypexams/en/examinations.html"
+      ]
+    },
+    {
+      "text": "American High School Diploma / AP: официальных положений Кипра (МОСМ/университеты) об американском дипломе не найдено — подпадает под общее правило 'аттестат или эквивалентная квалификация' и требования конкретного вуза. College Board: AP признаётся вузами за пределами США для зачёта, распределения и приёма; оценки 3 или 4 по AP 'fulfill admission requirements in many universities in the UK and Europe'; поиск вузов — в инструменте College Board 'Find Universities Outside the US That Recognize AP Scores'.",
+      "sources": [
+        "https://highereducation.ac.cy/en/spoudes-cyprus/kritiria-eisdochis-1",
+        "https://international.collegeboard.org/help-center/do-universities-outside-us-accept-ap-scores",
+        "https://apstudents.collegeboard.org/ap-around-the-world/find-universities-that-recognize-ap-scores"
+      ]
+    }
+  ],
+  "other": [
+    {
+      "text": "Греческий язык и история Кипра в частных школах: ст. 11(5) Закона 2019 — в частных школах 'другого' или 'подобного' типа ученикам преподаются предмет 'Греческий язык' и История Кипра в количестве недельных уроков, предусмотренном для циклов обязательного государственного образования. Закон формулирует это для учеников в целом, без оговорки о греко-киприотах. Страница министерства о частных начальных школах: ученики 'must also be taught the official language of the Republic of Cyprus which is the Greek'.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://www.moec.gov.cy/dde/en/private_primary.html"
+      ]
+    },
+    {
+      "text": "Религия и режим: частная школа, где учатся дети обязательного школьного возраста, не может быть вечерней (16:00–22:00); запрещено обязательное преподавание религии или вероисповедания, отличного от вероисповедания ученика, и принуждение ученика к смене (или сохранению) религии (ст. 36).",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Переводы между школами (ст. 20): из государственной в частную школу того же/подобного типа — в тот же класс; в частную школу другого типа — по результатам вступительно-распределительных экзаменов. Из частных школ подобного или другого типа в государственную — после письменных распределительных экзаменов. Это важно, если семья может позже перейти в государственную школу.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "НДС: официальный первичный текст об НДС на плату за частную школу проверить не удалось (сайт Налогового департамента gov.cy/mof-tax отдаёт 403). По индексированной странице Налогового департамента 'VAT rates' образование входит в освобождённые от НДС категории; точный пункт Седьмого приложения Закона об НДС 95(I)/2000 не проверен. Не публиковать как факт без ручной проверки.",
+      "sources": [
+        "https://www.gov.cy/mof-tax/documents/exairoymenes-synallages/",
+        "https://www.mof.gov.cy/mof/tax/taxdep.nsf/All/6F2D9F654287FF02C2258251002C8130?OpenDocument="
+      ]
+    },
+    {
+      "text": "Школьные автобусы: официальных правил министерства образования о транспорте частных школ не найдено. По ст. 16(1) закона все обязательные расходы родителей должны быть прописаны в письменном договоре со школой. Перевозку частных школ как отдельную тему лучше уточнять в каждой школе.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf"
+      ]
+    },
+    {
+      "text": "Документы для зачисления: единого официального перечня для частных школ нет — их определяют внутренние правила школы (их утверждает министерство, ст. 14). Для государственных начальных школ министерство требует: для ребёнка, рождённого на Кипре, — оригинал свидетельства о рождении; для рождённого за границей — Alien Registration Certificate (ARC) или иной официальный документ страны рождения; копии — только заверенные и вместе с оригиналами. Обязательное для частных школ по закону: письменный договор о полной стоимости обучения до первого зачисления (ст. 16(1)); вступительные экзамены и запись — в сроки, заданные циркуляром министерства (ст. 37).",
+      "sources": [
+        "https://www.moec.gov.cy/dde/en/enrolment.html",
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://enimerosi.moec.gov.cy/archeia/1/ypp19403a"
+      ]
+    },
+    {
+      "text": "Квалификация учителей (ст. 22 с поправкой 2024): в школах того же/подобного типа директор и учителя должны иметь те же академические квалификации, что и в государственных; директор начальной/средней школы — не менее 5 лет стажа; в школах другого типа квалификации могут отличаться, но нужен сертификат признания (ισοτιμία) KY.S.A.T.S. по профилю предмета либо положительное заключение министерства; учителя, работавшие до вступления закона 2019 г. в силу, освобождены от этого требования поправкой 2024 г. Все сотрудники обязаны предъявить справку о несудимости и справку об отсутствии в реестре сексуальных преступников.",
+      "sources": [
+        "https://sch.cy/mc/688/2019_o_peri_idiotikon_scholeion_nomos.pdf",
+        "https://sch.cy/mc/688/2024_o_peri_idiotikon_scholeion_nomos_tropopoiitikos.pdf"
+      ]
+    },
+    {
+      "text": "Не исследовано в этой задаче: списки членов CIS/COBIS/BSO по Кипру (не входили в 5 вопросов, кроме упоминания в списке источников).",
+      "sources": []
+    }
+  ]
+}

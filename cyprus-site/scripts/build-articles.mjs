@@ -37,6 +37,16 @@ function render(md) {
   html = html.replace(/<a href="(https?:\/\/[^"]+)">/g, '<a href="$1" target="_blank" rel="noopener">');
   // Таблицы прокручиваются внутри себя, если не помещаются.
   html = html.replace(/<table>/g, '<div class="tbl"><table>').replace(/<\/table>/g, '</table></div>');
+  // Широкие таблицы (4+ колонки) на телефоне превращаются в карточки: у каждой ячейки — подпись колонки.
+  html = html.replace(/<div class="tbl"><table>([\s\S]*?)<\/table><\/div>/g, (all, inner) => {
+    const heads = [...(inner.match(/<thead>[\s\S]*?<\/thead>/)?.[0] || '').matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
+    if (heads.length < 4) return all;
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (row, cells) => {
+      let i = 0;
+      return '<tr>' + cells.replace(/<td([^>]*)>/g, (m, a) => `<td${a} data-label="${heads[i++] || ''}">`) + '</tr>';
+    });
+    return `<div class="tbl cards"><table>${body}</table></div>`;
+  });
   return html;
 }
 
@@ -96,6 +106,16 @@ const CSS = `
     table { border-collapse: collapse; min-width: 280px; font-variant-numeric: tabular-nums; }
     th, td { text-align: left; padding: 8px 18px 8px 0; border-bottom: 1px solid var(--line); }
     th { font-size: .82rem; color: var(--muted); font-weight: 600; }
+    @media (max-width: 640px) {
+      .tbl.cards { overflow: visible; }
+      .tbl.cards table, .tbl.cards tbody, .tbl.cards tr, .tbl.cards td { display: block; min-width: 0; }
+      .tbl.cards thead { display: none; }
+      .tbl.cards tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+      .tbl.cards td { border: 0; padding: 2px 0; }
+      .tbl.cards td:first-child { font-weight: 600; padding-bottom: 4px; }
+      .tbl.cards td:not(:first-child) { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; }
+      .tbl.cards td:not(:first-child)::before { content: attr(data-label); color: var(--muted); font-size: .82rem; padding-top: 2px; }
+    }
 
     .list { list-style: none; padding: 0; margin: 22px 0 0; border-top: 1px solid var(--line); }
     .list li { border-bottom: 1px solid var(--line); }

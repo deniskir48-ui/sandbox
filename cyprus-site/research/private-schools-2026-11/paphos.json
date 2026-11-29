@@ -1,0 +1,264 @@
+[
+  {
+    "name": "The International School of Paphos (ISOP)",
+    "name_ru": "Международная школа Пафоса (ISOP)",
+    "city_area": "Anavargos, Paphos (100 Aristotelous Savva Avenue, 8025 Anavargos)",
+    "website": "https://www.paphosinternationalschool.com/",
+    "ages_or_grades": "Age 2½ to 18: Kindergarten, Primary (Pre-Reception to Year 6), Secondary (Years 7-13, A Levels / Apolytirion)",
+    "language_of_instruction": "English (MoEC register)",
+    "curriculum": "English National Curriculum; IGCSE and GCE A Level; Cyprus Apolytirion school-leaving certificate",
+    "ib_programmes": null,
+    "accreditations_memberships": [
+      "Registered with and inspected by the Cyprus Ministry of Education, Sport and Youth",
+      "Approved centre for Cambridge (CAIE) and Pearson Edexcel",
+      "Part of the Globeducate group (acquisition completed 2025, per school news post)",
+      "PASCH partner school (German Foreign Office / Goethe-Institut)",
+      "European Parliament Ambassador School; Eco-School",
+      "ECDL and LAMDA examination centre"
+    ],
+    "founded_year": 1987,
+    "boarding": null,
+    "fees": {
+      "year": "2026-2027",
+      "currency": "EUR",
+      "tuition_per_year": {
+        "Kindergarten (Sept-June)": 3250,
+        "Pre-Reception - Reception": 4815,
+        "Years 1-2": 6140,
+        "Years 3-4": 7340,
+        "Years 5-6": 7585,
+        "Years 7-8": 7945,
+        "Year 9": 8665,
+        "Years 10-11": 9150,
+        "Years 12-13": 9515
+      },
+      "range": "EUR 3,250 (Kindergarten) / EUR 4,815 - 9,515 (Pre-Reception to Year 13)",
+      "other_fees": "Assessment EUR 115; admissions EUR 260 (new students); re-enrolment EUR 100; reservation deposit EUR 1,000 (credited to fees); composite fee EUR 250 primary / EUR 375 secondary; primary books EUR 340; external exams extra. Sibling discounts 10/20/25%. School states fees may increase up to 6% annually."
+    },
+    "admission_notes": "Application form + documents, then assessment by stage: no formal entrance exam for Kindergarten to Year 1 (Kindergarten entry from 2 years 6 months, toilet trained); cognitive entrance exam and informal interview from Year 2; Years 3-6 also a short written assessment (CAT4 and/or English); Year 12 entrance exams in chosen subjects. Decisions depend on assessment and availability of places.",
+    "school_bus": null,
+    "notable_facts": [
+      "School states it has more than 1,000 students from more than 40 nationalities.",
+      "School states it was the first in Cyprus to introduce the Ellinomatheia (Greek language proficiency) examinations."
+    ],
+    "sources": [
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://www.paphosinternationalschool.com/about-us/who-we-are/the-school/",
+      "https://www.paphosinternationalschool.com/admissions/admission-process/",
+      "https://www.paphosinternationalschool.com/wp-content/uploads/2026/02/School-Fees-2026-2027-_-Primary-Secondary.pdf",
+      "https://www.paphosinternationalschool.com/wp-content/uploads/2026/02/Kindergarten-Fee-Schedule-2026-2027.pdf",
+      "https://www.paphosinternationalschool.com/globeducate-completes-acquisition-of-the-international-school-of-paphos-in-cyprus-and-hosts-onboarding-meeting/"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "Listed in MoEC registers (12 Nov 2026) as pre-primary, primary and secondary school in Anavargos. Boarding left null: the homepage calls ISOP a 'co-educational and boarding school' and a news post mentions an on-campus Boarding House (used for summer groups), but there is no boarding section or boarding fee on the current site and Globeducate's boarding list does not include ISOP. No school-bus page found on the official site. Not found in IB finder."
+  },
+  {
+    "name": "Aspire Private British School",
+    "name_ru": "Частная британская школа Aspire (Аспайр)",
+    "city_area": "Paphos, Tafoi ton Vasileon (Tombs of the Kings) Avenue, 8046",
+    "website": "https://aspireschool.ac.cy/",
+    "ages_or_grades": "From age 4 (Infants) to 18 (Sixth Form), Key Stages 1-5; MoEC also lists a kindergarten (4 approved classes) under 'British School Aspire'",
+    "language_of_instruction": "English (MoEC register)",
+    "curriculum": "British National Curriculum leading to GCSE, IGCSE and International A Level; Cypriot Apolytirio also offered",
+    "ib_programmes": null,
+    "accreditations_memberships": null,
+    "founded_year": null,
+    "boarding": null,
+    "fees": {
+      "year": "2026-2027",
+      "currency": "EUR",
+      "tuition_per_year": {
+        "Year 1": 5850,
+        "Year 2": 6225,
+        "Year 3": 6600,
+        "Year 4": 6750,
+        "Year 5": 6960,
+        "Year 6": 7155
+      },
+      "range": "EUR 5,850 - 7,155 (primary Years 1-6 only; secondary fees not found in an official source)",
+      "other_fees": "Registration EUR 150; books EUR 200 (Years 1-2) / EUR 100 (Years 3-6); entrance test EUR 100 (Years 3-6); assessments EUR 50 (Years 1-2)",
+      "source_note": "Fees from MoEC table of private primary school fees 2026-27, not from the school website"
+    },
+    "admission_notes": "School states it is academically selective with a limited intake policy. Sixth Form entry requires at least five GCSEs at grades A*-C (9-4) or equivalent, or passing an entry test.",
+    "school_bus": "No school bus stated; school says a public bus stop is directly outside reception and students get half-price public bus tickets with the Aspire student card.",
+    "notable_facts": [
+      "Sixth Form students study A Levels together with the Cypriot Apolytirio; most non-native English speakers also take IELTS (per school site).",
+      "School alumni page records its first graduating class in 2017."
+    ],
+    "sources": [
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://aspireschool.ac.cy/about-us/",
+      "https://aspireschool.ac.cy/sixth-form/",
+      "https://aspireschool.ac.cy/about-us/travelling-to-school/",
+      "https://aspireschool.ac.cy/about-us/vision/",
+      "https://aspireschool.ac.cy/alumni/"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "Official site is behind a bot-check (HTTP 403) and was read only through search-engine extracts of its own pages; re-check before publication. Founding year not stated on the official site (third-party sources give 2011 or 2014; not used). No exam-board or accreditation-body names found on the official site."
+  },
+  {
+    "name": "TLC Private School (The Learning Centre Peyia)",
+    "name_ru": "Частная школа TLC (The Learning Centre, Пейя)",
+    "city_area": "Peyia (Pegeia), 193 Agiou Georgiou Road, 8560",
+    "website": "https://tlccyprus.com/",
+    "ages_or_grades": "Ages 3-18: Kindergarten, Reception, Primary, Secondary, Sixth Form",
+    "language_of_instruction": "English",
+    "curriculum": "English-system (British) curriculum; IGCSE/GCSE (two-year programme) and A Levels",
+    "ib_programmes": null,
+    "accreditations_memberships": [
+      "Licensed by MoEC as kindergarten, primary and secondary school (plus a private institute)",
+      "School states it is a licensed and approved ECDL centre"
+    ],
+    "founded_year": 2010,
+    "boarding": null,
+    "fees": {
+      "year": "2026-2027",
+      "currency": "EUR",
+      "tuition_per_year": {
+        "Years 1-2": 5774,
+        "Years 3-4": 6499,
+        "Years 5-6": 6751
+      },
+      "range": "EUR 5,774 - 6,751 (primary Years 1-6 only); secondary fees not published",
+      "other_fees": "Books EUR 70-116 (primary)",
+      "source_note": "Fees from MoEC table of private primary school fees 2026-27. The school site says fee illustrations are given at interview and a registration fee and deposit are payable after approval; sibling discount available."
+    },
+    "admission_notes": "Primary entry at the start of the school year in which the child turns six. Classes limited to 20; a waiting list may apply. Admission depends on space in the year group and on any additional support needs (e.g. English support). Parents sign a legally binding annual fee agreement.",
+    "school_bus": "Home-to-school transport offered by a private bus company for a daily charge (amount not stated); school minibus used for trips and sports.",
+    "notable_facts": [
+      "Launched in September 2010 in upper Peyia with 17 students; later moved to Agios Georgios; began taking secondary students in September 2019 (school history page).",
+      "Programmes listed on site include CREST Science Awards and Erasmus+ KA122-SCH."
+    ],
+    "sources": [
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://tlccyprus.com/",
+      "https://tlccyprus.com/about/history-tlc-private-school/",
+      "https://tlccyprus.com/admissions/admissions-and-fees/",
+      "https://tlccyprus.com/about/school-transport/"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "MoEC lists it as 'Private Primary School TLC' (8560 Pafos address), 'The Learning Centre Peyia' (secondary) and 'Private Kindergarten TLC' (Pegeia). Exam boards not named on the official site."
+  },
+  {
+    "name": "Lumio Private School",
+    "name_ru": "Частная школа Lumio (Люмио)",
+    "city_area": "Acheleia, Paphos district (8503)",
+    "website": "https://lumio.school/",
+    "ages_or_grades": "Admissions 2026-27: Grades 1-11 (ages 6-16); fee table covers Grades 1-12 (ages 6-18); kindergarten listed on site",
+    "language_of_instruction": "English (MoEC register)",
+    "curriculum": "Cambridge Primary (Grades 1-5); IB Middle Years Programme and IB Diploma Programme for secondary",
+    "ib_programmes": "MYP and DP per the school's site ('Authorised as an IB World School offering the Middle Years and Diploma Programmes'); IBO directory has a school page (code 064266, 'IB School since 04 May 2026' per search index), but the IBO finder could not be opened to confirm programme list",
+    "accreditations_memberships": [
+      "IB World School (see ib_programmes)",
+      "Cambridge Primary accredited (per school site)",
+      "Part of Bright Era Education (per school site)",
+      "Licensed by MoEC as primary and secondary school"
+    ],
+    "founded_year": 2024,
+    "boarding": null,
+    "fees": {
+      "year": "2026-2027",
+      "currency": "EUR",
+      "tuition_per_year_new_families": {
+        "Grade 1": 8600, "Grade 2": 8900, "Grade 3": 9500, "Grade 4": 9600, "Grade 5": 9900,
+        "Grade 6": 10100, "Grade 7": 10600, "Grade 8": 10700, "Grade 9": 10700, "Grade 10": 10700,
+        "Grade 11": 13850, "Grade 12": 13850
+      },
+      "range": "EUR 8,600 - 13,850 per year (new families); lower 'founding parents' rates (EUR 8,200 - 13,150) for families enrolled in 2024/25",
+      "other_fees": "No application or enrolment fee; assessment free (Grade 1) / EUR 20 (Grade 2) / EUR 50 (Grades 3-11); EUR 500 reservation deposit per child (deducted from Term 3). Sibling discount 10% (2nd) / 20% (3rd+); 3% for annual payment by 1 Aug 2026. Bus, meals, clubs, trips, uniform not included."
+    },
+    "admission_notes": "Visit, online application (OpenApply), assessments (Grade 1 observation; English level test for non-native speakers Grades 2-11; CAT4 Grades 3-5; IDAT Grades 6-11), then offer/waitlist/decline; EUR 500 deposit and signed agreement within 10 working days. School states a place is not guaranteed and that 2026/27 admissions close on 11 December 2026.",
+    "school_bus": "Fee page lists 'bus service/school transport' as not included in tuition; no routes or prices published.",
+    "notable_facts": [
+      "Primary school opened in September 2024 on a 6.8-hectare campus in Acheleia; describes itself as not-for-profit.",
+      "School states around 35 nationalities are represented."
+    ],
+    "sources": [
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf",
+      "https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf",
+      "https://lumio.school/",
+      "https://lumio.school/admissions/",
+      "https://lumio.school/admissions/tuition-fees/",
+      "https://lumio.school/about-us/campus/",
+      "https://ibo.org/school/064266/"
+    ],
+    "registered_with_moec": "yes",
+    "verification_notes": "Listed by MoEC as 'Private School Lumio' (primary and secondary). Not listed in the MoEC pre-primary register for Pafos, although the school site has a Kindergarten section. ibo.org returned HTTP 403, so IB programmes are taken from the school's own statement."
+  },
+  {
+    "name": "NOVA Schools (NOVA - Alternative Schools Cyprus)",
+    "name_ru": "Школы NOVA (Нова)",
+    "city_area": "Primary: Anthipolochagou Georgiou M. Savva 7, Geroskipou 8201; Kindergartens: Tombs of the Kings Road 120, Paphos 8046 and Kissonerga Avenue, Paphos 8102 (also a kindergarten in Limassol)",
+    "website": "https://nova.cy/",
+    "ages_or_grades": "Kindergarten ages 2-5; Primary Years 1-6 (ages 6-12); Secondary (ages 13-18) announced as 'coming soon' / in initial development",
+    "language_of_instruction": "English (Greek taught as a second language)",
+    "curriculum": "Hybrid: adapted British EYFS and National Curriculum combined with Montessori, Waldorf and Reggio Emilia approaches; planned secondary to offer IB programme",
+    "ib_programmes": null,
+    "accreditations_memberships": null,
+    "founded_year": null,
+    "boarding": null,
+    "fees": null,
+    "admission_notes": "Application form, contact from admissions team, entry assessment in English and Mathematics, then registration. Families are encouraged to book a tour.",
+    "school_bus": null,
+    "notable_facts": [
+      "Primary class sizes typically 12 to 20 children (school FAQ).",
+      "Pupils receive reports twice a year based on Montessori principles; no traditional testing (school FAQ)."
+    ],
+    "sources": [
+      "https://nova.cy/",
+      "https://nova.cy/primary-school/",
+      "https://nova.cy/secondary-school/",
+      "https://nova.cy/admissions/",
+      "https://nova.cy/faq/",
+      "https://nova.cy/wp-content/uploads/2026/07/Parent_Handbook_Primary_2026_2027.pdf",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_preprimary.pdf"
+    ],
+    "registered_with_moec": "no",
+    "verification_notes": "Not listed in any MoEC register for Pafos (pre-primary, primary, secondary; all dated 12 Nov 2026). The site refers to a 'Ministry of Education, Sport and Youth-approved curriculum' but gives no licence details. Fees are not published on the official site (monthly fees mentioned in handbook without amounts). Kissonerga kindergarten FAQ is written in future tense; opening status not confirmed."
+  },
+  {
+    "name": "Morfosis Private School - Paphos branch",
+    "name_ru": "Частная школа «Морфосис» (Morfosis), филиал в Пафосе",
+    "city_area": "Paphos, 4 Thetidos Street, 8027",
+    "website": "https://www.morfosisschool.com/paphos",
+    "ages_or_grades": "School says the Paphos branch has primary, middle and high school; a school news post refers to grades 0-11 at the Paphos school",
+    "language_of_instruction": "Russian, with in-depth English and Greek (school-wide statement)",
+    "curriculum": "School-wide: Russian Federation curriculum as the basis, with English (Cambridge system) and Greek; grade 9 and 11 graduates receive Cyprus certificates; optional Russian certificate via exams at the Russian Embassy (EUR 100/year)",
+    "ib_programmes": null,
+    "accreditations_memberships": null,
+    "founded_year": null,
+    "boarding": null,
+    "fees": {
+      "year": "2026-2027",
+      "currency": "EUR",
+      "range": "EUR 495 (Grade 0) - EUR 715 (Grade 11) per month; registration EUR 300",
+      "source_note": "School-wide fee table on the school's guide page; not stated to be specific to the Paphos branch"
+    },
+    "admission_notes": null,
+    "school_bus": "School transport described only for Limassol sites; nothing stated for Paphos.",
+    "notable_facts": [
+      "Paphos branch hours stated as 08:30 - 13:20 / 14:05; housed in a two-storey detached building (school guide).",
+      "Morfosis as a whole began operating on 5 September 2013 (Limassol)."
+    ],
+    "sources": [
+      "https://www.morfosisschool.com/en/guide",
+      "https://www.morfosisschool.com/paphos",
+      "https://www.morfosisschool.com/en/contact",
+      "https://sch.cy/mc/363/en_private_primary.pdf",
+      "https://sch.cy/mc/363/en_private_secondary_general.pdf"
+    ],
+    "registered_with_moec": "no",
+    "verification_notes": "MoEC registers (12 Nov 2026) list Morfosis only in the Lemesos district (Dimitri Liperti 12); no Morfosis entry appears under Pafos. The school's site says the school is licensed by the MoEC but does not specify the Paphos branch. Official site returned 403 to direct fetch; data taken from its pages via search extracts and one successful fetch of the guide page. Verify licence status of the Paphos branch with MoEC before publication."
+  }
+]
