@@ -11,9 +11,12 @@
 /cyprus/green-points/ /cyprus/articles/green-points/ 301
 /articles /cyprus/articles/ 302
 /articles/ /cyprus/articles/ 302
-/schools /cyprus/schools/ 302
-/schools/ /cyprus/schools/ 302
-/cyprus/articles/private-schools /cyprus/schools/ 301
-/cyprus/articles/private-schools/ /cyprus/schools/ 301
+/catalog /cyprus/catalog/ 302
+/catalog/ /cyprus/catalog/ 302
+/schools /cyprus/catalog/private-schools/ 302
+/schools/ /cyprus/catalog/private-schools/ 302
+/cyprus/schools/* /cyprus/catalog/private-schools/:splat 301
+/cyprus/articles/private-schools /cyprus/catalog/private-schools/ 301
+/cyprus/articles/private-schools/ /cyprus/catalog/private-schools/ 301
 /cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre /cyprus/articles/buy-used-car/ 301
 /cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre/ /cyprus/articles/buy-used-car/ 301

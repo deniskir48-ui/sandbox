@@ -12,7 +12,9 @@ import { render, CSS as ART_CSS, pageKit } from './build-articles.mjs';
 import { facets, PROGRAMS, LANGS, PRICES } from './school-facets.mjs';
 
 const DIR = path.resolve('src/content/schools');
-const IDX = '/cyprus/schools/';
+// Каталог — основной раздел сайта (DEC-W71): /cyprus/catalog/ — разделы, школы — категория «Образование → Частные школы».
+const HUB = '/cyprus/catalog/';
+const IDX = '/cyprus/catalog/private-schools/';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
 const CITY_SLUG = { 'Лимассол': 'limassol', 'Никосия': 'nicosia', 'Ларнака': 'larnaca', 'Пафос': 'paphos', 'Паралимни': 'paralimni' };
 const CITY_IN = { 'Лимассол': 'в Лимассоле', 'Никосия': 'в Никосии', 'Ларнака': 'в Ларнаке', 'Пафос': 'в Пафосе', 'Паралимни': 'в Паралимни' };
@@ -95,6 +97,7 @@ const CSS = `${ART_CSS}
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
+    .sec { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; color: var(--muted); }
 `;
 
 export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut }) {
@@ -157,7 +160,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = list.filter((x) => x.city === s.city && x.slug !== s.slug);
     const link = (x) => (artifact ? `#s-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
+    <p class="crumb"><a href="${artifact ? '#' : HUB}">Каталог</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
     <h1>${esc(s.name)}</h1>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || 'Нет в реестре частных школ Минобразования')}. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>` : ''}
     ${facts(s)}
@@ -170,7 +173,8 @@ ${render(s.body)}
     ${others.length ? `<nav class="more" aria-label="Другие школы"><h2>Ещё школы ${CITY_IN[s.city]}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
-  const intro = `<h1>Частные школы Кипра</h1>
+  const intro = `<p class="crumb"><a href="${HUB}">Каталог</a> · Образование</p>
+    <h1>Частные школы Кипра</h1>
     <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter((c) => counts[c]).map((c) => `
@@ -229,7 +233,7 @@ ${render(s.body)}
 })();</script>`;
 
   // --- Сайт: список и страницы школ.
-  const idxUrl = `${SITE_URL}${IDX}`, si = shell(IDX, false);
+  const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   const index = `${head({ title: 'Частные школы Кипра: каталог с ценами 2026/27', description: `Все частные школы Кипра по городам: программа, возраст, язык обучения, плата на 2026/27 и источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website' })}
 <div class="wrap">
   ${si.top}
@@ -250,8 +254,28 @@ ${filterJs(false)}
 `;
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
+  // Главная каталога: разделы и категории, в которых уже есть карточки (пока — частные школы).
+  const hubUrl = `${SITE_URL}${HUB}`, sh = shell(HUB, false);
+  const hub = `${head({ title: 'Каталог: школы, услуги и компании Кипра', description: 'Проверенный каталог City Compas: частные школы Кипра с программами, ценами и источниками; дальше — другие разделы.', url: hubUrl, image: `${idxUrl}og.png`, type: 'website' })}
+<div class="wrap">
+  ${sh.top}
+  <main class="idx">
+    <h1>Каталог</h1>
+    <p class="lead">Проверенные карточки школ, компаний и услуг Кипра — с ценами, адресами и ссылками на источники.</p>
+    <h2 class="sec">Образование</h2>
+    <ul class="list">
+      <li><a href="${IDX}"><b>Частные школы</b><span>${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения и плата на 2026/27.</span><small>Фильтры по городу, возрасту, программе, языку и цене</small></a></li>
+    </ul>
+  </main>
+  ${sh.foot}
+</div>
+</body>
+</html>
+`;
+  fs.mkdirSync(path.join(SITE_DIR, HUB), { recursive: true });
+  fs.writeFileSync(path.join(SITE_DIR, HUB, 'index.html'), hub);
   for (const s of list) {
-    const url = `${SITE_URL}${IDX}${s.slug}/`, sp = shell(IDX, false);
+    const url = `${SITE_URL}${IDX}${s.slug}/`, sp = shell(HUB, false);
     const ld = { '@context': 'https://schema.org', '@type': 'School', name: s.name.split(' — ')[0], url: s.website || url,
       address: { '@type': 'PostalAddress', streetAddress: first(s.address) || undefined, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
     const description = `${s.name}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`.slice(0, 200);
@@ -271,7 +295,7 @@ ${filterJs(false)}
 
   // --- Превью в Claude: один файл, карточки открываются внутри (#s-<slug>), фильтр — #city-<город>.
   if (artifactOut) {
-    const sa = shell(IDX, true);
+    const sa = shell(HUB, true);
     const art = `<title>Частные школы Кипра</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 ${fonts}

@@ -101,6 +101,7 @@ const ICONS = {
   mountain: '<path d="M3 19.5 9.5 8.5l4 6.5 2.5-3.8 5 8.3z"/><circle cx="17" cy="5.8" r="1.8"/>',
   calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/>',
   pin: '<path d="M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/>',
+  grid: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
   school: '<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.5 1.6 3.4 2.5 5.5 2.5s4-.9 5.5-2.5v-5M21.5 9v5.5"/>',
   book: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
@@ -226,8 +227,9 @@ const AFISHA = {
 const PAGES = [AFISHA, XMAS];
 // Раздел «Статьи» строит scripts/build-articles.mjs (DEC-W55); здесь — только вкладка и ссылка в подвале.
 const ARTICLES = { nav: 'Статьи', tab: 'Статьи', tabIcon: 'book', path: '/cyprus/articles/', artifactUrl: null };
-const SCHOOLS = { nav: 'Частные школы', tab: 'Школы', tabIcon: 'school', path: '/cyprus/schools/', artifactUrl: 'https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t' };
-const NAV = [...PAGES, SCHOOLS, ARTICLES];
+// Каталог (DEC-W71) — основной раздел: школы и дальше компании; в превью ведёт на превью каталога школ.
+const CATALOG = { nav: 'Каталог', tab: 'Каталог', tabIcon: 'grid', path: '/cyprus/catalog/', artifactUrl: 'https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t' };
+const NAV = [...PAGES, CATALOG, ARTICLES];
 // Облик «Медь и афишная тумба» (DEC-W51): поверх основных стилей; proto: false в buildPage вернёт прежний тёмный облик.
 const PROTO_CSS = `
     /* Облик «Медь и афишная тумба» (DEC-W51).
@@ -1089,7 +1091,8 @@ fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   '/green-points /cyprus/articles/green-points/ 301', '/green-points/ /cyprus/articles/green-points/ 301',
   '/cyprus/green-points /cyprus/articles/green-points/ 301', '/cyprus/green-points/ /cyprus/articles/green-points/ 301',
   '/articles /cyprus/articles/ 302', '/articles/ /cyprus/articles/ 302',
-  '/schools /cyprus/schools/ 302', '/schools/ /cyprus/schools/ 302', '/cyprus/articles/private-schools /cyprus/schools/ 301', '/cyprus/articles/private-schools/ /cyprus/schools/ 301',
+  '/catalog /cyprus/catalog/ 302', '/catalog/ /cyprus/catalog/ 302', '/schools /cyprus/catalog/private-schools/ 302', '/schools/ /cyprus/catalog/private-schools/ 302',
+  '/cyprus/schools/* /cyprus/catalog/private-schools/:splat 301', '/cyprus/articles/private-schools /cyprus/catalog/private-schools/ 301', '/cyprus/articles/private-schools/ /cyprus/catalog/private-schools/ 301',
   // Статья про машину получила короткий адрес buy-used-car (DEC-W57).
   '/cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre /cyprus/articles/buy-used-car/ 301', '/cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre/ /cyprus/articles/buy-used-car/ 301', '',
 ].join('\n'));
