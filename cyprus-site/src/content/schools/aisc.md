@@ -7,6 +7,7 @@ address: "Kassos 11, 1086 Nicosia"
 ages: "3–18"
 language: "английский"
 programme: "американская программа, IB DP"
+fee: "€10 000–16 650"
 website: "https://www.aisc.ac.cy/"
 registered: true
 verified_at: 2026-11-29

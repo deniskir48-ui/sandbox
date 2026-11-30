@@ -7,7 +7,7 @@ address: "Средняя школа, Строволос: Steliou Hadjipetri 96, 
 ages: "3–18"
 language: "английский (есть греческая начальная школа)"
 programme: "IGCSE, A Level, Apolytirion"
-fee: "средняя €9 350 (2027/28)"
+fee: "€7 400–9 150"
 website: "https://gcsc.ac.cy/"
 registered: true
 verified_at: 2026-11-29

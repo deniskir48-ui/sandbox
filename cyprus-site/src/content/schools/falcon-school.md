@@ -7,6 +7,7 @@ address: "Nicos Ierides 1, Strovolos"
 ages: "4–18"
 language: "английский"
 programme: "IB MYP (DP — кандидат)"
+fee: "€6 950–8 800"
 website: "https://www.falconschool.ac.cy/"
 registered: true
 verified_at: 2026-11-29

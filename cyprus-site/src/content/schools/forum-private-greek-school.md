@@ -7,6 +7,7 @@ address: "Lemesou Avenue 290, 2571 Nisou"
 ages: "12–18"
 language: "греческий"
 programme: "государственная программа, Apolytirion"
+fee: "€7 850–8 850"
 website: "https://www.forum.ac.cy/"
 registered: true
 verified_at: 2026-11-29

@@ -7,7 +7,7 @@ address: "Начальная школа: 193 Agiou Georgiou Road, Peyia; Сре�
 ages: "3–18"
 language: "английский"
 programme: "английская программа, GCSE/IGCSE, AS/A Level"
-fee: "начальная €5 774–6 751"
+fee: "€5 774–9 238"
 website: "https://tlccyprus.com/"
 registered: true
 verified_at: 2026-11-29

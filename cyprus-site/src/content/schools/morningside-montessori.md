@@ -7,6 +7,7 @@ address: "Makedonias 90, 2238 Latsia"
 ages: "6–12"
 language: "английский"
 programme: "Монтессори"
+fee: "€7 050–7 190"
 website: "https://www.morningsidemontessori.com.cy/en/home"
 registered: true
 verified_at: 2026-11-29

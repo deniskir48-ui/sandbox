@@ -7,6 +7,7 @@ address: "Lykourgou 12, Akropoli, Nicosia"
 ages: "0–18"
 language: "греческий (в лицее есть английское отделение)"
 programme: "государственная программа"
+fee: "€3 150–5 780"
 website: "https://terrasantacy.com/"
 registered: true
 verified_at: 2026-11-29

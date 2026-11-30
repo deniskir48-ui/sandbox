@@ -7,6 +7,7 @@ address: "25 Martiou 85, 2682 Palaiometocho"
 ages: "6–18"
 language: "греческий"
 programme: "государственная программа"
+fee: "€6 850–8 400"
 website: "https://www.olympion.ac.cy/"
 registered: true
 verified_at: 2026-11-29

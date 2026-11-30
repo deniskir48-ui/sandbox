@@ -7,6 +7,7 @@ address: "3A Michael Parides Street, Agios Andreas, Nicosia"
 ages: "3–19"
 language: "английский"
 programme: "британская программа, IGCSE, A Level"
+fee: "€5 900–8 300"
 website: "https://www.aan.ac.cy/"
 registered: true
 verified_at: 2026-11-29

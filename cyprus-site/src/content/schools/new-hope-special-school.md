@@ -7,6 +7,7 @@ address: "Kimonos 16, 2006 Nicosia"
 ages: "начальная школа"
 language: "греческий и английский"
 programme: "частная специальная школа"
+fee: "€7 200"
 registered: true
 verified_at: 2026-11-29
 # Карточка «New Hope Private Special School · Акрополис, Никосия» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).
