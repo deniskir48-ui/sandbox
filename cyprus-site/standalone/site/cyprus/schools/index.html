@@ -120,7 +120,7 @@
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
-    .facts a { color: var(--patina); text-underline-offset: 3px; }
+    .facts a { color: var(--patina); text-underline-offset: 3px; } .facts a[href^="tel"] { white-space: nowrap; }
     @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 10px; } }
     .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff;
@@ -144,35 +144,21 @@
   </nav>
   <main class="sch">
     <h1>Частные школы Кипра</h1>
-    <p class="lead">56 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. У некоторых школ — личное мнение автора и знакомых родителей.</p>
+    <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. У некоторых школ — личное мнение автора и знакомых родителей.</p>
     <div class="chips" role="group" aria-label="Город">
-      <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>56</small></button>
-      <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>26</small></button>
-      <button class="chip" type="button" data-city="nicosia" aria-pressed="false">Никосия <small>18</small></button>
+      <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>47</small></button>
+      <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>20</small></button>
+      <button class="chip" type="button" data-city="nicosia" aria-pressed="false">Никосия <small>16</small></button>
       <button class="chip" type="button" data-city="larnaca" aria-pressed="false">Ларнака <small>4</small></button>
-      <button class="chip" type="button" data-city="paphos" aria-pressed="false">Пафос <small>7</small></button>
+      <button class="chip" type="button" data-city="paphos" aria-pressed="false">Пафос <small>6</small></button>
       <button class="chip" type="button" data-city="paralimni" aria-pressed="false">Паралимни <small>1</small></button>
     </div>
     <ul class="slist">
-      <li data-city="limassol"><a href="/cyprus/schools/american-academy-limassol-greek/">
-        <b>American Academy Limassol — греческая школа</b>
-        <span class="where">Лимассол · 12–18 лет</span>
-        <span class="what">греческий; государственная программа, Apolytirion</span>
-        <span class="fee">€5 895–6 990<small>в год, 2026/27</small></span>
-        
-      </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/american-academy-limassol-primary/">
-        <b>American Academy Limassol — начальная школа</b>
-        <span class="where">Лимассол · 2–11 лет</span>
-        <span class="what">английский; британская программа</span>
-        <span class="fee">€5 250–6 960<small>в год, 2026/27</small></span>
-        
-      </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/american-academy-limassol/">
-        <b>American Academy Limassol — средняя школа</b>
-        <span class="where">Лимассол · 11–18 лет</span>
-        <span class="what">английский; GCSE/IGCSE, A Level; есть пансион</span>
-        <span class="fee">€7 230–9 750<small>в год, 2026/27</small></span>
+        <b>American Academy Limassol</b>
+        <span class="where">Лимассол · 2–18 лет</span>
+        <span class="what">английский (есть греческая средняя школа); британская программа, GCSE/IGCSE, A Level; есть пансион</span>
+        <span class="fee">€5 250–9 750<small>в год, 2026/27</small></span>
         <span class="tags"><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/foleys-school/">
@@ -217,30 +203,16 @@
         <span class="fee">€4 305–5 460<small>в год, 2026/27</small></span>
         
       </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/morfosis-primary-kolossi/">
-        <b>Morfosis — начальная школа</b>
-        <span class="where">Лимассол, Колосси · 6–12 лет</span>
+      <li data-city="limassol"><a href="/cyprus/schools/morfosis-limassol/">
+        <b>Morfosis</b>
+        <span class="where">Лимассол, Лимассол и Колосси · 6–18 лет</span>
         <span class="what">русский; программа РФ, английский и греческий</span>
-        <span class="fee">€495–595 в месяц<small>2026/27</small></span>
-        
-      </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/morfosis-secondary-limassol/">
-        <b>Morfosis — средняя школа</b>
-        <span class="where">Лимассол · 12–18 лет</span>
-        <span class="what">русский; программа РФ, английский и греческий</span>
-        <span class="fee">€5 965–6 685<small>в год, 2026/27</small></span>
-        
-      </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/pascal-lemesos-city-centre/">
-        <b>PASCAL Lemesos — кампус City Centre</b>
-        <span class="where">Лимассол, Лимассол, ул. Омиру · 3–12 лет</span>
-        <span class="what">английский; начальная школа</span>
-        <span class="fee">€8 050–8 965<small>в год, 2026/27</small></span>
+        <span class="fee">начальная €495–595 в месяц, средняя €5 965–6 685<small>2026/27</small></span>
         
       </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/pascal-lemesos/">
-        <b>PASCAL Lemesos — основной кампус</b>
-        <span class="where">Лимассол, Агия Фила · 3–18 лет</span>
+        <b>PASCAL Lemesos</b>
+        <span class="where">Лимассол, Агия Фила · 0–18 лет</span>
         <span class="what">английский (есть греческое отделение); Cambridge Primary, IGCSE, A Level, IB DP</span>
         <span class="fee">€8 050–13 300<small>в год, 2026/27</small></span>
         <span class="tags"><span class="tag">Личное мнение</span></span>
@@ -259,18 +231,11 @@
         <span class="fee">начальная €2 600–3 100 за четверть, средняя €3 300–3 600<small>2026/27</small></span>
         
       </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/grammar-junior-school-limassol/">
-        <b>The Grammar Junior School Limassol</b>
-        <span class="where">Лимассол · 4–12 лет</span>
-        <span class="what">английский; британская программа, начальная школа</span>
-        <span class="fee">€5 450–7 900<small>в год, 2026/27</small></span>
-        
-      </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/grammar-school-limassol/">
         <b>The Grammar School Limassol</b>
-        <span class="where">Лимассол, Панфея · 12–18 лет</span>
-        <span class="what">английский; IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€7 800–10 650<small>в год, 2026/27</small></span>
+        <span class="where">Лимассол, Панфея · 4–18 лет</span>
+        <span class="what">английский; британская программа, IGCSE, A Level, Apolytirion</span>
+        <span class="fee">€5 450–10 650<small>в год, 2026/27</small></span>
         <span class="tags"><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/heritage-private-school/">
@@ -294,17 +259,10 @@
         <span class="fee">€5 391–7 833<small>в год, 2026/27</small></span>
         
       </a></li>
-      <li data-city="limassol"><a href="/cyprus/schools/trinity-private-school-primary/">
-        <b>Trinity Private School — начальная школа</b>
-        <span class="where">Лимассол · 6–11 лет</span>
-        <span class="what">английский и русский; начальная школа, IB PYP — кандидат</span>
-        <span class="fee">€1 600 в месяц (прайс школы)<small>2026/27</small></span>
-        
-      </a></li>
       <li data-city="limassol"><a href="/cyprus/schools/trinity-private-school/">
-        <b>Trinity Private School — средняя школа</b>
-        <span class="where">Лимассол · 11–18 лет</span>
-        <span class="what">английский или английский с русским; IB MYP и DP</span>
+        <b>Trinity Private School</b>
+        <span class="where">Лимассол · 6–18 лет</span>
+        <span class="what">английский или английский с русским; IB (MYP, DP; PYP — кандидат)</span>
         <span class="fee">€1 600–1 750 в месяц (прайс школы)<small>2026/27</small></span>
         <span class="tags"><span class="tag">Личное мнение</span></span>
       </a></li>
@@ -354,13 +312,6 @@
         <b>Forum Private Greek School</b>
         <span class="where">Никосия, Нису · 12–18 лет</span>
         <span class="what">греческий; государственная программа, Apolytirion</span>
-        <span class="fee"><small>плата не опубликована</small></span>
-        
-      </a></li>
-      <li data-city="nicosia"><a href="/cyprus/schools/gc-school-primary/">
-        <b>G C School of Careers — начальная школа</b>
-        <span class="where">Никосия, Акрополис · 3–12 лет</span>
-        <span class="what">греческий или английский; греческая и английская начальные школы</span>
         <span class="fee"><small>плата не опубликована</small></span>
         
       </a></li>
@@ -435,10 +386,10 @@
         
       </a></li>
       <li data-city="nicosia"><a href="/cyprus/schools/gc-school-of-careers/">
-        <b>The G C School of Careers — средняя школа</b>
-        <span class="where">Никосия, Строволос · 11–18 лет</span>
-        <span class="what">английский; IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€9 350 (2027/28)<small>в год, 2026/27</small></span>
+        <b>The G C School of Careers</b>
+        <span class="where">Никосия, Строволос и Акрополис · 3–18 лет</span>
+        <span class="what">английский (есть греческая начальная школа); IGCSE, A Level, Apolytirion</span>
+        <span class="fee">средняя €9 350 (2027/28)<small>в год, 2026/27</small></span>
         
       </a></li>
       <li data-city="nicosia"><a href="/cyprus/schools/grammar-school-nicosia/">
@@ -448,18 +399,11 @@
         <span class="fee">€6 630–8 990<small>в год, 2026/27</small></span>
         
       </a></li>
-      <li data-city="nicosia"><a href="/cyprus/schools/the-junior-school-nicosia/">
-        <b>The Junior School (TJS)</b>
-        <span class="where">Никосия, Агии Омологитес · 3–11 лет</span>
-        <span class="what">английский; британская программа</span>
-        <span class="fee">€6 500–9 100<small>в год, 2026/27</small></span>
-        
-      </a></li>
-      <li data-city="nicosia"><a href="/cyprus/schools/the-senior-school-latsia/">
-        <b>The Senior School (TJS)</b>
-        <span class="where">Никосия, Латсия · 11–19 лет</span>
-        <span class="what">английский; IGCSE, A Level, IB DP</span>
-        <span class="fee">€9 400–9 650 (IB — доплата €7 500–7 700)<small>в год, 2026/27</small></span>
+      <li data-city="nicosia"><a href="/cyprus/schools/the-junior-and-senior-school/">
+        <b>The Junior and Senior School (TJS)</b>
+        <span class="where">Никосия, Никосия и Латсия · 3–19 лет</span>
+        <span class="what">английский; британская программа, IGCSE, A Level, IB DP</span>
+        <span class="fee">€6 500–9 650 (IB — доплата €7 500–7 700)<small>в год, 2026/27</small></span>
         
       </a></li>
       <li data-city="larnaca"><a href="/cyprus/schools/american-academy-larnaca/">
@@ -511,18 +455,11 @@
         <span class="fee">€3 250–9 515<small>в год, 2026/27</small></span>
         
       </a></li>
-      <li data-city="paphos"><a href="/cyprus/schools/tlc-primary/">
-        <b>TLC Private School — начальная школа</b>
-        <span class="where">Пафос, Пейя · 3–11 лет</span>
-        <span class="what">английский; английская программа</span>
-        <span class="fee">€5 774–6 751<small>в год, 2026/27</small></span>
-        
-      </a></li>
-      <li data-city="paphos"><a href="/cyprus/schools/tlc-secondary/">
-        <b>TLC Private School — средняя школа</b>
-        <span class="where">Пафос, Пейя · 11–18 лет</span>
-        <span class="what">английский; GCSE/IGCSE, AS/A Level</span>
-        <span class="fee"><small>плата не опубликована</small></span>
+      <li data-city="paphos"><a href="/cyprus/schools/tlc-private-school/">
+        <b>TLC Private School</b>
+        <span class="where">Пафос, Пейя · 3–18 лет</span>
+        <span class="what">английский; английская программа, GCSE/IGCSE, AS/A Level</span>
+        <span class="fee">начальная €5 774–6 751<small>в год, 2026/27</small></span>
         
       </a></li>
       <li data-city="paphos"><a href="/cyprus/schools/morfosis-paphos/">

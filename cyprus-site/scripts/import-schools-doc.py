@@ -6,7 +6,7 @@
     python3 scripts/import-schools-doc.py schools.gfm.md meta.py opinions.json
 
 schools.gfm.md — документ «Частные школы Кипра», одна карточка = раздел «# Название — место».
-meta.py      — список M: номер карточки i, slug, name, city (фильтр), area, ages, lang, prog, fee, site, reg/status.
+meta.py      — список M: номер карточки i (или [(номер, подзаголовок), ...] для школы из нескольких ступеней/кампусов), slug, name, city (фильтр), area, ages, lang, prog, fee, site, reg/status.
 opinions.json — {slug: [{"kind": "author"|"parents", "text": "..."}]} — личное мнение из статьи владельца.
 Текст карточки переносится как есть (ссылки на источники сохраняются), убирается только оформление Google Docs.
 Повторный запуск перезаписывает файлы — правки вносить в исходный документ или сюда.
@@ -32,17 +32,31 @@ def main():
     opinions = json.load(open(sys.argv[3], encoding="utf-8"))
     cards = re.split(r"\n(?=# )", doc)[1:]
     os.makedirs(OUT, exist_ok=True)
+    for f in os.listdir(OUT):  # каталог целиком из документа: старые файлы удаляются
+        if f.endswith(".md"):
+            os.remove(os.path.join(OUT, f))
     for m in meta:
-        raw = cards[m["i"]]
-        title, body = raw.split("\n", 1)
-        body = body.strip()
-        address = phone = None
-        first, _, rest = body.partition("\n\n")
-        if first.startswith("Проверено"):  # «Проверено 29 ноября 2026 · адрес · телефон»
-            bits = [b.strip() for b in first.split("·")[1:]]
-            address = next((b for b in bits if not b.startswith("+357") and "+357" not in b[:12]), None)
-            phone = next((b for b in bits if "+357" in b), None)
-            body = rest
+        # Школа из нескольких ступеней/кампусов в одном городе — одна карточка, части под своими подзаголовками.
+        parts = m["i"] if isinstance(m["i"], list) else [(m["i"], None)]
+        bodies, addresses, phones = [], [], []
+        for idx, label in parts:
+            title, body = cards[idx].split("\n", 1)
+            body = body.strip()
+            first, _, rest = body.partition("\n\n")
+            if first.startswith("Проверено"):  # «Проверено 29 ноября 2026 · адрес · телефон»
+                bits = [b.strip() for b in first.split("·")[1:]]
+                a = next((b for b in bits if "+357" not in b), None)
+                ph = next((b for b in bits if "+357" in b), None)
+                if a: addresses.append(f"{label}: {a}" if label else a)
+                if ph: phones.append(f"{label}: {ph}" if label else ph)
+                body = rest
+            if label:
+                body = f"## {label}\n\n" + re.sub(r"^## ", "### ", body, flags=re.M)
+            bodies.append(body)
+        address = "; ".join(addresses) or None
+        phone = "; ".join(phones) or None
+        body = "\n\n".join(bodies)
+        title = "# " + " + ".join(cards[idx].split("\n", 1)[0][2:].strip() for idx, _ in parts)
         fm = ["---", f"name: {q(m['name'])}", "status: published", f"city: {q(m['city'])}", f"area: {q(m['area'])}"]
         for k, key in (("address", address), ("phone", phone)):
             if key:

@@ -120,7 +120,7 @@
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
-    .facts a { color: var(--patina); text-underline-offset: 3px; }
+    .facts a { color: var(--patina); text-underline-offset: 3px; } .facts a[href^="tel"] { white-space: nowrap; }
     @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 10px; } }
     .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff;

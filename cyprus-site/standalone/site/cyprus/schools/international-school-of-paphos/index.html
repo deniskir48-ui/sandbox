@@ -120,7 +120,7 @@
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
-    .facts a { color: var(--patina); text-underline-offset: 3px; }
+    .facts a { color: var(--patina); text-underline-offset: 3px; } .facts a[href^="tel"] { white-space: nowrap; }
     @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 10px; } }
     .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff;
@@ -168,7 +168,7 @@
 
     </div>
     <p class="meta">Проверено 29 ноября 2026. Плата и правила приёма меняются каждый год — перед поступлением сверяйте со школой.</p>
-    <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="/cyprus/schools/aspire-private-british-school/">Aspire Private British School</a></li><li><a href="/cyprus/schools/lumio-private-school/">Lumio Private School</a></li><li><a href="/cyprus/schools/tlc-primary/">TLC Private School — начальная школа</a></li><li><a href="/cyprus/schools/tlc-secondary/">TLC Private School — средняя школа</a></li><li><a href="/cyprus/schools/morfosis-paphos/">Morfosis — Пафос</a></li><li><a href="/cyprus/schools/erudit-paphos/">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
+    <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="/cyprus/schools/aspire-private-british-school/">Aspire Private British School</a></li><li><a href="/cyprus/schools/lumio-private-school/">Lumio Private School</a></li><li><a href="/cyprus/schools/tlc-private-school/">TLC Private School</a></li><li><a href="/cyprus/schools/morfosis-paphos/">Morfosis — Пафос</a></li><li><a href="/cyprus/schools/erudit-paphos/">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>

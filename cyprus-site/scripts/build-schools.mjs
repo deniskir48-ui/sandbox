@@ -66,7 +66,7 @@ const CSS = `${ART_CSS}
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
-    .facts a { color: var(--patina); text-underline-offset: 3px; }
+    .facts a { color: var(--patina); text-underline-offset: 3px; } .facts a[href^="tel"] { white-space: nowrap; }
     @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 10px; } }
     .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff;
@@ -86,8 +86,10 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const list = loadSchools();
   const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS });
   const counts = Object.fromEntries(CITIES.map((c) => [c, list.filter((s) => s.city === c).length]));
-  const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name.split(' — ')[0]}, ${s.address || s.area}, Cyprus`)}`;
-  const tel = (p) => { const m = p.match(/\+357[\d ]+/); return m ? `<a href="tel:${m[0].replace(/\s/g, '')}">${esc(m[0].trim())}</a>${esc(p.slice(m.index + m[0].length))}` : esc(p); };
+  // У школы из нескольких кампусов адреса и телефоны идут через «; » с подписью кампуса — каждая строка отдельно, на карте — первый адрес.
+  const first = (a) => (a || '').split('; ')[0].replace(/^[^:]+: /, '');
+  const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name.split(' — ')[0]}, ${first(s.address) || s.area}, Cyprus`)}`;
+  const tel = (p) => { const m = p.match(/\+357[\d ]*\d/); return m ? `${esc(p.slice(0, m.index))}<a href="tel:${m[0].replace(/\s/g, '')}">${esc(m[0])}</a>${esc(p.slice(m.index + m[0].length))}` : esc(p); };
 
   // Плитка: название, где и возраст, язык и программа, плата; метки «Личное мнение» и «Нет в реестре».
   const tile = (s, href) => `
@@ -101,8 +103,8 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
 
   const facts = (s) => `
     <dl class="facts">
-      <dt>Где</dt><dd>${esc(s.city === s.area ? s.city : `${s.area}, ${s.city}`)}${s.address ? `<br>${esc(s.address)}` : ''}</dd>
-      ${s.phone ? `<dt>Телефон</dt><dd>${tel(s.phone)}</dd>` : ''}
+      <dt>Где</dt><dd>${esc(s.city === s.area ? s.city : `${s.area}, ${s.city}`)}${s.address ? s.address.split('; ').map((a) => `<br>${esc(a)}`).join('') : ''}</dd>
+      ${s.phone ? `<dt>Телефон</dt><dd>${s.phone.split('; ').map(tel).join('<br>')}</dd>` : ''}
       ${s.ages ? `<dt>Возраст</dt><dd>${esc(ages(s.ages))}</dd>` : ''}
       ${s.language ? `<dt>Язык обучения</dt><dd>${esc(s.language)}</dd>` : ''}
       ${s.programme ? `<dt>Программа</dt><dd>${esc(s.programme)}</dd>` : ''}
@@ -183,7 +185,7 @@ ${filterJs(false)}
   for (const s of list) {
     const url = `${SITE_URL}${IDX}${s.slug}/`, sp = shell(IDX, false);
     const ld = { '@context': 'https://schema.org', '@type': 'School', name: s.name.split(' — ')[0], url: s.website || url,
-      address: { '@type': 'PostalAddress', streetAddress: s.address, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
+      address: { '@type': 'PostalAddress', streetAddress: first(s.address) || undefined, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
     const description = `${s.name}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`.slice(0, 200);
     const page = `${head({ title: `${s.name} — частная школа ${CITY_IN[s.city]}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld })}
 <div class="wrap">
