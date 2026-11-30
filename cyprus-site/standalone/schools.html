@@ -104,17 +104,19 @@
     .slist { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
     .slist li { border-bottom: 1px solid var(--line); }
     .slist li[hidden] { display: none; }
-    .slist a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 18px; padding: 16px 0; color: inherit; text-decoration: none; }
+    .slist a { display: grid; gap: 6px; padding: 16px 0; color: inherit; text-decoration: none; }
     .slist a:hover b { text-decoration: underline; text-underline-offset: 4px; }
-    .slist b { font: 700 1.45rem/1.08 var(--display); text-wrap: balance; }
+    .slist .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
+    .slist b { font: 700 1.4rem/1.1 var(--display); text-wrap: balance; }
+    .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+    .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
     .slist .where { color: var(--muted); font-size: .92rem; }
-    .slist .what { grid-column: 1; }
-    .slist .fee { grid-column: 2; grid-row: 1 / span 3; align-self: center; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; max-width: 240px; font-size: .95rem; }
-    .slist .fee small { display: block; color: var(--muted); font-weight: 500; font-size: .8rem; }
+    .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+    .pill { font-size: .8rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid #B9D3CD; color: var(--patina); background: #EEF5F3; }
+    .lng { font-size: .9rem; color: var(--text); }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
     .tag { font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #F6E9E0; color: var(--copper); }
     .tag.warn { background: #EEF0F2; color: var(--muted); }
-    @media (max-width: 560px) { .slist a { grid-template-columns: 1fr; } .slist .fee { grid-column: 1; grid-row: auto; text-align: left; max-width: none; } }
     .howto { margin-top: 38px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
     .howto h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
     .howto p { margin: 0 0 10px; } .howto a { color: var(--patina); text-underline-offset: 3px; }
@@ -161,333 +163,239 @@
     <p class="found"><span id="found" aria-live="polite">47 школ</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist">
       <li data-city="limassol" data-amin="2" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="5250" data-fmax="9750"><a href="#s-american-academy-limassol">
-        <b>American Academy Limassol</b>
-        <span class="where">Лимассол · 2–18 лет</span>
-        <span class="what">английский (есть греческая средняя школа); британская программа, GCSE/IGCSE, A Level; есть пансион</span>
-        <span class="fee">€5 250–9 750<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="top"><b>American Academy Limassol</b><span class="fee">€5 250–9 750 <small>в год</small></span></span>
+        <span class="where">Лимассол · 2–18 лет · пансион</span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="7500" data-fmax="12600"><a href="#s-foleys-school">
-        <b>Foley&#39;s School</b>
+        <span class="top"><b>Foley&#39;s School</b><span class="fee">€7 500–12 600 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–18 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level</span>
-        <span class="fee">€7 500–12 600<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="11" data-prog="british montessori" data-lang="en" data-fmin="6050" data-fmax="7700"><a href="#s-golden-oak-private-school">
-        <b>Golden Oak Private School</b>
+        <span class="top"><b>Golden Oak Private School</b><span class="fee">€6 050–7 700 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–11 лет</span>
-        <span class="what">английский; Монтессори в детском саду, Cambridge Primary</span>
-        <span class="fee">€6 050–7 700<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Монтессори</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="british" data-lang="en" data-fmin="12000" data-fmax="13950"><a href="#s-ican-school">
-        <b>ICan School</b>
+        <span class="top"><b>ICan School</b><span class="fee">€1 200–1 395 в месяц</span></span>
         <span class="where">Лимассол · 6–12 лет</span>
-        <span class="what">английский; английская программа, русский как родной</span>
-        <span class="fee">€1 200–1 395 в месяц<small>2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="14" data-amax="18" data-prog="british" data-lang="en" data-fmin="11500" data-fmax="11500"><a href="#s-ims-private-school">
-        <b>IMS Private School</b>
+        <span class="top"><b>IMS Private School</b><span class="fee">€11 500 <small>в год</small></span></span>
         <span class="where">Лимассол · 14–18 лет</span>
-        <span class="what">английский; GCSE и A Level: последние три класса средней школы</span>
-        <span class="fee">€11 500<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="14" data-prog="british" data-lang="en" data-fmin="6000" data-fmax="9500"><a href="#s-lighthouse-private-school">
-        <b>Lighthouse Private School</b>
+        <span class="top"><b>Lighthouse Private School</b><span class="fee">€600–950 в месяц</span></span>
         <span class="where">Лимассол, Агия Фила · 4–14 лет</span>
-        <span class="what">английский; британская программа, проектное обучение</span>
-        <span class="fee">€600–950 в месяц<small>2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="11" data-prog="french" data-lang="fr" data-fmin="4305" data-fmax="5460"><a href="#s-lycee-franco-chypriote-limassol">
-        <b>Lycée franco-chypriote — Лимассол</b>
+        <span class="top"><b>Lycée franco-chypriote — Лимассол</b><span class="fee">€4 305–5 460 <small>в год</small></span></span>
         <span class="where">Лимассол · 3–11 лет</span>
-        <span class="what">французский; французская программа (AEFE)</span>
-        <span class="fee">€4 305–5 460<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Французская</span><span class="lng">на французском</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="4950" data-fmax="6685"><a href="#s-morfosis-limassol">
-        <b>Morfosis</b>
+        <span class="top"><b>Morfosis</b><span class="fee">начальная €495–595 в месяц, средняя €5 965–6 685</span></span>
         <span class="where">Лимассол, Лимассол и Колосси · 6–18 лет</span>
-        <span class="what">русский; программа РФ, английский и греческий</span>
-        <span class="fee">начальная €495–595 в месяц, средняя €5 965–6 685<small>2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Российская</span><span class="lng">на русском</span></span>
       </a></li>
       <li data-city="limassol" data-amin="0" data-amax="18" data-prog="british ib greek" data-lang="en el" data-fmin="8050" data-fmax="13300"><a href="#s-pascal-lemesos">
-        <b>PASCAL Lemesos</b>
+        <span class="top"><b>PASCAL Lemesos</b><span class="fee">€8 050–13 300 <small>в год</small></span></span>
         <span class="where">Лимассол, Агия Фила · 0–18 лет</span>
-        <span class="what">английский (есть греческое отделение); Cambridge Primary, IGCSE, A Level, IB DP</span>
-        <span class="fee">€8 050–13 300<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="5961" data-fmax="9248"><a href="#s-silverline-private-school">
-        <b>Silverline Private School</b>
+        <span class="top"><b>Silverline Private School</b><span class="fee">€5 961–9 248 <small>в год</small></span></span>
         <span class="where">Лимассол, Трахони · 3–18 лет</span>
-        <span class="what">английский; британская программа, GCSE/IGCSE, A Level</span>
-        <span class="fee">€5 961–9 248<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="3300" data-fmax="9300"><a href="#s-st-marys-school-limassol">
-        <b>St Mary&#39;s School / Agia Maria</b>
+        <span class="top"><b>St Mary&#39;s School / Agia Maria</b><span class="fee">начальная €2 600–3 100 за четверть, средняя €3 300–3 600</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
-        <span class="what">английский или греческий; начальная и средняя школа</span>
-        <span class="fee">начальная €2 600–3 100 за четверть, средняя €3 300–3 600<small>2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="18" data-prog="british" data-lang="en" data-fmin="5450" data-fmax="10650"><a href="#s-grammar-school-limassol">
-        <b>The Grammar School Limassol</b>
+        <span class="top"><b>The Grammar School Limassol</b><span class="fee">€5 450–10 650 <small>в год</small></span></span>
         <span class="where">Лимассол, Панфея · 4–18 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€5 450–10 650<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="2" data-amax="19" data-prog="british" data-lang="en" data-fmin="7020" data-fmax="13200"><a href="#s-heritage-private-school">
-        <b>The Heritage Private School</b>
+        <span class="top"><b>The Heritage Private School</b><span class="fee">€7 020–13 200 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 2–19 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level</span>
-        <span class="fee">€7 020–13 200<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="19" data-prog="ib montessori" data-lang="en" data-fmin="9650" data-fmax="18550"><a href="#s-island-private-school">
-        <b>The Island Private School</b>
-        <span class="where">Лимассол, Палодия · 3–19 лет</span>
-        <span class="what">английский; IB (PYP, MYP, DP, CP), Waldorf, Montessori; есть пансион</span>
-        <span class="fee">€9 650–18 550 (со скидкой 30% до открытия нового кампуса)<small>в год, 2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="top"><b>The Island Private School</b><span class="fee">€9 650–18 550 <small>в год</small></span></span>
+        <span class="where">Лимассол, Палодия · 3–19 лет · пансион</span>
+        <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="lng">на английском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="19" data-prog="british" data-lang="en" data-fmin="5391" data-fmax="7833"><a href="#s-logos-school">
-        <b>The Logos School of English Education</b>
+        <span class="top"><b>The Logos School of English Education</b><span class="fee">€5 391–7 833 <small>в год</small></span></span>
         <span class="where">Лимассол · 4–19 лет</span>
-        <span class="what">английский; британская программа, IGCSE, AS/A Level</span>
-        <span class="fee">€5 391–7 833<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="ib" data-lang="en ru" data-fmin="16000" data-fmax="17500"><a href="#s-trinity-private-school">
-        <b>Trinity Private School</b>
+        <span class="top"><b>Trinity Private School</b><span class="fee">€1 600–1 750 в месяц</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
-        <span class="what">английский или английский с русским; IB (MYP, DP; PYP — кандидат)</span>
-        <span class="fee">€1 600–1 750 в месяц (прайс школы)<small>2026/27</small></span>
-        <span class="tags"><span class="tag">Личное мнение</span></span>
+        <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag">Личное мнение</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="greek" data-lang="el" data-fmin="3550" data-fmax="4000"><a href="#s-to-kryfo-scholeio">
-        <b>То Крифо Схолио (Το Κρυφό Σχολειό)</b>
+        <span class="top"><b>То Крифо Схолио (Το Κρυφό Σχολειό)</b><span class="fee">€3 550–4 000 <small>в год</small></span></span>
         <span class="where">Лимассол, Лаики Лефкотеа · 6–12 лет</span>
-        <span class="what">греческий; государственная программа, полный день</span>
-        <span class="fee">€3 550–4 000<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Греческая</span><span class="lng">на греческом</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="3150" data-fmax="5860"><a href="#s-pupils-of-pythagoras">
-        <b>Ученики Пифагора</b>
+        <span class="top"><b>Ученики Пифагора</b><span class="fee">€3 150–5 860 и сборы <small>в год</small></span></span>
         <span class="where">Лимассол · 6–18 лет</span>
-        <span class="what">русский; начальная и средняя школа</span>
-        <span class="fee">€3 150–5 860 и сборы<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Российская</span><span class="lng">на русском</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="17" data-prog="british ukrainian" data-lang="en uk"><a href="#s-neo-study">
-        <b>Neo Study</b>
+        <span class="top"><b>Neo Study</b><span class="fee"><small>цена не опубликована</small></span></span>
         <span class="where">Лимассол</span>
-        <span class="what">украинский и английский; украинская программа через экстернат, компоненты Cambridge</span>
-        <span class="fee"><small>плата не опубликована</small></span>
-        <span class="tags"><span class="tag warn">Нет в реестре школ</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Украинская</span><span class="lng">на английском и украинском</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="10" data-prog="ukrainian" data-lang="uk"><a href="#s-krila-wings">
-        <b>Крила / Wings</b>
+        <span class="top"><b>Крила / Wings</b><span class="fee"><small>цена не опубликована</small></span></span>
         <span class="where">Лимассол · 6–10 лет</span>
-        <span class="what">украинский; украинская начальная программа</span>
-        <span class="fee"><small>плата не опубликована</small></span>
-        <span class="tags"><span class="tag warn">Нет в реестре школ</span></span>
+        <span class="pills"><span class="pill">Украинская</span><span class="lng">на украинском</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="19" data-prog="british" data-lang="en" data-fmin="5900" data-fmax="8300"><a href="#s-american-academy-nicosia">
-        <b>American Academy Nicosia</b>
+        <span class="top"><b>American Academy Nicosia</b><span class="fee">€5 900–8 300 <small>в год</small></span></span>
         <span class="where">Никосия, Агиос Андреас · 3–19 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level</span>
-        <span class="fee">€5 900–8 300<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="18" data-prog="ib american" data-lang="en" data-fmin="10000" data-fmax="16650"><a href="#s-aisc">
-        <b>American International School in Cyprus (AISC)</b>
+        <span class="top"><b>American International School in Cyprus (AISC)</b><span class="fee">€10 000–16 650 <small>в год</small></span></span>
         <span class="where">Никосия · 3–18 лет</span>
-        <span class="what">английский; американская программа, IB DP</span>
-        <span class="fee">€10 000–16 650<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">IB</span><span class="pill">Американская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="12" data-amax="18" data-prog="greek" data-lang="el" data-fmin="7850" data-fmax="8850"><a href="#s-forum-private-greek-school">
-        <b>Forum Private Greek School</b>
+        <span class="top"><b>Forum Private Greek School</b><span class="fee">€7 850–8 850 <small>в год</small></span></span>
         <span class="where">Никосия, Нису · 12–18 лет</span>
-        <span class="what">греческий; государственная программа, Apolytirion</span>
-        <span class="fee">€7 850–8 850<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Греческая</span><span class="lng">на греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="1" data-amax="18" data-prog="british" data-lang="en" data-fmin="4700" data-fmax="9900"><a href="#s-isn-international-school-of-nicosia">
-        <b>International School of Nicosia (ISN)</b>
+        <span class="top"><b>International School of Nicosia (ISN)</b><span class="fee">€4 700–9 900 <small>в год</small></span></span>
         <span class="where">Никосия, Лакатамия · 1–18 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level</span>
-        <span class="fee">€4 700–9 900<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="15" data-amax="18" data-prog="" data-lang="en" data-fmin="8000" data-fmax="8000"><a href="#s-kasa-high-school">
-        <b>KASA High School</b>
+        <span class="top"><b>KASA High School</b><span class="fee">€8 000 <small>в год</small></span></span>
         <span class="where">Никосия · 15–18 лет</span>
-        <span class="what">английский; Years 10–12, школьный аттестат; много иностранных учеников</span>
-        <span class="fee">€8 000<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="18" data-prog="french" data-lang="el fr" data-fmin="4305" data-fmax="7298"><a href="#s-lycee-franco-chypriote-nicosia">
-        <b>Lycée franco-chypriote — Никосия</b>
+        <span class="top"><b>Lycée franco-chypriote — Никосия</b><span class="fee">€4 305–7 298 <small>в год</small></span></span>
         <span class="where">Никосия, Аглантзия · 3–18 лет</span>
-        <span class="what">французский и греческий; французская программа до бакалавриата (AEFE)</span>
-        <span class="fee">€4 305–7 298<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Французская</span><span class="lng">на греческом и французском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="6" data-amax="12" data-prog="montessori" data-lang="en" data-fmin="7050" data-fmax="7190"><a href="#s-morningside-montessori">
-        <b>Morningside Montessori Elementary</b>
+        <span class="top"><b>Morningside Montessori Elementary</b><span class="fee">€7 050–7 190 <small>в год</small></span></span>
         <span class="where">Никосия, Латсия · 6–12 лет</span>
-        <span class="what">английский; Монтессори</span>
-        <span class="fee">€7 050–7 190<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Монтессори</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="6" data-amax="12" data-prog="" data-lang="en el" data-fmin="7200" data-fmax="7200"><a href="#s-new-hope-special-school">
-        <b>New Hope</b>
+        <span class="top"><b>New Hope</b><span class="fee">€7 200 <small>в год</small></span></span>
         <span class="where">Никосия, Акрополис · начальная школа</span>
-        <span class="what">греческий и английский; частная специальная школа</span>
-        <span class="fee">€7 200<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="6" data-amax="18" data-prog="greek" data-lang="el" data-fmin="6850" data-fmax="8400"><a href="#s-olympion">
-        <b>Olympion</b>
+        <span class="top"><b>Olympion</b><span class="fee">€6 850–8 400 <small>в год</small></span></span>
         <span class="where">Никосия, Палиометохо · 6–18 лет</span>
-        <span class="what">греческий; государственная программа</span>
-        <span class="fee">€6 850–8 400<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Греческая</span><span class="lng">на греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="18" data-prog="british ib greek" data-lang="en el" data-fmin="7020" data-fmax="11485"><a href="#s-pascal-lefkosia">
-        <b>PASCAL Lefkosia</b>
-        <span class="where">Никосия, Лакатамия · 3–18 лет</span>
-        <span class="what">английский (есть греческое отделение); Cambridge Primary, IGCSE, A Level, IB DP; есть пансион</span>
-        <span class="fee">€7 020–11 485<small>в год, 2026/27</small></span>
-        
+        <span class="top"><b>PASCAL Lefkosia</b><span class="fee">€7 020–11 485 <small>в год</small></span></span>
+        <span class="where">Никосия, Лакатамия · 3–18 лет · пансион</span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="0" data-amax="18" data-prog="greek" data-lang="en el" data-fmin="3150" data-fmax="5780"><a href="#s-terra-santa-college">
-        <b>Terra Santa College</b>
+        <span class="top"><b>Terra Santa College</b><span class="fee">€3 150–5 780 <small>в год</small></span></span>
         <span class="where">Никосия, Акрополис · 0–18 лет</span>
-        <span class="what">греческий (в лицее есть английское отделение); государственная программа</span>
-        <span class="fee">€3 150–5 780<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Греческая</span><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="11" data-amax="18" data-prog="british" data-lang="en" data-fmin="9550" data-fmax="9550"><a href="#s-english-school-nicosia">
-        <b>The English School</b>
+        <span class="top"><b>The English School</b><span class="fee">€9 550 <small>в год</small></span></span>
         <span class="where">Никосия, Строволос · 11–18 лет</span>
-        <span class="what">английский; IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€9 550<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="4" data-amax="18" data-prog="ib" data-lang="en" data-fmin="6950" data-fmax="8800"><a href="#s-falcon-school">
-        <b>The Falcon School</b>
+        <span class="top"><b>The Falcon School</b><span class="fee">€6 950–8 800 <small>в год</small></span></span>
         <span class="where">Никосия, Строволос · 4–18 лет</span>
-        <span class="what">английский; IB MYP (DP — кандидат)</span>
-        <span class="fee">€6 950–8 800<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">IB</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="18" data-prog="british" data-lang="en el" data-fmin="7400" data-fmax="9150"><a href="#s-gc-school-of-careers">
-        <b>The G C School of Careers</b>
+        <span class="top"><b>The G C School of Careers</b><span class="fee">€7 400–9 150 <small>в год</small></span></span>
         <span class="where">Никосия, Строволос и Акрополис · 3–18 лет</span>
-        <span class="what">английский (есть греческая начальная школа); IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€7 400–9 150<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="4" data-amax="18" data-prog="british" data-lang="en" data-fmin="6630" data-fmax="8990"><a href="#s-grammar-school-nicosia">
-        <b>The Grammar School и Grammar Junior School</b>
+        <span class="top"><b>The Grammar School и Grammar Junior School</b><span class="fee">€6 630–8 990 <small>в год</small></span></span>
         <span class="where">Никосия, Пано Дефтера · 4–18 лет</span>
-        <span class="what">английский; Pearson iPrimary, IGCSE, A Level</span>
-        <span class="fee">€6 630–8 990<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="19" data-prog="british ib" data-lang="en" data-fmin="6500" data-fmax="9650"><a href="#s-the-junior-and-senior-school">
-        <b>The Junior and Senior School (TJS)</b>
+        <span class="top"><b>The Junior and Senior School (TJS)</b><span class="fee">€6 500–9 650 <small>в год</small></span></span>
         <span class="where">Никосия, Никосия и Латсия · 3–19 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level, IB DP</span>
-        <span class="fee">€6 500–9 650 (IB — доплата €7 500–7 700)<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="larnaca" data-amin="2" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="4130" data-fmax="7470"><a href="#s-american-academy-larnaca">
-        <b>American Academy Larnaca</b>
+        <span class="top"><b>American Academy Larnaca</b><span class="fee">€4 130–7 470 <small>в год</small></span></span>
         <span class="where">Ларнака · 2–18 лет</span>
-        <span class="what">английский (есть греческое направление); GCSE/IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€4 130–7 470<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span></span>
       </a></li>
       <li data-city="larnaca" data-amin="1" data-amax="18" data-prog="british" data-lang="en" data-fmin="4800" data-fmax="8850"><a href="#s-med-high">
-        <b>Med High</b>
+        <span class="top"><b>Med High</b><span class="fee">€4 800–8 850 <small>в год</small></span></span>
         <span class="where">Ларнака · 1–18 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level</span>
-        <span class="fee">€4 800–8 850<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="larnaca" data-amin="3" data-amax="12" data-prog="montessori" data-lang="en" data-fmin="4600" data-fmax="6400"><a href="#s-aclm-montessori-campus-larnaca">
-        <b>Montessori Campus Larnaca (ACLM)</b>
+        <span class="top"><b>Montessori Campus Larnaca (ACLM)</b><span class="fee">€4 600–6 400 <small>в год</small></span></span>
         <span class="where">Ларнака · 3–12 лет</span>
-        <span class="what">английский; Монтессори</span>
-        <span class="fee">€4 600–6 400<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Монтессори</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="larnaca" data-amin="3" data-amax="18" data-prog="british ib" data-lang="en" data-fmin="7290" data-fmax="10470"><a href="#s-pascal-larnaka">
-        <b>PASCAL Larnaka</b>
+        <span class="top"><b>PASCAL Larnaka</b><span class="fee">€7 290–10 470 <small>в год</small></span></span>
         <span class="where">Ларнака, Арадиппу · 3–18 лет</span>
-        <span class="what">английский; Cambridge Primary, IGCSE, A Level, IB DP</span>
-        <span class="fee">€7 290–10 470<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="paphos" data-amin="4" data-amax="18" data-prog="british" data-lang="en" data-fmin="5850" data-fmax="7155"><a href="#s-aspire-private-british-school">
-        <b>Aspire Private British School</b>
+        <span class="top"><b>Aspire Private British School</b><span class="fee">начальная €5 850–7 155 <small>в год</small></span></span>
         <span class="where">Пафос · 4–18 лет</span>
-        <span class="what">английский; британская программа, GCSE/IGCSE, A Level</span>
-        <span class="fee">начальная €5 850–7 155<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="paphos" data-amin="6" data-amax="18" data-prog="british ib" data-lang="en" data-fmin="8600" data-fmax="13850"><a href="#s-lumio-private-school">
-        <b>Lumio Private School</b>
+        <span class="top"><b>Lumio Private School</b><span class="fee">€8 600–13 850 <small>в год</small></span></span>
         <span class="where">Пафос, Ахелия · 6–18 лет</span>
-        <span class="what">английский; Cambridge Primary, IB MYP и DP</span>
-        <span class="fee">€8 600–13 850<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="paphos" data-amin="2.5" data-amax="18" data-prog="british" data-lang="en" data-fmin="3250" data-fmax="9515"><a href="#s-international-school-of-paphos">
-        <b>The International School of Paphos</b>
+        <span class="top"><b>The International School of Paphos</b><span class="fee">€3 250–9 515 <small>в год</small></span></span>
         <span class="where">Пафос, Анаваргос · 2,5–18 лет</span>
-        <span class="what">английский; британская программа, IGCSE, A Level, Apolytirion</span>
-        <span class="fee">€3 250–9 515<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="paphos" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="5774" data-fmax="9238"><a href="#s-tlc-private-school">
-        <b>TLC Private School</b>
+        <span class="top"><b>TLC Private School</b><span class="fee">€5 774–9 238 <small>в год</small></span></span>
         <span class="where">Пафос, Пейя · 3–18 лет</span>
-        <span class="what">английский; английская программа, GCSE/IGCSE, AS/A Level</span>
-        <span class="fee">€5 774–9 238<small>в год, 2026/27</small></span>
-        
+        <span class="pills"><span class="pill">Британская</span><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="paphos" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="4950" data-fmax="7150"><a href="#s-morfosis-paphos">
-        <b>Morfosis — Пафос</b>
+        <span class="top"><b>Morfosis — Пафос</b><span class="fee">€495–715 в месяц</span></span>
         <span class="where">Пафос · 6–18 лет</span>
-        <span class="what">русский; программа РФ</span>
-        <span class="fee">€495–715 в месяц (общий прайс школы)<small>2026/27</small></span>
-        <span class="tags"><span class="tag warn">Нет в реестре школ</span></span>
+        <span class="pills"><span class="pill">Российская</span><span class="lng">на русском</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
       <li data-city="paphos" data-amin="6" data-amax="17" data-prog="russian" data-lang="ru"><a href="#s-erudit-paphos">
-        <b>Эрудит (ROSIKON ERUDIT)</b>
+        <span class="top"><b>Эрудит (ROSIKON ERUDIT)</b><span class="fee"><small>цена не опубликована</small></span></span>
         <span class="where">Пафос</span>
-        <span class="what">русский; учебный центр и экстернат</span>
-        <span class="fee"><small>плата не опубликована</small></span>
-        <span class="tags"><span class="tag warn">Нет в реестре школ</span></span>
+        <span class="pills"><span class="pill">Российская</span><span class="lng">на русском</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
       <li data-city="paralimni" data-amin="4" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="4300" data-fmax="8600"><a href="#s-xenion">
-        <b>Xenion</b>
-        <span class="where">Паралимни · 4–18 лет</span>
-        <span class="what">английский или греческий; IGCSE, A Level, Apolytirion; есть пансион</span>
-        <span class="fee">€4 300–8 600<small>в год, 2026/27</small></span>
-        
+        <span class="top"><b>Xenion</b><span class="fee">€4 300–8 600 <small>в год</small></span></span>
+        <span class="where">Паралимни · 4–18 лет · пансион</span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="lng">на английском и греческом</span></span>
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>Таких школ в каталоге нет — попробуйте убрать один из фильтров.</p>

@@ -62,17 +62,19 @@ const CSS = `${ART_CSS}
     .slist { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
     .slist li { border-bottom: 1px solid var(--line); }
     .slist li[hidden] { display: none; }
-    .slist a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 18px; padding: 16px 0; color: inherit; text-decoration: none; }
+    .slist a { display: grid; gap: 6px; padding: 16px 0; color: inherit; text-decoration: none; }
     .slist a:hover b { text-decoration: underline; text-underline-offset: 4px; }
-    .slist b { font: 700 1.45rem/1.08 var(--display); text-wrap: balance; }
+    .slist .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
+    .slist b { font: 700 1.4rem/1.1 var(--display); text-wrap: balance; }
+    .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+    .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
     .slist .where { color: var(--muted); font-size: .92rem; }
-    .slist .what { grid-column: 1; }
-    .slist .fee { grid-column: 2; grid-row: 1 / span 3; align-self: center; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; max-width: 240px; font-size: .95rem; }
-    .slist .fee small { display: block; color: var(--muted); font-weight: 500; font-size: .8rem; }
+    .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+    .pill { font-size: .8rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid #B9D3CD; color: var(--patina); background: #EEF5F3; }
+    .lng { font-size: .9rem; color: var(--text); }
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
     .tag { font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #F6E9E0; color: var(--copper); }
     .tag.warn { background: #EEF0F2; color: var(--muted); }
-    @media (max-width: 560px) { .slist a { grid-template-columns: 1fr; } .slist .fee { grid-column: 1; grid-row: auto; text-align: left; max-width: none; } }
     .howto { margin-top: 38px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
     .howto h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
     .howto p { margin: 0 0 10px; } .howto a { color: var(--patina); text-underline-offset: 3px; }
@@ -113,14 +115,18 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   // Плитка: название, где и возраст, язык и программа, плата; метки «Личное мнение» и «Нет в реестре».
   const attrs = (s) => { const f = facets(s);
     return `${f.ageMin != null ? ` data-amin="${f.ageMin}" data-amax="${f.ageMax}"` : ''} data-prog="${f.prog.join(' ')}" data-lang="${f.lang.join(' ')}"${f.feeMin != null ? ` data-fmin="${f.feeMin}" data-fmax="${f.feeMax}"` : ''}`; };
-  const tile = (s, href) => `
+  // Плитка (DEC-W69): название и цена в одной строке; ниже город, возраст и пансион; короткие метки программ и язык обучения.
+  const SHORT = { british: 'Британская', ib: 'IB', american: 'Американская', greek: 'Греческая', russian: 'Российская', french: 'Французская', ukrainian: 'Украинская', montessori: 'Монтессори' };
+  const LANG_IN = { en: 'английском', el: 'греческом', ru: 'русском', fr: 'французском', uk: 'украинском' };
+  const langLine = (l) => (l.length ? `на ${l.map((x) => LANG_IN[x]).join(l.length === 2 ? ' и ' : ', ')}` : '');
+  const tile = (s, href) => { const f = facets(s);
+    const where = [s.city === s.area ? s.city : `${s.city}, ${s.area}`, s.ages && ages(s.ages), /пансион/i.test(`${s.programme} ${s.language}`) && 'пансион'].filter(Boolean).join(' · ');
+    return `
       <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
-        <b>${esc(s.name)}</b>
-        <span class="where">${esc(s.city === s.area ? s.city : `${s.city}, ${s.area}`)}${s.ages ? ` · ${esc(ages(s.ages))}` : ''}</span>
-        <span class="what">${esc([s.language, s.programme].filter(Boolean).join('; '))}</span>
-        <span class="fee">${s.fee ? `${esc(money(s.fee))}<small>${/месяц|четверть/.test(s.fee) ? '' : 'в год, '}2026/27</small>` : '<small>плата не опубликована</small>'}</span>
-        ${(s.opinions?.length || s.registered === false) ? `<span class="tags">${s.opinions?.length ? '<span class="tag">Личное мнение</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>` : ''}
-      </a></li>`;
+        <span class="top"><b>${esc(s.name)}</b><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
+        <span class="where">${esc(where)}</span>
+        <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${f.lang.length ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag">Личное мнение</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
+      </a></li>`; };
 
   const facts = (s) => `
     <dl class="facts">
