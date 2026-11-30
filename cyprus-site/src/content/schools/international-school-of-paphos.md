@@ -28,7 +28,7 @@ verified_at: 2026-11-29
 
 ## Отзывы и результаты
 
-[Протокол Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 подтверждает отдельную серебряную награду за английский.
+[PrivateSchools.cy](https://privateschools.cy/schools/the-international-school-of-paphos-isop) показывает 3,2/5 на одной оценке. На [SchoolBrowse](https://schoolbrowse.com/cy/pafos/international-school-of-paphos-isop-234398) восемь текстов, в том числе положительные неподтверждённые рассказы 2025 года о преподавателях и поддержке ребёнка. [Протокол Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 подтверждает отдельную серебряную награду за английский.
 
 ## Награды Pearson
 

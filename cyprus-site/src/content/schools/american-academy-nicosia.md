@@ -21,6 +21,10 @@ verified_at: 2026-11-29
 
 ## Аккредитация, результаты и опыт
 
+[MSA](https://msa-cess.org/wp-content/uploads/2024/04/Spring-2024-NewsAnnouncements.pdf) подтверждает первичную аккредитацию в 2024. Это подтверждает лучшие индивидуальные результаты.
+
+Одинаковые 5,0/5 по 24 оценки [PrivateSchools.cy](https://privateschools.cy/top-schools) для двух ступеней могут опираться на общий массив. В [другой выгрузке](https://privateschools.cy/top-schools/nicosia) этого же сайта было 4,6/5 по одной оценке. На [VYMaps](https://vymaps.com/CY/The-American-Academy-Nicosia-Cyprus-33669/) есть отдельный положительный комментарий об администрации и преподавателях, без проверяемой параллели. [CypIndex](https://www.cypindex.com/company/23109/AMERICAN_ACADEMY_NICOSIA) отзывов не показывает.
+
 ## Награды Pearson
 
 Ученики школы получили 10 наград Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

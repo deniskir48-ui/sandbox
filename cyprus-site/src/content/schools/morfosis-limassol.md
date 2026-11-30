@@ -28,7 +28,7 @@ verified_at: 2026-11-29
 
 ### Отзывы, рейтинг и результаты
 
-[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-school) показывает 4,8/5 по 20 оценкам.
+[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-school) показывает 4,8/5 по 20 оценкам. Один автор писал об успеваемости сына в 11 классе и занятиях с носителями английского и греческого. Со слов авторов это личный опыт, который устарел для оценки нынешнего состава учителей. Среди внешних результатов нашёл бронзу ученицы Morfosis в [кипрской математической олимпиаде](https://cdn.b3web.xyz/web/cms/optimizedKMO2025-STDemotikouresults.pdf1747991206.pdf) Grade 6 в 2025 году.
 
 ## Начальная школа, Колосси
 
@@ -39,3 +39,7 @@ verified_at: 2026-11-29
 Основной язык русский, усиленные английский и греческий, отдельные занятия на этих языках. [Гид школы](https://www.morfosisschool.com/en/guide) указывает занятия с 08:20 до 13:20/13:40, продлёнку до 18:20 и автобус за дополнительную плату. [Англоязычный поток](https://kids.cy/en/organisations/morfosis-private-school) школа анонсировала для детей от шести лет.
 
 [Гид школы на 2026/27](https://www.morfosisschool.com/en/guide) показывает €495/месяц для 0 класса и €515–595 для 1–5. При девяти учебных месяцах 1–5 классы дают €4 635–5 355 за обучение и €4 935–5 655 с невозвратной регистрацией €300. [Каталог 2026/27](https://privateschools.cy/schools/morfosis-private-primary) относит €495–595 к Primary Year 1–6, указывает €250 за регистрацию и €170 за материалы. Нумерация и часть сборов разнятся.
+
+### Рейтинг и опыт
+
+[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-primary) показывал 4,8/5 по 20 оценкам одновременно у начальной и средней школы, а [русскоязычная копия](https://privateschools.cy/ru/schools/morfosis-private-primary) карточки начальной показывала 4,1/5 при одном отзыве.

@@ -17,3 +17,7 @@ Kimonos 16, 2006. В [государственном реестре](https://arc
 ## Стоимость и что проверено
 
 [Два каталога](https://kids.cy/en/organisations/new-hope-private-special-school) дают €7 200 в год на 2026/27, в одном также [€150 за регистрацию](https://privateschools.cy/schools/new-hope-private-special-school). Подписываемый [школьный тариф 2025/26](https://newhope.com.cy/wp-content/uploads/2025/06/NH-SS-Fees-2025-26-English.pdf) был €6 900 + €150 и включал предоплату €900 в счёт обучения. Возможность получать услуги на нужном языке важно проверять отдельно по каждому специалисту.
+
+## Оценки и реальный опыт
+
+[PrivateSchools.cy](https://privateschools.cy/schools/new-hope-private-special-school) показывает 5,0/5 при одной оценке. В [SchoolBrowse](https://schoolbrowse.com/cy/lefkosia/new-hope-private-special-school-eleni-rossidou-same-greekenglish-234377) два непроверенных комментария о внимании и поддержке. Подтверждения длительности посещения и формата занятий у авторов нет.

@@ -34,7 +34,11 @@ opinions:
 
 ## Результаты, отзывы и школьная жизнь
 
-[У PrivateSchools.cy](https://privateschools.cy/schools/the-heritage-private-school) — 4,9/5 по 11 оценкам.
+[Cambridge International](https://www.cambridgeinternational.org/Images/417069-developing-the-cambridge-learner-attributes-guide.pdf) приводит исторический опыт школы как пример использования своей программы, включая рассказ учащегося о лидерстве, походах и Duke of Edinburgh’s Award. Это опубликованный опыт одного ученика. В опубликованном [списке GOV.UK BSO](https://www.gov.uk/government/publications/british-schools-overseas-inspection-reports/british-schools-overseas-accredited-schools-inspection-reports) подтверждения для Heritage в Палодии нет.
+
+Другой комментарий относится к летнему лагерю. [У PrivateSchools.cy](https://privateschools.cy/schools/the-heritage-private-school) — 4,9/5 по 11 оценкам.
+
+Дорога — существенный фактор. [Торговая палата Лимассола](https://www.limassolchamber.eu/En/100/articles/1675/2023/03/03/Limassol-Saittas-road----the-latest) документировала трафик возле школ Палодии в 2023 году и [открытие первого участка](https://limassolchamber.eu/En/articles/2186/2025/07/08/Limassol-acirc---Saittas-road-opens-to-traffic--roundabout-at-The) трассы А8 в июле 2025 года. Текущего времени поездки в часы начала занятий эти сведения не показывают. Школа указывает [школьного консультанта](https://www.heritageschool.ac.cy/sec-student-support), поддержку SEND и автобус для детей старше шести лет.
 
 ## Награды Pearson
 

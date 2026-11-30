@@ -26,4 +26,4 @@ verified_at: 2026-11-29
 
 ## Отзывы и результаты
 
-[Mama Bandita](https://mamabandita.com/en/place/neo-study-international-school-limassol/) воспроизводит 4,5/5 на 57 Google-оценках в ноябре 2026.
+[Mama Bandita](https://mamabandita.com/en/place/neo-study-international-school-limassol/) воспроизводит 4,5/5 на 57 Google-оценках в ноябре 2026. Один автор, представившийся родителем, описывает четыре года обучения и мягкий переход дочери к преподаванию на английском.

@@ -18,3 +18,7 @@ Makedonias 90, 2238. Частная начальная школа [в реест
 ## Стоимость
 
 Каталоги [PrivateSchools.cy](https://privateschools.cy/schools/morningside-montessori-elementary) и [Kids.cy](https://kids.cy/en/organisations/morningside-montessori-elementary-private-school) дают €7 050–7 190 в год, таблица первого показывает эти суммы только для Year 1 и 2. [Doris](https://www.doris.school/schools/cyprus/morningside-montessori-elementary/parent-experience) даёт ориентир €6 100–6 200. [Родительская ассоциация](https://www.morningsidemontessori.com.cy/en/parents) описывает ежегодный взнос €40 за семью. Размер класса, время окончания, стоимость продлёнки, материалов и поездок следует сверять для нужной группы.
+
+## Рейтинг и реальный опыт
+
+В [SchoolBrowse](https://schoolbrowse.com/cy/lefkosia/morningside-montessori-elementary-private-juliana-rande-different-english-234376) есть непроверенные отзывы без подтверждённых классов или периода посещения. Для семьи особенно важен порядок перехода после Upper Elementary и формат отчётности об учебном прогрессе.

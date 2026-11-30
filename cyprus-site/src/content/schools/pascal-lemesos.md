@@ -40,9 +40,11 @@ Secondary: Years 1–3 — €11 200. Для Years 4–6 опубликова�
 
 ### Результаты, отзывы и школьная жизнь
 
-В конкурсной ведомости Thales за 2025/26 есть золотая награда участника PASCAL Secondary Limassol по английскому на уровне Grade 8. [Ведомость Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf).
+В конкурсной ведомости Thales за 2025/26 есть золотая награда участника PASCAL Secondary Limassol по английскому на уровне Grade 8. Для сравнения IB важен первый выпуск по этой программе и число сдававших. [Ведомость Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf).
 
-В сообщениях 2025 года есть жалобы на качество обратной связи и поддержку. Другие авторы положительно оценивают учителей и продвижение детей, в том числе по греческому. Карточка Google, воспроизведённая [INDEX.cy](https://index.cy/places/pascal-english-school-lemesos/), показывает 2,3/5 по 67 оценкам для 40 Omirou.
+[SchoolBrowse](https://schoolbrowse.com/cy/lemesos/pascal-english-school-lemesos-234422) показывает 2,5/5 по семи отзывам, объединяя начальную, среднюю и грекоязычную программы. В сообщениях 2025 года есть жалобы на качество обратной связи и поддержку. Другие авторы положительно оценивают учителей и продвижение детей, в том числе по греческому. Эти рассказы не позволяют выделить опыт одной ступени и проверить связь с нынешним адресом. Карточка Google, воспроизведённая [INDEX.cy](https://index.cy/places/pascal-english-school-lemesos/), показывает 2,3/5 по 67 оценкам для 40 Omirou. Это старый адрес английской средней школы и нынешний адрес City Centre.
+
+Размещение программ на новом кампусе подтверждается.
 
 ## Начальная школа City Centre, ул. Омиру
 
@@ -60,4 +62,6 @@ Secondary: Years 1–3 — €11 200. Для Years 4–6 опубликова�
 
 ### Результаты, отзывы и школьная жизнь
 
-В [ведомости организатора Thales](https://thalescyprus.com/wp-content/uploads/2026/02/EN2025-26-LINOPETRA-LYCEUM-LIMASSOL-1.pdf) на 2025/26 есть участники конкурса английского, заявленные под названием City Centre.
+В [ведомости организатора Thales](https://thalescyprus.com/wp-content/uploads/2026/02/EN2025-26-LINOPETRA-LYCEUM-LIMASSOL-1.pdf) на 2025/26 есть участники конкурса английского, заявленные под названием City Centre. Это подтверждает участие, без вывода об общей успеваемости. Google-оценки, сохранённые на [INDEX.cy](https://index.cy/places/pascal-english-school-lemesos/) по 40 Omirou, обозначены как Pascal English School Lemesos и могут включать прежнюю среднюю школу.
+
+Ключевые открытые вопросы — лицензия именно по этому адресу и статус IB PYP.

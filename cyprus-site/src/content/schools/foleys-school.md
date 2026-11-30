@@ -38,6 +38,10 @@ opinions:
 
 ## Результаты, отзывы и школьная жизнь
 
+В [Cyprus Mail](https://cyprus-mail.com/2026/07/16/limassol-school-student-bags-senior-poetry-prize) есть интервью с ученицей о победе в литературном конкурсе в 2026 году и о том, как её поддерживали учителя.
+
+На [SchoolBrowse](https://schoolbrowse.com/cy/lemesos/foleys-junior-school-lucy-georghiou-different-english-234385) у карточки начальной школы 4,5/5 по двум записям за 2025 год. На [Яндекс Картах](https://yandex.com/maps/org/foley_school/151171906022/) есть один комментарий о размере школы и спортивного поля.
+
 ## Награды Pearson
 
 Ученики школы получили 4 награды Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

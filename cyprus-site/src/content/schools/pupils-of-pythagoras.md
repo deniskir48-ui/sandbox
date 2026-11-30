@@ -17,8 +17,8 @@ Pafou 6. Начальная и [средняя ступени](https://archeia.m
 
 ## Стоимость 2026/27
 
-[PrivateSchools.cy](https://privateschools.cy/schools/the-pupils-of-pythagoras-primary) с пометкой данных Минобразования приводит €3 150–3 895 для Primary Year 1–5, ещё €150 регистрация и €80 страховка. Для [Secondary Year 1–6](https://privateschools.cy/schools/the-pupils-of-pythagoras) указано €5 195 / 5 465 / 5 555 / 5 835 / 5 855 / 5 860 за год. Тариф €450 в месяц на той же странице относится к дошкольной ступени.
+[PrivateSchools.cy](https://privateschools.cy/schools/the-pupils-of-pythagoras-primary) с пометкой данных Минобразования приводит €3 150–3 895 для Primary Year 1–5, ещё €150 регистрация и €80 страховка. Для [Secondary Year 1–6](https://privateschools.cy/schools/the-pupils-of-pythagoras) указано €5 195 / 5 465 / 5 555 / 5 835 / 5 855 / 5 860 за год. Тариф €450 в месяц на той же странице относится к дошкольной ступени. Один автор [TravelAsk](https://travelask.ru/questions/6497362_cy_podskazhite-u-kogo-deti-uchitsya-v-russkih-chastnyh-shkolah), представившийся учеником, называл €1 400 первоначального взноса, €500–600 в месяц и €160 за автобус в обе стороны.
 
 ## Личный опыт, оценки и результаты
 
-[Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) зафиксировал золото школы в математике Grade 7 в 2024/25.
+В [открытой переписке](https://new.cy/tg/1551214820/88628) в 2025 году родитель семиклассника описывал хорошее впечатление, много домашних заданий, математику на английском и ограниченное число свободных мест. Отзывы показывают опыт отдельных семей. Агрегаторы дают [3,1/5](https://privateschools.cy/schools/the-pupils-of-pythagoras) по одной оценке и [3,57/5](https://www.topcyprus.net/maps/rus/detsad/shkola-ucheniki-pifagora-na-kipre.html) по семи голосам. [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) зафиксировал золото школы в математике Grade 7 в 2024/25.

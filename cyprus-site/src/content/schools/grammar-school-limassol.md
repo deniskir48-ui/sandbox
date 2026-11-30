@@ -36,6 +36,10 @@ opinions:
 
 В официальной ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/05/LIMASSOL-AWARD-CEREMONY-2025-2026-Booklet1.pdf) за 2025/26 есть бронзовая награда ученицы школы по математике Kangourou, уровень 9.
 
+[International Schools Database](https://www.international-schools-database.com/in/limassol/the-grammar-school-limassol/reviews) показывает 1,9/5 по одному непроверенному отзыву. На [SchoolBrowse](https://schoolbrowse.com/cy/lemesos/the-grammar-school-limassol-similar-english-katinas-paxinou-panthea-hill-234425) — 4,5/5 по двум положительным сообщениям 2025 года. Авторы отмечали поддержку учителей, но приводили мало проверяемых деталей. [INDEX.cy](https://index.cy/places/the-grammar-school-limassol/) показывает 3,4/5 из Google, при этом число оценок на одной странице расходится (39 в карточке и 43 в описании). Это разные выборки. Современную школьную атмосферу, качество поддержки и дисциплины по ним уверенно оценить нельзя.
+
+При переводе важны год обучения по школьной нумерации и доступная комбинация экзаменационных предметов.
+
 ## Начальная школа (Junior), Григориу
 
 ### Программа, лицензия и поступление
@@ -49,6 +53,10 @@ opinions:
 Годовые ставки для дошкольного отделения и Classes 1–6: €5 450 и €6 600 по кипрскому тарифу, €6 000 и €7 900 по тарифу для остальных. В PDF для кипрского тарифа €180 за регистрацию, страховку, первую помощь, ежегодник и поездки вынесены в отдельную колонку. Для второго и третьего ребёнка в кипрском PDF указаны отдельные ставки. В PDF для остальных заголовок первого взноса включает регистрацию, но сумма взносов уже равна годовой ставке, а примечание указывает €180. Базовая сумма для Classes 1–6 составляет €7 900–8 080 по этим статьям. Тарифы: [кипрский и для остальных](https://grammarschool.com.cy/junior/tuition-fees/). [PrivateSchools.cy](https://privateschools.cy/schools/the-grammar-private-english-junior-grigoriou) воспроизводит ставки кипрского тарифа.
 
 В прайсе есть условие об отсутствии возврата при уходе и письменном уведомлении за полный триместр. Без уведомления может начисляться следующий триместр.
+
+### Отзывы, результаты и школьная жизнь
+
+[На SchoolBrowse](https://schoolbrowse.com/cy/lemesos/the-private-english-junior-school-grigoriou-nikos-grigoriou-different-english-234392) опубликованы два положительных отзыва с датами ноябрь и декабрь 2025 года. Один автор отмечает небольшие классы и внимание после перевода детей, другой — отношение учителей. [PrivateSchools.cy](https://privateschools.cy/schools/the-grammar-private-english-junior-grigoriou) показывает 3,4/5 по одной агрегированной записи. Показатели по средней Grammar School в Панфее относятся к другому адресу.
 
 ## Награды Pearson
 

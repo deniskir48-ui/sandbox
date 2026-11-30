@@ -22,6 +22,8 @@ Grigori Afxentiou Avenue 32. Некоммерческая школа под уп
 
 ## Отзывы, рейтинг и результаты
 
+[INDEX](https://index.cy/places/american-academy-larnaca/) показывает 4,1/5 по 47 Google-оценкам общей карточки. В [обсуждении Reddit 2024](https://www.reddit.com/r/cyprus/comments/198wug7/american_academy_larnaca/) несколько авторов, назвавших себя выпускниками, писали, что сами не сталкивались с травлей и были довольны учёбой. Это разные личные истории прошлых лет, по ним нельзя определить текущую частоту инцидентов и реакцию школы.
+
 [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) фиксирует серебро по математике в Grade 9 за 2024/25.
 
 ## Награды Pearson

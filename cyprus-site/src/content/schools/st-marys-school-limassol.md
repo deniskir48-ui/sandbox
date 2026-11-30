@@ -27,7 +27,7 @@ verified_at: 2026-11-29
 
 ## Независимый опыт и результаты
 
-[Junior Achievement Cyprus](https://jacyprus.org/en/cyprus-at-the-top-of-europe-double-triumph-at-gen-e-2026-1st-place-for-livia-3rd-place-for-hershield/) подтвердил, что команда HerShield заняла 1-е место в национальном конкурсе и 3-е на европейском Gen‑E 2026.
+Оценки туристической карточки Saint Mary’s School Church относятся к церкви. [Junior Achievement Cyprus](https://jacyprus.org/en/cyprus-at-the-top-of-europe-double-triumph-at-gen-e-2026-1st-place-for-livia-3rd-place-for-hershield/) подтвердил, что команда HerShield заняла 1-е место в национальном конкурсе и 3-е на европейском Gen‑E 2026. [Cyprus Mail](https://cyprus-mail.com/2026/07/11/limassol-students-transform-beauty-product-into-safety-tool) описал, как команда развивала проект после мозгового штурма в классе.
 
 ## Награды Pearson
 

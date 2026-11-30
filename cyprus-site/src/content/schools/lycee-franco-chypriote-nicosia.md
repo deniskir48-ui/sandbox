@@ -22,4 +22,4 @@ Konstantinou Kavafi 20, Агландзия. В [кипрских реестра�
 
 ## Результаты, рейтинг и опыт
 
-[Школа публиковала](https://cy.linkedin.com/school/lyceefc/) 17 из 17 сдавших Bac 2026, из них 82,4% с mention, и 36 из 36 сдавших Brevet. [Axiom Academic](https://www.axiom-academic.com/palmares/bac-2026/) приводит 100% по Bac и 82,4% с отличием, указывая, что материал собирает результаты, сообщённые школами.
+[Школа публиковала](https://cy.linkedin.com/school/lyceefc/) 17 из 17 сдавших Bac 2026, из них 82,4% с mention, и 36 из 36 сдавших Brevet. [Axiom Academic](https://www.axiom-academic.com/palmares/bac-2026/) приводит 100% по Bac и 82,4% с отличием, указывая, что материал собирает результаты, сообщённые школами. [PrivateSchools.cy](https://privateschools.cy/schools/ecole-franco-chypriote-de-nicosie-gallo-kypriako) не показывает пользовательской оценки.
