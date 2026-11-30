@@ -176,7 +176,7 @@ ${render(s.body)}
     <p class="found"><span id="found" aria-live="polite">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>`;
   const howto = `<section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как сравнивать школы</h2>
-      <p><b>Стоимость.</b> Суммы даны за конкретный учебный год и ступень. Первый счёт может включать вступительный тест, регистрационный сбор и депозит. Питание, автобус, форма, учебники, поддержка и внешние экзамены часто оплачиваются отдельно. Плату всех частных школ по классам публикует <a href="https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html" target="_blank" rel="noopener">Министерство образования</a>.</p>
+      <p><b>Стоимость.</b> Суммы даны за конкретный учебный год и ступень. В фильтре по цене каждая школа стоит в одной группе — по плате за самый дорогой класс. Первый счёт может включать вступительный тест, регистрационный сбор и депозит. Питание, автобус, форма, учебники, поддержка и внешние экзамены часто оплачиваются отдельно. Плату всех частных школ по классам публикует <a href="https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html" target="_blank" rel="noopener">Министерство образования</a>.</p>
       <p><b>Поступление.</b> Экзамены для перехода из кипрского 6 класса в первый класс средней школы на 2027/28 — с 27 февраля по 13 марта 2027 года, зачисление 17–19 марта (<a href="https://enimerosi.moec.gov.cy/archeia/1/ypp20850a" target="_blank" rel="noopener">календарь министерства</a>). В другие классы школы принимают по своим срокам и при наличии мест.</p>
       <p><b>Реестр.</b> Частная школа работает только с разрешения министерства: <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_dimotiki.pdf" target="_blank" rel="noopener">реестр начальных школ</a>, <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_mesi_geniki.pdf" target="_blank" rel="noopener">реестр средних школ</a>. Организации, которых в реестре нет, отмечены отдельно.</p>
       <p><b>Отзывы и результаты.</b> Оценки приведены с площадкой и числом отзывов, если оно известно. Анонимные истории передают опыт их авторов, награды и поступления — достижения отдельных учеников. Единого независимого рейтинга школ Кипра с сопоставимыми данными нет.</p>
@@ -195,7 +195,7 @@ ${render(s.body)}
     if (st.age && !(d.amin && +d.amin <= +st.age && +st.age <= +d.amax)) return false;
     if (st.prog && (' ' + d.prog + ' ').indexOf(' ' + st.prog + ' ') < 0) return false;
     if (st.lang && (' ' + d.lang + ' ').indexOf(' ' + st.lang + ' ') < 0) return false;
-    if (st.price) { var r = st.price.split('-'); if (!d.fmin || +d.fmin > +r[1] || +d.fmax < +r[0]) return false; }
+    if (st.price) { var r = st.price.split('-'); if (!d.fmax || +d.fmax <= +r[0] && +r[0] > 0 || +d.fmax > +r[1]) return false; }
     return true;
   }
   function apply(push) {
