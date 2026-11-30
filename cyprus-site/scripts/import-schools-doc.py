@@ -113,6 +113,10 @@ OPLA = {"english-school-nicosia": (19, 16), "gc-school-of-careers": (11, 11), "a
         "st-marys-school-limassol": (1, 1), "international-school-of-paphos": (1, 1), "tlc-private-school": (1, 1), "xenion": (1, 1)}
 
 
+# Точечные правки текста документа по сведениям владельца (DEC-W67).
+TEXT_FIX = {"ims-private-school": [("обычно 15–18 лет", "примерно с 14 до 18 лет")]}
+
+
 def plural(n, a, b, c):
     return a if n % 10 == 1 and n % 100 != 11 else b if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else c
 
@@ -204,7 +208,10 @@ def main():
         fm.append(f"# Карточка «{title[2:].strip()}» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).")
         fm.append("---")
         with open(os.path.join(OUT, f"{m['slug']}.md"), "w", encoding="utf-8") as f:
-            f.write("\n".join(fm) + "\n\n" + opla(m["slug"], clean(body).strip()) + "\n")
+            text = opla(m["slug"], clean(body).strip())
+            for old, new in TEXT_FIX.get(m["slug"], []):
+                text = text.replace(old, new)
+            f.write("\n".join(fm) + "\n\n" + text + "\n")
     print(f"карточек: {len(meta)}")
 
 

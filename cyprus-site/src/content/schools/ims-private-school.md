@@ -4,9 +4,9 @@ status: published
 city: "Лимассол"
 area: "Лимассол"
 address: "Ioannou Tsirou 1, Limassol"
-ages: "15–18"
+ages: "14–18"
 language: "английский"
-programme: "GCSE и A Level (старшие классы)"
+programme: "GCSE и A Level: последние три класса средней школы"
 fee: "€11 500"
 website: "https://ims-edu.com/ims-private-school/"
 registered: true
@@ -17,7 +17,7 @@ opinions:
 # Карточка «IMS Private School · старшая школа, Лимасол» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).
 ---
 
-Адрес Ioannou Tsirou 1. Школа включена в [реестр частных средних школ](https://archeia.moec.gov.cy/mc/360/el_idiotika_mesi_geniki.pdf). Практически это старшая ступень: один год GCSE/IGCSE и два года A Level, обычно 15–18 лет.
+Адрес Ioannou Tsirou 1. Школа включена в [реестр частных средних школ](https://archeia.moec.gov.cy/mc/360/el_idiotika_mesi_geniki.pdf). Практически это старшая ступень: один год GCSE/IGCSE и два года A Level, примерно с 14 до 18 лет.
 
 ## Программа и стоимость
 
