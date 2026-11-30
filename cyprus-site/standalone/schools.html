@@ -132,7 +132,7 @@
     .op { margin-top: 22px; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); border-radius: 6px; }
     .op h2 { font: 700 1.35rem/1.1 var(--display); margin: 0; }
     .op .who { margin: 4px 0 10px; color: var(--muted); font-size: .88rem; }
-    .op p { margin: 0; }
+    .op p { margin: 0 0 10px; } .op p:last-child { margin-bottom: 0; }
     .op.parents { border-left-color: var(--patina); }
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
@@ -145,7 +145,7 @@
   </nav>
   <main class="sch" id="list">
     <h1>Частные школы Кипра</h1>
-    <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метки «Отзыв автора» и «Отзыв родителей» — у школ, где в карточке есть личные впечатления автора City Compas или знакомых родителей.</p>
+    <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>47</small></button>
       <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>20</small></button>
@@ -170,17 +170,17 @@
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="7500" data-fmax="12600"><a href="#s-foleys-school">
         <span class="top"><b>Foley&#39;s School</b><span class="fee">€7 500–12 600 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="11" data-prog="british montessori" data-lang="en" data-fmin="6050" data-fmax="7700"><a href="#s-golden-oak-private-school">
         <span class="top"><b>Golden Oak Private School</b><span class="fee">€6 050–7 700 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–11 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="british" data-lang="en" data-fmin="12000" data-fmax="13950"><a href="#s-ican-school">
         <span class="top"><b>ICan School</b><span class="fee">€1 200–1 395 в месяц</span></span>
         <span class="where">Лимассол · 6–12 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="14" data-amax="18" data-prog="british" data-lang="en" data-fmin="11500" data-fmax="11500"><a href="#s-ims-private-school">
         <span class="top"><b>IMS Private School</b><span class="fee">€11 500 <small>в год</small></span></span>
@@ -205,7 +205,7 @@
       <li data-city="limassol" data-amin="0" data-amax="18" data-prog="british ib greek" data-lang="en el" data-fmin="8050" data-fmax="13300"><a href="#s-pascal-lemesos">
         <span class="top"><b>PASCAL Lemesos</b><span class="fee">€8 050–13 300 <small>в год</small></span></span>
         <span class="where">Лимассол, Агия Фила · 0–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="5961" data-fmax="9248"><a href="#s-silverline-private-school">
         <span class="top"><b>Silverline Private School</b><span class="fee">€5 961–9 248 <small>в год</small></span></span>
@@ -225,12 +225,12 @@
       <li data-city="limassol" data-amin="2" data-amax="19" data-prog="british" data-lang="en" data-fmin="7020" data-fmax="13200"><a href="#s-heritage-private-school">
         <span class="top"><b>The Heritage Private School</b><span class="fee">€7 020–13 200 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 2–19 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="19" data-prog="ib montessori" data-lang="en" data-fmin="9650" data-fmax="18550"><a href="#s-island-private-school">
         <span class="top"><b>The Island Private School</b><span class="fee">€9 650–18 550 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 3–19 лет · пансион</span>
-        <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="19" data-prog="british" data-lang="en" data-fmin="5391" data-fmax="7833"><a href="#s-logos-school">
         <span class="top"><b>The Logos School of English Education</b><span class="fee">€5 391–7 833 <small>в год</small></span></span>
@@ -240,7 +240,7 @@
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="ib" data-lang="en ru" data-fmin="16000" data-fmax="17500"><a href="#s-trinity-private-school">
         <span class="top"><b>Trinity Private School</b><span class="fee">€1 600–1 750 в месяц</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
-        <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span><span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span></span>
+        <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="greek" data-lang="el" data-fmin="3550" data-fmax="4000"><a href="#s-to-kryfo-scholeio">
         <span class="top"><b>То Крифо Схолио (Το Κρυφό Σχολειό)</b><span class="fee">€3 550–4 000 <small>в год</small></span></span>
@@ -423,8 +423,8 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=American%20Academy%20Limassol%2C%2024%20Despinas%20Pattichi%2C%203071%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Англоязычная средняя школа на карте ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=American%20Academy%20Limassol%2C%209%20Despoinas%20Pattichi%2C%203071%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Грекоязычная средняя школа на карте ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=American%20Academy%20Limassol%2C%207%20Lefkas%20Street%2C%203070%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Англоязычная начальная школа на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Тоже не очень свежая на вид, зато понравилось количество внеклассных активностей. Но место... я всё думал, как люди утром туда приезжают и вечером разъезжаются. Хорошее собеседование, но снова нет мест. А когда мы уже выбрали другую школу, неожиданно появляется место и здесь.</p>
     </section>
@@ -480,14 +480,10 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Foley's%20School%2C%20%D0%90%D0%B3%D0%B8%D0%BE%D1%81-%D0%90%D1%82%D0%B0%D0%BD%D0%B0%D1%81%D0%B8%D0%BE%D1%81%2C%202%20Nikis%20Avenue%2C%204108%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Сразу сказали, что мест нет и не будет. Неудивительно: у неё репутация одной из лучших.</p>
-    </section>
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
       <p>Отличная школа с точки зрения преподавания, но с дисциплиной там стало очень жёстко.</p>
     </section>
     <div class="body">
@@ -525,9 +521,9 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Golden%20Oak%20Private%20School%2C%20Nikis%20Avenue%2030%2C%20Agios%20Athanasios%2C%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
+    <section class="op">
+      <h2>Отзыв автора</h2>
+      <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Очень положительные отзывы, но школа растёт вместе со своими учениками, и пока старших классов там нет.</p>
     </section>
     <div class="body">
@@ -557,9 +553,9 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=ICan%20School%2C%20Iosif%20Broz%20Tito%2024%2C%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
+    <section class="op">
+      <h2>Отзыв автора</h2>
+      <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Как и в Trinity, большинство детей говорят по-русски, поэтому нет полного погружения в языковую среду. Но попасть сюда значительно проще, чем в ту же Heritage.</p>
     </section>
     <div class="body">
@@ -589,8 +585,8 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=IMS%20Private%20School%2C%20Ioannou%20Tsirou%201%2C%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Небольшая школа с сильным математическим уклоном, серьёзной цифровизацией и упором на поступление в университет. Держали её как запасной вариант, но дочь не хотела столько математики. Поступить очень сложно: нужна прям олимпиадная математика. Зато, несмотря на сложившееся мнение, что это математическая школа, знаем случаи, когда туда поступали ребята с артовыми интересами, отлично учились, закончили и поступили в университет.</p>
     </section>
@@ -624,8 +620,8 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Lighthouse%20Private%20School%2C%2010%20Stella%20Kalopaidi%20Street%2C%203112%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Подходящего 9 класса не было, предложили пойти в 8-й. Отзывы у неё хорошие, но терять год не хотелось.</p>
     </section>
@@ -721,14 +717,10 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=PASCAL%20Lemesos%2C%202%20Grammaton%20Street%2C%203112%2C%20Cyprus" target="_blank" rel="noopener">Основной кампус на карте ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=PASCAL%20Lemesos%2C%2040%20Omirou%20Street%2C%203095%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Начальная школа City Centre на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Большая, очень свежая на вид. В отзывах хвалят английский и точные науки, но ругают сервис. Мест, говорят, нет, но приглашают на встречу. Приезжаем, общаемся и ещё раз слышим, что мест нет. А спустя неделю пишут, что открыли дополнительный 9 класс (но уже поздно).</p>
-    </section>
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
       <p>Был опыт обучения детей в PASCAL: детей забрали и перевели в другие школы, так как сплошные тесты, минимум объяснения, максимум проверки знаний. Особенно по математике приходилось постоянно готовиться к тестам с репетиторами.</p>
     </section>
     <div class="body">
@@ -774,8 +766,8 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Silverline%20Private%20School%2C%204A%20Griva%20Digeni%20Street%2C%204651%20Trachoni%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Маленькая «семейная» школа: небольшие классы, индивидуальный подход. По отзывам, новенькие там быстро адаптируются. Дочь туда взяли, но по сравнению с остальными школа выглядела очень уж старенькой и маленькой.</p>
     </section>
@@ -842,8 +834,8 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The%20Grammar%20School%20Limassol%2C%20Katinas%20Paxinou%20Street%2C%20Panthea%20Hill%2C%204007%2C%20Cyprus" target="_blank" rel="noopener">Средняя школа на карте ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The%20Grammar%20School%20Limassol%2C%20Manoli%20Kalomiri%20%26%20Theklas%2C%20%D0%9B%D0%B8%D0%BC%D0%B0%D1%81%D1%81%D0%BE%D0%BB%2C%20Cyprus" target="_blank" rel="noopener">Начальная школа (Junior) на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Типичная старая школа: большая, потрёпанная, всё на бумаге (не говорю, что это плохо). По отзывам, строгая дисциплина и много домашки. Три часа экзаменов по математике и английскому. Дочь всё сдаёт, после чего мы получаем звонок: поздравляем, экзамены пройдены, но мест у нас нет.</p>
     </section>
@@ -890,9 +882,9 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The%20Heritage%20Private%20School%2C%20Palodia%2C%204549%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
+    <section class="op">
+      <h2>Отзыв автора</h2>
+      <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Больше всего нам нравится Heritage, но туда действительно сложно попасть. Надо подавать заявление не позже чем за год до предполагаемого поступления. Зато учёба комфортная, нагрузка и дисциплина сбалансированы.</p>
     </section>
     <div class="body">
@@ -930,14 +922,10 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=The%20Island%20Private%20School%2C%20%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D0%BE%D0%B9%20%D0%BA%D0%B0%D0%BC%D0%BF%D1%83%D1%81%2C%20Vangeriotissas%2095A%2C%20Palodia%2C%204549%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>В итоге мы выбрали эту школу. Её нам порекомендовала преподавательница из математического кружка, куда ходила дочь, — её мнению я доверяю, особенно хвалила преподавателей. При личном знакомстве школа тоже понравилась: современный кампус (хоть и в вагончиках), цифровой подход, интересные программы. Программа IB, с её дипломом можно поступать в европейские университеты; для дочери мы выбрали направление E&amp;T. Учатся на MacBook. Много дополнительных занятий, многие из них бесплатны. Основные занятия заканчиваются в 15:00, и у дочери остаётся время на танцы и собственную жизнь. Обучение недешёвое, но есть разные стипендии и даже возможность учиться бесплатно.</p>
-    </section>
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
       <p>Особенно подкупает индивидуальный подход, если ребёнку нужно особое внимание. Для маленьких детей вообще отлично!</p>
     </section>
     <div class="body">
@@ -1003,14 +991,10 @@
     </dl>
     <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Trinity%20Private%20School%2C%20Spyrou%20Kyprianou%20104%2C%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Средняя школа на карте ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Trinity%20Private%20School%2C%20Agiou%20Andreou%20340%E2%80%93342%2C%20Limassol%2C%20Cyprus" target="_blank" rel="noopener">Начальная школа на карте ↗</a></div>
     
-    <section class="op author">
-      <h2>Личное мнение</h2>
+    <section class="op">
+      <h2>Отзыв автора</h2>
       <p class="who">Автор City Compas летом 2026 года за две недели выбирал английскую школу для дочери (9 класс) в Лимассоле.</p>
       <p>Те, кто давно на острове, знают её историю. А когда они озвучили цену, я понял, что нам, наверно, не по пути.</p>
-    </section>
-    <section class="op parents">
-      <h2>Мнение знакомых родителей</h2>
-      <p class="who">Родители, чьи дети учатся в разных школах Кипра. Субъективный опыт.</p>
       <p>Современный ремонт и оборудование, хорошие педагоги, очень внимательное отношение к детям. Но большинство детей говорят по-русски, поэтому нет полного погружения в языковую среду. Попасть сюда значительно проще, чем в ту же Heritage.</p>
     </section>
     <div class="body">

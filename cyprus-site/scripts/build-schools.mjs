@@ -90,7 +90,7 @@ const CSS = `${ART_CSS}
     .op { margin-top: 22px; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); border-radius: 6px; }
     .op h2 { font: 700 1.35rem/1.1 var(--display); margin: 0; }
     .op .who { margin: 4px 0 10px; color: var(--muted); font-size: .88rem; }
-    .op p { margin: 0; }
+    .op p { margin: 0 0 10px; } .op p:last-child { margin-bottom: 0; }
     .op.parents { border-left-color: var(--patina); }
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
@@ -128,7 +128,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
         <span class="top"><b>${esc(s.name)}</b><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
         <span class="where">${esc(where)}</span>
-        <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${showLang(f) ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${(s.opinions ?? []).some((o) => o.kind === 'author') ? '<span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span>' : ''}${(s.opinions ?? []).some((o) => o.kind === 'parents') ? '<span class="tag" title="В карточке — мнение знакомых родителей, чьи дети учатся в разных школах">Отзыв родителей</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
+        <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${showLang(f) ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
       </a></li>`; };
 
   const facts = (s) => `
@@ -142,12 +142,16 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       ${s.website ? `<dt>Сайт</dt><dd><a href="${esc(s.website)}" target="_blank" rel="noopener">${esc(s.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a></dd>` : ''}
     </dl>`;
 
-  const opinions = (s) => (s.opinions ?? []).map((o) => `
-    <section class="op ${o.kind}">
-      <h2>${OPINION[o.kind][0]}</h2>
-      <p class="who">${OPINION[o.kind][1]}</p>
-      <p>${esc(o.text)}</p>
-    </section>`).join('');
+  // Все мнения из статьи владельца — одним блоком «Отзыв автора» (DEC-W70): сначала его впечатления, затем мнение знакомых родителей.
+  const opinions = (s) => {
+    const ops = [...(s.opinions ?? [])].sort((a, b) => (a.kind === 'author' ? -1 : 1) - (b.kind === 'author' ? -1 : 1));
+    return ops.length ? `
+    <section class="op">
+      <h2>Отзыв автора</h2>
+      <p class="who">${OPINION.author[1]}</p>
+      ${ops.map((o) => `<p>${esc(o.text)}</p>`).join('\n      ')}
+    </section>` : '';
+  };
 
   const detail = (s, artifact) => {
     const others = list.filter((x) => x.city === s.city && x.slug !== s.slug);
@@ -167,7 +171,7 @@ ${render(s.body)}
   };
 
   const intro = `<h1>Частные школы Кипра</h1>
-    <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метки «Отзыв автора» и «Отзыв родителей» — у школ, где в карточке есть личные впечатления автора City Compas или знакомых родителей.</p>`;
+    <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter((c) => counts[c]).map((c) => `
       <button class="chip" type="button" data-city="${CITY_SLUG[c]}" aria-pressed="false">${esc(c)} <small>${counts[c]}</small></button>`).join('')}
