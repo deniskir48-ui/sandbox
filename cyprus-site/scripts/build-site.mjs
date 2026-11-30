@@ -227,9 +227,9 @@ const AFISHA = {
 const PAGES = [AFISHA, XMAS];
 // Раздел «Статьи» строит scripts/build-articles.mjs (DEC-W55); здесь — только вкладка и ссылка в подвале.
 const ARTICLES = { nav: 'Статьи', tab: 'Статьи', tabIcon: 'book', path: '/cyprus/articles/', artifactUrl: null };
-// Каталог (DEC-W71) — основной раздел: школы и дальше компании; в превью ведёт на превью каталога школ.
-const CATALOG = { nav: 'Каталог', tab: 'Каталог', tabIcon: 'grid', path: '/cyprus/catalog/', artifactUrl: 'https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t' };
-const NAV = [...PAGES, CATALOG, ARTICLES];
+// Гид (DEC-W71, W72) — основной раздел: школы и дальше компании; в превью ведёт на превью главной Гида.
+const GUIDE = { nav: 'Гид по Кипру', tab: 'Гид', tabIcon: 'grid', path: '/cyprus/guide/', artifactUrl: 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J' };
+const NAV = [...PAGES, GUIDE, ARTICLES];
 // Облик «Медь и афишная тумба» (DEC-W51): поверх основных стилей; proto: false в buildPage вернёт прежний тёмный облик.
 const PROTO_CSS = `
     /* Облик «Медь и афишная тумба» (DEC-W51).
@@ -1083,7 +1083,7 @@ fs.cpSync(path.resolve('static'), SITE_DIR, { recursive: true });
 const { buildArticles } = await import('./build-articles.mjs');
 buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/article.html') });
 const { buildSchools } = await import('./build-schools.mjs');
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/schools.html') });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html') });
 fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   `/ ${AFISHA.path} 302`, `/cyprus ${AFISHA.path} 302`, `/cyprus/ ${AFISHA.path} 302`, `/afisha ${AFISHA.path} 302`, `/afisha/ ${AFISHA.path} 302`,
   `/christmas ${XMAS.path} 302`, `/christmas/ ${XMAS.path} 302`,
@@ -1091,8 +1091,9 @@ fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   '/green-points /cyprus/articles/green-points/ 301', '/green-points/ /cyprus/articles/green-points/ 301',
   '/cyprus/green-points /cyprus/articles/green-points/ 301', '/cyprus/green-points/ /cyprus/articles/green-points/ 301',
   '/articles /cyprus/articles/ 302', '/articles/ /cyprus/articles/ 302',
-  '/catalog /cyprus/catalog/ 302', '/catalog/ /cyprus/catalog/ 302', '/schools /cyprus/catalog/private-schools/ 302', '/schools/ /cyprus/catalog/private-schools/ 302',
-  '/cyprus/schools/* /cyprus/catalog/private-schools/:splat 301', '/cyprus/articles/private-schools /cyprus/catalog/private-schools/ 301', '/cyprus/articles/private-schools/ /cyprus/catalog/private-schools/ 301',
+  '/guide /cyprus/guide/ 302', '/guide/ /cyprus/guide/ 302', '/catalog /cyprus/guide/ 302', '/catalog/ /cyprus/guide/ 302',
+  '/schools /cyprus/guide/private-schools/ 302', '/schools/ /cyprus/guide/private-schools/ 302', '/cyprus/catalog/* /cyprus/guide/:splat 301',
+  '/cyprus/schools/* /cyprus/guide/private-schools/:splat 301', '/cyprus/articles/private-schools /cyprus/guide/private-schools/ 301', '/cyprus/articles/private-schools/ /cyprus/guide/private-schools/ 301',
   // Статья про машину получила короткий адрес buy-used-car (DEC-W57).
   '/cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre /cyprus/articles/buy-used-car/ 301', '/cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre/ /cyprus/articles/buy-used-car/ 301', '',
 ].join('\n'));

@@ -1,5 +1,5 @@
 /**
- * Каталог частных школ (DEC-W61, W71): /cyprus/catalog/private-schools/ — список с фильтрами, /cyprus/catalog/private-schools/<slug>/ — карточка школы; /cyprus/catalog/ — главная каталога.
+ * Гид и каталог частных школ (DEC-W61, W71, W72): /cyprus/guide/ — главная Гида, /cyprus/guide/private-schools/ — школы с фильтрами, /cyprus/guide/private-schools/<slug>/ — карточка школы.
  * Источник — src/content/schools/*.md: в шапке краткие данные для плитки (город, возраст, язык, программа, плата, сайт),
  * мнения (opinions: author — личное мнение автора City Compas, parents — мнение знакомых родителей), в тексте — полная карточка
  * из исследования владельца с ссылками на источники. Публикуются только status: published. Облик — как у статей (DEC-W51).
@@ -12,9 +12,16 @@ import { render, CSS as ART_CSS, pageKit } from './build-articles.mjs';
 import { facets, PROGRAMS, LANGS, PRICES } from './school-facets.mjs';
 
 const DIR = path.resolve('src/content/schools');
-// Каталог — основной раздел сайта (DEC-W71): /cyprus/catalog/ — разделы, школы — категория «Образование → Частные школы».
-const HUB = '/cyprus/catalog/';
-const IDX = '/cyprus/catalog/private-schools/';
+// Гид — основной раздел сайта (DEC-W71, W72): /cyprus/guide/ — разделы, школы — категория «Образование → Частные школы».
+const HUB = '/cyprus/guide/';
+// Превью в Claude: главная Гида и каталог школ — отдельные артефакты, ссылки между ними.
+const GUIDE_ART = 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J';
+const SCHOOLS_ART = 'https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t';
+// Разделы Гида — из src/data/taxonomy.ts (тот же список, что у основного сайта на Astro).
+const SECTIONS = (() => { const t = fs.readFileSync(path.resolve('src/data/taxonomy.ts'), 'utf8');
+  const arr = t.slice(t.indexOf('export const SECTIONS'), t.indexOf('];', t.indexOf('export const SECTIONS')) + 1).replace(/^export const SECTIONS[^=]*=\s*/, '');
+  return Function(`return ${arr}`)(); })();
+const IDX = '/cyprus/guide/private-schools/';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
 const CITY_SLUG = { 'Лимассол': 'limassol', 'Никосия': 'nicosia', 'Ларнака': 'larnaca', 'Пафос': 'paphos', 'Паралимни': 'paralimni' };
 const CITY_IN = { 'Лимассол': 'в Лимассоле', 'Никосия': 'в Никосии', 'Ларнака': 'в Ларнаке', 'Пафос': 'в Пафосе', 'Паралимни': 'в Паралимни' };
@@ -97,10 +104,14 @@ const CSS = `${ART_CSS}
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    .sec { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; color: var(--muted); }
+    .gsec h2 { font: 700 1.6rem/1.1 var(--display); margin: 30px 0 0; }
+    .gsoon { margin-top: 40px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+    .gsoon h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 10px; color: var(--muted); }
+    .gsoon ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 20px; }
+    .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
 `;
 
-export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut }) {
+export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut, guideOut }) {
   const list = loadSchools();
   const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS });
   const counts = Object.fromEntries(CITIES.map((c) => [c, list.filter((s) => s.city === c).length]));
@@ -160,7 +171,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = list.filter((x) => x.city === s.city && x.slug !== s.slug);
     const link = (x) => (artifact ? `#s-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? '#' : HUB}">Каталог</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
     <h1>${esc(s.name)}</h1>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || 'Нет в реестре частных школ Минобразования')}. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>` : ''}
     ${facts(s)}
@@ -173,7 +184,7 @@ ${render(s.body)}
     ${others.length ? `<nav class="more" aria-label="Другие школы"><h2>Ещё школы ${CITY_IN[s.city]}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
-  const intro = `<p class="crumb"><a href="${HUB}">Каталог</a> · Образование</p>
+  const intro = `<p class="crumb"><a href="${HUB}">Гид</a> · Образование</p>
     <h1>Частные школы Кипра</h1>
     <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
@@ -254,24 +265,42 @@ ${filterJs(false)}
 `;
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
-  // Главная каталога: разделы и категории, в которых уже есть карточки (пока — частные школы).
+  // Главная Гида (DEC-W72): все разделы из src/data/taxonomy.ts; готовые категории — ссылками с числом карточек, остальные — «Готовим».
+  const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX } };
+  const hubPage = (artifact) => {
+    const href = (c) => (artifact ? SCHOOLS_ART : live[c].href);
+    const ready = SECTIONS.filter((sec) => sec.categories.some((c) => live[c.slug]));
+    const soon = SECTIONS.filter((sec) => !sec.categories.some((c) => live[c.slug]));
+    return `
+  <main class="idx guide">
+    <h1>Гид по Кипру</h1>
+    <p class="lead">Проверенные школы, компании и сервисы Кипра на русском: что они делают, сколько стоят, где находятся — со ссылками на официальные источники. Гид растёт: разделы добавляются по мере проверки.</p>
+    ${ready.map((sec) => `<section class="gsec">
+      <h2>${esc(sec.title)}</h2>
+      <ul class="list">${sec.categories.filter((c) => live[c.slug]).map((c) => `
+        <li><a href="${href(c.slug)}"><b>${esc(c.title)}</b><span>${esc(live[c.slug].text)}</span><small>Фильтры по городу, возрасту, программе, языку и цене</small></a></li>`).join('')}
+      </ul>
+    </section>`).join('')}
+    <section class="gsoon" aria-labelledby="soon">
+      <h2 id="soon">Готовим</h2>
+      <ul>${soon.map((sec) => `<li><b>${esc(sec.title)}</b><span>${esc(sec.intro)}</span></li>`).join('')}${ready.flatMap((sec) => sec.categories.filter((c) => !live[c.slug]).map((c) => `<li><b>${esc(c.title)}</b><span>${esc(sec.title)}</span></li>`)).join('')}
+      </ul>
+    </section>
+  </main>`;
+  };
   const hubUrl = `${SITE_URL}${HUB}`, sh = shell(HUB, false);
-  const hub = `${head({ title: 'Каталог: школы, услуги и компании Кипра', description: 'Проверенный каталог City Compas: частные школы Кипра с программами, ценами и источниками; дальше — другие разделы.', url: hubUrl, image: `${idxUrl}og.png`, type: 'website' })}
+  const hub = `${head({ title: 'Гид по Кипру: школы, компании и сервисы', description: 'Проверенный гид City Compas: частные школы Кипра с программами, ценами и источниками; скоро — автомобили, недвижимость, медицина и другие разделы.', url: hubUrl, image: `${hubUrl}og.png`, type: 'website' })}
 <div class="wrap">
-  ${sh.top}
-  <main class="idx">
-    <h1>Каталог</h1>
-    <p class="lead">Проверенные карточки школ, компаний и услуг Кипра — с ценами, адресами и ссылками на источники.</p>
-    <h2 class="sec">Образование</h2>
-    <ul class="list">
-      <li><a href="${IDX}"><b>Частные школы</b><span>${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения и плата на 2026/27.</span><small>Фильтры по городу, возрасту, программе, языку и цене</small></a></li>
-    </ul>
-  </main>
+  ${sh.top}${hubPage(false)}
   ${sh.foot}
 </div>
 </body>
 </html>
 `;
+  if (guideOut) {
+    const sg = shell(HUB, true);
+    fs.writeFileSync(guideOut, `<title>Гид по Кипру</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n${fonts}\n<style>${CSS}</style>\n<div class="wrap">\n  ${sg.top}${hubPage(true)}\n  ${sg.foot}\n</div>\n`);
+  }
   fs.mkdirSync(path.join(SITE_DIR, HUB), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, HUB, 'index.html'), hub);
   for (const s of list) {

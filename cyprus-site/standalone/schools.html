@@ -137,15 +137,19 @@
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    .sec { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; color: var(--muted); }
+    .gsec h2 { font: 700 1.6rem/1.1 var(--display); margin: 30px 0 0; }
+    .gsoon { margin-top: 40px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+    .gsoon h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 10px; color: var(--muted); }
+    .gsoon ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 20px; }
+    .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
 </style>
 <div class="wrap">
   <nav class="topbar" aria-label="Разделы">
     <a class="tb-brand" aria-label="City Compas" href="https://citycompas.com/cyprus/afisha/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg><span>City Compas</span></a>
-    <div class="tabs"><a href="https://citycompas.com/cyprus/afisha/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/></svg>Афиша</a><a href="https://citycompas.com/cyprus/christmas/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 7.5 9H10l-4 5.5h3.5L5 20h14l-4.5-5.5H18L14 9h2.5zM12 20v2"/></svg>Рождество</a><a href="https://citycompas.com/cyprus/catalog/" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Каталог</a><a href="https://citycompas.com/cyprus/articles/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Статьи</a></div>
+    <div class="tabs"><a href="https://citycompas.com/cyprus/afisha/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/></svg>Афиша</a><a href="https://citycompas.com/cyprus/christmas/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 7.5 9H10l-4 5.5h3.5L5 20h14l-4.5-5.5H18L14 9h2.5zM12 20v2"/></svg>Рождество</a><a href="https://citycompas.com/cyprus/guide/" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Гид</a><a href="https://citycompas.com/cyprus/articles/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Статьи</a></div>
   </nav>
   <main class="sch" id="list">
-    <p class="crumb"><a href="/cyprus/catalog/">Каталог</a> · Образование</p>
+    <p class="crumb"><a href="/cyprus/guide/">Гид</a> · Образование</p>
     <h1>Частные школы Кипра</h1>
     <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>
     <div class="chips" role="group" aria-label="Город">
@@ -410,7 +414,7 @@
     </section>
   </main>
   <main class="art detail" id="s-american-academy-limassol" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>American Academy Limassol</h1>
     
     
@@ -467,7 +471,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-foleys-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Foley&#39;s School</h1>
     
     
@@ -508,7 +512,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-golden-oak-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Golden Oak Private School</h1>
     
     
@@ -540,7 +544,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-ican-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>ICan School</h1>
     
     
@@ -572,7 +576,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-ims-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>IMS Private School</h1>
     
     
@@ -607,7 +611,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-lighthouse-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Lighthouse Private School</h1>
     
     
@@ -642,7 +646,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-lycee-franco-chypriote-limassol" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Lycée franco-chypriote — Лимассол</h1>
     
     
@@ -669,7 +673,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-morfosis-limassol" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Morfosis</h1>
     
     
@@ -704,7 +708,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-pascal-lemesos" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>PASCAL Lemesos</h1>
     
     
@@ -753,7 +757,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-silverline-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Silverline Private School</h1>
     
     
@@ -789,7 +793,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-st-marys-school-limassol" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>St Mary&#39;s School / Agia Maria</h1>
     
     
@@ -821,7 +825,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-grammar-school-limassol" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>The Grammar School Limassol</h1>
     
     
@@ -869,7 +873,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-heritage-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>The Heritage Private School</h1>
     
     
@@ -909,7 +913,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-island-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>The Island Private School</h1>
     
     
@@ -947,7 +951,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-logos-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>The Logos School of English Education</h1>
     
     
@@ -978,7 +982,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-trinity-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Trinity Private School</h1>
     
     
@@ -1022,7 +1026,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-to-kryfo-scholeio" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>То Крифо Схолио (Το Κρυφό Σχολειό)</h1>
     
     
@@ -1049,7 +1053,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-pupils-of-pythagoras" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Ученики Пифагора</h1>
     
     
@@ -1076,7 +1080,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-neo-study">Neo Study</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-neo-study" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Neo Study</h1>
     <p class="note">Не частная школа из реестра Минобразования: иностранная аттестация. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>
     
@@ -1106,7 +1110,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-krila-wings">Крила / Wings</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-krila-wings" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Крила / Wings</h1>
     <p class="note">Не частная школа из реестра Минобразования: украинская программа. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>
     
@@ -1132,7 +1136,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Лимассоле</h2><ul><li><a href="#s-american-academy-limassol">American Academy Limassol</a></li><li><a href="#s-foleys-school">Foley&#39;s School</a></li><li><a href="#s-golden-oak-private-school">Golden Oak Private School</a></li><li><a href="#s-ican-school">ICan School</a></li><li><a href="#s-ims-private-school">IMS Private School</a></li><li><a href="#s-lighthouse-private-school">Lighthouse Private School</a></li><li><a href="#s-lycee-franco-chypriote-limassol">Lycée franco-chypriote — Лимассол</a></li><li><a href="#s-morfosis-limassol">Morfosis</a></li><li><a href="#s-pascal-lemesos">PASCAL Lemesos</a></li><li><a href="#s-silverline-private-school">Silverline Private School</a></li><li><a href="#s-st-marys-school-limassol">St Mary&#39;s School / Agia Maria</a></li><li><a href="#s-grammar-school-limassol">The Grammar School Limassol</a></li><li><a href="#s-heritage-private-school">The Heritage Private School</a></li><li><a href="#s-island-private-school">The Island Private School</a></li><li><a href="#s-logos-school">The Logos School of English Education</a></li><li><a href="#s-trinity-private-school">Trinity Private School</a></li><li><a href="#s-to-kryfo-scholeio">То Крифо Схолио (Το Κρυφό Σχολειό)</a></li><li><a href="#s-pupils-of-pythagoras">Ученики Пифагора</a></li><li><a href="#s-neo-study">Neo Study</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-american-academy-nicosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>American Academy Nicosia</h1>
     
     
@@ -1162,7 +1166,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-aisc" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>American International School in Cyprus (AISC)</h1>
     
     
@@ -1190,7 +1194,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-forum-private-greek-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Forum Private Greek School</h1>
     
     
@@ -1215,7 +1219,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-isn-international-school-of-nicosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>International School of Nicosia (ISN)</h1>
     
     
@@ -1242,7 +1246,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-kasa-high-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>KASA High School</h1>
     
     
@@ -1269,7 +1273,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-lycee-franco-chypriote-nicosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Lycée franco-chypriote — Никосия</h1>
     
     
@@ -1296,7 +1300,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-morningside-montessori" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Morningside Montessori Elementary</h1>
     
     
@@ -1321,7 +1325,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-new-hope-special-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>New Hope</h1>
     
     
@@ -1348,7 +1352,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-olympion" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Olympion</h1>
     
     
@@ -1375,7 +1379,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-pascal-lefkosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>PASCAL Lefkosia</h1>
     
     
@@ -1403,7 +1407,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-terra-santa-college" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Terra Santa College</h1>
     
     
@@ -1430,7 +1434,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-english-school-nicosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>The English School</h1>
     
     
@@ -1463,7 +1467,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-falcon-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>The Falcon School</h1>
     
     
@@ -1490,7 +1494,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-gc-school-of-careers" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>The G C School of Careers</h1>
     
     
@@ -1526,7 +1530,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-grammar-school-nicosia" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>The Grammar School и Grammar Junior School</h1>
     
     
@@ -1556,7 +1560,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-the-junior-and-senior-school">The Junior and Senior School (TJS)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-the-junior-and-senior-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>The Junior and Senior School (TJS)</h1>
     
     
@@ -1593,7 +1597,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Никосии</h2><ul><li><a href="#s-american-academy-nicosia">American Academy Nicosia</a></li><li><a href="#s-aisc">American International School in Cyprus (AISC)</a></li><li><a href="#s-forum-private-greek-school">Forum Private Greek School</a></li><li><a href="#s-isn-international-school-of-nicosia">International School of Nicosia (ISN)</a></li><li><a href="#s-kasa-high-school">KASA High School</a></li><li><a href="#s-lycee-franco-chypriote-nicosia">Lycée franco-chypriote — Никосия</a></li><li><a href="#s-morningside-montessori">Morningside Montessori Elementary</a></li><li><a href="#s-new-hope-special-school">New Hope</a></li><li><a href="#s-olympion">Olympion</a></li><li><a href="#s-pascal-lefkosia">PASCAL Lefkosia</a></li><li><a href="#s-terra-santa-college">Terra Santa College</a></li><li><a href="#s-english-school-nicosia">The English School</a></li><li><a href="#s-falcon-school">The Falcon School</a></li><li><a href="#s-gc-school-of-careers">The G C School of Careers</a></li><li><a href="#s-grammar-school-nicosia">The Grammar School и Grammar Junior School</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-american-academy-larnaca" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>American Academy Larnaca</h1>
     
     
@@ -1623,7 +1627,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Ларнаке</h2><ul><li><a href="#s-med-high">Med High</a></li><li><a href="#s-aclm-montessori-campus-larnaca">Montessori Campus Larnaca (ACLM)</a></li><li><a href="#s-pascal-larnaka">PASCAL Larnaka</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-med-high" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Med High</h1>
     
     
@@ -1652,7 +1656,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Ларнаке</h2><ul><li><a href="#s-american-academy-larnaca">American Academy Larnaca</a></li><li><a href="#s-aclm-montessori-campus-larnaca">Montessori Campus Larnaca (ACLM)</a></li><li><a href="#s-pascal-larnaka">PASCAL Larnaka</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-aclm-montessori-campus-larnaca" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Montessori Campus Larnaca (ACLM)</h1>
     
     
@@ -1680,7 +1684,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Ларнаке</h2><ul><li><a href="#s-american-academy-larnaca">American Academy Larnaca</a></li><li><a href="#s-med-high">Med High</a></li><li><a href="#s-pascal-larnaka">PASCAL Larnaka</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-pascal-larnaka" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>PASCAL Larnaka</h1>
     
     
@@ -1708,7 +1712,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Ларнаке</h2><ul><li><a href="#s-american-academy-larnaca">American Academy Larnaca</a></li><li><a href="#s-med-high">Med High</a></li><li><a href="#s-aclm-montessori-campus-larnaca">Montessori Campus Larnaca (ACLM)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-aspire-private-british-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Aspire Private British School</h1>
     
     
@@ -1736,7 +1740,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-lumio-private-school">Lumio Private School</a></li><li><a href="#s-international-school-of-paphos">The International School of Paphos</a></li><li><a href="#s-tlc-private-school">TLC Private School</a></li><li><a href="#s-morfosis-paphos">Morfosis — Пафос</a></li><li><a href="#s-erudit-paphos">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-lumio-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Lumio Private School</h1>
     
     
@@ -1765,7 +1769,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-aspire-private-british-school">Aspire Private British School</a></li><li><a href="#s-international-school-of-paphos">The International School of Paphos</a></li><li><a href="#s-tlc-private-school">TLC Private School</a></li><li><a href="#s-morfosis-paphos">Morfosis — Пафос</a></li><li><a href="#s-erudit-paphos">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-international-school-of-paphos" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>The International School of Paphos</h1>
     
     
@@ -1797,7 +1801,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-aspire-private-british-school">Aspire Private British School</a></li><li><a href="#s-lumio-private-school">Lumio Private School</a></li><li><a href="#s-tlc-private-school">TLC Private School</a></li><li><a href="#s-morfosis-paphos">Morfosis — Пафос</a></li><li><a href="#s-erudit-paphos">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-tlc-private-school" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>TLC Private School</h1>
     
     
@@ -1839,7 +1843,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-aspire-private-british-school">Aspire Private British School</a></li><li><a href="#s-lumio-private-school">Lumio Private School</a></li><li><a href="#s-international-school-of-paphos">The International School of Paphos</a></li><li><a href="#s-morfosis-paphos">Morfosis — Пафос</a></li><li><a href="#s-erudit-paphos">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-morfosis-paphos" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Morfosis — Пафос</h1>
     <p class="note">Отдельной записи по этому адресу в реестрах частных школ нет. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>
     
@@ -1865,7 +1869,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-aspire-private-british-school">Aspire Private British School</a></li><li><a href="#s-lumio-private-school">Lumio Private School</a></li><li><a href="#s-international-school-of-paphos">The International School of Paphos</a></li><li><a href="#s-tlc-private-school">TLC Private School</a></li><li><a href="#s-erudit-paphos">Эрудит (ROSIKON ERUDIT)</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-erudit-paphos" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Эрудит (ROSIKON ERUDIT)</h1>
     <p class="note">Учебный центр, а не школа: в реестре частных учебных центров. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>
     
@@ -1891,7 +1895,7 @@
     <nav class="more" aria-label="Другие школы"><h2>Ещё школы в Пафосе</h2><ul><li><a href="#s-aspire-private-british-school">Aspire Private British School</a></li><li><a href="#s-lumio-private-school">Lumio Private School</a></li><li><a href="#s-international-school-of-paphos">The International School of Paphos</a></li><li><a href="#s-tlc-private-school">TLC Private School</a></li><li><a href="#s-morfosis-paphos">Morfosis — Пафос</a></li></ul></nav>
   </main>
   <main class="art detail" id="s-xenion" hidden>
-    <p class="crumb"><a href="#">Каталог</a> · <a href="#">Частные школы</a> · <a href="#city-paralimni">Паралимни</a></p>
+    <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Частные школы</a> · <a href="#city-paralimni">Паралимни</a></p>
     <h1>Xenion</h1>
     
     
@@ -1926,7 +1930,7 @@
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
     <span>City Compas — гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>
-    <nav class="fnav" aria-label="Разделы сайта"><a href="https://citycompas.com/cyprus/afisha/">Афиша</a><a href="https://citycompas.com/cyprus/christmas/">Рождество на Кипре</a><span>Каталог</span><a href="https://citycompas.com/cyprus/articles/">Статьи</a></nav>
+    <nav class="fnav" aria-label="Разделы сайта"><a href="https://citycompas.com/cyprus/afisha/">Афиша</a><a href="https://citycompas.com/cyprus/christmas/">Рождество на Кипре</a><span>Гид по Кипру</span><a href="https://citycompas.com/cyprus/articles/">Статьи</a></nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>

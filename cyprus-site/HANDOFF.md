@@ -24,7 +24,7 @@
 - `scripts/import-digest.py` + `scripts/week-fixes/<понедельник>.json` — импорт недели из полного отбора и правки по проверке.
 - `scripts/enrich-apply.py` — подробности со страниц событий (описание, адрес, цена…).
 - `scripts/og-image.cjs` — картинки-превью для соцсетей.
-- `src/content/schools/*.md` — каталог частных школ (раздел «Каталог»: `/cyprus/catalog/private-schools/`, `scripts/build-schools.mjs`; импорт из документа исследования — `scripts/import-schools-doc.py`).
+- `src/content/schools/*.md` — каталог частных школ (раздел «Гид»: главная `/cyprus/guide/`, школы `/cyprus/guide/private-schools/`, `scripts/build-schools.mjs`; импорт из документа исследования — `scripts/import-schools-doc.py`).
 - `src/content/articles/*.md` — статьи; на сайт попадают только `status: published` (`scripts/build-articles.mjs`).
 - `static/` — страницы, сделанные вручную (Green Points — `static/cyprus/articles/green-points/`); копируются в сайт как есть при сборке.
 - `standalone/citycompas-site.zip` — последняя собранная версия сайта, готовая к загрузке.
