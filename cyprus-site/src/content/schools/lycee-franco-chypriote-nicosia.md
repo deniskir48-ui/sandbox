@@ -3,6 +3,7 @@ name: "Lycée franco-chypriote — Никосия"
 status: published
 city: "Никосия"
 area: "Аглантзия"
+address: "Konstantinou Kavafi 20, Aglantzia"
 ages: "3–18"
 language: "французский и греческий"
 programme: "французская программа до бакалавриата (AEFE)"

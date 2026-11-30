@@ -3,6 +3,7 @@ name: "St Mary's School / Agia Maria"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Griva Digeni 1A, Limassol"
 ages: "6–18"
 language: "английский или греческий"
 programme: "начальная и средняя школа"

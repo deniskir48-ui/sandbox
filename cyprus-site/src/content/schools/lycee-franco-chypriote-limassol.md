@@ -3,6 +3,7 @@ name: "Lycée franco-chypriote — Лимассол"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Ptolemeon & Vragadinou, 3041 Limassol"
 ages: "3–11"
 language: "французский"
 programme: "французская программа (AEFE)"

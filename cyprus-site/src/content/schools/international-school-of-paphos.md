@@ -3,6 +3,7 @@ name: "The International School of Paphos"
 status: published
 city: "Пафос"
 area: "Анаваргос"
+address: "100 Aristotelous Savva Avenue, Anavargos"
 ages: "2,5–18"
 language: "английский"
 programme: "британская программа, IGCSE, A Level, Apolytirion"

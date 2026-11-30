@@ -3,6 +3,7 @@ name: "Olympion"
 status: published
 city: "Никосия"
 area: "Палиометохо"
+address: "25 Martiou 85, 2682 Palaiometocho"
 ages: "6–18"
 language: "греческий"
 programme: "государственная программа"

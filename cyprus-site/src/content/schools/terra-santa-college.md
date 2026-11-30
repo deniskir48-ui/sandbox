@@ -3,6 +3,7 @@ name: "Terra Santa College"
 status: published
 city: "Никосия"
 area: "Акрополис"
+address: "Lykourgou 12, Akropoli, Nicosia"
 ages: "0–18"
 language: "греческий (в лицее есть английское отделение)"
 programme: "государственная программа"

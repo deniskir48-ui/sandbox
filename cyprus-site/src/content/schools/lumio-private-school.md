@@ -3,6 +3,7 @@ name: "Lumio Private School"
 status: published
 city: "Пафос"
 area: "Ахелия"
+address: "1 Academias Street, Acheleia"
 ages: "6–18"
 language: "английский"
 programme: "Cambridge Primary, IB MYP и DP"

@@ -3,6 +3,7 @@ name: "The G C School of Careers"
 status: published
 city: "Никосия"
 area: "Строволос и Акрополис"
+address: "Средняя школа, Строволос: Steliou Hadjipetri 96, Strovolos; Начальные школы, Акрополис: Terra Santa 6–8, Akropolis, 2001 Nicosia"
 ages: "3–18"
 language: "английский (есть греческая начальная школа)"
 programme: "IGCSE, A Level, Apolytirion"

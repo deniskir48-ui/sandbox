@@ -3,6 +3,7 @@ name: "The Falcon School"
 status: published
 city: "Никосия"
 area: "Строволос"
+address: "Nicos Ierides 1, Strovolos"
 ages: "4–18"
 language: "английский"
 programme: "IB MYP (DP — кандидат)"

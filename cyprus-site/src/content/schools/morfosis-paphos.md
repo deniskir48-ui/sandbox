@@ -3,6 +3,7 @@ name: "Morfosis — Пафос"
 status: published
 city: "Пафос"
 area: "Пафос"
+address: "Thetidos 4, 8027 Paphos"
 ages: "6–18"
 language: "русский"
 programme: "программа РФ"

@@ -3,6 +3,7 @@ name: "Ученики Пифагора"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Pafou 6, Limassol"
 ages: "6–18"
 language: "русский"
 programme: "начальная и средняя школа"

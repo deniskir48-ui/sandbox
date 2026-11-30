@@ -3,6 +3,7 @@ name: "Aspire Private British School"
 status: published
 city: "Пафос"
 area: "Пафос"
+address: "Tombs of the Kings Avenue, 8046 Paphos"
 ages: "4–18"
 language: "английский"
 programme: "британская программа, GCSE/IGCSE, A Level"

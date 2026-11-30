@@ -3,6 +3,7 @@ name: "Morfosis"
 status: published
 city: "Лимассол"
 area: "Лимассол и Колосси"
+address: "Средняя школа, Лимассол: Dimitri Liperti 12, Limassol; Начальная школа, Колосси: Kozanis 30, Kolossi"
 ages: "6–18"
 language: "русский"
 programme: "программа РФ, английский и греческий"

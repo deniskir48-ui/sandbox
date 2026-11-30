@@ -3,6 +3,7 @@ name: "Golden Oak Private School"
 status: published
 city: "Лимассол"
 area: "Агиос Афанасиос"
+address: "Nikis Avenue 30, Agios Athanasios, Limassol"
 ages: "3–11"
 language: "английский"
 programme: "Монтессори в детском саду, Cambridge Primary"

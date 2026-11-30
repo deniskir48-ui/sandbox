@@ -3,6 +3,7 @@ name: "American International School in Cyprus (AISC)"
 status: published
 city: "Никосия"
 area: "Никосия"
+address: "Kassos 11, 1086 Nicosia"
 ages: "3–18"
 language: "английский"
 programme: "американская программа, IB DP"

@@ -3,6 +3,7 @@ name: "Крила / Wings"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "14 Aleksandrou Papadiamanti, Limassol"
 ages: "6–10"
 language: "украинский"
 programme: "украинская начальная программа"

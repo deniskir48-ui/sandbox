@@ -3,6 +3,7 @@ name: "Forum Private Greek School"
 status: published
 city: "Никосия"
 area: "Нису"
+address: "Lemesou Avenue 290, 2571 Nisou"
 ages: "12–18"
 language: "греческий"
 programme: "государственная программа, Apolytirion"

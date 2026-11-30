@@ -3,6 +3,7 @@ name: "ICan School"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Iosif Broz Tito 24, Limassol"
 ages: "6–12"
 language: "английский"
 programme: "английская программа, русский как родной"

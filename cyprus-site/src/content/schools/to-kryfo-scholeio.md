@@ -3,6 +3,7 @@ name: "То Крифо Схолио (Το Κρυφό Σχολειό)"
 status: published
 city: "Лимассол"
 area: "Лаики Лефкотеа"
+address: "Agiou Fanouriou 34, Laiki Lefkothea, Limassol"
 ages: "6–12"
 language: "греческий"
 programme: "государственная программа, полный день"

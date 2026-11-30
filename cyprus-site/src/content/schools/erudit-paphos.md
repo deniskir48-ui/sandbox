@@ -3,6 +3,7 @@ name: "Эрудит (ROSIKON ERUDIT)"
 status: published
 city: "Пафос"
 area: "Пафос"
+address: "Neapoleos 19, Paphos"
 language: "русский"
 programme: "учебный центр и экстернат"
 registered: false

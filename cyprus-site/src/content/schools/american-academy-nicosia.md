@@ -3,6 +3,7 @@ name: "American Academy Nicosia"
 status: published
 city: "Никосия"
 area: "Агиос Андреас"
+address: "3A Michael Parides Street, Agios Andreas, Nicosia"
 ages: "3–19"
 language: "английский"
 programme: "британская программа, IGCSE, A Level"

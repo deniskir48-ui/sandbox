@@ -3,6 +3,7 @@ name: "PASCAL Larnaka"
 status: published
 city: "Ларнака"
 area: "Арадиппу"
+address: "Polytechniou 2, 7103 Aradippou"
 ages: "3–18"
 language: "английский"
 programme: "Cambridge Primary, IGCSE, A Level, IB DP"

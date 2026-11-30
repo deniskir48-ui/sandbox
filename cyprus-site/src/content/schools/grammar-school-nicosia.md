@@ -3,6 +3,7 @@ name: "The Grammar School и Grammar Junior School"
 status: published
 city: "Никосия"
 area: "Пано Дефтера"
+address: "Anthoupolis Highway, Pano Deftera"
 ages: "4–18"
 language: "английский"
 programme: "Pearson iPrimary, IGCSE, A Level"

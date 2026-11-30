@@ -3,6 +3,7 @@ name: "American Academy Larnaca"
 status: published
 city: "Ларнака"
 area: "Ларнака"
+address: "Grigori Afxentiou Avenue 32, Larnaca"
 ages: "2–18"
 language: "английский (есть греческое направление)"
 programme: "GCSE/IGCSE, A Level, Apolytirion"

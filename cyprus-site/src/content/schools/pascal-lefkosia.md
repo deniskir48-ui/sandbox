@@ -3,6 +3,7 @@ name: "PASCAL Lefkosia"
 status: published
 city: "Никосия"
 area: "Лакатамия"
+address: "Kopegchagis 177, Lakatamia"
 ages: "3–18"
 language: "английский (есть греческое отделение)"
 programme: "Cambridge Primary, IGCSE, A Level, IB DP; есть пансион"

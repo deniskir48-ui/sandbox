@@ -3,6 +3,7 @@ name: "Morningside Montessori Elementary"
 status: published
 city: "Никосия"
 area: "Латсия"
+address: "Makedonias 90, 2238 Latsia"
 ages: "6–12"
 language: "английский"
 programme: "Монтессори"

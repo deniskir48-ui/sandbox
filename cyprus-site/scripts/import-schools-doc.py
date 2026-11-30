@@ -123,7 +123,9 @@ def main():
         # Школа из нескольких ступеней/кампусов в одном городе — одна карточка, части под своими подзаголовками.
         parts = m["i"] if isinstance(m["i"], list) else [(m["i"], None)]
         bodies, addresses, phones = [], [], []
-        for idx, label in parts:
+        extra = m.get("addr")
+        extra = extra if isinstance(extra, list) else [extra] * len(parts)
+        for n, (idx, label) in enumerate(parts):
             title, body = cards[idx].split("\n", 1)
             body = body.strip()
             first, _, rest = body.partition("\n\n")
@@ -134,6 +136,8 @@ def main():
                 if a: addresses.append(f"{label}: {a}" if label else a)
                 if ph: phones.append(f"{label}: {ph}" if label else ph)
                 body = rest
+            elif extra[n]:  # адрес из таблицы, если в карточке нет строки «Проверено · адрес · телефон»
+                addresses.append(f"{label}: {extra[n]}" if label else extra[n])
             body = heads(body)
             if label:
                 body = f"## {label}\n\n" + re.sub(r"^## ", "### ", body, flags=re.M)

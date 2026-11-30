@@ -3,6 +3,7 @@ name: "KASA High School"
 status: published
 city: "Никосия"
 area: "Никосия"
+address: "Theophani Theodotou 18, Nicosia"
 ages: "15–18"
 language: "английский"
 programme: "Years 10–12, школьный аттестат; много иностранных учеников"

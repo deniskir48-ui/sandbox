@@ -88,6 +88,12 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const counts = Object.fromEntries(CITIES.map((c) => [c, list.filter((s) => s.city === c).length]));
   // У школы из нескольких кампусов адреса и телефоны идут через «; » с подписью кампуса — каждая строка отдельно, на карте — первый адрес.
   const first = (a) => (a || '').split('; ')[0].replace(/^[^:]+: /, '');
+  // Кнопка карты на каждый кампус: «Начальная школа на карте», если адресов несколько.
+  const maps = (s) => {
+    const list = (s.address || '').split('; ').filter(Boolean).map((a) => { const m = a.match(/^([^:]+): (.+)$/); return m ? [m[1], m[2]] : [null, a]; });
+    if (list.length < 2) return `<a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a>`;
+    return list.map(([label, a]) => `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name.split(' — ')[0]}, ${a.replace(/ по реестру$/, '')}, Cyprus`)}" target="_blank" rel="noopener">${esc((label || 'Адрес').split(', ')[0])} на карте ↗</a>`).join('');
+  };
   const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name.split(' — ')[0]}, ${first(s.address) || s.area}, Cyprus`)}`;
   const tel = (p) => { const m = p.match(/\+357[\d ]*\d/); return m ? `${esc(p.slice(0, m.index))}<a href="tel:${m[0].replace(/\s/g, '')}">${esc(m[0])}</a>${esc(p.slice(m.index + m[0].length))}` : esc(p); };
 
@@ -127,7 +133,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     <h1>${esc(s.name)}</h1>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || 'Нет в реестре частных школ Минобразования')}. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>` : ''}
     ${facts(s)}
-    <div class="acts"><a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts">${maps(s)}</div>
     ${opinions(s)}
     <div class="body">
 ${render(s.body)}

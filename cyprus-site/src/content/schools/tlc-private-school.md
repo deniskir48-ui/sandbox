@@ -3,6 +3,7 @@ name: "TLC Private School"
 status: published
 city: "Пафос"
 area: "Пейя"
+address: "Начальная школа: 193 Agiou Georgiou Road, Peyia; Средняя школа и Sixth Form: The Parkland Estate, 47 St Georges Road, Peyia"
 ages: "3–18"
 language: "английский"
 programme: "английская программа, GCSE/IGCSE, AS/A Level"

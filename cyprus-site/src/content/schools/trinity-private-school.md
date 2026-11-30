@@ -3,6 +3,7 @@ name: "Trinity Private School"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Средняя школа: Spyrou Kyprianou 104, Limassol; Начальная школа: Agiou Andreou 340–342, Limassol"
 ages: "6–18"
 language: "английский или английский с русским"
 programme: "IB (MYP, DP; PYP — кандидат)"

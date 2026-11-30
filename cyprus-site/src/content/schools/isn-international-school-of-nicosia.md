@@ -3,6 +3,7 @@ name: "International School of Nicosia (ISN)"
 status: published
 city: "Никосия"
 area: "Лакатамия"
+address: "Atlantidos 19, 2306 Lakatamia"
 ages: "1–18"
 language: "английский"
 programme: "британская программа, IGCSE, A Level"

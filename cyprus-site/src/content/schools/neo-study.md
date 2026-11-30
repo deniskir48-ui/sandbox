@@ -3,6 +3,7 @@ name: "Neo Study"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Loizou Askani 24, Limassol"
 language: "украинский и английский"
 programme: "украинская программа через экстернат, компоненты Cambridge"
 registered: false

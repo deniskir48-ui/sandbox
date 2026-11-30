@@ -3,6 +3,7 @@ name: "IMS Private School"
 status: published
 city: "Лимассол"
 area: "Лимассол"
+address: "Ioannou Tsirou 1, Limassol"
 ages: "15–18"
 language: "английский"
 programme: "GCSE и A Level (старшие классы)"

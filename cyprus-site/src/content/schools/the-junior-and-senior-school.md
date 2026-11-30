@@ -3,6 +3,7 @@ name: "The Junior and Senior School (TJS)"
 status: published
 city: "Никосия"
 area: "Никосия и Латсия"
+address: "Начальная школа, Агии Омологитес: Kyriacou Matsi Avenue, Ayioi Omologites, Nicosia; Средняя школа, Латсия: Romanou 2, Latsia 2237"
 ages: "3–19"
 language: "английский"
 programme: "британская программа, IGCSE, A Level, IB DP"

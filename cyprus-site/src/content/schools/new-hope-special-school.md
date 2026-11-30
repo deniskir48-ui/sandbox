@@ -3,6 +3,7 @@ name: "New Hope"
 status: published
 city: "Никосия"
 area: "Акрополис"
+address: "Kimonos 16, 2006 Nicosia"
 ages: "начальная школа"
 language: "греческий и английский"
 programme: "частная специальная школа"

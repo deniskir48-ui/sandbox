@@ -3,6 +3,7 @@ name: "Med High"
 status: published
 city: "Ларнака"
 area: "Ларнака"
+address: "Kilkis 10, Larnaca"
 ages: "1–18"
 language: "английский"
 programme: "британская программа, IGCSE, A Level"

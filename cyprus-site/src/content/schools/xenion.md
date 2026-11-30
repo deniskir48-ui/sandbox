@@ -3,6 +3,7 @@ name: "Xenion"
 status: published
 city: "Паралимни"
 area: "Паралимни"
+address: "55 1st April Avenue, Paralimni"
 ages: "4–18"
 language: "английский или греческий"
 programme: "IGCSE, A Level, Apolytirion; есть пансион"

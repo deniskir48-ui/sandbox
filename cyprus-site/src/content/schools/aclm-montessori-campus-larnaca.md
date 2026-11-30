@@ -3,6 +3,7 @@ name: "Montessori Campus Larnaca (ACLM)"
 status: published
 city: "Ларнака"
 area: "Ларнака"
+address: "20 Grigori Afxentiou, Larnaca"
 ages: "3–12"
 language: "английский"
 programme: "Монтессори"
