@@ -38,3 +38,7 @@ Years 7–8 €9 400, Year 9 €9 500, Years 10–11 €9 550, Years 12–13 €
 [ISI](https://reports.isi.net/DownloadReport.aspx?r=OEQ9168_20241118.pdf&s=9168&t=c) в ноябре 2024 года оценил обучение и личностное развитие всей школы как excellent. Для младшей и средней части Senior рекомендовал больше возможностей самостоятельно формулировать решения и пробовать подходы. В 2024 инспекция приводила примерно две трети оценок A\*–C на A Level. [Сводка самой школы](https://www.tjss.ac.cy/attachments/download.asp?file=494&type=pdf) публикует результаты 2021–2025 по предметам. Например, в 2025 A\*–C по биологии 84%, химии 85%, экономике 100%. Число работ в этих строках не указано.
 
 [INDEX](https://index.cy/places/the-senior-school/) показывает 3,2/5 по 39 Google-оценкам именно адреса Romanou 2. В отчёте ISI при этом описаны ответы учеников двух кампусов и оценка практик по поведению и буллингу. Google-оценки и инспекция фиксируют разные стороны школьной жизни и разные выборки.
+
+## Награды Pearson
+
+Ученики школы получили 5 наград Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

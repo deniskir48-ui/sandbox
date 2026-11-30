@@ -30,3 +30,7 @@ verified_at: 2026-11-29
 ## Отзывы и результаты
 
 [Cybo](https://xn--jxanabrb4asmv3b4a.cybo.com/CY-biz/xenion-education) показывает 4,8/5 на 112 оценках всей Xenion Education, включая услуги вне школы. На странице англоязычного High School в [SchoolBrowse](https://schoolbrowse.com/cy/paralimni/xenion-high-school-similar-english-234432) 5/5 на двух неподтверждённых родительских отзывах, авторы отмечают поддержку и адаптацию. На [Cyprus Eastern Forum](https://www.easterncyprus.com/viewtopic.php?t=78309) родитель в 2014 году описывает переход младшеклассника из кипрской государственной школы и учебу чтению и письму на двух языках. Это конкретный, но давний опыт. В [протоколе Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 есть две отдельные бронзы Xenion Junior.
+
+## Награды Pearson
+
+Ученики школы получили 1 награду Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

@@ -23,4 +23,8 @@ Secondary. [€8 990](https://thegrammarschool.eu/wp-content/uploads/2026/05/GS-
 
 ## Независимый опыт и оценки
 
-У Grammar Junior в [PrivateSchools.cy](https://privateschools.cy/schools/the-grammar-junior-school-nicosia) рейтинга нет. У средней школы [International School Advisor](https://www.ischooladvisor.com/cyprus/nicosia/nicosia/the-grammar-school-nicosia) также не показывает отзывов, [SchoolBrowse](https://schoolbrowse.com/cy/pano-deftera/the-grammar-school-nicosia-grgoriou-similar-english-leof-anthoupolis-palaichoriou-234411) показывает две непроверенные оценки. Thales подтвердил [серебро Grammar Junior](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) в математике Grade 2 и [бронзу Grammar School Nicosia](https://thalescyprus.com/wp-content/uploads/2025/03/KANGOUROU-ENGLISH-2024-2025-AWARDS.pdf) по английскому Level 8 в 2024/25.
+У средней школы [International School Advisor](https://www.ischooladvisor.com/cyprus/nicosia/nicosia/the-grammar-school-nicosia) также не показывает отзывов, [SchoolBrowse](https://schoolbrowse.com/cy/pano-deftera/the-grammar-school-nicosia-grgoriou-similar-english-leof-anthoupolis-palaichoriou-234411) показывает две непроверенные оценки. Thales подтвердил [серебро Grammar Junior](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) в математике Grade 2 и [бронзу Grammar School Nicosia](https://thalescyprus.com/wp-content/uploads/2025/03/KANGOUROU-ENGLISH-2024-2025-AWARDS.pdf) по английскому Level 8 в 2024/25.
+
+## Награды Pearson
+
+Ученики школы получили 3 награды Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

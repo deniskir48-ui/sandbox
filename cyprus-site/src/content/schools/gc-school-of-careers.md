@@ -36,3 +36,7 @@ Terra Santa 6–8, 2001, отдельный адрес от средней G C S
 ### Отзывы, оценки и результаты
 
 [Фонд Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает серебро участника греческой начальной ступени на Kangourou English 2025/26. Долгосрочных результатов английской начальной школы пока нет в открытых источниках, набор только стартовал. Опыт из средней школы по адресу Steliou Hadjipetri 96 следует читать отдельно.
+
+## Награды Pearson
+
+Ученики школы получили 11 наград Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

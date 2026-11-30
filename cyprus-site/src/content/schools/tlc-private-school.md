@@ -48,3 +48,7 @@ verified_at: 2026-11-29
 ### Отзывы и результаты
 
 [Cybo](https://www.cybo.com/CY-biz/tlc-private-school) показывает 3,6/5 на 20 оценках для бренда без надёжной разбивки по кампусам. На [SchoolBrowse](https://schoolbrowse.com/cy/pegeia/the-learning-centre-tlc-peyia-ltd-different-english-234436) два положительных текста 2025 года о внимании педагогов, небольших классах и занятиях, оба помечены площадкой как неподтверждённые. На [Glassdoor](https://www.glassdoor.co.uk/Reviews/TLC-Private-School-and-Institute-Peyia-Reviews-EI_IE2582957.0,32_IL.33,38_IC3587371.htm) четыре анонимных отзыва сотрудников. В текстах мая и июня 2024 есть положительные оценки коллег и малых классов, а также претензии к организации работы и ресурсам.
+
+## Награды Pearson
+
+Ученики школы получили 1 награду Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

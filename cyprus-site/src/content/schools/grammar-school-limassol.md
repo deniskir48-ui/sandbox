@@ -34,7 +34,7 @@ opinions:
 
 ### Результаты, отзывы и школьная жизнь
 
-В официальной ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/05/LIMASSOL-AWARD-CEREMONY-2025-2026-Booklet1.pdf) за 2025/26 есть бронзовая награда ученицы школы по математике Kangourou, уровень 9. [Pearson](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf) также приводит школу в перечне экзаменационных центров с отмеченными участниками.
+В официальной ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/05/LIMASSOL-AWARD-CEREMONY-2025-2026-Booklet1.pdf) за 2025/26 есть бронзовая награда ученицы школы по математике Kangourou, уровень 9.
 
 [International Schools Database](https://www.international-schools-database.com/in/limassol/the-grammar-school-limassol/reviews) показывает 1,9/5 по одному непроверенному отзыву. Автор, указавший, что является родителем, в июле 2023 года критиковал индивидуальную поддержку и организацию занятий. На [SchoolBrowse](https://schoolbrowse.com/cy/lemesos/the-grammar-school-limassol-similar-english-katinas-paxinou-panthea-hill-234425) — 4,5/5 по двум положительным сообщениям 2025 года. Авторы отмечали поддержку учителей, но приводили мало проверяемых деталей. [INDEX.cy](https://index.cy/places/the-grammar-school-limassol/) показывает 3,4/5 из Google, при этом число оценок на одной странице расходится (39 в карточке и 43 в описании). Это разные выборки. Современную школьную атмосферу, качество поддержки и дисциплины по ним уверенно оценить нельзя.
 
@@ -57,3 +57,7 @@ opinions:
 ### Отзывы, результаты и школьная жизнь
 
 [На SchoolBrowse](https://schoolbrowse.com/cy/lemesos/the-private-english-junior-school-grigoriou-nikos-grigoriou-different-english-234392) опубликованы два положительных отзыва с датами ноябрь и декабрь 2025 года. Один автор отмечает небольшие классы и внимание после перевода детей, другой — отношение учителей. [PrivateSchools.cy](https://privateschools.cy/schools/the-grammar-private-english-junior-grigoriou) показывает 3,4/5 по одной агрегированной записи. Показатели по средней Grammar School в Панфее относятся к другому адресу.
+
+## Награды Pearson
+
+Ученики школы получили 2 награды Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

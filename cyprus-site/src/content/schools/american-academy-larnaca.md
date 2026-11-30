@@ -23,4 +23,8 @@ Grigori Afxentiou Avenue 32. Некоммерческая школа под уп
 
 [INDEX](https://index.cy/places/american-academy-larnaca/) показывает 4,1/5 по 47 Google-оценкам общей карточки. В [обсуждении Reddit 2024](https://www.reddit.com/r/cyprus/comments/198wug7/american_academy_larnaca/) несколько авторов, назвавших себя выпускниками, писали, что сами не сталкивались с травлей и были довольны учёбой. Один посещал школу с 4 до 15 лет более десяти лет назад. В [другой ветке](https://www.reddit.com/r/cyprus/comments/1f2djut) выпускник 2005 года критиковал закрытость части компании одноклассников. Это разные личные истории прошлых лет, по ним нельзя определить текущую частоту инцидентов и реакцию школы.
 
-[Pearson](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf) подтверждает девять наград для восьми участников AAL за сессии 2023/24. [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) фиксирует серебро по математике в Grade 9 за 2024/25.
+[Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) фиксирует серебро по математике в Grade 9 за 2024/25.
+
+## Награды Pearson
+
+Ученики школы получили 9 наград Outstanding Pearson Learner Awards (8 учеников) за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

@@ -27,7 +27,7 @@ HEDGE = re.compile(r"не найден|не нашл|не нашёл|не под
                    r"следует сверить|важно сверить|сверить фактическ|нужно проверить|стоит проверить|предстоит|остаётся вопрос|"
                    r"отзывов нет|практически важн|сверены с|сверен со|взята сумма|для расчёта|при сравнении|при расчёте|не опубликован|"
                    r"открытый инспекционный|публичных отзывов|подробных отзывов|не обнаружен|отсутствуют тексты|в карточке отсутству|"
-                   r"оценки нет|это личный рассказ|отдельной разбивки|требуют отдельн|это опыт одно|уточня|уточнить|полезно|важнее всего проверить|важно получить|ключевые документы перед|"
+                   r"оценки нет|рейтинга нет|не показывает рейтинг|содержательн|описание на той же странице|в описании той же|не дал|это личный рассказ|отдельной разбивки|требуют отдельн|это опыт одно|уточня|уточнить|полезно|важнее всего проверить|важно получить|ключевые документы перед|"
                    r"не отнесен|открытый вопрос|стоит сверить|нужно сверить|нужно уточн|стоит уточн|важен письменный|не совпадает|сверить для|полезно запросить|противоречив|в тексте карточки|в каталогах встречаются|не относятся к", re.I)
 SENT = re.compile(r"(?<=[.!?»)])\s+(?=[A-ZА-ЯЁ\[«(])")
 
@@ -64,6 +64,37 @@ def reader(md):
 
 # В части карточек разделы начинаются словами абзаца («Статус и программа. …») — делаем из них подзаголовки.
 LEAD = re.compile(r"^((?:Статус|Программа|Стоимость|Цена|Отзывы|Результаты|Поступление|Для семьи)[^.\[\]]{0,45})\.\s+", re.M)
+
+
+# Награды Pearson (OPLA): буклет Europe 2024 — экзамены Pearson Edexcel в сессиях октябрь/ноябрь 2023, январь 2024, май/июнь 2024.
+# В документе фразы про номера экзаменационных центров непонятны читателю — заменяются одной понятной (DEC-W64).
+OPLA_URL = "https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf"
+OPLA = {"english-school-nicosia": (19, 16), "gc-school-of-careers": (11, 11), "american-academy-nicosia": (10, 10), "american-academy-larnaca": (9, 8),
+        "ims-private-school": (5, 4), "the-junior-and-senior-school": (5, 5), "foleys-school": (4, 4), "grammar-school-nicosia": (3, 3),
+        "american-academy-limassol": (2, 2), "grammar-school-limassol": (2, 2), "heritage-private-school": (2, 2), "med-high": (2, 1),
+        "st-marys-school-limassol": (1, 1), "international-school-of-paphos": (1, 1), "tlc-private-school": (1, 1), "xenion": (1, 1)}
+
+
+def plural(n, a, b, c):
+    return a if n % 10 == 1 and n % 100 != 11 else b if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else c
+
+
+def opla(slug, md):
+    paras = []
+    for para in re.split(r"\n\s*\n", md):
+        if not para.startswith("#"):
+            para = " ".join(t for t in SENT.split(para) if "OPLA" not in t and "Pearson Learner" not in t)
+        if para.strip():
+            paras.append(para)
+    md = "\n\n".join(paras)
+    if slug in OPLA:
+        a, l = OPLA[slug]
+        who = "" if a == l else f" ({l} {plural(l, 'ученик', 'ученика', 'учеников')})"
+        md += (f"\n\n## Награды Pearson\n\nУченики школы получили {a} {plural(a, 'награду', 'награды', 'наград')} "
+               f"Outstanding Pearson Learner Awards{who} за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты "
+               f"экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. "
+               f"[Список наград Pearson, Европа 2024]({OPLA_URL}).")
+    return md
 
 
 def heads(md):
@@ -130,7 +161,7 @@ def main():
         fm.append(f"# Карточка «{title[2:].strip()}» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).")
         fm.append("---")
         with open(os.path.join(OUT, f"{m['slug']}.md"), "w", encoding="utf-8") as f:
-            f.write("\n".join(fm) + "\n\n" + clean(body))
+            f.write("\n".join(fm) + "\n\n" + opla(m["slug"], clean(body).strip()) + "\n")
     print(f"карточек: {len(meta)}")
 
 

@@ -30,3 +30,7 @@ Strovolos, рядом с Presidential Palace. Независимая платн�
 ## Опыт родителей и учеников
 
 [INDEX](https://index.cy/places/the-english-school-nicosia/) публикует 3,5/5 по 11 Google-оценкам карточки Main Building, [PrivateSchools.cy](https://privateschools.cy/schools/the-english-school-angliki-scholi) публичной оценки не показывает. [Cyprus Mail](https://www.cyprus-mail.com/2026/06/12/students-and-parents-protest-graduation-cancellation-at-english-school) в июне 2026 года опросил родителей и учеников после отмены выпускной церемонии из-за сообщения о повреждениях при праздновании. По словам учеников, часть выпускников в происшествии не участвовала, а руководство не согласилось на предложенные альтернативы. Данные школы о масштабах ущерба приведены в той же статье.
+
+## Награды Pearson
+
+Ученики школы получили 19 наград Outstanding Pearson Learner Awards (16 учеников) за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

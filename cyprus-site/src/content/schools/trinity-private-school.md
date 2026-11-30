@@ -48,4 +48,4 @@ opinions:
 
 ### Рейтинг и реальный опыт
 
-[Агрегатор INDEX](https://index.cy/places/trinity-private-school-primary-2/) показывает в карточке 4,4/5 по 32 Google-оценкам, в описании той же страницы — 4,7/5 по 47. В [результатах олимпиады Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) 2024/25 зафиксировано золото ученика Trinity во втором классе. Эта награда характеризует выступление конкретного участника.
+В [результатах олимпиады Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) 2024/25 зафиксировано золото ученика Trinity во втором классе. Эта награда характеризует выступление конкретного участника.

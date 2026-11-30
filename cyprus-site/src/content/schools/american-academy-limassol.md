@@ -34,7 +34,7 @@ opinions:
 
 ### Результаты, отзывы и школьная жизнь
 
-В ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) Kangourou English 2025/26 есть учащиеся American Academy Limassol с золотыми наградами. [Pearson](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf) отдельно приводит лимассольский центр 91446 в перечне отмеченных участников.
+В ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) Kangourou English 2025/26 есть учащиеся American Academy Limassol с золотыми наградами.
 
 У карточки [INDEX.cy](https://index.cy/places/american-academy-limassol/) по адресу 24 Despinas Pattichi значится 3,3/5 по 29 Google-оценкам.
 
@@ -54,8 +54,6 @@ Gymnasium A–C: €5 895, €6 060 и €6 390 в год. Lyceum A–C: �
 
 ### Результаты, отзывы и школьная жизнь
 
-В карточке грекоязычного отделения на PrivateSchools.cy публичного рейтинга нет.
-
 Школа заявляет поддержку при трудностях в обучении и подготовку к экзаменам.
 
 ## Англоязычная начальная школа
@@ -74,6 +72,8 @@ Gymnasium A–C: €5 895, €6 060 и €6 390 в год. Lyceum A–C: �
 
 ### Результаты, отзывы и школьная жизнь
 
-В опубликованной ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 учащиеся начальной школы указаны среди серебряных призёров Kangourou Mathematics уровня Grade 2. Каталог PrivateSchools.cy не показывает рейтинг. [INDEX.cy](https://index.cy/places/american-academy-primary-school-limassol/) по адресу 7 Lefkas отображает 3,8/5 по 11 Google-оценкам, а описание на той же странице — 4,5/5 по 23.
+В опубликованной ведомости [Thales Foundation](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 учащиеся начальной школы указаны среди серебряных призёров Kangourou Mathematics уровня Grade 2.
 
-В [обсуждении Reddit](https://www.reddit.com/r/cyprus/comments/d63a67) в 2019 году один родитель указал, что сын тогда учился в начальной American Academy в Лимассоле, но содержательной оценки своего опыта не дал.
+## Награды Pearson
+
+Ученики школы получили 2 награды Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).

@@ -28,3 +28,7 @@ verified_at: 2026-11-29
 ## Отзывы и результаты
 
 [PrivateSchools.cy](https://privateschools.cy/schools/the-international-school-of-paphos-isop) показывает 3,2/5 на одной оценке. На [SchoolBrowse](https://schoolbrowse.com/cy/pafos/international-school-of-paphos-isop-234398) восемь текстов, в том числе положительные неподтверждённые рассказы 2025 года о преподавателях и поддержке ребёнка. Есть и давние смешанные рассказы 2008–2009 о дисциплине и впечатлении от визита. [Протокол Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 подтверждает отдельную серебряную награду за английский.
+
+## Награды Pearson
+
+Ученики школы получили 1 награду Outstanding Pearson Learner Awards за экзамены 2023/24. Эти награды Pearson даёт за лучшие результаты экзаменов Pearson Edexcel — International GCSE, A Level и других — в стране или в мире. [Список наград Pearson, Европа 2024](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf).
