@@ -196,6 +196,9 @@ def main():
         for k, key in (("ages", "ages"), ("language", "lang"), ("programme", "prog"), ("fee", "fee"), ("website", "site")):
             if m.get(key):
                 fm.append(f"{k}: {q(m[key])}")
+        for k in ("age_min", "age_max", "programmes", "languages", "fee_min", "fee_max"):  # переопределения для фильтров (DEC-W68)
+            if k in m:
+                fm.append(f"{k}: {json.dumps(m[k], ensure_ascii=False)}")
         fm.append(f"registered: {'true' if m.get('reg', True) else 'false'}")
         if m.get("status"):
             fm.append(f"status_note: {q(m['status'])}")

@@ -9,6 +9,7 @@ language: "английский или греческий"
 programme: "IGCSE, A Level, Apolytirion; есть пансион"
 fee: "€4 300–8 600"
 website: "https://www.xenion.ac.cy/"
+programmes: ["british", "greek"]
 registered: true
 verified_at: 2026-11-29
 # Карточка «Xenion — Junior School, High School и греческая ступень, Паралимни» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

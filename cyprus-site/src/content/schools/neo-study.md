@@ -6,6 +6,8 @@ area: "Лимассол"
 address: "Loizou Askani 24, Limassol"
 language: "украинский и английский"
 programme: "украинская программа через экстернат, компоненты Cambridge"
+age_min: 6
+age_max: 17
 registered: false
 status_note: "Не частная школа из реестра Минобразования: иностранная аттестация"
 verified_at: 2026-11-29

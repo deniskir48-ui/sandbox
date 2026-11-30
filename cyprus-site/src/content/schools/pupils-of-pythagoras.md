@@ -8,6 +8,7 @@ ages: "6–18"
 language: "русский"
 programme: "начальная и средняя школа"
 fee: "€3 150–5 860 и сборы"
+programmes: ["russian"]
 registered: true
 verified_at: 2026-11-29
 # Карточка «Ученики Пифагора / The Pupils of Pythagoras · Лимасол» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

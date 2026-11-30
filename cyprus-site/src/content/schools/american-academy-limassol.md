@@ -10,6 +10,7 @@ language: "английский (есть греческая средняя шк
 programme: "британская программа, GCSE/IGCSE, A Level; есть пансион"
 fee: "€5 250–9 750"
 website: "https://americanacademy.ac.cy/"
+programmes: ["british", "greek"]
 registered: true
 verified_at: 2026-11-29
 opinions:

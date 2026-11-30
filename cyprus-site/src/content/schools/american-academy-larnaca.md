@@ -9,6 +9,7 @@ language: "английский (есть греческое направлен�
 programme: "GCSE/IGCSE, A Level, Apolytirion"
 fee: "€4 130–7 470"
 website: "https://www.academy.ac.cy/"
+programmes: ["british", "greek"]
 registered: true
 verified_at: 2026-11-29
 # Карточка «American Academy Larnaca · Ларнака» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

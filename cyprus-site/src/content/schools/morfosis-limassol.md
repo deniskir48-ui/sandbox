@@ -9,6 +9,8 @@ language: "русский"
 programme: "программа РФ, английский и греческий"
 fee: "начальная €495–595 в месяц, средняя €5 965–6 685"
 website: "https://www.morfosisschool.com/"
+fee_min: 4950
+fee_max: 6685
 registered: true
 verified_at: 2026-11-29
 # Карточка «Morfosis Private School · средняя школа, Лимасол + Morfosis Private Primary School · Колосси, округ Лимасола» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

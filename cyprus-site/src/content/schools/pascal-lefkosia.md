@@ -9,6 +9,7 @@ language: "английский (есть греческое отделение)
 programme: "Cambridge Primary, IGCSE, A Level, IB DP; есть пансион"
 fee: "€7 020–11 485"
 website: "https://www.pascal.ac.cy/lefkosia/about-us"
+programmes: ["british", "ib", "greek"]
 registered: true
 verified_at: 2026-11-29
 # Карточка «PASCAL Lefkosia · кампус Лакатамии» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

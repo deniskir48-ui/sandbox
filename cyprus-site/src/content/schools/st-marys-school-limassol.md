@@ -8,6 +8,9 @@ ages: "6–18"
 language: "английский или греческий"
 programme: "начальная и средняя школа"
 fee: "начальная €2 600–3 100 за четверть, средняя €3 300–3 600"
+programmes: ["british", "greek"]
+fee_min: 3300
+fee_max: 9300
 registered: true
 verified_at: 2026-11-29
 # Карточка «St Mary’s School / Agia Maria · Лимасол» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).

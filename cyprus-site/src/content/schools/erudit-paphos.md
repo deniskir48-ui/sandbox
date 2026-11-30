@@ -6,6 +6,9 @@ area: "Пафос"
 address: "Neapoleos 19, Paphos"
 language: "русский"
 programme: "учебный центр и экстернат"
+age_min: 6
+age_max: 17
+programmes: ["russian"]
 registered: false
 status_note: "Учебный центр, а не школа: в реестре частных учебных центров"
 verified_at: 2026-11-29

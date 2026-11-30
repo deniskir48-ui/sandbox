@@ -10,6 +10,7 @@ language: "английский (есть греческое отделение)
 programme: "Cambridge Primary, IGCSE, A Level, IB DP"
 fee: "€8 050–13 300"
 website: "https://www.pascal.ac.cy/"
+programmes: ["british", "ib", "greek"]
 registered: true
 verified_at: 2026-11-29
 opinions:

@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { render, CSS as ART_CSS, pageKit } from './build-articles.mjs';
+import { facets, PROGRAMS, LANGS, PRICES } from './school-facets.mjs';
 
 const DIR = path.resolve('src/content/schools');
 const IDX = '/cyprus/schools/';
@@ -40,7 +41,19 @@ const CSS = `${ART_CSS}
     /* Каталог школ: плитки-строки, фильтр городов — как чипы афиши. */
     .sch { max-width: 860px; margin: 0 auto; padding-top: 14px; }
     .lead { margin: 14px 0 0; color: var(--muted); max-width: 680px; }
-    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 6px; position: sticky; top: 56px; z-index: 5; background: var(--night); padding: 8px 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 0; }
+    .sels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 12px 0 0; }
+    @media (max-width: 640px) { .sels { grid-template-columns: 1fr 1fr; } }
+    .sel { display: grid; gap: 3px; font-size: .8rem; color: var(--muted); font-weight: 600; }
+    .sel select { appearance: none; -webkit-appearance: none; min-height: 40px; box-sizing: border-box; width: 100%; padding: 8px 30px 8px 12px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23566675' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+      color: var(--text); font: 500 .95rem var(--body); }
+    .sel select.on { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+    .sel select:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .found { display: flex; align-items: center; gap: 12px; margin: 14px 0 6px; color: var(--muted); font-size: .92rem; }
+    .reset { border: 0; background: none; color: var(--copper); font: 600 .92rem var(--body); cursor: pointer; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; }
+    .reset[hidden] { display: none; }
+    .empty { padding: 24px 0; color: var(--muted); } .empty[hidden] { display: none; }
     .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; box-sizing: border-box; padding: 6px 14px; border-radius: 999px;
       border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .92rem var(--body); cursor: pointer; }
     .chip small { color: var(--muted); font-weight: 500; }
@@ -98,8 +111,10 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const tel = (p) => { const m = p.match(/\+357[\d ]*\d/); return m ? `${esc(p.slice(0, m.index))}<a href="tel:${m[0].replace(/\s/g, '')}">${esc(m[0])}</a>${esc(p.slice(m.index + m[0].length))}` : esc(p); };
 
   // Плитка: название, где и возраст, язык и программа, плата; метки «Личное мнение» и «Нет в реестре».
+  const attrs = (s) => { const f = facets(s);
+    return `${f.ageMin != null ? ` data-amin="${f.ageMin}" data-amax="${f.ageMax}"` : ''} data-prog="${f.prog.join(' ')}" data-lang="${f.lang.join(' ')}"${f.feeMin != null ? ` data-fmin="${f.feeMin}" data-fmax="${f.feeMax}"` : ''}`; };
   const tile = (s, href) => `
-      <li data-city="${CITY_SLUG[s.city]}"><a href="${href}">
+      <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
         <b>${esc(s.name)}</b>
         <span class="where">${esc(s.city === s.area ? s.city : `${s.city}, ${s.area}`)}${s.ages ? ` · ${esc(ages(s.ages))}` : ''}</span>
         <span class="what">${esc([s.language, s.programme].filter(Boolean).join('; '))}</span>
@@ -148,6 +163,17 @@ ${render(s.body)}
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter((c) => counts[c]).map((c) => `
       <button class="chip" type="button" data-city="${CITY_SLUG[c]}" aria-pressed="false">${esc(c)} <small>${counts[c]}</small></button>`).join('')}
     </div>`;
+  // Фильтры по возрасту ребёнка, программе, языку обучения и цене в год (DEC-W68): только значения, которые есть у школ.
+  const F = list.map(facets);
+  const opt = (id, label, all, items) => `<label class="sel"><span>${label}</span><select id="${id}"><option value="">${all}</option>${items.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('')}</select></label>`;
+  const ageOpts = Array.from({ length: 16 }, (_, k) => k + 3).filter((a) => F.some((f) => f.ageMin != null && f.ageMin <= a && a <= f.ageMax)).map((a) => [a, `${a} ${plural(a, 'год', 'года', 'лет')}`]);
+  const sels = `<div class="sels">
+      ${opt('f-age', 'Возраст ребёнка', 'Любой', ageOpts)}
+      ${opt('f-prog', 'Программа', 'Любая', PROGRAMS.filter(([v]) => F.some((f) => f.prog.includes(v))))}
+      ${opt('f-lang', 'Язык обучения', 'Любой', LANGS.filter(([v]) => F.some((f) => f.lang.includes(v))))}
+      ${opt('f-price', 'Плата в год', 'Любая', PRICES)}
+    </div>
+    <p class="found"><span id="found" aria-live="polite">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>`;
   const howto = `<section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как сравнивать школы</h2>
       <p><b>Стоимость.</b> Суммы даны за конкретный учебный год и ступень. Первый счёт может включать вступительный тест, регистрационный сбор и депозит. Питание, автобус, форма, учебники, поддержка и внешние экзамены часто оплачиваются отдельно. Плату всех частных школ по классам публикует <a href="https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html" target="_blank" rel="noopener">Министерство образования</a>.</p>
@@ -156,16 +182,37 @@ ${render(s.body)}
       <p><b>Отзывы и результаты.</b> Оценки приведены с площадкой и числом отзывов, если оно известно. Анонимные истории передают опыт их авторов, награды и поступления — достижения отдельных учеников. Единого независимого рейтинга школ Кипра с сопоставимыми данными нет.</p>
     </section>`;
   // Фильтр: ?city=limassol на сайте, #city-limassol в превью; список прокручивается к началу.
+  // Фильтр: город (кнопки) и четыре списка; состояние в адресе (?city=…&age=…&prog=…&lang=…&price=…), в превью — без адреса.
   const filterJs = (artifact) => `<script>(function () {
-  var chips = document.querySelectorAll('.chip'), items = document.querySelectorAll('.slist li');
-  function set(c, push) {
-    chips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === c)); });
-    items.forEach(function (li) { li.hidden = !!c && li.dataset.city !== c; });
-    ${artifact ? '' : "if (push) history.replaceState(null, '', c ? '?city=' + c : location.pathname);"}
+  var chips = document.querySelectorAll('.chip'), items = document.querySelectorAll('.slist li'), found = document.getElementById('found'),
+    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
+    sel = { age: document.getElementById('f-age'), prog: document.getElementById('f-prog'), lang: document.getElementById('f-lang'), price: document.getElementById('f-price') },
+    st = { city: '', age: '', prog: '', lang: '', price: '' };
+  function word(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'школа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'школы' : 'школ'; }
+  function ok(li) {
+    var d = li.dataset;
+    if (st.city && d.city !== st.city) return false;
+    if (st.age && !(d.amin && +d.amin <= +st.age && +st.age <= +d.amax)) return false;
+    if (st.prog && (' ' + d.prog + ' ').indexOf(' ' + st.prog + ' ') < 0) return false;
+    if (st.lang && (' ' + d.lang + ' ').indexOf(' ' + st.lang + ' ') < 0) return false;
+    if (st.price) { var r = st.price.split('-'); if (!d.fmin || +d.fmin > +r[1] || +d.fmax < +r[0]) return false; }
+    return true;
   }
-  chips.forEach(function (b) { b.addEventListener('click', function () { set(b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city, true); }); });
-  ${artifact ? '' : "var q = new URLSearchParams(location.search).get('city'); if (q) set(q, false);"}
-  window.__setCity = set;
+  function apply(push) {
+    var n = 0;
+    items.forEach(function (li) { var v = ok(li); li.hidden = !v; if (v) n++; });
+    chips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
+    Object.keys(sel).forEach(function (k) { sel[k].value = st[k]; sel[k].classList.toggle('on', !!st[k]); });
+    found.textContent = n + ' ' + word(n);
+    empty.hidden = n > 0;
+    reset.hidden = !(st.city || st.age || st.prog || st.lang || st.price);
+    ${artifact ? '' : "if (push) { var q = new URLSearchParams(); Object.keys(st).forEach(function (k) { if (st[k]) q.set(k, st[k]); }); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }"}
+  }
+  chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
+  Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', function () { st[k] = sel[k].value; apply(true); }); });
+  reset.addEventListener('click', function () { Object.keys(st).forEach(function (k) { st[k] = ''; }); apply(true); });
+  ${artifact ? '' : "var q = new URLSearchParams(location.search); Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
+  window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>`;
 
   // --- Сайт: список и страницы школ.
@@ -176,8 +223,10 @@ ${render(s.body)}
   <main class="sch">
     ${intro}
     ${chips}
+    ${sels}
     <ul class="slist">${list.map((s) => tile(s, `${IDX}${s.slug}/`)).join('')}
     </ul>
+    <p class="empty" id="empty" hidden>Таких школ в каталоге нет — попробуйте убрать один из фильтров.</p>
     ${howto}
   </main>
   ${si.foot}
@@ -219,8 +268,10 @@ ${fonts}
   <main class="sch" id="list">
     ${intro}
     ${chips}
+    ${sels}
     <ul class="slist">${list.map((s) => tile(s, `#s-${s.slug}`)).join('')}
     </ul>
+    <p class="empty" id="empty" hidden>Таких школ в каталоге нет — попробуйте убрать один из фильтров.</p>
     ${howto}
   </main>
   ${list.map((s) => `<main class="art detail" id="s-${s.slug}" hidden>${detail(s, true)}
