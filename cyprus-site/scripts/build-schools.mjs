@@ -118,6 +118,9 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   // Плитка (DEC-W69): название и цена в одной строке; ниже город, возраст и пансион; короткие метки программ и язык обучения.
   const SHORT = { british: 'Британская', ib: 'IB', american: 'Американская', greek: 'Греческая', russian: 'Российская', french: 'Французская', ukrainian: 'Украинская', montessori: 'Монтессори' };
   const LANG_IN = { en: 'английском', el: 'греческом', ru: 'русском', fr: 'французском', uk: 'украинском' };
+  // Язык показываем, только если он не следует из программы: «Британская» — и так на английском, «Российская» — на русском (DEC-W69).
+  const IMPLIED = { british: 'en', ib: 'en', american: 'en', greek: 'el', russian: 'ru', french: 'fr', ukrainian: 'uk' };
+  const showLang = (f) => { const imp = new Set(f.prog.map((p) => IMPLIED[p]).filter(Boolean)); return f.lang.length > 0 && (f.lang.length !== imp.size || f.lang.some((l) => !imp.has(l))); };
   const langLine = (l) => (l.length ? `на ${l.map((x) => LANG_IN[x]).join(l.length === 2 ? ' и ' : ', ')}` : '');
   const tile = (s, href) => { const f = facets(s);
     const where = [s.city === s.area ? s.city : `${s.city}, ${s.area}`, s.ages && ages(s.ages), /пансион/i.test(`${s.programme} ${s.language}`) && 'пансион'].filter(Boolean).join(' · ');
@@ -125,7 +128,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
         <span class="top"><b>${esc(s.name)}</b><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
         <span class="where">${esc(where)}</span>
-        <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${f.lang.length ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag">Личное мнение</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
+        <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${showLang(f) ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag">Личное мнение</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
       </a></li>`; };
 
   const facts = (s) => `
