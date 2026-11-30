@@ -9,6 +9,7 @@ language: "английский (есть греческая начальная 
 programme: "IGCSE, A Level, Apolytirion"
 fee: "€7 400–9 150"
 website: "https://gcsc.ac.cy/"
+programmes: ["british", "greek"]
 registered: true
 verified_at: 2026-11-29
 # Карточка «The G C School of Careers · средняя школа, Строволос + G C School of Careers · Greek Primary и English Primary, Акрополис» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).
