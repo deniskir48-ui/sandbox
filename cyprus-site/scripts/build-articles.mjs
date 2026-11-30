@@ -27,7 +27,7 @@ export function loadArticles() {
   }).filter((a) => a.status === 'published').sort((a, b) => iso(b.published_at).localeCompare(iso(a.published_at)));
 }
 
-function render(md) {
+export function render(md) {
   let html = micromark(md, { extensions: [gfm()], htmlExtensions: [gfmHtml()] });
   // Якоря заголовков: «Текст {#id}» → id="id".
   html = html.replace(/<h([23])>([\s\S]*?)\s*\{#([\w-]+)\}<\/h\1>/g, '<h$1 id="$3">$2</h$1>');
@@ -50,7 +50,7 @@ function render(md) {
   return html;
 }
 
-const CSS = `
+export const CSS = `
     /* Статьи в облике сайта: известняк, чернила, медь и патина; узкий плакатный шрифт в заголовках, Onest в тексте.
        Колонка текста ~68 знаков; шаги — крупными медными цифрами. */
     :root {
@@ -130,8 +130,8 @@ const CSS = `
     .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 `;
 
-export function buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut }) {
-  const list = loadArticles();
+// Общие для страниц раздела шапка, подвал и <head> (статьи, каталог школ).
+export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
   const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">';
   // Верхняя полоса и подвал — те же разделы, что на афише; в артефакте ссылки ведут на сайт.
   const shell = (current, artifact) => ({
@@ -160,9 +160,15 @@ export function buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 ${fonts}
-<style>${CSS}</style>${ld ? `\n<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
+<style>${css}</style>${ld ? `\n<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body>`;
+  return { fonts, shell, head };
+}
+
+export function buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut }) {
+  const list = loadArticles();
+  const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS });
   const IDX = '/cyprus/articles/';
 
   const articlePage = (a, artifact) => {
