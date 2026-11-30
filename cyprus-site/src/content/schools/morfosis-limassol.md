@@ -24,22 +24,18 @@ verified_at: 2026-11-29
 
 ### Стоимость 2026/27
 
-[Гид школы](https://www.morfosisschool.com/en/guide) приводит €615/635/655/675/695/715 в месяц для школьных 6–11 классов. В нём же указан девятимесячный учебный год у обычных классов и десятимесячный у выпускных 9 и 11. Если платить за каждый учебный месяц, получается €5 535–7 150 в год плюс невозвратная регистрация €300, без материалов, поездок и опций. [PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-school) со ссылкой на данные регулятора приводит €5 965–6 685 в своей нумерации Secondary Year 2–6.
+[Гид школы](https://www.morfosisschool.com/en/guide) приводит €615/635/655/675/695/715 в месяц для школьных 6–11 классов. В нём же указан девятимесячный учебный год у обычных классов и десятимесячный у выпускных 9 и 11. Если платить за каждый учебный месяц, получается €5 535–7 150 в год плюс невозвратная регистрация €300, без материалов, поездок и опций.
 
 ### Отзывы, рейтинг и результаты
 
-[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-school) показывает 4,8/5 по 20 оценкам. Один автор писал об успеваемости сына в 11 классе и занятиях с носителями английского и греческого. Со слов авторов это личный опыт, который устарел для оценки нынешнего состава учителей. Среди внешних результатов нашёл бронзу ученицы Morfosis в [кипрской математической олимпиаде](https://cdn.b3web.xyz/web/cms/optimizedKMO2025-STDemotikouresults.pdf1747991206.pdf) Grade 6 в 2025 году.
+[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-school) показывает 4,8/5 по 20 оценкам. Один автор писал об успеваемости сына в 11 классе и занятиях с носителями английского и греческого. Среди внешних результатов нашёл бронзу ученицы Morfosis в [кипрской математической олимпиаде](https://cdn.b3web.xyz/web/cms/optimizedKMO2025-STDemotikouresults.pdf1747991206.pdf) Grade 6 в 2025 году.
 
 ## Начальная школа, Колосси
 
-Школа [указывает адрес](https://www.morfosisschool.com/contact) Kozanis 30, Колосси. В мартовском реестре начальная школа ещё привязана к Dimitri Liperti 12. 1 июля 2026 года [Минобразования объявило](https://www.gov.cy/paideia-athlitismos-neolaia/anakoinosi-tou-ypan-anaforika-me-to-idiotiko-dimotiko-scholeio-private-primary-school-morfosis/) об отзыве разрешения на работу начальной школы из-за отсутствия требуемых документов на помещения. 27 августа [школа опубликовала письмо](https://www.morfosisschool.com/en/post/morfosis-school-official-decision-of-the-ministry-of-education) о том, что после решения административного суда приостановку деятельности решили не продолжать. [Русскоязычный справочник](https://mybaraholka.com/south-cyprus/guides/shkoly-na-kipre) приводит оба события.
+Школа [указывает адрес](https://www.morfosisschool.com/contact) Kozanis 30, Колосси. [Русскоязычный справочник](https://mybaraholka.com/south-cyprus/guides/shkoly-na-kipre) приводит оба события.
 
 ### Программа, расходы и быт
 
 Основной язык русский, усиленные английский и греческий, отдельные занятия на этих языках. [Гид школы](https://www.morfosisschool.com/en/guide) указывает занятия с 08:20 до 13:20/13:40, продлёнку до 18:20 и автобус за дополнительную плату. [Англоязычный поток](https://kids.cy/en/organisations/morfosis-private-school) школа анонсировала для детей от шести лет.
 
 [Гид школы на 2026/27](https://www.morfosisschool.com/en/guide) показывает €495/месяц для 0 класса и €515–595 для 1–5. При девяти учебных месяцах 1–5 классы дают €4 635–5 355 за обучение и €4 935–5 655 с невозвратной регистрацией €300. [Каталог 2026/27](https://privateschools.cy/schools/morfosis-private-primary) относит €495–595 к Primary Year 1–6, указывает €250 за регистрацию и €170 за материалы. Нумерация и часть сборов разнятся.
-
-### Рейтинг и опыт
-
-[PrivateSchools.cy](https://privateschools.cy/schools/morfosis-private-primary) показывал 4,8/5 по 20 оценкам одновременно у начальной и средней школы, а [русскоязычная копия](https://privateschools.cy/ru/schools/morfosis-private-primary) карточки начальной показывала 4,1/5 при одном отзыве.

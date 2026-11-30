@@ -23,12 +23,12 @@ verified_at: 2026-11-29
 
 ## Стоимость 2026/27
 
-В International Schools Database указаны €3 518 для начального уровня детского сада и €4 889 для следующего уровня. Сама школа описывает поступление в Pre-school с четырёх лет, поэтому возрастную подпись каталога для €3 518 не использую. Для Grades 1–6 ставки соответственно €5 391, €5 712, €5 958, €6 048, €6 158 и €6 242. Для Grades 7–12 ориентир €6 584, €6 899, €7 208, около €7 550 в Grades 10–11 и €7 833 в Grade 12. Разница на €1 между двумя сводками выглядит как округление. Источники: [таблица ISD](https://www.international-schools-database.com/in/limassol/logos-school-of-english-education-limassol/fees) и [средние ставки PrivateSchools.cy](https://privateschools.cy/schools/logos-school-of-english-education).
+В International Schools Database указаны €3 518 для начального уровня детского сада и €4 889 для следующего уровня. Для Grades 1–6 ставки соответственно €5 391, €5 712, €5 958, €6 048, €6 158 и €6 242. Для Grades 7–12 ориентир €6 584, €6 899, €7 208, около €7 550 в Grades 10–11 и €7 833 в Grade 12. Разница на €1 между двумя сводками выглядит как округление. Источники: [таблица ISD](https://www.international-schools-database.com/in/limassol/logos-school-of-english-education-limassol/fees) и [средние ставки PrivateSchools.cy](https://privateschools.cy/schools/logos-school-of-english-education).
 
 Школа прямо указывает, что ежегодный невозвратный регистрационный взнос €450 включён в опубликованную сумму. Для Grade 10 ориентир первого года по известным статьям около €7 550 до оплаты формы, учебников, внешних экзаменов и дополнительных поездок. Включены внутренние экзамены, одна поездка и страхование от несчастных случаев на школьных мероприятиях. Школа описывает повышение на 3% раз в два года в нечётные годы, включая 2027, и фиксирование условий в договоре на ступень. [Тарифные условия](https://logos.ac.cy/fees/).
 
 ## Результаты, отзывы и школьная жизнь
 
-В [ведомости Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) за 2025/26 есть бронза участника школы по английскому на уровне Grade 8. Это подтверждённый отдельный результат.
+В [ведомости Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) за 2025/26 есть бронза участника школы по английскому на уровне Grade 8.
 
-[В International Schools Database](https://www.international-schools-database.com/in/limassol/logos-school-of-english-education-limassol/reviews) нет отзывов. [INDEX.cy](https://index.cy/places/logos-school-of-english-education/) показывает Google-балл 4,7/5, но число оценок расходится внутри карточки, 28 в заголовке и 33 в описании. PrivateSchools.cy показывает агрегированные 4,7/5 по одной записи. Религиозную часть подтверждает нынешний учебный план.
+PrivateSchools.cy показывает агрегированные 4,7/5 по одной записи. Религиозную часть подтверждает нынешний учебный план.

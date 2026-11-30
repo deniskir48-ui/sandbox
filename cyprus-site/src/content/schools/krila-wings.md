@@ -19,4 +19,4 @@ verified_at: 2026-11-29
 
 ## Стоимость, отзывы и быт
 
-Обучение платное, [публичной суммы](https://kids.cy/en/organisations/wings-ukrainian-educational-space) 2026/27 нет. Справочник указывает рабочий день начальной программы [08:30–18:00](https://vsesvit.miok.lviv.ua/schools/410) и субботнюю группу.
+Справочник указывает рабочий день начальной программы [08:30–18:00](https://vsesvit.miok.lviv.ua/schools/410) и субботнюю группу.

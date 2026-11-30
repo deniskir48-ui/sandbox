@@ -14,7 +14,7 @@ verified_at: 2026-11-29
 # Карточка «Lycée franco-chypriote / École franco-chypriote · кампус Лимасола» из исследования владельца «Частные школы Кипра» (проверено 29.11.2026).
 ---
 
-Филиал по адресу Ptolomeon & Vragadinou, 3041. В [кипрском реестре](https://archeia.moec.gov.cy/mc/360/el_idiotika_dimotiki.pdf) он указан как начальная школа. [AEFE](https://www.aefe.gouv.fr/fr/etablissements/ecole-franco-chypriote-de-nicosie-et-son-annexe-de-limassol) подтверждает французскую аккредитацию учреждения с двумя кампусами. В Лимасоле подтверждены maternelle и [начальные классы CP–CM2](https://efchypre.com/wp-content/uploads/2026/01/BOOKLET-EFC-2026.pdf), примерно с 6 до 11 лет для начальной ступени. Они смешивают общую линейку учреждения с филиалом либо не дают подтверждения IB. Для средней ступени подтверждён кампус Никосии, открытие collège в Лимасоле обозначено как план.
+Филиал по адресу Ptolomeon & Vragadinou, 3041. В [кипрском реестре](https://archeia.moec.gov.cy/mc/360/el_idiotika_dimotiki.pdf) он указан как начальная школа. [AEFE](https://www.aefe.gouv.fr/fr/etablissements/ecole-franco-chypriote-de-nicosie-et-son-annexe-de-limassol) подтверждает французскую аккредитацию учреждения с двумя кампусами. В Лимасоле подтверждены maternelle и [начальные классы CP–CM2](https://efchypre.com/wp-content/uploads/2026/01/BOOKLET-EFC-2026.pdf), примерно с 6 до 11 лет для начальной ступени. Для средней ступени подтверждён кампус Никосии, открытие collège в Лимасоле обозначено как план.
 
 ## Программа и стоимость 2026/27
 
@@ -22,4 +22,4 @@ verified_at: 2026-11-29
 
 ## Реальный опыт, оценки и перспективы
 
-В марте 2025 года [Торговая палата](https://www.limassolchamber.eu/En/articles/2121/2025/04/08/Official-visit-to-the-French-Cypriot-School) описала, что филиал тогда доходил до CE2 и добавлял по классу по мере роста. Это объясняет, почему более ранние отзывы или карточки могут описывать другую линейку. В [International Schools Database](https://www.international-schools-database.com/in/limassol/ecole-franco-chypriote-limassol/reviews) отзывов о филиале нет. Для ребёнка с ограниченным французским важны часы языковой поддержки и вариант перехода после CM2.
+В марте 2025 года [Торговая палата](https://www.limassolchamber.eu/En/articles/2121/2025/04/08/Official-visit-to-the-French-Cypriot-School) описала, что филиал тогда доходил до CE2 и добавлял по классу по мере роста.

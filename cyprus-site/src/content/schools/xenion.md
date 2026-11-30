@@ -22,7 +22,7 @@ verified_at: 2026-11-29
 
 ## Стоимость High School
 
-[Тариф школы](https://www.xenion.ac.cy/high-school/wp-content/uploads/sites/3/2025/11/HIGH-SCHOOL-FEES-2026-2027-GREEK-1-1.pdf) на 2026/27 даёт €6 900 в Years 1–3, €7 000 в Years 4–5 и €7 100 в Years 6–7. В 2027/28 в [англоязычном тарифе](https://www.xenion.ac.cy/high-school/wp-content/uploads/sites/3/2026/09/HIGH-SCHOOL-FEES-2027-2028-eng-1.pdf) соответственно €7 000, €7 100 и €7 200. В 2026/27 дополнительно €200 при зачислении, €100 за вступительный экзамен, €75 за перерегистрацию продолжающих, €150 composite fee, €60 за местные поездки и €60 в год за семью на ассоциацию и страховку. Книги, форма и внешние экзамены отдельно. [Справочник по регуляторным выгрузкам](https://privateschools.cy/schools/xenion-high-school) указывает €7 900–8 600 для [обеих средних записей](https://privateschools.cy/gr/schools/xenion-greek-section). Грекоязычный PDF с €6 900–7 100 озаглавлен High School и сам по себе не устанавливает тариф отдельной греческой ступени. Письменная разбивка по конкретному потоку снимет расхождение.
+[Тариф школы](https://www.xenion.ac.cy/high-school/wp-content/uploads/sites/3/2025/11/HIGH-SCHOOL-FEES-2026-2027-GREEK-1-1.pdf) на 2026/27 даёт €6 900 в Years 1–3, €7 000 в Years 4–5 и €7 100 в Years 6–7. В 2027/28 в [англоязычном тарифе](https://www.xenion.ac.cy/high-school/wp-content/uploads/sites/3/2026/09/HIGH-SCHOOL-FEES-2027-2028-eng-1.pdf) соответственно €7 000, €7 100 и €7 200. В 2026/27 дополнительно €200 при зачислении, €100 за вступительный экзамен, €75 за перерегистрацию продолжающих, €150 composite fee, €60 за местные поездки и €60 в год за семью на ассоциацию и страховку. Книги, форма и внешние экзамены отдельно. [Справочник по регуляторным выгрузкам](https://privateschools.cy/schools/xenion-high-school) указывает €7 900–8 600 для [обеих средних записей](https://privateschools.cy/gr/schools/xenion-greek-section). Письменная разбивка по конкретному потоку снимет расхождение.
 
 ## Поступление и быт
 
@@ -30,7 +30,7 @@ verified_at: 2026-11-29
 
 ## Отзывы и результаты
 
-[Cybo](https://xn--jxanabrb4asmv3b4a.cybo.com/CY-biz/xenion-education) показывает 4,8/5 на 112 оценках всей Xenion Education, включая услуги вне школы. На странице англоязычного High School в [SchoolBrowse](https://schoolbrowse.com/cy/paralimni/xenion-high-school-similar-english-234432) 5/5 на двух неподтверждённых родительских отзывах, авторы отмечают поддержку и адаптацию. В [протоколе Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 есть две отдельные бронзы Xenion Junior.
+В [протоколе Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 есть две отдельные бронзы Xenion Junior.
 
 ## Награды Pearson
 

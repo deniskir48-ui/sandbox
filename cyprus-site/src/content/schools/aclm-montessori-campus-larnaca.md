@@ -16,7 +16,7 @@ verified_at: 2026-11-29
 
 ## Статус и программа
 
-20 Grigori Afxentiou, Ларнака. Expatify включает начальную школу в [публикацию, собранную](https://expatifyguide.com/directory/private-schools/larnaca/) из реестра Министерства 2026 года. В более ранней доступной копии строки нет. [Правительственный бюллетень](https://www.mof.gov.cy/mof/gpo/gazette.nsf/BE69C6EC1DEC8038C2258ABE0028BDB2/%24file/4469%209%202%202024%20PARARTHMA%205o%20MEROS%20I.pdf) отдельно подтверждает регистрацию названия, а не разрешение на школьную деятельность. [Регуляторная разбивка](https://privateschools.cy/schools/private-elementary-school-aclm-montessori-campus-larnaca) тарифов видна в справочнике. Кампус заявляет Montessori для возрастов 3–6 и 6–12. Основной язык английский, в школьной среде также греческий, немецкий и испанский. [Вакансия на сайте AMI](https://montessori-ami.org/node/8153) подтверждает, что на начальную ступень искали педагога с дипломом AMI. Общешкольную аттестацию этим подтвердить нельзя.
+20 Grigori Afxentiou, Ларнака. Expatify включает начальную школу в [публикацию, собранную](https://expatifyguide.com/directory/private-schools/larnaca/) из реестра Министерства 2026 года. [Регуляторная разбивка](https://privateschools.cy/schools/private-elementary-school-aclm-montessori-campus-larnaca) тарифов видна в справочнике. Кампус заявляет Montessori для возрастов 3–6 и 6–12. Основной язык английский, в школьной среде также греческий, немецкий и испанский. [Вакансия на сайте AMI](https://montessori-ami.org/node/8153) подтверждает, что на начальную ступень искали педагога с дипломом AMI.
 
 ## Стоимость 2026/27
 
@@ -24,4 +24,4 @@ verified_at: 2026-11-29
 
 ## Отзывы и результаты
 
-[INDEX](https://index.cy/el/places/montessori-campus-larnaca-kindergarten-school/) воспроизводит 5,0/5 на 11 Google-оценках общего кампуса. [Родитель на Reddit](https://www.reddit.com/r/cyprus/comments/1g2pavb/where_to_move_with_family_on_cyprus/) описывает довольный опыт своих детей именно в дошкольной группе и англоязычную среду. По его наблюдению, у части других родителей были расхождения с подходом к домашним заданиям. Опыт самого автора стоит отличать от его пересказа чужого опыта.
+[INDEX](https://index.cy/el/places/montessori-campus-larnaca-kindergarten-school/) воспроизводит 5,0/5 на 11 Google-оценках общего кампуса. [Родитель на Reddit](https://www.reddit.com/r/cyprus/comments/1g2pavb/where_to_move_with_family_on_cyprus/) описывает довольный опыт своих детей именно в дошкольной группе и англоязычную среду.

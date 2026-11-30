@@ -17,7 +17,7 @@ Lykourgou 12, Akropoli. Францисканская школа с отдель�
 
 ## Стоимость 2026/27
 
-В каталогах с министерскими данными €3 150 для [первых трёх начальных классов](https://privateschools.cy/schools/terra-santa-school-primary), €3 470 для следующих трёх. [Средняя школа](https://privateschools.cy/schools/terra-santa-college-secondary) €5 460 первые три и €5 780 следующие три года. Цифры согласуются с диапазоном [Kids.cy](https://kids.cy/en/organisations/terra-santa-college). Для дошкольной ступени в одном агрегаторе отмечена сомнительная периодичность платежа. В итог на школьный возраст эта строка не включена.
+В каталогах с министерскими данными €3 150 для [первых трёх начальных классов](https://privateschools.cy/schools/terra-santa-school-primary), €3 470 для следующих трёх. [Средняя школа](https://privateschools.cy/schools/terra-santa-college-secondary) €5 460 первые три и €5 780 следующие три года. Цифры согласуются с диапазоном [Kids.cy](https://kids.cy/en/organisations/terra-santa-college). Для дошкольной ступени в одном агрегаторе отмечена сомнительная периодичность платежа.
 
 ## Оценки, опыт и результаты
 

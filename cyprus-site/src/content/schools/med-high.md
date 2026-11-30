@@ -18,11 +18,11 @@ Kilkis 10, начальная и средняя ступени [в реестр�
 
 ## Стоимость 2026/27
 
-[Junior Grades 1–6](https://medhigh.com/wp-content/uploads/2026/04/2026-2027-PRE-SCHOOL-JUNIOR-SCHOOL-FEES.pdf) €5 800 / 6 000 / 6 200 / 6 400 / 6 600 / 6 800. [High School Year 1](https://medhigh.com/wp-content/uploads/2026/04/2026-2027-HIGH-SCHOOL-FEES.pdf) €7 300, Year 2 €7 550, Year 3 €7 900, Year 4 €8 150, старшие до €8 850. Школьные таблицы и [внешние справочники](https://index.novana.io/s/med-high-private-english-school) сходятся по диапазонам. Указаны €150 за регистрацию новичка, €70 школьный вступительный тест, €800 предоплата в годовой тариф. Страхование от несчастных случаев в тарифе. Форму, внешние экзамены, автобус и продлёнку следует проверить отдельно.
+[Junior Grades 1–6](https://medhigh.com/wp-content/uploads/2026/04/2026-2027-PRE-SCHOOL-JUNIOR-SCHOOL-FEES.pdf) €5 800 / 6 000 / 6 200 / 6 400 / 6 600 / 6 800. [High School Year 1](https://medhigh.com/wp-content/uploads/2026/04/2026-2027-HIGH-SCHOOL-FEES.pdf) €7 300, Year 2 €7 550, Year 3 €7 900, Year 4 €8 150, старшие до €8 850. Школьные таблицы и [внешние справочники](https://index.novana.io/s/med-high-private-english-school) сходятся по диапазонам. Указаны €150 за регистрацию новичка, €70 школьный вступительный тест, €800 предоплата в годовой тариф. Страхование от несчастных случаев в тарифе.
 
 ## Отзывы, рейтинги и внешние результаты
 
-Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36. Первичные наборы могут пересекаться.
+Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36.
 
 ## Награды Pearson
 

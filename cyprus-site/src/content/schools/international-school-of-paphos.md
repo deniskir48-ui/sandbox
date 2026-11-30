@@ -24,11 +24,11 @@ verified_at: 2026-11-29
 
 ## Поступление и быт
 
-Для Years 3–6 описаны [когнитивная оценка](https://www.paphosinternationalschool.com/admissions/admission-process/), короткая письменная работа и беседа. В Years 7–10 указаны когнитивный тест и беседа, в Years 10 и 12 возможны предметные экзамены. В общем календаре вступительное в первую среднюю ступень стоит на [5 марта 2027](https://enimerosi.moec.gov.cy/archeia/1/ypp20850a). [Пансион на кампусе](https://www.paphosadvisor.com/families/schools-in-paphos) описан в каталогах, однако источники [расходятся](https://www.doris.school/schools/cyprus/the-international-school-of-paphos/essentials) по его текущей доступности и свежего тарифа нет.
+Для Years 3–6 описаны [когнитивная оценка](https://www.paphosinternationalschool.com/admissions/admission-process/), короткая письменная работа и беседа. В Years 7–10 указаны когнитивный тест и беседа, в Years 10 и 12 возможны предметные экзамены. В общем календаре вступительное в первую среднюю ступень стоит на [5 марта 2027](https://enimerosi.moec.gov.cy/archeia/1/ypp20850a).
 
 ## Отзывы и результаты
 
-[PrivateSchools.cy](https://privateschools.cy/schools/the-international-school-of-paphos-isop) показывает 3,2/5 на одной оценке. На [SchoolBrowse](https://schoolbrowse.com/cy/pafos/international-school-of-paphos-isop-234398) восемь текстов, в том числе положительные неподтверждённые рассказы 2025 года о преподавателях и поддержке ребёнка. [Протокол Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 подтверждает отдельную серебряную награду за английский.
+[PrivateSchools.cy](https://privateschools.cy/schools/the-international-school-of-paphos-isop) показывает 3,2/5 на одной оценке. [Протокол Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) 2025/26 подтверждает отдельную серебряную награду за английский.
 
 ## Награды Pearson
 
