@@ -274,7 +274,7 @@ ${filterJs(false)}
     return `
   <main class="idx guide">
     <h1>Гид по Кипру</h1>
-    <p class="lead">Проверенные школы, компании и сервисы Кипра на русском: что они делают, сколько стоят, где находятся — со ссылками на официальные источники. Гид растёт: разделы добавляются по мере проверки.</p>
+    <p class="lead">Проверенные компании и сервисы Кипра: что они делают, сколько стоят и где находятся. У каждой карточки есть ссылки на официальные источники. Новые разделы появляются по мере проверки.</p>
     ${ready.map((sec) => `<section class="gsec">
       <h2>${esc(sec.title)}</h2>
       <ul class="list">${sec.categories.filter((c) => live[c.slug]).map((c) => `
@@ -289,7 +289,7 @@ ${filterJs(false)}
   </main>`;
   };
   const hubUrl = `${SITE_URL}${HUB}`, sh = shell(HUB, false);
-  const hub = `${head({ title: 'Гид по Кипру: школы, компании и сервисы', description: 'Проверенный гид City Compas: частные школы Кипра с программами, ценами и источниками; скоро — автомобили, недвижимость, медицина и другие разделы.', url: hubUrl, image: `${hubUrl}og.png`, type: 'website' })}
+  const hub = `${head({ title: 'Гид по Кипру: компании и сервисы', description: 'Проверенные компании и сервисы Кипра: что они делают, сколько стоят и где находятся. Со ссылками на официальные источники.', url: hubUrl, image: `${hubUrl}og.png`, type: 'website' })}
 <div class="wrap">
   ${sh.top}${hubPage(false)}
   ${sh.foot}
