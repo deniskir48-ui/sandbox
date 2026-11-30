@@ -19,7 +19,3 @@ verified_at: 2026-11-29
 ## Программа и стоимость 2026/27
 
 [Французская национальная программа](https://internationalschools.net/schools/ecole-franco-chypriote-limassol) с греческим и английским в обучении. Для начальной школы [€5 460 за год](https://lycee.cy/fr/inscription/), €850 первичная невозвратная регистрация, €262,50 перерегистрация. Получается €6 310 в первый и €5 722,50 в следующий год до доплат. За дошкольную ступень €4 305. Оплата обучения 40% / 30% / 30%. В [гиде кампуса](https://lycee.cy/wp-content/uploads/2026/08/Livret-daccueil-26.27-LIMASSOL.pdf) указана опциональная продлёнка: полный пакет до 16:30 для начальных классов €220 + €160 + €160 за три триместра, то есть €540.
-
-## Реальный опыт, оценки и перспективы
-
-[Cyprus Mail](https://cyprus-mail.com/2022/12/06/education-minister-opens-limassols-french-cypriot-school/) подтвердил открытие площадки в 2022 году. В марте 2025 года [Торговая палата](https://www.limassolchamber.eu/En/articles/2121/2025/04/08/Official-visit-to-the-French-Cypriot-School) описала, что филиал тогда доходил до CE2 и добавлял по классу по мере роста. Это объясняет, почему более ранние отзывы или карточки могут описывать другую линейку. В [International Schools Database](https://www.international-schools-database.com/in/limassol/ecole-franco-chypriote-limassol/reviews) отзывов о филиале нет. Для ребёнка с ограниченным французским важны часы языковой поддержки и вариант перехода после CM2.

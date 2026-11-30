@@ -24,4 +24,4 @@ verified_at: 2026-11-29
 
 ## Отзывы и результаты
 
-[INDEX](https://index.cy/el/places/montessori-campus-larnaca-kindergarten-school/) воспроизводит 5,0/5 на 11 Google-оценках общего кампуса. [Родитель на Reddit](https://www.reddit.com/r/cyprus/comments/1g2pavb/where_to_move_with_family_on_cyprus/) описывает довольный опыт своих детей именно в дошкольной группе и англоязычную среду. По его наблюдению, у части других родителей были расхождения с подходом к домашним заданиям. Опыт самого автора стоит отличать от его пересказа чужого опыта.
+[INDEX](https://index.cy/el/places/montessori-campus-larnaca-kindergarten-school/) воспроизводит 5,0/5 на 11 Google-оценках общего кампуса.

@@ -33,7 +33,7 @@ opinions:
 
 ### Отзывы, результаты и повседневная жизнь
 
-[Cymply](https://cymply-cy.com/business/limassol/trinity-private-school-secondary-a0fb75) показывает 4,5/5 по 50 оценкам этого кампуса. Прайс указывает день 08:30–15:30, после уроков занятия до 18:00 и максимум 20 учеников в классе.
+[Cymply](https://cymply-cy.com/business/limassol/trinity-private-school-secondary-a0fb75) показывает 4,5/5 по 50 оценкам этого кампуса.
 
 ## Начальная школа
 
@@ -49,4 +49,4 @@ opinions:
 
 ### Рейтинг и реальный опыт
 
-В [результатах олимпиады Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) 2024/25 зафиксировано золото ученика Trinity во втором классе. Эта награда характеризует выступление конкретного участника.
+В [результатах олимпиады Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) 2024/25 зафиксировано золото ученика Trinity во втором классе.

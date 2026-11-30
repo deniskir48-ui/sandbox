@@ -22,7 +22,7 @@ Kilkis 10, начальная и средняя ступени [в реестр�
 
 ## Отзывы, рейтинги и внешние результаты
 
-Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36. Первичные наборы могут пересекаться.
+Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36.
 
 ## Награды Pearson
 

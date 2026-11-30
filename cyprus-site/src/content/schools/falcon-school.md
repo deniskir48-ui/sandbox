@@ -21,4 +21,4 @@ Nicos Ierides 1. Начальная и средняя ступени в [рее�
 
 ## Отзывы, рейтинг и внешние результаты
 
-[VYMaps](https://vymaps.com/CY/The-Falcon-School-33609/) показывает пять старых комментариев. Один автор в 2017 описывал личный опыт 1990-х и положительно оценивал математику и преподавателей. Часть остальных прямо пишет, что там не училась, или не даёт подробностей. [Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает золото ученика Falcon на английском Kangourou Level 9 в 2025/26.
+[Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает золото ученика Falcon на английском Kangourou Level 9 в 2025/26.

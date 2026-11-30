@@ -29,6 +29,4 @@ verified_at: 2026-11-29
 
 ## Результаты, отзывы и школьная жизнь
 
-В [ведомости Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) за 2025/26 есть бронза участника школы по английскому на уровне Grade 8. Это подтверждённый отдельный результат.
-
-[В International Schools Database](https://www.international-schools-database.com/in/limassol/logos-school-of-english-education-limassol/reviews) нет отзывов. [INDEX.cy](https://index.cy/places/logos-school-of-english-education/) показывает Google-балл 4,7/5, но число оценок расходится внутри карточки, 28 в заголовке и 33 в описании. PrivateSchools.cy показывает агрегированные 4,7/5 по одной записи. Родитель начальной школы на [Cyprus Forum](https://www.cyprus-forum.com/cyprus43137.html) в 2015 году отмечал вовлечённых учителей и заметное присутствие религии на занятиях. Религиозную часть подтверждает нынешний учебный план.
+В [ведомости Thales Foundation](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) за 2025/26 есть бронза участника школы по английскому на уровне Grade 8.

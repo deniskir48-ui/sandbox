@@ -22,6 +22,4 @@ Polytechniou 2, 7103. Кампус с начальной и шестилетне
 
 ## Опыт родителей, рейтинг и результаты
 
-Семья, которая, по её словам, перевела детей в Years 2 и 5 в феврале 2026, [описала на отдельном сайте](https://pascalcyprus.com/our-story.html) спор о выполнении договорённостей по учебной поддержке, объёме заданий и возврате после ухода в апреле. Семья приводит свою переписку и пересказывает позицию школы о периоде адаптации и невозвратности сборов. Это конкретный рассказ семьи, без основания обобщать его на все классы.
-
-[INDEX](https://index.cy/places/pascal-english-school/) показывает 4,1/5 по 39 Google-оценкам адреса. [SchoolBrowse](https://schoolbrowse.com/cy/larnaka/pascal-english-school-larnaka-234430) показывает 12 отзывов, часть помечена как непроверенные. [Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтвердил золото и серебро начальной PASCAL Larnaka по английскому Level 3 в 2025/26. [Сеть сообщала](https://www.linkedin.com/company/pascaleducation) по IB DP 2026 для Larnaka 100% дипломов, средний балл 33 и максимум 38, без размера группы.
+[INDEX](https://index.cy/places/pascal-english-school/) показывает 4,1/5 по 39 Google-оценкам адреса. [Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтвердил золото и серебро начальной PASCAL Larnaka по английскому Level 3 в 2025/26. [Сеть сообщала](https://www.linkedin.com/company/pascaleducation) по IB DP 2026 для Larnaka 100% дипломов, средний балл 33 и максимум 38.

@@ -21,4 +21,4 @@ PrivateSchools.cy с пометкой министерского тарифа д
 
 ## Отзывы, оценки и результаты
 
-[Муниципальный справочник](https://paliometocho.org/ksenagisi/ekpaidefsi/olympion-gymnasio-lykeio/) описывает среднюю наполняемость порядка 15, дата замера и текущие цифры не указаны. [Thales](https://thalescyprus.com/wp-content/uploads/2025/03/KANGOUROU-ENGLISH-2024-2025-AWARDS.pdf) подтверждает золото ученика Olympion по английскому в Level 9 в 2024/25.
+[Thales](https://thalescyprus.com/wp-content/uploads/2025/03/KANGOUROU-ENGLISH-2024-2025-AWARDS.pdf) подтверждает золото ученика Olympion по английскому в Level 9 в 2024/25.

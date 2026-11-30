@@ -24,4 +24,4 @@ Kopegchagis / Copenhagen 177. В [государственном списке](h
 
 ## Отзывы, оценки и результаты
 
-[INDEX](https://index.cy/places/pascal-school/) указывает 4,0/5 по 36 Google-оценкам общей карточки в Лакатамии. [British Council](https://www.britishcouncil.com.cy/exam/schools-institutions/loyalty-schemes/british-council-hosts-partners-excellence-annual-awards) в 2025 году указал Lefkosia среди победителей своей программы IELTS Excellence во множестве категорий и участников. Это партнёрская награда, прямого сравнения всех школ она не даёт. [Сеть сообщала](https://cy.linkedin.com/in/chloe-christodoulou-2b45502b8) за IB 2026 конкретно по Lefkosia 100% дипломов, средний 33 и максимум 41 без числа сдававших.
+[Сеть сообщала](https://cy.linkedin.com/in/chloe-christodoulou-2b45502b8) за IB 2026 конкретно по Lefkosia 100% дипломов, средний 33 и максимум 41.

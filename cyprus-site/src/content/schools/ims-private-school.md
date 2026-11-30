@@ -25,9 +25,9 @@ opinions:
 
 ## Отзывы и внешние результаты
 
-[PrivateSchools.cy](https://privateschools.cy/schools/ims-private-school) показывает 4,8/5 по 51 оценке, [INDEX](https://index.cy/el/places/ims-private-school/) — 4,7/5 по 19 Google-оценкам. У агрегаторов могут совпадать исходные отзывы. [International Schools Database](https://www.international-schools-database.com/in/limassol/ims-private-school-limassol/reviews) текстов не публикует.
+[PrivateSchools.cy](https://privateschools.cy/schools/ims-private-school) показывает 4,8/5 по 51 оценке, [INDEX](https://index.cy/el/places/ims-private-school/) — 4,7/5 по 19 Google-оценкам.
 
-[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) в 2024/25 опубликовал золото и бронзу учеников IMS в математике Grade 11. В 2026 [организатор International Economics Olympiad](https://ieo-official.org/countries/cyprus) подтвердил серебро и Best in Economics участника от Кипра, которого [IMS называет своим учеником](https://www.schoolandcollegelistings.com/CY/Limassol/456644867700100/IMS-Private-School). Эти результаты подтверждают отдельные выступления.
+[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) в 2024/25 опубликовал золото и бронзу учеников IMS в математике Grade 11. В 2026 [организатор International Economics Olympiad](https://ieo-official.org/countries/cyprus) подтвердил серебро и Best in Economics участника от Кипра, которого [IMS называет своим учеником](https://www.schoolandcollegelistings.com/CY/Limassol/456644867700100/IMS-Private-School).
 
 ## Награды Pearson
 

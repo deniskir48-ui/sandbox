@@ -24,7 +24,7 @@ Steliou Hadjipetri 96. В [реестре](https://archeia.moec.gov.cy/mc/360/el
 
 ### Отзывы и результаты
 
-[Cybo](https://xn--jxanabrb4asmv3b4a.cybo.com/CY-biz/the-g-c-school-of-careers) показывал 4,9/5 по 107 оценкам общего адреса и не давал подтверждения, какие относятся к семьям. [InternationalSchools.net](https://internationalschools.net/schools/the-g-c-school-of-careers) не показывает отзывов. В таблице [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 подтверждено серебро участника G C School of Careers в математике Grade 11. Школа публикует [результаты внешних экзаменов](https://gcsc.ac.cy/results-offers-amp-achievements/) по предметам и направления поступления.
+В таблице [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 подтверждено серебро участника G C School of Careers в математике Grade 11. Школа публикует [результаты внешних экзаменов](https://gcsc.ac.cy/results-offers-amp-achievements/) по предметам и направления поступления.
 
 ## Начальные школы, Акрополис
 
@@ -36,7 +36,7 @@ Terra Santa 6–8, 2001, отдельный адрес от средней G C S
 
 ### Отзывы, оценки и результаты
 
-[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает серебро участника греческой начальной ступени на Kangourou English 2025/26. Долгосрочных результатов английской начальной школы пока нет в открытых источниках, набор только стартовал. Опыт из средней школы по адресу Steliou Hadjipetri 96 следует читать отдельно.
+[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает серебро участника греческой начальной ступени на Kangourou English 2025/26.
 
 ## Награды Pearson
 
