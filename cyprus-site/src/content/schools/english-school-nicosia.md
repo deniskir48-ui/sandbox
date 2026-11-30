@@ -19,7 +19,9 @@ Strovolos, рядом с Presidential Palace. Независимая платн�
 
 [Вступительный экзамен](https://englishschool.ac.cy/admissions/admission-process/) в школьный Year 1, эквивалент UK Year 7, назначен на 27 февраля 2027 года. Регистрация 1–22 февраля. Три компонента — язык по выбранному потоку, математика и невербальное мышление. Перевод в школьные Years 2, 3, 4 и 6 открыт при наличии мест, тесты для Years 2–4 назначены на 5 июня 2027 года, собеседования Year 6 — на 4 июня. Школа указывает очень ограниченное число мест для перевода.
 
-Стоимость 2026/27 €9 550 за год. [Periodiko](https://www.periodiko.com/cyprus-private-school-fees/) указывает €3 000 первоначального депозита у новичков. Нужно сверить, как он засчитывается в счёт. По [тарифной политике](https://englishschool.ac.cy/wp-content/uploads/2026/06/Tuition-Fees-Policy-2026-27-final.pdf) скидки 10% второму ребёнку и 50% третьему, при соблюдении сроков оплаты, и возможна помощь по нуждаемости. Внешние экзамены, транспорт, обеды и форма требуют отдельного бюджета.
+## Стоимость 2026/27 €9 550 за год
+
+[Periodiko](https://www.periodiko.com/cyprus-private-school-fees/) указывает €3 000 первоначального депозита у новичков. По [тарифной политике](https://englishschool.ac.cy/wp-content/uploads/2026/06/Tuition-Fees-Policy-2026-27-final.pdf) скидки 10% второму ребёнку и 50% третьему, при соблюдении сроков оплаты, и возможна помощь по нуждаемости.
 
 ## Инспекция и экзамены
 
@@ -27,4 +29,4 @@ Strovolos, рядом с Presidential Palace. Независимая платн�
 
 ## Опыт родителей и учеников
 
-[INDEX](https://index.cy/places/the-english-school-nicosia/) публикует 3,5/5 по 11 Google-оценкам карточки Main Building, [PrivateSchools.cy](https://privateschools.cy/schools/the-english-school-angliki-scholi) публичной оценки не показывает. [Cyprus Mail](https://www.cyprus-mail.com/2026/06/12/students-and-parents-protest-graduation-cancellation-at-english-school) в июне 2026 года опросил родителей и учеников после отмены выпускной церемонии из-за сообщения о повреждениях при праздновании. По словам учеников, часть выпускников в происшествии не участвовала, а руководство не согласилось на предложенные альтернативы. Данные школы о масштабах ущерба приведены в той же статье. Это задокументированный конфликт одной параллели; сведений для оценки частоты подобных случаев не нашёл.
+[INDEX](https://index.cy/places/the-english-school-nicosia/) публикует 3,5/5 по 11 Google-оценкам карточки Main Building, [PrivateSchools.cy](https://privateschools.cy/schools/the-english-school-angliki-scholi) публичной оценки не показывает. [Cyprus Mail](https://www.cyprus-mail.com/2026/06/12/students-and-parents-protest-graduation-cancellation-at-english-school) в июне 2026 года опросил родителей и учеников после отмены выпускной церемонии из-за сообщения о повреждениях при праздновании. По словам учеников, часть выпускников в происшествии не участвовала, а руководство не согласилось на предложенные альтернативы. Данные школы о масштабах ущерба приведены в той же статье.

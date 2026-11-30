@@ -21,4 +21,4 @@ Kilkis 10, начальная и средняя ступени [в реестр�
 
 ## Отзывы, рейтинги и внешние результаты
 
-Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36. Первичные наборы могут пересекаться. Независимых свежих подробных историй с классом и периодом обучения не нашёл. [Pearson](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf) подтверждает две награды у одного ученика за сессии 2023/24. Свежих данных по всей выпускной параллели и независимого отчёта инспекции не нашёл.
+Для Kilkis 10 [INDEX](https://index.cy/places/med-high-private-english-school/) показывает 4,2/5 из 31 Google-оценки, [Cybo](https://www.cybo.com/CY-biz/med-high-private-english-school) — 4,0/5 из 36. Первичные наборы могут пересекаться. [Pearson](https://www.pearson.com/content/dam/one-dot-com/one-dot-com/international-schools/pdfs/why-choose-Pearson/OPLA-Booklets/OPLA-Europe.pdf) подтверждает две награды у одного ученика за сессии 2023/24.

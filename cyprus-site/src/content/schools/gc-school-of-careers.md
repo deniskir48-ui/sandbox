@@ -23,7 +23,7 @@ Steliou Hadjipetri 96. В [реестре](https://archeia.moec.gov.cy/mc/360/el
 
 ### Отзывы и результаты
 
-[Cybo](https://xn--jxanabrb4asmv3b4a.cybo.com/CY-biz/the-g-c-school-of-careers) показывал 4,9/5 по 107 оценкам общего адреса и не давал подтверждения, какие относятся к семьям. [InternationalSchools.net](https://internationalschools.net/schools/the-g-c-school-of-careers) не показывает отзывов. Свежих независимых историй об учебной нагрузке или адаптации при переводе не нашёл. В таблице [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 подтверждено серебро участника G C School of Careers в математике Grade 11. Школа публикует [результаты внешних экзаменов](https://gcsc.ac.cy/results-offers-amp-achievements/) по предметам и направления поступления. Сводной независимой инспекции не нашёл.
+[Cybo](https://xn--jxanabrb4asmv3b4a.cybo.com/CY-biz/the-g-c-school-of-careers) показывал 4,9/5 по 107 оценкам общего адреса и не давал подтверждения, какие относятся к семьям. [InternationalSchools.net](https://internationalschools.net/schools/the-g-c-school-of-careers) не показывает отзывов. В таблице [Thales](https://thalescyprus.com/wp-content/uploads/2025/04/KANGOUROU-MATHS-2024-2025-AWARDS.pdf) за 2024/25 подтверждено серебро участника G C School of Careers в математике Grade 11. Школа публикует [результаты внешних экзаменов](https://gcsc.ac.cy/results-offers-amp-achievements/) по предметам и направления поступления.
 
 ## Начальные школы, Акрополис
 
@@ -31,8 +31,8 @@ Terra Santa 6–8, 2001, отдельный адрес от средней G C S
 
 ### Стоимость 2026/27
 
-[Договорный прайс](https://gcsc.ac.cy/wp-content/uploads/2025/11/elementary-fees-2026-2027-EN-1.pdf) Elementary School указывает €7 400 + €150 на Forms 1–6, итог €7 550. Предоплата €1 850 включает €150 и засчитывается в итог. Каталог относит этот прайс к [греческой начальной школе](https://privateschools.cy/schools/g-c-school-of-careers-greek-primary). Для английского Year 1 я не подтвердил, что применяется та же сумма. €4 800 и €7 000 на [карточке английской ступени](https://privateschools.cy/schools/g-c-school-of-careers-english-primary) относятся к Kindergarten и Reception. Расходы на продлёнку, форму, доставку и возможную поддержку не подтверждены.
+[Договорный прайс](https://gcsc.ac.cy/wp-content/uploads/2025/11/elementary-fees-2026-2027-EN-1.pdf) Elementary School указывает €7 400 + €150 на Forms 1–6, итог €7 550. Предоплата €1 850 включает €150 и засчитывается в итог. Каталог относит этот прайс к [греческой начальной школе](https://privateschools.cy/schools/g-c-school-of-careers-greek-primary). Для английского Year 1 я не подтвердил, что применяется та же сумма. €4 800 и €7 000 на [карточке английской ступени](https://privateschools.cy/schools/g-c-school-of-careers-english-primary) относятся к Kindergarten и Reception.
 
 ### Отзывы, оценки и результаты
 
-[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает серебро участника греческой начальной ступени на Kangourou English 2025/26. Долгосрочных результатов английской начальной школы пока нет в открытых источниках, набор только стартовал. Не нашёл подтверждаемой публичной выборки оценок и развёрнутых отзывов, привязанных к конкретному начальному потоку. Опыт из средней школы по адресу Steliou Hadjipetri 96 следует читать отдельно.
+[Фонд Thales](https://thalescyprus.com/wp-content/uploads/2026/03/KANGOUROU-ENGLISH-2025-2026-AWARDS.pdf) подтверждает серебро участника греческой начальной ступени на Kangourou English 2025/26. Долгосрочных результатов английской начальной школы пока нет в открытых источниках, набор только стартовал. Опыт из средней школы по адресу Steliou Hadjipetri 96 следует читать отдельно.
