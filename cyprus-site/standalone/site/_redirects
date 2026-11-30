@@ -11,15 +11,5 @@
 /cyprus/green-points/ /cyprus/articles/green-points/ 301
 /articles /cyprus/articles/ 302
 /articles/ /cyprus/articles/ 302
-/guide /cyprus/guide/ 302
-/guide/ /cyprus/guide/ 302
-/catalog /cyprus/guide/ 302
-/catalog/ /cyprus/guide/ 302
-/schools /cyprus/guide/private-schools/ 302
-/schools/ /cyprus/guide/private-schools/ 302
-/cyprus/catalog/* /cyprus/guide/:splat 301
-/cyprus/schools/* /cyprus/guide/private-schools/:splat 301
-/cyprus/articles/private-schools /cyprus/guide/private-schools/ 301
-/cyprus/articles/private-schools/ /cyprus/guide/private-schools/ 301
 /cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre /cyprus/articles/buy-used-car/ 301
 /cyprus/articles/kak-kupit-poderzhannuyu-mashinu-na-kipre/ /cyprus/articles/buy-used-car/ 301
