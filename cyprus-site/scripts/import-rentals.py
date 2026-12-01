@@ -109,7 +109,8 @@ def main(src):
         seen.add(s)
         if s in keep:
             continue
-        rec = {'name': str(r['name']).strip(), 'status': 'published', 'order': i + 1}
+        # Имя контакта в скобках («FreshCar (Стас)») в название не идёт: решение владельца.
+        rec = {'name': re.sub(r'\s*\(.*?\)\s*$', '', str(r['name'])).strip(), 'status': 'published', 'order': i + 1}
         for k in head:
             if k in ('name', 'author_review', 'sources'):
                 continue
