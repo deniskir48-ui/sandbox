@@ -169,12 +169,13 @@
     .rl .ct { color: var(--muted); font-size: .92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .rl .nm { flex-wrap: nowrap; } .rl b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .rl .nm .tag { white-space: nowrap; }
     .rl .pill { white-space: nowrap; }
-    .rl .c1 { display: none; } @media (max-width: 480px) { .rl .c1 { display: inline; } .rl .c2 { display: none; } }
     .rl .kd { color: var(--muted); font-size: .86rem; font-weight: 600; text-align: right; }
     @media (max-width: 960px) {
       .rl b { font-size: 1.15rem; min-width: 0; } .rl .nm .tag { font-size: .72rem; padding: 1px 7px; } .rl .kd { font-size: .8rem; }
-      .rl .kd { padding-top: 5px; } .rl .tm { padding-top: 1px; text-align: right; }
-      .rl a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "nm kd" "ct tm"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
+      .rl .tm { padding-top: 1px; }
+      /* Телефон (DEC-W82): название и «Проверено лично» — первая строка целиком, города — вторая, срок и тип — третья; ничего не обрезается. */
+      .rl .kd { text-align: left; padding-top: 4px; }
+      .rl a { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "nm nm" "ct ct" "tm kd"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
       .rl .nm { grid-area: nm; } .rl .ct { grid-area: ct; } .rl .tm { grid-area: tm; } .rl .kd { grid-area: kd; }
     }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
@@ -218,13 +219,13 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos" data-kind="carsharing" data-term="minutes" data-dep="no"><a href="#r-ridenow">
         <span class="nm"><b>RideNow</b><span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span></span>
-        <span class="ct" title="Лимассол, Ларнака, Никосия, Пафос"><span class="c2">Лимассол, Ларнака и ещё 2</span><span class="c1">Лимассол и ещё 3</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Никосия, Пафос">Лимассол, Ларнака и ещё 2</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От нескольких минут</span></span>
         <span class="kd">Каршеринг</span>
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-7777-rent-a-car">
         <span class="nm"><b>7777 Rent a Car</b></span>
-        <span class="ct" title="Ларнака, Пафос, Лимассол, Никосия, Айя-Напа, Протарас, Корал-Бэй, Полис"><span class="c2">Ларнака, Пафос и ещё 6</span><span class="c1">Ларнака и ещё 7</span></span>
+        <span class="ct" title="Ларнака, Пафос, Лимассол, Никосия, Айя-Напа, Протарас, Корал-Бэй, Полис">Ларнака, Пафос и ещё 6</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -266,13 +267,13 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-astra">
         <span class="nm"><b>Astra</b></span>
-        <span class="ct" title="Никосия, Ларнака, Лимассол, Айя-Напа, Пафос"><span class="c2">Никосия, Ларнака и ещё 3</span><span class="c1">Никосия и ещё 4</span></span>
+        <span class="ct" title="Никосия, Ларнака, Лимассол, Айя-Напа, Пафос">Никосия, Ларнака и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
       <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-autotrust">
         <span class="nm"><b>AutoTrust</b></span>
-        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас"><span class="c2">Лимассол, Ларнака и ещё 3</span><span class="c1">Лимассол и ещё 4</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас">Лимассол, Ларнака и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -284,13 +285,13 @@
       </a></li>
       <li data-city="limassol larnaca east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-carrentalcyprus">
         <span class="nm"><b>CarRentalCyprus</b></span>
-        <span class="ct" title="Ларнака, Айя-Напа, Протарас, Паралимни, Лимассол"><span class="c2">Ларнака, Айя-Напа и ещё 3</span><span class="c1">Ларнака и ещё 4</span></span>
+        <span class="ct" title="Ларнака, Айя-Напа, Протарас, Паралимни, Лимассол">Ларнака, Айя-Напа и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
       <li data-city="larnaca east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-champion-rental">
         <span class="nm"><b>Champion Rental</b></span>
-        <span class="ct" title="Ларнака, Айя-Напа, Протарас"><span class="c2">Ларнака, Айя-Напа и ещё 1</span><span class="c1">Ларнака и ещё 2</span></span>
+        <span class="ct" title="Ларнака, Айя-Напа, Протарас">Ларнака, Айя-Напа и ещё 1</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -302,13 +303,13 @@
       </a></li>
       <li data-city="limassol larnaca nicosia east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-cosmos-car-rental">
         <span class="nm"><b>Cosmos Car Rental</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Никосия, Айя-Напа, Протарас"><span class="c2">Ларнака, Лимассол и ещё 3</span><span class="c1">Ларнака и ещё 4</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Никосия, Айя-Напа, Протарас">Ларнака, Лимассол и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
       <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-cyprus-voyage-vip">
         <span class="nm"><b>Cyprus Voyage VIP</b></span>
-        <span class="ct" title="Лимассол, Ларнака, Пафос, Корал-Бэй, Айя-Напа, Протарас"><span class="c2">Лимассол, Ларнака и ещё 4</span><span class="c1">Лимассол и ещё 5</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Пафос, Корал-Бэй, Айя-Напа, Протарас">Лимассол, Ларнака и ещё 4</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -332,13 +333,13 @@
       </a></li>
       <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-gc-car-rentals">
         <span class="nm"><b>GC Car Rentals</b></span>
-        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас"><span class="c2">Лимассол, Ларнака и ещё 3</span><span class="c1">Лимассол и ещё 4</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас">Лимассол, Ларнака и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-geodrive">
         <span class="nm"><b>GeoDrive</b></span>
-        <span class="ct" title="Ларнака, Пафос, Никосия, Лимассол, Айя-Напа, Протарас"><span class="c2">Ларнака, Пафос и ещё 4</span><span class="c1">Ларнака и ещё 5</span></span>
+        <span class="ct" title="Ларнака, Пафос, Никосия, Лимассол, Айя-Напа, Протарас">Ларнака, Пафос и ещё 4</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -368,7 +369,7 @@
       </a></li>
       <li data-city="limassol larnaca paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-leos-car-rentals">
         <span class="nm"><b>Leos Car Rentals</b></span>
-        <span class="ct" title="Лимассол, Ларнака, Пафос"><span class="c2">Лимассол, Ларнака и ещё 1</span><span class="c1">Лимассол и ещё 2</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Пафос">Лимассол, Ларнака и ещё 1</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -392,13 +393,13 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-petsas">
         <span class="nm"><b>Petsas</b></span>
-        <span class="ct" title="Никосия, Лимассол, Ларнака, Пафос, Айя-Напа"><span class="c2">Никосия, Лимассол и ещё 3</span><span class="c1">Никосия и ещё 4</span></span>
+        <span class="ct" title="Никосия, Лимассол, Ларнака, Пафос, Айя-Напа">Никосия, Лимассол и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
       <li data-city="larnaca east" data-kind="local" data-term="day" data-dep="no"><a href="#r-phelena-rent-a-car">
         <span class="nm"><b>Phelena Rent A Car</b></span>
-        <span class="ct" title="Протарас, Айя-Напа, Ларнака"><span class="c2">Протарас, Айя-Напа и ещё 1</span><span class="c1">Протарас и ещё 2</span></span>
+        <span class="ct" title="Протарас, Айя-Напа, Ларнака">Протарас, Айя-Напа и ещё 1</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От 4 дней</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -428,7 +429,7 @@
       </a></li>
       <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-sofronis-car-rentals">
         <span class="nm"><b>Sofronis Car Rentals</b></span>
-        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас, Полис"><span class="c2">Лимассол, Ларнака и ещё 4</span><span class="c1">Лимассол и ещё 5</span></span>
+        <span class="ct" title="Лимассол, Ларнака, Пафос, Айя-Напа, Протарас, Полис">Лимассол, Ларнака и ещё 4</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
@@ -452,7 +453,7 @@
       </a></li>
       <li data-city="limassol larnaca paphos" data-kind="network" data-term="day" data-dep="yes"><a href="#r-avis">
         <span class="nm"><b>Avis</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Пафос"><span class="c2">Ларнака, Лимассол и ещё 1</span><span class="c1">Ларнака и ещё 2</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Пафос">Ларнака, Лимассол и ещё 1</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Сеть</span>
       </a></li>
@@ -476,7 +477,7 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="day" data-dep="yes"><a href="#r-europcar">
         <span class="nm"><b>Europcar</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос, Айя-Напа, Протарас, Полис и Лачи"><span class="c2">Ларнака, Лимассол и ещё 5</span><span class="c1">Ларнака и ещё 6</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос, Айя-Напа, Протарас, Полис и Лачи">Ларнака, Лимассол и ещё 5</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Сеть</span>
       </a></li>
@@ -500,7 +501,7 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos" data-kind="network" data-term="day" data-dep="yes"><a href="#r-hertz">
         <span class="nm"><b>Hertz</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос"><span class="c2">Ларнака, Лимассол и ещё 2</span><span class="c1">Ларнака и ещё 3</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос">Ларнака, Лимассол и ещё 2</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Сеть</span>
       </a></li>
@@ -512,7 +513,7 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="day" data-dep="yes"><a href="#r-sixt">
         <span class="nm"><b>Sixt</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Пафос, Никосия (Аглантзия), Протарас"><span class="c2">Ларнака, Лимассол и ещё 3</span><span class="c1">Ларнака и ещё 4</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Пафос, Никосия (Аглантзия), Протарас">Ларнака, Лимассол и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Сеть</span>
       </a></li>
@@ -530,13 +531,13 @@
       </a></li>
       <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="long" data-dep="yes"><a href="#r-getmancar">
         <span class="nm"><b>Getmancar</b></span>
-        <span class="ct" title="Ларнака, Никосия, Лимассол, Пафос, Айя-Напа"><span class="c2">Ларнака, Никосия и ещё 3</span><span class="c1">Ларнака и ещё 4</span></span>
+        <span class="ct" title="Ларнака, Никосия, Лимассол, Пафос, Айя-Напа">Ларнака, Никосия и ещё 3</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
         <span class="kd">Сеть</span>
       </a></li>
       <li data-city="limassol larnaca nicosia paphos" data-kind="network" data-term="long" data-dep="yes"><a href="#r-hertz-flex-drive">
         <span class="nm"><b>Hertz Flex Drive</b></span>
-        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос"><span class="c2">Ларнака, Лимассол и ещё 2</span><span class="c1">Ларнака и ещё 3</span></span>
+        <span class="ct" title="Ларнака, Лимассол, Никосия, Пафос">Ларнака, Лимассол и ещё 2</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
         <span class="kd">Сеть</span>
       </a></li>
@@ -560,7 +561,7 @@
       </a></li>
       <li data-city="north" data-kind="local" data-term="day" data-dep="no"><a href="#r-kipra-rent-a-car">
         <span class="nm"><b>Kipra Rent A Car</b></span>
-        <span class="ct" title="Фамагуста, Искеле, Long Beach"><span class="c2">Фамагуста, Искеле и ещё 1</span><span class="c1">Фамагуста и ещё 2</span></span>
+        <span class="ct" title="Фамагуста, Искеле, Long Beach">Фамагуста, Искеле и ещё 1</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>

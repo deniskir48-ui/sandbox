@@ -41,7 +41,7 @@ const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 // Позиция города в тексте «Города» (для «Айя-Напа и Протарас» — первое из названий).
 const CITY_RX = { limassol: /Лимассол/, larnaca: /Ларнак/, nicosia: /Никоси/, paphos: /Пафос|Корал-Бэй|Полис|Лачи/, east: /Айя-Нап|Протарас|Паралимни/, north: /Фамагуст|Искеле|Кирени|север/ };
 const pos = (r, [c]) => { const i = String(r.cities || '').search(CITY_RX[c]); return i < 0 ? 1e9 : i; };
-// В строке списка города — в одну строку (DEC-W78): больше двух — «Ларнака, Пафос и ещё 6» (на телефоне «Ларнака и ещё 7»; два города — целиком),
+// В строке списка города — в одну строку (DEC-W78): больше двух — «Ларнака, Пафос и ещё 6»,
 // доставка — словом «доставка»; полный текст — в карточке и во всплывающей подсказке.
 const cityLine = (t, keep) => { const [base, ...rest] = t.split(/, (?=доставка)/); const c = base.split(', ');
   return cap(c.length > Math.max(keep, 2) ? `${c.slice(0, keep).join(', ')} и ещё ${c.length - keep}` : base) + (rest.length ? ' · доставка' : ''); };
@@ -69,12 +69,13 @@ export const CSS = `${SCH_CSS}
     .rl .ct { color: var(--muted); font-size: .92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .rl .nm { flex-wrap: nowrap; } .rl b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .rl .nm .tag { white-space: nowrap; }
     .rl .pill { white-space: nowrap; }
-    .rl .c1 { display: none; } @media (max-width: 480px) { .rl .c1 { display: inline; } .rl .c2 { display: none; } }
     .rl .kd { color: var(--muted); font-size: .86rem; font-weight: 600; text-align: right; }
     @media (max-width: 960px) {
       .rl b { font-size: 1.15rem; min-width: 0; } .rl .nm .tag { font-size: .72rem; padding: 1px 7px; } .rl .kd { font-size: .8rem; }
-      .rl .kd { padding-top: 5px; } .rl .tm { padding-top: 1px; text-align: right; }
-      .rl a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "nm kd" "ct tm"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
+      .rl .tm { padding-top: 1px; }
+      /* Телефон (DEC-W82): название и «Проверено лично» — первая строка целиком, города — вторая, срок и тип — третья; ничего не обрезается. */
+      .rl .kd { text-align: left; padding-top: 4px; }
+      .rl a { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "nm nm" "ct ct" "tm kd"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
       .rl .nm { grid-area: nm; } .rl .ct { grid-area: ct; } .rl .tm { grid-area: tm; } .rl .kd { grid-area: kd; }
     }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
@@ -115,7 +116,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const tile = (r, href) => `
       <li data-city="${r.city_codes.join(' ')}" data-kind="${r.kind}" data-term="${r.term}" data-dep="${r.deposit_flag || ''}"><a href="${href}">
         <span class="nm"><b>${esc(r.name)}</b>${r.checked ? '<span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span>' : ''}</span>
-        <span class="ct"${r.cities && r.cities !== NA ? ` title="${esc(cap(r.cities))}"` : ''}>${r.cities && r.cities !== NA ? (cityLine(r.cities, 2) === cityLine(r.cities, 1) ? esc(cityLine(r.cities, 2)) : `<span class="c2">${esc(cityLine(r.cities, 2))}</span><span class="c1">${esc(cityLine(r.cities, 1))}</span>`) : 'Города не указаны'}</span>
+        <span class="ct"${r.cities && r.cities !== NA ? ` title="${esc(cap(r.cities))}"` : ''}>${r.cities && r.cities !== NA ? esc(cityLine(r.cities, 2)) : 'Города не указаны'}</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">${esc(r.term_label)}</span></span>
         <span class="kd">${esc(kindOf(r))}</span>
       </a></li>`;
