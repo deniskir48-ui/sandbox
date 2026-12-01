@@ -56,10 +56,11 @@ export const CSS = `${SCH_CSS}
     .sels.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     @media (max-width: 640px) { .sels.s3 { grid-template-columns: 1fr 1fr; } .sels.s3 > :last-child { grid-column: 1 / -1; } }
     /* Строка проката (DEC-W77): на широком экране одна строка — название, города, срок, тип; на телефоне две: название и тип, города и срок. */
-    .rl a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 168px 118px; align-items: center; column-gap: 20px; padding: 13px 0; }
+    .rl a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(168px, max-content) 118px; align-items: center; column-gap: 20px; padding: 13px 0; }
     .rl .nm { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
     .rl b { font-size: 1.28rem; }
     .rl .ct { color: var(--muted); font-size: .92rem; }
+    .rl .pill { white-space: nowrap; }
     .rl .kd { color: var(--muted); font-size: .86rem; font-weight: 600; text-align: right; }
     @media (max-width: 760px) {
       .rl .kd { padding-top: 5px; } .rl .tm { padding-top: 1px; text-align: right; }

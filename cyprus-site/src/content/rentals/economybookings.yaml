@@ -27,6 +27,6 @@ city_codes:
 - east
 - north
 term: ''
-term_label: Срок зависит от проката
+term_label: Зависит от проката
 deposit_flag: ''
 checked: false
