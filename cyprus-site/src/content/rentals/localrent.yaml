@@ -20,9 +20,15 @@ author_review: false
 sources:
 - https://localrent.com/ru/cyprus/
 - https://www.localrent.com/en/cyprus/terms/
-kind: ''
-city_codes: []
+kind: aggregator
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+- north
 term: ''
-term_label: ''
+term_label: Срок зависит от проката
 deposit_flag: ''
 checked: false

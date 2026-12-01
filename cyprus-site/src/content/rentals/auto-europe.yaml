@@ -18,9 +18,15 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.autoeurope.com/car-rental-cyprus/
-kind: ''
-city_codes: []
+kind: aggregator
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+- north
 term: ''
-term_label: ''
+term_label: Срок зависит от проката
 deposit_flag: ''
 checked: false
