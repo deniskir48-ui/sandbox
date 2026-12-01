@@ -167,10 +167,13 @@
     .rl a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(168px, max-content) 118px; align-items: center; column-gap: 20px; padding: 13px 0; }
     .rl .nm { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
     .rl b { font-size: 1.28rem; }
-    .rl .ct { color: var(--muted); font-size: .92rem; }
+    .rl .ct { color: var(--muted); font-size: .92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .rl .nm { flex-wrap: nowrap; } .rl b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .rl .nm .tag { white-space: nowrap; }
     .rl .pill { white-space: nowrap; }
+    .rl .c1 { display: none; } @media (max-width: 480px) { .rl .c1 { display: inline; } .rl .c2 { display: none; } }
     .rl .kd { color: var(--muted); font-size: .86rem; font-weight: 600; text-align: right; }
-    @media (max-width: 760px) {
+    @media (max-width: 960px) {
+      .rl b { font-size: 1.15rem; min-width: 0; } .rl .nm .tag { font-size: .72rem; padding: 1px 7px; } .rl .kd { font-size: .8rem; }
       .rl .kd { padding-top: 5px; } .rl .tm { padding-top: 1px; text-align: right; }
       .rl a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "nm kd" "ct tm"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
       .rl .nm { grid-area: nm; } .rl .ct { grid-area: ct; } .rl .tm { grid-area: tm; } .rl .kd { grid-area: kd; }
