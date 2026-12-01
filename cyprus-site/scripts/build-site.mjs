@@ -1104,6 +1104,21 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F3F5F4;color:#13263B;font:16px/1.5 system-ui,sans-serif;padding:16px}a{color:#A24F22}</style>
 </head><body><p>Такой страницы нет. <a href="${AFISHA.path}">Афиша Кипра</a> · <a href="${XMAS.path}">Рождество на Кипре</a></p></body></html>
 `);
+// Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
+// Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
+const pages = [];
+(function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+  const f = path.join(dir, e.name);
+  if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(`/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`.replace(/\/+$/, '/'));
+} })(SITE_DIR);
+const today = new Date().toISOString().slice(0, 10);
+fs.writeFileSync(path.join(SITE_DIR, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.sort().map((p) => `  <url><loc>${SITE_URL}${p}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+</urlset>
+`);
+fs.writeFileSync(path.join(SITE_DIR, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+console.log(`sitemap.xml: ${pages.length} страниц`);
 console.log(`standalone/site/ — для ${SITE_URL}`);
 if (unplaced.size) console.log(`без района (места нет в regions.json): ${[...unplaced].join(', ')}`);
 if (noMap.size) console.log(`без карты (города нет в map-places.json): ${[...noMap].join(', ')}`);

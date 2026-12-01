@@ -27,6 +27,9 @@ export const NEWTAB = '" target="_blank" rel="noopener';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
 const CITY_SLUG = { 'Лимассол': 'limassol', 'Никосия': 'nicosia', 'Ларнака': 'larnaca', 'Пафос': 'paphos', 'Паралимни': 'paralimni' };
 const CITY_IN = { 'Лимассол': 'в Лимассоле', 'Никосия': 'в Никосии', 'Ларнака': 'в Ларнаке', 'Пафос': 'в Пафосе', 'Паралимни': 'в Паралимни' };
+// Хлебные крошки для поисковиков (BreadcrumbList): [['Гид', url], …].
+const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const dateRu = (d) => { const x = new Date(d); return `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()}`; };
 // Пробел внутри числа («€5 850») — неразрывный, чтобы цена не рвалась на две строки.
@@ -257,7 +260,9 @@ ${render(s.body)}
 
   // --- Сайт: список и страницы школ.
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
-  const index = `${head({ title: 'Частные школы Кипра: каталог с ценами 2026/27', description: `Все частные школы Кипра по городам: программа, возраст, язык обучения, плата на 2026/27 и источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website' })}
+  const index = `${head({ title: 'Частные школы Кипра: каталог с ценами 2026/27', description: `Все частные школы Кипра по городам: программа, возраст, язык обучения, плата на 2026/27 и источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Частные школы Кипра', numberOfItems: list.length, itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${idxUrl}${s.slug}/` })) },
+      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl]])] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">
@@ -319,7 +324,7 @@ ${filterJs(false)}
     const ld = { '@context': 'https://schema.org', '@type': 'School', name: s.name.split(' — ')[0], url: s.website || url,
       address: { '@type': 'PostalAddress', streetAddress: first(s.address) || undefined, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
     const description = `${s.name}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`.slice(0, 200);
-    const page = `${head({ title: `${s.name} — частная школа ${CITY_IN[s.city]}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld })}
+    const page = `${head({ title: `${s.name} — частная школа ${CITY_IN[s.city]}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl], [s.name, url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(s, false)}

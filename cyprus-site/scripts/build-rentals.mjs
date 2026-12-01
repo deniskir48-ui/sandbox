@@ -23,6 +23,9 @@ const KINDS = [['local', 'Местный прокат', 'Местный'], ['net
 const KIND_LABEL = Object.fromEntries(KINDS.map(([k, t]) => [k, t]));
 const TERMS = [['minutes', 'От нескольких минут'], ['day', 'От дня'], ['month', 'От месяца'], ['long', 'Только долгий срок']];
 const kindOf = (r) => KIND_LABEL[r.kind] || r.type;
+// Хлебные крошки для поисковиков (BreadcrumbList): [['Гид', url], …].
+const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 // «30.11–01.12.2026» → «30 ноября и 1 декабря 2026 года»; «01.12.2026» → «1 декабря 2026 года».
 const verifiedRu = (v) => {
@@ -213,7 +216,9 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   // --- Сайт.
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), `${head({ title: 'Аренда авто на Кипре: прокаты, условия и депозиты', description: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов Кипра: города и аэропорты, сроки, возраст, права, кредитная карта, депозит и выезд на север. Со ссылками на официальные источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website' })}
+  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), `${head({ title: 'Аренда авто на Кипре: прокаты, условия и депозиты', description: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов Кипра: города и аэропорты, сроки, возраст, права, кредитная карта, депозит и выезд на север. Со ссылками на официальные источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Аренда авто на Кипре', numberOfItems: all.length, itemListElement: all.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: plainName(r.name), url: `${idxUrl}${r.slug}/` })) },
+      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl]])] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">${listMain(false)}
@@ -230,7 +235,7 @@ ${filterJs(false)}
     const ld = { '@context': 'https://schema.org', '@type': 'AutoRental', name: plainName(r.name), url: /^https?:/.test(r.website || '') ? r.website : url, ...(tel ? { telephone: tel[0] } : {}) };
     const description = `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`.slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, r.slug), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: аренда авто на Кипре`, description, url, image: `${idxUrl}og.png`, type: 'website', ld })}
+    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: аренда авто на Кипре`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], [plainName(r.name), url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(r, false)}
