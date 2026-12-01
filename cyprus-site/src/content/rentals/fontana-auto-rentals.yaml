@@ -1,0 +1,36 @@
+name: Fontana Auto Rentals
+status: published
+order: 21
+type: Местный прокат
+cities: Полис, Пафос, доставка по Кипру
+office: 3 Dimitraki Papamiltiadous Str, 8830 Polis Chrysochous
+airports: Пафос, Ларнака (бесплатно)
+delivery: Пафос, Полис и Лачи, Лимассол, Протарас и Айя-Напа, Ларнака, Никосия
+phone: +357 26 321 031, +357 99 683 243
+messengers: не указано
+email: info@paphoscarrentals.com
+website: https://www.paphoscarrentals.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 25 лет
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не опубликован
+north: не указано
+features: 'Не путать с PafoRentals: похожий адрес сайта.'
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.paphoscarrentals.com/
+- https://www.paphoscarrentals.com/content/car-hire-terms
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

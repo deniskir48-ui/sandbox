@@ -1,0 +1,40 @@
+name: Leos Car Rentals
+status: published
+order: 28
+type: Местный прокат
+cities: Лимассол, Ларнака, Пафос
+office: 'Лимассол: Amathountos Ave, White Arches Block L, Shop 1&2, 4532; Ларнака: Eleftherias 29, Dromolaxia; Пафос: Aphrodite Hills; Мони; Писсури'
+airports: Ларнака, Пафос
+delivery: согласовать за 48 часов, может быть платной
+phone: +357 25 320 000
+messengers: не указано
+email: reservations@leoscy.com
+website: https://www.leos.com.cy/
+day: да
+week: да
+month: не указано
+long_term: да
+age: не указано
+licence: для граждан не из ЕС нужно МВУ
+no_credit_card: нет, кредитная карта как гарантия
+payment: аванс 40% при брони
+deposit: зависит от класса, срока и страховки
+north: не указано
+russian: сайт на русском
+features: Тот же оператор, что у CARWIZ (Dionysos Rent A Car Ltd).
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.leos.com.cy/
+- https://www.leos.com.cy/en/faq/
+note: 'Тот же оператор, что у CARWIZ: Dionysos Rent A Car Ltd.'
+city_codes:
+- limassol
+- larnaca
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

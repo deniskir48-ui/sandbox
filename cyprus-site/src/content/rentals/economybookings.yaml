@@ -1,0 +1,25 @@
+name: EconomyBookings
+status: published
+order: 66
+type: Агрегатор
+cities: весь Кипр
+website: https://www.economybookings.com/
+day: зависит от проката
+week: зависит от проката
+month: зависит от проката
+age: зависит от проката
+licence: зависит от проката
+no_credit_card: зависит от проката
+payment: зависит от проката
+deposit: зависит от проката
+north: зависит от проката
+features: Суточная ставка может не включать налоги и сборы. Для получения обычно нужна физическая кредитная карта водителя.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.economybookings.com/en/help-center/planning-to-rent
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: false
+no_credit_card_ok: false

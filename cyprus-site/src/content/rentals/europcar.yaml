@@ -1,0 +1,39 @@
+name: Europcar
+status: published
+order: 46
+type: Сеть
+cities: Ларнака, Лимассол, Никосия, Пафос, Айя-Напа, Протарас, Полис и Лачи
+office: адреса на сайте
+airports: Ларнака
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.europcar.com.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно от 25 лет со стажем от 1 года; 21–25 лет со стажем от 3 лет с доплатой; до 78 лет
+licence: не указано
+no_credit_card: нет, предавторизация на карте, наличный залог не принимают
+payment: карта
+deposit: по классу машины; деньги освобождают от 10 рабочих дней
+north: не покрывается
+features: Шины, стёкла и картер не входят в базовую страховку.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.europcar.com/en/car-rental/locations/cyprus
+- https://assets.ctfassets.net/wmdwnw6l5vg5/1teXc3nTqWppPxEa2Z7yZZ/383c7fa1859b6d2809d2cccd2ccccb1f/Specific_Terms_of_Europcar_Cyprus_terms_update_May_26.docx.pdf
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: false

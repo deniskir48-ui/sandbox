@@ -1,0 +1,36 @@
+name: Enterprise / Alamo / National
+status: published
+order: 45
+type: Сеть
+cities: Ларнака
+office: Christaki Panayiotou 12, Dromolaxia, Larnaca 7020 (рядом с аэропортом)
+airports: Ларнака, бесплатный шаттл
+delivery: не указано
+phone: +357 99 272 713
+messengers: не указано
+email: info@enterprise.com.cy
+website: https://www.enterprise.com/en/car-rental-locations/cy/larnaca-airport-offsite-jtc5.html
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 25–79 лет; 18–24 года небольшие классы при стаже от 3 лет с доплатой
+licence: права ЕС или МВУ, стаж от 12 месяцев
+no_credit_card: нет, залог только на кредитной карте
+payment: аренду можно оплатить дебетовой или наличными
+deposit: 290 евро (мини и эконом), 390 евро (компакт и стандарт), 1 000 евро (премиум)
+north: не покрывается
+features: Три бренда работают с одной станции.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.enterprise.com/en/car-rental-locations/cy/larnaca-airport-offsite-jtc5.html
+- https://www.alamo.com/en/car-rental-locations/cy/larnaca-intl-airport-offsite-jtnd.html
+- https://www.nationalcar.com/en/car-rental-locations/cy/larnaca-intl-airport-offsite-jtna.html
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: false

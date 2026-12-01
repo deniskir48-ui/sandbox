@@ -1,0 +1,41 @@
+name: Sofronis Car Rentals
+status: published
+order: 38
+type: Местный прокат
+cities: Лимассол, Ларнака, Пафос, Айя-Напа, Протарас, Полис
+office: Panayioti Tsangari 6C, Germasogeia, Limassol 4047
+airports: Ларнака, Пафос
+delivery: бесплатно по Лимассольскому району
+phone: +357 25 431 225; +357 99 681 038 (греческий, английский); +357 99 218 960 (русский, английский, греческий)
+messengers: не указано
+email: info@sofroniscarrentals.com
+website: https://sofroniscarrentals.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 21 года (по форме), стаж от 3 лет
+licence: права страны проживания
+no_credit_card: да
+payment: кредитная карта или наличные
+deposit: 600 евро
+north: не указано
+russian: есть номер с русским языком
+features: Запрещены грунтовки и Акамас.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://sofroniscarrentals.com/
+- https://www.sofroniscarrentals.com/terms-conditions
+- https://www.sofroniscarrentals.com/
+city_codes:
+- limassol
+- larnaca
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

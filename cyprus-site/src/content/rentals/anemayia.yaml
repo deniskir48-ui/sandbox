@@ -1,0 +1,34 @@
+name: Anemayia
+status: published
+order: 9
+type: Местный прокат
+cities: Ларнака, доставка по Кипру
+office: Ларнака
+airports: да
+delivery: бесплатно по Ларнаке, по Кипру за доплату
+phone: +357 99 624 726
+messengers: WhatsApp и Viber
+email: anemayia@cytanet.com.cy
+website: https://cars-motorbikescyprus.com/
+day: от 2 суток (1 день с доплатой)
+week: да
+month: не указано
+long_term: да, есть лизинг
+age: обычно 25–70 лет, стаж от 3 лет
+licence: не указано
+no_credit_card: да
+payment: кредитная, дебетовая или наличные
+deposit: возвратный, сумма не указана
+north: нет покрытия
+features: Сдают ещё мотоциклы.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://cars-motorbikescyprus.com/
+- https://cars-motorbikescyprus.com/rules/
+city_codes:
+- larnaca
+airport_codes: []
+short_term: true
+monthly: true
+no_credit_card_ok: true

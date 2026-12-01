@@ -1,0 +1,27 @@
+name: Localrent
+status: published
+order: 67
+type: Агрегатор
+cities: весь Кипр
+website: https://localrent.com/ru/cyprus/
+day: зависит от проката
+week: зависит от проката
+month: зависит от проката
+age: зависит от проката
+licence: зависит от проката
+no_credit_card: зависит от проката
+payment: зависит от проката
+deposit: зависит от проката
+north: зависит от проката
+features: Собирает местные прокаты. По их данным, треть машин сдаётся без залога, такие помечены «Без депозита». Аванс 15–20%, остальное платите прокату при получении. Для прав из СНГ с дублированием латиницей
+  МВУ не нужно (по словам площадки). Сайт на русском.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://localrent.com/ru/cyprus/
+- https://www.localrent.com/en/cyprus/terms/
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: false
+no_credit_card_ok: false

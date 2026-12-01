@@ -1,0 +1,36 @@
+name: Phelena Rent A Car
+status: published
+order: 33
+type: Местный прокат
+cities: Протарас, Айя-Напа, Ларнака
+office: Hotels Ave, Sotos Pieretis bldg, Shop 6, Protaras (напротив Vrissiana)
+airports: Ларнака, Пафос
+delivery: в аэропорт включено
+phone: +357 23 832 292, +357 99 577 771
+messengers: не указано
+email: phelenarentacar@cytanet.com.cy
+website: https://www.phelenarentals.com/
+day: обычно от 4 дней (аэропорт Ларнаки от 5, Пафоса от 10)
+week: да
+month: не указано
+long_term: не указано
+age: 25–70 лет
+licence: национальные или международные права
+no_credit_card: да
+payment: наличные, кредитная или дебетовая карта при получении
+deposit: 'на сайте: депозит не нужен'
+north: страховка компании не действует
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.phelenarentals.com/
+- https://www.phelenarentals.com/en/terms-conditions
+city_codes:
+- larnaca
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

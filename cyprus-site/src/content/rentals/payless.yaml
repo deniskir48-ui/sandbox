@@ -1,0 +1,33 @@
+name: Payless
+status: published
+order: 51
+type: Сеть
+cities: Пафос
+office: аэропорт Пафоса
+airports: Пафос
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.paylesscar.com/en/locations/cy/paphos/pfo
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 23 лет; 21–23 года доплата
+licence: права не на латинице только с МВУ
+no_credit_card: нет, дебетовые и предоплаченные не принимают
+payment: кредитная карта на имя водителя
+deposit: стоимость аренды плюс 850 евро
+north: запрещено
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.paylesscar.com/en/locations/cy/paphos/pfo
+city_codes:
+- paphos
+airport_codes:
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

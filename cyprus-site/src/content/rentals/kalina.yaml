@@ -1,0 +1,34 @@
+name: Kalina
+status: published
+order: 25
+type: Местный прокат
+cities: Лимассол
+office: 54-56 Georgiou A Str, Terpsichorou Court, Shop B3-B4, Limassol 4047
+airports: не указано
+delivery: не указано
+phone: 8000 85 85, +357 25 377 775, +357 99 849 551
+messengers: Instagram @kalinarentcar
+email: info@kalina.rent
+website: https://kalina.rent/
+day: да
+week: не указано
+month: не указано
+long_term: не указано
+age: не указано
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: есть, сумма не указана
+north: не указано
+russian: сайт на русском
+features: Эконом, SUV и премиум.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://kalina.rent/
+city_codes:
+- limassol
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

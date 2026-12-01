@@ -1,0 +1,34 @@
+name: Green Motion
+status: published
+order: 49
+type: Сеть
+cities: Ларнака
+office: Ezekia Papaioannou Str, Dromolaxia (у аэропорта Ларнаки)
+airports: Ларнака, бесплатный шаттл
+delivery: не указано
+phone: +357 97 775 561
+messengers: не указано
+email: не указано
+website: https://greenmotion.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: 21–80 лет, стаж от 3 лет; до 26 и после 75 доплата
+licence: права не на латинице (кириллица) только с МВУ
+no_credit_card: нет, нужна кредитная карта основного водителя
+payment: кредитная карта
+deposit: зависит от машины
+north: не указано
+features: Условия по карточке поставщика на DiscoverCars.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.discovercars.com/partners/greenmotion-1588
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: false

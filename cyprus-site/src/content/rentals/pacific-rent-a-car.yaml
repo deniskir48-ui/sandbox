@@ -1,0 +1,36 @@
+name: Pacific Rent-A-Car
+status: published
+order: 61
+type: Север
+cities: Кирения
+office: 23 Ecevit Ave, Kyrenia
+airports: Эрджан (бесплатно)
+delivery: КПП Ledra Palace и Metehan платно; Кирения и окрестности бесплатно
+phone: +90 542 852 1920
+messengers: WhatsApp +90 542 852 1920
+email: не указано
+website: https://www.pacific-rentals.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 20 лет
+licence: национальные или международные права
+no_credit_card: не указано
+payment: оплата при передаче
+deposit: не указан (франшиза 1 000 фунтов)
+north: работают на севере; на юг разрешение 50 фунтов и доп. страховка
+russian: сайт на русском
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.pacific-rentals.com/
+- https://www.pacific-rentals.com/de/rental-terms.asp
+- https://www.pacific-rentals.com/de/step-by-step-south.asp
+city_codes:
+- north
+airport_codes:
+- ercan
+short_term: true
+monthly: false
+no_credit_card_ok: false

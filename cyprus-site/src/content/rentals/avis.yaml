@@ -1,0 +1,38 @@
+name: Avis
+status: published
+order: 42
+type: Сеть
+cities: Ларнака, Лимассол, Пафос
+office: 'Лимассол: 98 Amathountos Ave, Rita Court 2, 4532; Ларнака: Archiep. Makariou III 20, 6017; Пафос: 8 Tombs of the Kings Rd (Dora Complex)'
+airports: Ларнака (24 часа), Пафос
+delivery: не указано
+phone: аэропорт Ларнаки +357 24 822 667; Лимассол +357 25 318 666; аэропорт Пафоса +357 26 923 664; Ларнака +357 24 205 667
+messengers: не указано
+email: reservations@avis.com.cy
+website: https://www.avis.com.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 23, 25 или 30 лет и стаж 1–3 года, зависит от класса
+licence: не указано
+no_credit_card: нет, залог только на кредитной карте основного водителя
+payment: аренду можно оплатить дебетовой или наличными
+deposit: блокировка на кредитной карте, сумма по классу
+north: запрещено
+features: При предоплате за неиспользованные дни деньги не возвращают.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.avis.com/en/locations/cy/limassol
+- https://production.rent-at-avis.com/avisonline/terms.nsf/TermsDefaultCategories/CY-common?INTERNATIONAL=Y&OpenDocument=
+city_codes:
+- limassol
+- larnaca
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

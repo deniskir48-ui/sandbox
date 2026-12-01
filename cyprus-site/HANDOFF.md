@@ -25,6 +25,7 @@
 - `scripts/enrich-apply.py` — подробности со страниц событий (описание, адрес, цена…).
 - `scripts/og-image.cjs` — картинки-превью для соцсетей.
 - `src/content/schools/*.md` — каталог частных школ (раздел «Гид»: главная `/cyprus/guide/`, школы `/cyprus/guide/private-schools/`, `scripts/build-schools.mjs`; импорт из документа исследования — `scripts/import-schools-doc.py`).
+- `src/content/rentals/*.yaml` — прокаты авто (Гид → «Аренда авто», `/cyprus/guide/car-rental/`, `scripts/build-rentals.mjs`; импорт таблицы владельца: `python3 scripts/import-rentals.py import/prokaty-2026-12-01.xlsx`, DEC-W74).
 - `src/content/articles/*.md` — статьи; на сайт попадают только `status: published` (`scripts/build-articles.mjs`).
 - `static/` — страницы, сделанные вручную (Green Points — `static/cyprus/articles/green-points/`); копируются в сайт как есть при сборке.
 - `standalone/citycompas-site.zip` — последняя собранная версия сайта, готовая к загрузке.

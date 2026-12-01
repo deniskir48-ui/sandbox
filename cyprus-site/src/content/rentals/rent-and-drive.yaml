@@ -1,0 +1,37 @@
+name: Rent&Drive
+status: published
+order: 35
+type: Местный прокат
+cities: Пафос, доставка по Кипру
+office: Constantinos Court 1, shop 13, Poseidonos Ave 77-1, 8042 Paphos
+airports: Ларнака, Пафос
+delivery: по всему Кипру, в другие города платно
+phone: +357 99 774 428 (пн–пт 9:00–18:00)
+messengers: WhatsApp +357 99 949 089, Telegram @rentanddrive
+email: info@rent-and-drive.cy
+website: https://rent-and-drive.cy/
+day: да
+week: да
+month: да, тариф от 31 дня
+long_term: не указано
+age: 21–75 лет, стаж от 3 лет
+licence: могут попросить МВУ, если права не на латинице
+no_credit_card: да
+payment: наличные, кредитная или дебетовая карта
+deposit: на кредитной карте или наличными, сумма по машине
+north: запрещено
+russian: часть сайта на русском
+features: Включены безлимитный пробег, один дополнительный водитель, кресла и доставка по Пафосу.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://rent-and-drive.cy/
+- https://rent-and-drive.cy/rent-rules
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

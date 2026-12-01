@@ -1,0 +1,32 @@
+name: Goldcar
+status: published
+order: 48
+type: Сеть
+cities: не указано
+office: не указано
+airports: не указано
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.goldcar.es/
+day: да
+week: да
+month: один договор максимум 28 дней, потом новый
+long_term: нет
+age: 21–78 лет, стаж от 3 лет; до 25 и 71–78 доплата
+licence: МВУ по условиям
+no_credit_card: да, Visa или Mastercard дебетовая (франшизу списывают, а не блокируют)
+payment: карта, наличные нет
+deposit: зависит от класса и пакета
+north: не указано
+features: Колёса, шины, стёкла, зеркала, днище, салон и ключи не входят в базовую страховку.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.goldcar.es/api/v1/terminos/downloadPdf/q/LC1/en
+city_codes: []
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: true

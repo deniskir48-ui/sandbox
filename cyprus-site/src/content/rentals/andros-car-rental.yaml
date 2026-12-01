@@ -1,0 +1,37 @@
+name: Andros Car Rental
+status: published
+order: 8
+type: Местный прокат
+cities: Айя-Напа, Протарас
+office: Sotou Chatziprokopiou 20, Ayia Napa 5330
+airports: Ларнака и Пафос (трансфер)
+delivery: не указано
+phone: +357 99 000 008
+messengers: не указано
+email: не указано
+website: https://www.androsrentcars.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 25 лет
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не указано
+north: не указано
+russian: сайт на русском
+features: Машины на автомате.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.androsrentcars.com/
+- https://www.androsrentcars.com/terms-conditions
+city_codes:
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

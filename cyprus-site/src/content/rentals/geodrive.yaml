@@ -1,0 +1,39 @@
+name: GeoDrive
+status: published
+order: 23
+type: Местный прокат
+cities: Ларнака, Пафос, Никосия, Лимассол, Айя-Напа, Протарас
+office: 148 Agias Marinas, Meneou-Pervolia, 7000 Larnaca
+airports: Ларнака, Пафос
+delivery: бесплатно по Ларнаке
+phone: +357 7000 2200
+messengers: WhatsApp +357 99 015 321
+email: info@geodrive.cy
+website: https://geodrive.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 25–70 лет, стаж от 3 лет; 21–24 года стаж от 1 года с доплатой
+licence: для прав на кириллице нужно МВУ
+no_credit_card: да
+payment: Visa, Mastercard, PayPal, наличные при получении
+deposit: в пределах франшизы 800–1 800 евро; 0 с Platinum
+north: не покрывается
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://geodrive.cy/
+- https://geodrive.cy/terms-conditions-geodrive-car-hire-larnaca/
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

@@ -1,0 +1,35 @@
+name: Chris Car Hire
+status: published
+order: 16
+type: Местный прокат
+cities: Лимассол
+office: Лимассол
+airports: Ларнака, Пафос (доставка включена)
+delivery: бесплатно по Лимассольскому району, включая порт и марину
+phone: +357 25 431 187
+messengers: не указано
+email: не указано
+website: https://www.chriscarhire.com/
+day: да
+week: да
+month: да
+long_term: не указано
+age: обычно от 25 лет; 21–24 года стаж от 3 лет с доплатой
+licence: для прав не из ЕС нужно МВУ
+no_credit_card: нет, 500–1 000 евро блокируют на кредитной карте
+payment: карта
+deposit: 500–1 000 евро, освобождение после 15 дней
+north: нет покрытия и помощи
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.chriscarhire.com/
+- https://www.chriscarhire.com/terms-conditions
+city_codes:
+- limassol
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

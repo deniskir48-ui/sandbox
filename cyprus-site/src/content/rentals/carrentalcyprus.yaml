@@ -1,0 +1,39 @@
+name: CarRentalCyprus
+status: published
+order: 14
+type: Местный прокат
+cities: Ларнака, Айя-Напа, Протарас, Паралимни, Лимассол
+office: Archiep. Makariou III Ave 12, Pervolia, Larnaca
+airports: Ларнака, Пафос
+delivery: по Ларнаке и деревням вокруг
+phone: +357 94 338 288
+messengers: WhatsApp и Viber +357 94 338 288, Telegram @CarrentalCuprus
+email: info@carrentalcyprus.cy
+website: https://carrentalcyprus.cy/
+day: от 3 дней
+week: да
+month: да, тариф от 30 дней
+long_term: да, спецусловия
+age: от 21 года, стаж от 1 года
+licence: права не на латинице только с МВУ
+no_credit_card: да
+payment: наличные, дебетовая или кредитная карта, PayPal, Revolut; без предоплаты
+deposit: обычно 300–1 200 евро по классу
+north: не указано
+russian: сайт на русском
+features: Заявку подтверждают в течение 24 часов.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://carrentalcyprus.cy/
+- https://carrentalcyprus.cy/terms-and-conditions
+city_codes:
+- limassol
+- larnaca
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

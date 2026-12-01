@@ -1083,7 +1083,11 @@ fs.cpSync(path.resolve('static'), SITE_DIR, { recursive: true });
 const { buildArticles } = await import('./build-articles.mjs');
 buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/article.html') });
 const { buildSchools } = await import('./build-schools.mjs');
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html') });
+const { buildRentals } = await import('./build-rentals.mjs');
+const guideNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon }));
+// Гид: аренда авто (DEC-W74) отдаёт свою строку для главной Гида, школы собирают главную.
+const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: rentalsLive });
 fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   `/ ${AFISHA.path} 302`, `/cyprus ${AFISHA.path} 302`, `/cyprus/ ${AFISHA.path} 302`, `/afisha ${AFISHA.path} 302`, `/afisha/ ${AFISHA.path} 302`,
   `/christmas ${XMAS.path} 302`, `/christmas/ ${XMAS.path} 302`,

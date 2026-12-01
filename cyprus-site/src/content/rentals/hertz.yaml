@@ -1,0 +1,40 @@
+name: Hertz
+status: published
+order: 50
+type: Сеть
+cities: Ларнака, Лимассол, Никосия, Пафос
+office: адреса офисов на сайте
+airports: Ларнака, Пафос (стойки в зоне прилёта)
+delivery: не указано
+phone: +357 22 208 888
+messengers: не указано
+email: не указано
+website: https://www.hertz.com.cy/
+day: да
+week: да
+month: да
+long_term: да, Flex Drive и лизинг
+age: обычно 25–79 лет, стаж от 1 года; 21–24 года отдельные классы с доплатой
+licence: не указано
+no_credit_card: 'уточнять: для залога указана кредитная карта'
+payment: карта водителя
+deposit: 300–950 евро по классу машины, возврат до 14 дней
+north: запрещено
+russian: сайт на русском
+features: Опоздание больше 29 минут считается за сутки. За досрочный возврат деньги не возвращают.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.hertz.com.cy/
+- https://www.hertz.com.cy/en/car-rental/general-terms-conditions/
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

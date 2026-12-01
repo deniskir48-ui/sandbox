@@ -1,0 +1,40 @@
+name: Rents in Cyprus
+status: published
+order: 36
+type: Местный прокат
+cities: Пафос, Лимассол, доставка в Ларнаку, Никосию, Айя-Напу
+office: 'Пафос: Griva Digeni 55, Chlorakas 8220; Лимассол: Andrea Zaimi 11a'
+airports: Пафос (встреча при аренде от 5 дней)
+delivery: бесплатно в отели и виллы района Пафоса
+phone: +357 97 698 165
+messengers: WhatsApp +357 97 698 165
+email: info@rentalsincyprus.com
+website: https://rentalsincyprus.com/
+day: да, от суток
+week: да
+month: по запросу, скидка от 30 дней
+long_term: не указано
+age: 21–90 лет, стаж от 2 лет
+licence: не указано
+no_credit_card: да
+payment: наличные или карта при получении
+deposit: 300 евро, наличными или картой
+north: не указано
+russian: говорят по-русски
+features: Сдают ещё багги и скутеры.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://rentalsincyprus.com/
+- https://rentalsincyprus.com/terms
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

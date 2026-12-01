@@ -1,0 +1,39 @@
+name: RideNow
+status: published
+order: 3
+type: Каршеринг
+cities: Лимассол, Ларнака, Никосия, Пафос
+office: нет офиса, машины на улице в зонах приложения
+airports: Ларнака, Пафос (в зонах приложения, за доплату)
+delivery: нет, машину находите в приложении
+phone: не указано
+messengers: WhatsApp +357 99 132 851 (24/7)
+email: info@ridenow.tech
+website: https://ridenow.tech/
+day: да, поминутно, почасово и посуточно
+week: по тарифу
+month: нет
+long_term: нет
+age: 'до 21 года или стаж меньше года: депозит 100 евро'
+licence: права не кипрские подходят, если вы на Кипре меньше 180 дней (российские тоже)
+no_credit_card: да
+payment: именная Visa или Mastercard, кредитная или дебетовая, в приложении
+deposit: обычно нет; до 21 года или стаж меньше года 100 евро
+north: запрещено
+features: Бензин, НДС и базовая страховка включены. Ответственность 1 500 евро, CDW+ снижает до 99 евро. Вторых водителей нельзя. Машину оставляете только в разрешённой зоне.
+verified: 30.11.2026
+author_review: false
+sources:
+- https://ridenow.tech/terms_en
+- https://ridenow.tech/prices_en
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

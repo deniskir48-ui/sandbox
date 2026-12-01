@@ -46,7 +46,7 @@ export function loadSchools() {
     .sort((a, b) => CITIES.indexOf(a.city) - CITIES.indexOf(b.city) || (b.registered !== false) - (a.registered !== false) || a.name.localeCompare(b.name, 'en'));
 }
 
-const CSS = `${ART_CSS}
+export const CSS = `${ART_CSS}
     /* Каталог школ: плитки-строки, фильтр городов — как чипы афиши. */
     .sch { max-width: 860px; margin: 0 auto; padding-top: 14px; }
     .lead { margin: 14px 0 0; color: var(--muted); max-width: 680px; }
@@ -111,7 +111,7 @@ const CSS = `${ART_CSS}
     .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
 `;
 
-export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut, guideOut }) {
+export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut, guideOut, live: more = {} }) {
   const list = loadSchools();
   const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS });
   const counts = Object.fromEntries(CITIES.map((c) => [c, list.filter((s) => s.city === c).length]));
@@ -266,9 +266,10 @@ ${filterJs(false)}
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
   // Главная Гида (DEC-W72): все разделы из src/data/taxonomy.ts; готовые категории — ссылками с числом карточек, остальные — «Готовим».
-  const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX } };
+  // Другие готовые категории (аренда авто, DEC-W74) приходят в live из своих сборщиков: { slug: { text, filters, href, art } }.
+  const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX, art: SCHOOLS_ART, filters: 'Фильтры по городу, возрасту, программе, языку и цене' }, ...more };
   const hubPage = (artifact) => {
-    const href = (c) => (artifact ? SCHOOLS_ART : live[c].href);
+    const href = (c) => (artifact ? live[c].art : live[c].href);
     const ready = SECTIONS.filter((sec) => sec.categories.some((c) => live[c.slug]));
     const soon = SECTIONS.filter((sec) => !sec.categories.some((c) => live[c.slug]));
     return `
@@ -278,7 +279,7 @@ ${filterJs(false)}
     ${ready.map((sec) => `<section class="gsec">
       <h2>${esc(sec.title)}</h2>
       <ul class="list">${sec.categories.filter((c) => live[c.slug]).map((c) => `
-        <li><a href="${href(c.slug)}"><b>${esc(c.title)}</b><span>${esc(live[c.slug].text)}</span><small>Фильтры по городу, возрасту, программе, языку и цене</small></a></li>`).join('')}
+        <li><a href="${href(c.slug)}"><b>${esc(c.title)}</b><span>${esc(live[c.slug].text)}</span><small>${esc(live[c.slug].filters)}</small></a></li>`).join('')}
       </ul>
     </section>`).join('')}
     <section class="gsoon" aria-labelledby="soon">

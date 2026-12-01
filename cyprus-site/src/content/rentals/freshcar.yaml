@@ -1,0 +1,31 @@
+name: FreshCar (Стас)
+status: published
+order: 1
+type: Частный прокат
+cities: Лимассол
+airports: нет
+delivery: есть
+messengers: Telegram @FreshCar777, Instagram @freshcar.cyprus
+website: нет, пишите в Telegram
+day: нет
+week: нет
+month: да, от месяца
+long_term: да, есть лизинг
+age: не принципиально
+licence: принимают любые права
+no_credit_card: да
+payment: 'любым способом: карта, перевод, наличные, крипта'
+deposit: небольшой
+north: как договоритесь
+russian: да
+features: 'В основном Nissan и Toyota. При сдаче не придирается, обо всём можно договориться. Ещё подбор б/у машин, диагностика, оформление и заказ из Японии. Скажите, что от Дениса: будет скидка.'
+verified: 01.12.2026
+author_review: true
+sources:
+- личный опыт автора
+city_codes:
+- limassol
+airport_codes: []
+short_term: false
+monthly: true
+no_credit_card_ok: true

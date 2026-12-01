@@ -1,0 +1,37 @@
+name: Camel Car Hire
+status: published
+order: 13
+type: Местный прокат
+cities: Пафос
+office: Shop 2, Leoforos Poseidonos 52a, Paphos 8042 (ежедневно 8:00–17:00)
+airports: Пафос, Ларнака (доставка 85 евро)
+delivery: бесплатно по Пафосу и окрестностям; в другие города платно
+phone: +357 96 605 985, +357 95 505 545
+messengers: WhatsApp +357 96 605 985
+email: info@cameldrive.com
+website: https://www.cameldrive.com/
+day: да
+week: да
+month: от 2 месяцев
+long_term: да
+age: 25–70 лет, стаж от 3 лет
+licence: не указано
+no_credit_card: да
+payment: дебетовая или кредитная карта, наличные при получении
+deposit: без депозита на сутки и неделю; от 2 месяцев 100 евро
+north: не указано
+features: Работают с гостями острова. Второй водитель и детские кресла включены. Аванс 20 евро входит в стоимость.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.cameldrive.com/
+- https://cameldrive.com/
+- https://cameldrive.com/f-a-q/
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

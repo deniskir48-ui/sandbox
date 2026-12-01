@@ -1,0 +1,25 @@
+name: DiscoverCars
+status: published
+order: 64
+type: Агрегатор
+cities: весь Кипр
+website: https://www.discovercars.com/cyprus
+day: зависит от проката
+week: зависит от проката
+month: зависит от проката
+age: зависит от проката
+licence: зависит от проката
+no_credit_card: зависит от проката
+payment: зависит от проката
+deposit: зависит от проката
+north: зависит от проката
+features: Сети и местные прокаты. Залог и тип карты зависят от конкретной машины; страховка площадки не отменяет залог на месте.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.discovercars.com/cyprus
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: false
+no_credit_card_ok: false

@@ -1,0 +1,37 @@
+name: Houlos Car Rental
+status: published
+order: 24
+type: Местный прокат
+cities: Пафос, Корал-Бэй, доставка по Кипру
+office: Nikolaou Ellina 43, Emba 8250, Paphos; второй офис в Корал-Бэй
+airports: Пафос (бесплатно), Ларнака (платно)
+delivery: бесплатно Пафос, Корал-Бэй, Пейя, Полис, Лачи; Лимассол 30 евро, Ларнака и Никосия 50 евро, восток 70 евро
+phone: +357 99 359 213
+messengers: WhatsApp +357 99 359 213
+email: contact@carrentalcyprus.co.uk
+website: https://www.carrentalcyprus.co.uk/
+day: от 3 дней
+week: да
+month: не указано
+long_term: не указано
+age: обычно от 25 лет; младше при стаже от 3 лет
+licence: не указано
+no_credit_card: да
+payment: 'при доставке: Visa, Mastercard, наличные (евро, фунты, доллары), Revolut'
+deposit: не указан
+north: не указано
+features: Второй водитель и кресла включены.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.carrentalcyprus.co.uk/
+- https://carrentalcyprus.co.uk/
+- https://carrentalcyprus.co.uk/rental-terms/
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

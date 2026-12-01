@@ -1,0 +1,37 @@
+name: Layth Rent A Car
+status: published
+order: 27
+type: Местный прокат
+cities: Ларнака, доставка по Кипру
+office: 9 Grigori Afxentiou, Shop 2, Larnaca 6301
+airports: Ларнака (бесплатно), Пафос (70 евро)
+delivery: бесплатно по Ларнаке; Лимассол, Никосия, Айя-Напа, Пафос 50 евро
+phone: +357 94 004 999
+messengers: WhatsApp +357 94 004 999
+email: info@laythcar.com
+website: https://www.laythcar.com/
+day: от 3 дней (короче по другому тарифу)
+week: да, со скидкой
+month: да, со скидкой
+long_term: да
+age: до 27 лет или стаж меньше 3 лет доплата
+licence: права ЕС и UK без МВУ, остальные с МВУ
+no_credit_card: да
+payment: наличные или Revolut при получении
+deposit: без депозита
+north: можно, покрытие согласовать отдельно
+russian: сайт на русском
+features: Все машины на автомате. Второй водитель и детские кресла бесплатно. Бесплатная отмена за 48 часов.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.laythcar.com/
+- https://www.laythcar.com/en/monthly-car-rental-cyprus
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

@@ -1,0 +1,25 @@
+name: Auto Europe
+status: published
+order: 63
+type: Агрегатор
+cities: весь Кипр
+website: https://www.autoeurope.com/
+day: зависит от проката
+week: зависит от проката
+month: зависит от проката
+age: зависит от проката
+licence: зависит от проката
+no_credit_card: зависит от проката
+payment: зависит от проката
+deposit: зависит от проката
+north: зависит от проката
+features: Работает с несколькими брендами, условия по конкретному тарифу.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.autoeurope.com/car-rental-cyprus/
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: false
+no_credit_card_ok: false

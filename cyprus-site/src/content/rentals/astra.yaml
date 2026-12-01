@@ -1,0 +1,40 @@
+name: Astra
+status: published
+order: 11
+type: Местный прокат
+cities: Никосия, Ларнака, Лимассол, Айя-Напа, Пафос
+office: адреса на сайте
+airports: Ларнака, Пафос (офисы в терминалах)
+delivery: в отели по городу по запросу
+phone: +357 22 558 120
+messengers: не указано
+email: reserve@astragroup.com.cy
+website: https://www.astragroup.com.cy/
+day: минимальная оплата за 3 дня
+week: да
+month: не указано
+long_term: да, лизинг
+age: 21–75 лет, права от 12 месяцев
+licence: не указано
+no_credit_card: да, кредитная или дебетовая карта обязательна
+payment: карта
+deposit: не указан; блокируют стоимость полного бака
+north: не указано
+features: Шины, стёкла, днище, крыша и зеркала не входят в CDW и SCDW.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.astragroup.com.cy/
+- https://www.astragroup.com.cy/page/Terms
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

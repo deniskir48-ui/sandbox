@@ -1,0 +1,25 @@
+name: DriveCyprus.com
+status: published
+order: 65
+type: Агрегатор
+cities: весь Кипр
+website: https://www.drivecyprus.com/
+day: зависит от проката
+week: зависит от проката
+month: зависит от проката
+age: зависит от проката
+licence: зависит от проката
+no_credit_card: зависит от проката
+payment: зависит от проката
+deposit: зависит от проката
+north: зависит от проката
+features: Международные поставщики. Базовая франшиза 1 200–1 500 евро блокируется на кредитной карте; с Zero Excess залог от 300 евро. В Никосию не доставляют.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.drivecyprus.com/Terms--Conditions
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: false
+no_credit_card_ok: false

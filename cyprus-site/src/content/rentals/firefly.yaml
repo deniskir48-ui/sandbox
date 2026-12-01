@@ -1,0 +1,32 @@
+name: Firefly
+status: published
+order: 47
+type: Сеть
+cities: не указано
+office: не указано
+airports: не указано
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.fireflycarrental.com.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: 21–80 лет, стаж от 1 года; до 25 и после 71 доплата
+licence: не указано
+no_credit_card: да, дебетовые карты принимают
+payment: кредитная или дебетовая карта, наличные нет
+deposit: 250 или 500 евро по классу, возврат до 14 дней
+north: не указано
+features: За неиспользованные дни деньги не возвращают.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.fireflycarrental.com.cy/en/rentalterms/
+city_codes: []
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: true

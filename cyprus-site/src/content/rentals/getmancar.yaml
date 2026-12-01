@@ -1,0 +1,39 @@
+name: Getmancar
+status: published
+order: 55
+type: Помесячно и лизинг
+cities: Ларнака, Никосия, Лимассол, Пафос, Айя-Напа
+office: на Кипре не указан (головной офис в Берлине)
+airports: не указано
+delivery: в Ларнаке можно забрать сразу по прилёте или в удобной точке города
+phone: не указано
+messengers: WhatsApp +380 97 444 5222, Telegram @GTMCBot, Viber getmancar
+email: info@getmancar.com
+website: https://getmancar.com/
+day: не указано
+week: не указано
+month: да, от 1 до 12 месяцев
+long_term: да, лизинг и rent-to-own
+age: опубликованные условия для 25+ и стажа от 3 лет
+licence: не указано
+no_credit_card: не указано
+payment: первый платёж при получении, дальше ежемесячно
+deposit: 500 евро единоразово
+north: не указано
+russian: сайт на русском
+features: Включены страховка, обслуживание, шины, road tax и MOT. Подменная машина, если ремонт дольше суток. Выход с уведомлением за 30 дней.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://getmancar.com/
+- https://getmancar.com/cyprus/monthly-rental
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes: []
+short_term: false
+monthly: true
+no_credit_card_ok: false

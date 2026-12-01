@@ -1,0 +1,34 @@
+name: Privilege Rent a Car
+status: published
+order: 34
+type: Местный прокат
+cities: Лимассол, доставка по Кипру
+office: Lordos Kantara Village II, Shop 1, Onissilou St, Amathous, Limassol 4532
+airports: да, аренда от 5 дней
+delivery: Лимассол от 4 дней, аэропорты от 5, Айя-Напа и Протарас от 6
+phone: +357 97 630 424 (брони), +357 99 808 303 (поддержка 24/7)
+messengers: WhatsApp и Telegram +357 97 630 424
+email: info@privilegerentacar.com
+website: https://www.privilegerentacar.com/
+day: от 4 дней
+week: да
+month: не указано
+long_term: не указано
+age: от 25 лет или стаж от 3 лет
+licence: национальные или международные права
+no_credit_card: да
+payment: наличные или кредитная карта при передаче
+deposit: без депозита
+north: можно, но страховка компании там не действует
+features: Первый дополнительный водитель и кресло бесплатно. Бензин оплачивается при выдаче, вернуть можно пустой.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.privilegerentacar.com/
+- https://privilegerentacar.com/terms-conditions
+city_codes:
+- limassol
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: true

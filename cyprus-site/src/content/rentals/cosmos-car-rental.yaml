@@ -1,0 +1,40 @@
+name: Cosmos Car Rental
+status: published
+order: 17
+type: Местный прокат
+cities: Ларнака, Лимассол, Никосия, Айя-Напа, Протарас
+office: 29 Evanthias Pieridou Str, 6022 Larnaca; ещё офис в аэропорту Ларнаки
+airports: Ларнака, Пафос
+delivery: бесплатно по Ларнаке
+phone: +357 24 818 292, +357 99 175 175
+messengers: не указано
+email: info@cosmoscarrental.com
+website: https://www.cosmoscarrental.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 25–75 лет; младше 25 стаж больше 3 лет
+licence: права на английском
+no_credit_card: не указано
+payment: не указано
+deposit: по классу машины
+north: не указано
+russian: сайт на русском
+features: Запрещены грунтовки и Акамас.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.cosmoscarrental.com/
+- https://www.cosmoscarrental.com/terms-conditions
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

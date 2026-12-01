@@ -1,0 +1,33 @@
+name: U2 Car Hire Cyprus
+status: published
+order: 40
+type: Местный прокат
+cities: Пафос, Корал-Бэй
+office: Shop 5, Coral Bay, Paphos 8575
+airports: не указано
+delivery: не указано
+phone: +357 26 812 376
+messengers: не указано
+email: info@u2carhirecyprus.com
+website: https://www.u2carhirecyprus.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: не указано
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не опубликован
+north: не указано
+features: Семейный прокат, машины до 8 мест.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.u2carhirecyprus.com/
+city_codes:
+- paphos
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

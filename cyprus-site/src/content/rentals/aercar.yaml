@@ -1,0 +1,31 @@
+name: Aercar
+status: published
+order: 6
+type: Местный прокат
+cities: не указано
+office: не указано
+airports: не указано
+delivery: не указано
+phone: +357 22 080 730
+messengers: не указано
+email: не указано
+website: https://aercar.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: 21–75 лет, стаж от 3 лет; до 25 доплата
+licence: права не на латинице только с МВУ
+no_credit_card: нет, нужна кредитная карта
+payment: аренду можно наличными или картой
+deposit: 800–2 000 евро по классу
+north: запрещено
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://aercar.com/?page_id=124
+city_codes: []
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

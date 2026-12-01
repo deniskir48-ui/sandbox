@@ -1,0 +1,35 @@
+name: Lanarent
+status: published
+order: 26
+type: Местный прокат
+cities: Ларнака
+office: 95 Artemidos Ave, Cybarco C, 6027 Larnaca
+airports: Ларнака
+delivery: в отели Ларнаки
+phone: +357 99 176 069
+messengers: WhatsApp и Viber +357 99 176 069
+email: info@lanarent.com
+website: https://lanarent.com/
+day: от 2–3 дней
+week: да, дешевле
+month: да, тариф от 30 дней
+long_term: по запросу
+age: от 23 лет, стаж от 3 лет
+licence: не указано
+no_credit_card: да
+payment: дебетовая карта или наличные
+deposit: без депозита для младшего класса с опцией; остальные по пакету
+north: выезд без разрешения запрещён
+russian: сайт на русском
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://lanarent.com/
+- https://lanarent.com/terms-and-conditions/
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: true
+no_credit_card_ok: true

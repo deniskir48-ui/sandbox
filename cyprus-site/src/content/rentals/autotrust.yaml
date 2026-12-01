@@ -1,0 +1,39 @@
+name: AutoTrust
+status: published
+order: 12
+type: Местный прокат
+cities: Лимассол, Ларнака, Пафос, Айя-Напа, Протарас
+office: Franklin Roosevelt 4, Limassol 3012
+airports: Ларнака, Пафос
+delivery: бесплатно; порт и марина Лимассола, Писсури, Афродита Хиллс, Корал-Бэй
+phone: +357 99 615 482
+messengers: не указано
+email: info@autotrustcyprus.com
+website: https://autotrustcyprus.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 22 лет (по форме), стаж от 3 лет
+licence: полные права страны проживания
+no_credit_card: да
+payment: кредитная карта или наличные
+deposit: равен франшизе 300–900 евро; 0 с SDW
+north: не указано
+russian: сайт на русском
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://autotrustcyprus.com/
+- https://www.autotrustcyprus.com/terms-conditions?popup=1
+city_codes:
+- limassol
+- larnaca
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

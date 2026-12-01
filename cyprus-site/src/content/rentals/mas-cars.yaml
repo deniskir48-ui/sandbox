@@ -1,0 +1,36 @@
+name: MAS Cars
+status: published
+order: 57
+type: Помесячно и лизинг
+cities: Лимассол, доставка по всему Кипру
+office: Лимассол, адрес не опубликован
+airports: Ларнака, Пафос (+40 евро в одну сторону)
+delivery: бесплатно в отели и апартаменты по всему Кипру
+phone: не указано
+messengers: WhatsApp +357 99 927 387
+email: reservationsmascars1@gmail.com
+website: https://mascars.co/
+day: да
+week: да
+month: да, помесячное продление
+long_term: да, есть лизинг, в том числе для бизнеса
+age: от 19 лет, стаж от 1 года; до 23 лет или стаж меньше 3 лет доплата
+licence: не указано
+no_credit_card: да
+payment: дебетовая карта, наличные, Revolut, перевод, Apple Pay, Google Pay
+deposit: обычно 450–800 евро; 0 с платной Full Coverage Plus
+north: не покрывается
+russian: бронирование на русском
+features: В месячную аренду включены обслуживание, road tax, шины, MOT и безлимитный пробег. Бесплатная отмена за 24 часа.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://mascars.co/monthly-car-rental-cyprus
+city_codes:
+- limassol
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

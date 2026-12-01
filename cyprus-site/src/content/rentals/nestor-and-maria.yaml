@@ -1,0 +1,34 @@
+name: Nestor & Maria
+status: published
+order: 29
+type: Местный прокат
+cities: Пафос, Корал-Бэй
+office: 'Корал-Бэй: угол Ascou и Xeropotamou, Shop 1; Героскипу: Zenonos 20, Paphos'
+airports: не указано
+delivery: в отели Пафоса, Корал-Бэй и Пейи
+phone: +357 26 622 212, +357 99 352 221 (24/7)
+messengers: не указано
+email: nestormaria.carhire@gmail.com
+website: https://nestorasrentals.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 25–70 лет
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не указан
+north: не покрывается
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://nestorasrentals.com/
+- https://www.nestorasrentals.com/
+- https://www.nestorasrentals.com/conditions.html
+city_codes:
+- paphos
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

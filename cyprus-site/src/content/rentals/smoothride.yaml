@@ -1,0 +1,35 @@
+name: SmoothRide
+status: published
+order: 58
+type: Помесячно и лизинг
+cities: Никосия
+office: Aglantzias 81, Aglantzia 2112, Nicosia
+airports: нет
+delivery: нет, выдача только в офисе в Никосии
+phone: +357 22 062 777
+messengers: WhatsApp +357 96 000 420
+email: info@smoothride.cy
+website: https://smoothride.cy/
+day: да
+week: не указано
+month: да, программа от 2 месяцев
+long_term: да, лизинг по фиксированной ставке в месяц
+age: от 21 года, права от 2 лет; 21–24 года доплата
+licence: не указано
+no_credit_card: не указано
+payment: при онлайн-брони 30% предоплата, остаток картой или наличными
+deposit: 400 евро, возврат до 7 рабочих дней; 0 со Smart Protection
+north: не указано
+russian: сайт на русском
+features: Выход из месячной программы с уведомлением за 7 дней. Безлимитный пробег.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://smoothride.cy/
+- https://smoothride.cy/terms
+city_codes:
+- nicosia
+airport_codes: []
+short_term: true
+monthly: true
+no_credit_card_ok: false

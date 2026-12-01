@@ -1,0 +1,38 @@
+name: Cyprus Voyage VIP
+status: published
+order: 18
+type: Местный прокат
+cities: Лимассол, Ларнака, Пафос, Корал-Бэй, Айя-Напа, Протарас
+office: Kosma Aitolou 10, Mesa Geitonia, Limassol 4004
+airports: Ларнака, Пафос
+delivery: включена
+phone: +357 25 253 859, +357 96 802 210
+messengers: не указано
+email: info@voyagecy.com
+website: https://voyagecyvip.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 23 лет (по форме), стаж от 3 лет
+licence: права страны проживания
+no_credit_card: не указано
+payment: не указано
+deposit: не опубликован
+north: не указано
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://voyagecyvip.com/
+- https://www.voyagecyvip.com/terms-conditions
+city_codes:
+- limassol
+- larnaca
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

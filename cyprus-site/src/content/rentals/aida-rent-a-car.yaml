@@ -1,0 +1,33 @@
+name: AIDA Rent-a-Car
+status: published
+order: 7
+type: Местный прокат
+cities: Лимассол
+office: Лимассол
+airports: Ларнака
+delivery: не указано
+phone: +357 25 321 115
+messengers: не указано
+email: не указано
+website: https://aida.rentals/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: 25–70 лет (по форме брони)
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не указано
+north: не указано
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://aida.rentals/
+city_codes:
+- limassol
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: false

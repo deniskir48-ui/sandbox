@@ -1,0 +1,35 @@
+name: Davisky
+status: published
+order: 19
+type: Местный прокат
+cities: Ларнака
+office: Ermou 136, Larnaca 6022
+airports: Ларнака
+delivery: не указано
+phone: +357 95 509 005 (24/7)
+messengers: WhatsApp +357 95 509 005
+email: не указано
+website: https://davisky.com.cy/
+day: да
+week: да
+month: да
+long_term: да, есть лизинг
+age: обычно от 25 лет, стаж от 3 лет; младше с доплатой
+licence: права на латинице; для прав не из ЕС ограничения по сроку пребывания, МВУ согласовать
+no_credit_card: нет, физическая карта на имя водителя; от 3 недель залог наличными
+payment: карта
+deposit: 300–3 000 евро
+north: не покрывается
+features: Нужен адрес на Кипре.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://davisky.com.cy/
+- https://davisky.com.cy/terms-and-conditions/
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: true
+no_credit_card_ok: false

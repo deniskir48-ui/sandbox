@@ -1,0 +1,35 @@
+name: Arenda Cyprus
+status: published
+order: 10
+type: Местный прокат
+cities: Пафос
+office: Tombs of the Kings Ave 62, Paphos 8046 (ежедневно 9:00–18:00)
+airports: Пафос
+delivery: по Пафосу, в аэропорт и по адресу от 10 евро
+phone: +357 97 818 285
+messengers: WhatsApp +357 97 818 285, Telegram @arendacarrentals
+email: info@arendacyprus.com
+website: https://arendacyprus.com/
+day: да
+week: да
+month: скидка от 16 дней
+long_term: не указано
+age: 18–75 лет; 18–24 при стаже меньше 3 лет по запросу
+licence: не указано
+no_credit_card: да
+payment: наличные, дебетовые Visa и Mastercard, перевод, PayPal
+deposit: по машине и пакету; без депозита с полной страховкой
+north: не указано
+russian: сайт на русском
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://arendacyprus.com/
+- https://arendacyprus.com/terms/
+city_codes:
+- paphos
+airport_codes:
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

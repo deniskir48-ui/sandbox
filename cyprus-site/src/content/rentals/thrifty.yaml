@@ -1,0 +1,33 @@
+name: Thrifty
+status: published
+order: 53
+type: Сеть
+cities: по Кипру, адреса на сайте
+office: не указано
+airports: не указано
+delivery: не указано
+phone: +357 22 208 888 (тот же, что у Hertz)
+messengers: не указано
+email: не указано
+website: https://www.thrifty.com.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 25–79 лет, стаж от 1 года; 21–24 года отдельные классы с доплатой
+licence: для прав не из Кипра и ЕС нужно МВУ
+no_credit_card: 'уточнять: для блокировки указана кредитная карта'
+payment: карта
+deposit: 500 или 800 евро по классу машины
+north: не указано
+features: Сайт на греческом и английском.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.thrifty.com.cy/
+- https://www.thrifty.com.cy/en/support-center/general-terms-and-conditions/
+city_codes: []
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

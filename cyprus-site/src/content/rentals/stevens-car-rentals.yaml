@@ -1,0 +1,35 @@
+name: Stevens Car Rentals
+status: published
+order: 39
+type: Местный прокат
+cities: Ларнака
+office: не указано
+airports: Ларнака, встреча в аэропорту
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://stevenscarrentals.com/
+day: да
+week: да, скидка от 7 дней
+month: не указано
+long_term: не указано
+age: 25–70 лет, стаж от 3 лет
+licence: права на английском
+no_credit_card: да
+payment: наличные, кредитная или дебетовая карта при получении
+deposit: без депозита
+north: можно, но страховка компании не действует, нужна местная
+features: Заявлены нулевая франшиза, шины и стёкла в страховке. Работают с 1970-х.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://stevenscarrentals.com/
+- https://stevenscarrentals.com/faqs/
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: true

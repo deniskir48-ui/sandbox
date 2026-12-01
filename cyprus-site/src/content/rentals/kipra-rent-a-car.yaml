@@ -1,0 +1,36 @@
+name: Kipra Rent A Car
+status: published
+order: 60
+type: Север
+cities: Фамагуста, Искеле, Long Beach
+office: Фамагуста, İsmet İnönü Blv, рядом с университетом EMU
+airports: Эрджан; встреча в Ларнаке с передачей машины на северной стороне
+delivery: бесплатно Фамагуста, Искеле, Long Beach и КПП Деринья
+phone: +90 546 996 1004
+messengers: WhatsApp +90 546 996 1004, Telegram @kiprarent_bot
+email: info@kiprarent.com
+website: https://kiprarent.com/
+day: да
+week: да
+month: да, тариф от 30 дней
+long_term: не указано
+age: от 21 года, стаж от 1 года
+licence: не указано
+no_credit_card: да
+payment: наличные, карта или перевод при получении
+deposit: без депозита
+north: работают на севере
+features: Все машины на автомате.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://kiprarent.com/
+- https://www.kiprarent.com/en/
+- https://www.kiprarent.com/en/faq/
+city_codes:
+- north
+airport_codes:
+- ercan
+short_term: true
+monthly: true
+no_credit_card_ok: true

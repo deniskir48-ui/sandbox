@@ -1,0 +1,35 @@
+name: Petrides Rentals
+status: published
+order: 31
+type: Местный прокат
+cities: Пафос, Лачи
+office: 'Лачи: Akamantos Ave, 8854 Prodromi; Пафос: Airport Road 8507'
+airports: Пафос, Ларнака
+delivery: аэропорт, отели и жильё по Пафосскому району
+phone: +357 26 321 578, +357 99 411 319, +357 99 402 347; офис Пафос +357 95 521 272
+messengers: не указано
+email: не указано
+website: https://www.cyprus-rent-a-car.info/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: не указано
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не опубликован
+north: не указано
+features: Сдают ещё мотоциклы и квадроциклы.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.cyprus-rent-a-car.info/
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: false

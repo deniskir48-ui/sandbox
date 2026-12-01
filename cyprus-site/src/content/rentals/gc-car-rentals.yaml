@@ -1,0 +1,38 @@
+name: GC Car Rentals
+status: published
+order: 22
+type: Местный прокат
+cities: Лимассол, Ларнака, Пафос, Айя-Напа, Протарас
+office: Georgiou A' 14A, Germasogeia 4047, Limassol
+airports: Ларнака (бесплатно), Пафос
+delivery: на курорты Кипра
+phone: +357 25 324 215 (офис), +357 99 622 844 (мобильный)
+messengers: не указано
+email: info@gcrentalscyprus.com
+website: https://gcrentalscyprus.com/
+day: да
+week: да
+month: не указано
+long_term: да
+age: от 21 года (по форме)
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: не опубликован; франшиза 500–700 евро
+north: запрещено
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://gcrentalscyprus.com/
+- https://www.gcrentalscyprus.com/terms-conditions?popup=1
+city_codes:
+- limassol
+- larnaca
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

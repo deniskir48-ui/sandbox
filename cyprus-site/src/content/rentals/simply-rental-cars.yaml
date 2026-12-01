@@ -1,0 +1,36 @@
+name: Simply Rental Cars
+status: published
+order: 37
+type: Местный прокат
+cities: Лимассол
+office: Лимассол
+airports: Ларнака, Пафос (за доплату)
+delivery: по городу
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.simplyrentalcars.com/
+day: онлайн от 48 часов; 1 день только в офисе с надбавкой
+week: да
+month: от 15 дней спецпредложение
+long_term: не указано
+age: 25–70 лет, стаж от 1 года; до 25 стаж от 3 лет
+licence: права на латинице или английском
+no_credit_card: нет, нужна кредитная карта
+payment: кредитная карта
+deposit: 'зависит от модели (Citroën C1: 300 евро)'
+north: не указано
+russian: сайт на русском
+features: Есть услуги с водителем.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.simplyrentalcars.com/general-terms-conditions.html
+city_codes:
+- limassol
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

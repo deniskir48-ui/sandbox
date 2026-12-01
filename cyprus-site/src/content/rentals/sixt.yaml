@@ -1,0 +1,39 @@
+name: Sixt
+status: published
+order: 52
+type: Сеть
+cities: Ларнака, Лимассол, Пафос, Никосия (Аглантзия), Протарас
+office: адреса офисов на сайте
+airports: Ларнака, Пафос
+delivery: не указано
+phone: не указано
+messengers: не указано
+email: не указано
+website: https://www.sixt.com/car-rental/cyprus/
+day: да
+week: да
+month: не указано
+long_term: да
+age: от 21 года (часть машин от 25), стаж от 3 лет
+licence: права не на латинице только с МВУ; после 6 месяцев в ЕС могут потребовать права ЕС
+no_credit_card: не указано
+payment: карта со сроком действия минимум 30 дней после возврата
+deposit: по брони
+north: не указано
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.sixt.com/car-rental/cyprus/
+- https://www.sixt.com/shared/t-c/sixt_CY_en.pdf
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

@@ -1,0 +1,33 @@
+name: Elephant Rent A Car
+status: published
+order: 20
+type: Местный прокат
+cities: Пафос, доставка по Кипру
+office: Airport Road, Timi 8507, Paphos
+airports: Пафос
+delivery: по острову 24/7 по брони
+phone: +357 99 699 323, +357 99 540 846
+messengers: не указано
+email: info@elephantrentacar.com
+website: https://www.elephantrentacar.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: 25–74 лет, стаж от 3 лет; 75–90 по согласованию
+licence: не указано
+no_credit_card: да
+payment: наличные, кредитная или дебетовая карта, Revolut
+deposit: 450 евро, если привыкли к левостороннему движению; 900 евро, если к правостороннему
+north: страховка компании не действует
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.elephantrentacar.com/page/Terms
+city_codes:
+- paphos
+airport_codes:
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

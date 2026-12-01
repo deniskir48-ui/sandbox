@@ -1,0 +1,35 @@
+name: Sun Rent a Car
+status: published
+order: 62
+type: Север
+cities: Никосия (север), Кирения
+office: офисы в Никосии, Кирении, Каракуме и аэропорту Эрджан
+airports: Эрджан
+delivery: в аэропорт Эрджан
+phone: Никосия +90 392 227 23 03; Кирения +90 392 815 23 02; Эрджан +90 392 231 42 27
+messengers: не указано
+email: не указано
+website: https://www.sunrentacar.com/
+day: от 3 дней
+week: да
+month: не указано
+long_term: не указано
+age: от 25 лет, стаж от 5 лет
+licence: права или МВУ
+no_credit_card: не указано
+payment: международные кредитные карты, оплата при получении
+deposit: не опубликован
+north: работают на севере
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.sunrentacar.com/
+- https://sunrentacar.com/
+- https://sunrentacar.com/rental_services.php
+city_codes:
+- north
+airport_codes:
+- ercan
+short_term: true
+monthly: false
+no_credit_card_ok: false

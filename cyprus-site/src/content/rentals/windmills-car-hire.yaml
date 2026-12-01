@@ -1,0 +1,36 @@
+name: Windmills Car Hire
+status: published
+order: 41
+type: Местный прокат
+cities: Ларнака, доставка по Кипру
+office: Galaxia St 3, No. 2, Oroklini 7041, Larnaca
+airports: Ларнака, Пафос
+delivery: Ларнака, Лимассол, Пафос, Айя-Напа, Протарас, Никосия, отели и виллы
+phone: +357 99 607 749 (24 часа)
+messengers: не указано
+email: не указано
+website: https://www.windmillscars.com/
+day: да
+week: да
+month: не указано
+long_term: да, спецтарифы
+age: от 25 лет, стаж от 3 лет
+licence: национальные или международные права
+no_credit_card: нет, кредитная карта нужна как гарантия
+payment: карта
+deposit: в пределах франшизы 600–1 500 евро
+north: запрещено
+russian: есть русскоговорящие сотрудники
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.windmillscars.com/
+- https://www.windmillscars.com/content/car-hire-terms-and-conditions
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

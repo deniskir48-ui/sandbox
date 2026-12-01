@@ -1,0 +1,37 @@
+name: SunCars
+status: published
+order: 59
+type: Помесячно и лизинг
+cities: Лимассол
+office: Georgiou A' 75, 4047 Germasogeia, Limassol (ежедневно 9:00–17:00)
+airports: Ларнака, Пафос (доставка 50 евро)
+delivery: бесплатно по Лимассолу; Никосия 60 евро, Айя-Напа 70 евро
+phone: +357 97 414 142
+messengers: WhatsApp +357 97 414 142, Telegram @suncars_cyprus
+email: info@sun-cars.com
+website: https://sun-cars.com/
+day: нет
+week: нет
+month: да, от 1 до 12 месяцев
+long_term: до 12 месяцев
+age: от 23 лет, стаж от 3 лет
+licence: паспорт и права на латинице, МВУ не нужно
+no_credit_card: да
+payment: карта, Apple Pay, перевод или при получении
+deposit: 'зависит от машины (пример: Suzuki Alto на 3 месяца 200 евро)'
+north: не указано
+russian: сайт на русском
+features: Включены страховка ОСАГО (TPL) и обслуживание. Полную страховку можно оформить при длительной аренде.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://sun-cars.com/
+- https://sun-cars.com/en/
+city_codes:
+- limassol
+airport_codes:
+- larnaca
+- paphos
+short_term: false
+monthly: true
+no_credit_card_ok: true

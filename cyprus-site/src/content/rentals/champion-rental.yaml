@@ -1,0 +1,37 @@
+name: Champion Rental
+status: published
+order: 15
+type: Местный прокат
+cities: Ларнака, Айя-Напа, Протарас
+office: 'Ларнака: 62 Makarios Ave, 6017; Айя-Напа: Nissi Ave 10, Marta Court, Shop 5; Протарас: Cavo Greco Ave 475'
+airports: Ларнака (113 Archbishop Makarios III, Dromolaxia), Пафос
+delivery: в отели Айя-Напы и Протараса
+phone: не указано
+messengers: не указано
+email: info@championrental.com
+website: https://www.championrental.com/
+day: да
+week: да
+month: не указано
+long_term: да, лизинг
+age: от 23 лет; до 25 лет стаж от 3 лет
+licence: МВУ для граждан не из ЕС и для прав не на латинице
+no_credit_card: да, дебетовая подходит
+payment: PayPal, JCC, Visa, Mastercard; залог картой или наличными
+deposit: обычно равен франшизе; с нулевой франшизой от 300 евро
+north: запрещено
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.championrental.com/
+- https://championrental.com/terms-conditions/
+- https://championrental.com/
+city_codes:
+- larnaca
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

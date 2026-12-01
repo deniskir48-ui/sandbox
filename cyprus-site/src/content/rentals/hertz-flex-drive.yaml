@@ -1,0 +1,39 @@
+name: Hertz Flex Drive
+status: published
+order: 56
+type: Помесячно и лизинг
+cities: Ларнака, Лимассол, Никосия, Пафос
+office: офисы Hertz
+airports: Ларнака, Пафос
+delivery: домой за доплату
+phone: +357 22 208 888
+messengers: не указано
+email: не указано
+website: https://www.hertz.com.cy/en/flex-drive/
+day: нет
+week: нет
+month: да, от 1 месяца с автопродлением
+long_term: да
+age: от 21 года, стаж от 1 года
+licence: кипрские права, права ЕС или МВУ
+no_credit_card: да
+payment: кредитная или дебетовая карта
+deposit: вступительный платёж 2 месячных аренды, возвращается после 18 месяцев
+north: не указано
+russian: сайт на русском
+features: Включены 2 000 км в месяц, второй водитель, обслуживание, шины, road tax, помощь на дороге и подмена. Отказаться можно за 6 дней до следующего платежа.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.hertz.com.cy/en/flex-drive/
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: false
+monthly: true
+no_credit_card_ok: true

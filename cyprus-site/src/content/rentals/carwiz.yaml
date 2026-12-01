@@ -1,0 +1,34 @@
+name: CARWIZ
+status: published
+order: 44
+type: Сеть
+cities: Лимассол
+office: 108b Amathountos Ave, White Arches, Block L, Shop 1&2, 4532 Agios Tychonas, Limassol
+airports: не указано
+delivery: бесплатно в радиусе 15 км
+phone: +357 25 320 000
+messengers: не указано
+email: info@carwiz.com.cy
+website: https://www.carwiz.com.cy/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: от 21 года, стаж 3 года
+licence: не указано
+no_credit_card: нет, предавторизация на кредитной карте
+payment: кредитная карта
+deposit: зависит от класса и страховки
+north: не указано
+features: Тот же оператор, что у Leos (Dionysos Rent A Car Ltd).
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.carwiz.com.cy/en/important-information/rental-information/
+note: 'Тот же оператор, что у Leos Car Rentals: Dionysos Rent A Car Ltd.'
+city_codes:
+- limassol
+airport_codes: []
+short_term: true
+monthly: false
+no_credit_card_ok: false

@@ -1,0 +1,41 @@
+name: Petsas
+status: published
+order: 32
+type: Местный прокат
+cities: Никосия, Лимассол, Ларнака, Пафос, Айя-Напа
+office: 'головной офис: Leoforos Kostaki Pantelidi 24 A-B, Nicosia 1010; офисы в Пафосе, Лимассоле, Айя-Напе'
+airports: Ларнака, Пафос (24 часа)
+delivery: бесплатно в пределах города; в отели пн–пт 9:00–16:00
+phone: +357 22 456 450
+messengers: не указано
+email: carrentals@petsas.com.cy
+website: https://www.petsas.com.cy/
+day: да
+week: да, от 7 дней бесплатная SCDW и нулевая франшиза
+month: не указано
+long_term: да, лизинг
+age: до 25 лет при стаже меньше 3 лет по согласованию
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: возвратный депозит за бензин; общий залог не указан
+north: не указано
+russian: сайт на русском
+features: Безлимитный пробег, второй водитель и НДС включены.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.petsas.com.cy/en/contact-us/
+- https://www.petsas.com.cy/en/terms-and-conditions/
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: false

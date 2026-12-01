@@ -1,0 +1,35 @@
+name: PafoRentals
+status: published
+order: 30
+type: Местный прокат
+cities: Пафос, доставка по Кипру
+office: Пафос, рядом с Athena Royal Hotel
+airports: Пафос, Ларнака
+delivery: Пафос, Полис, Лачи, Афродита Хиллс, Писсури, Лимассол, Ларнака, Айя-Напа, Протарас
+phone: +357 26 947 058, +357 26 931 703, +357 99 883 370
+messengers: не указано
+email: info@paforentals.com
+website: https://www.paphoscarrentals.com.cy/
+day: да
+week: да
+month: не указано
+long_term: да
+age: ограничения до 26 и после 69 лет
+licence: не указано
+no_credit_card: да
+payment: наличные или карта; аванс 49 евро при брони
+deposit: по классу машины
+north: не указано
+features: С ABC Car Rental один телефон и email.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.paphoscarrentals.com.cy/terms-conditions
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

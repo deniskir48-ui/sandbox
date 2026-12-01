@@ -1,0 +1,39 @@
+name: 7777 Rent a Car
+status: published
+order: 4
+type: Местный прокат
+cities: Ларнака, Пафос, Лимассол, Никосия, Айя-Напа, Протарас, Корал-Бэй, Полис
+office: 'Ларнака: 97 Artemidos Ave, Cybarco D, office 7, 6027; Пафос: 21 Ikarou St, Marina Complex, office 1A, 8041; у аэропорта Пафоса: 2 Michalis Adamides, Mandria'
+airports: Ларнака, Пафос
+delivery: в отели и аэропорты
+phone: Ларнака +357 96 570 075, Пафос +357 96 602 233
+messengers: WhatsApp, Viber, Telegram на тех же номерах
+email: на сайте
+website: https://7777rentacar.com/
+day: да
+week: да
+month: не указано
+long_term: да, есть лизинг
+age: 21–75 лет, стаж от 3 лет
+licence: не указано
+no_credit_card: да
+payment: наличные, перевод, кредитная или дебетовая карта на имя водителя
+deposit: по машине и пакету
+north: не указано
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://7777rentacar.com/
+- https://7777rentacar.com/de/terms-and-conditions-2/
+city_codes:
+- limassol
+- larnaca
+- nicosia
+- paphos
+- east
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: true
+no_credit_card_ok: true

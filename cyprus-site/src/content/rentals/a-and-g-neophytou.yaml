@@ -1,0 +1,36 @@
+name: A&G Neophytou
+status: published
+order: 5
+type: Местный прокат
+cities: Пафос, доставка по Кипру
+office: 12 Agiou Filonos, 8049 Kato Paphos
+airports: Пафос, Ларнака
+delivery: Пафос, Полис и Лачи, Лимассол, Протарас и Айя-Напа, Ларнака, Никосия
+phone: +357 26 220 193, +357 99 427 584; срочная бронь +357 99 866 060
+messengers: WhatsApp +357 99 313 477
+email: rentals@agrentacar.com
+website: https://www.agrentacar.com/
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: обычно 23–70 лет
+licence: не указано
+no_credit_card: да
+payment: кредитная карта или наличные при получении
+deposit: не опубликован
+north: не указано
+features: Один дополнительный водитель и первое кресло бесплатно.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.agrentacar.com/
+- https://www.agrentacar.com/content/car-hire-terms
+city_codes:
+- paphos
+airport_codes:
+- larnaca
+- paphos
+short_term: true
+monthly: false
+no_credit_card_ok: true

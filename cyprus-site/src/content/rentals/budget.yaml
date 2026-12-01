@@ -1,0 +1,33 @@
+name: Budget
+status: published
+order: 43
+type: Сеть
+cities: Ларнака
+office: аэропорт Ларнаки, в терминале
+airports: Ларнака (24/7)
+delivery: не указано
+phone: +357 24 008 707
+messengers: не указано
+email: не указано
+website: https://www.budget.com/en/locations/cy/larnaca/lca
+day: да
+week: да
+month: не указано
+long_term: не указано
+age: не указано
+licence: не указано
+no_credit_card: не указано
+payment: не указано
+deposit: уточнять у станции
+north: не указано
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://www.budget.com/en/locations/cy/larnaca/lca
+city_codes:
+- larnaca
+airport_codes:
+- larnaca
+short_term: true
+monthly: false
+no_credit_card_ok: false

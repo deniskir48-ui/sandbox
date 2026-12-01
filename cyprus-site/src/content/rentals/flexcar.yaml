@@ -1,0 +1,34 @@
+name: FlexCar
+status: published
+order: 54
+type: Помесячно и лизинг
+cities: не указано
+office: не указано
+airports: не указано
+delivery: примерно через 10 рабочих дней после оплаты
+phone: +357 22 055 635
+messengers: не указано
+email: не указано
+website: https://flexcar.cy/
+day: нет
+week: нет
+month: подписка, возврат с уведомлением за 20 дней
+long_term: да, гибкий лизинг
+age: не указано
+licence: уточнять в персональном предложении
+no_credit_card: не указано
+payment: не указано
+deposit: 'FlexDeposit: 2 месячных платежа плюс первый месяц; возвращают после 28 месяцев'
+north: не указано
+features: Нужны ID, права и последний tax clearance certificate, заявку одобряют. 2 000 км в месяц. Сайт на греческом и английском.
+verified: 30.11–01.12.2026
+author_review: false
+sources:
+- https://flexcar.cy/
+- https://flexcar.cy/en/faq/
+- https://flexcar.cy/en/
+city_codes: []
+airport_codes: []
+short_term: false
+monthly: true
+no_credit_card_ok: false
