@@ -27,13 +27,14 @@ author_review: false
 sources:
 - https://getmancar.com/
 - https://getmancar.com/cyprus/monthly-rental
+kind: network
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
 - east
-airport_codes: []
-short_term: false
-monthly: true
-no_credit_card_ok: false
+term: long
+term_label: Только долгий срок
+deposit_flag: 'yes'
+checked: false

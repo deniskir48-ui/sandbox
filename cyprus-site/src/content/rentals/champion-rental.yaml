@@ -26,12 +26,11 @@ sources:
 - https://www.championrental.com/
 - https://championrental.com/terms-conditions/
 - https://championrental.com/
+kind: local
 city_codes:
 - larnaca
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

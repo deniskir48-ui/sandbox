@@ -26,14 +26,13 @@ author_review: false
 sources:
 - https://autotrustcyprus.com/
 - https://www.autotrustcyprus.com/terms-conditions?popup=1
+kind: local
 city_codes:
 - limassol
 - larnaca
 - paphos
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

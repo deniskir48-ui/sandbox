@@ -3,8 +3,8 @@
 
     python3 scripts/import-rentals.py import/prokaty-2026-12-01.xlsx
 
-Тексты ячеек переносятся как есть. Для фильтров из них выводятся коды (города, аэропорты, срок, карта);
-их можно поправить вручную в YAML полями city_codes, airport_codes, short_term, monthly, no_credit_card_ok
+Тексты ячеек переносятся как есть. Для фильтров из них выводятся коды (тип, город, срок, депозит);
+их можно поправить вручную в YAML полями kind, city_codes, term, term_label, deposit_flag, checked
 и закрепить ключом keep_manual: true — тогда повторный импорт файл не трогает.
 Старые файлы без keep_manual удаляются, чтобы в Гиде не оставались прокаты, которых уже нет в таблице.
 """
@@ -38,21 +38,53 @@ def empty(v):
     return v is None or str(v).strip() in ('', '-', 'None')
 
 
-def codes(r):
+# Тип для фильтра (решение владельца, DEC-W75): сеть, местный, каршеринг. Частные прокаты и прокаты на севере — местные;
+# «Помесячно и лизинг» — по компании: Hertz Flex Drive и Getmancar (головной офис в Берлине) — сети, остальные местные.
+KIND = {'Сеть': 'network', 'Местный прокат': 'local', 'Частный прокат': 'local', 'Север': 'local', 'Каршеринг': 'carsharing', 'Помесячно и лизинг': 'local'}
+KIND_FIX = {'hertz-flex-drive': 'network', 'getmancar': 'network'}
+# «Проверено лично»: прокаты, которыми автор пользовался сам (в таблице «Отзыв автора: да») и RideNow (слова владельца).
+CHECKED = {'ridenow'}
+# Депозит, где текст ячейки не читается однозначно: Lanarent без депозита только для младшего класса; Camel без депозита на сутки и неделю.
+DEPOSIT_FIX = {'lanarent': 'yes', 'camel-car-hire': 'no'}
+
+
+def term(r):
+    """Минимальный срок аренды: группа для фильтра и подпись плашки."""
+    day = str(r.get('day') or '')
+    if 'поминутно' in day:
+        return 'minutes', 'От нескольких минут'
+    if r['type'] == 'Помесячно и лизинг' and not day.startswith('да'):
+        return 'long', 'Только долгий срок'
+    if day.startswith('нет'):
+        return 'month', 'От месяца'
+    # «от 3 дней (короче по другому тарифу)», «1 день с доплатой» — короче тоже можно, значит от дня.
+    if re.search(r'доплат|надбавк|другому тарифу', day):
+        return 'day', 'От дня'
+    m = re.search(r'(?:от|за) (\d+(?:–\d+)?) (дн|сут)', day)
+    if m:
+        return 'day', f"От {m.group(1)} {'суток' if m.group(2) == 'сут' else 'дней'}"
+    return 'day', 'От дня'
+
+
+def deposit(s, r):
+    d = str(r.get('deposit') or '').strip()
+    if s in DEPOSIT_FIX:
+        return DEPOSIT_FIX[s]
+    if not d or re.match(r'не указан|не опубликован|уточнять', d):
+        return ''
+    if re.match(r'без депозита|обычно нет', d) or 'депозит не нужен' in d:
+        return 'no'
+    return 'yes'
+
+
+def codes(s, r):
     # Агрегаторы идут отдельным блоком под списком: их условия зависят от выбранного проката, поэтому кодов для фильтров нет.
     if r['type'] == 'Агрегатор':
-        return {'city_codes': [], 'airport_codes': [], 'short_term': False, 'monthly': False, 'no_credit_card_ok': False}
-    cities = str(r['cities'] or '')
-    city = [c for c, rx in CITY if re.search(rx, cities)]
-    # Аэропорт — до «;»: дальше пояснения («встреча в Ларнаке с передачей машины на северной стороне» — это не выдача в Ларнаке).
-    air = str(r['airports'] or '').split(';')[0]
-    airport = [c for c, rx in (('larnaca', r'Ларнак'), ('paphos', r'Пафос'), ('ercan', r'Эрджан')) if re.search(rx, air)]
-    day, month, long_ = (str(r[k] or '') for k in ('day', 'month', 'long_term'))
-    short = day.startswith('да') or bool(re.search(r'минимальн|от \d|онлайн от', day))
-    yes = lambda t: t.startswith('да') or bool(re.search(r'от \d+ (дн|месяц)|подписка|скидка от|по запросу|до 12 месяцев', t))
-    monthly = yes(month) or yes(long_)
-    nocc = str(r['no_credit_card'] or '').startswith('да')
-    return {'city_codes': city, 'airport_codes': airport, 'short_term': short, 'monthly': monthly, 'no_credit_card_ok': nocc}
+        return {'kind': '', 'city_codes': [], 'term': '', 'term_label': '', 'deposit_flag': '', 'checked': False}
+    t, label = term(r)
+    return {'kind': KIND_FIX.get(s, KIND[r['type']]), 'city_codes': [c for c, rx in CITY if re.search(rx, str(r['cities'] or ''))],
+            'term': t, 'term_label': label, 'deposit_flag': deposit(s, r),
+            'checked': s in CHECKED or str(r['author_review'] or '').strip() == 'да'}
 
 
 def main(src):
@@ -87,7 +119,7 @@ def main(src):
         rec['sources'] = [x.strip() for x in str(r['sources'] or '').split(';') if x.strip()]
         if s in NOTES:
             rec['note'] = NOTES[s]
-        rec.update(codes(r))
+        rec.update(codes(s, r))
         with open(f'{OUT}/{s}.yaml', 'w') as f:
             yaml.safe_dump(rec, f, allow_unicode=True, sort_keys=False, width=200)
     print(f'{OUT}: {len(seen)} прокатов' + (f', вручную: {len(keep)}' if keep else ''))

@@ -20,8 +20,9 @@ author_review: false
 sources:
 - https://localrent.com/ru/cyprus/
 - https://www.localrent.com/en/cyprus/terms/
+kind: ''
 city_codes: []
-airport_codes: []
-short_term: false
-monthly: false
-no_credit_card_ok: false
+term: ''
+term_label: ''
+deposit_flag: ''
+checked: false

@@ -151,6 +151,8 @@
     .ftext { margin: 12px 0 0; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .aggs { margin-top: 38px; } .aggs h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 6px; } .aggs > p { margin: 0 0 6px; color: var(--muted); }
+    .sels.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 640px) { .sels.s3 { grid-template-columns: 1fr 1fr; } .sels.s3 > :last-child { grid-column: 1 / -1; } }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
 </style>
 <div class="wrap">
@@ -161,7 +163,7 @@
   <main class="sch" id="list">
     <p class="crumb"><a href="/cyprus/guide/">Гид</a> · Автомобили</p>
     <h1>Аренда авто на Кипре</h1>
-    <p class="lead">62 проката: местные, сети, каршеринг, помесячная аренда и прокаты на севере. Где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли на север. Данные с официальных сайтов и из условий аренды, у каждого проката есть ссылки на источники. Цен нет: они зависят от дат и класса машины. Метка «Отзыв автора» стоит у прокатов, где автор City Compas брал машину сам.</p>
+    <p class="lead">62 проката: местные, сети, каршеринг, помесячная аренда и прокаты на севере. Где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли на север. Данные с официальных сайтов и из условий аренды, у каждого проката есть ссылки на источники. Цен нет: они зависят от дат и класса машины. Метка «Проверено лично» стоит у прокатов, которыми автор City Compas пользовался сам.</p>
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>62</small></button>
       <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>29</small></button>
@@ -171,323 +173,322 @@
       <button class="chip" type="button" data-city="east" aria-pressed="false">Айя-Напа и Протарас <small>17</small></button>
       <button class="chip" type="button" data-city="north" aria-pressed="false">Север <small>3</small></button>
     </div>
-    <div class="sels">
-      <label class="sel"><span>Тип</span><select id="f-type"><option value="">Любой</option><option value="0">Частный прокат</option><option value="1">Местный прокат</option><option value="2">Сеть</option><option value="3">Каршеринг</option><option value="4">Помесячно и лизинг</option></select></label>
-      <label class="sel"><span>Срок</span><select id="f-term"><option value="">Любой</option><option value="short">Сутки и неделя</option><option value="month">Месяц и дольше</option></select></label>
-      <label class="sel"><span>Карта</span><select id="f-cc"><option value="">Любая</option><option value="1">Можно без кредитки</option></select></label>
-      <label class="sel"><span>Аэропорт</span><select id="f-air"><option value="">Любой</option><option value="larnaca">Ларнака</option><option value="paphos">Пафос</option><option value="ercan">Эрджан</option></select></label>
+    <div class="sels s3">
+      <label class="sel"><span>Тип</span><select id="f-kind"><option value="">Любой</option><option value="local">Местный</option><option value="network">Сеть</option><option value="carsharing">Каршеринг</option></select></label>
+      <label class="sel"><span>Срок аренды</span><select id="f-term"><option value="">Любой</option><option value="minutes">От нескольких минут</option><option value="day">От дня</option><option value="month">От месяца</option><option value="long">Только долгий срок</option></select></label>
+      <label class="sel"><span>Депозит</span><select id="f-dep"><option value="">Любой</option><option value="yes">Есть</option><option value="no">Нет</option></select></label>
     </div>
     <p class="found"><span id="found" aria-live="polite">62 проката</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="rl">
-      <li data-city="limassol" data-air="" data-type="0" data-short="0" data-month="1" data-cc="1"><a href="#r-freshcar">
-        <span class="top"><b>FreshCar (Стас)</b><span class="kind">Частный прокат</span></span>
+      <li data-city="limassol" data-kind="local" data-term="month" data-dep="yes"><a href="#r-freshcar">
+        <span class="top"><b>FreshCar (Стас)</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Только от месяца</span><span class="pill">Можно без кредитки</span><span class="pill">Говорят по-русски</span><span class="tag" title="В карточке личный опыт автора City Compas">Отзыв автора</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От месяца</span><span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span></span>
       </a></li>
-      <li data-city="limassol" data-air="" data-type="0" data-short="0" data-month="1" data-cc="1"><a href="#r-phenix-jvt-ltd">
-        <span class="top"><b>Phenix JVT LTD (Юлия)</b><span class="kind">Частный прокат</span></span>
+      <li data-city="limassol" data-kind="local" data-term="month" data-dep="yes"><a href="#r-phenix-jvt-ltd">
+        <span class="top"><b>Phenix JVT LTD (Юлия)</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Только от месяца</span><span class="pill">Можно без кредитки</span><span class="pill">Говорят по-русски</span><span class="tag" title="В карточке личный опыт автора City Compas">Отзыв автора</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От месяца</span><span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos" data-air="larnaca paphos" data-type="3" data-short="1" data-month="0" data-cc="1"><a href="#r-ridenow">
+      <li data-city="limassol larnaca nicosia paphos" data-kind="carsharing" data-term="minutes" data-dep="no"><a href="#r-ridenow">
         <span class="top"><b>RideNow</b><span class="kind">Каршеринг</span></span>
         <span class="where">Лимассол, Ларнака, Никосия, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От нескольких минут</span><span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-7777-rent-a-car">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-7777-rent-a-car">
         <span class="top"><b>7777 Rent a Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, Пафос, Лимассол, Никосия, Айя-Напа, Протарас, Корал-Бэй, Полис</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-a-and-g-neophytou">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-a-and-g-neophytou">
         <span class="top"><b>A&amp;G Neophytou</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="" data-air="" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-aercar">
+      <li data-city="" data-kind="local" data-term="day" data-dep="yes"><a href="#r-aercar">
         <span class="top"><b>Aercar</b><span class="kind">Местный прокат</span></span>
         <span class="where">Города не указаны</span>
-        <span class="pills"></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol" data-air="larnaca" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-aida-rent-a-car">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep=""><a href="#r-aida-rent-a-car">
         <span class="top"><b>AIDA Rent-a-Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-andros-car-rental">
+      <li data-city="east" data-kind="local" data-term="day" data-dep=""><a href="#r-andros-car-rental">
         <span class="top"><b>Andros Car Rental</b><span class="kind">Местный прокат</span></span>
         <span class="where">Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-anemayia">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="yes"><a href="#r-anemayia">
         <span class="top"><b>Anemayia</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-arenda-cyprus">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-arenda-cyprus">
         <span class="top"><b>Arenda Cyprus</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-astra">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-astra">
         <span class="top"><b>Astra</b><span class="kind">Местный прокат</span></span>
         <span class="where">Никосия, Ларнака, Лимассол, Айя-Напа, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-autotrust">
+      <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-autotrust">
         <span class="top"><b>AutoTrust</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, Ларнака, Пафос, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-camel-car-hire">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="no"><a href="#r-camel-car-hire">
         <span class="top"><b>Camel Car Hire</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-carrentalcyprus">
+      <li data-city="limassol larnaca east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-carrentalcyprus">
         <span class="top"><b>CarRentalCyprus</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, Айя-Напа, Протарас, Паралимни, Лимассол</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
       </a></li>
-      <li data-city="larnaca east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-champion-rental">
+      <li data-city="larnaca east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-champion-rental">
         <span class="top"><b>Champion Rental</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-chris-car-hire">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="#r-chris-car-hire">
         <span class="top"><b>Chris Car Hire</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-cosmos-car-rental">
+      <li data-city="limassol larnaca nicosia east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-cosmos-car-rental">
         <span class="top"><b>Cosmos Car Rental</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, Лимассол, Никосия, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-cyprus-voyage-vip">
+      <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-cyprus-voyage-vip">
         <span class="top"><b>Cyprus Voyage VIP</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, Ларнака, Пафос, Корал-Бэй, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-davisky">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="yes"><a href="#r-davisky">
         <span class="top"><b>Davisky</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span><span class="pill">Есть помесячно</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-elephant-rent-a-car">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-elephant-rent-a-car">
         <span class="top"><b>Elephant Rent A Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-fontana-auto-rentals">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-fontana-auto-rentals">
         <span class="top"><b>Fontana Auto Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Полис, Пафос, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-gc-car-rentals">
+      <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep=""><a href="#r-gc-car-rentals">
         <span class="top"><b>GC Car Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, Ларнака, Пафос, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-geodrive">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-geodrive">
         <span class="top"><b>GeoDrive</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, Пафос, Никосия, Лимассол, Айя-Напа, Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-houlos-car-rental">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-houlos-car-rental">
         <span class="top"><b>Houlos Car Rental</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, Корал-Бэй, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
       </a></li>
-      <li data-city="limassol" data-air="" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-kalina">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="#r-kalina">
         <span class="top"><b>Kalina</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-lanarent">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="yes"><a href="#r-lanarent">
         <span class="top"><b>Lanarent</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 2–3 дней</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-layth-rent-a-car">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="no"><a href="#r-layth-rent-a-car">
         <span class="top"><b>Layth Rent A Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-leos-car-rentals">
+      <li data-city="limassol larnaca paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-leos-car-rentals">
         <span class="top"><b>Leos Car Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, Ларнака, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-nestor-and-maria">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-nestor-and-maria">
         <span class="top"><b>Nestor &amp; Maria</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, Корал-Бэй</span>
-        <span class="pills"></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-paforentals">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-paforentals">
         <span class="top"><b>PafoRentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-petrides-rentals">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-petrides-rentals">
         <span class="top"><b>Petrides Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, Лачи</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-petsas">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-petsas">
         <span class="top"><b>Petsas</b><span class="kind">Местный прокат</span></span>
         <span class="where">Никосия, Лимассол, Ларнака, Пафос, Айя-Напа</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-phelena-rent-a-car">
+      <li data-city="larnaca east" data-kind="local" data-term="day" data-dep="no"><a href="#r-phelena-rent-a-car">
         <span class="top"><b>Phelena Rent A Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Протарас, Айя-Напа, Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 4 дней</span></span>
       </a></li>
-      <li data-city="limassol" data-air="" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-privilege-rent-a-car">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="no"><a href="#r-privilege-rent-a-car">
         <span class="top"><b>Privilege Rent a Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 4 дней</span></span>
       </a></li>
-      <li data-city="paphos" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-rent-and-drive">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="yes"><a href="#r-rent-and-drive">
         <span class="top"><b>Rent&amp;Drive</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Часть сайта на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="paphos" data-type="1" data-short="1" data-month="1" data-cc="1"><a href="#r-rents-in-cyprus">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-rents-in-cyprus">
         <span class="top"><b>Rents in Cyprus</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, Лимассол, доставка в Ларнаку, Никосию, Айя-Напу</span>
-        <span class="pills"><span class="pill">Аэропорт Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Говорят по-русски</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-simply-rental-cars">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="#r-simply-rental-cars">
         <span class="top"><b>Simply Rental Cars</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos east" data-air="larnaca paphos" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-sofronis-car-rentals">
+      <li data-city="limassol larnaca paphos east" data-kind="local" data-term="day" data-dep="yes"><a href="#r-sofronis-car-rentals">
         <span class="top"><b>Sofronis Car Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, Ларнака, Пафос, Айя-Напа, Протарас, Полис</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Можно без кредитки</span><span class="pill">Говорят по-русски</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="1" data-short="1" data-month="0" data-cc="1"><a href="#r-stevens-car-rentals">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="no"><a href="#r-stevens-car-rentals">
         <span class="top"><b>Stevens Car Rentals</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="" data-type="1" data-short="1" data-month="0" data-cc="0"><a href="#r-u2-car-hire-cyprus">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="#r-u2-car-hire-cyprus">
         <span class="top"><b>U2 Car Hire Cyprus</b><span class="kind">Местный прокат</span></span>
         <span class="where">Пафос, Корал-Бэй</span>
-        <span class="pills"></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca paphos" data-type="1" data-short="1" data-month="1" data-cc="0"><a href="#r-windmills-car-hire">
+      <li data-city="larnaca" data-kind="local" data-term="day" data-dep="yes"><a href="#r-windmills-car-hire">
         <span class="top"><b>Windmills Car Hire</b><span class="kind">Местный прокат</span></span>
         <span class="where">Ларнака, доставка по Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Говорят по-русски</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca paphos" data-air="larnaca paphos" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-avis">
+      <li data-city="limassol larnaca paphos" data-kind="network" data-term="day" data-dep="yes"><a href="#r-avis">
         <span class="top"><b>Avis</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Лимассол, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-budget">
+      <li data-city="larnaca" data-kind="network" data-term="day" data-dep=""><a href="#r-budget">
         <span class="top"><b>Budget</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol" data-air="" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-carwiz">
+      <li data-city="limassol" data-kind="network" data-term="day" data-dep="yes"><a href="#r-carwiz">
         <span class="top"><b>CARWIZ</b><span class="kind">Сеть</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-enterprise-alamo-national">
+      <li data-city="larnaca" data-kind="network" data-term="day" data-dep="yes"><a href="#r-enterprise-alamo-national">
         <span class="top"><b>Enterprise / Alamo / National</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-europcar">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="day" data-dep="yes"><a href="#r-europcar">
         <span class="top"><b>Europcar</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Лимассол, Никосия, Пафос, Айя-Напа, Протарас, Полис и Лачи</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="" data-air="" data-type="2" data-short="1" data-month="0" data-cc="1"><a href="#r-firefly">
+      <li data-city="" data-kind="network" data-term="day" data-dep="yes"><a href="#r-firefly">
         <span class="top"><b>Firefly</b><span class="kind">Сеть</span></span>
         <span class="where">Города не указаны</span>
-        <span class="pills"><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="" data-air="" data-type="2" data-short="1" data-month="0" data-cc="1"><a href="#r-goldcar">
+      <li data-city="" data-kind="network" data-term="day" data-dep="yes"><a href="#r-goldcar">
         <span class="top"><b>Goldcar</b><span class="kind">Сеть</span></span>
         <span class="where">Города не указаны</span>
-        <span class="pills"><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="larnaca" data-air="larnaca" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-green-motion">
+      <li data-city="larnaca" data-kind="network" data-term="day" data-dep="yes"><a href="#r-green-motion">
         <span class="top"><b>Green Motion</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos" data-air="larnaca paphos" data-type="2" data-short="1" data-month="1" data-cc="0"><a href="#r-hertz">
+      <li data-city="limassol larnaca nicosia paphos" data-kind="network" data-term="day" data-dep="yes"><a href="#r-hertz">
         <span class="top"><b>Hertz</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Лимассол, Никосия, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="paphos" data-air="paphos" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-payless">
+      <li data-city="paphos" data-kind="network" data-term="day" data-dep="yes"><a href="#r-payless">
         <span class="top"><b>Payless</b><span class="kind">Сеть</span></span>
         <span class="where">Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Пафоса</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="larnaca paphos" data-type="2" data-short="1" data-month="1" data-cc="0"><a href="#r-sixt">
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="day" data-dep="yes"><a href="#r-sixt">
         <span class="top"><b>Sixt</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Лимассол, Пафос, Никосия (Аглантзия), Протарас</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="" data-air="" data-type="2" data-short="1" data-month="0" data-cc="0"><a href="#r-thrifty">
+      <li data-city="" data-kind="network" data-term="day" data-dep="yes"><a href="#r-thrifty">
         <span class="top"><b>Thrifty</b><span class="kind">Сеть</span></span>
         <span class="where">по Кипру, адреса на сайте</span>
-        <span class="pills"></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="" data-air="" data-type="4" data-short="0" data-month="1" data-cc="0"><a href="#r-flexcar">
-        <span class="top"><b>FlexCar</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="" data-kind="local" data-term="long" data-dep="yes"><a href="#r-flexcar">
+        <span class="top"><b>FlexCar</b><span class="kind">Местный прокат</span></span>
         <span class="where">Города не указаны</span>
-        <span class="pills"><span class="pill">Только от месяца</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos east" data-air="" data-type="4" data-short="0" data-month="1" data-cc="0"><a href="#r-getmancar">
-        <span class="top"><b>Getmancar</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="limassol larnaca nicosia paphos east" data-kind="network" data-term="long" data-dep="yes"><a href="#r-getmancar">
+        <span class="top"><b>Getmancar</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Никосия, Лимассол, Пафос, Айя-Напа</span>
-        <span class="pills"><span class="pill">Только от месяца</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
       </a></li>
-      <li data-city="limassol larnaca nicosia paphos" data-air="larnaca paphos" data-type="4" data-short="0" data-month="1" data-cc="1"><a href="#r-hertz-flex-drive">
-        <span class="top"><b>Hertz Flex Drive</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="limassol larnaca nicosia paphos" data-kind="network" data-term="long" data-dep="yes"><a href="#r-hertz-flex-drive">
+        <span class="top"><b>Hertz Flex Drive</b><span class="kind">Сеть</span></span>
         <span class="where">Ларнака, Лимассол, Никосия, Пафос</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Только от месяца</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
       </a></li>
-      <li data-city="limassol" data-air="larnaca paphos" data-type="4" data-short="1" data-month="1" data-cc="1"><a href="#r-mas-cars">
-        <span class="top"><b>MAS Cars</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="#r-mas-cars">
+        <span class="top"><b>MAS Cars</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол, доставка по всему Кипру</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="nicosia" data-air="" data-type="4" data-short="1" data-month="1" data-cc="0"><a href="#r-smoothride">
-        <span class="top"><b>SmoothRide</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="nicosia" data-kind="local" data-term="day" data-dep="yes"><a href="#r-smoothride">
+        <span class="top"><b>SmoothRide</b><span class="kind">Местный прокат</span></span>
         <span class="where">Никосия</span>
-        <span class="pills"><span class="pill">Есть помесячно</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="limassol" data-air="larnaca paphos" data-type="4" data-short="0" data-month="1" data-cc="1"><a href="#r-suncars">
-        <span class="top"><b>SunCars</b><span class="kind">Помесячно и лизинг</span></span>
+      <li data-city="limassol" data-kind="local" data-term="long" data-dep="yes"><a href="#r-suncars">
+        <span class="top"><b>SunCars</b><span class="kind">Местный прокат</span></span>
         <span class="where">Лимассол</span>
-        <span class="pills"><span class="pill">Аэропорт Ларнаки и Пафоса</span><span class="pill">Только от месяца</span><span class="pill">Можно без кредитки</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">Только долгий срок</span></span>
       </a></li>
-      <li data-city="north" data-air="ercan" data-type="-1" data-short="1" data-month="1" data-cc="1"><a href="#r-kipra-rent-a-car">
-        <span class="top"><b>Kipra Rent A Car</b><span class="kind">Северный Кипр</span></span>
+      <li data-city="north" data-kind="local" data-term="day" data-dep="no"><a href="#r-kipra-rent-a-car">
+        <span class="top"><b>Kipra Rent A Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Фамагуста, Искеле, Long Beach</span>
-        <span class="pills"><span class="pill">Аэропорт Эрджан</span><span class="pill">Есть помесячно</span><span class="pill">Можно без кредитки</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="north" data-air="ercan" data-type="-1" data-short="1" data-month="0" data-cc="0"><a href="#r-pacific-rent-a-car">
-        <span class="top"><b>Pacific Rent-A-Car</b><span class="kind">Северный Кипр</span></span>
+      <li data-city="north" data-kind="local" data-term="day" data-dep=""><a href="#r-pacific-rent-a-car">
+        <span class="top"><b>Pacific Rent-A-Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Кирения</span>
-        <span class="pills"><span class="pill">Аэропорт Эрджан</span><span class="pill">Сайт на русском</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
       </a></li>
-      <li data-city="north" data-air="ercan" data-type="-1" data-short="1" data-month="0" data-cc="0"><a href="#r-sun-rent-a-car">
-        <span class="top"><b>Sun Rent a Car</b><span class="kind">Северный Кипр</span></span>
+      <li data-city="north" data-kind="local" data-term="day" data-dep=""><a href="#r-sun-rent-a-car">
+        <span class="top"><b>Sun Rent a Car</b><span class="kind">Местный прокат</span></span>
         <span class="where">Никосия (север), Кирения</span>
-        <span class="pills"><span class="pill">Аэропорт Эрджан</span></span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.</p>
@@ -514,9 +515,9 @@
   <main class="art detail" id="r-freshcar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>FreshCar (Стас)</h1>
-    <p class="kicker">Частный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от месяца</p>
     
-    <section class="op"><h2>Отзыв автора</h2><p class="who">Личный опыт автора City Compas.</p><p>В основном Nissan и Toyota. При сдаче не придирается, обо всём можно договориться. Ещё подбор б/у машин, диагностика, оформление и заказ из Японии. Скажите, что от Дениса: будет скидка.</p></section>
+    <section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas пользовался этим прокатом сам.</p><p>В основном Nissan и Toyota. При сдаче не придирается, обо всём можно договориться. Ещё подбор б/у машин, диагностика, оформление и заказ из Японии. Скажите, что от Дениса: будет скидка.</p></section>
     <h2 class="grp">Где и как связаться</h2>
     <dl class="facts">
       <dt>Города</dt><dd>Лимассол</dd><dt>Аэропорты</dt><dd>нет</dd><dt>Доставка</dt><dd>есть</dd>
@@ -536,9 +537,9 @@
   <main class="art detail" id="r-phenix-jvt-ltd" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Phenix JVT LTD (Юлия)</h1>
-    <p class="kicker">Частный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от месяца</p>
     
-    <section class="op"><h2>Отзыв автора</h2><p class="who">Личный опыт автора City Compas.</p><p>Автор дважды брал у неё Nissan Qashqai. К мелким потёртостям относятся спокойно. Можно сказать, что от Дениса.</p></section>
+    <section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas пользовался этим прокатом сам.</p><p>Автор дважды брал у неё Nissan Qashqai. К мелким потёртостям относятся спокойно. Можно сказать, что от Дениса.</p></section>
     <h2 class="grp">Где и как связаться</h2>
     <dl class="facts">
       <dt>Города</dt><dd>Лимассол</dd><dt>Аэропорты</dt><dd>нет</dd><dt>Доставка</dt><dd>привезут и заберут, где удобно</dd>
@@ -558,9 +559,9 @@
   <main class="art detail" id="r-ridenow" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>RideNow</h1>
-    <p class="kicker">Каршеринг</p>
+    <p class="kicker">Каршеринг · минимальный срок: от нескольких минут</p>
     
-    
+    <section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas пользовался этим сервисом сам.</p></section>
     <h2 class="grp">Где и как связаться</h2>
     <dl class="facts">
       <dt>Города</dt><dd>Лимассол, Ларнака, Никосия, Пафос</dd><dt>Офис</dt><dd>нет офиса, машины на улице в зонах приложения</dd><dt>Аэропорты</dt><dd>Ларнака, Пафос (в зонах приложения, за доплату)</dd><dt>Доставка</dt><dd>нет, машину находите в приложении</dd>
@@ -580,7 +581,7 @@
   <main class="art detail" id="r-7777-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>7777 Rent a Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -602,7 +603,7 @@
   <main class="art detail" id="r-a-and-g-neophytou" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>A&amp;G Neophytou</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -624,7 +625,7 @@
   <main class="art detail" id="r-aercar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a></p>
     <h1>Aercar</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -646,7 +647,7 @@
   <main class="art detail" id="r-aida-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>AIDA Rent-a-Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -668,7 +669,7 @@
   <main class="art detail" id="r-andros-car-rental" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-east">Айя-Напа и Протарас</a></p>
     <h1>Andros Car Rental</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -690,7 +691,7 @@
   <main class="art detail" id="r-anemayia" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Anemayia</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -712,7 +713,7 @@
   <main class="art detail" id="r-arenda-cyprus" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Arenda Cyprus</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -734,7 +735,7 @@
   <main class="art detail" id="r-astra" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Astra</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 3 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -756,7 +757,7 @@
   <main class="art detail" id="r-autotrust" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>AutoTrust</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -778,7 +779,7 @@
   <main class="art detail" id="r-camel-car-hire" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Camel Car Hire</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -800,7 +801,7 @@
   <main class="art detail" id="r-carrentalcyprus" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>CarRentalCyprus</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 3 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -822,7 +823,7 @@
   <main class="art detail" id="r-champion-rental" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Champion Rental</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -844,7 +845,7 @@
   <main class="art detail" id="r-chris-car-hire" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Chris Car Hire</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -866,7 +867,7 @@
   <main class="art detail" id="r-cosmos-car-rental" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Cosmos Car Rental</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -888,7 +889,7 @@
   <main class="art detail" id="r-cyprus-voyage-vip" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Cyprus Voyage VIP</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -910,7 +911,7 @@
   <main class="art detail" id="r-davisky" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Davisky</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -932,7 +933,7 @@
   <main class="art detail" id="r-elephant-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Elephant Rent A Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -954,7 +955,7 @@
   <main class="art detail" id="r-fontana-auto-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Fontana Auto Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -976,7 +977,7 @@
   <main class="art detail" id="r-gc-car-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>GC Car Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -998,7 +999,7 @@
   <main class="art detail" id="r-geodrive" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>GeoDrive</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1020,7 +1021,7 @@
   <main class="art detail" id="r-houlos-car-rental" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Houlos Car Rental</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 3 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1042,7 +1043,7 @@
   <main class="art detail" id="r-kalina" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Kalina</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1064,7 +1065,7 @@
   <main class="art detail" id="r-lanarent" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Lanarent</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 2–3 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1086,7 +1087,7 @@
   <main class="art detail" id="r-layth-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Layth Rent A Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1108,7 +1109,7 @@
   <main class="art detail" id="r-leos-car-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Leos Car Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     <p class="note">Тот же оператор, что у CARWIZ: Dionysos Rent A Car Ltd.</p>
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1130,7 +1131,7 @@
   <main class="art detail" id="r-nestor-and-maria" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Nestor &amp; Maria</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1152,7 +1153,7 @@
   <main class="art detail" id="r-paforentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>PafoRentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1174,7 +1175,7 @@
   <main class="art detail" id="r-petrides-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Petrides Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1196,7 +1197,7 @@
   <main class="art detail" id="r-petsas" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>Petsas</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1218,7 +1219,7 @@
   <main class="art detail" id="r-phelena-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-east">Айя-Напа и Протарас</a></p>
     <h1>Phelena Rent A Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 4 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1240,7 +1241,7 @@
   <main class="art detail" id="r-privilege-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Privilege Rent a Car</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 4 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1262,7 +1263,7 @@
   <main class="art detail" id="r-rent-and-drive" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Rent&amp;Drive</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1284,7 +1285,7 @@
   <main class="art detail" id="r-rents-in-cyprus" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Rents in Cyprus</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1306,7 +1307,7 @@
   <main class="art detail" id="r-simply-rental-cars" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Simply Rental Cars</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1328,7 +1329,7 @@
   <main class="art detail" id="r-sofronis-car-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>Sofronis Car Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1350,7 +1351,7 @@
   <main class="art detail" id="r-stevens-car-rentals" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Stevens Car Rentals</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1372,7 +1373,7 @@
   <main class="art detail" id="r-u2-car-hire-cyprus" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>U2 Car Hire Cyprus</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1394,7 +1395,7 @@
   <main class="art detail" id="r-windmills-car-hire" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Windmills Car Hire</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1416,7 +1417,7 @@
   <main class="art detail" id="r-avis" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Avis</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1438,7 +1439,7 @@
   <main class="art detail" id="r-budget" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Budget</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1460,7 +1461,7 @@
   <main class="art detail" id="r-carwiz" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>CARWIZ</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     <p class="note">Тот же оператор, что у Leos Car Rentals: Dionysos Rent A Car Ltd.</p>
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1482,7 +1483,7 @@
   <main class="art detail" id="r-enterprise-alamo-national" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Enterprise / Alamo / National</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1504,7 +1505,7 @@
   <main class="art detail" id="r-europcar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Europcar</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1526,7 +1527,7 @@
   <main class="art detail" id="r-firefly" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a></p>
     <h1>Firefly</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1548,7 +1549,7 @@
   <main class="art detail" id="r-goldcar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a></p>
     <h1>Goldcar</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1570,7 +1571,7 @@
   <main class="art detail" id="r-green-motion" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Green Motion</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1592,7 +1593,7 @@
   <main class="art detail" id="r-hertz" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Hertz</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1614,7 +1615,7 @@
   <main class="art detail" id="r-payless" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-paphos">Пафос</a></p>
     <h1>Payless</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1636,7 +1637,7 @@
   <main class="art detail" id="r-sixt" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Sixt</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1658,7 +1659,7 @@
   <main class="art detail" id="r-thrifty" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a></p>
     <h1>Thrifty</h1>
-    <p class="kicker">Сеть</p>
+    <p class="kicker">Сеть · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1680,7 +1681,7 @@
   <main class="art detail" id="r-flexcar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a></p>
     <h1>FlexCar</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Местный прокат · минимальный срок: только долгий срок</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1702,7 +1703,7 @@
   <main class="art detail" id="r-getmancar" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Getmancar</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Сеть · минимальный срок: только долгий срок</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1724,7 +1725,7 @@
   <main class="art detail" id="r-hertz-flex-drive" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-larnaca">Ларнака</a></p>
     <h1>Hertz Flex Drive</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Сеть · минимальный срок: только долгий срок</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1746,7 +1747,7 @@
   <main class="art detail" id="r-mas-cars" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>MAS Cars</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1768,7 +1769,7 @@
   <main class="art detail" id="r-smoothride" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-nicosia">Никосия</a></p>
     <h1>SmoothRide</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1790,7 +1791,7 @@
   <main class="art detail" id="r-suncars" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-limassol">Лимассол</a></p>
     <h1>SunCars</h1>
-    <p class="kicker">Помесячно и лизинг</p>
+    <p class="kicker">Местный прокат · минимальный срок: только долгий срок</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1812,7 +1813,7 @@
   <main class="art detail" id="r-kipra-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-north">Север</a></p>
     <h1>Kipra Rent A Car</h1>
-    <p class="kicker">Северный Кипр</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1834,7 +1835,7 @@
   <main class="art detail" id="r-pacific-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-north">Север</a></p>
     <h1>Pacific Rent-A-Car</h1>
-    <p class="kicker">Северный Кипр</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1856,7 +1857,7 @@
   <main class="art detail" id="r-sun-rent-a-car" hidden>
     <p class="crumb"><a href="https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J">Гид</a> · <a href="#">Аренда авто</a> · <a href="#city-north">Север</a></p>
     <h1>Sun Rent a Car</h1>
-    <p class="kicker">Северный Кипр</p>
+    <p class="kicker">Местный прокат · минимальный срок: от 3 дней</p>
     
     
     <h2 class="grp">Где и как связаться</h2>
@@ -1993,17 +1994,16 @@
 <script>(function () {
   var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#rl li'), found = document.getElementById('found'),
     reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
-    sel = { type: document.getElementById('f-type'), term: document.getElementById('f-term'), cc: document.getElementById('f-cc'), air: document.getElementById('f-air') },
-    st = { city: '', type: '', term: '', cc: '', air: '' };
+    sel = { kind: document.getElementById('f-kind'), term: document.getElementById('f-term'), dep: document.getElementById('f-dep') },
+    st = { city: '', kind: '', term: '', dep: '' };
   function word(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'прокат' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'проката' : 'прокатов'; }
   function has(list, v) { return (' ' + list + ' ').indexOf(' ' + v + ' ') >= 0; }
   function ok(li) {
     var d = li.dataset;
     if (st.city && !has(d.city, st.city)) return false;
-    if (st.type && d.type !== st.type) return false;
-    if (st.term === 'short' && d.short !== '1' || st.term === 'month' && d.month !== '1') return false;
-    if (st.cc && d.cc !== '1') return false;
-    if (st.air && !has(d.air, st.air)) return false;
+    if (st.kind && d.kind !== st.kind) return false;
+    if (st.term && d.term !== st.term) return false;
+    if (st.dep && d.dep !== st.dep) return false;
     return true;
   }
   function apply(push) {
@@ -2013,7 +2013,7 @@
     Object.keys(sel).forEach(function (k) { sel[k].value = st[k]; sel[k].classList.toggle('on', !!st[k]); });
     found.textContent = n + ' ' + word(n);
     empty.hidden = n > 0;
-    reset.hidden = !(st.city || st.type || st.term || st.cc || st.air);
+    reset.hidden = !(st.city || st.kind || st.term || st.dep);
     
   }
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });

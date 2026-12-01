@@ -27,14 +27,13 @@ author_review: false
 sources:
 - https://www.cosmoscarrental.com/
 - https://www.cosmoscarrental.com/terms-conditions
+kind: local
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

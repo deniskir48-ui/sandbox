@@ -26,9 +26,10 @@ author_review: false
 sources:
 - https://www.carwiz.com.cy/en/important-information/rental-information/
 note: 'Тот же оператор, что у Leos Car Rentals: Dionysos Rent A Car Ltd.'
+kind: network
 city_codes:
 - limassol
-airport_codes: []
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

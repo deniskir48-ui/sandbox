@@ -26,11 +26,10 @@ author_review: false
 sources:
 - https://www.windmillscars.com/
 - https://www.windmillscars.com/content/car-hire-terms-and-conditions
+kind: local
 city_codes:
 - larnaca
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

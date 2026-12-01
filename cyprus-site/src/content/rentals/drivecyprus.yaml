@@ -18,8 +18,9 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.drivecyprus.com/Terms--Conditions
+kind: ''
 city_codes: []
-airport_codes: []
-short_term: false
-monthly: false
-no_credit_card_ok: false
+term: ''
+term_label: ''
+deposit_flag: ''
+checked: false

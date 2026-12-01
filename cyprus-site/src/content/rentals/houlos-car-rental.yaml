@@ -27,11 +27,10 @@ sources:
 - https://www.carrentalcyprus.co.uk/
 - https://carrentalcyprus.co.uk/
 - https://carrentalcyprus.co.uk/rental-terms/
+kind: local
 city_codes:
 - paphos
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: day
+term_label: От 3 дней
+deposit_flag: ''
+checked: false

@@ -26,14 +26,13 @@ author_review: false
 sources:
 - https://ridenow.tech/terms_en
 - https://ridenow.tech/prices_en
+kind: carsharing
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: minutes
+term_label: От нескольких минут
+deposit_flag: 'no'
+checked: true

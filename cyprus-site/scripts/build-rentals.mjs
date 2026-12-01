@@ -18,11 +18,11 @@ const GUIDE_ART = 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J';
 export const RENTALS_ART = 'https://claude.ai/artifact/AUyMnxJfM9ud84n9NBaKTC';
 const CITIES = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['nicosia', 'Никосия', 'в Никосии'], ['paphos', 'Пафос', 'в Пафосе'],
   ['east', 'Айя-Напа и Протарас', 'в Айя-Напе и Протарасе'], ['north', 'Север', 'на севере']];
-const AIRPORTS = [['larnaca', 'Ларнака'], ['paphos', 'Пафос'], ['ercan', 'Эрджан']];
-const AIR_IN = { larnaca: 'Ларнаки', paphos: 'Пафоса', ercan: 'Эрджан' };
-// Порядок типов в фильтре; «Север» в фильтре — кнопкой города, на плитке подпись «Северный Кипр».
-const TYPES = ['Частный прокат', 'Местный прокат', 'Сеть', 'Каршеринг', 'Помесячно и лизинг'];
-const TYPE_LABEL = { 'Север': 'Северный Кипр' };
+// Фильтры владельца (DEC-W75): тип, минимальный срок, депозит, город. Тип и срок считает импорт (kind, term, term_label).
+const KINDS = [['local', 'Местный прокат', 'Местный'], ['network', 'Сеть', 'Сеть'], ['carsharing', 'Каршеринг', 'Каршеринг']];
+const KIND_LABEL = Object.fromEntries(KINDS.map(([k, t]) => [k, t]));
+const TERMS = [['minutes', 'От нескольких минут'], ['day', 'От дня'], ['month', 'От месяца'], ['long', 'Только долгий срок']];
+const kindOf = (r) => KIND_LABEL[r.kind] || r.type;
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 // «30.11–01.12.2026» → «30 ноября и 1 декабря 2026 года»; «01.12.2026» → «1 декабря 2026 года».
 const verifiedRu = (v) => {
@@ -54,6 +54,8 @@ export const CSS = `${SCH_CSS}
     .ftext { margin: 12px 0 0; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .aggs { margin-top: 38px; } .aggs h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 6px; } .aggs > p { margin: 0 0 6px; color: var(--muted); }
+    .sels.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 640px) { .sels.s3 { grid-template-columns: 1fr 1fr; } .sels.s3 > :last-child { grid-column: 1 / -1; } }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
 `;
 
@@ -86,19 +88,12 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       : o.map(([l, a]) => `<a class="btn" href="${url(a)}" target="_blank" rel="noopener">${esc(cap(l || 'Офис'))} на карте ↗</a>`).join('')}</div>`;
   };
 
-  // Плитка: название и тип; города; метки — аэропорт, срок, без кредитки, русский язык, отзыв автора.
-  const ru = (t) => (!t ? '' : /часть сайта/.test(t) ? 'Часть сайта на русском' : /сайт|бронирован/.test(t) ? 'Сайт на русском' : 'Говорят по-русски');
-  const pills = (r) => [
-    r.airport_codes.length && `Аэропорт ${r.airport_codes.map((a) => AIR_IN[a]).join(' и ')}`,
-    r.monthly && (r.short_term ? 'Есть помесячно' : 'Только от месяца'),
-    r.no_credit_card_ok && 'Можно без кредитки',
-    ru(r.russian),
-  ].filter(Boolean);
+  // Плитка: название и тип; города; одна плашка — минимальный срок аренды (у всех об одном); метка «Проверено лично».
   const tile = (r, href) => `
-      <li data-city="${r.city_codes.join(' ')}" data-air="${r.airport_codes.join(' ')}" data-type="${TYPES.indexOf(r.type)}" data-short="${r.short_term ? 1 : 0}" data-month="${r.monthly ? 1 : 0}" data-cc="${r.no_credit_card_ok ? 1 : 0}"><a href="${href}">
-        <span class="top"><b>${esc(r.name)}</b><span class="kind">${esc(TYPE_LABEL[r.type] || r.type)}</span></span>
+      <li data-city="${r.city_codes.join(' ')}" data-kind="${r.kind}" data-term="${r.term}" data-dep="${r.deposit_flag || ''}"><a href="${href}">
+        <span class="top"><b>${esc(r.name)}</b><span class="kind">${esc(kindOf(r))}</span></span>
         <span class="where">${esc(r.cities && r.cities !== NA ? r.cities : 'Города не указаны')}</span>
-        <span class="pills">${pills(r).map((p) => `<span class="pill">${esc(p)}</span>`).join('')}${r.author_review ? '<span class="tag" title="В карточке личный опыт автора City Compas">Отзыв автора</span>' : ''}</span>
+        <span class="pills"><span class="pill" title="Минимальный срок аренды">${esc(r.term_label)}</span>${r.checked ? '<span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span>' : ''}</span>
       </a></li>`;
 
   // Карточка: контакты (пустые и «не указано» скрыты, кроме телефона), сроки и условия (с «не указано»), особенности, источники.
@@ -113,9 +108,9 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     return `
     <p class="crumb"><a href="${artifact ? GUIDE_ART : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Аренда авто</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
     <h1>${esc(r.name)}</h1>
-    <p class="kicker">${esc(TYPE_LABEL[r.type] || r.type)}</p>
+    <p class="kicker">${esc([r.type === 'Агрегатор' ? 'Агрегатор' : kindOf(r), r.term_label && `минимальный срок: ${r.term_label.toLowerCase()}`].filter(Boolean).join(' · '))}</p>
     ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
-    ${r.author_review && r.features ? `<section class="op"><h2>Отзыв автора</h2><p class="who">Личный опыт автора City Compas.</p><p>${esc(r.features)}</p></section>` : ''}
+    ${r.checked ? `<section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas пользовался ${r.kind === 'carsharing' ? 'этим сервисом' : 'этим прокатом'} сам.</p>${r.author_review && r.features ? `<p>${esc(r.features)}</p>` : ''}</section>` : ''}
     <h2 class="grp">Где и как связаться</h2>
     <dl class="facts">
       ${row('Города', r.cities)}${row('Офис', r.office, (t) => t.split('; ').map(esc).join('<br>'))}${row('Аэропорты', r.airports)}${row('Доставка', r.delivery)}
@@ -135,17 +130,16 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
 
   const intro = `<p class="crumb"><a href="${HUB}">Гид</a> · Автомобили</p>
     <h1>Аренда авто на Кипре</h1>
-    <p class="lead">${list.length} ${rentWord(list.length)}: местные, сети, каршеринг, помесячная аренда и прокаты на севере. Где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли на север. Данные с официальных сайтов и из условий аренды, у каждого проката есть ссылки на источники. Цен нет: они зависят от дат и класса машины. Метка «Отзыв автора» стоит у прокатов, где автор City Compas брал машину сам.</p>`;
+    <p class="lead">${list.length} ${rentWord(list.length)}: местные, сети, каршеринг, помесячная аренда и прокаты на севере. Где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли на север. Данные с официальных сайтов и из условий аренды, у каждого проката есть ссылки на источники. Цен нет: они зависят от дат и класса машины. Метка «Проверено лично» стоит у прокатов, которыми автор City Compas пользовался сам.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
     </div>`;
   const opt = (id, label, allText, items) => `<label class="sel"><span>${label}</span><select id="${id}"><option value="">${allText}</option>${items.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('')}</select></label>`;
-  const sels = `<div class="sels">
-      ${opt('f-type', 'Тип', 'Любой', TYPES.map((t, i) => [i, t]).filter(([i]) => list.some((r) => TYPES.indexOf(r.type) === i)))}
-      ${opt('f-term', 'Срок', 'Любой', [['short', 'Сутки и неделя'], ['month', 'Месяц и дольше']])}
-      ${opt('f-cc', 'Карта', 'Любая', [['1', 'Можно без кредитки']])}
-      ${opt('f-air', 'Аэропорт', 'Любой', AIRPORTS.filter(([a]) => list.some((r) => r.airport_codes.includes(a))))}
+  const sels = `<div class="sels s3">
+      ${opt('f-kind', 'Тип', 'Любой', KINDS.filter(([k]) => list.some((r) => r.kind === k)).map(([k, , t]) => [k, t]))}
+      ${opt('f-term', 'Срок аренды', 'Любой', TERMS.filter(([t]) => list.some((r) => r.term === t)))}
+      ${opt('f-dep', 'Депозит', 'Любой', [['yes', 'Есть'], ['no', 'Нет']])}
     </div>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${rentWord(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>`;
   const aggBlock = (artifact) => `<section class="aggs" aria-labelledby="aggs">
@@ -165,17 +159,16 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const filterJs = (artifact) => `<script>(function () {
   var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#rl li'), found = document.getElementById('found'),
     reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
-    sel = { type: document.getElementById('f-type'), term: document.getElementById('f-term'), cc: document.getElementById('f-cc'), air: document.getElementById('f-air') },
-    st = { city: '', type: '', term: '', cc: '', air: '' };
+    sel = { kind: document.getElementById('f-kind'), term: document.getElementById('f-term'), dep: document.getElementById('f-dep') },
+    st = { city: '', kind: '', term: '', dep: '' };
   function word(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'прокат' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'проката' : 'прокатов'; }
   function has(list, v) { return (' ' + list + ' ').indexOf(' ' + v + ' ') >= 0; }
   function ok(li) {
     var d = li.dataset;
     if (st.city && !has(d.city, st.city)) return false;
-    if (st.type && d.type !== st.type) return false;
-    if (st.term === 'short' && d.short !== '1' || st.term === 'month' && d.month !== '1') return false;
-    if (st.cc && d.cc !== '1') return false;
-    if (st.air && !has(d.air, st.air)) return false;
+    if (st.kind && d.kind !== st.kind) return false;
+    if (st.term && d.term !== st.term) return false;
+    if (st.dep && d.dep !== st.dep) return false;
     return true;
   }
   function apply(push) {
@@ -185,7 +178,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     Object.keys(sel).forEach(function (k) { sel[k].value = st[k]; sel[k].classList.toggle('on', !!st[k]); });
     found.textContent = n + ' ' + word(n);
     empty.hidden = n > 0;
-    reset.hidden = !(st.city || st.type || st.term || st.cc || st.air);
+    reset.hidden = !(st.city || st.kind || st.term || st.dep);
     ${artifact ? '' : "if (push) { var q = new URLSearchParams(); Object.keys(st).forEach(function (k) { if (st[k]) q.set(k, st[k]); }); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }"}
   }
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
@@ -222,7 +215,7 @@ ${filterJs(false)}
     const url = `${SITE_URL}${IDX}${r.slug}/`, sp = shell(HUB, false);
     const tel = r.phone?.match(/\+\d{2,3}(?: ?\d)+/);
     const ld = { '@context': 'https://schema.org', '@type': 'AutoRental', name: plainName(r.name), url: /^https?:/.test(r.website || '') ? r.website : url, ...(tel ? { telephone: tel[0] } : {}) };
-    const description = `${plainName(r.name)}: ${[TYPE_LABEL[r.type] || r.type, r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`.slice(0, 200);
+    const description = `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`.slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, r.slug), { recursive: true });
     fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: аренда авто на Кипре`, description, url, image: `${idxUrl}og.png`, type: 'website', ld })}
 <div class="wrap">
@@ -270,5 +263,5 @@ ${filterJs(true)}
   // Для главной Гида.
   return { 'car-rental': { n: list.length, href: IDX, art: RENTALS_ART,
     text: `${list.length} ${rentWord(list.length)} и ${aggs.length} агрегаторов: где забрать машину, сроки, возраст, кредитная карта, депозит и выезд на север`,
-    filters: 'Фильтры по городу, типу, сроку, карте и аэропорту' } };
+    filters: 'Фильтры по городу, типу, сроку аренды и депозиту' } };
 }

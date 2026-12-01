@@ -27,14 +27,13 @@ author_review: false
 sources:
 - https://www.hertz.com.cy/
 - https://www.hertz.com.cy/en/car-rental/general-terms-conditions/
+kind: network
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

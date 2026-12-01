@@ -25,8 +25,9 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.fireflycarrental.com.cy/en/rentalterms/
+kind: network
 city_codes: []
-airport_codes: []
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

@@ -26,11 +26,10 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://mascars.co/monthly-car-rental-cyprus
+kind: local
 city_codes:
 - limassol
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

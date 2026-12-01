@@ -27,10 +27,10 @@ sources:
 - https://www.enterprise.com/en/car-rental-locations/cy/larnaca-airport-offsite-jtc5.html
 - https://www.alamo.com/en/car-rental-locations/cy/larnaca-intl-airport-offsite-jtnd.html
 - https://www.nationalcar.com/en/car-rental-locations/cy/larnaca-intl-airport-offsite-jtna.html
+kind: network
 city_codes:
 - larnaca
-airport_codes:
-- larnaca
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

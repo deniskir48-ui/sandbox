@@ -25,11 +25,10 @@ author_review: false
 sources:
 - https://www.chriscarhire.com/
 - https://www.chriscarhire.com/terms-conditions
+kind: local
 city_codes:
 - limassol
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

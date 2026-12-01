@@ -27,8 +27,9 @@ sources:
 - https://flexcar.cy/
 - https://flexcar.cy/en/faq/
 - https://flexcar.cy/en/
+kind: local
 city_codes: []
-airport_codes: []
-short_term: false
-monthly: true
-no_credit_card_ok: false
+term: long
+term_label: Только долгий срок
+deposit_flag: 'yes'
+checked: false

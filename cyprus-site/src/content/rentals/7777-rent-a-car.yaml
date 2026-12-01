@@ -25,15 +25,14 @@ author_review: false
 sources:
 - https://7777rentacar.com/
 - https://7777rentacar.com/de/terms-and-conditions-2/
+kind: local
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

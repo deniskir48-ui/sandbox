@@ -25,12 +25,11 @@ author_review: false
 sources:
 - https://www.phelenarentals.com/
 - https://www.phelenarentals.com/en/terms-conditions
+kind: local
 city_codes:
 - larnaca
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: day
+term_label: От 4 дней
+deposit_flag: 'no'
+checked: false

@@ -25,11 +25,10 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.cyprus-rent-a-car.info/
+kind: local
 city_codes:
 - paphos
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: ''
+checked: false

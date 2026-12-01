@@ -27,9 +27,10 @@ author_review: false
 sources:
 - https://smoothride.cy/
 - https://smoothride.cy/terms
+kind: local
 city_codes:
 - nicosia
-airport_codes: []
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

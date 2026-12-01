@@ -25,15 +25,14 @@ author_review: false
 sources:
 - https://www.sixt.com/car-rental/cyprus/
 - https://www.sixt.com/shared/t-c/sixt_CY_en.pdf
+kind: network
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

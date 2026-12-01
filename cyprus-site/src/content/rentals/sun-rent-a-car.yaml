@@ -26,10 +26,10 @@ sources:
 - https://www.sunrentacar.com/
 - https://sunrentacar.com/
 - https://sunrentacar.com/rental_services.php
+kind: local
 city_codes:
 - north
-airport_codes:
-- ercan
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От 3 дней
+deposit_flag: ''
+checked: false

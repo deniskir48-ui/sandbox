@@ -26,9 +26,10 @@ author_review: false
 sources:
 - https://cars-motorbikescyprus.com/
 - https://cars-motorbikescyprus.com/rules/
+kind: local
 city_codes:
 - larnaca
-airport_codes: []
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

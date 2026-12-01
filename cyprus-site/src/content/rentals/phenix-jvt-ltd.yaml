@@ -23,9 +23,10 @@ verified: 01.12.2026
 author_review: true
 sources:
 - личный опыт автора
+kind: local
 city_codes:
 - limassol
-airport_codes: []
-short_term: false
-monthly: true
-no_credit_card_ok: true
+term: month
+term_label: От месяца
+deposit_flag: 'yes'
+checked: true

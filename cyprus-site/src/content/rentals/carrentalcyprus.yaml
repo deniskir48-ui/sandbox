@@ -27,13 +27,12 @@ author_review: false
 sources:
 - https://carrentalcyprus.cy/
 - https://carrentalcyprus.cy/terms-and-conditions
+kind: local
 city_codes:
 - limassol
 - larnaca
 - east
-airport_codes:
-- larnaca
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От 3 дней
+deposit_flag: 'yes'
+checked: false

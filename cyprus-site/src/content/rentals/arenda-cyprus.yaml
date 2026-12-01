@@ -26,10 +26,10 @@ author_review: false
 sources:
 - https://arendacyprus.com/
 - https://arendacyprus.com/terms/
+kind: local
 city_codes:
 - paphos
-airport_codes:
-- paphos
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

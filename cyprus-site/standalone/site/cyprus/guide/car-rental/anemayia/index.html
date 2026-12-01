@@ -162,6 +162,8 @@
     .ftext { margin: 12px 0 0; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .aggs { margin-top: 38px; } .aggs h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 6px; } .aggs > p { margin: 0 0 6px; color: var(--muted); }
+    .sels.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 640px) { .sels.s3 { grid-template-columns: 1fr 1fr; } .sels.s3 > :last-child { grid-column: 1 / -1; } }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"Anemayia","url":"https://cars-motorbikescyprus.com/","telephone":"+357 99 624 726"}</script>
@@ -175,7 +177,7 @@
   <main class="art">
     <p class="crumb"><a href="/cyprus/guide/">Гид</a> · <a href="/cyprus/guide/car-rental/">Аренда авто</a> · <a href="/cyprus/guide/car-rental/?city=larnaca">Ларнака</a></p>
     <h1>Anemayia</h1>
-    <p class="kicker">Местный прокат</p>
+    <p class="kicker">Местный прокат · минимальный срок: от дня</p>
     
     
     <h2 class="grp">Где и как связаться</h2>

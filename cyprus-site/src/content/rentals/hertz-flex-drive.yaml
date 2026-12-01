@@ -26,14 +26,13 @@ verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.hertz.com.cy/en/flex-drive/
+kind: network
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
-airport_codes:
-- larnaca
-- paphos
-short_term: false
-monthly: true
-no_credit_card_ok: true
+term: long
+term_label: Только долгий срок
+deposit_flag: 'yes'
+checked: false

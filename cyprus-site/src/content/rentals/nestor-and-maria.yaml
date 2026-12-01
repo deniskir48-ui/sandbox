@@ -26,9 +26,10 @@ sources:
 - https://nestorasrentals.com/
 - https://www.nestorasrentals.com/
 - https://www.nestorasrentals.com/conditions.html
+kind: local
 city_codes:
 - paphos
-airport_codes: []
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: ''
+checked: false

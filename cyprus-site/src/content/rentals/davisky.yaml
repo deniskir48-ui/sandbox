@@ -26,10 +26,10 @@ author_review: false
 sources:
 - https://davisky.com.cy/
 - https://davisky.com.cy/terms-and-conditions/
+kind: local
 city_codes:
 - larnaca
-airport_codes:
-- larnaca
-short_term: true
-monthly: true
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

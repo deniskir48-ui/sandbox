@@ -26,8 +26,9 @@ author_review: false
 sources:
 - https://www.thrifty.com.cy/
 - https://www.thrifty.com.cy/en/support-center/general-terms-and-conditions/
+kind: network
 city_codes: []
-airport_codes: []
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

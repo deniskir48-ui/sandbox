@@ -26,9 +26,10 @@ author_review: false
 sources:
 - https://www.privilegerentacar.com/
 - https://privilegerentacar.com/terms-conditions
+kind: local
 city_codes:
 - limassol
-airport_codes: []
-short_term: true
-monthly: false
-no_credit_card_ok: true
+term: day
+term_label: От 4 дней
+deposit_flag: 'no'
+checked: false

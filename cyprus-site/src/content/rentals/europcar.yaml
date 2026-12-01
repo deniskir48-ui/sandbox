@@ -26,14 +26,14 @@ author_review: false
 sources:
 - https://www.europcar.com/en/car-rental/locations/cyprus
 - https://assets.ctfassets.net/wmdwnw6l5vg5/1teXc3nTqWppPxEa2Z7yZZ/383c7fa1859b6d2809d2cccd2ccccb1f/Specific_Terms_of_Europcar_Cyprus_terms_update_May_26.docx.pdf
+kind: network
 city_codes:
 - limassol
 - larnaca
 - nicosia
 - paphos
 - east
-airport_codes:
-- larnaca
-short_term: true
-monthly: false
-no_credit_card_ok: false
+term: day
+term_label: От дня
+deposit_flag: 'yes'
+checked: false

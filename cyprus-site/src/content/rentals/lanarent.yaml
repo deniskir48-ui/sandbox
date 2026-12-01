@@ -26,10 +26,10 @@ author_review: false
 sources:
 - https://lanarent.com/
 - https://lanarent.com/terms-and-conditions/
+kind: local
 city_codes:
 - larnaca
-airport_codes:
-- larnaca
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От 2–3 дней
+deposit_flag: 'yes'
+checked: false

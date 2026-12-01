@@ -27,10 +27,10 @@ sources:
 - https://kiprarent.com/
 - https://www.kiprarent.com/en/
 - https://www.kiprarent.com/en/faq/
+kind: local
 city_codes:
 - north
-airport_codes:
-- ercan
-short_term: true
-monthly: true
-no_credit_card_ok: true
+term: day
+term_label: От дня
+deposit_flag: 'no'
+checked: false
