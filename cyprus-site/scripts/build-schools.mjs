@@ -106,11 +106,21 @@ export const CSS = `${ART_CSS}
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    .gsec h2 { font: 700 1.6rem/1.1 var(--display); margin: 30px 0 0; }
-    .gsoon { margin-top: 40px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
-    .gsoon h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 10px; color: var(--muted); }
-    .gsoon ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 20px; }
-    .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
+    .guide { max-width: 860px; }
+    .guide ~ footer, .sch ~ footer { max-width: 860px; }
+    .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    @media (max-width: 640px) { .gcards { grid-template-columns: 1fr; } }
+    .gcard { padding: 16px 18px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+    .gcard.on { border-color: #D9B49C; box-shadow: inset 3px 0 0 var(--copper); }
+    .gcard h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 8px; }
+    .gcard ul { list-style: none; padding: 0; margin: 0; }
+    .gcard li { border-top: 1px solid var(--line); }
+    .gcard li > a, .gcard li > span { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; }
+    .gcard li > a { color: var(--text); text-decoration: none; font-weight: 650; }
+    .gcard li > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
+    .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 `;
 
 export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut, guideOut, live: more = {} }) {
@@ -269,7 +279,7 @@ ${filterJs(false)}
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
   // Главная Гида (DEC-W72): все разделы из src/data/taxonomy.ts; готовые категории — ссылками с числом карточек, остальные — «Готовим».
   // Другие готовые категории (аренда авто, DEC-W74) приходят в live из своих сборщиков: { slug: { text, filters, href, art } }.
-  const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX, art: SCHOOLS_ART, filters: 'Фильтры по городу, возрасту, программе, языку и цене' }, ...more };
+  const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX, art: SCHOOLS_ART, label: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')}`, filters: 'Фильтры по городу, возрасту, программе, языку и цене' }, ...more };
   const hubPage = (artifact) => {
     const href = (c) => (artifact ? live[c].art + NEWTAB : live[c].href);
     const ready = SECTIONS.filter((sec) => sec.categories.some((c) => live[c.slug]));
@@ -278,17 +288,15 @@ ${filterJs(false)}
   <main class="idx guide">
     <h1>Гид по Кипру</h1>
     <p class="lead">Проверенные компании и сервисы Кипра: что они делают, сколько стоят и где находятся. У каждой карточки есть ссылки на официальные источники. Новые разделы появляются по мере проверки.</p>
-    ${ready.map((sec) => `<section class="gsec">
-      <h2>${esc(sec.title)}</h2>
-      <ul class="list">${sec.categories.filter((c) => live[c.slug]).map((c) => `
-        <li><a href="${href(c.slug)}"><b>${esc(c.title)}</b><span>${esc(live[c.slug].text)}</span><small>${esc(live[c.slug].filters)}</small></a></li>`).join('')}
-      </ul>
-    </section>`).join('')}
-    <section class="gsoon" aria-labelledby="soon">
-      <h2 id="soon">Готовим</h2>
-      <ul>${soon.map((sec) => `<li><b>${esc(sec.title)}</b><span>${esc(sec.intro)}</span></li>`).join('')}${ready.flatMap((sec) => sec.categories.filter((c) => !live[c.slug]).map((c) => `<li><b>${esc(c.title)}</b><span>${esc(sec.title)}</span></li>`)).join('')}
-      </ul>
-    </section>
+    <div class="gcards">${[...ready, ...soon].map((sec) => `
+      <section class="gcard${ready.includes(sec) ? ' on' : ''}">
+        <h2>${esc(sec.title)}</h2>
+        <ul>${[...sec.categories].sort((x, y) => !live[x.slug] - !live[y.slug]).map((c) => (live[c.slug] ? `
+          <li><a href="${href(c.slug)}"><b>${esc(c.title)}</b><small>${esc(live[c.slug].label)} →</small></a></li>` : `
+          <li><span>${esc(c.title)}<small>скоро</small></span></li>`)).join('')}
+        </ul>
+      </section>`).join('')}
+    </div>
   </main>`;
   };
   const hubUrl = `${SITE_URL}${HUB}`, sh = shell(HUB, false);

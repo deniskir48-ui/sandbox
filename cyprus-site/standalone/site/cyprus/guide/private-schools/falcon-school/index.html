@@ -148,11 +148,21 @@
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    .gsec h2 { font: 700 1.6rem/1.1 var(--display); margin: 30px 0 0; }
-    .gsoon { margin-top: 40px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
-    .gsoon h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 10px; color: var(--muted); }
-    .gsoon ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 20px; }
-    .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
+    .guide { max-width: 860px; }
+    .guide ~ footer, .sch ~ footer { max-width: 860px; }
+    .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    @media (max-width: 640px) { .gcards { grid-template-columns: 1fr; } }
+    .gcard { padding: 16px 18px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+    .gcard.on { border-color: #D9B49C; box-shadow: inset 3px 0 0 var(--copper); }
+    .gcard h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 8px; }
+    .gcard ul { list-style: none; padding: 0; margin: 0; }
+    .gcard li { border-top: 1px solid var(--line); }
+    .gcard li > a, .gcard li > span { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; }
+    .gcard li > a { color: var(--text); text-decoration: none; font-weight: 650; }
+    .gcard li > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
+    .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"School","name":"The Falcon School","url":"https://www.falconschool.ac.cy/","address":{"@type":"PostalAddress","streetAddress":"Nicos Ierides 1, Strovolos","addressLocality":"Строволос","addressCountry":"CY"}}</script>
 </head>

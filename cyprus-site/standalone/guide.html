@@ -137,11 +137,21 @@
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    .gsec h2 { font: 700 1.6rem/1.1 var(--display); margin: 30px 0 0; }
-    .gsoon { margin-top: 40px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
-    .gsoon h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 10px; color: var(--muted); }
-    .gsoon ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 20px; }
-    .gsoon li { display: grid; gap: 2px; align-content: start; } .gsoon b { font-weight: 650; } .gsoon span { color: var(--muted); font-size: .9rem; }
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
+    .guide { max-width: 860px; }
+    .guide ~ footer, .sch ~ footer { max-width: 860px; }
+    .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    @media (max-width: 640px) { .gcards { grid-template-columns: 1fr; } }
+    .gcard { padding: 16px 18px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+    .gcard.on { border-color: #D9B49C; box-shadow: inset 3px 0 0 var(--copper); }
+    .gcard h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 8px; }
+    .gcard ul { list-style: none; padding: 0; margin: 0; }
+    .gcard li { border-top: 1px solid var(--line); }
+    .gcard li > a, .gcard li > span { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; }
+    .gcard li > a { color: var(--text); text-decoration: none; font-weight: 650; }
+    .gcard li > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
+    .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 </style>
 <div class="wrap">
   <nav class="topbar" aria-label="Разделы">
@@ -151,22 +161,70 @@
   <main class="idx guide">
     <h1>Гид по Кипру</h1>
     <p class="lead">Проверенные компании и сервисы Кипра: что они делают, сколько стоят и где находятся. У каждой карточки есть ссылки на официальные источники. Новые разделы появляются по мере проверки.</p>
-    <section class="gsec">
-      <h2>Автомобили</h2>
-      <ul class="list">
-        <li><a href="https://claude.ai/artifact/AUyMnxJfM9ud84n9NBaKTC" target="_blank" rel="noopener"><b>Аренда авто</b><span>62 проката и 6 агрегаторов: где забрать машину, сроки, возраст, кредитная карта, депозит и выезд на север</span><small>Фильтры по городу, типу, сроку аренды и депозиту</small></a></li>
-      </ul>
-    </section><section class="gsec">
-      <h2>Образование</h2>
-      <ul class="list">
-        <li><a href="https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t" target="_blank" rel="noopener"><b>Частные школы</b><span>47 школ в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27</span><small>Фильтры по городу, возрасту, программе, языку и цене</small></a></li>
-      </ul>
-    </section>
-    <section class="gsoon" aria-labelledby="soon">
-      <h2 id="soon">Готовим</h2>
-      <ul><li><b>Недвижимость и дом</b><span>Застройщики, агентства, ипотека, юридическое сопровождение и ремонт.</span></li><li><b>Отели и SPA</b><span>Отели и курорты, бани, хаммамы и SPA.</span></li><li><b>Здоровье и красота</b><span>Медицина и стоматология, тату-студии и удаление татуировок.</span></li><li><b>Кафе и рестораны</b><span>Кафе и рестораны Кипра.</span></li><li><b>Досуг и развлечения</b><span>Аренда лодок и яхт, кино и развлечения, организаторы и площадки, билетные сервисы. Сами мероприятия — в «Афише».</span></li><li><b>Другие сервисы</b><span>Спорт и фитнес, магазины, цветы и другое.</span></li><li><b>Заказ из Японии</b><span>Автомобили</span></li><li><b>Автоподбор</b><span>Автомобили</span></li><li><b>Новые авто</b><span>Автомобили</span></li><li><b>Греческий язык</b><span>Образование</span></li>
-      </ul>
-    </section>
+    <div class="gcards">
+      <section class="gcard on">
+        <h2>Автомобили</h2>
+        <ul>
+          <li><a href="https://claude.ai/artifact/AUyMnxJfM9ud84n9NBaKTC" target="_blank" rel="noopener"><b>Аренда авто</b><small>68 прокатов →</small></a></li>
+          <li><span>Заказ из Японии<small>скоро</small></span></li>
+          <li><span>Автоподбор<small>скоро</small></span></li>
+          <li><span>Новые авто<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard on">
+        <h2>Образование</h2>
+        <ul>
+          <li><a href="https://claude.ai/artifact/3TEhDhd58G7VAC6vzjtq1t" target="_blank" rel="noopener"><b>Частные школы</b><small>47 школ →</small></a></li>
+          <li><span>Греческий язык<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Недвижимость и дом</h2>
+        <ul>
+          <li><span>Застройщики и агентства<small>скоро</small></span></li>
+          <li><span>Ипотека и финансы<small>скоро</small></span></li>
+          <li><span>Юридические услуги<small>скоро</small></span></li>
+          <li><span>Дом и ремонт<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Отели и SPA</h2>
+        <ul>
+          <li><span>Отели и размещение<small>скоро</small></span></li>
+          <li><span>Бани и SPA<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Здоровье и красота</h2>
+        <ul>
+          <li><span>Медицина и стоматология<small>скоро</small></span></li>
+          <li><span>Тату и удаление тату<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Кафе и рестораны</h2>
+        <ul>
+          <li><span>Кафе и рестораны<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Досуг и развлечения</h2>
+        <ul>
+          <li><span>Аренда лодок и яхт<small>скоро</small></span></li>
+          <li><span>Кино и развлечения<small>скоро</small></span></li>
+          <li><span>Организаторы и площадки<small>скоро</small></span></li>
+          <li><span>Билетные сервисы<small>скоро</small></span></li>
+        </ul>
+      </section>
+      <section class="gcard">
+        <h2>Другие сервисы</h2>
+        <ul>
+          <li><span>Спорт и фитнес<small>скоро</small></span></li>
+          <li><span>Магазины<small>скоро</small></span></li>
+          <li><span>Цветы и подарки<small>скоро</small></span></li>
+        </ul>
+      </section>
+    </div>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>

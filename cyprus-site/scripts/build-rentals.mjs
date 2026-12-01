@@ -274,7 +274,7 @@ ${filterJs(true)}
   }
   console.log(`site${IDX}: ${firms} прокатов и ${aggs.length} агрегаторов (${CITIES.map(([c, t]) => `${t} ${counts[c]}`).join(', ')})`);
   // Для главной Гида.
-  return { 'car-rental': { n: firms, href: IDX, art: RENTALS_ART,
+  return { 'car-rental': { n: all.length, label: `${all.length} ${rentWord(all.length)}`, href: IDX, art: RENTALS_ART,
     text: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов: где забрать машину, сроки, возраст, кредитная карта, депозит и выезд на север`,
     filters: 'Фильтры по городу, типу, сроку аренды и депозиту' } };
 }
