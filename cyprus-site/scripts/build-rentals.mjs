@@ -131,7 +131,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
 
   const intro = `<p class="crumb"><a href="${HUB}">Гид</a> · Автомобили</p>
     <h1>Аренда авто на Кипре</h1>
-    <p class="lead">${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов: местные, сети, каршеринг, помесячная аренда и прокаты на севере. Где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли на север. Данные с официальных сайтов и из условий аренды, у каждого проката есть ссылки на источники. Цен нет: они зависят от дат и класса машины. Метка «Проверено лично» стоит у прокатов, которыми автор City Compas пользовался сам.</p>`;
+    <p class="lead">Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
