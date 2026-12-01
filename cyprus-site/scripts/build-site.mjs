@@ -1081,10 +1081,10 @@ fs.copyFileSync(path.resolve('public/favicon.svg'), path.join(SITE_DIR, 'favicon
 fs.cpSync(path.resolve('static'), SITE_DIR, { recursive: true });
 // Раздел «Статьи» (DEC-W55): список и страницы статей; превью первой статьи — для артефакта Claude.
 const { buildArticles } = await import('./build-articles.mjs');
-buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon })), artifactOut: path.resolve('standalone/article.html') });
+buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })), artifactOut: path.resolve('standalone/article.html') });
 const { buildSchools } = await import('./build-schools.mjs');
 const { buildRentals } = await import('./build-rentals.mjs');
-const guideNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon }));
+const guideNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl }));
 // Гид: аренда авто (DEC-W74) отдаёт свою строку для главной Гида, школы собирают главную.
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: rentalsLive });

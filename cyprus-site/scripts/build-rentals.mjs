@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
-import { CSS as SCH_CSS } from './build-schools.mjs';
+import { CSS as SCH_CSS, NEWTAB } from './build-schools.mjs';
 
 const DIR = path.resolve('src/content/rentals');
 const HUB = '/cyprus/guide/';
@@ -127,7 +127,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = [...near.filter((x) => x.type === r.type), ...near.filter((x) => x.type !== r.type)].slice(0, 12);
     const link = (x) => (artifact ? `#r-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? GUIDE_ART : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Аренда авто</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Аренда авто</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
     <h1>${esc(r.name)}</h1>
     <p class="kicker">${esc([r.type === 'Агрегатор' ? 'Агрегатор' : kindOf(r), r.term_label && `минимальный срок: ${r.term_label.toLowerCase()}`].filter(Boolean).join(' · '))}</p>
     ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
@@ -149,7 +149,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${others.length ? `<nav class="more" aria-label="Другие прокаты"><h2>Ещё прокаты ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">Все ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
   };
 
-  const intro = `<p class="crumb"><a href="${HUB}">Гид</a> · Автомобили</p>
+  const intro = (artifact) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Автомобили</p>
     <h1>Аренда авто на Кипре</h1>
     <p class="lead">Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
@@ -202,7 +202,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>`;
   const listMain = (artifact) => `
-    ${intro}
+    ${intro(artifact)}
     ${chips}
     ${sels}
     <ul class="slist rl" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}

@@ -22,6 +22,8 @@ const SECTIONS = (() => { const t = fs.readFileSync(path.resolve('src/data/taxon
   const arr = t.slice(t.indexOf('export const SECTIONS'), t.indexOf('];', t.indexOf('export const SECTIONS')) + 1).replace(/^export const SECTIONS[^=]*=\s*/, '');
   return Function(`return ${arr}`)(); })();
 const IDX = '/cyprus/guide/private-schools/';
+// Ссылка на другой артефакт превью — в новой вкладке: окно превью не открывает claude.ai внутри себя (так же у афиши).
+export const NEWTAB = '" target="_blank" rel="noopener';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
 const CITY_SLUG = { 'Лимассол': 'limassol', 'Никосия': 'nicosia', 'Ларнака': 'larnaca', 'Пафос': 'paphos', 'Паралимни': 'paralimni' };
 const CITY_IN = { 'Лимассол': 'в Лимассоле', 'Никосия': 'в Никосии', 'Ларнака': 'в Ларнаке', 'Пафос': 'в Пафосе', 'Паралимни': 'в Паралимни' };
@@ -171,7 +173,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = list.filter((x) => x.city === s.city && x.slug !== s.slug);
     const link = (x) => (artifact ? `#s-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? GUIDE_ART : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
     <h1>${esc(s.name)}</h1>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || 'Нет в реестре частных школ Минобразования')}. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>` : ''}
     ${facts(s)}
@@ -184,7 +186,7 @@ ${render(s.body)}
     ${others.length ? `<nav class="more" aria-label="Другие школы"><h2>Ещё школы ${CITY_IN[s.city]}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
-  const intro = `<p class="crumb"><a href="${HUB}">Гид</a> · Образование</p>
+  const intro = (artifact) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Образование</p>
     <h1>Частные школы Кипра</h1>
     <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
@@ -249,7 +251,7 @@ ${render(s.body)}
 <div class="wrap">
   ${si.top}
   <main class="sch">
-    ${intro}
+    ${intro(false)}
     ${chips}
     ${sels}
     <ul class="slist">${list.map((s) => tile(s, `${IDX}${s.slug}/`)).join('')}
@@ -269,7 +271,7 @@ ${filterJs(false)}
   // Другие готовые категории (аренда авто, DEC-W74) приходят в live из своих сборщиков: { slug: { text, filters, href, art } }.
   const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX, art: SCHOOLS_ART, filters: 'Фильтры по городу, возрасту, программе, языку и цене' }, ...more };
   const hubPage = (artifact) => {
-    const href = (c) => (artifact ? live[c].art : live[c].href);
+    const href = (c) => (artifact ? live[c].art + NEWTAB : live[c].href);
     const ready = SECTIONS.filter((sec) => sec.categories.some((c) => live[c.slug]));
     const soon = SECTIONS.filter((sec) => !sec.categories.some((c) => live[c.slug]));
     return `
@@ -333,7 +335,7 @@ ${fonts}
 <div class="wrap">
   ${sa.top}
   <main class="sch" id="list">
-    ${intro}
+    ${intro(true)}
     ${chips}
     ${sels}
     <ul class="slist">${list.map((s) => tile(s, `#s-${s.slug}`)).join('')}

@@ -136,13 +136,13 @@ export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
   // Верхняя полоса и подвал — те же разделы, что на афише; в артефакте ссылки ведут на сайт.
   const shell = (current, artifact) => ({
     top: `<nav class="topbar" aria-label="Разделы">
-    <a class="tb-brand" aria-label="City Compas" href="${artifact ? SITE_URL : ''}/cyprus/afisha/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
-    <div class="tabs">${nav.map((n) => `<a href="${artifact ? SITE_URL : ''}${n.path}"${n.path === current ? ' aria-current="page"' : ''}>${svg(n.icon)}${esc(n.tab)}</a>`).join('')}</div>
+    <a class="tb-brand" aria-label="City Compas" href="${artifact ? (nav[0].art ? `${nav[0].art}" target="_blank" rel="noopener` : `${SITE_URL}/cyprus/afisha/`) : '/cyprus/afisha/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
+    <div class="tabs">${nav.map((n) => `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}"${n.path === current ? ' aria-current="page"' : ''}>${svg(n.icon)}${esc(n.tab)}</a>`).join('')}</div>
   </nav>`,
     foot: `<footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
     <span>${esc(SITE_NAME)} — гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>
-    <nav class="fnav" aria-label="Разделы сайта">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? SITE_URL : ''}${n.path}">${esc(n.nav)}</a>`)).join('')}</nav>
+    <nav class="fnav" aria-label="Разделы сайта">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}</nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>`,
   });
