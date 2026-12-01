@@ -55,6 +55,17 @@ export const CSS = `${SCH_CSS}
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .sels.s3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     @media (max-width: 640px) { .sels.s3 { grid-template-columns: 1fr 1fr; } .sels.s3 > :last-child { grid-column: 1 / -1; } }
+    /* Строка проката (DEC-W77): на широком экране одна строка — название, города, срок, тип; на телефоне две: название и тип, города и срок. */
+    .rl a { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 168px 118px; align-items: center; column-gap: 20px; padding: 13px 0; }
+    .rl .nm { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
+    .rl b { font-size: 1.28rem; }
+    .rl .ct { color: var(--muted); font-size: .92rem; }
+    .rl .kd { color: var(--muted); font-size: .86rem; font-weight: 600; text-align: right; }
+    @media (max-width: 760px) {
+      .rl .kd { padding-top: 5px; } .rl .tm { padding-top: 1px; text-align: right; }
+      .rl a { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "nm kd" "ct tm"; row-gap: 4px; column-gap: 12px; align-items: start; padding: 12px 0; }
+      .rl .nm { grid-area: nm; } .rl .ct { grid-area: ct; } .rl .tm { grid-area: tm; } .rl .kd { grid-area: kd; }
+    }
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
 `;
 
@@ -92,9 +103,10 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   // Плитка: название и тип; города; одна плашка — минимальный срок аренды (у всех об одном); метка «Проверено лично».
   const tile = (r, href) => `
       <li data-city="${r.city_codes.join(' ')}" data-kind="${r.kind}" data-term="${r.term}" data-dep="${r.deposit_flag || ''}"><a href="${href}">
-        <span class="top"><b>${esc(r.name)}</b><span class="kind">${esc(kindOf(r))}</span></span>
-        <span class="where">${esc(r.cities && r.cities !== NA ? cap(r.cities) : 'Города не указаны')}</span>
-        <span class="pills"><span class="pill" title="Минимальный срок аренды">${esc(r.term_label)}</span>${r.checked ? '<span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span>' : ''}</span>
+        <span class="nm"><b>${esc(r.name)}</b>${r.checked ? '<span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span>' : ''}</span>
+        <span class="ct">${esc(r.cities && r.cities !== NA ? cap(r.cities) : 'Города не указаны')}</span>
+        <span class="tm"><span class="pill" title="Минимальный срок аренды">${esc(r.term_label)}</span></span>
+        <span class="kd">${esc(kindOf(r))}</span>
       </a></li>`;
 
   // Карточка: контакты (пустые и «не указано» скрыты, кроме телефона), сроки и условия (с «не указано»), особенности, источники.
@@ -185,7 +197,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${intro}
     ${chips}
     ${sels}
-    <ul class="slist" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}
+    <ul class="slist rl" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}
     </ul>
     <p class="empty" id="empty" hidden>Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.</p>
     ${howto}`;
