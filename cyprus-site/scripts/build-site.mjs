@@ -165,6 +165,10 @@ const translit = (t) => { let r = t.toLowerCase(); for (const [a, b] of LAT) r =
 const searchText = (e, cfg) => { const base = `${e.display_title ?? ''} ${e.title} ${e.venue ?? ''} ${e.city} ${cfg.typeOf(e, true)}`.toLowerCase();
   const lat = base.match(/[a-z][a-z' -]+/g)?.join(' ') ?? '';
   return `${base} ${translit(lat)}`.replace(/ё/g, 'е').replace(/\s+/g, ' ').trim(); };
+// Цена для разметки: цена начинается с «бесплатно» / «вход свободный» → 0, иначе меньшая сумма в евро («€15, студентам бесплатно» → 15) («от €20» → 20, «€22 / €18» → 18); нет суммы — нет offers.
+const offerPrice = (e) => { if (isFree(e) || /^(вход[^,;€]*)?(бесплатн|свободн|free)/i.test(e.price ?? '')) return 0;
+  const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)|(\d+(?:[.,]\d+)?)\s?€/g)].map((m) => Number((m[1] ?? m[2]).replace(',', '.')));
+  return n.length ? Math.min(...n) : null; };
 // Разметка schema.org Event для поисковиков (страница сайта; в артефакте не нужна).
 const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
   const t = (iso, hm) => (hm ? `${iso}T${hm}:00+02:00` : iso);
@@ -174,7 +178,10 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
     description: (e.description ?? e.summary ?? '').slice(0, 300), url: `${SITE_URL}${cfg.path}#${e.id}`,
-    ...(isFree(e) ? { isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' } } : {}),
+    // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
+    image: [`${SITE_URL}${cfg.path}og.png`],
+    ...(isFree(e) ? { isAccessibleForFree: true } : {}),
+    ...(offerPrice(e) != null ? { offers: { '@type': 'Offer', price: offerPrice(e), priceCurrency: 'EUR', ...(e.ticket_url ? { url: e.ticket_url } : {}) } } : {}),
   };
 })).replace(/</g, '\\u003c');
 
