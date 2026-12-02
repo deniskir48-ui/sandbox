@@ -42,6 +42,7 @@
 5. `node scripts/build-site.mjs`
 6. `cd standalone/site && zip -qr ../citycompas-site.zip .`
 7. Cloudflare → проект `citycompas` → Create deployment → загрузить `citycompas-site.zip`.
+   Или автоматически: пуш в ветку `ccr-0513f59b-8n490q` запускает `.github/workflows/deploy-citycompas.yml` (DEC-W84), архив не нужен.
 
 ## Чтобы ничего не потерять
 
