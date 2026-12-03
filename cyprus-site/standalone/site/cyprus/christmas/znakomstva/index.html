@@ -319,6 +319,7 @@
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; }
+    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -356,6 +357,7 @@
       <a class="back" href="/cyprus/christmas/">← Рождество на Кипре</a>
       <h1>Знакомства и новая компания на Рождество</h1>
     </header>
+  
     <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск — по значку лупы. -->
     <div class="fbar" id="fbar" role="group" aria-label="Фильтры">
       <div class="search" id="searchrow" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="f-q" type="search" placeholder="Название, место или город" autocomplete="off" enterkeyhint="search" aria-label="Поиск по афише"><button type="button" class="q-clear" id="q-clear" aria-label="Очистить поиск" hidden>×</button></div>

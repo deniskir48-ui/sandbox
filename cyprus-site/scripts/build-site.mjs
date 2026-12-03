@@ -201,7 +201,10 @@ const GARLAND = `  <svg class="garland" viewBox="0 0 800 50" preserveAspectRatio
 `;
 const TREE_SVG = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.tree}</svg>`;
 
+// Плашка «Знакомства на Рождество» (DEC-W85): на «Рождестве» — сразу под заголовком, на афише — под плашкой Рождества.
+const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.heart}</svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 const XMAS = {
+  top: datingBanner,
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
   title: 'Рождество на Кипре', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и праздники Кипра: даты, места и карта.',
@@ -214,10 +217,7 @@ const XMAS = {
   // С рождественской страницы (на неё ведут посты) — заметный переход ко всей афише.
   banner: (artifact) => {
     const href = artifact ? `${AFISHA.artifactUrl}" target="_blank" rel="noopener` : AFISHA.path;
-    // Подстраница «Знакомства» (DEC-W85): в артефакте — ссылка на сайт.
-    const dating = `${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}`;
-    return `  <a class="xbanner to-afisha" href="${dating}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.tree}</svg><span><b>Знакомства и новая компания</b><small>Быстрые свидания, вечеринки для одиноких, общие ужины и выезды</small></span><span class="go" aria-hidden="true">→</span></a>\n`
-      + `  <a class="xbanner to-afisha" href="${href}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.calendar}</svg><span><b>Вся афиша Кипра</b><small>Концерты, спектакли, выставки и детские события на неделю</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+    return `  <a class="xbanner to-afisha" href="${href}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.calendar}</svg><span><b>Вся афиша Кипра</b><small>Концерты, спектакли, выставки и детские события на неделю</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
   },
 };
 const AFISHA = {
@@ -236,7 +236,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '';
+    return until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '';
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -338,6 +338,7 @@ const PROTO_CSS = `
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; }
+    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -647,6 +648,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       <h1>${proto ? cfg.h1.replace(/<\/?em>/g, '') : cfg.h1}</h1>${cfg.lead ? `
       <p class="lead">${esc(cfg.lead)}</p>` : ''}
     </header>
+  ${cfg.top ? (proto ? cfg.top(artifact).replaceAll('<span class="go" aria-hidden="true">→</span>', '') : cfg.top(artifact)) : ''}
     <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск — по значку лупы. -->
     <div class="fbar" id="fbar" role="group" aria-label="Фильтры">
       <div class="search" id="searchrow" hidden>${svg('search')}<input id="f-q" type="search" placeholder="Название, место или город" autocomplete="off" enterkeyhint="search" aria-label="Поиск по афише"><button type="button" class="q-clear" id="q-clear" aria-label="Очистить поиск" hidden>×</button></div>
