@@ -107,6 +107,8 @@ const ICONS = {
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
   share: '<path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/>',
   plus: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/>',
+  people: '<circle cx="9" cy="8.5" r="3"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M3.5 19.5c.4-3.3 2.6-5.3 5.5-5.3s5.1 2 5.5 5.3M14.5 14.6c.6-.3 1.3-.4 2-.4 2.3 0 3.9 1.7 4.2 4.3"/>',
   holiday: '<rect x="4" y="10.5" width="16" height="9.5" rx="1"/><rect x="3" y="7" width="18" height="3.5" rx="1"/><path d="M12 7v13M12 7c-1.2-3.2-5.5-3.6-4.8-.6M12 7c1.2-3.2 5.5-3.6 4.8-.6"/>',
 };
 const KIND_ICON = { 'christmas-parks': 'park', 'christmas-villages': 'village', 'christmas-lights': 'tree', 'christmas-markets': 'market', 'christmas-other': 'workshop' };
@@ -149,7 +151,9 @@ const whenFull = (e) => {
 // Факты карточки события в порядке чтения; пустые не показываются.
 const facts = (e) => [
   ['Когда', whenFull(e)], ['Сеансы', e.sessions], ['Ещё даты', e.more_dates], ['Где', `${e.city}${e.venue ? ` · ${e.venue}` : ''}`], ['Адрес', e.address],
-  ['Часы', e.hours], ['Стоимость', e.price], ['Язык', e.language], ['Возраст', e.age], ['Запись', e.booking],
+  ['Часы', e.hours], ['Стоимость', e.price], ['Язык', e.language], ['Возраст', e.age], ['Запись', e.booking, e.booking_url],
+  // Ссылка на анонс или организатора — строкой в фактах (DEC-W85), без отдельной кнопки.
+  ['Подробнее', e.info_url && new URL(e.info_url).hostname.replace(/^www\./, ''), e.info_url],
 ].filter(([, v]) => v);
 
 const isLong = (e) => !!e.end_date && e.end_date !== e.date;
@@ -221,7 +225,8 @@ const AFISHA = {
   title: 'Афиша Кипра', ogTitle: 'Афиша Кипра — концерты, спектакли, фестивали',
   description: 'Концерты, спектакли, выставки, детские события и фестивали Кипра: даты, места и карта.',
   kicker: 'Что происходит', h1: 'Афиша <em>Кипра</em>', garland: false,
-  events: ALL,
+  // Знакомства (DEC-W85) — только на своей странице.
+  events: ALL.filter((e) => !tags(e).includes('dating')),
   kinds: GROUPS,
   kindOf: (e) => groupOf(e).t,
   typeOf: (e, full) => (!full && TYPE_SHORT[e.type]) || EVENT_TYPES[e.type] || 'Другое',
@@ -234,12 +239,27 @@ const AFISHA = {
     return until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '';
   },
 };
-const PAGES = [AFISHA, XMAS];
+// Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
+const DATING_KINDS = [{ t: 'dating-singles', label: 'Для одиноких', icon: 'heart' }, { t: 'dating-company', label: 'Новая компания', icon: 'people' }];
+const DATING = {
+  nav: 'Знакомства на Рождество', tab: 'Рождество', tabIcon: 'tree', navAs: XMAS, artifactUrl: null, path: '/cyprus/christmas/znakomstva/', og: 'static/cyprus/christmas/znakomstva/og.png',
+  title: 'Знакомства на Рождество на Кипре 2026: свидания, вечеринки и новая компания', ogTitle: 'Знакомства на Рождество на Кипре 2026',
+  description: 'Встречи для одиноких на Кипре в декабре 2026: быстрые свидания, кофейные встречи, рождественские вечеринки, а также ужины и встречи, где можно найти новую компанию.',
+  kicker: 'Рождество 2026', h1: 'Знакомства и новая компания на Рождество', garland: true,
+  lead: 'Быстрые свидания, кофейные встречи, рождественские вечеринки и бары, где все свободны. А если хочется просто найти новую компанию, есть общие ужины, встречи сообществ и выезды. Даты и цены проверены 3 декабря 2026, перед записью уточняйте у организаторов.',
+  after: 'Знаете встречу, которой здесь нет? <a href="https://www.threads.com/@junky2s" target="_blank" rel="noopener">Напишите мне в Threads</a>, добавлю.',
+  events: ALL.filter((e) => tags(e).includes('dating')),
+  kinds: DATING_KINDS,
+  kindOf: (e) => (tags(e).includes('dating-company') ? 'dating-company' : 'dating-singles'),
+  typeOf: (e) => e.format ?? 'Встреча',
+  iconOf: (e) => (tags(e).includes('dating-company') ? 'people' : 'heart'),
+};
+const PAGES = [AFISHA, XMAS, DATING];
 // Раздел «Статьи» строит scripts/build-articles.mjs (DEC-W55); здесь — только вкладка и ссылка в подвале.
 const ARTICLES = { nav: 'Статьи', tab: 'Статьи', tabIcon: 'book', path: '/cyprus/articles/', artifactUrl: null };
 // Гид (DEC-W71, W72) — основной раздел: школы и дальше компании; в превью ведёт на превью главной Гида.
 const GUIDE = { nav: 'Гид по Кипру', tab: 'Гид', tabIcon: 'grid', path: '/cyprus/guide/', artifactUrl: 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J' };
-const NAV = [...PAGES, GUIDE, ARTICLES];
+const NAV = [AFISHA, XMAS, GUIDE, ARTICLES];
 // Облик «Медь и афишная тумба» (DEC-W51): поверх основных стилей; proto: false в buildPage вернёт прежний тёмный облик.
 const PROTO_CSS = `
     /* Облик «Медь и афишная тумба» (DEC-W51).
@@ -253,7 +273,7 @@ const PROTO_CSS = `
       --copper: #A24F22; --patina: #1B6E62;
       --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif;
     }
-    [data-kind="g-music"], [data-kind="christmas-villages"] { --c: #1F5FA3; } [data-kind="g-stage"] { --c: #A8432A; } [data-kind="g-kids"] { --c: #AD2E68; }
+    [data-kind="g-music"], [data-kind="christmas-villages"] { --c: #1F5FA3; } [data-kind="dating-singles"] { --c: #AD2E68; } [data-kind="dating-company"] { --c: #1B6E62; } [data-kind="g-stage"] { --c: #A8432A; } [data-kind="g-kids"] { --c: #AD2E68; }
     [data-kind="g-learn"], [data-kind="christmas-other"] { --c: #6345A8; } [data-kind="g-fest"], [data-kind="christmas-markets"] { --c: #8A5B00; }
     [data-kind="g-active"], [data-kind="christmas-lights"] { --c: #28744A; } [data-kind="g-other"] { --c: #566675; } [data-kind="christmas-parks"] { --c: #A24F22; }
     .garland path { stroke: #9aa9b5; }
@@ -263,6 +283,8 @@ const PROTO_CSS = `
     .tabs { background: var(--card); }
     .tabs a[aria-current] { background: var(--text); color: #fff; }
     h1 { font-weight: 700; font-size: clamp(1.9rem, 6.4vw, 2.7rem); letter-spacing: -.005em; line-height: 1; }
+    .lead { margin: 12px 0 0; color: var(--muted); max-width: 62ch; font-size: 1rem; line-height: 1.5; }
+    .after { margin: 22px 0 0; color: var(--muted); } .after a { color: var(--text); text-underline-offset: 3px; }
     .tb-brand { font-family: "Onest", system-ui, sans-serif; font-weight: 700; }
 
     /* Фильтры: белые таблетки, выбранное — чернилами; вид — своим цветом. */
@@ -588,6 +610,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     .s-facts { margin: 0; display: grid; gap: 8px; }
     .s-facts div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; }
     .s-facts dt { color: var(--muted); font-size: .9rem; } .s-facts dd { margin: 0; }
+    .s-facts a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
     .s-summary { margin: 0; color: #d6e0ec; }
     .s-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
     .s-map { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; background: var(--warm); color: #1c1300; font-weight: 700; text-decoration: none; }
@@ -614,13 +637,14 @@ ${proto ? PROTO_CSS : ''}  </style>
   <div class="wrap" lang="ru">
   <nav class="topbar" aria-label="Разделы">
     <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : AFISHA.path}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
-    <div class="tabs">${NAV.map((p) => p === cfg
-      ? `<a href="#" aria-current="page" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`
+    <div class="tabs">${NAV.map((p) => p === cfg || p === cfg.navAs
+      ? `<a href="${p === cfg ? '#' : p.path}" aria-current="page" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`
       : `<a href="${artifact ? (p.artifactUrl ?? SITE_URL + p.path) + '" target="_blank" rel="noopener' : p.path}" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`).join('')}</div>
   </nav>
   <main>
   ${cfg.garland ? GARLAND : ''}  <header>
-      <h1>${proto ? cfg.h1.replace(/<\/?em>/g, '') : cfg.h1}</h1>
+      <h1>${proto ? cfg.h1.replace(/<\/?em>/g, '') : cfg.h1}</h1>${cfg.lead ? `
+      <p class="lead">${esc(cfg.lead)}</p>` : ''}
     </header>
     <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск — по значку лупы. -->
     <div class="fbar" id="fbar" role="group" aria-label="Фильтры">
@@ -652,7 +676,8 @@ ${proto ? PROTO_CSS : ''}  </style>
       </ul>
       <button type="button" class="more" id="more" hidden></button>
       <p class="empty" id="empty" hidden>Ничего не нашлось. <button type="button" id="reset">Сбросить фильтры</button></p>
-    </div>
+    </div>${cfg.after ? `
+    <p class="after">${cfg.after}</p>` : ''}
 
   </main>
     <footer>
@@ -985,7 +1010,9 @@ ${proto ? PROTO_CSS : ''}  </style>
         var f = el('s-facts'); f.innerHTML = '';
         x.facts.forEach(function (p) {
           var row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
-          dt.textContent = p[0]; dd.textContent = p[1]; row.appendChild(dt); row.appendChild(dd); f.appendChild(row);
+          dt.textContent = p[0];
+          if (p[2]) { var a = document.createElement('a'); a.href = p[2]; if (/^https?:/.test(p[2])) { a.target = '_blank'; a.rel = 'noopener'; } a.textContent = p[1] + (/^https?:/.test(p[2]) ? ' ↗' : ''); dd.appendChild(a); } else dd.textContent = p[1];
+          row.appendChild(dt); row.appendChild(dd); f.appendChild(row);
         });
         el('s-summary').textContent = x.summary; el('s-summary').hidden = !x.summary;
         var m = el('s-map'); m.hidden = !x.map; if (x.map) m.href = x.map;

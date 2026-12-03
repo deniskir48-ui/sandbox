@@ -1,21 +1,20 @@
-# week-import
-# Строка 119 листа «Все события» таблицы «АФИША КИПРА · 30 НОЯБРЯ – 6 ДЕКАБРЯ 2026».
-# Проверка в таблице: Анонс организатора в EventOr / RSRVIN
-# Замечание редактора: Условия women only опубликованы организатором.
-title: "Nowhere to Wear This"
+# dating · текст владельца 03.12.2026 («Знакомства на Рождество», DEC-W85)
+title: Nowhere to Wear This (Girls Meet Limassol)
 status: published
 type: party
-priority: 3
-date: "2026-12-06"
-time: "17:00"
-city: "Лимассол"
-venue: "Lab Bar & Restaurant"
-summary: "Вечеринка для девушек в Lab Bar & Restaurant."
-end_time: "22:00"
-price: "от €24"
-description: "Вечеринка только для девушек от Rave Angels и Girls Meet Limassol: женский диджей-сет, дресс-код — яркие наряды."
-age: "18+"
-ticket_url: "https://rsrvin.com/events/6af32dc8960f324a425e1585-no-where-to-wear-this-girls-only-party"
+format: Женская вечеринка
+date: '2026-12-06'
+time: '17:00'
+end_time: '22:00'
+city: Лимассол
+venue: Lab Bar & Restaurant
+price: от €14
+booking: Билеты
+booking_url: https://rsrvin.com/en/events/6af32dc8960f324a425e1585-no-where-to-wear-this-girls-only-party/reserve
+summary: 'Женская вечеринка: знакомства, игры, танцы, наряды и фотограф. Можно прийти одной.'
+tags:
+- dating
+- dating-company
 sources:
-  - title: "Источник из таблицы афиши"
-    url: "https://rsrvin.com/events/6af32dc8960f324a425e1585-no-where-to-wear-this-girls-only-party"
+- title: Ссылка из текста владельца
+  url: https://rsrvin.com/en/events/6af32dc8960f324a425e1585-no-where-to-wear-this-girls-only-party/reserve
