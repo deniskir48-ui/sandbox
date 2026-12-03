@@ -172,14 +172,16 @@ export function buildArticles({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   const IDX = '/cyprus/articles/';
 
   const articlePage = (a, artifact) => {
-    const url = `${SITE_URL}${IDX}${a.slug}/`, s = shell(IDX, artifact), min = minutes(a.body);
+    // Страница может жить вне раздела статей (path в шапке файла), тогда у неё своя «крошка» и вкладка: например, Рождество.
+    const own = a.path ?? `${IDX}${a.slug}/`, sec = a.crumb ?? { title: 'Статьи', href: IDX };
+    const url = `${SITE_URL}${own}`, s = shell(sec.href, artifact), min = minutes(a.body);
     const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description, datePublished: iso(a.published_at),
       dateModified: iso(a.updated_at ?? a.published_at), inLanguage: 'ru', mainEntityOfPage: url, image: `${url}og.png`, publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL } };
     const inner = `<div class="wrap">
   ${s.top}
   <main class="art">
-    <p class="crumb"><a href="${artifact ? SITE_URL : ''}${IDX}">Статьи</a></p>
-    <h1>${esc(a.title)}</h1>
+    <p class="crumb"><a href="${artifact ? SITE_URL : ''}${sec.href}">${esc(sec.title)}</a></p>
+    <h1>${esc(a.h1 ?? a.title)}</h1>
     <p class="meta">${dateRu(a.updated_at ?? a.published_at)}, читать ${min} ${plural(min, 'минуту', 'минуты', 'минут')}</p>
     <div class="body">
 ${render(a.body)}
@@ -194,7 +196,7 @@ ${render(a.body)}
 
   // Список: опубликованные статьи и полезные страницы сайта (Green Points).
   const items = [
-    ...list.map((a) => ({ href: `${IDX}${a.slug}/`, title: a.title, text: a.description, small: `${dateRu(a.published_at)}, читать ${minutes(a.body)} ${plural(minutes(a.body), 'минуту', 'минуты', 'минут')}` })),
+    ...list.filter((a) => a.listed !== false).map((a) => ({ href: `${IDX}${a.slug}/`, title: a.title, text: a.description, small: `${dateRu(a.published_at)}, читать ${minutes(a.body)} ${plural(minutes(a.body), 'минуту', 'минуты', 'минут')}` })),
     { href: '/cyprus/articles/green-points/', title: 'Green Points Кипра: карта, часы работы, что принимают', text: 'Где бесплатно сдать старую мебель, технику, ветки, батарейки и краску: все площадки на карте, часы и телефоны.', small: 'Карта' },
   ];
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(IDX, false);
@@ -215,12 +217,13 @@ ${render(a.body)}
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
   for (const a of list) {
-    const dir = path.join(SITE_DIR, IDX, a.slug);
+    const own = a.path ?? `${IDX}${a.slug}/`, dir = path.join(SITE_DIR, own);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'), articlePage(a, false));
-    const og = path.resolve('static/cyprus/articles', a.slug, 'og.png');
+    const og = path.resolve('static', own.slice(1), 'og.png');
     if (!fs.existsSync(og)) console.log(`нет картинки-превью: node scripts/og-image.cjs ${path.relative(process.cwd(), og)} text "${a.title.split(':')[0]}" "${a.description.slice(0, 70)}"`);
   }
-  if (artifactOut && list[0]) fs.writeFileSync(artifactOut, articlePage(list[0], true));
+  const first = list.find((a) => !a.path);
+  if (artifactOut && first) fs.writeFileSync(artifactOut, articlePage(first, true));
   console.log(`site${IDX}: ${list.length} ${plural(list.length, 'статья', 'статьи', 'статей')} + Green Points`);
 }

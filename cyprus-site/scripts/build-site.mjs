@@ -210,7 +210,10 @@ const XMAS = {
   // С рождественской страницы (на неё ведут посты) — заметный переход ко всей афише.
   banner: (artifact) => {
     const href = artifact ? `${AFISHA.artifactUrl}" target="_blank" rel="noopener` : AFISHA.path;
-    return `  <a class="xbanner to-afisha" href="${href}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.calendar}</svg><span><b>Вся афиша Кипра</b><small>Концерты, спектакли, выставки и детские события на неделю</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+    // Подстраница «Знакомства» (DEC-W85): в артефакте — ссылка на сайт.
+    const dating = `${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}`;
+    return `  <a class="xbanner to-afisha" href="${dating}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.tree}</svg><span><b>Знакомства и новая компания</b><small>Быстрые свидания, вечеринки для одиноких, общие ужины и выезды</small></span><span class="go" aria-hidden="true">→</span></a>\n`
+      + `  <a class="xbanner to-afisha" href="${href}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.calendar}</svg><span><b>Вся афиша Кипра</b><small>Концерты, спектакли, выставки и детские события на неделю</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
   },
 };
 const AFISHA = {
@@ -312,6 +315,7 @@ const PROTO_CSS = `
     .tag.free { color: var(--patina); } .tag.ru { color: #1F5FA3; }
     .more { background: var(--card); }
 
+    .xbanner + .xbanner { margin-top: 0; border-top: 0; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -442,6 +446,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     .tb-brand:focus-visible, .tabs a:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
     .xbanner { display: flex; align-items: center; gap: 12px; margin: 26px 0 0; padding: 12px 16px; border-radius: 16px; text-decoration: none; color: var(--text);
       background: linear-gradient(100deg, #17284a, #0f1a30); border: 1px solid #2b3f66; }
+    .xbanner + .xbanner { margin-top: 10px; }
     .xbanner[hidden] { display: none; }
     .xbanner .ic { flex: none; width: 28px; height: 28px; color: #6fe3a5; }
     .xbanner.to-afisha .ic { color: var(--sky); }
@@ -640,7 +645,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       </div>
     </section>
 
-  ${cfg.banner ? (proto ? cfg.banner(artifact).replace('<span class="go" aria-hidden="true">→</span>', '') : cfg.banner(artifact)) : ''}
+  ${cfg.banner ? (proto ? cfg.banner(artifact).replaceAll('<span class="go" aria-hidden="true">→</span>', '') : cfg.banner(artifact)) : ''}
     <div class="lhead"><h2 id="list-h">Все события</h2><span id="count" aria-live="polite"></span></div>
     <div id="list">
       <ul class="evs" id="evs">${list.map(card).join('')}
