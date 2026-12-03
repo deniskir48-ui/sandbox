@@ -263,6 +263,7 @@
     .tabs { background: var(--card); }
     .tabs a[aria-current] { background: var(--text); color: #fff; }
     h1 { font-weight: 700; font-size: clamp(1.9rem, 6.4vw, 2.7rem); letter-spacing: -.005em; line-height: 1; }
+    .back { display: inline-block; margin: 0 0 10px; color: var(--muted); font-weight: 600; text-decoration: none; } .back:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
     .lead { margin: 12px 0 0; color: var(--muted); max-width: 62ch; font-size: 1rem; line-height: 1.5; }
     .after { margin: 22px 0 0; color: var(--muted); } .after a { color: var(--text); text-underline-offset: 3px; }
     .tb-brand { font-family: "Onest", system-ui, sans-serif; font-weight: 700; }
@@ -3190,7 +3191,7 @@
       var setTb = function () { if (bar) document.documentElement.style.setProperty('--tbh', bar.offsetHeight + 'px'); };
       setTb(); window.addEventListener('resize', setTb);
       if (bar) { var onScroll = function () { bar.classList.toggle('stuck', window.scrollY > 4); if (fbar) fbar.classList.toggle('stuck', fbar.getBoundingClientRect().top <= bar.offsetHeight + 1 && window.scrollY > 4); }; window.addEventListener('scroll', onScroll, { passive: true }); onScroll(); }
-      all('.tabs a[aria-current]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
+      all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
       // Прошедшее убираем; баннер Рождества — до конца сезона.
       all('.xbanner').forEach(function (b) { if (b.dataset.until < today) b.hidden = true; });
       all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
