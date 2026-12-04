@@ -206,8 +206,8 @@ const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact
 const XMAS = {
   top: datingBanner,
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
-  title: 'Рождество на Кипре', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
-  description: 'Рождественские парки, деревни, ярмарки и праздники Кипра: даты, места и карта.',
+  title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
+  description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
   kicker: 'Сезон 2026–2027', h1: 'Рождество <em>на&nbsp;Кипре</em>', garland: true,
   events: ALL.filter((e) => tags(e).includes('christmas')),
   kinds: KINDS.map(([t, label]) => ({ t, label, icon: KIND_ICON[t] })),
@@ -222,8 +222,8 @@ const XMAS = {
 };
 const AFISHA = {
   nav: 'Афиша', tab: 'Афиша', tabIcon: 'calendar', artifactUrl: 'https://claude.ai/artifact/7UMwUiLpWMgKEsAppxyroe', path: '/cyprus/afisha/', og: 'standalone/og-afisha.png',
-  title: 'Афиша Кипра', ogTitle: 'Афиша Кипра — концерты, спектакли, фестивали',
-  description: 'Концерты, спектакли, выставки, детские события и фестивали Кипра: даты, места и карта.',
+  title: 'Афиша Кипра на неделю: концерты, спектакли, фестивали', ogTitle: 'Афиша Кипра — концерты, спектакли, фестивали',
+  description: 'Куда сходить на Кипре: концерты, спектакли, выставки, детские события и фестивали на ближайшие дни. Даты, цены, места и карта.',
   kicker: 'Что происходит', h1: 'Афиша <em>Кипра</em>', garland: false,
   // Знакомства (DEC-W85) — только на своей странице.
   events: ALL.filter((e) => !tags(e).includes('dating')),
@@ -644,7 +644,7 @@ ${proto ? PROTO_CSS : ''}  </style>
   </nav>
   <main>
   ${cfg.garland ? GARLAND : ''}  <header>${cfg.navAs ? `
-      <a class="back" href="${artifact ? (cfg.navAs.artifactUrl ?? SITE_URL + cfg.navAs.path) + '" target="_blank" rel="noopener' : cfg.navAs.path}">← ${esc(cfg.navAs.title)}</a>` : ''}
+      <a class="back" href="${artifact ? (cfg.navAs.artifactUrl ?? SITE_URL + cfg.navAs.path) + '" target="_blank" rel="noopener' : cfg.navAs.path}">← ${esc(cfg.navAs.nav)}</a>` : ''}
       <h1>${proto ? cfg.h1.replace(/<\/?em>/g, '') : cfg.h1}</h1>${cfg.lead ? `
       <p class="lead">${esc(cfg.lead)}</p>` : ''}
     </header>
