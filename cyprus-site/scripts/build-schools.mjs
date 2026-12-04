@@ -92,6 +92,7 @@ export const CSS = `${ART_CSS}
     .howto { margin-top: 38px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
     .howto h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
     .howto p { margin: 0 0 10px; } .howto a { color: var(--patina); text-underline-offset: 3px; }
+    .cities { margin: 18px 0 0; color: var(--muted); line-height: 1.7; } .cities a { color: var(--patina); text-underline-offset: 3px; }
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
@@ -199,8 +200,8 @@ ${render(s.body)}
     ${others.length ? `<nav class="more" aria-label="Другие школы"><h2>Ещё школы ${CITY_IN[s.city]}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
-  const intro = (artifact) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Образование</p>
-    <h1>Частные школы Кипра</h1>
+  const intro = (artifact, h1 = 'Частные школы Кипра') => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Образование</p>
+    <h1>${esc(h1)}</h1>
     <p class="lead">${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter((c) => counts[c]).map((c) => `
@@ -226,7 +227,7 @@ ${render(s.body)}
     </section>`;
   // Фильтр: ?city=limassol на сайте, #city-limassol в превью; список прокручивается к началу.
   // Фильтр: город (кнопки) и четыре списка; состояние в адресе (?city=…&age=…&prog=…&lang=…&price=…), в превью — без адреса.
-  const filterJs = (artifact) => `<script>(function () {
+  const filterJs = (artifact, pre = '') => `<script>(function () {
   var chips = document.querySelectorAll('.chip'), items = document.querySelectorAll('.slist li'), found = document.getElementById('found'),
     reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
     sel = { age: document.getElementById('f-age'), prog: document.getElementById('f-prog'), lang: document.getElementById('f-lang'), price: document.getElementById('f-price') },
@@ -254,34 +255,46 @@ ${render(s.body)}
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
   Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', function () { st[k] = sel[k].value; apply(true); }); });
   reset.addEventListener('click', function () { Object.keys(st).forEach(function (k) { st[k] = ''; }); apply(true); });
-  ${artifact ? '' : "var q = new URLSearchParams(location.search); Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
+  ${artifact ? '' : "var q = new URLSearchParams(location.search); st.city = '" + pre + "'; Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
   window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>`;
 
   // --- Сайт: список и страницы школ.
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
-  const index = `${head({ title: 'Частные школы Кипра: каталог с ценами 2026/27', description: `Все частные школы Кипра по городам: программа, возраст, язык обучения, плата на 2026/27 и источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Частные школы Кипра', numberOfItems: list.length, itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${idxUrl}${s.slug}/` })) },
-      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl]])] })}
+  // Каталог: общий и по городам (DEC-W86, страницы для поиска «частные школы Лимассол»): тот же каталог с выбранным городом.
+  const indexPage = ({ url, title, description, h1, items, pre }) => `${head({ title, description, url, image: `${idxUrl}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: items.length, itemListElement: items.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${idxUrl}${s.slug}/` })) },
+      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl], ...(pre ? [[h1, url]] : [])])] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">
-    ${intro(false)}
+    ${intro(false, h1)}
     ${chips}
     ${sels}
     <ul class="slist">${list.map((s) => tile(s, `${IDX}${s.slug}/`)).join('')}
     </ul>
     <p class="empty" id="empty" hidden>Таких школ в каталоге нет — попробуйте убрать один из фильтров.</p>
     ${howto}
+    <p class="cities">Частные школы по городам: ${CITIES.filter((c) => counts[c] >= 3).map((c) => `<a href="${IDX}${CITY_SLUG[c]}/">${esc(c)}</a>`).join(' · ')}</p>
   </main>
   ${si.foot}
 </div>
-${filterJs(false)}
+${filterJs(false, pre)}
 </body>
 </html>
 `;
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
+  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), indexPage({ url: idxUrl, title: 'Частные школы Кипра: каталог с ценами 2026/27', h1: 'Частные школы Кипра', items: list, pre: '',
+    description: 'Все частные школы Кипра по городам: программа, возраст, язык обучения, плата на 2026/27 и источники.' }));
+  const OF = { 'Лимассол': 'Лимассола', 'Никосия': 'Никосии', 'Ларнака': 'Ларнаки', 'Пафос': 'Пафоса', 'Паралимни': 'Паралимни' };
+  // Город с одной-двумя школами отдельной страницы не получает: слишком мало для поиска.
+  for (const c of CITIES.filter((c) => counts[c] >= 3)) {
+    const items = list.filter((s) => s.city === c), n = items.length, url = `${idxUrl}${CITY_SLUG[c]}/`, w = plural(n, 'школа', 'школы', 'школ');
+    fs.mkdirSync(path.join(SITE_DIR, IDX, CITY_SLUG[c]), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, IDX, CITY_SLUG[c], 'index.html'), indexPage({ url, pre: CITY_SLUG[c], items, h1: `Частные школы ${OF[c]}`,
+      title: `Частные школы ${OF[c]}: ${n} ${w}, цены 2026/27`,
+      description: `${n} ${w} ${CITY_IN[c]}: программа, возраст, язык обучения, плата на 2026/27 и ссылки на источники.` }));
+  }
   // Главная Гида (DEC-W72): все разделы из src/data/taxonomy.ts; готовые категории — ссылками с числом карточек, остальные — «Готовим».
   // Другие готовые категории (аренда авто, DEC-W74) приходят в live из своих сборщиков: { slug: { text, filters, href, art } }.
   const live = { 'private-schools': { n: list.length, text: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')} в Лимассоле, Никосии, Ларнаке, Пафосе и Паралимни: программа, возраст, язык обучения, плата на 2026/27`, href: IDX, art: SCHOOLS_ART, label: `${list.length} ${plural(list.length, 'школа', 'школы', 'школ')}`, filters: 'Фильтры по городу, возрасту, программе, языку и цене' }, ...more };

@@ -16,6 +16,7 @@ const HUB = '/cyprus/guide/';
 const IDX = '/cyprus/guide/car-rental/';
 const GUIDE_ART = 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J';
 // Где для заголовка страницы (поиск: «аренда авто Ларнака»): один-два города — по названию, больше или агрегатор — «на Кипре».
+const CITY_PATH = { limassol: 'limassol', larnaca: 'larnaca', nicosia: 'nicosia', paphos: 'paphos', east: 'ayia-napa-protaras', north: 'north' };
 const CITY_IN = { limassol: 'в Лимассоле', larnaca: 'в Ларнаке', nicosia: 'в Никосии', paphos: 'в Пафосе', east: 'в Айя-Напе и Протарасе', north: 'на севере Кипра' };
 const whereIn = (r) => { const c = r.kind === 'aggregator' ? [] : r.city_codes.filter((x) => CITY_IN[x]);
   return c.length === 1 ? CITY_IN[c[0]] : c.length === 2 && !c.some((x) => x === 'east' || x === 'north') ? `${CITY_IN[c[0]]} и ${CITY_IN[c[1]].slice(2)}` : 'на Кипре'; };
@@ -157,8 +158,8 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${others.length ? `<nav class="more" aria-label="Другие прокаты"><h2>Ещё прокаты ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">Все ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
   };
 
-  const intro = (artifact) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Автомобили</p>
-    <h1>Аренда авто на Кипре</h1>
+  const intro = (artifact, h1 = 'Аренда авто на Кипре') => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Автомобили</p>
+    <h1>${esc(h1)}</h1>
     <p class="lead">Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.</p>`;
   const chips = `<div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
@@ -178,7 +179,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       <p><b>Север.</b> У многих прокатов с юга страховка на севере не действует, а у части выезд туда запрещён. Прокаты, которые работают на севере, собраны под кнопкой «Север».</p>
       <p><b>«Не указано».</b> Значит, что прокат не публикует это на сайте или в условиях. Это не значит, что ограничения или платежа нет.</p>
     </section>`;
-  const filterJs = (artifact) => `<script>(function () {
+  const filterJs = (artifact, pre = '') => `<script>(function () {
   var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#rl li'), found = document.getElementById('found'),
     reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
     sel = { kind: document.getElementById('f-kind'), term: document.getElementById('f-term'), dep: document.getElementById('f-dep') },
@@ -206,34 +207,46 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
   Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', function () { st[k] = sel[k].value; apply(true); }); });
   reset.addEventListener('click', function () { Object.keys(st).forEach(function (k) { st[k] = ''; }); apply(true); });
-  ${artifact ? '' : "var q = new URLSearchParams(location.search); Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
+  ${artifact ? '' : "var q = new URLSearchParams(location.search); st.city = '" + pre + "'; Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
   window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>`;
-  const listMain = (artifact) => `
-    ${intro(artifact)}
+  const listMain = (artifact, h1) => `
+    ${intro(artifact, h1)}
     ${chips}
     ${sels}
     <ul class="slist rl" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}
     </ul>
     <p class="empty" id="empty" hidden>Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.</p>
-    ${howto}`;
+    ${howto}${artifact ? '' : `
+    <p class="cities">Прокаты по городам: ${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `<a href="${IDX}${CITY_PATH[c]}/">${esc(t)}</a>`).join(' · ')}</p>`}`;
 
   // --- Сайт.
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), `${head({ title: 'Аренда авто на Кипре: прокаты, условия и депозиты', description: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов Кипра: города и аэропорты, сроки, возраст, права, кредитная карта, депозит и выезд на север. Со ссылками на официальные источники.`, url: idxUrl, image: `${idxUrl}og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Аренда авто на Кипре', numberOfItems: all.length, itemListElement: all.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: plainName(r.name), url: `${idxUrl}${r.slug}/` })) },
-      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl]])] })}
+  // Список: общий и по городам (DEC-W86, страницы для поиска «аренда авто Лимассол»): тот же каталог с выбранным городом.
+  const indexPage = ({ url, title, description, h1, items, pre }) => `${head({ title, description, url, image: `${idxUrl}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: items.length, itemListElement: items.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: plainName(r.name), url: `${idxUrl}${r.slug}/` })) },
+      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], ...(pre ? [[h1, url]] : [])])] })}
 <div class="wrap">
   ${si.top}
-  <main class="sch">${listMain(false)}
+  <main class="sch">${listMain(false, h1)}
   </main>
   ${si.foot}
 </div>
-${filterJs(false)}
+${filterJs(false, pre)}
 </body>
 </html>
-`);
+`;
+  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), indexPage({ url: idxUrl, title: 'Аренда авто на Кипре: прокаты, условия и депозиты', h1: 'Аренда авто на Кипре', items: all, pre: '',
+    description: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов Кипра: города и аэропорты, сроки, возраст, права, кредитная карта, депозит и выезд на север. Со ссылками на официальные источники.` }));
+  for (const [c, , where] of CITIES.filter(([c]) => counts[c])) {
+    const items = all.filter((r) => r.city_codes.includes(c)), n = items.filter((r) => r.kind !== 'aggregator').length, url = `${idxUrl}${CITY_PATH[c]}/`;
+    const place = c === 'north' ? 'на севере Кипра' : where;
+    fs.mkdirSync(path.join(SITE_DIR, IDX, CITY_PATH[c]), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, IDX, CITY_PATH[c], 'index.html'), indexPage({ url, pre: c, items, h1: `Аренда авто ${place}`,
+      title: `Аренда авто ${place}: ${n} ${rentWord(n)}, условия и депозиты`,
+      description: `${n} ${rentWord(n)} ${place}: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на источники.` }));
+  }
   for (const r of all) {
     const url = `${SITE_URL}${IDX}${r.slug}/`, sp = shell(HUB, false);
     const tel = r.phone?.match(/\+\d{2,3}(?: ?\d)+/);

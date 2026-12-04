@@ -131,6 +131,7 @@
     .howto { margin-top: 38px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
     .howto h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
     .howto p { margin: 0 0 10px; } .howto a { color: var(--patina); text-underline-offset: 3px; }
+    .cities { margin: 18px 0 0; color: var(--muted); line-height: 1.7; } .cities a { color: var(--patina); text-underline-offset: 3px; }
     /* Карточка школы. */
     .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
     .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
@@ -436,6 +437,7 @@
       <p><b>Реестр.</b> Частная школа работает только с разрешения министерства: <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_dimotiki.pdf" target="_blank" rel="noopener">реестр начальных школ</a>, <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_mesi_geniki.pdf" target="_blank" rel="noopener">реестр средних школ</a>. Организации, которых в реестре нет, отмечены отдельно.</p>
       <p><b>Отзывы и результаты.</b> Оценки приведены с площадкой и числом отзывов, если оно известно. Анонимные истории передают опыт их авторов, награды и поступления — достижения отдельных учеников. Единого независимого рейтинга школ Кипра с сопоставимыми данными нет.</p>
     </section>
+    <p class="cities">Частные школы по городам: <a href="/cyprus/guide/private-schools/limassol/">Лимассол</a> · <a href="/cyprus/guide/private-schools/nicosia/">Никосия</a> · <a href="/cyprus/guide/private-schools/larnaca/">Ларнака</a> · <a href="/cyprus/guide/private-schools/paphos/">Пафос</a></p>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
@@ -472,7 +474,7 @@
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
   Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', function () { st[k] = sel[k].value; apply(true); }); });
   reset.addEventListener('click', function () { Object.keys(st).forEach(function (k) { st[k] = ''; }); apply(true); });
-  var q = new URLSearchParams(location.search); Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);
+  var q = new URLSearchParams(location.search); st.city = ''; Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);
   window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>
 </body>
