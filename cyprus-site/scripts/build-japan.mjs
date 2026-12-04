@@ -50,8 +50,8 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
   const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: `${SCH_CSS}
     .slist .what { font-size: .95rem; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
     .links a { color: var(--patina); text-underline-offset: 3px; } .more-co { margin-top: 30px; } .more-co h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 6px; }
-    .body .facts { list-style: none; padding: 0; display: grid; gap: 8px; } .body .facts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; }
-    .body .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .note { padding: 12px 14px; background: #F6E9E0; border-radius: 6px; }` });
+    .body .cfacts { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px; border: 0; } .body .cfacts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; }
+    .body .cfacts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .note { padding: 12px 14px; background: #F6E9E0; border-radius: 6px; }` });
   const idxUrl = `${SITE_URL}${IDX}`;
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, items.filter((i) => i.cities.includes(c)).length]));
   const tile = (i) => `
@@ -99,7 +99,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
   const contacts = (i) => { const r = i.rent; if (!r) return '';
     const rows = [['Город', r.cities && esc(r.cities)], ['Офис', r.office && esc(r.office)], ['Телефон', r.phone && esc(r.phone).replace(/\+\d{2,3}(?: ?\d)+/g, (n) => `<a href="tel:${n.replace(/\s/g, '')}">${n}</a>`)],
       ['Мессенджеры', r.messengers && msg(r.messengers)], ['Email', r.email && esc(r.email)], ['Сайт', r.website && (/^https?:/.test(r.website) ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.website)}</a>` : esc(r.website))]].filter(([, v]) => v);
-    return `\n      <h2>Где и как связаться</h2>\n      <ul class="facts">${rows.map(([k, v]) => `<li><b>${k}</b><span>${v}</span></li>`).join('')}</ul>`; };
+    return `\n      <h2>Где и как связаться</h2>\n      <ul class="cfacts">${rows.map(([k, v]) => `<li><b>${k}</b><span>${v}</span></li>`).join('')}</ul>`; };
   for (const i of items) {
     const url = `${idxUrl}${i.slug}/`, sp = shell(HUB, false), c0 = CITIES.find(([c]) => i.cities.includes(c));
     const near = c0 ? items.filter((x) => x !== i && x.cities.includes(c0[0])).slice(0, 10) : [];
