@@ -15,6 +15,10 @@ const DIR = path.resolve('src/content/rentals');
 const HUB = '/cyprus/guide/';
 const IDX = '/cyprus/guide/car-rental/';
 const GUIDE_ART = 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J';
+// Где для заголовка страницы (поиск: «аренда авто Ларнака»): один-два города — по названию, больше или агрегатор — «на Кипре».
+const CITY_IN = { limassol: 'в Лимассоле', larnaca: 'в Ларнаке', nicosia: 'в Никосии', paphos: 'в Пафосе', east: 'в Айя-Напе и Протарасе', north: 'на севере Кипра' };
+const whereIn = (r) => { const c = r.kind === 'aggregator' ? [] : r.city_codes.filter((x) => CITY_IN[x]);
+  return c.length === 1 ? CITY_IN[c[0]] : c.length === 2 && !c.some((x) => x === 'east' || x === 'north') ? `${CITY_IN[c[0]]} и ${CITY_IN[c[1]].slice(2)}` : 'на Кипре'; };
 export const RENTALS_ART = 'https://claude.ai/artifact/AUyMnxJfM9ud84n9NBaKTC';
 const CITIES = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['nicosia', 'Никосия', 'в Никосии'], ['paphos', 'Пафос', 'в Пафосе'],
   ['east', 'Айя-Напа и Протарас', 'в Айя-Напе и Протарасе'], ['north', 'Север', 'на севере']];
@@ -236,7 +240,7 @@ ${filterJs(false)}
     const ld = { '@context': 'https://schema.org', '@type': 'AutoRental', name: plainName(r.name), url: /^https?:/.test(r.website || '') ? r.website : url, ...(tel ? { telephone: tel[0] } : {}) };
     const description = `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`.slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, r.slug), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: аренда авто на Кипре`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], [plainName(r.name), url]])] })}
+    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: ${r.kind === 'carsharing' ? 'каршеринг' : 'аренда авто'} ${whereIn(r)}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], [plainName(r.name), url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(r, false)}
