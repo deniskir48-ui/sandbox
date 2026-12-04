@@ -165,7 +165,7 @@
     .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
     .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 
-    .slist .what { font-size: .95rem; } .sch-f { margin-top: 8px; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
+    .slist .what { font-size: .95rem; } .sch-f { margin-top: 8px; } .types { color: var(--muted); font-size: .92rem; margin: 10px 0 0; } .types b { color: var(--text); font-weight: 600; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
     .links a { color: var(--patina); text-underline-offset: 3px; } .more-co { margin-top: 30px; } .more-co h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 6px; }
     .body .cfacts { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px; border: 0; } .body .cfacts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; }
     .body .cfacts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .note { padding: 12px 14px; background: #F6E9E0; border-radius: 6px; }</style>
@@ -188,322 +188,324 @@
       <button class="chip" type="button" data-city="nicosia" aria-pressed="false">Никосия <small>6</small></button>
       <button class="chip" type="button" data-city="paphos" aria-pressed="false">Пафос <small>3</small></button>
     </div>
-    <div class="chips sch-f" role="group" aria-label="Что входит">
-      <button class="chip" type="button" data-scheme="" aria-pressed="true">Любая схема</button>
-      <button class="chip" type="button" data-scheme="plates" aria-pressed="false">До кипрских номеров <small>37</small></button>
-      <button class="chip" type="button" data-scheme="port" aria-pressed="false">До порта, оформление отдельно <small>8</small></button>
+    <div class="chips sch-f" role="group" aria-label="Тип компании">
+      <button class="chip" type="button" data-scheme="" aria-pressed="true">Любой тип</button>
+      <button class="chip" type="button" data-scheme="importer" aria-pressed="false">Импортёр на Кипре <small>42</small></button>
+      <button class="chip" type="button" data-scheme="exporter" aria-pressed="false">Экспортёр из Японии <small>8</small></button>
+      <button class="chip" type="button" data-scheme="broker" aria-pressed="false">Посредник <small>2</small></button>
     </div>
+    <p class="types"><b>Импортёр на Кипре</b> подбирает машину и выдаёт её с кипрскими номерами. <b>Экспортёр из Японии</b> продаёт машину с доставкой до порта, таможню и регистрацию вы организуете через одобренного импортёра на Кипре. <b>Посредник</b> помогает купить на японском аукционе, остальное по договорённости.</p>
     <p class="found"><span id="found" aria-live="polite">52 компании</span></p>
     <ul class="slist" id="jl">
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/freshcar/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/freshcar/">
         <span class="top"><b>FreshCar</b><span class="tag" title="Автор City Compas пользовался этой компанией сам">Проверено лично</span></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 10%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 10%</span></span>
         <span class="where">Лимассол</span>
         <span class="what">Полное сопровождение заказа автомобиля из Японии на Кипр: от подбора до получения машины.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/car-from-japan/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/car-from-japan/">
         <span class="top"><b>Car From Japan (Mizuho Medtrade)</b><span class="tag" title="Автор City Compas пользовался этой компанией сам">Проверено лично</span></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машину по заявке или предлагает автомобили из своего каталога.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/a-cars/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/a-cars/">
         <span class="top"><b>A.Cars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Подбирает автомобили в Японии, показывает аукционные отчёты и организует доставку, растаможку и регистрацию на Кипре.</span>
       </a></li>
-      <li data-city="paphos" data-scheme="plates"><a href="/cyprus/guide/japan-import/adn-group-stock/">
+      <li data-city="paphos" data-scheme="exporter"><a href="/cyprus/guide/japan-import/adn-group-stock/">
         <span class="top"><b>ADN Group Stock</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         <span class="where">Японский экспортёр с выдачей автомобилей в Пафосе</span>
         <span class="what">Подбирает машины на аукционах и у дилеров.</span>
       </a></li>
-      <li data-city="larnaca" data-scheme="plates"><a href="/cyprus/guide/japan-import/aj-auto-group/">
+      <li data-city="larnaca" data-scheme="importer"><a href="/cyprus/guide/japan-import/aj-auto-group/">
         <span class="top"><b>AJ Auto Group</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 15–20%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 15–20%</span></span>
         <span class="where">Анафотида, район Ларнаки</span>
         <span class="what">Подбирает автомобиль и даёт расчёт до получения машины с номерами, включая доставку, таможню, проверки и регистрацию.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/algys-autos-cyprus/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/algys-autos-cyprus/">
         <span class="top"><b>Algys Autos Cyprus</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Ищет машину на японских аукционах, проверяет лот, организует покупку, перевозку и регистрацию на Кипре.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="port"><a href="/cyprus/guide/japan-import/ar7-traders/">
+      <li data-city="limassol" data-scheme="exporter"><a href="/cyprus/guide/japan-import/ar7-traders/">
         <span class="top"><b>AR7 Traders</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         <span class="where">Лимассол</span>
         <span class="what">Покупает машины на японских аукционах или у дилеров и отправляет их в Лимасол.</span>
       </a></li>
-      <li data-city="larnaca" data-scheme="plates"><a href="/cyprus/guide/japan-import/arg-premium-cars/">
+      <li data-city="larnaca" data-scheme="importer"><a href="/cyprus/guide/japan-import/arg-premium-cars/">
         <span class="top"><b>ARG Premium Cars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит €1 000 · срок 5–6 мес.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит €1 000 · срок 5–6 мес.</span></span>
         <span class="where">Арадиппу, район Ларнаки</span>
         <span class="what">Подбирает машины на японских аукционах и выдаёт их с кипрскими номерами.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/auto-japan-cyprus/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/auto-japan-cyprus/">
         <span class="top"><b>Auto Japan Cyprus</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машины в Японии и организует доставку, перевод документов, растаможку, проверки и регистрацию с номерами.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme="plates"><a href="/cyprus/guide/japan-import/autocy/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/autocy/">
         <span class="top"><b>AutoCy</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Айос-Дометиос, Никосия</span>
         <span class="what">Можно поручить компании ставки на японском аукционе или выбрать машину из наличия у японского продавца по фиксированной цене.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/autoexpert/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/autoexpert/">
         <span class="top"><b>AutoExpert</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Ищет автомобили по требованиям клиента, в том числе на японских аукционах.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/automotion/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/automotion/">
         <span class="top"><b>Automotion</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Подбирает машины на японских аукционах, координирует покупку и экспорт, оформляет регистрацию на Кипре.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/automotive-remarketing-services/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/automotive-remarketing-services/">
         <span class="top"><b>Automotive Remarketing Services</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Подбирает автомобили из Японии и Великобритании.</span>
       </a></li>
-      <li data-city="" data-scheme="port"><a href="/cyprus/guide/japan-import/autoselecta/">
+      <li data-city="" data-scheme="broker"><a href="/cyprus/guide/japan-import/autoselecta/">
         <span class="top"><b>Autoselecta</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Посредник</span></span>
         
         <span class="what">Британский посредник для покупки на японских аукционах.</span>
       </a></li>
-      <li data-city="" data-scheme=""><a href="/cyprus/guide/japan-import/be-forward/">
+      <li data-city="" data-scheme="exporter"><a href="/cyprus/guide/japan-import/be-forward/">
         <span class="top"><b>BE FORWARD</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         
         <span class="what">Японский экспортёр с отдельным каталогом для Кипра.</span>
       </a></li>
-      <li data-city="" data-scheme="port"><a href="/cyprus/guide/japan-import/car-from-japan-carfromjapan-com/">
+      <li data-city="" data-scheme="exporter"><a href="/cyprus/guide/japan-import/car-from-japan-carfromjapan-com/">
         <span class="top"><b>CAR FROM JAPAN (carfromjapan.com)</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         
         <span class="what">Международная площадка с каталогом японских автомобилей и доставкой на Кипр.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/carlife-motors/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/carlife-motors/">
         <span class="top"><b>Carlife Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 10–20%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 10–20%</span></span>
         <span class="where">Ипсонас, район Лимасола</span>
         <span class="what">Подбирает машины из Японии по заявке, организует осмотр, перевозку, растаможку и регистрацию.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/carsjapan-cyprus/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/carsjapan-cyprus/">
         <span class="top"><b>CarsJapan Cyprus</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 10%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 10%</span></span>
         
         <span class="what">Подбирает лоты на японских аукционах, проверяет аукционный лист и сведения об отзывах, организует доставку, осмотр и регистрацию на имя покупателя.</span>
       </a></li>
-      <li data-city="limassol paphos" data-scheme="plates"><a href="/cyprus/guide/japan-import/christis-motors/">
+      <li data-city="limassol paphos" data-scheme="importer"><a href="/cyprus/guide/japan-import/christis-motors/">
         <span class="top"><b>Christis Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Компания указывает Пафос и Лимасол</span>
         <span class="what">У неё есть автомобили на острове и подбор под заказ с японских аукционов и у дилеров.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/clg-trade/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/clg-trade/">
         <span class="top"><b>CLG Trade</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Под заказ подбирает машины на японском рынке, организует покупку, доставку и оформление до кипрских номеров.</span>
       </a></li>
-      <li data-city="larnaca" data-scheme="plates"><a href="/cyprus/guide/japan-import/cyprus-autoservice/">
+      <li data-city="larnaca" data-scheme="importer"><a href="/cyprus/guide/japan-import/cyprus-autoservice/">
         <span class="top"><b>Cyprus AutoService (Buy Car in Cyprus)</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 10%, минимум €2 000</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 10%, минимум €2 000</span></span>
         <span class="where">Ларнака</span>
         <span class="what">Можно выбирать из японского дилерского наличия и с аукционов через Buy Car in Cyprus.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/daxiauto/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/daxiauto/">
         <span class="top"><b>DaxiAuto</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Помогает купить машину на аукционе, отправить её на Кипр и оформить с номерами.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/desire-auto/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/desire-auto/">
         <span class="top"><b>Desire Auto</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 20%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 20%</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машины на японских аукционах и оформляет их до выдачи на Кипре.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/dream-car/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/dream-car/">
         <span class="top"><b>Dream Car</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Като Полемидия, Лимасол</span>
         <span class="what">Подбирает автомобиль на японском аукционе и организует доставку, таможню, SVA, MOT и регистрацию.</span>
       </a></li>
-      <li data-city="limassol" data-scheme=""><a href="/cyprus/guide/japan-import/driveclick/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/driveclick/">
         <span class="top"><b>DriveClick (бывший BuyCars.cy)</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span><span class="lng">Депозит 15%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 15%</span></span>
         <span class="where">Лимасол, офис по предварительной записи</span>
         <span class="what">Подбирает машины в Японии на аукционах и у дилеров и организует ввоз на Кипр.</span>
       </a></li>
-      <li data-city="larnaca" data-scheme="plates"><a href="/cyprus/guide/japan-import/drivex/">
+      <li data-city="larnaca" data-scheme="importer"><a href="/cyprus/guide/japan-import/drivex/">
         <span class="top"><b>DriveX</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Ларнака</span>
         <span class="what">Подбирает автомобили из Японии под заказ, организует торги, перевозку, таможню и регистрацию.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/emodas/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/emodas/">
         <span class="top"><b>Emodas</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит €1 600</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит €1 600</span></span>
         
         <span class="what">Принимает заявки на машины с японских аукционов и из объявлений, организует доставку, растаможку и подготовку к регистрации.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme="plates"><a href="/cyprus/guide/japan-import/gph-revline-motors/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/gph-revline-motors/">
         <span class="top"><b>GPH Revline Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">срок 3–4 мес.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">срок 3–4 мес.</span></span>
         <span class="where">Район Никосии</span>
         <span class="what">Специализируется на спортивных и премиальных машинах.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/grand-car-sale/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/grand-car-sale/">
         <span class="top"><b>Grand Car Sale</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол, Муттаяка</span>
         <span class="what">Подбирает машины под заказ, организует доставку, таможню и регистрацию.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="port"><a href="/cyprus/guide/japan-import/igetauto/">
+      <li data-city="limassol" data-scheme="exporter"><a href="/cyprus/guide/japan-import/igetauto/">
         <span class="top"><b>iGETAUTO</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span><span class="lng">срок 5–8 нед.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span><span class="lng">срок 5–8 нед.</span></span>
         <span class="where">Экспортная площадка с маршрутом до Лимасола</span>
         <span class="what">Принимает заявки на машины из японского наличия и с аукционов.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/isellcars/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/isellcars/">
         <span class="top"><b>iSellCars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Агиос Тихонас, Лимасол</span>
         <span class="what">Подбирает машины на японских аукционах, в том числе комплектации для внутреннего рынка Японии.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/japan-motors-cyprus/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/japan-motors-cyprus/">
         <span class="top"><b>Japan Motors Cyprus</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Подбирает подержанные машины на японских аукционах.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme="plates"><a href="/cyprus/guide/japan-import/jdm-hq/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/jdm-hq/">
         <span class="top"><b>JDM HQ</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Строволос, Никосия</span>
         <span class="what">Принимает заявки на поиск машины на японских аукционах и у дилеров.</span>
       </a></li>
-      <li data-city="limassol" data-scheme=""><a href="/cyprus/guide/japan-import/kensei-motors-cyprus/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/kensei-motors-cyprus/">
         <span class="top"><b>Kensei Motors Cyprus</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Гермасойя, Лимасол</span>
         <span class="what">Принимает заказы на подбор машины, покупку на японском аукционе, доставку и оформление документов на Кипре.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme=""><a href="/cyprus/guide/japan-import/kitsios-motors/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/kitsios-motors/">
         <span class="top"><b>Kitsios Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Паллуриотисса, Никосия</span>
         <span class="what">Есть отдельная форма заказа машины из Японии под требования покупателя.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme="plates"><a href="/cyprus/guide/japan-import/ltn-quality-car-import-cy/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/ltn-quality-car-import-cy/">
         <span class="top"><b>LTN Quality Car Import CY</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Паллуриотисса, Никосия</span>
         <span class="what">Ищет, проверяет и покупает автомобиль в Японии, готовит документы на вывоз и организует перевозку.</span>
       </a></li>
-      <li data-city="nicosia" data-scheme=""><a href="/cyprus/guide/japan-import/luxcars/">
+      <li data-city="nicosia" data-scheme="importer"><a href="/cyprus/guide/japan-import/luxcars/">
         <span class="top"><b>LuxCars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Строволос, Никосия</span>
         <span class="what">В своём магазине на Bazaraki компания указывает, что привозит автомобили из Японии и Великобритании и принимает индивидуальные заказы.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/marlin/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/marlin/">
         <span class="top"><b>Marlin</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машину из Японии по запросу, организует покупку, доставку и регистрацию.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/mattheos-ioannou-motors/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/mattheos-ioannou-motors/">
         <span class="top"><b>Mattheos Ioannou Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">срок 4–8 нед.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">срок 4–8 нед.</span></span>
         <span class="where">Като-Полемидия, Лимасол</span>
         <span class="what">По отдельной программе возит под заказ **новые машины для японского рынка**, включая Toyota Alphard и Lexus LX.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/mintcarz/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/mintcarz/">
         <span class="top"><b>MintCarz</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машины в Японии и предлагает одну цену до получения кипрских номеров.</span>
       </a></li>
-      <li data-city="limassol" data-scheme=""><a href="/cyprus/guide/japan-import/nam-motors/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/nam-motors/">
         <span class="top"><b>NAM Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол, улица Омониас, 98</span>
         <span class="what">Привозит автомобили из Японии и Великобритании и помогает с подбором.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="port"><a href="/cyprus/guide/japan-import/noak/">
+      <li data-city="limassol" data-scheme="exporter"><a href="/cyprus/guide/japan-import/noak/">
         <span class="top"><b>NOAK</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         <span class="where">Лимассол</span>
         <span class="what">Подбирает машины у японских дилеров и организует экспорт до Лимасола.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/premium-select-cars/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/premium-select-cars/">
         <span class="top"><b>Premium Select Cars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">Депозит 10%</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">Депозит 10%</span></span>
         <span class="where">Гермасойя, Лимасол</span>
         <span class="what">Подбирает премиальные автомобили на японских аукционах, показывает перевод аукционного листа и расчёт с таможней и номерами.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/prestyn-motors/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/prestyn-motors/">
         <span class="top"><b>Prestyn Motors</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машины в Японии, организует перевозку, растаможку, проверки и регистрацию.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/procar/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/procar/">
         <span class="top"><b>ProCar</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Помимо аренды и продажи машин компания принимает заказы с японских аукционов.</span>
       </a></li>
-      <li data-city="" data-scheme="port"><a href="/cyprus/guide/japan-import/provide-cars/">
+      <li data-city="" data-scheme="exporter"><a href="/cyprus/guide/japan-import/provide-cars/">
         <span class="top"><b>Provide Cars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         
         <span class="what">Японский экспортёр, работает с дилерами и частными покупателями на Кипре.</span>
       </a></li>
-      <li data-city="" data-scheme="plates"><a href="/cyprus/guide/japan-import/ptochopoulos-trade/">
+      <li data-city="" data-scheme="importer"><a href="/cyprus/guide/japan-import/ptochopoulos-trade/">
         <span class="top"><b>Ptochopoulos Trade</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span></span>
         
         <span class="what">Подбирает машины у японских дилеров и на аукционах, организует осмотр и экспорт.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/redline-motorsports/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/redline-motorsports/">
         <span class="top"><b>Redline Motorsports</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">срок 12–16 нед.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">срок 12–16 нед.</span></span>
         <span class="where">Лимасол</span>
         <span class="what">Подбирает машину на японском аукционе, показывает аукционный лист до ставки и организует перевозку, таможню и регистрацию.</span>
       </a></li>
-      <li data-city="limassol larnaca" data-scheme="port"><a href="/cyprus/guide/japan-import/sbt-japan/">
+      <li data-city="limassol larnaca" data-scheme="exporter"><a href="/cyprus/guide/japan-import/sbt-japan/">
         <span class="top"><b>SBT Japan</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Экспортёр из Японии</span></span>
         <span class="where">Японский экспортёр с доставкой в Ларнаку и Лимасол</span>
         <span class="what">Можно выбрать машину из каталога или отправить отдельную заявку на поиск на аукционе.</span>
       </a></li>
-      <li data-city="" data-scheme="port"><a href="/cyprus/guide/japan-import/skipdealer/">
+      <li data-city="" data-scheme="broker"><a href="/cyprus/guide/japan-import/skipdealer/">
         <span class="top"><b>SkipDealer</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До порта, оформление отдельно</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Посредник</span></span>
         
         <span class="what">Сопровождает покупку через SBT Japan.</span>
       </a></li>
-      <li data-city="limassol" data-scheme="plates"><a href="/cyprus/guide/japan-import/suncars/">
+      <li data-city="limassol" data-scheme="importer"><a href="/cyprus/guide/japan-import/suncars/">
         <span class="top"><b>SunCars</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">До кипрских номеров</span><span class="lng">срок 30–60 дней</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">срок 30–60 дней</span></span>
         <span class="where">Гермасойя, Лимасол</span>
         <span class="what">Подбирает машины на японских аукционах, организует покупку, доставку и растаможку.</span>
       </a></li>
-      <li data-city="paphos" data-scheme=""><a href="/cyprus/guide/japan-import/sv-car-studio/">
+      <li data-city="paphos" data-scheme="importer"><a href="/cyprus/guide/japan-import/sv-car-studio/">
         <span class="top"><b>SV Car Studio</b></span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">Что входит: уточнять</span><span class="lng">срок 3–4 мес.</span></span>
+        <span class="pills"><span class="pill" title="Тип компании">Импортёр на Кипре</span><span class="lng">срок 3–4 мес.</span></span>
         <span class="where">Пафос</span>
         <span class="what">Привозит автомобили из Японии под заказ, подбирает лот на аукционе и заявляет сопровождение доставки, растаможки и сертификации.</span>
       </a></li>

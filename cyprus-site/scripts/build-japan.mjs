@@ -19,7 +19,7 @@ const SRC = path.resolve('src/content/guide/japan-import.md');
 const IDX = '/cyprus/guide/japan-import/', HUB = '/cyprus/guide/';
 const CITIES = [['limassol', 'Лимассол', /Лимас+ол/], ['larnaca', 'Ларнака', /Ларнак/], ['nicosia', 'Никосия', /Никоси|Строволос|Айос-Дометиос|Паллуриотисса/], ['paphos', 'Пафос', /Пафос/]];
 // Подписи схемы на плитке и в фильтре.
-const SCHEME = { plates: 'До кипрских номеров', port: 'До порта, оформление отдельно', '': 'Что входит: уточнять' };
+const SCHEME = { importer: 'Импортёр на Кипре', exporter: 'Экспортёр из Японии', broker: 'Посредник' };
 const slug = (n) => n.replace(/\(.*?\)/g, '').toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
 const words = (n) => `${n} ${plural(n, 'компания', 'компании', 'компаний')}`;
@@ -41,12 +41,11 @@ export function loadJapan() {
     return { name, slug: slug(name), text, links: links.flatMap((l) => [...l.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => [m[1], m[2]])), cities, place: cities.length && sent[0].length < 60 ? sent[0].replace(/\.$/, '') : '', what };
   });
   // Чем компании отличаются (DEC-W96) — только то, что прямо сказано в карточке владельца:
-  // схема — «До номеров» (компания оформляет машину до кипрских номеров) или «До порта» (таможню и регистрацию покупатель
-  // организует сам или оплачивает отдельно), иначе «Уточнять»; депозит и срок — из выделенных в тексте значений.
-  const PORT = /таможню и регистрацию покупатель|таможню и регистрацию на острове согласовывают|растаможку, местные сборы и регистрацию нужно согласовать|таможня, местные сборы и регистрация оплачиваются отдельно|получение номеров согласуются|за таможню и номера|кто на кипре отвечает за таможню/i;
+  // тип компании (ниже) и депозит со сроком — из выделенных в тексте значений.
   for (const i of items) {
     const t = i.text.join(' ');
-    i.scheme = PORT.test(t) ? 'port' : /регистрац|номер|постановк|до выдачи|до получения/i.test(t) ? 'plates' : '';
+    // Тип, как в статье (решение владельца, DEC-W97): экспортёр из Японии, посредник на аукционе, импортёр на Кипре (все остальные).
+    i.scheme = /японский экспортёр|экспортная площадка|международная площадка|организует экспорт до|в формате FOB/i.test(t) ? 'exporter' : /посредник|сопровождает покупку через/i.test(t) ? 'broker' : 'importer';
     i.deposit = ((t.match(/депозит[^.]*?\*\*([^*]+)\*\*/i) ?? [])[1] ?? '').replace(/ от .*$/, '');
     const m = [...t.matchAll(/\*\*(\d+(?:[,–-]\d+)?) (месяц|недел|дней)[^*]*\*\*/gi)].find((x) => !/двигател|гаранти/i.test(x[0]));
     i.term = m ? `${m[1]} ${{ месяц: 'мес.', недел: 'нед.', дней: 'дней' }[m[2].toLowerCase()]}` : '';
@@ -61,7 +60,7 @@ export function loadJapan() {
 export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }) {
   const { intro, items } = loadJapan();
   const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: `${SCH_CSS}
-    .slist .what { font-size: .95rem; } .sch-f { margin-top: 8px; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
+    .slist .what { font-size: .95rem; } .sch-f { margin-top: 8px; } .types { color: var(--muted); font-size: .92rem; margin: 10px 0 0; } .types b { color: var(--text); font-weight: 600; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
     .links a { color: var(--patina); text-underline-offset: 3px; } .more-co { margin-top: 30px; } .more-co h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 6px; }
     .body .cfacts { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px; border: 0; } .body .cfacts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; }
     .body .cfacts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .note { padding: 12px 14px; background: #F6E9E0; border-radius: 6px; }` });
@@ -70,7 +69,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
   const tile = (i) => `
       <li data-city="${i.cities.join(' ')}" data-scheme="${i.scheme}"><a href="${IDX}${i.slug}/">
         <span class="top"><b>${esc(i.name)}</b>${i.checked ? '<span class="tag" title="Автор City Compas пользовался этой компанией сам">Проверено лично</span>' : ''}</span>
-        <span class="pills"><span class="pill" title="Что входит в заказ по описанию компании">${SCHEME[i.scheme]}</span>${i.deposit || i.term ? `<span class="lng">${esc([i.deposit && `Депозит ${i.deposit}`, i.term && `срок ${i.term}`].filter(Boolean).join(' · '))}</span>` : ''}</span>
+        <span class="pills"><span class="pill" title="Тип компании">${SCHEME[i.scheme]}</span>${i.deposit || i.term ? `<span class="lng">${esc([i.deposit && `Депозит ${i.deposit}`, i.term && `срок ${i.term}`].filter(Boolean).join(' · '))}</span>` : ''}</span>
         ${i.place || i.cities.length ? `<span class="where">${esc(i.place || CITIES.filter(([c]) => i.cities.includes(c)).map(([, t]) => t).join(', '))}</span>` : ''}
         <span class="what">${esc(i.what)}</span>
       </a></li>`;
@@ -88,10 +87,11 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${items.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
     </div>
-    <div class="chips sch-f" role="group" aria-label="Что входит">
-      <button class="chip" type="button" data-scheme="" aria-pressed="true">Любая схема</button>${['plates', 'port'].map((k) => `
+    <div class="chips sch-f" role="group" aria-label="Тип компании">
+      <button class="chip" type="button" data-scheme="" aria-pressed="true">Любой тип</button>${['importer', 'exporter', 'broker'].map((k) => `
       <button class="chip" type="button" data-scheme="${k}" aria-pressed="false">${SCHEME[k]} <small>${items.filter((i) => i.scheme === k).length}</small></button>`).join('')}
     </div>
+    <p class="types"><b>Импортёр на Кипре</b> подбирает машину и выдаёт её с кипрскими номерами. <b>Экспортёр из Японии</b> продаёт машину с доставкой до порта, таможню и регистрацию вы организуете через одобренного импортёра на Кипре. <b>Посредник</b> помогает купить на японском аукционе, остальное по договорённости.</p>
     <p class="found"><span id="found" aria-live="polite">${words(items.length)}</span></p>
     <ul class="slist" id="jl">${items.map(tile).join('')}
     </ul>
