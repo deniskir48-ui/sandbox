@@ -557,6 +557,8 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     .lhead span { flex: none; color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
     /* «Главное» — первый приоритет из таблицы недели: крупные карточки лентой (на компьютере — сеткой по три). */
     .picks[hidden] { display: none; }
+    /* Пока скрипт не выбрал «Главное», место под карточки занято: иначе всё ниже прыгает при загрузке (CLS, DEC-W90). */
+    .picks.pending .strip { min-height: 259px; } @media (min-width: 900px) { .picks.pending .strip { min-height: 400px; } }
     .picks .strip { gap: 10px; padding-bottom: 2px; scroll-snap-type: x mandatory; }
     .pc { flex: none; width: min(80vw, 300px); scroll-snap-align: start; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; padding: 16px 16px 15px;
       border-radius: 18px; color: inherit; text-decoration: none;
@@ -670,7 +672,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       </div>
     </div>
 
-    <section class="picks" id="picks" aria-labelledby="picks-h" hidden>
+    <section class="picks${list.some((e) => (e.priority ?? 3) === 1) ? ' pending" ' : '" hidden '}id="picks" aria-labelledby="picks-h">
       <div class="lhead"><h2 id="picks-h">Главное</h2><span id="picks-when"></span></div>
       <div class="strip" id="pcs">${list.filter((e) => (e.priority ?? 3) === 1).map(pickCard).join('')}
       </div>
@@ -889,7 +891,7 @@ ${proto ? PROTO_CSS : ''}  </style>
           var cap = wide() ? 6 : 10, showPicks = vis.length > 12 && top.length >= 3 && !state.q;
           pcs.forEach(function (n) { n.hidden = true; });
           top.forEach(function (n, i) { n.hidden = i >= cap; el('pcs').appendChild(n); });
-          el('picks').hidden = !showPicks;
+          el('picks').hidden = !showPicks; el('picks').classList.remove('pending');
           el('picks-when').textContent = periodText();
           el('pcs').scrollLeft = 0;
         }
