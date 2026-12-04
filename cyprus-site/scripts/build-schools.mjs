@@ -23,6 +23,16 @@ const SECTIONS = (() => { const t = fs.readFileSync(path.resolve('src/data/taxon
   return Function(`return ${arr}`)(); })();
 const IDX = '/cyprus/guide/private-schools/';
 // Ссылка на другой артефакт превью — в новой вкладке: окно превью не открывает claude.ai внутри себя (так же у афиши).
+// Логотипы (WEB-126, DEC-W98): static/cyprus/guide/private-schools/logos/<slug>.png — значок с официального сайта школы;
+// нет файла — монограмма из первых букв названия. В превью-артефакте — адрес на сайте.
+const LOGO_DIR = path.resolve('static/cyprus/guide/private-schools/logos');
+const MONO = ['#A24F22', '#1B6E62', '#1F5FA3', '#6345A8', '#AD2E68', '#8A5B00'];
+export const logo = (s, artifact, size = 40) => {
+  if (fs.existsSync(path.join(LOGO_DIR, `${s.slug}.png`))) return `<img class="lg" src="${artifact ? 'https://citycompas.com' : ''}/cyprus/guide/private-schools/logos/${s.slug}.png" alt="" width="${size}" height="${size}" loading="lazy">`;
+  const w = s.name.replace(/\(.*?\)/g, '').split(/[\s-]+/).filter((x) => /^[A-ZА-ЯЁ0-9]/.test(x));
+  const ini = (w.length > 1 ? w[0][0] + w[1][0] : (w[0] ?? s.name).slice(0, 2)).toUpperCase();
+  return `<span class="lg mono" style="background:${MONO[[...s.slug].reduce((a, c) => a + c.charCodeAt(0), 0) % MONO.length]};width:${size}px;height:${size}px" aria-hidden="true">${ini}</span>`;
+};
 export const NEWTAB = '" target="_blank" rel="noopener';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
 const CITY_SLUG = { 'Лимассол': 'limassol', 'Никосия': 'nicosia', 'Ларнака': 'larnaca', 'Пафос': 'paphos', 'Паралимни': 'paralimni' };
@@ -83,6 +93,10 @@ export const CSS = `${ART_CSS}
     .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
     .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
     .slist .where { color: var(--muted); font-size: .92rem; }
+    .nmw { display: flex; align-items: center; gap: 12px; min-width: 0; } .h1w { display: flex; align-items: center; gap: 14px; margin-top: 8px; } .h1w h1 { margin: 0; }
+    .lg { flex: none; border-radius: 10px; object-fit: contain; background: #fff; border: 1px solid var(--line); box-sizing: border-box; padding: 3px; }
+    .lg.mono { display: inline-grid; place-items: center; padding: 0; border: 0; color: #fff; font: 700 .95rem/1 var(--body); letter-spacing: .02em; }
+    .h1w .lg.mono { font-size: 1.2rem; }
     .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
     .pill { font-size: .8rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid #B9D3CD; color: var(--patina); background: #EEF5F3; }
     .lng { font-size: .9rem; color: var(--text); }
@@ -156,7 +170,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const where = [s.city === s.area ? s.city : `${s.city}, ${s.area}`, s.ages && ages(s.ages), /пансион/i.test(`${s.programme} ${s.language}`) && 'пансион'].filter(Boolean).join(' · ');
     return `
       <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
-        <span class="top"><b>${esc(s.name)}</b><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
+        <span class="top"><span class="nmw">${logo(s, href.startsWith('#'))}<b>${esc(s.name)}</b></span><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
         <span class="where">${esc(where)}</span>
         <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${showLang(f) ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
       </a></li>`; };
@@ -188,7 +202,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const link = (x) => (artifact ? `#s-${x.slug}` : `${IDX}${x.slug}/`);
     return `
     <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Частные школы</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(s.city)}</a></p>
-    <h1>${esc(s.name)}</h1>
+    <div class="h1w">${logo(s, artifact, 56)}<h1>${esc(s.name)}</h1></div>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || 'Нет в реестре частных школ Минобразования')}. Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.</p>` : ''}
     ${facts(s)}
     <div class="acts">${maps(s)}</div>
