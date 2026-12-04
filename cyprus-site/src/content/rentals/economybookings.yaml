@@ -25,7 +25,6 @@ city_codes:
 - nicosia
 - paphos
 - east
-- north
 term: ''
 term_label: Зависит от проката
 deposit_flag: ''

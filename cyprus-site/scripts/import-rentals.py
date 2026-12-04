@@ -78,10 +78,11 @@ def deposit(s, r):
 
 
 def codes(s, r):
-    # Агрегаторы — отдельный тип в фильтре (DEC-W76). Работают по всему Кипру («весь Кипр» в таблице); срок и депозит
+    # Агрегаторы — отдельный тип в фильтре (DEC-W76). Работают по всему югу Кипра («весь Кипр» в таблице); в «Север» не входят:
+    # машины с юга, выезд на север обычно ограничен (решение владельца 04.12); срок и депозит
     # зависят от выбранного проката, поэтому в фильтрах срока и депозита их нет (видны при «Любой»).
     if r['type'] == 'Агрегатор':
-        return {'kind': 'aggregator', 'city_codes': [c for c, _ in CITY], 'term': '', 'term_label': 'Зависит от проката', 'deposit_flag': '', 'checked': False}
+        return {'kind': 'aggregator', 'city_codes': [c for c, _ in CITY if c != 'north'], 'term': '', 'term_label': 'Зависит от проката', 'deposit_flag': '', 'checked': False}
     t, label = term(r)
     return {'kind': KIND_FIX.get(s, KIND[r['type']]), 'city_codes': [c for c, rx in CITY if re.search(rx, str(r['cities'] or ''))],
             'term': t, 'term_label': label, 'deposit_flag': deposit(s, r),
