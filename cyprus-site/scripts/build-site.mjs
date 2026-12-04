@@ -113,6 +113,9 @@ const ICONS = {
 };
 const KIND_ICON = { 'christmas-parks': 'park', 'christmas-villages': 'village', 'christmas-lights': 'tree', 'christmas-markets': 'market', 'christmas-other': 'workshop' };
 const svg = (k) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]}</svg>`;
+// На плитках событий значок — ссылкой на общий набор (DEC-W91): 200+ плиток не повторяют один и тот же рисунок.
+const use = (k) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-${k}"/></svg>`;
+const sprite = (keys) => `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${[...new Set(keys)].map((k) => `<symbol id="i-${k}" viewBox="0 0 24 24">${ICONS[k]}</symbol>`).join('')}</svg>`;
 
 // Рождество: вид — по меткам christmas-*; на плитке тип короткий, для «Мастер-классы и другое» — тип события.
 const xmasKind = (e) => (KINDS.find(([t]) => tags(e).includes(t)) ?? KINDS[4]);
@@ -181,7 +184,7 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
-    description: (e.description ?? e.summary ?? '').slice(0, 300), url: `${SITE_URL}${cfg.path}#${e.id}`,
+    description: (e.summary ?? e.description ?? '').slice(0, 160), url: `${SITE_URL}${cfg.path}#${e.id}`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
     image: [`${SITE_URL}${cfg.path}og.png`],
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
@@ -384,7 +387,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
             <span class="ev-day" aria-hidden="true"></span>
             <span class="ev-title">${esc(e.display_title ?? e.title)}</span>
             <span class="ev-meta">
-              <span class="ev-type">${svg(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
+              <span class="ev-type">${use(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
               <span class="ev-date">${esc(dateShort(e))}</span>
               <span class="ev-time">${isLong(e) ? '' : esc(e.time ?? '')}</span>
               <span class="ev-city">${esc(e.city)}</span>${tagsOf(e)}
@@ -394,7 +397,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   // «Главное» — события первого приоритета из таблицы недели: крупнее, с одной строкой о том, что будет.
   const pickCard = (e) => `
         <a class="pc" href="#${e.id}" ${attrs(e)} hidden>
-          <span class="ev-type">${svg(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
+          <span class="ev-type">${use(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
           <span class="pc-title">${esc(e.display_title ?? e.title)}</span>
           ${e.summary ? `<span class="pc-why">${esc(e.summary)}</span>` : ''}
           <span class="pc-foot"><span class="ev-date">${esc(dateShort(e))}</span><span class="ev-city">${esc(e.city)}</span>${tagsOf(e)}</span>
@@ -416,7 +419,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   <meta name="description" content="${esc(cfg.description)}">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@600;700;800${proto ? '&family=Fira+Sans+Extra+Condensed:wght@600;700' : ''}&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700${proto ? '' : '&family=Unbounded:wght@600;700;800'}${proto ? '&family=Fira+Sans+Extra+Condensed:wght@600;700' : ''}&display=swap">
   <style>
     /* Вечерний Кипр в декабре: ночное небо, гирлянда, голубой и оранжевый «Гида по Кипру». Сознательно одна тёмная тема.
        Раскладка: заголовок → строка фильтров → один список плиток; карточка события открывается поверх списка. */
@@ -641,6 +644,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     .brand { display: inline-flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 600; color: var(--text); }
 ${proto ? PROTO_CSS : ''}  </style>
   
+  ${sprite(list.map(cfg.iconOf))}
   <div class="wrap" lang="ru">
   <nav class="topbar" aria-label="Разделы">
     <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : AFISHA.path}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
