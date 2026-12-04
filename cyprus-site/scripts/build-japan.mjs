@@ -7,6 +7,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pageKit, render } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
+import yaml from 'js-yaml';
+
+// «Проверено лично» — компании, которыми автор пользовался сам (слова владельца, 04.12).
+const CHECKED = new Set(['freshcar']);
+// Та же компания есть в аренде авто (FreshCar, SunCars) — город и контакты берём оттуда, чтобы не расходились (DEC-W95).
+const RENT = path.resolve('src/content/rentals');
+const rental = (slug) => { const f = path.join(RENT, `${slug}.yaml`); return fs.existsSync(f) ? yaml.load(fs.readFileSync(f, 'utf8')) : null; };
 
 const SRC = path.resolve('src/content/guide/japan-import.md');
 const IDX = '/cyprus/guide/japan-import/', HUB = '/cyprus/guide/';
@@ -32,6 +39,7 @@ export function loadJapan() {
     return { name, slug: slug(name), text, links: links.flatMap((l) => [...l.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => [m[1], m[2]])), cities, place: cities.length && sent[0].length < 60 ? sent[0].replace(/\.$/, '') : '', what };
   });
   // Одинаковые адреса («Car From Japan» и «CAR FROM JAPAN») различаем по тексту в скобках.
+  for (const i of items) { const r = rental(i.slug); if (r) { i.rent = r; if (!i.cities.length) i.cities = (r.city_codes ?? []).filter((c) => CITIES.some(([x]) => x === c)); } i.checked = CHECKED.has(i.slug); }
   const used = new Set();
   for (const i of items) { if (used.has(i.slug)) i.slug = i.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); used.add(i.slug); }
   return { intro, items };
@@ -41,12 +49,14 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
   const { intro, items } = loadJapan();
   const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: `${SCH_CSS}
     .slist .what { font-size: .95rem; } .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; font-weight: 600; }
-    .links a { color: var(--patina); text-underline-offset: 3px; } .more-co { margin-top: 30px; } .more-co h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 6px; }` });
+    .links a { color: var(--patina); text-underline-offset: 3px; } .more-co { margin-top: 30px; } .more-co h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 6px; }
+    .body .facts { list-style: none; padding: 0; display: grid; gap: 8px; } .body .facts li { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 10px; }
+    .body .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .note { padding: 12px 14px; background: #F6E9E0; border-radius: 6px; }` });
   const idxUrl = `${SITE_URL}${IDX}`;
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, items.filter((i) => i.cities.includes(c)).length]));
   const tile = (i) => `
       <li data-city="${i.cities.join(' ')}"><a href="${IDX}${i.slug}/">
-        <span class="top"><b>${esc(i.name)}</b></span>
+        <span class="top"><b>${esc(i.name)}</b>${i.checked ? '<span class="tag" title="Автор City Compas пользовался этой компанией сам">Проверено лично</span>' : ''}</span>
         ${i.place || i.cities.length ? `<span class="where">${esc(i.place || CITIES.filter(([c]) => i.cities.includes(c)).map(([, t]) => t).join(', '))}</span>` : ''}
         <span class="what">${esc(i.what)}</span>
       </a></li>`;
@@ -84,6 +94,12 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
 `;
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), index);
+  // Контакты из карточки аренды авто: город, офис, телефон, мессенджеры (@ник → Telegram или Instagram), email, сайт.
+  const msg = (t) => t.split(', ').map((part) => esc(part).replace(/@([A-Za-z0-9_.]+[A-Za-z0-9_])/g, (_, h) => `<a href="${/Instagram/.test(part) ? `https://www.instagram.com/${h}/` : `https://t.me/${h}`}" target="_blank" rel="noopener">@${h}</a>`)).join(', ');
+  const contacts = (i) => { const r = i.rent; if (!r) return '';
+    const rows = [['Город', r.cities && esc(r.cities)], ['Офис', r.office && esc(r.office)], ['Телефон', r.phone && esc(r.phone).replace(/\+\d{2,3}(?: ?\d)+/g, (n) => `<a href="tel:${n.replace(/\s/g, '')}">${n}</a>`)],
+      ['Мессенджеры', r.messengers && msg(r.messengers)], ['Email', r.email && esc(r.email)], ['Сайт', r.website && (/^https?:/.test(r.website) ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.website)}</a>` : esc(r.website))]].filter(([, v]) => v);
+    return `\n      <h2>Где и как связаться</h2>\n      <ul class="facts">${rows.map(([k, v]) => `<li><b>${k}</b><span>${v}</span></li>`).join('')}</ul>`; };
   for (const i of items) {
     const url = `${idxUrl}${i.slug}/`, sp = shell(HUB, false), c0 = CITIES.find(([c]) => i.cities.includes(c));
     const near = c0 ? items.filter((x) => x !== i && x.cities.includes(c0[0])).slice(0, 10) : [];
@@ -96,7 +112,8 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
     <h1>${esc(i.name)}</h1>
     ${i.place ? `<p class="meta">${esc(i.place)}</p>` : ''}
     <div class="body">
-${render(i.text.join('\n\n'))}
+${i.checked ? '<p class="note"><b>Проверено лично.</b> Автор City Compas пользовался этой компанией сам.</p>' : ''}
+${render(i.text.join('\n\n'))}${contacts(i)}
       <p class="links">${i.links.map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>
       <p class="meta">Перед заказом уточняйте условия у компании.</p>
     </div>
