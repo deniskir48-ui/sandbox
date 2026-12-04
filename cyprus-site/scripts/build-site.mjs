@@ -184,7 +184,7 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
-    description: (e.summary ?? e.description ?? '').slice(0, 160), url: `${SITE_URL}${cfg.path}#${e.id}`,
+    description: (e.summary ?? e.description ?? '').slice(0, 160), url: `${SITE_URL}/cyprus/afisha/${e.id.slice(2)}/`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
     image: [`${SITE_URL}${cfg.path}og.png`],
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
@@ -406,7 +406,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
   // Данные для карточки события — только публичные поля.
   const detail = Object.fromEntries(list.map((e) => [e.id, {
-    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: facts(e),
+    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${e.id.slice(2)}/`]],
     // Подробное описание из источников (description), если есть; иначе — строка из таблицы.
     summary: e.description ?? e.summary ?? '', map: mapUrl(e),
     start: e.date, end: e.end_date ?? e.date, park: (e.tags ?? []).includes('christmas-parks'),
@@ -1157,6 +1157,47 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F3F5F4;color:#13263B;font:16px/1.5 system-ui,sans-serif;padding:16px}a{color:#A24F22}</style>
 </head><body><p>Такой страницы нет. <a href="${AFISHA.path}">Афиша Кипра</a> · <a href="${XMAS.path}">Рождество на Кипре</a></p></body></html>
 `);
+// Страницы событий (DEC-W92, WEB-122): /cyprus/afisha/<событие>/ — чтобы событие находилось в поиске по названию.
+// Факты, описание, запись и карта — те же, что в карточке на афише; разметка Event ведёт на эту страницу.
+{
+  const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
+  const kitNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl }));
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: kitNav, css: ART_CSS + `
+    .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
+    .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .facts a, .acts a { color: var(--patina); text-underline-offset: 3px; }
+    .acts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; font-weight: 600; }` });
+  const seen = new Set();
+  let n = 0;
+  for (const cfg of [DATING, XMAS, AFISHA]) for (const e of cfg.events) {
+    if (seen.has(e.id)) continue; seen.add(e.id); n++;
+    const slug = e.id.slice(2), url = `${SITE_URL}${AFISHA.path}${slug}/`, title = e.display_title ?? e.title, sec = cfg.navAs ?? cfg;
+    const ld = JSON.parse(jsonLd([e], cfg))[0]; ld.url = url;
+    const row = ([k, v, h]) => `<li><b>${esc(k)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
+    const map = mapUrl(e), s = shell(sec.path, false);
+    const page = `${head({ title: `${title}: ${whenFull(e)}, ${e.city}`, description: (e.summary ?? e.description ?? `${cfg.typeOf(e, true)}, ${e.city}`).slice(0, 160), url, image: `${SITE_URL}${cfg.path}og.png`, type: 'website',
+      ld: [ld, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: cfg.nav, item: `${SITE_URL}${cfg.path}` }, { '@type': 'ListItem', position: 2, name: title, item: url }] }] })}
+<div class="wrap">
+  ${s.top}
+  <main class="art">
+    <p class="crumb"><a href="${cfg.path}">${esc(cfg.nav)}</a></p>
+    <h1>${esc(title)}</h1>
+    <p class="meta">${esc(cfg.typeOf(e, true))}${e.display_title && e.display_title !== e.title ? ` · ${esc(e.title)}` : ''}</p>
+    <div class="body">
+      ${e.description ?? e.summary ? `<p>${esc(e.description ?? e.summary)}</p>` : ''}
+      <ul class="facts">${facts(e).map(row).join('')}</ul>
+      <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}<a href="${cfg.path}#${e.id}">Все события: ${esc(cfg.nav)}</a></p>
+    </div>
+  </main>
+  ${s.foot}
+</div>
+</body>
+</html>
+`;
+    fs.mkdirSync(path.join(SITE_DIR, AFISHA.path, slug), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, AFISHA.path, slug, 'index.html'), page);
+  }
+  console.log(`site${AFISHA.path}<событие>/: ${n} страниц событий`);
+}
 // Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
 // Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
 const pages = [];
