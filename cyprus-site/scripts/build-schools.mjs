@@ -27,11 +27,16 @@ const IDX = '/cyprus/guide/private-schools/';
 // нет файла — монограмма из первых букв названия. В превью-артефакте — адрес на сайте.
 const LOGO_DIR = path.resolve('static/cyprus/guide/private-schools/logos');
 const MONO = ['#A24F22', '#1B6E62', '#1F5FA3', '#6345A8', '#AD2E68', '#8A5B00'];
+// Сеть с одним логотипом на все кампусы: файл logos/<сеть>.png подходит всем её школам (у American Academy и Grammar School
+// логотипы у городов разные — это отдельные школы, их не объединяем).
+const NETWORKS = [['pascal-', 'pascal'], ['lycee-franco-chypriote-', 'lycee-franco-chypriote'], ['morfosis-', 'morfosis']];
 export const logo = (s, artifact, size = 40) => {
-  if (fs.existsSync(path.join(LOGO_DIR, `${s.slug}.png`))) return `<img class="lg" src="${artifact ? 'https://citycompas.com' : ''}/cyprus/guide/private-schools/logos/${s.slug}.png" alt="" width="${size}" height="${size}" loading="lazy">`;
+  const net = NETWORKS.find(([p]) => s.slug.startsWith(p))?.[1];
+  const file = [s.slug, net].filter(Boolean).find((k) => fs.existsSync(path.join(LOGO_DIR, `${k}.png`)));
+  if (file) return `<img class="lg" src="${artifact ? 'https://citycompas.com' : ''}/cyprus/guide/private-schools/logos/${file}.png" alt="" width="${size}" height="${size}" loading="lazy">`;
   const w = s.name.replace(/\(.*?\)/g, '').split(/[\s-]+/).filter((x) => /^[A-ZА-ЯЁ0-9]/.test(x));
   const ini = (w.length > 1 ? w[0][0] + w[1][0] : (w[0] ?? s.name).slice(0, 2)).toUpperCase();
-  return `<span class="lg mono" style="background:${MONO[[...s.slug].reduce((a, c) => a + c.charCodeAt(0), 0) % MONO.length]};width:${size}px;height:${size}px" aria-hidden="true">${ini}</span>`;
+  return `<span class="lg mono" style="background:${MONO[[...(net ?? s.slug)].reduce((a, c) => a + c.charCodeAt(0), 0) % MONO.length]};width:${size}px;height:${size}px" aria-hidden="true">${ini}</span>`;
 };
 export const NEWTAB = '" target="_blank" rel="noopener';
 const CITIES = ['Лимассол', 'Никосия', 'Ларнака', 'Пафос', 'Паралимни'];
