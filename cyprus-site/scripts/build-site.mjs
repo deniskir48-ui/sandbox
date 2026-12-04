@@ -259,6 +259,10 @@ const ARTICLES = { nav: 'Статьи', tab: 'Статьи', tabIcon: 'book', pa
 // Гид (DEC-W71, W72) — основной раздел: школы и дальше компании; в превью ведёт на превью главной Гида.
 const GUIDE = { nav: 'Гид по Кипру', tab: 'Гид', tabIcon: 'grid', path: '/cyprus/guide/', artifactUrl: 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J' };
 const NAV = [AFISHA, XMAS, GUIDE, ARTICLES];
+// Ссылки в подвале афиш (DEC-W89): самые посещаемые разделы Гида и страницы по городам, чтобы поисковики и читатели их находили.
+const FOOT_LINKS = [['/cyprus/christmas/znakomstva/', 'Знакомства на Рождество'], ['/cyprus/guide/car-rental/', 'Аренда авто'], ['/cyprus/guide/car-rental/limassol/', 'Аренда авто в Лимассоле'],
+  ['/cyprus/guide/car-rental/paphos/', 'Аренда авто в Пафосе'], ['/cyprus/guide/car-rental/larnaca/', 'Аренда авто в Ларнаке'], ['/cyprus/guide/private-schools/', 'Частные школы'],
+  ['/cyprus/guide/private-schools/limassol/', 'Школы Лимассола'], ['/cyprus/guide/private-schools/nicosia/', 'Школы Никосии'], ['/cyprus/articles/buy-used-car/', 'Как купить машину']];
 // Облик «Медь и афишная тумба» (DEC-W51): поверх основных стилей; proto: false в buildPage вернёт прежний тёмный облик.
 const PROTO_CSS = `
     /* Облик «Медь и афишная тумба» (DEC-W51).
@@ -686,7 +690,8 @@ ${proto ? PROTO_CSS : ''}  </style>
     <footer>
       <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
       <span>${esc(SITE_NAME)} — гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>${artifact ? '' : `
-      <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>`}
+      <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>
+      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</nav>`}
     </footer>
   </div>
   
