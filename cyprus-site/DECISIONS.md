@@ -98,3 +98,7 @@
 ## DEC-W86 · 04.12.2026 · Страницы Гида по городам
 
 Для поиска («аренда авто Лимассол», «частные школы Никосии»): `/cyprus/guide/car-rental/<город>/` (limassol, larnaca, nicosia, paphos, ayia-napa-protaras, north) и `/cyprus/guide/private-schools/<город>/` (limassol, nicosia, larnaca, paphos; город, где меньше 3 школ, страницы не получает). Это тот же каталог с выбранным городом: свои title, description, h1, canonical, ItemList и крошки; фильтры работают как в общем каталоге. Внизу каталогов — ссылки на все города. Заголовки страниц прокатов называют город, если прокат работает в одном-двух городах (иначе «на Кипре»).
+
+## DEC-W87 · 04.12.2026 · citycompas.pages.dev → citycompas.com
+
+`functions/_middleware.js` (Cloudflare Pages Functions, выкладывается тем же `wrangler pages deploy` из папки `cyprus-site`): запросы на `citycompas.pages.dev` получают 301 на тот же путь на citycompas.com. Адреса отдельных выкладок `<хэш>.citycompas.pages.dev` работают как раньше.
