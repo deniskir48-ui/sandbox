@@ -1140,7 +1140,10 @@ const { buildRentals } = await import('./build-rentals.mjs');
 const guideNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl }));
 // Гид: аренда авто (DEC-W74) отдаёт свою строку для главной Гида, школы собирают главную.
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: rentalsLive });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive,
+  // Заказ из Японии (DEC-W93): страница из src/content/articles/japan-import.md, строит build-articles.
+  'japan-import': ((n) => ({ n, label: `${n} компании`, href: '/cyprus/guide/japan-import/', art: `${SITE_URL}/cyprus/guide/japan-import/`, text: `${n} компании: схема работы, депозит, сроки и что входит в цену`, filters: '' }))(
+    (fs.readFileSync(path.resolve('src/content/articles/japan-import.md'), 'utf8').match(/^## /gm) ?? []).length) } });
 fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   `/ ${AFISHA.path} 302`, `/cyprus ${AFISHA.path} 302`, `/cyprus/ ${AFISHA.path} 302`, `/afisha ${AFISHA.path} 302`, `/afisha/ ${AFISHA.path} 302`,
   `/christmas ${XMAS.path} 302`, `/christmas/ ${XMAS.path} 302`,
