@@ -98,7 +98,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
   const msg = (t) => t.split(', ').map((part) => esc(part).replace(/@([A-Za-z0-9_.]+[A-Za-z0-9_])/g, (_, h) => `<a href="${/Instagram/.test(part) ? `https://www.instagram.com/${h}/` : `https://t.me/${h}`}" target="_blank" rel="noopener">@${h}</a>`)).join(', ');
   const contacts = (i) => { const r = i.rent; if (!r) return '';
     const rows = [['Город', r.cities && esc(r.cities)], ['Офис', r.office && esc(r.office)], ['Телефон', r.phone && esc(r.phone).replace(/\+\d{2,3}(?: ?\d)+/g, (n) => `<a href="tel:${n.replace(/\s/g, '')}">${n}</a>`)],
-      ['Мессенджеры', r.messengers && msg(r.messengers)], ['Email', r.email && esc(r.email)], ['Сайт', r.website && (/^https?:/.test(r.website) ? `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.website)}</a>` : esc(r.website))]].filter(([, v]) => v);
+      ['Мессенджеры', r.messengers && msg(r.messengers)], ['Email', r.email && esc(r.email)], ['Сайт', /^https?:/.test(r.website || '') && `<a href="${esc(r.website)}" target="_blank" rel="noopener">${esc(r.website)}</a>`]].filter(([, v]) => v);
     return `\n      <h2>Где и как связаться</h2>\n      <ul class="cfacts">${rows.map(([k, v]) => `<li><b>${k}</b><span>${v}</span></li>`).join('')}</ul>`; };
   for (const i of items) {
     const url = `${idxUrl}${i.slug}/`, sp = shell(HUB, false), c0 = CITIES.find(([c]) => i.cities.includes(c));
@@ -114,7 +114,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav 
     <div class="body">
 ${i.checked ? '<p class="note"><b>Проверено лично.</b> Автор City Compas пользовался этой компанией сам.</p>' : ''}
 ${render(i.text.join('\n\n'))}${contacts(i)}
-      <p class="links">${i.links.map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>
+      <p class="links">${i.links.filter(([, h]) => !(i.rent && contacts(i).includes(h.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))).map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>
       <p class="meta">Перед заказом уточняйте условия у компании.</p>
     </div>
     ${near.length ? `<section class="more-co"><h2>Ещё в ${c0[0] === 'limassol' ? 'Лимассоле' : c0[0] === 'larnaca' ? 'Ларнаке' : c0[0] === 'nicosia' ? 'Никосии' : 'Пафосе'}</h2><ul class="slist">${near.map(tile).join('')}</ul></section>` : ''}
