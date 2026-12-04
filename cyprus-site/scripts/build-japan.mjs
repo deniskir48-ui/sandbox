@@ -39,9 +39,9 @@ export function loadJapan() {
     return { name, slug: slug(name), text, links: links.flatMap((l) => [...l.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map((m) => [m[1], m[2]])), cities, place: cities.length && sent[0].length < 60 ? sent[0].replace(/\.$/, '') : '', what };
   });
   // Одинаковые адреса («Car From Japan» и «CAR FROM JAPAN») различаем по тексту в скобках.
-  for (const i of items) { const r = rental(i.slug); if (r) { i.rent = r; if (!i.cities.length) i.cities = (r.city_codes ?? []).filter((c) => CITIES.some(([x]) => x === c)); } i.checked = CHECKED.has(i.slug); }
+  for (const i of items) { const r = rental(i.slug); if (r) { i.rent = r; if (!i.cities.length) i.cities = (r.city_codes ?? []).filter((c) => CITIES.some(([x]) => x === c)); } }
   const used = new Set();
-  for (const i of items) { if (used.has(i.slug)) i.slug = i.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); used.add(i.slug); }
+  for (const i of items) { if (used.has(i.slug)) i.slug = i.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); used.add(i.slug); i.checked = CHECKED.has(i.slug); }
   return { intro, items };
 }
 
