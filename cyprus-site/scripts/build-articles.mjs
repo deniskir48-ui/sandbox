@@ -143,7 +143,7 @@ export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
   </nav>`,
     foot: `<footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
-    <span>${esc(SITE_NAME)} — гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>
+    <span>${esc(SITE_NAME)}: куда сходить на Кипре и к кому обратиться.</span>
     <nav class="fnav" aria-label="Разделы сайта">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}</nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>`,
