@@ -96,6 +96,7 @@ export const CSS = `${ART_CSS}
     .slist .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
     .slist b { font: 700 1.4rem/1.1 var(--display); text-wrap: balance; }
     .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+    .slist .fee.long { white-space: normal; } /* длинная цена (St Mary's: по ступеням за четверть) переносится, а не обрезается */
     .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
     .slist .where { color: var(--muted); font-size: .92rem; }
     .nmw { display: flex; align-items: center; gap: 12px; min-width: 0; } .h1w { display: flex; align-items: center; gap: 14px; margin-top: 8px; } .h1w h1 { margin: 0; }
@@ -127,7 +128,8 @@ export const CSS = `${ART_CSS}
     .op p { margin: 0 0 10px; } .op p:last-child { margin-bottom: 0; }
     .op.parents { border-left-color: var(--patina); }
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
-    .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
+    /* «Ещё школы / прокаты»: строки высотой ~40px, чтобы пальцем попадать в нужную (WEB-129). */
+    .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; } .more a { display: block; padding: 9px 0; color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
     /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
     .guide { max-width: 860px; }
@@ -175,7 +177,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const where = [s.city === s.area ? s.city : `${s.city}, ${s.area}`, s.ages && ages(s.ages), /пансион/i.test(`${s.programme} ${s.language}`) && 'пансион'].filter(Boolean).join(' · ');
     return `
       <li data-city="${CITY_SLUG[s.city]}"${attrs(s)}><a href="${href}">
-        <span class="top"><span class="nmw">${logo(s, href.startsWith('#'))}<b>${esc(s.name)}</b></span><span class="fee">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
+        <span class="top"><span class="nmw">${logo(s, href.startsWith('#'))}<b>${esc(s.name)}</b></span><span class="fee${s.fee && s.fee.length > 24 ? ' long' : ''}">${s.fee ? `${esc(money(s.fee.replace(/\s*\(.*\)$/, '')))}${/месяц|четверть/.test(s.fee) ? '' : ' <small>в год</small>'}` : '<small>цена не опубликована</small>'}</span></span>
         <span class="where">${esc(where)}</span>
         <span class="pills">${f.prog.map((p) => `<span class="pill">${SHORT[p]}</span>`).join('')}${showLang(f) ? `<span class="lng">${langLine(f.lang)}</span>` : ''}${s.opinions?.length ? '<span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span>' : ''}${s.registered === false ? '<span class="tag warn">Нет в реестре школ</span>' : ''}</span>
       </a></li>`; };

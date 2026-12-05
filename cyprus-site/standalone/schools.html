@@ -109,6 +109,7 @@
     .slist .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
     .slist b { font: 700 1.4rem/1.1 var(--display); text-wrap: balance; }
     .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+    .slist .fee.long { white-space: normal; } /* длинная цена (St Mary's: по ступеням за четверть) переносится, а не обрезается */
     .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
     .slist .where { color: var(--muted); font-size: .92rem; }
     .nmw { display: flex; align-items: center; gap: 12px; min-width: 0; } .h1w { display: flex; align-items: center; gap: 14px; margin-top: 8px; } .h1w h1 { margin: 0; }
@@ -140,7 +141,8 @@
     .op p { margin: 0 0 10px; } .op p:last-child { margin-bottom: 0; }
     .op.parents { border-left-color: var(--patina); }
     .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
-    .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; } .more a { color: var(--patina); text-underline-offset: 3px; }
+    /* «Ещё школы / прокаты»: строки высотой ~40px, чтобы пальцем попадать в нужную (WEB-129). */
+    .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; } .more a { display: block; padding: 9px 0; color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
     /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
     .guide { max-width: 860px; }
@@ -219,7 +221,7 @@
         <span class="pills"><span class="pill">Французская</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="4950" data-fmax="6685"><a href="#s-morfosis-limassol">
-        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis</b></span><span class="fee">начальная €495–595 в месяц, средняя €5 965–6 685</span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis</b></span><span class="fee long">начальная €495–595 в месяц, средняя €5 965–6 685</span></span>
         <span class="where">Лимассол, Лимассол и Колосси · 6–18 лет</span>
         <span class="pills"><span class="pill">Российская</span></span>
       </a></li>
@@ -234,7 +236,7 @@
         <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="3300" data-fmax="9300"><a href="#s-st-marys-school-limassol">
-        <span class="top"><span class="nmw"><span class="lg mono" style="background:#1F5FA3;width:40px;height:40px" aria-hidden="true">SM</span><b>St Mary&#39;s School / Agia Maria</b></span><span class="fee">начальная €2 600–3 100 за четверть, средняя €3 300–3 600</span></span>
+        <span class="top"><span class="nmw"><span class="lg mono" style="background:#1F5FA3;width:40px;height:40px" aria-hidden="true">SM</span><b>St Mary&#39;s School / Agia Maria</b></span><span class="fee long">начальная €2 600–3 100 за четверть, средняя €3 300–3 600</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
         <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span></span>
       </a></li>
@@ -249,7 +251,7 @@
         <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="19" data-prog="ib montessori" data-lang="en" data-fmin="9650" data-fmax="18550"><a href="#s-island-private-school">
-        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/island-private-school.png" alt="" width="40" height="40" loading="lazy"><b>The Island Private School</b></span><span class="fee">€9 650–18 550 <small>в год</small></span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/island-private-school.png" alt="" width="40" height="40" loading="lazy"><b>The Island Private School</b></span><span class="fee long">€9 650–18 550 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 3–19 лет · пансион</span>
         <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
@@ -259,7 +261,7 @@
         <span class="pills"><span class="pill">Британская</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="ib" data-lang="en ru" data-fmin="16000" data-fmax="17500"><a href="#s-trinity-private-school">
-        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/trinity-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Trinity Private School</b></span><span class="fee">€1 600–1 750 в месяц</span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/trinity-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Trinity Private School</b></span><span class="fee long">€1 600–1 750 в месяц</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
         <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
@@ -359,7 +361,7 @@
         <span class="pills"><span class="pill">Британская</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="19" data-prog="british ib" data-lang="en" data-fmin="6500" data-fmax="9650"><a href="#s-the-junior-and-senior-school">
-        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/the-junior-and-senior-school.png" alt="" width="40" height="40" loading="lazy"><b>The Junior and Senior School (TJS)</b></span><span class="fee">€6 500–9 650 <small>в год</small></span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/the-junior-and-senior-school.png" alt="" width="40" height="40" loading="lazy"><b>The Junior and Senior School (TJS)</b></span><span class="fee long">€6 500–9 650 <small>в год</small></span></span>
         <span class="where">Никосия, Никосия и Латсия · 3–19 лет</span>
         <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span></span>
       </a></li>
@@ -404,7 +406,7 @@
         <span class="pills"><span class="pill">Британская</span></span>
       </a></li>
       <li data-city="paphos" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="4950" data-fmax="7150"><a href="#s-morfosis-paphos">
-        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis — Пафос</b></span><span class="fee">€495–715 в месяц</span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="https://citycompas.com/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis — Пафос</b></span><span class="fee long">€495–715 в месяц</span></span>
         <span class="where">Пафос · 6–18 лет</span>
         <span class="pills"><span class="pill">Российская</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
