@@ -160,6 +160,9 @@ const facts = (e) => [
 ].filter(([, v]) => v);
 
 const isLong = (e) => !!e.end_date && e.end_date !== e.date;
+// «Главное» — приоритет 1, но без того, что идёт дольше недели (рождественские деревни и парки, выставки на месяц):
+// иначе они сидят в главном весь сезон (решение владельца 05.12, DEC-W99). На своих страницах и в списке они остаются.
+const isPick = (e) => (e.priority ?? 3) === 1 && !(isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 // Метки на плитке (как «бесплатно» и «сегодня» на больших афишах): только когда это прямо сказано в данных события.
 const isFree = (e) => (e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
   : /бесплатн|вход свободный|free entry/i.test(e.summary ?? '') && !/€/.test(e.summary ?? ''));
@@ -676,9 +679,9 @@ ${proto ? PROTO_CSS : ''}  </style>
       </div>
     </div>
 
-    <section class="picks${list.some((e) => (e.priority ?? 3) === 1) ? ' pending" ' : '" hidden '}id="picks" aria-labelledby="picks-h">
+    <section class="picks${list.some(isPick) ? ' pending" ' : '" hidden '}id="picks" aria-labelledby="picks-h">
       <div class="lhead"><h2 id="picks-h">Главное</h2><span id="picks-when"></span></div>
-      <div class="strip" id="pcs">${list.filter((e) => (e.priority ?? 3) === 1).map(pickCard).join('')}
+      <div class="strip" id="pcs">${list.filter(isPick).map(pickCard).join('')}
       </div>
     </section>
 
