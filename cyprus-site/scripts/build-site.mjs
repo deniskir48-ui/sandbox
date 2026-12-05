@@ -135,6 +135,22 @@ const GROUPS = [
   { t: 'g-active', label: 'Спорт и туры', icon: 'mountain', types: ['sport', 'tour'] },
   { t: 'g-other', label: 'Другое', icon: 'pin', types: ['other'] },
 ];
+// Подборки афиши (WEB-128, DEC-W100): кнопки «Что» на афише, можно несколько сразу (событие должно быть во всех выбранных).
+// Событие попадает в подборки по виду и словам в названии, описании и возрасте; поле collections в файле события заменяет правила.
+const COLLECTIONS = [
+  { t: 'deti', label: 'Детям', icon: 'kids', test: (e, x) => e.type === 'kids' || /детск|для детей|семейн|family|kids|children|ёлк|малыш/i.test(x) || /дет|семь|\d+\s*[–-]\s*1[0-2]\b/i.test(e.age ?? '') },
+  { t: 'music', label: 'Концерты и музыка', icon: 'concert', test: (e, x) => e.type === 'concert' || /концерт|оркестр|джаз|jazz|\blive\b|музыкальн|опер[аы]\b|candlelight/i.test(x) },
+  { t: 'stage', label: 'Театр, кино и стендап', icon: 'ticket', test: (e, x) => ['theatre', 'standup', 'cinema'].includes(e.type) || /спектакл|театр|балет|мюзикл|стендап|stand-?up|фильм|кино/i.test(x) },
+  { t: 'expo', label: 'Выставки', icon: 'star', test: (e, x) => e.type === 'exhibition' || /выставк|exhibition|галере/i.test(x) },
+  { t: 'party', label: 'Вечеринки и клубы', icon: 'people', test: (e, x) => e.type === 'party' || /вечеринк|(?<!after)(?<!after-)(?<!after )party|\bdj\b|диджей|клубн/i.test(x) },
+  { t: 'learn', label: 'Мастер-классы', icon: 'workshop', test: (e, x) => e.type === 'workshop' || /мастер-класс|workshop|воркшоп/i.test(x) },
+  { t: 'active', label: 'Спорт и активность', icon: 'mountain', test: (e, x) => e.type === 'sport' || /йог|yoga|пилатес|забег|\brun\b|марафон|турнир|матч|фитнес|хайк|трекинг|танцевальн[а-я]* класс|dance class/i.test(x) },
+  { t: 'tours', label: 'Экскурсии и прогулки', icon: 'pin', test: (e, x) => e.type === 'tour' || /экскурси|прогулк|walk|guided tour|поход\b/i.test(x) },
+  { t: 'food', label: 'Еда и вино', icon: 'holiday', test: (e, x) => /дегустац|гастро|ужин|бранч|brunch|wine|вин[оа]\b|винн|кулинар|фуд|food|кофе|coffee|сыр/i.test(x) },
+  { t: 'markets', label: 'Ярмарки и маркеты', icon: 'market', test: (e, x) => /ярмарк|маркет|market|базар|bazaar|bazar|pop-up|блошин/i.test(x) },
+  { t: 'talks', label: 'Лекции и встречи', icon: 'book', test: (e, x) => e.type === 'talk' || /лекци|нетворкинг|networking|дискусси|книжн[а-я]* клуб|book club|конференц|семинар|summit|саммит/i.test(x) },
+];
+const collectionsOf = (e) => e.collections ?? COLLECTIONS.filter((c) => c.test(e, `${e.display_title ?? ''} ${e.title} ${e.summary ?? ''}`)).map((c) => c.t);
 // На плитке — коротко, чтобы помещалось в строку; полностью — в карточке события.
 const TYPE_SHORT = { tour: 'Экскурсия', talk: 'Лекция, встреча' };
 const groupOf = (e) => GROUPS.find((g) => g.types.includes(e.type)) ?? GROUPS[GROUPS.length - 1];
@@ -234,6 +250,7 @@ const AFISHA = {
   // Знакомства (DEC-W85) — только на своей странице.
   events: ALL.filter((e) => !tags(e).includes('dating')),
   kinds: GROUPS,
+  collections: true,
   kindOf: (e) => groupOf(e).t,
   typeOf: (e, full) => (!full && TYPE_SHORT[e.type]) || EVENT_TYPES[e.type] || 'Другое',
   iconOf: (e) => groupOf(e).icon,
@@ -293,6 +310,7 @@ const PROTO_CSS = `
     .tabs a[aria-current] { background: var(--text); color: #fff; }
     h1 { font-weight: 700; font-size: clamp(1.9rem, 6.4vw, 2.7rem); letter-spacing: -.005em; line-height: 1; }
     .back { display: inline-block; margin: 0 0 10px; color: var(--muted); font-weight: 600; text-decoration: none; } .back:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+    .chip small.n { color: var(--muted); font-weight: 500; margin-left: 2px; } .chip[aria-pressed="true"] small.n { color: inherit; opacity: .75; } .chip.zero { opacity: .42; }
     .lead { margin: 12px 0 0; color: var(--muted); max-width: 62ch; font-size: 1rem; line-height: 1.5; }
     .after { margin: 22px 0 0; color: var(--muted); } .after a { color: var(--text); text-underline-offset: 3px; }
     .tb-brand { font-family: "Onest", system-ui, sans-serif; font-weight: 700; }
@@ -374,6 +392,7 @@ const XMAS_ARTIFACT = XMAS.artifactUrl;
 function buildPage(cfg, { artifact = false, proto = true } = {}) {
   const list = [...cfg.events].sort((a, b) => (a.priority ?? 3) - (b.priority ?? 3) || key(a).localeCompare(key(b)));
   const kinds = cfg.kinds.map((k) => ({ ...k, n: list.filter((e) => cfg.kindOf(e) === k.t).length })).filter((k) => k.n);
+  const cols = cfg.collections ? COLLECTIONS.map((c) => ({ ...c, n: list.filter((e) => collectionsOf(e).includes(c.t)).length })).filter((c) => c.n) : null;
   // Районы для фильтра: где есть события, по их числу; порядок при равенстве — как в regions.json.
   const regCount = new Map();
   for (const e of list) for (const r of regionsOfEvent(e)) regCount.set(r, (regCount.get(r) ?? 0) + 1);
@@ -382,7 +401,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
 
   // Атрибуты для фильтров — одни и те же у плитки списка и у карточки «Главного».
-  const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}" data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${!isLong(e) && e.end_time ? ` data-et="${e.end_time}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
+  const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${!isLong(e) && e.end_time ? ` data-et="${e.end_time}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
   const tagsOf = (e) => (isFree(e) || isRu(e) ? `<span class="ev-tags">${isFree(e) ? '<span class="tag free">Бесплатно</span>' : ''}${isRu(e) ? '<span class="tag ru">На русском</span>' : ''}</span>` : '');
   const card = (e) => `
         <li ${attrs(e)}>
@@ -670,7 +689,8 @@ ${proto ? PROTO_CSS : ''}  </style>
         <button type="button" class="chip x" id="clear" aria-label="Сбросить фильтры" hidden>× Сбросить</button>
         <label class="chip pick">${svg('pin')}<span class="pick-t">Весь Кипр</span>${CHEV}<select id="f-reg" aria-label="Где"><option value="">Весь Кипр</option>${regions.map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join('')}</select></label>${toggles.free ? `
         <button type="button" class="chip tg" id="f-free" aria-pressed="false">Бесплатно</button>` : ''}
-        <span class="sep" aria-hidden="true"></span>${kinds.map((k) => `
+        <span class="sep" aria-hidden="true"></span>${cols ? cols.map((c) => `
+        <button type="button" class="chip" data-c="${c.t}" aria-pressed="false">${svg(c.icon)}${esc(c.label)}<small class="n"></small></button>`).join('') : kinds.map((k) => `
         <button type="button" class="chip" data-k="${k.t}" data-kind="${k.t}" aria-pressed="false">${svg(k.icon)}${esc(k.label)}</button>`).join('')}
       </div>
       <div class="cal" id="cal" role="dialog" aria-label="Выберите дату" hidden>
@@ -691,6 +711,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       <ul class="evs" id="evs">${list.map(card).join('')}
       </ul>
       <button type="button" class="more" id="more" hidden></button>
+      <button type="button" class="more" id="all" hidden></button>
       <p class="empty" id="empty" hidden>Ничего не нашлось. <button type="button" id="reset">Сбросить фильтры</button></p>
     </div>${cfg.after ? `
     <p class="after">${cfg.after}</p>` : ''}
@@ -813,10 +834,15 @@ ${proto ? PROTO_CSS : ''}  </style>
       // Календарь — значком, как поиск; когда выбран день — на кнопке его дата.
       var other = chip('pick', ICONS.calendar + '<span></span>', 'cal-b', 'Выбрать дату');
 
-      var state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false }, shown = 0;
+      var LAYERS = ${!!cfg.collections}, state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }, shown = 0;
+      // Подборки из адреса: ?c=deti,stage (WEB-128).
+      try { var qc = new URLSearchParams(location.search).get('c'); if (qc) state.cs = qc.split(',').filter(Boolean); } catch (e) {}
       var openOn = function (n, x) { return n.dataset.days ? n.dataset.days.split(' ').indexOf(x) >= 0 : n.dataset.start <= x && x <= n.dataset.end; };
       var match = function (n, s) {
         if (s.kind && n.dataset.kind !== s.kind) return false;
+        if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.dataset.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
+        // Без подборки и поиска на афише — главное и интересное (приоритет 1–2); остальное — по кнопке «Показать все» (WEB-128).
+        if (LAYERS && !s.all && !(s.cs && s.cs.length) && !s.q && +(n.dataset.prio || 3) >= 3) return false;
         if (s.reg && n.dataset.reg.split('|').indexOf(s.reg) < 0) return false;
         if (s.free && !n.dataset.free) return false;
         if (s.ru && !n.dataset.ru) return false;
@@ -828,10 +854,17 @@ ${proto ? PROTO_CSS : ''}  </style>
       var regSel = el('f-reg');
       // Районы без событий (после того как прошедшее убрано) не показываем.
       all('#f-reg option').forEach(function (o) { if (o.value && !items.some(function (li) { return li.dataset.reg.split('|').indexOf(o.value) >= 0; })) o.remove(); });
-      var any = function () { return !!(state.v || state.reg || state.kind || state.q || state.free || state.ru); };
+      var any = function () { return !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length || state.all); };
       function sync() {
         all('#days .chip[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.v || (b === other && state.v.indexOf('x:') === 0))); });
         all('#opts .chip[data-k]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.k === state.kind)); });
+        // У каждой подборки — сколько событий будет, если её нажать (вместе с уже выбранным); где ноль — кнопка бледная.
+        all('#opts .chip[data-c]').forEach(function (b) {
+          var on = state.cs.indexOf(b.dataset.c) >= 0, s2 = Object.assign({}, state, { cs: on ? state.cs : state.cs.concat(b.dataset.c) });
+          var n = items.filter(function (li) { return match(li, s2); }).length;
+          b.setAttribute('aria-pressed', String(on)); b.querySelector('.n').textContent = n; b.classList.toggle('zero', !n && !on);
+        });
+        try { history.replaceState(history.state, '', location.pathname + (state.cs.length ? '?c=' + state.cs.join(',') : '') + location.hash); } catch (e) {}
         var pl = regSel.parentNode; pl.querySelector('.pick-t').textContent = regSel.value || 'Весь Кипр'; pl.classList.toggle('on', !!regSel.value);
         if (el('f-free')) el('f-free').setAttribute('aria-pressed', String(state.free));
         el('q-clear').hidden = !el('f-q').value;
@@ -887,7 +920,10 @@ ${proto ? PROTO_CSS : ''}  </style>
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Показать ещё ' + Math.min(rest, page());
         el('empty').hidden = vis.length > 0;
-        el('list-h').textContent = any() ? 'Нашлось' : 'Все события';
+        el('list-h').textContent = any() ? 'Нашлось' : LAYERS ? 'Интересное' : 'Все события';
+        // «Показать все события»: сколько скрыто слоями (приоритет 3–4) при тех же фильтрах.
+        if (LAYERS) { var hid = state.all || state.cs.length || state.q ? 0 : items.filter(function (li) { return match(li, Object.assign({}, state, { all: true })); }).length - vis.length;
+          el('all').hidden = !hid || !more.hidden; el('all').textContent = 'Показать все события: ещё ' + hid; }
         el('count').textContent = vis.length + ' ' + plural(vis.length, 'событие', 'события', 'событий');
         // «Главное»: первый приоритет по тем же фильтрам, ближайшее первым; без выбранного дня — на неделю вперёд.
         // Если событий и так мало, подборка только повторила бы список — тогда её нет.
@@ -979,8 +1015,13 @@ ${proto ? PROTO_CSS : ''}  </style>
       document.addEventListener('click', function (e) { if (!cal.hidden && !cal.contains(e.target) && !other.contains(e.target)) closeCal(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !cal.hidden) { closeCal(); other.focus(); } });
       el('more').addEventListener('click', function () { shown += page(); render(true); });
+      el('all').addEventListener('click', function () { state.all = true; sync(); render(true); });
+      el('opts').addEventListener('click', function (e) {
+        var b = e.target.closest('.chip[data-c]'); if (!b) return;
+        var i = state.cs.indexOf(b.dataset.c); if (i >= 0) state.cs.splice(i, 1); else state.cs.push(b.dataset.c); apply();
+      });
       function resetAll() {
-        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false };
+        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false };
         regSel.value = ''; qIn.value = ''; other.querySelector('span').textContent = ''; sRow.hidden = true; tbS.setAttribute('aria-expanded', 'false');
         closeCal(); sync(); render();
       }

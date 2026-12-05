@@ -266,6 +266,7 @@
     .tabs a[aria-current] { background: var(--text); color: #fff; }
     h1 { font-weight: 700; font-size: clamp(1.9rem, 6.4vw, 2.7rem); letter-spacing: -.005em; line-height: 1; }
     .back { display: inline-block; margin: 0 0 10px; color: var(--muted); font-weight: 600; text-decoration: none; } .back:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+    .chip small.n { color: var(--muted); font-weight: 500; margin-left: 2px; } .chip[aria-pressed="true"] small.n { color: inherit; opacity: .75; } .chip.zero { opacity: .42; }
     .lead { margin: 12px 0 0; color: var(--muted); max-width: 62ch; font-size: 1rem; line-height: 1.5; }
     .after { margin: 22px 0 0; color: var(--muted); } .after a { color: var(--text); text-underline-offset: 3px; }
     .tb-brand { font-family: "Onest", system-ui, sans-serif; font-weight: 700; }
@@ -3227,6 +3228,7 @@
         </li>
       </ul>
       <button type="button" class="more" id="more" hidden></button>
+      <button type="button" class="more" id="all" hidden></button>
       <p class="empty" id="empty" hidden>Ничего не нашлось. <button type="button" id="reset">Сбросить фильтры</button></p>
     </div>
 
@@ -3348,10 +3350,15 @@
       // Календарь — значком, как поиск; когда выбран день — на кнопке его дата.
       var other = chip('pick', ICONS.calendar + '<span></span>', 'cal-b', 'Выбрать дату');
 
-      var state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false }, shown = 0;
+      var LAYERS = false, state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }, shown = 0;
+      // Подборки из адреса: ?c=deti,stage (WEB-128).
+      try { var qc = new URLSearchParams(location.search).get('c'); if (qc) state.cs = qc.split(',').filter(Boolean); } catch (e) {}
       var openOn = function (n, x) { return n.dataset.days ? n.dataset.days.split(' ').indexOf(x) >= 0 : n.dataset.start <= x && x <= n.dataset.end; };
       var match = function (n, s) {
         if (s.kind && n.dataset.kind !== s.kind) return false;
+        if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.dataset.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
+        // Без подборки и поиска на афише — главное и интересное (приоритет 1–2); остальное — по кнопке «Показать все» (WEB-128).
+        if (LAYERS && !s.all && !(s.cs && s.cs.length) && !s.q && +(n.dataset.prio || 3) >= 3) return false;
         if (s.reg && n.dataset.reg.split('|').indexOf(s.reg) < 0) return false;
         if (s.free && !n.dataset.free) return false;
         if (s.ru && !n.dataset.ru) return false;
@@ -3363,10 +3370,17 @@
       var regSel = el('f-reg');
       // Районы без событий (после того как прошедшее убрано) не показываем.
       all('#f-reg option').forEach(function (o) { if (o.value && !items.some(function (li) { return li.dataset.reg.split('|').indexOf(o.value) >= 0; })) o.remove(); });
-      var any = function () { return !!(state.v || state.reg || state.kind || state.q || state.free || state.ru); };
+      var any = function () { return !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length || state.all); };
       function sync() {
         all('#days .chip[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.v || (b === other && state.v.indexOf('x:') === 0))); });
         all('#opts .chip[data-k]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.k === state.kind)); });
+        // У каждой подборки — сколько событий будет, если её нажать (вместе с уже выбранным); где ноль — кнопка бледная.
+        all('#opts .chip[data-c]').forEach(function (b) {
+          var on = state.cs.indexOf(b.dataset.c) >= 0, s2 = Object.assign({}, state, { cs: on ? state.cs : state.cs.concat(b.dataset.c) });
+          var n = items.filter(function (li) { return match(li, s2); }).length;
+          b.setAttribute('aria-pressed', String(on)); b.querySelector('.n').textContent = n; b.classList.toggle('zero', !n && !on);
+        });
+        try { history.replaceState(history.state, '', location.pathname + (state.cs.length ? '?c=' + state.cs.join(',') : '') + location.hash); } catch (e) {}
         var pl = regSel.parentNode; pl.querySelector('.pick-t').textContent = regSel.value || 'Весь Кипр'; pl.classList.toggle('on', !!regSel.value);
         if (el('f-free')) el('f-free').setAttribute('aria-pressed', String(state.free));
         el('q-clear').hidden = !el('f-q').value;
@@ -3422,7 +3436,10 @@
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Показать ещё ' + Math.min(rest, page());
         el('empty').hidden = vis.length > 0;
-        el('list-h').textContent = any() ? 'Нашлось' : 'Все события';
+        el('list-h').textContent = any() ? 'Нашлось' : LAYERS ? 'Интересное' : 'Все события';
+        // «Показать все события»: сколько скрыто слоями (приоритет 3–4) при тех же фильтрах.
+        if (LAYERS) { var hid = state.all || state.cs.length || state.q ? 0 : items.filter(function (li) { return match(li, Object.assign({}, state, { all: true })); }).length - vis.length;
+          el('all').hidden = !hid || !more.hidden; el('all').textContent = 'Показать все события: ещё ' + hid; }
         el('count').textContent = vis.length + ' ' + plural(vis.length, 'событие', 'события', 'событий');
         // «Главное»: первый приоритет по тем же фильтрам, ближайшее первым; без выбранного дня — на неделю вперёд.
         // Если событий и так мало, подборка только повторила бы список — тогда её нет.
@@ -3514,8 +3531,13 @@
       document.addEventListener('click', function (e) { if (!cal.hidden && !cal.contains(e.target) && !other.contains(e.target)) closeCal(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !cal.hidden) { closeCal(); other.focus(); } });
       el('more').addEventListener('click', function () { shown += page(); render(true); });
+      el('all').addEventListener('click', function () { state.all = true; sync(); render(true); });
+      el('opts').addEventListener('click', function (e) {
+        var b = e.target.closest('.chip[data-c]'); if (!b) return;
+        var i = state.cs.indexOf(b.dataset.c); if (i >= 0) state.cs.splice(i, 1); else state.cs.push(b.dataset.c); apply();
+      });
       function resetAll() {
-        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false };
+        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false };
         regSel.value = ''; qIn.value = ''; other.querySelector('span').textContent = ''; sRow.hidden = true; tbS.setAttribute('aria-expanded', 'false');
         closeCal(); sync(); render();
       }
