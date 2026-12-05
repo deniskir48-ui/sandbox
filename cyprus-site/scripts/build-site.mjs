@@ -173,8 +173,18 @@ const facts = (e) => [
   ['Часы', e.hours], ['Стоимость', e.price], ['Язык', e.language], ['Возраст', e.age], ['Запись', e.booking, e.booking_url],
   // Ссылка на анонс или организатора — строкой в фактах (DEC-W85), без отдельной кнопки.
   ['Подробнее', e.info_url && new URL(e.info_url).hostname.replace(/^www\./, ''), e.info_url],
-].filter(([, v]) => v);
+  linkRow(e),
+].filter((r) => r && r[1]);
 
+// Ссылка события (ticket_url или первый источник): «Билеты», если это сайт продажи, иначе «Подробнее»; адрес сайта виден (DEC-W104).
+// Не повторяем ссылку, которая уже стоит в «Запись» или «Подробнее».
+const SELLERS = /(^|\.)(soldout\.com\.cy|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
+const linkRow = (e) => {
+  const u = e.ticket_url ?? e.sources?.[0]?.url;
+  if (!u || u === e.booking_url || u === e.info_url) return null;
+  let host; try { host = new URL(u).hostname.replace(/^www\./, ''); } catch { return null; }
+  return [SELLERS.test(host) ? 'Билеты' : 'Подробнее', host, u];
+};
 const isLong = (e) => !!e.end_date && e.end_date !== e.date;
 // «Главное» — приоритет 1, но без того, что идёт дольше недели (рождественские деревни и парки, выставки на месяц):
 // иначе они сидят в главном весь сезон (решение владельца 05.12, DEC-W99). На своих страницах и в списке они остаются.
@@ -1229,6 +1239,9 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
     .home ~ footer { max-width: 1040px; }` });
   const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
   const picks = ALL.filter((e) => !tags(e).includes('dating') && isPick(e)).sort((a, b) => key(a).localeCompare(key(b)));
+  // Видимые сразу — по дате сборки (сборка каждую ночь, DEC-W103), чтобы при загрузке ничего не прыгало; скрипт сверяет с сегодняшней датой.
+  const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), H7 = new Date(Date.parse(TODAY) + 7 * 864e5).toISOString().slice(0, 10);
+  const shownNow = new Set(picks.filter((e) => (e.end_date ?? e.date) >= TODAY && e.date <= H7).slice(0, 6).map((e) => e.id));
   const until = (list) => list.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
   const schools = loadSchools();
   const guide = [
@@ -1250,7 +1263,7 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="${AFISHA.path}">Вся афиша →</a></div>
       <ul class="hpicks" id="hp">${picks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}" hidden><a href="${AFISHA.path}${e.id.slice(2)}/">
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${AFISHA.path}${e.id.slice(2)}/">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(AFISHA.typeOf(e, false))}</span>
           <b>${esc(e.display_title ?? e.title)}</b>
           <span class="w">${esc(dateShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(e.city)}</span>
