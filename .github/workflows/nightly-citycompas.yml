@@ -1,0 +1,27 @@
+# Ночная пересборка citycompas.com (WEB-106, DEC-W103). Расписание GitHub запускается только из основной ветки,
+# поэтому файл лежит в main, а сайт берётся из рабочей ветки ccr-0513f59b-8n490q и собирается тем же способом,
+# что в .github/workflows/deploy-citycompas.yml: прошедшие события уходят с афиши, из страниц событий и карты сайта.
+name: Nightly rebuild citycompas.com
+on:
+  schedule:
+    - cron: '20 22 * * *'   # 00:20 на Кипре зимой (UTC+2), 01:20 летом
+  workflow_dispatch:
+concurrency: { group: deploy-citycompas, cancel-in-progress: false }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: cyprus-site } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: ccr-0513f59b-8n490q }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: cyprus-site/package-lock.json }
+      - run: npm ci --no-audit --no-fund
+      - name: Build
+        run: node scripts/build-site.mjs
+      - name: Deploy to Cloudflare Pages (production)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@3.114.17 pages deploy standalone/site --project-name citycompas --branch main --commit-hash "$(git rev-parse HEAD)" --commit-message "Ночная пересборка $(date -u +%F)"
