@@ -173,7 +173,12 @@
     .pc-title { font-family: var(--display); font-weight: 700; font-size: 1.04rem; line-height: 1.28; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-why { color: #cfdae7; font-size: .88rem; line-height: 1.42; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-foot { margin-top: auto; display: grid; gap: 2px; padding-top: 4px; }
-    @media (min-width: 900px) { .picks .strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: visible; margin-inline: 0; padding-inline: 0; } .pc { width: auto; } }
+    /* На компьютере «Главное» — тоже лента по три карточки со стрелками (раньше сетка из 6, остальное было не долистать). */
+    @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pc { width: calc((100% - 20px) / 3); } }
+    .picks .lhead { justify-content: flex-start; gap: 12px; } #picks-when { margin-left: auto; }
+    .pk-nav { display: none; gap: 6px; } @media (min-width: 900px) { .pk-nav { display: inline-flex; } }
+    .pk-nav button { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 1.1rem/1 var(--body); cursor: pointer; }
+    .pk-nav button:disabled { opacity: .35; cursor: default; }
     .ev-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
     .tag { font-size: .72rem; font-weight: 700; line-height: 1.5; padding: 1px 7px; border-radius: 999px; background: color-mix(in srgb, var(--ok) 15%, transparent); color: var(--ok); }
     .tag.ru { background: color-mix(in srgb, var(--sky) 15%, transparent); color: var(--sky); }
@@ -381,7 +386,7 @@
     </div>
 
     <section class="picks" hidden id="picks" aria-labelledby="picks-h">
-      <div class="lhead"><h2 id="picks-h">Главное</h2><span id="picks-when"></span></div>
+      <div class="lhead"><h2 id="picks-h">Главное</h2><span id="picks-when"></span><span class="pk-nav"><button type="button" id="pk-prev" aria-label="Назад">‹</button><button type="button" id="pk-next" aria-label="Дальше">›</button></span></div>
       <div class="strip" id="pcs">
       </div>
     </section>
@@ -912,12 +917,12 @@
           var horizon = plus(today, 7);
           var top = pcs.filter(function (n) { return match(n, state) && (state.days || effDay(n) <= horizon); })
             .sort(function (a, b) { var x = dateKey(a), y = dateKey(b); return x < y ? -1 : x > y ? 1 : 0; });
-          var cap = wide() ? 6 : 10, showPicks = vis.length > 12 && top.length >= 3 && !state.q;
+          var cap = 15, showPicks = vis.length > 12 && top.length >= 3 && !state.q;
           pcs.forEach(function (n) { n.hidden = true; });
           top.forEach(function (n, i) { n.hidden = i >= cap; el('pcs').appendChild(n); });
           el('picks').hidden = !showPicks; el('picks').classList.remove('pending');
           el('picks-when').textContent = periodText();
-          el('pcs').scrollLeft = 0;
+          el('pcs').scrollLeft = 0; pkNav();
         }
         equalize();
       }
@@ -996,6 +1001,10 @@
       document.addEventListener('click', function (e) { if (!cal.hidden && !cal.contains(e.target) && !other.contains(e.target)) closeCal(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !cal.hidden) { closeCal(); other.focus(); } });
       el('more').addEventListener('click', function () { shown += page(); render(true); });
+      // Стрелки «Главного» на компьютере: листают на ширину ленты, у края гаснут.
+      function pkNav() { var s = el('pcs'); el('pk-prev').disabled = s.scrollLeft < 4; el('pk-next').disabled = s.scrollLeft + s.clientWidth >= s.scrollWidth - 4; }
+      el('pcs').addEventListener('scroll', function () { pkNav(); }, { passive: true });
+      ['prev', 'next'].forEach(function (k, i) { el('pk-' + k).addEventListener('click', function () { var s = el('pcs'); s.scrollBy({ left: (i ? 1 : -1) * s.clientWidth, behavior: 'smooth' }); }); });
       el('all').addEventListener('click', function () { state.all = true; sync(); render(true); });
       el('opts').addEventListener('click', function (e) {
         var b = e.target.closest('.chip[data-c]'); if (!b) return;
