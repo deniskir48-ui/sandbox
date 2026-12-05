@@ -138,7 +138,7 @@ export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
   // Верхняя полоса и подвал — те же разделы, что на афише; в артефакте ссылки ведут на сайт.
   const shell = (current, artifact) => ({
     top: `<nav class="topbar" aria-label="Разделы">
-    <a class="tb-brand" aria-label="City Compas" href="${artifact ? (nav[0].art ? `${nav[0].art}" target="_blank" rel="noopener` : `${SITE_URL}/cyprus/afisha/`) : '/cyprus/afisha/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
+    <a class="tb-brand" aria-label="City Compas" href="${artifact ? (nav[0].art ? `${nav[0].art}" target="_blank" rel="noopener` : `${SITE_URL}/`) : '/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
     <div class="tabs">${nav.map((n) => `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}"${n.path === current ? ' aria-current="page"' : ''}>${svg(n.icon)}${esc(n.tab)}</a>`).join('')}</div>
   </nav>`,
     foot: `<footer>

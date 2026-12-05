@@ -674,7 +674,7 @@ ${proto ? PROTO_CSS : ''}  </style>
   ${sprite(list.map(cfg.iconOf))}
   <div class="wrap" lang="ru">
   <nav class="topbar" aria-label="Разделы">
-    <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : AFISHA.path}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
+    <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : '/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
     <div class="tabs">${NAV.map((p) => p === cfg || p === cfg.navAs
       ? `<a href="${p === cfg ? '#' : p.path}" aria-current="page" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`
       : `<a href="${artifact ? (p.artifactUrl ?? SITE_URL + p.path) + '" target="_blank" rel="noopener' : p.path}" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`).join('')}</div>
@@ -1196,8 +1196,102 @@ const { buildJapan } = await import('./build-japan.mjs');
 const japanLive = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive } });
+// Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
+// Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
+{
+  const { pageKit, CSS: ART_CSS, loadArticles } = await import('./build-articles.mjs');
+  const { loadSchools } = await import('./build-schools.mjs');
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, css: ART_CSS + `
+    .home { max-width: 1040px; margin: 0 auto; padding-top: 18px; }
+    .home h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); } .home .sub { margin: 10px 0 0; font-size: 1.1rem; color: var(--muted); max-width: 46ch; }
+    .home h2 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.05; margin: 0; }
+    .hsec { margin-top: 38px; } .hhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .hhead a { color: var(--patina); font-weight: 600; text-underline-offset: 3px; white-space: nowrap; }
+    .hpicks { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; list-style: none; padding: 0; margin: 0; }
+    .hpicks li[hidden] { display: none; }
+    @media (max-width: 640px) { .hpicks { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+      .hpicks li { flex: none; width: 78vw; scroll-snap-align: start; } .hhead h2 { font-size: 1.5rem; } .home .hcols { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); } .home .hcols a { flex: none; } }
+    .hpicks a { display: flex; flex-direction: column; gap: 8px; height: 100%; box-sizing: border-box; padding: 16px; background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; color: inherit; text-decoration: none; }
+    .hpicks a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .hpicks .k { display: inline-flex; align-items: center; gap: 6px; color: var(--copper); font-weight: 600; font-size: .9rem; } .hpicks .k .ic { width: 16px; height: 16px; }
+    .hpicks b { font: 700 1.3rem/1.1 var(--display); } .hpicks .w { margin-top: auto; color: var(--muted); font-size: .92rem; }
+    .hcols { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .hcols a { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-weight: 600; font-size: .92rem; text-decoration: none; }
+    .hcols a .ic { width: 16px; height: 16px; color: var(--patina); } .hcols a:hover { border-color: var(--text); }
+    .hban { display: grid; gap: 10px; } .hban a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
+    .hban a[hidden] { display: none; } .hban b { display: block; font: 700 1.35rem/1.1 var(--display); } .hban small { color: #c9d3dc; } .hban .ic { width: 28px; height: 28px; color: #6fe3a5; flex: none; }
+    .hban a.dating .ic { color: #ff9ec4; } .hban .go { margin-left: auto; font-size: 1.3rem; }
+    .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
+    .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
+    .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
+    .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
+    .home ~ footer { max-width: 1040px; }` });
+  const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
+  const picks = ALL.filter((e) => !tags(e).includes('dating') && isPick(e)).sort((a, b) => key(a).localeCompare(key(b)));
+  const until = (list) => list.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
+  const schools = loadSchools();
+  const guide = [
+    { href: '/cyprus/guide/car-rental/', title: 'Аренда авто', text: rentalsLive['car-rental'].text, label: rentalsLive['car-rental'].label },
+    { href: '/cyprus/guide/private-schools/', title: 'Частные школы', text: 'Программа, возраст, язык обучения и плата на 2026/27', label: `${schools.length} ${plural(schools.length, 'школа', 'школы', 'школ')}` },
+    { href: '/cyprus/guide/japan-import/', title: 'Заказ машины из Японии', text: japanLive['japan-import'].text, label: japanLive['japan-import'].label },
+  ];
+  const arts = loadArticles().filter((a) => !a.path && a.listed !== false).slice(0, 3);
+  const s0 = shell('/', false), url = `${SITE_URL}/`;
+  const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'ru' },
+    { '@context': 'https://schema.org', '@type': 'Organization', name: SITE_NAME, url, logo: `${SITE_URL}/favicon.svg` }];
+  const home = `${head({ title: `${SITE_NAME}: афиша и гид по Кипру на русском`, description: 'Что происходит на Кипре на этой неделе: концерты, спектакли, праздники и события для детей. И проверенные компании: аренда авто, частные школы, заказ машин из Японии.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
+<div class="wrap">
+  ${s0.top}
+  <main class="home">
+    <h1>${esc(SITE_NAME)}</h1>
+    <p class="sub">Афиша и гид по Кипру на русском: что происходит на этой неделе и к кому обратиться.</p>
+
+    <section class="hsec" aria-labelledby="h-week">
+      <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="${AFISHA.path}">Вся афиша →</a></div>
+      <ul class="hpicks" id="hp">${picks.map((e) => `
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}" hidden><a href="${AFISHA.path}${e.id.slice(2)}/">
+          <span class="k">${svg(AFISHA.iconOf(e))}${esc(AFISHA.typeOf(e, false))}</span>
+          <b>${esc(e.display_title ?? e.title)}</b>
+          <span class="w">${esc(dateShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(e.city)}</span>
+        </a></li>`).join('')}
+      </ul>
+      <div class="hcols">${COLLECTIONS.map((c) => `<a href="${AFISHA.path}?c=${c.t}">${svg(c.icon)}${esc(c.label)}</a>`).join('')}</div>
+    </section>
+
+    <section class="hsec hban" aria-label="Сезон">
+      <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="hsec" aria-labelledby="h-guide">
+      <div class="hhead"><h2 id="h-guide">Гид: проверенные компании</h2><a href="${GUIDE.path}">Весь гид →</a></div>
+      <div class="hguide">${guide.map((g) => `<a href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)} →</small></a>`).join('')}</div>
+    </section>
+
+    <section class="hsec" aria-labelledby="h-arts">
+      <div class="hhead"><h2 id="h-arts">Статьи</h2><a href="${ARTICLES.path}">Все статьи →</a></div>
+      <ul class="harts">${arts.map((a) => `<li><a href="${ARTICLES.path}${a.slug}/"><b>${esc(a.title)}</b><span>${esc(a.description)}</span></a></li>`).join('')}</ul>
+    </section>
+  </main>
+  ${s0.foot}
+</div>
+<script>(function () {
+  // Дата на Кипре; «на этой неделе» — то, что идёт сегодня или начнётся в ближайшие 7 дней; первые 6 по дате.
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+  var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
+  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
+  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today; });
+})();</script>
+</body>
+</html>
+`;
+  fs.writeFileSync(path.join(SITE_DIR, 'index.html'), home);
+  console.log(`site/: главная (${picks.length} кандидатов в главное, ${arts.length} статьи)`);
+}
 fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
-  `/ ${AFISHA.path} 302`, `/cyprus ${AFISHA.path} 302`, `/cyprus/ ${AFISHA.path} 302`, `/afisha ${AFISHA.path} 302`, `/afisha/ ${AFISHA.path} 302`,
+  // С 05.12 у сайта своя главная (WEB-127, DEC-W101): «/» больше не пересылается на афишу.
+  '/cyprus / 302', '/cyprus/ / 302', `/afisha ${AFISHA.path} 302`, `/afisha/ ${AFISHA.path} 302`,
   `/christmas ${XMAS.path} 302`, `/christmas/ ${XMAS.path} 302`,
   // Green Points переехали в «Статьи» (DEC-W56): старые адреса пересылают навсегда.
   '/green-points /cyprus/articles/green-points/ 301', '/green-points/ /cyprus/articles/green-points/ 301',
