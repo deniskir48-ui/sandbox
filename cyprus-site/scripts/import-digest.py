@@ -45,6 +45,28 @@ TABLE_TYPES = {"Концерт": "concert", "Театр / шоу": "theatre", "�
                "Вечеринка": "party", "Встреча / лекция": "talk", "Кино / встреча": "cinema", "Выставка": "exhibition",
                "Спорт": "sport", "Стендап": "standup", "Природа / экскурсия": "tour", "Праздник / фестиваль": "festival",
                "Фестиваль / концерт": "festival", "Еда / дегустация": "festival", "Концерт / ужин": "concert"}
+# С 07.12 подписи в колонке другие и составные («Лекция / встреча», «Вечеринка / Концерт / музыка», «Выставка / искусство / Рождество»):
+# берём первое понятное слово слева направо. Иначе вид угадывался по описанию («afterparty» → вечеринка у лекции Хакамады).
+TABLE_WORDS = [("концерт", "concert"), ("музык", "concert"), ("театр", "theatre"), ("шоу", "theatre"), ("мастер-класс", "workshop"),
+               ("ярмарк", "festival"), ("рынок", "festival"), ("вечеринк", "party"), ("лекци", "talk"), ("встреч", "talk"),
+               ("бизнес", "talk"), ("нетворкинг", "talk"), ("книжн", "talk"), ("кино", "cinema"), ("выставк", "exhibition"),
+               ("искусств", "exhibition"), ("спорт", "sport"), ("занятие", "sport"), ("стендап", "standup"), ("комеди", "standup"),
+               ("экскурси", "tour"), ("прогулк", "tour"), ("природ", "tour"), ("фестивал", "festival"), ("праздник", "festival"),
+               ("еда", "festival"), ("дегустац", "festival"), ("танец", "concert"), ("дети", "kids")]
+
+
+def table_type(label):
+    if not label:
+        return None
+    if label in TABLE_TYPES:
+        return TABLE_TYPES[label]
+    for part in re.split(r"\s*/\s*", label.lower()):
+        for word, t in TABLE_WORDS:
+            if part.startswith(word) or word in part:
+                return t
+    return None
+
+
 LANGS = [("русск", "русский"), ("греч", "греческий"), ("англ", "английский"), ("нидерл", "нидерландский")]
 NO_PRICE = re.compile(r"не опубликован|не подтвержд|распродан|уточн|по условиям|по афише|^$", re.I)
 
@@ -73,6 +95,13 @@ EXTRA = ("open_days", "sessions", "hours", "end_time", "price", "language")
 
 def type_of(title, what):
     return next((t for t, rx in week.EXTRA_TYPES + afisha.TYPES if re.search(rx, f"{title} {what}", re.I)), "other")
+
+
+def best_type(title, what, label):
+    """Вид события: правила по названию и описанию, как раньше; если они не узнали вид («other»), берём колонку
+    таблицы. Колонка с 07.12 неточная (стендап там «фестиваль», прогулки — «фестиваль»), поэтому только как запасной вариант."""
+    t = type_of(title, what)
+    return t if t != "other" else (table_type(label) or "other")
 
 
 def main():
@@ -126,10 +155,11 @@ def main():
             e["time"] = e["time"] if fix.get("time") else None  # у долгих событий время — в часах/сеансах
         christmas = title in xmas_titles
         kind, etype = xmas.kind_of(e["title"], what) if christmas else (None, type_of(e["title"], what))
-        if not christmas and etype != "kids" and v.get("ttype") in TABLE_TYPES:
-            etype = TABLE_TYPES[v["ttype"]]
+        slug_type = e["type"] or etype  # адрес файла — по прежнему правилу, чтобы не плодить дубли при повторном импорте
+        if not christmas and etype != "kids":
+            etype = best_type(e["title"], what, v.get("ttype"))
         etype = e["type"] or etype
-        slug = f"{slugify(e['title']) or etype}-{e['date']}"
+        slug = f"{slugify(e['title']) or slug_type}-{e['date']}"
         path = os.path.join(OUT, f"{slug}.yaml")
         existing = open(path, encoding="utf-8").read() if os.path.exists(path) else None
         if existing is not None and MARK not in existing:

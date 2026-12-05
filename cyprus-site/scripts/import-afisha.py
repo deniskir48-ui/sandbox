@@ -31,7 +31,7 @@ TYPES = [
     ("exhibition", r"выставк|expo|show 2026"),
     ("theatre", r"спектакл|постановк|театр|комеди|шоу|fashion"),
     ("talk", r"лекци|конференц|summit|встреч|книжный клуб|знакомств|singles"),
-    ("party", r"вечеринк|party|клубн|electronic|электронн"),
+    ("party", r"вечеринк|(?<!after)(?<!after-)(?<!after )party|клубн|electronic|электронн"),  # не «afterparty» после лекции
     ("tour", r"поход|прогулк|маршрут|birdwatching|поездк|walk"),
     ("concert", r"концерт|джаз|jazz|metal|метал|рок|певец|певиц|исполнител|музык|\blive\b|jam|dj|фронтмен"),
 ]
