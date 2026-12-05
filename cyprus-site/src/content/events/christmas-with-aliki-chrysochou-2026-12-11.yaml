@@ -1,0 +1,19 @@
+# week-import
+# Строка 222 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas with Aliki Chrysochou"
+status: published
+type: festival
+priority: 3
+date: "2026-12-11"
+time: "20:00"
+city: "Лимассол"
+venue: "Plevsis Hall"
+summary: "Сопрано Алики Хрисоху исполняет оперу, песни из мюзиклов и кино и праздничные мелодии."
+language: "русский, греческий, английский"
+ticket_url: "https://cypruseventsmap.com/events/christmas-with-aliki-chrysochou/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-with-aliki-chrysochou/"
+tags: [christmas, christmas-other]

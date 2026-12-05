@@ -1,0 +1,17 @@
+# week-import
+# Строка 230 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "Chroma Green"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Ларнака"
+venue: "start café"
+summary: "Художественная выставка Chroma Green в start café."
+ticket_url: "https://www.philenews.com/events/chroma-green-37-kallitechnes-exerevnoun-tis-pollaples-opsis-tou-prasinou/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/chroma-green-37-kallitechnes-exerevnoun-tis-pollaples-opsis-tou-prasinou/"

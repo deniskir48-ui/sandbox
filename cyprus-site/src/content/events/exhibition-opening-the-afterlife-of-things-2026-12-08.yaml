@@ -1,0 +1,17 @@
+# week-import
+# Строка 258 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Exhibition opening: 'The Afterlife of Things'"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-08"
+time: "19:00"
+city: "Никосия"
+venue: "A. G. Leventis Gallery"
+summary: "Открытие выставки о новых жизнях привычных вещей в современном африканском искусстве и диаспоре."
+ticket_url: "https://cypruseventsmap.com/events/exhibition-opening-the-afterlife-of-things/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/exhibition-opening-the-afterlife-of-things/"

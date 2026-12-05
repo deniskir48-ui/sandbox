@@ -1,0 +1,18 @@
+# week-import
+# Строка 19 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · продавец CySO Interticket
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "CYPRUS SYMPHONY ORCHESTRA – CINEMATIC MUSIC"
+status: published
+type: concert
+priority: 2
+date: "2026-12-11"
+time: "20:30"
+city: "Никосия"
+venue: "Pallas Theatre"
+summary: "Музыка из кино Нино Роты и сюита Кипургоса по темам Хадзидакиса в исполнении Симфонического оркестра Кипра."
+price: "€20–25; льготные €15–18"
+ticket_url: "https://cyso.interticket.com/program/kinimatographiki-moysiki-cinematic-music-3452/7495"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyso.interticket.com/program/kinimatographiki-moysiki-cinematic-music-3452/7495"

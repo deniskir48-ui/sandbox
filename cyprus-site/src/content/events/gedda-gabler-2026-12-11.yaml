@@ -1,0 +1,17 @@
+# week-import
+# Строка 192 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "«Гедда Габлер»"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-11"
+end_date: "2026-12-12"
+city: "Никосия"
+venue: "Theatro Ena"
+summary: "Постановка пьесы Ибсена о женщине, для которой внешне благополучная жизнь становится ловушкой."
+ticket_url: "https://cypruseventsmap.com/events/hedda-gabler/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/hedda-gabler/"

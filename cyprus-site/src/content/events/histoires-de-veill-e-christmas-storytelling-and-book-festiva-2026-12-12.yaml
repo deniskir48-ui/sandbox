@@ -1,0 +1,19 @@
+# week-import
+# Строка 110 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Дни фестиваля идут на разных площадках; не считать единым непрерывным сеансом.
+title: "Histoires de Veillée: Christmas storytelling and book festival"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "10:00"
+city: "Лимассол"
+venue: "12.12 Old Vinegar Factory; 13.12 Theatro Ena"
+summary: "Фестиваль рассказов и сказок: семейные чтения, встречи с рассказчиками и книжная программа."
+price: "€10.0"
+ticket_url: "https://www.myticketcy.com/performances/christougenniatiko-festival-paramythiou-histoires-de-veillee/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.myticketcy.com/performances/christougenniatiko-festival-paramythiou-histoires-de-veillee/"
+tags: [christmas, christmas-other]

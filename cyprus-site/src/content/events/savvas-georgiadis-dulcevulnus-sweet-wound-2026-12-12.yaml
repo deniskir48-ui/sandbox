@@ -1,0 +1,17 @@
+# week-import
+# Строка 294 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Саввас Георгиадис: Dulcevulnus / Sweet Wound"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-12"
+time: "16:00"
+city: "Лимассол"
+venue: "Gallery Morfi"
+summary: "Персональная выставка живописи Савваса Георгиадиса к сорокалетию галереи Morfi."
+ticket_url: "https://cyprusnow.app/event/dulcevulnus-sweet-wound-savvas-georgiadis-2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/dulcevulnus-sweet-wound-savvas-georgiadis-2026-12-12"

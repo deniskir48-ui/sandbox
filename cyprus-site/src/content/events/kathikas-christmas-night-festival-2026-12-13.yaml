@@ -1,0 +1,18 @@
+# week-import
+# Строка 56 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "Kathikas Christmas Night Festival"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+time: "15:00"
+city: "Катикас, район Пафоса"
+venue: "площадь деревни"
+summary: "Рождественский фестиваль на площади Катикаса: рынок, музыка, еда и детские игры."
+ticket_url: "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets"
+tags: [christmas, christmas-other]

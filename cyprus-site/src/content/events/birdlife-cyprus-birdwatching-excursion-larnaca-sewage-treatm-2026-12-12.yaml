@@ -1,0 +1,17 @@
+# week-import
+# Строка 292 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Несколько орнитологических карточек объединены по маршруту; точное место встречи сообщает BirdLife Cyprus.
+title: "BirdLife Cyprus birdwatching excursion: Larnaca Sewage Treatment Plant and Larnaca Salt Lake"
+status: published
+type: tour
+priority: 3
+date: "2026-12-12"
+city: "Ларнака"
+venue: "солёные озёра и очистные сооружения"
+summary: "Орнитологическая прогулка BirdLife Cyprus к очистным сооружениям и солёным озёрам Ларнаки."
+price: "€10.0"
+ticket_url: "https://shop.birdlifecyprus.org/product/event-bookings/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://shop.birdlifecyprus.org/product/event-bookings/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 51 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: В части агрегаторов ошибочно стоит площадь Элефтерия. Stasikratous Project относится к улице Stasikratous.
+title: "The Stasikratous Project: Christmas edition 2026"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "улица Stasikratous"
+summary: "Рождественская программа Stasikratous Project: прогулка по торговой улице, музыка и праздничные активности."
+ticket_url: "https://cypruseventsmap.com/events/the-stasikratous-project-christmas-edition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-stasikratous-project-christmas-edition/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 271 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Thematic Action Platform on Environmental Protection and Sustainability"
+status: published
+type: talk
+priority: 3
+date: "2026-12-10"
+time: "10:00"
+city: "Никосия"
+venue: "Civic Space/ Sivil Alan"
+summary: "Рабочая встреча организаций и экспертов по вопросам защиты окружающей среды и устойчивости."
+ticket_url: "https://cypruseventsmap.com/events/thematic-action-platform-on-environmental-protection/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/thematic-action-platform-on-environmental-protection/"

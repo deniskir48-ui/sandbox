@@ -1,0 +1,19 @@
+# week-import
+# Строка 87 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Liotatis Magic Show"
+status: published
+type: festival
+priority: 3
+date: "2026-12-11"
+time: "17:00"
+city: "Лимассол"
+venue: "Πολιτιστικό Κέντρο «Πάνος Σολομωνίδης»"
+summary: "Благотворительное детское шоу Liotatis для ADD-ADHD Cyprus: фокусы и праздничная программа."
+price: "€5.0"
+ticket_url: "https://cypruseventsmap.com/events/liotatis-magic-show/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/liotatis-magic-show/"
+tags: [christmas, christmas-other]

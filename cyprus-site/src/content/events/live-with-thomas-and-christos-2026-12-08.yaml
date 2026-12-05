@@ -1,0 +1,18 @@
+# week-import
+# Строка 337 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Live with Thomas and Christos"
+status: published
+type: concert
+priority: 4
+date: "2026-12-08"
+time: "20:00"
+city: "Никосия"
+venue: "Neverland Rock Bar"
+summary: "Живое выступление Томаса и Христоса на регулярном музыкальном вечере Neverland."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/live-with-thomas-and-christos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/live-with-thomas-and-christos/"

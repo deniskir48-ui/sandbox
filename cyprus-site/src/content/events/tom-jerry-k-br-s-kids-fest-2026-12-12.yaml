@@ -1,0 +1,18 @@
+# week-import
+# Строка 318 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса. Два дня и часы взяты из календаря AdaTickets; Gişe показывает первый сеанс. Акция «детям за 1 TRY» имеет отдельные условия и не приравнена к обычному билету.
+title: "Tom & Jerry — Kıbrıs Kids Fest"
+status: published
+type: kids
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Северная Никосия"
+venue: "Mısırlızade Sahnesi"
+summary: "Детское сценическое представление с Томом и Джерри."
+price: "По категории и детской акции продавца"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/tom-ve-jerry-kibris-kids-fest"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/tom-ve-jerry-kibris-kids-fest"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 412 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Candlelight: Coldplay vs. Imagine Dragons"
+status: published
+type: concert
+priority: 4
+date: "2026-12-12"
+time: "20:30"
+city: "Никосия"
+venue: "Θέατρο Παλλάς"
+summary: "Камерные аранжировки песен Coldplay и Imagine Dragons в свете свечей."
+price: "€27.0–43.0"
+ticket_url: "https://fever.pxf.io/c/2224918/1928078/16345?prodsku=687569&u=https%3A%2F%2Ffeverup.com%2Fm%2F687569&intsrc=CATF_15532"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://fever.pxf.io/c/2224918/1928078/16345?prodsku=687569&u=https%3A%2F%2Ffeverup.com%2Fm%2F687569&intsrc=CATF_15532"

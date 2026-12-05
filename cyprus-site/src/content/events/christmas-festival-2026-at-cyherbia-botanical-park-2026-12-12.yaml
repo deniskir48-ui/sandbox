@@ -1,0 +1,21 @@
+# week-import
+# Строка 9 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · программа CyHerbia
+# Замечание редактора: Развлечения включены во входной билет; мастерские, еда и аквагрим оплачиваются отдельно. Венки: 10:00 и 14:00, €65 с входом.
+title: "Christmas Festival 2026 at Cyherbia Botanical Park"
+status: published
+type: festival
+priority: 1
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Авгору, район Фамагусты"
+venue: "CyHerbia Botanical Park"
+summary: "Рождественский семейный фестиваль: квест в лабиринте, интерактивный театр, Санта и ремесленные мастерские."
+hours: "09:00–17:00"
+price: "Взрослые €12; 5–12 лет €8; до 5 лет бесплатно"
+language: "греческий, английский"
+ticket_url: "https://www.cyherbia.com/events/christmas-festival/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cyherbia.com/events/christmas-festival/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 381 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Hatha Yoga drop-in class at Vinyasa Yoga Studio"
+status: published
+type: other
+priority: 4
+date: "2026-12-07"
+time: "08:30"
+city: "Лимассол"
+venue: "Vinyasa Yoga Studio"
+summary: "Занятие хатха-йогой с возможностью разового посещения."
+price: "€10.0–20.0"
+ticket_url: "https://cypruseventsmap.com/events/hatha-yoga-drop-in-class-at-vinyasa-yoga-studio/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/hatha-yoga-drop-in-class-at-vinyasa-yoga-studio/"

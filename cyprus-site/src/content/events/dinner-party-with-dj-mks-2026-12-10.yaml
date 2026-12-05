@@ -1,0 +1,16 @@
+# week-import
+# Строка 394 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Dinner Party with DJ MKS"
+status: published
+type: party
+priority: 4
+date: "2026-12-10"
+city: "Никосия"
+venue: "Patio Cocktail Bar"
+summary: "Ужин и музыкальная программа с DJ MKS в Patio."
+ticket_url: "https://www.instagram.com/p/Dge8iLYqzNq/?night=2026-12-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.instagram.com/p/Dge8iLYqzNq/?night=2026-12-10"

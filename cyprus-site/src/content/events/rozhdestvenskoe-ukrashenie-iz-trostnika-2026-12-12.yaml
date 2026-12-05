@@ -1,0 +1,20 @@
+# week-import
+# Строка 293 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Предварительная запись. В старом анонсе дедлайн 20 ноября; доступность мест проверять отдельно.
+title: "Рождественское украшение из тростника"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "10:00"
+city: "Ливадия, район Ларнаки"
+venue: "Museum of Reed Craft Memory"
+summary: "Детский мастер-класс по изготовлению украшения из тростника в музее традиционного ремесла."
+end_time: "12:00"
+price: "Бесплатно"
+ticket_url: "https://www.larnaka.org.cy/en/events/paidiko-ergastiri-kataskevi-christougenniatikou-stolidiou-apo-kalami/?occurrence=2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.larnaka.org.cy/en/events/paidiko-ergastiri-kataskevi-christougenniatikou-stolidiou-apo-kalami/?occurrence=2026-12-12"
+tags: [christmas, christmas-other]

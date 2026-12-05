@@ -1,0 +1,17 @@
+# week-import
+# Строка 336 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Award Ceremony of the 'Golden Aphrodite' to composer and academic Mario Ioannou Elia"
+status: published
+type: concert
+priority: 4
+date: "2026-12-07"
+time: "18:00"
+city: "Пафос"
+venue: "Neapolis University"
+summary: "Вручение композитору Мариосу Иоанну Илиа премии Golden Aphrodite и музыкальная программа."
+ticket_url: "https://cypruseventsmap.com/events/award-ceremony-of-the-golden-aphrodite-to-composer/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/award-ceremony-of-the-golden-aphrodite-to-composer/"

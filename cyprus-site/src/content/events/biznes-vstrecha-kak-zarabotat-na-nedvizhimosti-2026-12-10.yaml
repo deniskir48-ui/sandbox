@@ -1,0 +1,18 @@
+# week-import
+# Строка 270 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · регистрация Luma
+# Замечание редактора: Luma указывает Baloo и 10:00–13:00. В другой афише Cloud9, 18:00–21:00 — не считать одним и тем же подтверждённым сеансом.
+title: "Бизнес-встреча \"Как заработать на недвижимости?\""
+status: published
+type: talk
+priority: 3
+date: "2026-12-10"
+time: "10:00"
+city: "Лимассол"
+venue: "Baloo Restaurant"
+summary: "Деловая встреча об инвестициях и возможностях заработка на рынке недвижимости."
+end_time: "13:00"
+ticket_url: "https://cypruseventsmap.com/events/biznes-vstrecha-kak-zarabotat-na-nedvizhimosti/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/biznes-vstrecha-kak-zarabotat-na-nedvizhimosti/"

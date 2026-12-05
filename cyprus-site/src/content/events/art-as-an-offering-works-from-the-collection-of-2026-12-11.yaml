@@ -1,0 +1,17 @@
+# week-import
+# Строка 282 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Art as an offering. Works from the Collection of Πανεπιστημίου Κύπρου"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-11"
+time: "17:00"
+city: "Никосия"
+venue: "University House Anastasios G. Leventis, Panepistimiou 1"
+summary: "Открытие выставки произведений из художественного собрания Университета Кипра."
+ticket_url: "https://cypruseventsmap.com/events/art-as-an-offering-works-from-the-collection/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/art-as-an-offering-works-from-the-collection/"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 263 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Communications, Cyber & AI Summit"
+status: published
+type: talk
+priority: 3
+date: "2026-12-09"
+time: "08:30"
+city: "Лимассол"
+venue: "City of Dreams Mediterranean"
+summary: "Профессиональная конференция о коммуникациях, кибербезопасности и искусственном интеллекте."
+ticket_url: "https://cypruseventsmap.com/events/communications-cyber-ai-summit/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/communications-cyber-ai-summit/"

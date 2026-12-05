@@ -1,0 +1,18 @@
+# week-import
+# Строка 349 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Moksha FitLab Christmas Social"
+status: published
+type: festival
+priority: 4
+date: "2026-12-12"
+time: "10:45"
+city: "Ларнака"
+venue: "Moksha FitLab"
+summary: "Рождественская встреча сообщества Moksha FitLab."
+ticket_url: "https://booking.setmore.com/scheduleappointment/74986418-eb18-4f08-8e16-98217a6fd12f/session/f671729f-a820-4159-b06a-e6445876c25a"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://booking.setmore.com/scheduleappointment/74986418-eb18-4f08-8e16-98217a6fd12f/session/f671729f-a820-4159-b06a-e6445876c25a"
+tags: [christmas, christmas-other]

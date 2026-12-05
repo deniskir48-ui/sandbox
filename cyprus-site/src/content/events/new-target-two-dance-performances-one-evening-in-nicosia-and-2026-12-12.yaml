@@ -1,0 +1,17 @@
+# week-import
+# Строка 355 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "“New Target”: two dance performances, one evening in Nicosia and Limassol"
+status: published
+type: other
+priority: 4
+date: "2026-12-12"
+time: "20:00"
+city: "Лимассол"
+venue: "Theatro Versus - Theatre ENA"
+summary: "Вечер двух хореографических работ о человеческом общении и телесной уязвимости."
+ticket_url: "https://www.philenews.com/events/new-target-dio-chorografies-gia-ta-oria-tou-somatos-ke-tis-anthropinis-epafis/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/new-target-dio-chorografies-gia-ta-oria-tou-somatos-ke-tis-anthropinis-epafis/"

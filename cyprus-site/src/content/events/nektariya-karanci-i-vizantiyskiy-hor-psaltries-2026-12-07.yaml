@@ -1,0 +1,19 @@
+# week-import
+# Строка 366 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Нектария Каранци и византийский хор Psaltries"
+status: published
+type: concert
+priority: 4
+date: "2026-12-07"
+time: "20:00"
+city: "Лимассол"
+venue: "Pattihio Theatre"
+summary: "Нектария Каранци и женский хор Psaltries исполняют византийскую духовную музыку."
+price: "€10"
+language: "греческий"
+ticket_url: "https://www.pattihio.com.cy/class/synavlia-vyzantinis-mousikis/?wcs_timestamp=1796673600"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.pattihio.com.cy/class/synavlia-vyzantinis-mousikis/?wcs_timestamp=1796673600"

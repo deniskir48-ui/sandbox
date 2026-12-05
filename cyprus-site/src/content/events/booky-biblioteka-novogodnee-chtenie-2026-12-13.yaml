@@ -1,0 +1,20 @@
+# week-import
+# Строка 59 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Занятие без участия родителей; предварительная запись обязательна. Возраст 4–7 взят из текста, а не из старого адреса страницы 4–8.
+title: "Booky × BIBLIOTEKA: новогоднее чтение"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+time: "12:00"
+city: "Лимассол"
+venue: "BIBLIOTEKA"
+summary: "Чтение «Маленького Деда Мороза» Ану Штонер, обсуждение героев и зимняя игра среди книжных полок."
+end_time: "13:00"
+language: "русский"
+ticket_url: "https://bookycy.com/en/activities/novogodnee-chtenie-dlya-detey-4-8-let"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://bookycy.com/en/activities/novogodnee-chtenie-dlya-detey-4-8-let"
+tags: [christmas, christmas-other]

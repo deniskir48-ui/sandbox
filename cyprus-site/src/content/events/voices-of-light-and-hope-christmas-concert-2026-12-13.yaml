@@ -1,0 +1,20 @@
+# week-import
+# Строка 227 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "VOICES OF LIGHT AND HOPE – Christmas Concert"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "20:00"
+city: "Никосия"
+venue: "Holy Cross Roman Catholic Church, Paphos Gate"
+summary: "Сопрано, тенор, скрипка и фортепиано: духовная, камерная и рождественская музыка."
+end_time: "21:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/event/voices-of-light-and-hope-christmas-concert-13-12-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/event/voices-of-light-and-hope-christmas-concert-13-12-2026/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 179 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Текст анонса указывает Лимассол. Никосия в геокодировании агрегатора ошибочна.
+title: "Furry Tails: «Репетиция»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "16:00"
+city: "Лимассол"
+venue: "Theatro Ena, Вторая муниципальная рынок"
+summary: "Семейный музыкальный спектакль о репетиции необычного хора людей и животных."
+price: "€10"
+language: "греческий"
+ticket_url: "https://www.myticketcy.com/product/furry-tails-i-prova-dec-13/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.myticketcy.com/product/furry-tails-i-prova-dec-13/"

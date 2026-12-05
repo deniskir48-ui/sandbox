@@ -1,0 +1,19 @@
+# week-import
+# Строка 35 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Название муниципального анонса подтверждает 12 декабря. 11 декабря в части агрегаторов неверно.
+title: "12 December 2026 – Magical Christmas in Kato Pafos"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+time: "11:00"
+city: "Като Пафос"
+venue: "пешеходная улица Alkminis"
+summary: "Муниципальный семейный праздник в Като Пафосе: выступления, рождественские поделки и детские занятия."
+end_time: "16:00"
+ticket_url: "https://cypruseventsmap.com/events/magical-christmas-in-kato-pafos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/magical-christmas-in-kato-pafos/"
+tags: [christmas, christmas-lights]

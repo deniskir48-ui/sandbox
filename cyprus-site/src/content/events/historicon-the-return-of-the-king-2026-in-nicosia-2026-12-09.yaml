@@ -1,0 +1,18 @@
+# week-import
+# Строка 191 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "HistoriCon: The Return of the King 2026 in Nicosia"
+status: published
+type: other
+priority: 3
+date: "2026-12-09"
+time: "20:30"
+city: "Никосия"
+venue: "Satiriko Theatro"
+summary: "Живая запись исторического подкаста HistoriCon с Павлосом Павлидисом и его командой."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/historicon-the-return-of-the-king-in-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/historicon-the-return-of-the-king-in-nicosia/"

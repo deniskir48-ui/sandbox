@@ -1,0 +1,17 @@
+# week-import
+# Строка 193 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Захариас Заннетту: «Возвратов не принимаем»"
+status: published
+type: standup
+priority: 3
+date: "2026-12-09"
+time: "20:30"
+city: "Никосия"
+venue: "Καραντί Bar"
+summary: "Сольный стендап о повседневных нелепостях, отношениях и кипрской жизни."
+ticket_url: "https://eventshub.cy/event/zacharias-zannettou-de-dechomaste-epistrofes-2026-11-12?occurrence=2026-12-09"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/event/zacharias-zannettou-de-dechomaste-epistrofes-2026-11-12?occurrence=2026-12-09"

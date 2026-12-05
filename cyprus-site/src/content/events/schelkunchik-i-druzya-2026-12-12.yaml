@@ -1,0 +1,19 @@
+# week-import
+# Строка 12 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · площадка Pattihio и продавец
+# Замечание редактора: €80 — доплата за VIP-пакет, не верхняя цена входного билета. Длительность около 2 часов с антрактом.
+title: "«Щелкунчик и друзья»"
+status: published
+type: festival
+priority: 1
+date: "2026-12-12"
+time: "19:00"
+city: "Лимассол"
+venue: "Pattihio Theatre"
+summary: "Звёзды балета исполняют фрагменты «Щелкунчика» и других классических постановок; ведущий в образе Дроссельмейера."
+price: "Вход от €60; VIP-пакет +€80 по желанию"
+ticket_url: "https://www.pattihio.com.cy/class/the-nutcracker-friends/?wcs_timestamp=1797102000"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.pattihio.com.cy/class/the-nutcracker-friends/?wcs_timestamp=1797102000"
+tags: [christmas, christmas-lights]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 335 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Free screenings 'NAZA' - Discussion follows | In 3 cities!"
+status: published
+type: cinema
+priority: 4
+date: "2026-12-11"
+time: "19:00"
+city: "Лимассол"
+venue: "Cyprus University of Technology"
+summary: "Бесплатный показ документального фильма NAZA и обсуждение после сеанса."
+language: "греческий, английский"
+ticket_url: "https://cypruseventsmap.com/events/free-screenings-naza-discussion-follows/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/free-screenings-naza-discussion-follows/"

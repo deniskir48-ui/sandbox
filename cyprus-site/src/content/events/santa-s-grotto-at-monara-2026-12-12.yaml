@@ -1,0 +1,19 @@
+# week-import
+# Строка 142 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Santa's Grotto at Monara"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "15:00"
+city: "Пафос"
+venue: "Monara Live Music & Sports Bar"
+summary: "Встреча с Сантой в рождественском домике Monara."
+language: "английский"
+ticket_url: "https://cypruseventsmap.com/events/santa-s-grotto-at-monara/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/santa-s-grotto-at-monara/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 94 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The magic of Christmas comes to Tsantali Country Club!"
+status: published
+type: festival
+priority: 3
+date: "2026-12-11"
+end_date: "2026-12-13"
+city: "район Никосии"
+venue: "Tsantali Country Club"
+summary: "Рождественский базар, музыка, хоры и праздничная еда на территории Tsantali Country Club."
+price: "Вход бесплатный"
+ticket_url: "https://cypruseventsmap.com/events/the-magic-of-christmas-comes-to-tsantali-country-club/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-magic-of-christmas-comes-to-tsantali-country-club/"
+tags: [christmas, christmas-other]

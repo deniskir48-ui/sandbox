@@ -1,0 +1,18 @@
+# week-import
+# Строка 380 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Movie Mondays: Το Μυστήριο του Κυρίου Πικ (The Mystery of Henri Pick)"
+status: published
+type: cinema
+priority: 4
+date: "2026-12-07"
+time: "20:00"
+city: "Ларнака"
+venue: "Georghios Lykourgos Municipal Theatre Of Larnaka"
+summary: "Французская комедия об авторстве найденного романа. После фильма короткое обсуждение."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/movie-mondays-to-mystirio-tou-kyriou-pik-the-mystery-g-lykourgos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/movie-mondays-to-mystirio-tou-kyriou-pik-the-mystery-g-lykourgos/"

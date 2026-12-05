@@ -1,0 +1,18 @@
+# week-import
+# Строка 232 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "The Art of the Printed Image: Lithography & Ex Libris"
+status: published
+type: other
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "Hambis Printmaking Museum"
+summary: "Литография и экслибрис: произведения мастеров печатной графики и миниатюрные книжные знаки."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/the-art-of-the-printed-image-lithography-ex-libris/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-art-of-the-printed-image-lithography-ex-libris/"

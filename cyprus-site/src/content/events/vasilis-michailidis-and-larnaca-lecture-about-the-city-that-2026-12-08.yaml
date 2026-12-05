@@ -1,0 +1,19 @@
+# week-import
+# Строка 372 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "Vasilis Michailidis and Larnaca: Lecture about the city that marked his poetic journey"
+status: published
+type: talk
+priority: 4
+date: "2026-12-08"
+time: "19:00"
+city: "Ларнака"
+venue: "Larnaca College Cyprus ( Universities) MBA BA Business Management and Hospitality"
+summary: "Лекция о связи поэта Василиса Михаилидиса с Ларнакой и влиянии города на его творчество."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.philenews.com/events/vasilis-michailidis-ke-larnaka-dialexi-gia-tin-poli-pou-simadepse-tin-piitiki-tou-diadromi/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/vasilis-michailidis-ke-larnaka-dialexi-gia-tin-poli-pou-simadepse-tin-piitiki-tou-diadromi/"

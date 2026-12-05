@@ -1,0 +1,19 @@
+# week-import
+# Строка 116 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Рождественская ярмарка NOVA Kindergarten"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "12:00"
+city: "Лимассол"
+venue: "NOVA Kindergarten, Louki Akrita 16"
+summary: "Семейная ярмарка детского сада NOVA с надувным замком и праздничными развлечениями."
+end_time: "15:00"
+ticket_url: "https://allevents.in/limassol/nova-limassol-kindergarten-christmas-fair-2026/200031185760131"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/limassol/nova-limassol-kindergarten-christmas-fair-2026/200031185760131"
+tags: [christmas, christmas-markets]

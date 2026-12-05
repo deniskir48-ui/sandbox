@@ -1,0 +1,18 @@
+# week-import
+# Строка 85 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "VERA DANIELS / KENWAY / EVAFOREVA"
+status: published
+type: other
+priority: 3
+date: "2026-12-11"
+time: "20:00"
+city: "Лимассол"
+venue: "Dusty Munky"
+summary: "Vera Daniels, Kenway и Evaforeva за пультом Dusty Munky."
+price: "€15.0"
+ticket_url: "https://cypruseventsmap.com/events/vera-daniels-kenway-evaforeva/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/vera-daniels-kenway-evaforeva/"

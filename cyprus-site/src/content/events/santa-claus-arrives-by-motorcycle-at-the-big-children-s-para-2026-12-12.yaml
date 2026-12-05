@@ -1,0 +1,18 @@
+# week-import
+# Строка 48 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Santa Claus arrives by motorcycle at the big children's parade in Lefkosia"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+time: "17:00"
+city: "Никосия"
+venue: "Makariou Avenue → Eleftheria Square"
+summary: "Детское шествие по проспекту Макариоса: Санта на мотоцикле, оркестр, ходулисты и продолжение на площади Элефтерия."
+ticket_url: "https://cypruseventsmap.com/events/santa-claus-arrives-by-motorcycle-at-the-big-children-s/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/santa-claus-arrives-by-motorcycle-at-the-big-children-s/"
+tags: [christmas, christmas-other]

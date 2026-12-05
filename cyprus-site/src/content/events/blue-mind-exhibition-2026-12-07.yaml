@@ -1,0 +1,18 @@
+# week-import
+# Строка 320 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "Blue Mind - exhibition"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Айи Омологитес, Никосия"
+venue: "IN TOTO Exhibition Space"
+summary: "Персональная выставка Иоанны Филиппу Blue Mind в IN TOTO."
+price: "Бесплатно"
+ticket_url: "https://cyprus-mail.com/2026/10/19/blue-mind-solo-exhibition-coming-to-nicosia"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/10/19/blue-mind-solo-exhibition-coming-to-nicosia"

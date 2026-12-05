@@ -1,0 +1,18 @@
+# week-import
+# Строка 89 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Good Vibe Friday in Nicosia"
+status: published
+type: party
+priority: 3
+date: "2026-12-11"
+time: "23:00"
+city: "Никосия"
+venue: "NOC NIGHTCLUB"
+summary: "Клубная ночь с диджеем и MC; в анонсе билет с одним напитком."
+price: "€10.0"
+ticket_url: "https://cypruseventsmap.com/events/good-vibe-friday-in-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/good-vibe-friday-in-nicosia/"

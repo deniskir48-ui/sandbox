@@ -1,0 +1,17 @@
+# week-import
+# Строка 315 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Данные вторичного анонса; независимого подтверждения организатора нет.
+title: "«Книжный Кипр»: «К востоку от Эдема»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-12"
+time: "15:00"
+city: "Пафос"
+venue: "Pancake Joy"
+summary: "Встреча книжного клуба с обсуждением семейного романа Джона Стейнбека «К востоку от Эдема»."
+ticket_url: "https://bookycy.com/en/activities/knizhnyy-kipr-book-club-east-of-eden-pancake-joy-2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://bookycy.com/en/activities/knizhnyy-kipr-book-club-east-of-eden-pancake-joy-2026-12-12"

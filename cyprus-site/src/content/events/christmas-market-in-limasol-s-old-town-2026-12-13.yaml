@@ -1,0 +1,18 @@
+# week-import
+# Строка 153 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Market in Limasol's Old Town"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "11:00"
+city: "Лимассол"
+venue: "White City"
+summary: "Рождественский маркет в старом городе Лимассола на площадке White City."
+ticket_url: "https://cypruseventsmap.com/events/christmas-market-in-limasol-s-old-town/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-market-in-limasol-s-old-town/"
+tags: [christmas, christmas-markets]

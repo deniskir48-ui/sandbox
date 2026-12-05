@@ -1,0 +1,19 @@
+# week-import
+# Строка 225 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Два сеанса; 15:00 и 18:30 сохранены по календарю продавца.
+title: "‘Jingle Bell Blitz!’ Family Show"
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "15:00"
+city: "Ипсонас"
+venue: "муниципальный театр"
+summary: "Праздничное семейное музыкально-театральное шоу Limassol Theatre Arts School."
+price: "€10"
+language: "английский"
+ticket_url: "https://soldout.com.cy/en/event/jingle-bell-blitz-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/jingle-bell-blitz-2026"

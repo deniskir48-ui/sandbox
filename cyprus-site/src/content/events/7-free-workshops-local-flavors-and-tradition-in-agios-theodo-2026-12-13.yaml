@@ -1,0 +1,20 @@
+# week-import
+# Строка 415 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "7 free workshops, local flavors and tradition in Agios Theodoros"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-13"
+time: "11:00"
+city: "Агиос Теодорос, район Ларнаки"
+venue: "музей / сельская программа"
+summary: "Праздник местных традиций: семь бесплатных ремесленных и кулинарных мастерских, танцы и местные продукты."
+end_time: "18:00"
+price: "Мастер-классы бесплатные"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/7-free-workshops-local-flavors-and-tradition-in-agios/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/7-free-workshops-local-flavors-and-tradition-in-agios/"

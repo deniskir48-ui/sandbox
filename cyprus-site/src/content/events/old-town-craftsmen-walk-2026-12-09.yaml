@@ -1,0 +1,18 @@
+# week-import
+# Строка 76 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Old Town & Craftsmen Walk"
+status: published
+type: tour
+priority: 3
+date: "2026-12-09"
+time: "10:00"
+city: "Ларнака"
+venue: "Tourist information centre"
+summary: "Бесплатная прогулка с гидом по старому городу Ларнаки и кварталу ремесленников."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/old-town-craftsmen-walk/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/old-town-craftsmen-walk/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 121 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Moni puts on its festive attire and sets up a Christmas village"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "14:00"
+city: "Мони, район Лимассола"
+venue: "Community Park"
+summary: "Двухдневная рождественская деревня Мони с музыкой, танцами, играми и приездом Санты."
+ticket_url: "https://cypruseventsmap.com/events/moni-puts-on-its-festive-attire-and-sets-up-a-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/moni-puts-on-its-festive-attire-and-sets-up-a-christmas/"
+tags: [christmas, christmas-villages]

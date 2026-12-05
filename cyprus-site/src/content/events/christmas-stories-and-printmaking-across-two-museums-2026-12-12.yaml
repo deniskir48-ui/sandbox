@@ -1,0 +1,20 @@
+# week-import
+# Строка 206 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas stories and printmaking across two museums"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "10:30"
+city: "Ларнака"
+venue: "Cyprus"
+summary: "Рождественские истории и знакомство с печатной графикой в двух музеях."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/christmas-stories-and-printmaking-across-two-museums/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-stories-and-printmaking-across-two-museums/"
+tags: [christmas, christmas-other]

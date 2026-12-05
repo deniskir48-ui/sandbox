@@ -1,0 +1,18 @@
+# week-import
+# Строка 103 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Bozmas craft market and Christmas mini-workshops"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-12"
+city: "Ларнака"
+venue: "Bozart Creative Space"
+summary: "Рождественский маркет Bozart и небольшие творческие мастерские."
+price: "€10.0"
+ticket_url: "https://cypruseventsmap.com/events/bozmas-craft-market-and-christmas-mini-workshops/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/bozmas-craft-market-and-christmas-mini-workshops/"
+tags: [christmas, christmas-other]

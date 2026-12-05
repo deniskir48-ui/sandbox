@@ -1,0 +1,17 @@
+# week-import
+# Строка 70 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "Dance"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "Lumière Contemporary Art Gallery"
+summary: "Выставка Dance в Lumière Contemporary Art Gallery."
+ticket_url: "https://cyprus-mail.com/2026/11/18/exhibition-celebrates-200-years-of-photography"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/11/18/exhibition-celebrates-200-years-of-photography"

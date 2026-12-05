@@ -1,0 +1,17 @@
+# week-import
+# Строка 274 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Messages on Metal: A Coin Exhibition"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-10"
+city: "Никосия"
+venue: "The Leventis Municipal Museum of Nicosia"
+summary: "Выставка 136 монет рассказывает об истории Кипра, его правителях и торговых связях."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/messages-on-metal-a-coin-exhibition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/messages-on-metal-a-coin-exhibition/"

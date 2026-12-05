@@ -1,0 +1,18 @@
+# week-import
+# Строка 14 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретные сеансы Atria и SoldOut
+# Замечание редактора: Оба конечных продавца показывают 19:00. В старом описании Atria и в части афиш осталось 20:30; использован час выбранного сеанса.
+title: "Vienna Mozart Orchestra: Imperial Gala Concert — Никосия"
+status: published
+type: concert
+priority: 1
+date: "2026-12-13"
+time: "19:00"
+city: "Никосия"
+venue: "муниципальный театр"
+summary: "Солисты Vienna Mozart Orchestra, вокалисты и артисты балета исполняют Моцарта, Штрауса и Вивальди."
+price: "от €49"
+ticket_url: "https://tickets.atriamusic.com/en/wiener-mozart-orchester-13-dec-2026/eid/399"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.atriamusic.com/en/wiener-mozart-orchester-13-dec-2026/eid/399"

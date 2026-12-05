@@ -1,0 +1,16 @@
+# week-import
+# Строка 279 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Stavros Konstantinou & Elena Papapanagiotou Live"
+status: published
+type: concert
+priority: 3
+date: "2026-12-11"
+city: "Никосия"
+venue: "Patio Cocktail Bar"
+summary: "Совместное живое выступление Ставроса Константину и Элены Папапанайоту в Patio."
+ticket_url: "https://www.instagram.com/p/Dge8iLYqzNq/?night=2026-12-11"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.instagram.com/p/Dge8iLYqzNq/?night=2026-12-11"

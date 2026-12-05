@@ -1,0 +1,18 @@
+# week-import
+# Строка 143 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по продавцу
+# Замечание редактора: AdaTickets показывает 800 TRY Early Bird, Gişe — 1 000 TRY. Разные категории/каналы, не цена в евро.
+title: "Technoport x Imagine: 2 room concept"
+status: published
+type: party
+priority: 3
+date: "2026-12-12"
+time: "22:00"
+city: "Северная Никосия"
+venue: "Imagine Café Bar"
+summary: "Электронная вечеринка Technoport с двумя танцевальными пространствами в Imagine."
+price: "800 TRY — Early Bird на AdaTickets"
+ticket_url: "https://www.adatickets.com/etkinlik-detay/technoport-x-imagine-2-room-concept"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adatickets.com/etkinlik-detay/technoport-x-imagine-2-room-concept"

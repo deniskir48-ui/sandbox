@@ -1,0 +1,17 @@
+# week-import
+# Строка 410 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Festive Preview at Penelope Fine Jewellery"
+status: published
+type: other
+priority: 4
+date: "2026-12-12"
+time: "11:00"
+city: "Никосия"
+venue: "1A Stasikratous str., 1065"
+summary: "Праздничная презентация в Penelope Fine Jewellery."
+ticket_url: "https://cypruseventsmap.com/events/festive-preview-at-penelope-fine-jewellery/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/festive-preview-at-penelope-fine-jewellery/"

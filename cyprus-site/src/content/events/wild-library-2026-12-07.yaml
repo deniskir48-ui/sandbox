@@ -1,0 +1,17 @@
+# week-import
+# Строка 229 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "Wild Library"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Капедес"
+venue: "Celadon Centre for Arts & Ecologies"
+summary: "Выставка Wild Library на площадке искусства и экологии Celadon в Капедесе."
+ticket_url: "https://www.philenews.com/events/agria-vivliothiki-otan-to-vivlio-ginete-pedio-ikologikis-dimiourgias/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/agria-vivliothiki-otan-to-vivlio-ginete-pedio-ikologikis-dimiourgias/"

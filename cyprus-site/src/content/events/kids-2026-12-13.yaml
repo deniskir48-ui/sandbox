@@ -1,0 +1,19 @@
+# week-import
+# Строка 217 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "ΠΑΙΔΙΚΗ ΠΑΡΑΣΤΑΣΗ \"ΛΙΓΟ ΑΚΟΜΑ\""
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "11:00"
+city: "Латсия"
+venue: "Maskarini Theatre"
+summary: "Детский спектакль «Ещё немного» на сцене Maskarini."
+price: "€10.0"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/paidiki-parastasi-ligo-akoma/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/paidiki-parastasi-ligo-akoma/"

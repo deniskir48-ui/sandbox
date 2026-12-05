@@ -1,0 +1,20 @@
+# week-import
+# Строка 212 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Christmas Music Bus"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Строволос"
+venue: "парк Акрополис"
+summary: "Поездки на рождественском музыкальном автобусе Строволоса с живым сопровождением."
+hours: "15:00–19:00"
+language: "греческий"
+ticket_url: "https://www.strovolos.org.cy/event/to-christougenniatiko-mousiko-leoforeio-epistrefei-ston-strovolo/2026-12-06/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.strovolos.org.cy/event/to-christougenniatiko-mousiko-leoforeio-epistrefei-ston-strovolo/2026-12-06/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 234 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Tracing Angel’s Men - exhibition"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "Pylon Art & Culture"
+summary: "Теописти Стилиану-Ламберт переосмысливает антропологический архив 1949 года и истории людей за музейными записями."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/tracing-angel-s-men-exhibition-pylon-art-culture/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/tracing-angel-s-men-exhibition-pylon-art-culture/"

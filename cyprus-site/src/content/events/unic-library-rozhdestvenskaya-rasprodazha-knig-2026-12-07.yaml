@@ -1,0 +1,19 @@
+# week-import
+# Строка 246 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Бесплатные кофе и закуски по анонсу. Полная акция 30 ноября – 7 декабря; цены книг не опубликованы. Данные вторичного анонса; независимого подтверждения организатора нет.
+title: "UNIC Library: рождественская распродажа книг"
+status: published
+type: festival
+priority: 3
+date: "2026-12-07"
+time: "18:00"
+city: "Никосия"
+venue: "UNIC Library Building"
+summary: "Благотворительная книжная распродажа в университетской библиотеке; выручка идёт студентам, которым нужна поддержка."
+end_time: "19:45"
+ticket_url: "https://bookycy.com/en/activities/unic-library-christmas-book-sale-nicosia-2026-12-07"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://bookycy.com/en/activities/unic-library-christmas-book-sale-nicosia-2026-12-07"
+tags: [christmas, christmas-other]

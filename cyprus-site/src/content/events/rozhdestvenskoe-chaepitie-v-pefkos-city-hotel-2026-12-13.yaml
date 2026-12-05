@@ -1,0 +1,19 @@
+# week-import
+# Строка 364 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Рождественское чаепитие в Pefkos City Hotel"
+status: published
+type: festival
+priority: 4
+date: "2026-12-13"
+time: "16:00"
+city: "Лимассол"
+venue: "Pefkos City Hotel"
+summary: "Литературное общество Лимассола проводит вечер с угощениями, ансамблем Melodia и праздничной лотереей."
+price: "€15"
+ticket_url: "https://t.me/afisha_kipr/3797"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://t.me/afisha_kipr/3797"
+tags: [christmas, christmas-other]

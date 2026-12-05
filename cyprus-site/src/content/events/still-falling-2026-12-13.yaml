@@ -1,0 +1,19 @@
+# week-import
+# Строка 219 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Still Falling"
+status: published
+type: concert
+priority: 3
+date: "2026-12-13"
+time: "19:00"
+city: "Никосия"
+venue: "ARTos House"
+summary: "Музыкальный монолог о праве женщины жить за пределами навязанных ограничений."
+price: "€15.0"
+language: "греческий"
+ticket_url: "https://www.artoshouse.org/events/%CE%B1%CE%BA%CE%BF%CE%BC%CE%B1-%CF%80%CE%B5%CF%86%CF%84%CF%89"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.artoshouse.org/events/%CE%B1%CE%BA%CE%BF%CE%BC%CE%B1-%CF%80%CE%B5%CF%86%CF%84%CF%89"

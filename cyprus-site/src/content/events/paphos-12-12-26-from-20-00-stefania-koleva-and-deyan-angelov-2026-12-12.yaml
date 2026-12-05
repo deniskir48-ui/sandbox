@@ -1,0 +1,17 @@
+# week-import
+# Строка 360 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Paphos | 12.12.26 from 20:00 | Stefania Koleva and Deyan Angelov in \"No Guarantee\""
+status: published
+type: theatre
+priority: 4
+date: "2026-12-12"
+time: "20:00"
+city: "Пафос"
+venue: "Lykeio A’ Ethnarchi Makariou III"
+summary: "Болгарский спектакль «Без гаранция» со Стефанией Колевой и Деяном Ангеловым."
+ticket_url: "https://cypruseventsmap.com/events/stefania-koleva-and-deyan-angelov-in-no-guarantee/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/stefania-koleva-and-deyan-angelov-in-no-guarantee/"

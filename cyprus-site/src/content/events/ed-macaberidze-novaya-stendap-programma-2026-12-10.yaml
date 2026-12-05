@@ -1,0 +1,19 @@
+# week-import
+# Строка 7 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · EventHero организатора
+# Замечание редактора: Конкретный продавец указывает 1 ч 30 мин и билеты от €35. €39 из агрегатора не использовано.
+title: "Эд Мацаберидзе: новая стендап-программа"
+status: published
+type: standup
+priority: 1
+date: "2026-12-10"
+time: "20:00"
+city: "Лимассол"
+venue: "Kiklos Mousiki"
+summary: "Сольный стендап Эдуарда Мацаберидзе с новой программой."
+price: "от €35, сборы включены"
+language: "русский"
+ticket_url: "https://eventhero.cy/ru/matsaberidze"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventhero.cy/ru/matsaberidze"

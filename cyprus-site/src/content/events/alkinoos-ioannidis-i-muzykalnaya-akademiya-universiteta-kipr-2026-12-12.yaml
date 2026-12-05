@@ -1,0 +1,18 @@
+# week-import
+# Строка 178 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "Алкиноос Иоаннидис и Музыкальная академия Университета Кипра"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Никосия"
+venue: "муниципальный театр"
+summary: "Алкиноос Иоаннидис исполняет свои песни со струнным оркестром Музыкальной академии Университета Кипра."
+price: "€25; льготный €20"
+ticket_url: "https://www.philenews.com/events/o-alkinoos-ioannidis-sinanta-ti-mousiki-akadimia-tou-panepistimiou-kiprou-agapimena-tragoudia-se-simfoniko-icho/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/o-alkinoos-ioannidis-sinanta-ti-mousiki-akadimia-tou-panepistimiou-kiprou-agapimena-tragoudia-se-simfoniko-icho/"

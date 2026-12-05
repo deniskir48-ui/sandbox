@@ -1,0 +1,17 @@
+# week-import
+# Строка 239 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Seminar – “Sustainable organization of cultural events according to ISO 20121 standard”"
+status: published
+type: talk
+priority: 3
+date: "2026-12-07"
+time: "08:45"
+city: "Никосия"
+venue: "Centrum Hotel"
+summary: "Семинар о подготовке культурных мероприятий по стандарту устойчивости ISO 20121."
+ticket_url: "https://cypruseventsmap.com/events/seminar-sustainable-organization-of-cultural-events/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/seminar-sustainable-organization-of-cultural-events/"

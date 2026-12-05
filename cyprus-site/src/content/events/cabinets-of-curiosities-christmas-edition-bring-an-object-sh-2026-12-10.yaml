@@ -1,0 +1,20 @@
+# week-import
+# Строка 341 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Cabinets of Curiosities: Christmas Edition Bring an object. Share its story. Shape the narrative."
+status: published
+type: festival
+priority: 4
+date: "2026-12-10"
+time: "17:30"
+city: "Никосия"
+venue: "Odos Ammochostou 53, 1016"
+summary: "Участники приносят предмет со своей историей и знакомятся с проектом Cabinets of Curiosities в математическом музее."
+price: "Бесплатно по анонсу"
+language: "английский"
+ticket_url: "https://cypruseventsmap.com/events/cabinets-of-curiosities-christmas-edition-bring-an-object/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/cabinets-of-curiosities-christmas-edition-bring-an-object/"
+tags: [christmas, christmas-other]

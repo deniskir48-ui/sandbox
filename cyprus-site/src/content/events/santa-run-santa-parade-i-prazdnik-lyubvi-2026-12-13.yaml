@@ -1,0 +1,18 @@
+# week-import
+# Строка 62 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: В описании организатора 10:30 утра. 22:30 в структурированных данных агрегатора ошибочно.
+title: "Santa Run, Santa Parade и «Праздник любви»"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+time: "10:30"
+city: "Пафос"
+venue: "площадь у муниципалитета"
+summary: "Забег и парад Сант, благотворительная ярмарка, детские игры и праздничные выступления."
+ticket_url: "https://www.visitpafos.org.cy/events/santa-run-santa-parade-celebration-of-love-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitpafos.org.cy/events/santa-run-santa-parade-celebration-of-love-2026/"
+tags: [christmas, christmas-other]

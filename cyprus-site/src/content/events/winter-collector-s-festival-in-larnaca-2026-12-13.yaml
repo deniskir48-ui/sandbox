@@ -1,0 +1,18 @@
+# week-import
+# Строка 416 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Winter Collector's Festival in Larnaca"
+status: published
+type: festival
+priority: 4
+date: "2026-12-13"
+time: "12:00"
+city: "Ларнака"
+venue: "American Academy, спортивный центр"
+summary: "Фестиваль GeekMania Cyprus: настольные игры, коллекционные карточки, фигурки и местные художники."
+end_time: "20:00"
+ticket_url: "https://cypruseventsmap.com/events/winter-collector-s-festival-in-larnaca/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/winter-collector-s-festival-in-larnaca/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 200 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "ΞεFou Live at Savino Live Stage"
+status: published
+type: concert
+priority: 3
+date: "2026-12-11"
+time: "22:00"
+city: "Ларнака"
+venue: "Savino Rock Bar"
+summary: "Живое выступление группы ΞεFou в Savino Live."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/xefou-live-at-savino-live-stage/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/xefou-live-at-savino-live-stage/"

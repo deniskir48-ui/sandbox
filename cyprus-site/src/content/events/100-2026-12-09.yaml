@@ -1,0 +1,19 @@
+# week-import
+# Строка 190 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Μαγική Πόλη|100 χρόνια Νίκος Κούνδουρος"
+status: published
+type: other
+priority: 3
+date: "2026-12-09"
+time: "18:00"
+city: "Лимассол"
+venue: "Rialto Theatre"
+summary: "Показ «Волшебного города» Никоса Кундуроса в программе к столетию режиссёра."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://rialto.interticket.com/program/magiki-poli100-khronia-nikos-koundjouros-3539/7695"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://rialto.interticket.com/program/magiki-poli100-khronia-nikos-koundjouros-3539/7695"

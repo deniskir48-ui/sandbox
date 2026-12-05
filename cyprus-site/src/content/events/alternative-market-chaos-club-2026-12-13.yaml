@@ -1,0 +1,16 @@
+# week-import
+# Строка 331 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Alternative Market × Chaos Club"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+city: "Никосия"
+venue: "CommonGround.cy"
+summary: "Маркет альтернативных брендов в пространстве CommonGround.cy."
+ticket_url: "https://allevents.in/nicosia/alternative-market-x-chaos-club/200031185690816"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/nicosia/alternative-market-x-chaos-club/200031185690816"

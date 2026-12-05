@@ -1,0 +1,18 @@
+# week-import
+# Строка 223 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Цена относится к конкретной категории. В неё входят бутылка вина на двоих и фруктовая тарелка. Время выступления отдельно не указано.
+title: "Hanan Ben Ari"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Лимассол"
+venue: "City of Dreams Mediterranean, Grand Ballroom"
+summary: "Живой концерт израильского певца и автора песен Ханана Бен-Ари."
+price: "€225 за место в Cocktail Section A"
+ticket_url: "https://www.cityofdreamsmed.com.cy/en/entertainment/hanan-ben-ari-12-december"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cityofdreamsmed.com.cy/en/entertainment/hanan-ben-ari-12-december"

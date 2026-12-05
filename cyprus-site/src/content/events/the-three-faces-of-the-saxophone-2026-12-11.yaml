@@ -1,0 +1,19 @@
+# week-import
+# Строка 283 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · Technopolis 20, организатор
+# Замечание редактора: Сайт Technopolis 20 продаёт событие, но указывает площадку Attikon. Не путать организатора и место концерта.
+title: "The Three Faces of the Saxophone"
+status: published
+type: concert
+priority: 3
+date: "2026-12-11"
+time: "20:00"
+city: "Пафос"
+venue: "Attikon Multicultural Space"
+summary: "Osmosis Saxophone Quartet исполняет современную камерную музыку композиторов Кипра и Греции."
+end_time: "21:15"
+price: "€15"
+ticket_url: "https://www.technopolis20.com/event-details/the-three-faces-of-the-saxophone"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.technopolis20.com/event-details/the-three-faces-of-the-saxophone"

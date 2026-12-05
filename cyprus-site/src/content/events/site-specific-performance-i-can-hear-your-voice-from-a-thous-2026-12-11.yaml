@@ -1,0 +1,17 @@
+# week-import
+# Строка 347 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Site-specific performance: I can hear your voice from a thousand miles away"
+status: published
+type: other
+priority: 4
+date: "2026-12-11"
+time: "19:00"
+city: "Никосия"
+venue: "Phaneromenis Street 86-90, 1011"
+summary: "Перформанс Георгоса Бизиоса в здании культурного фонда Bank of Cyprus: звук, пространство и археологические образы."
+ticket_url: "https://cypruseventsmap.com/events/site-specific-performance-i-can-hear-your-voice-from/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/site-specific-performance-i-can-hear-your-voice-from/"

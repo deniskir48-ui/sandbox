@@ -1,0 +1,20 @@
+# week-import
+# Строка 156 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Show: The Magic of Christmas"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "двор церкви Agios Georgios Havouzas"
+summary: "Двухдневный рождественский маркет у Agios Georgios Havouzas: подарки, еда, музыка и детские развлечения."
+hours: "11:00–21:00"
+price: "Вход бесплатный"
+ticket_url: "https://cypruseventsmap.com/events/christmas-show-the-magic-of-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-show-the-magic-of-christmas/"
+tags: [christmas, christmas-other]

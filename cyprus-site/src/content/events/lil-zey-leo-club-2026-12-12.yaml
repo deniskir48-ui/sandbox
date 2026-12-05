@@ -1,0 +1,18 @@
+# week-import
+# Строка 145 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса.
+title: "Lil Zey × LEO Club"
+status: published
+type: other
+priority: 3
+date: "2026-12-12"
+time: "22:00"
+city: "Фамагуста (северная часть)"
+venue: "LEO Club, Lions Garden"
+summary: "Выступление Lil Zey в LEO Club."
+price: "800 TRY"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/lil-zey-leo-club"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/lil-zey-leo-club"

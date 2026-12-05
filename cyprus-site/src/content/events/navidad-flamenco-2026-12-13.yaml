@@ -1,0 +1,19 @@
+# week-import
+# Строка 67 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "NAVIDAD FLAMENCO"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "20:30"
+city: "Никосия"
+venue: "Sarah’s Jazz Club"
+summary: "Рождественское фламенко: гитара Сократиса Лептоса и танец Элисавет Ацику."
+price: "€20"
+ticket_url: "https://cyprus-mail.com/2026/12/04/concerts-not-to-miss-this-december"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/12/04/concerts-not-to-miss-this-december"
+tags: [christmas, christmas-other]

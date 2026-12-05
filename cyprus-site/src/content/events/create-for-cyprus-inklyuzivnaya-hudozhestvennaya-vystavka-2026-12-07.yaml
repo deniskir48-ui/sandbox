@@ -1,0 +1,18 @@
+# week-import
+# Строка 241 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Create for Cyprus: инклюзивная художественная выставка"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+time: "16:00"
+city: "Никосия"
+venue: "EKATE Gallery, Paionos 11"
+summary: "Живопись, графика, коллажи и фотографии взрослых участников с инвалидностью; часть фестиваля DIS 2026."
+end_time: "19:00"
+ticket_url: "https://cyprusnow.app/event/dis-group-art-exhibition-2026-inclusive-art-show-in-nicosia-2026-11-28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/dis-group-art-exhibition-2026-inclusive-art-show-in-nicosia-2026-11-28"

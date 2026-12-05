@@ -1,0 +1,19 @@
+# week-import
+# Строка 264 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Open Archive: On the Frequency of Freedom"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-09"
+time: "19:00"
+city: "Лимассол"
+venue: "The Republic. Space & Beans"
+summary: "Документальный фильм о ранней электронной сцене и рейвах в СССР, встреча с диджеем и обсуждение."
+price: "€20.0"
+language: "русский"
+ticket_url: "https://cypruseventsmap.com/events/open-archive-on-the-frequency-of-freedom/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/open-archive-on-the-frequency-of-freedom/"

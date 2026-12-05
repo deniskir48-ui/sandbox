@@ -1,0 +1,17 @@
+# week-import
+# Строка 305 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Конкретный фильм и состав программы проверять по странице STYX.
+title: "STYX Film Encounters: First Encounters"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-12"
+time: "17:30"
+city: "Никосия"
+venue: "Pantheon Cinema"
+summary: "Кинопрограмма STYX Film Encounters с обсуждением."
+ticket_url: "https://eventshub.cy/event/first-encounters-styx-film-encounters-2026-10-17?occurrence=2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/event/first-encounters-styx-film-encounters-2026-10-17?occurrence=2026-12-12"

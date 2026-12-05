@@ -1,0 +1,19 @@
+# week-import
+# Строка 259 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · Eventbrite организатора
+# Замечание редактора: В исходной афише неверно указан район Ларнаки. Страница организатора подтверждает The Base, Никосия, 18:30–21:00.
+title: "CyprusInno 10th Anniversary Business Mixer"
+status: published
+type: talk
+priority: 3
+date: "2026-12-08"
+time: "18:30"
+city: "Никосия"
+venue: "The Base by CyprusInno"
+summary: "Юбилейная встреча CyprusInno для предпринимателей, профессионалов и участников инновационного сообщества."
+end_time: "21:00"
+price: "Бесплатно, регистрация до 6 декабря"
+ticket_url: "https://www.eventbrite.com/e/cyprusinno-10th-anniversary-business-mixer-tickets-2004953120756"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.eventbrite.com/e/cyprusinno-10th-anniversary-business-mixer-tickets-2004953120756"

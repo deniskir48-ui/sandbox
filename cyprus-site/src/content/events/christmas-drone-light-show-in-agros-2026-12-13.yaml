@@ -1,0 +1,19 @@
+# week-import
+# Строка 55 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · официальная программа Агроса
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Drone Light Show in Agros"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+time: "18:00"
+city: "Агрос"
+venue: "площадь Kaouras"
+summary: "Рождественское световое шоу дронов над площадью Агроса."
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf"
+tags: [christmas, christmas-other]

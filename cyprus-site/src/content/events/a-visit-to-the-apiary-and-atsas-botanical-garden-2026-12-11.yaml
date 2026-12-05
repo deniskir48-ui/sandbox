@@ -1,0 +1,18 @@
+# week-import
+# Строка 276 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "A visit to the apiary and Atsas Botanical Garden"
+status: published
+type: tour
+priority: 3
+date: "2026-12-11"
+time: "11:00"
+city: "Лимассол"
+venue: "Atsas Botanical Garden (activity); confirm meeting point when booking"
+summary: "Посещение пасеки в защитном костюме и прогулка по ботаническому саду Atsas."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/a-visit-to-the-apiary-and-atsas-botanical-garden/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-visit-to-the-apiary-and-atsas-botanical-garden/"

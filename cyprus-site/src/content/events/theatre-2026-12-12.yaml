@@ -1,0 +1,19 @@
+# week-import
+# Строка 210 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Το Ψεμα"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Никосия"
+venue: "Satiriko Theatre"
+summary: "Театральная комедия «Ложь» в Satiriko Theatre."
+price: "€13.0–16.0"
+language: "греческий"
+ticket_url: "https://ticket.satirikotheatro.com/events/to-psema-2026-12-05-2000/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ticket.satirikotheatro.com/events/to-psema-2026-12-05-2000/"

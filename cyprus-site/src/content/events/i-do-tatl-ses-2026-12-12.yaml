@@ -1,0 +1,18 @@
+# week-import
+# Строка 98 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса.
+title: "İdo Tatlıses"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Гирне (северная часть)"
+venue: "Acapulco Live"
+summary: "Концерт турецкого певца Идо Татлысеса."
+price: "5 000 TRY"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/ido-tatlises-konseri"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/ido-tatlises-konseri"

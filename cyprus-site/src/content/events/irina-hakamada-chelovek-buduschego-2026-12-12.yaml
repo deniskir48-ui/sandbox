@@ -1,0 +1,18 @@
+# week-import
+# Строка 11 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный сеанс SoldOut
+# Замечание редактора: Длительность и программа с afterparty взяты у конечного продавца. Не считать просто одночасовой лекцией.
+title: "Ирина Хакамада: «Человек будущего»"
+status: published
+type: party
+priority: 1
+date: "2026-12-12"
+time: "20:00"
+city: "Лимассол"
+venue: "OPUS Events Venue"
+summary: "Выступление Ирины Хакамады о навыках будущего, адаптации к переменам и ИИ; после программы afterparty."
+price: "от €99"
+ticket_url: "https://soldout.com.cy/ru/event/irina-khakamada-opus-dec-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/ru/event/irina-khakamada-opus-dec-2026"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 140 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Paphos Rock Social: The Best of Early 90s Rock"
+status: published
+type: talk
+priority: 3
+date: "2026-12-12"
+time: "18:30"
+city: "Пафос"
+venue: "Groovy Garden Cafe Bar"
+summary: "Рок-встреча с музыкой начала 1990-х."
+price: "Бесплатно"
+ticket_url: "https://docs.google.com/forms/d/e/1FAIpQLSfXs3atjT41wZmeOTBKHXkFiZuRBsBCW5DvYqiQia8SklN0Pg/viewform"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSfXs3atjT41wZmeOTBKHXkFiZuRBsBCW5DvYqiQia8SklN0Pg/viewform"

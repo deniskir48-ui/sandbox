@@ -1,0 +1,18 @@
+# week-import
+# Строка 152 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas’s Workshops"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-13"
+city: "Лимассол"
+venue: "Studio by Anastasia"
+summary: "Рождественские творческие мастерские по программе площадки."
+price: "€20.0"
+ticket_url: "https://cypruseventsmap.com/events/christmas-s-workshops/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-s-workshops/"
+tags: [christmas, christmas-other]

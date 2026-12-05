@@ -1,0 +1,20 @@
+# week-import
+# Строка 185 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · муниципалитет Строволоса
+# Замечание редактора: Действующий анонс и программа муниципалитета подтверждают 20:30. В части агрегаторов осталось 19:30.
+title: "Concert of the symphonic band of the municipality of Strovolos, 8/12/26"
+status: published
+type: festival
+priority: 3
+date: "2026-12-08"
+time: "20:30"
+city: "Строволос"
+venue: "Δημοτικό Θέατρο Στροβόλου"
+summary: "Симфонический духовой оркестр Строволоса и муниципальный хор исполняют рождественскую музыку разных стран."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.strovolos.org.cy/event/synavlia-symfonikis-mpantas-dimou-strovolou-8-12-26/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.strovolos.org.cy/event/synavlia-symfonikis-mpantas-dimou-strovolou-8-12-26/"
+tags: [christmas, christmas-other]

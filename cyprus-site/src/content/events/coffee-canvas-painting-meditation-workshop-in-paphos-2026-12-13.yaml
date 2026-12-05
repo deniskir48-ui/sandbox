@@ -1,0 +1,17 @@
+# week-import
+# Строка 422 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Coffee & Canvas: Painting & Meditation Workshop in Paphos"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-13"
+time: "10:00"
+city: "Пафос"
+venue: "Meraki Market Café"
+summary: "Утро рисования и медитации в Meraki Market Café."
+ticket_url: "https://cypruseventsmap.com/events/coffee-canvas-painting-meditation-workshop-in-paphos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/coffee-canvas-painting-meditation-workshop-in-paphos/"

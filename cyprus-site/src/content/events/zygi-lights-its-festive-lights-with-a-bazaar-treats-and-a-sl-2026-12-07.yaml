@@ -1,0 +1,19 @@
+# week-import
+# Строка 69 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Zygi lights its festive lights with a bazaar, treats and a sleigh ride"
+status: published
+type: festival
+priority: 3
+date: "2026-12-07"
+time: "17:00"
+city: "Зиги, район Ларнаки"
+venue: "начальная школа Zygi–Mari"
+summary: "Рождественский школьный базар в Зиги с угощениями, детскими развлечениями и поездками на санях."
+price: "Вход бесплатный; еда отдельно"
+ticket_url: "https://cypruseventsmap.com/events/zygi-lights-its-festive-lights-with-a-bazaar-treats/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/zygi-lights-its-festive-lights-with-a-bazaar-treats/"
+tags: [christmas, christmas-markets]

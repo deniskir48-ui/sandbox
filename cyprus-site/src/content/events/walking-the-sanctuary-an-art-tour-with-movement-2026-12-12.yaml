@@ -1,0 +1,18 @@
+# week-import
+# Строка 354 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Walking the Sanctuary: An Art Tour with Movement"
+status: published
+type: tour
+priority: 4
+date: "2026-12-12"
+time: "17:00"
+city: "Лимассол"
+venue: "The Warehouse by IT Quarter"
+summary: "Эрика Хараламбус проводит бесплатную экскурсию по Sanctuary of Calliope через движение и слушание."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/walking-the-sanctuary-an-art-tour-with-movement/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/walking-the-sanctuary-an-art-tour-with-movement/"

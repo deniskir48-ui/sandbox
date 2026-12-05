@@ -1,0 +1,17 @@
+# week-import
+# Строка 340 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Isaias Matiamba in Nicosia"
+status: published
+type: other
+priority: 4
+date: "2026-12-10"
+time: "21:30"
+city: "Никосия"
+venue: "Karanti Bar"
+summary: "Акустическое сольное выступление Исайаса Матиамбы с авторскими песнями и каверами."
+ticket_url: "https://cypruseventsmap.com/events/isaias-matiamba-in-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/isaias-matiamba-in-nicosia/"

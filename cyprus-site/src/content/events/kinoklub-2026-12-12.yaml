@@ -1,0 +1,19 @@
+# week-import
+# Строка 353 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Киноклуб"
+status: published
+type: festival
+priority: 4
+date: "2026-12-12"
+time: "14:00"
+city: "Лимассол"
+venue: "The Republic"
+summary: "Встреча киноклуба с показом и обсуждением фильма."
+price: "€15.0"
+ticket_url: "https://cypruseventsmap.com/events/kinoklub/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kinoklub/"
+tags: [christmas, christmas-other]

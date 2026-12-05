@@ -1,0 +1,19 @@
+# week-import
+# Строка 52 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "🎄 Christmas Market 2026 — Your Christmas Story Starts Here!"
+status: published
+type: festival
+priority: 2
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Строволос"
+venue: "Mall of Cyprus, парковка первого этажа"
+summary: "Праздничный рынок Mall of Cyprus с подарками, едой и отдельными платными развлечениями."
+price: "Вход бесплатный; развлечения отдельно"
+ticket_url: "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/12/01/the-complete-guide-to-cyprus-christmas-markets"
+tags: [christmas, christmas-markets]

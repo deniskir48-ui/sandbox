@@ -1,0 +1,18 @@
+# week-import
+# Строка 201 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · программа THOC
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "«Фрост/Никсон» — Ларнака"
+status: published
+type: other
+priority: 3
+date: "2026-12-11"
+time: "20:30"
+city: "Ларнака"
+venue: "муниципальный театр G. Lykourgos"
+summary: "Гастроли политической драмы «Фрост/Никсон» о борьбе журналиста и бывшего президента США."
+price: "€15; льготные €6"
+ticket_url: "https://cyprus-mail.com/2026/10/26/frost-nixon-the-historic-interview-comes-to-the-theatre-in-greek"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/10/26/frost-nixon-the-historic-interview-comes-to-the-theatre-in-greek"

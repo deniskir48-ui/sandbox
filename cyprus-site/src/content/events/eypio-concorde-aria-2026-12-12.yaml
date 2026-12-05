@@ -1,0 +1,18 @@
+# week-import
+# Строка 99 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса.
+title: "Eypio × Concorde Aria"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+time: "22:00"
+city: "Гирне (северная часть)"
+venue: "Concorde Aria"
+summary: "Концерт турецкого рэпера Eypio."
+price: "от 2 500 TRY"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/eypio-x-concorde-aria-12-aralik"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/eypio-x-concorde-aria-12-aralik"

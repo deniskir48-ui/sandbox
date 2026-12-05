@@ -1,0 +1,18 @@
+# week-import
+# Строка 297 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: 12 декабря в афише указано продолжение выставки. Открытие по муниципальной программе 11 декабря в 18:00.
+title: "From Tools to Invention: an exhibition on traditional crafts"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-11"
+time: "18:00"
+city: "Лимассол"
+venue: "Patticheio Municipal Museum"
+summary: "Открытие выставки об инструментах, знаниях и ремёслах деревообработки и строительства."
+price: "Бесплатно"
+ticket_url: "https://www.limassol.org.cy/en/event/%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CE%B4%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CE%B1%CF%80%CF%8C-%CF%84%CE%B1-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-%CE%B5%CF%80%CE%B9%CE%BD%CF%8C%CE%B7%CF%83%CE%B7-%CE%B7-%CE%BC%CE%AE%CF%84%CE%B9%CF%82-%CF%84%CE%BF%CF%85-%CE%BE%CF%85%CE%BB%CE%BF%CE%BA%CF%8C%CF%80%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CF%80%CE%B5%CE%BB%CE%B5%CE%BA%CE%AC%CE%BD%CE%BF%CF%85-%CE%BA%CE%B1%CE%B9-%CF%84%CE%BF%CF%85-%CE%B5%CF%80%CE%B9%CF%80%CE%BB%CE%BF%CF%80%CE%BF%CE%B9%CE%BF%CF%8D"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassol.org.cy/en/event/%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CE%B4%CE%B9%CE%BA%CE%B7-%CE%B5%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CE%B1%CF%80%CF%8C-%CF%84%CE%B1-%CE%B5%CF%81%CE%B3%CE%B1%CE%BB%CE%B5%CE%AF%CE%B1-%CF%83%CF%84%CE%B7%CE%BD-%CE%B5%CF%80%CE%B9%CE%BD%CF%8C%CE%B7%CF%83%CE%B7-%CE%B7-%CE%BC%CE%AE%CF%84%CE%B9%CF%82-%CF%84%CE%BF%CF%85-%CE%BE%CF%85%CE%BB%CE%BF%CE%BA%CF%8C%CF%80%CE%BF%CF%85-%CF%84%CE%BF%CF%85-%CF%80%CE%B5%CE%BB%CE%B5%CE%BA%CE%AC%CE%BD%CE%BF%CF%85-%CE%BA%CE%B1%CE%B9-%CF%84%CE%BF%CF%85-%CE%B5%CF%80%CE%B9%CF%80%CE%BB%CE%BF%CF%80%CE%BF%CE%B9%CE%BF%CF%8D"

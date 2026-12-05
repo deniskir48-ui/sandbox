@@ -1,0 +1,16 @@
+# week-import
+# Строка 266 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Георгос Котсонис: живопись, скульптура и мозаика"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-09"
+city: "Никосия"
+venue: "Zinonos Sozou 3"
+summary: "Выставка произведений Георгоса Котсониса в разных художественных техниках."
+ticket_url: "https://allevents.in/nicosia/giorgos-kotsonis-an-exhibition-of-painting-sculpture-and-mosaic/200031200224318"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/nicosia/giorgos-kotsonis-an-exhibition-of-painting-sculpture-and-mosaic/200031200224318"

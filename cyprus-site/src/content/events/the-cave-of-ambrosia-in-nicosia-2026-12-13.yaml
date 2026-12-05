@@ -1,0 +1,19 @@
+# week-import
+# Строка 213 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The Cave of Ambrosia in Nicosia"
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "11:30"
+city: "Агиос Дометиос"
+venue: "старый муниципалитет, зал Kostas Montis"
+summary: "Семейная постановка «Пещера Амвросии» в Агиос Дометиос."
+price: "€12"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/the-cave-of-ambrosia-in-nicosia-old-town-agios/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-cave-of-ambrosia-in-nicosia-old-town-agios/"

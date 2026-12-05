@@ -1,0 +1,19 @@
+# week-import
+# Строка 216 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Ilias Vrettos comes to the 'Christmas Avenue' in Yeri with free entrance"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "14:00"
+city: "Гери, район Никосии"
+venue: "рождественская улица"
+summary: "Бесплатный концерт Илиаса Вреттоса и Георгии Врана, игры и семейные развлечения."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/ilias-vrettos-comes-to-the-christmas-avenue-in-yeri/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/ilias-vrettos-comes-to-the-christmas-avenue-in-yeri/"
+tags: [christmas, christmas-other]

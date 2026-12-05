@@ -1,0 +1,19 @@
+# week-import
+# Строка 208 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Christmas painting and crafts workshop"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "Πλατεία Γρηγόρη Αυξεντίου"
+summary: "Детский мастер-класс по рождественскому рисованию и поделкам."
+language: "греческий"
+ticket_url: "https://www.limassol.org.cy/el/event/%CF%80%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CF%89%CE%BD-%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CF%83%CE%B5%CF%89%CE%BD-%CE%B4%CE%AE%CE%BC%CE%BF%CF%85-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D-1"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassol.org.cy/el/event/%CF%80%CF%81%CF%8C%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CF%89%CE%BD-%CE%B5%CE%BA%CE%B4%CE%B7%CE%BB%CF%8E%CF%83%CE%B5%CF%89%CE%BD-%CE%B4%CE%AE%CE%BC%CE%BF%CF%85-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D-1"
+tags: [christmas, christmas-other]

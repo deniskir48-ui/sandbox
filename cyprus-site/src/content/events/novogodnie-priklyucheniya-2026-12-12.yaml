@@ -1,0 +1,20 @@
+# week-import
+# Строка 20 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "«Новогодние приключения»"
+status: published
+type: kids
+priority: 2
+date: "2026-12-12"
+time: "11:30"
+city: "Ипсонас"
+venue: "муниципальный театр"
+summary: "Музыкальная сказка театра «Остров»: дети помогают искать Снегурочку и встречают Кощея, Бабу-ягу и Лешего."
+price: "Дети от €35; взрослые от €20"
+language: "русский"
+ticket_url: "https://cypruseventsmap.com/events/adventures-of-the-new-year/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/adventures-of-the-new-year/"
+tags: [christmas, christmas-other]

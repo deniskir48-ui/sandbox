@@ -1,0 +1,18 @@
+# week-import
+# Строка 368 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · THOC и билетная страница
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "«Тысяча рук» / A Thousand Hands"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-12"
+time: "20:00"
+city: "Никосия"
+venue: "THOC, New Stage «Nicos Charalambous»"
+summary: "Возобновлённая постановка Стеллы Воскариду о скульпторе Яннулисе Халепасе, его искусстве и внутренней борьбе."
+price: "€15; льготные €6"
+ticket_url: "https://tickets.thoc.org.cy/event/15550/?eventid=15550&showid=104571"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/15550/?eventid=15550&showid=104571"

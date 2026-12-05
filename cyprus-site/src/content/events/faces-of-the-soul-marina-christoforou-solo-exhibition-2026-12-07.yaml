@@ -1,0 +1,17 @@
+# week-import
+# Строка 233 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Faces of the Soul – Marina Christoforou Solo Exhibition"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-12"
+city: "Лимассол"
+venue: "NYX Hotel Limassol Lobby"
+summary: "Персональная выставка Марины Христофору в лобби отеля NYX."
+ticket_url: "https://cypruseventsmap.com/events/faces-of-the-soul-marina-christoforou-solo-exhibition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/faces-of-the-soul-marina-christoforou-solo-exhibition/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 295 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Период до 12 декабря и муниципальная галерея указаны в конкретном анонсе Philenews. Часы посещения этой недели не опубликованы.
+title: "Humble Lands"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-12"
+city: "Лимассол"
+venue: "Municipal Art Gallery"
+summary: "Выставка «Humble Lands» о модернизмах и художественных связях за пределами западной традиции."
+price: "Бесплатно"
+ticket_url: "https://www.limassol.org.cy/en/event/%CE%B4%CE%B9%CE%B5%CE%B8%CE%BD%CE%AE%CF%82-%CE%AD%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CF%84%CE%B1%CF%80%CE%B5%CE%B9%CE%BD%CE%AD%CF%82-%CE%B3%CE%B1%CE%AF%CE%B5%CF%82-%CF%80%CE%AD%CF%81%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%B4%CF%85%CF%84%CE%B9%CE%BA%CF%8C-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CE%B4%CE%B9%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CE%AF-%CE%BC%CE%BF%CE%BD%CF%84%CE%B5%CF%81%CE%BD%CE%B9%CF%83%CE%BC%CE%BF%CE%AF"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassol.org.cy/en/event/%CE%B4%CE%B9%CE%B5%CE%B8%CE%BD%CE%AE%CF%82-%CE%AD%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CF%84%CE%B1%CF%80%CE%B5%CE%B9%CE%BD%CE%AD%CF%82-%CE%B3%CE%B1%CE%AF%CE%B5%CF%82-%CF%80%CE%AD%CF%81%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%B4%CF%85%CF%84%CE%B9%CE%BA%CF%8C-%CF%80%CE%BB%CE%B1%CE%AF%CF%83%CE%B9%CE%BF-%CE%B4%CE%B9%CE%B1%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CF%83%CE%BC%CE%B9%CE%BA%CE%BF%CE%AF-%CE%BC%CE%BF%CE%BD%CF%84%CE%B5%CF%81%CE%BD%CE%B9%CF%83%CE%BC%CE%BF%CE%AF"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 257 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Официальный туристический календарь: соревнования 7–11 декабря; весь чемпионат с заездами 5–12 декабря.
+title: "World Shore Angling Championship"
+status: published
+type: party
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-11"
+city: "Лимассол"
+venue: "пляж Lady’s Mile"
+summary: "Клубный чемпионат мира по спортивной ловле с берега; наблюдать за соревнованиями можно на Lady’s Mile."
+hours: "10:00–14:00"
+price: "Бесплатно для зрителей"
+ticket_url: "https://cypruseventsmap.com/events/world-shore-angling-championship/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/world-shore-angling-championship/"

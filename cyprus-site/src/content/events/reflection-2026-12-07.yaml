@@ -1,0 +1,17 @@
+# week-import
+# Строка 250 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "Reflection"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "γκαλερί Αποκάλυψη"
+summary: "Выставка Reflection в галерее Apokalypsi."
+ticket_url: "https://www.philenews.com/events/kathreftismos-o-antros-efstathiou-exerevna-ta-oria-anamesa-stin-pragmatikotita-ke-tin-anaparastasi-sti-nea-tou-ekthesi/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/kathreftismos-o-antros-efstathiou-exerevna-ta-oria-anamesa-stin-pragmatikotita-ke-tin-anaparastasi-sti-nea-tou-ekthesi/"

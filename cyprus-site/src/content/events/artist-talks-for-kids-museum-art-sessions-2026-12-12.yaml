@@ -1,0 +1,18 @@
+# week-import
+# Строка 309 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Artist Talks for Kids — Museum Art Sessions"
+status: published
+type: kids
+priority: 3
+date: "2026-12-12"
+time: "10:00"
+city: "Никосия"
+venue: "The Cyprus Museum"
+summary: "Музейное занятие для детей с разговором об искусстве и творческой работой."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/artist-talks-for-kids-museum-art-sessions-cyprus-museum/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/artist-talks-for-kids-museum-art-sessions-cyprus-museum/"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 115 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Planetarium"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "MyMall Limassol"
+summary: "Семейная программа планетария в MyMall."
+price: "€5.0"
+ticket_url: "https://cypruseventsmap.com/events/planetarium-my-mall/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/planetarium-my-mall/"
+tags: [christmas, christmas-other]

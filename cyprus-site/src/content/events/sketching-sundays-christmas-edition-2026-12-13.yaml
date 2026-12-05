@@ -1,0 +1,18 @@
+# week-import
+# Строка 160 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Sketching Sundays – Christmas Edition"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "18:00"
+city: "Никосия"
+venue: "Ktirion 53"
+summary: "Рождественский вечер рисования Sketching Sundays в Ktirion 53."
+ticket_url: "https://cypruseventsmap.com/events/sketching-sundays-christmas-edition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/sketching-sundays-christmas-edition/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 214 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "LOUKAS Yorkas live in Ayia Napa"
+status: published
+type: concert
+priority: 3
+date: "2026-12-13"
+time: "20:00"
+city: "Айя-Напа"
+venue: "Kavo Ayia Napa"
+summary: "Живое выступление Лукаса Йоркаса в Kavo Ayia Napa."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/loukas-yorkas-live-in-ayia-napa/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/loukas-yorkas-live-in-ayia-napa/"

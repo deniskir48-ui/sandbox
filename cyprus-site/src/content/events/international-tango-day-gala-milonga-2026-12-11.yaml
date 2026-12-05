@@ -1,0 +1,17 @@
+# week-import
+# Строка 398 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "International Tango Day gala milonga"
+status: published
+type: concert
+priority: 4
+date: "2026-12-11"
+time: "19:00"
+city: "Никосия"
+venue: "CASTELIOTISSA HALL"
+summary: "Урок аргентинского танго, затем праздничная милонга ко Всемирному дню танго."
+ticket_url: "https://cata.com.cy/event/international-tango-day-2026-gala-milonga/events"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cata.com.cy/event/international-tango-day-2026-gala-milonga/events"

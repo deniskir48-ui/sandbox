@@ -1,0 +1,19 @@
+# week-import
+# Строка 302 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Nicosia Walk: Intercultural Walk through the Walled City"
+status: published
+type: tour
+priority: 3
+date: "2026-12-12"
+time: "10:00"
+city: "Никосия"
+venue: "Home for Cooperation"
+summary: "Межкультурная прогулка по старой Никосии и историям её жителей."
+price: "€7.0"
+language: "английский"
+ticket_url: "https://cypruseventsmap.com/events/nicosia-walk-intercultural-walk-through-the-walled-city/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/nicosia-walk-intercultural-walk-through-the-walled-city/"

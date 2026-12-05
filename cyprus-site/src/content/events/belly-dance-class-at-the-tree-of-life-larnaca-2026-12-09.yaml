@@ -1,0 +1,17 @@
+# week-import
+# Строка 261 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Belly Dance class at the Tree of Life, Larnaca"
+status: published
+type: other
+priority: 3
+date: "2026-12-09"
+time: "19:00"
+city: "Ларнака"
+venue: "Tree Of Life Centre"
+summary: "Занятие танцем живота с Николетт Будаи; подходит начинающим."
+ticket_url: "https://cypruseventsmap.com/events/belly-dance-class-at-the-tree-of-life-larnaca-tree-life/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/belly-dance-class-at-the-tree-of-life-larnaca-tree-life/"

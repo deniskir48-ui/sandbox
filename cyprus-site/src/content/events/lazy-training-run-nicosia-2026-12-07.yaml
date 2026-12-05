@@ -1,0 +1,17 @@
+# week-import
+# Строка 385 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Lazy Training Run Nicosia"
+status: published
+type: sport
+priority: 4
+date: "2026-12-07"
+time: "19:00"
+city: "Строволос"
+venue: "Εξωκλήσι 13 Οσιομαρτύρων της Μονής Καντάρας"
+summary: "Совместная пробежка в спокойном темпе; участие бесплатное."
+ticket_url: "https://cypruseventsmap.com/events/lazy-training-run-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/lazy-training-run-nicosia/"

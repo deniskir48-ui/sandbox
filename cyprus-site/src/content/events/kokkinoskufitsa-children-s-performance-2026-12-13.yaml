@@ -1,0 +1,19 @@
+# week-import
+# Строка 181 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · THOC, конкретный сеанс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Kokkinoskufitsa: Children's performance"
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "10:30"
+city: "Никосия"
+venue: "THOC, Evis Gabrielides Auditorium"
+summary: "Детская постановка «Красная Шапочка» театра THOC."
+price: "€6"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/kokkinoskufitsa-children-s-performance-cyprus/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kokkinoskufitsa-children-s-performance-cyprus/"

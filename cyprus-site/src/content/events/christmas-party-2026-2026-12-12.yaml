@@ -1,0 +1,20 @@
+# week-import
+# Строка 50 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Christmas Party 2026"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "площадь Eleftheria, нижний уровень"
+summary: "Рождественская ярмарка Handmade in Cyprus на площади Элефтерия."
+hours: "11:00–20:00"
+price: "Вход бесплатный"
+ticket_url: "https://www.nicosia.org.cy/el-GR/news/events/list/2026/11/22884/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.nicosia.org.cy/el-GR/news/events/list/2026/11/22884/"
+tags: [christmas, christmas-other]

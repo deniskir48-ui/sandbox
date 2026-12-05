@@ -1,0 +1,19 @@
+# week-import
+# Строка 47 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Winter Wonderland at Ktima Hadjikosta"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "Kthma Hadjikosta"
+summary: "Рождественская деревня с рынком, музыкой, детскими мастерскими и встречами с Сантой."
+hours: "11:00–20:00"
+ticket_url: "https://cyprusnow.app/event/winter-wonderland-at-kthma-hadjikosta-2026-2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/winter-wonderland-at-kthma-hadjikosta-2026-2026-12-12"
+tags: [christmas, christmas-other]

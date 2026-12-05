@@ -1,0 +1,18 @@
+# week-import
+# Строка 112 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "PHASE9Ø9 Ep15 / ARI / MASØ / DRØS"
+status: published
+type: party
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Лимассол"
+venue: "Dusty Munky"
+summary: "Электронная вечеринка PHASE9Ø9 с ARI, MASØ и DRØS."
+price: "€10.0"
+ticket_url: "https://cypruseventsmap.com/events/phase9-9-ep15-ari-mas-dr-s/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/phase9-9-ep15-ari-mas-dr-s/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 361 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "New Year OUAW!"
+status: published
+type: festival
+priority: 4
+date: "2026-12-13"
+time: "12:00"
+city: "Ларнака"
+venue: "Geometry Park"
+summary: "Новогоднее творческое мероприятие OUAW в Geometry Park."
+ticket_url: "https://cypruseventsmap.com/events/new-year-ouaw/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/new-year-ouaw/"
+tags: [christmas, christmas-other]

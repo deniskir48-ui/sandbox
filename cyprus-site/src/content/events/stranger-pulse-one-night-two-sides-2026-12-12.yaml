@@ -1,0 +1,19 @@
+# week-import
+# Строка 207 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Это выступление Stranger Pulse с трибьютом Анне Висси. Сама Анна Висси не заявлена.
+title: "Stranger Pulse: One Night Two Sides"
+status: published
+type: other
+priority: 3
+date: "2026-12-12"
+time: "22:00"
+city: "Лимассол"
+venue: "Ravens Music Hall"
+summary: "Группа Stranger Pulse играет свой сет и отдельный трибьют Анне Висси."
+price: "€10"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/one-night-two-sides-live-show-in-limassol/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/one-night-two-sides-live-show-in-limassol/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 382 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Vinyasa Core drop-in class at Vinyasa Yoga Studio"
+status: published
+type: other
+priority: 4
+date: "2026-12-07"
+time: "18:30"
+city: "Лимассол"
+venue: "Vinyasa Yoga Studio"
+summary: "Виньяса-йога с акцентом на мышцы корпуса; можно прийти на одно занятие."
+price: "€10.0–20.0"
+ticket_url: "https://cypruseventsmap.com/events/vinyasa-core-drop-in-class-at-vinyasa-yoga-studio/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/vinyasa-core-drop-in-class-at-vinyasa-yoga-studio/"

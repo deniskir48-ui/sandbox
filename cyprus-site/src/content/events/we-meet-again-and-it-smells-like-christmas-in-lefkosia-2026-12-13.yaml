@@ -1,0 +1,18 @@
+# week-import
+# Строка 365 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "We meet again and it smells like Christmas! in Lefkosia"
+status: published
+type: festival
+priority: 4
+date: "2026-12-13"
+time: "11:00"
+city: "Никосия"
+venue: "Dionysiou Solomou 9A"
+summary: "Праздничный открытый день Pantziaros Bespoke Carpentries: изделия из дерева, еда, напитки и музыка."
+ticket_url: "https://cypruseventsmap.com/events/we-meet-again-and-it-smells-like-christmas-in-lefkosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/we-meet-again-and-it-smells-like-christmas-in-lefkosia/"
+tags: [christmas, christmas-other]

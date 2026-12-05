@@ -1,0 +1,19 @@
+# week-import
+# Строка 129 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Arts & Crafts: Woolly Candies"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "17:00"
+city: "Никосия"
+venue: "Office 13, The Cyprus Planetarium"
+summary: "Рождественская творческая мастерская Woolly Candies для детей."
+price: "€2.0"
+ticket_url: "https://cypruseventsmap.com/events/christmas-arts-crafts-woolly-candies/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-arts-crafts-woolly-candies/"
+tags: [christmas, christmas-other]

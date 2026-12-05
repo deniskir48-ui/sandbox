@@ -1,0 +1,18 @@
+# week-import
+# Строка 291 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Portuguese Techniques: Plates"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-12"
+time: "14:00"
+city: "Ларнака"
+venue: "Cyprus"
+summary: "Керамический мастер-класс по португальским техникам работы с тарелками."
+price: "€55.0"
+ticket_url: "https://tochkaceramics.com/event/portuguese-techniques-plates/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tochkaceramics.com/event/portuguese-techniques-plates/"

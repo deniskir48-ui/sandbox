@@ -1,0 +1,16 @@
+# week-import
+# Строка 273 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Of Earth and Other Heavens: Pop-Up Market in Nicosia"
+status: published
+type: festival
+priority: 3
+date: "2026-12-10"
+city: "Никосия"
+venue: "NiMAC"
+summary: "Трёхдневный поп-ап Ecoset и Kuns Studio: керамика, мрамор, искусство и подарки."
+ticket_url: "https://cypruseventsmap.com/events/of-earth-and-other-heavens-pop-up-market-in-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/of-earth-and-other-heavens-pop-up-market-in-nicosia/"

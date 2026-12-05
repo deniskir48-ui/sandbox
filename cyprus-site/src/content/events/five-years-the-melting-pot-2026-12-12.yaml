@@ -1,0 +1,16 @@
+# week-import
+# Строка 118 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Five Years – The Melting Pot"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+city: "Лимассол"
+venue: "The Melting Pot"
+summary: "Пятилетие The Melting Pot: дизайн, кофе, гастрономия и музыка в течение дня."
+ticket_url: "https://cypruseventsmap.com/events/five-years-the-melting-pot/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/five-years-the-melting-pot/"

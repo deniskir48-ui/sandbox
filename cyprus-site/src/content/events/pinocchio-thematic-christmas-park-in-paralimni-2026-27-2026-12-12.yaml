@@ -1,0 +1,19 @@
+# week-import
+# Строка 24 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "PINOCCHIO: Thematic Christmas park in Paralimni 2026–27"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Паралимни"
+venue: "площадь Agios Georgios и муниципалитет"
+summary: "Тематический парк по истории Пиноккио и муниципальная рождественская программа Паралимни."
+price: "Публичная программа бесплатная; аттракционы отдельно"
+ticket_url: "https://cypruseventsmap.com/events/pinocchio-thematic-christmas-park-in-paralimni-27-town/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/pinocchio-thematic-christmas-park-in-paralimni-27-town/"
+tags: [christmas, christmas-other]

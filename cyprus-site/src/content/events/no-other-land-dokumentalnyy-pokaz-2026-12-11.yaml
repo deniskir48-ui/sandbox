@@ -1,0 +1,18 @@
+# week-import
+# Строка 284 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Анонс Информационного центра ЕС к Международному дню прав человека. Язык копии и условия входа в тексте не указаны.
+title: "No Other Land: документальный показ"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-11"
+time: "19:00"
+city: "Северная Никосия"
+venue: "Arabahmet Kültür Evi (Arkhe)"
+summary: "Показ документального фильма о жителях Масафер-Ятты, разрушении домов и принудительном перемещении."
+end_time: "21:00"
+ticket_url: "https://www.abbilgi.eu/tr/etkinlikler/duyurular/no-other-land-belgesel-gosterimi-124"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.abbilgi.eu/tr/etkinlikler/duyurular/no-other-land-belgesel-gosterimi-124"

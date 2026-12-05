@@ -1,0 +1,18 @@
+# week-import
+# Строка 58 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "A December to Remember 4: Charity Christmas Market in Larnaca"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+time: "16:00"
+city: "Ларнака"
+venue: "Minoos 12"
+summary: "Благотворительная ярмарка и уличный праздник A December to Remember в Ларнаке."
+ticket_url: "https://cypruseventsmap.com/events/a-december-to-remember-4-charity-christmas-market-in-larnaca/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-december-to-remember-4-charity-christmas-market-in-larnaca/"
+tags: [christmas, christmas-markets]

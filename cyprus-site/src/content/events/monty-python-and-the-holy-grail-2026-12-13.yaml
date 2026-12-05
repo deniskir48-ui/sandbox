@@ -1,0 +1,18 @@
+# week-import
+# Строка 162 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Monty Python and the Holy Grail"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-13"
+time: "17:30"
+city: "Никосия"
+venue: "Pantheon Theatre Cinema"
+summary: "Показ комедии «Монти Пайтон и Священный Грааль»."
+language: "английский"
+ticket_url: "https://styxfilmencounters.com/event/monty-python-and-the-holy-grail/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://styxfilmencounters.com/event/monty-python-and-the-holy-grail/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 288 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса. Сеанс 16:00 распродан; второй показ начинается в 19:00 (двери 18:00), а не в 18:00.
+title: "Shirvanna: Göç — модный показ"
+status: published
+type: talk
+priority: 3
+date: "2026-12-12"
+time: "16:00"
+city: "Гирне (северная часть)"
+venue: "kolektif space"
+summary: "Показ коллекции Shirvanna в камерном пространстве с сидячими местами."
+price: "от 1 650 TRY"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/goc-shirvanna-fashion-show-2"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/goc-shirvanna-fashion-show-2"

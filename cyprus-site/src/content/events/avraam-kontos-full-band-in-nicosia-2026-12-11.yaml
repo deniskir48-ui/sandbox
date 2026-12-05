@@ -1,0 +1,19 @@
+# week-import
+# Строка 367 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Avraam Kontos Full Band in Nicosia"
+status: published
+type: concert
+priority: 4
+date: "2026-12-11"
+time: "21:30"
+city: "Никосия"
+venue: "DownTown Live"
+summary: "Авраам Контос, группа из девяти музыкантов и приглашённая вокалистка Georgia Charalampous."
+price: "€10.0"
+language: "греческий"
+ticket_url: "https://downtownnicosia.live/event/avraam-kontos-full-band-11-12-26/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://downtownnicosia.live/event/avraam-kontos-full-band-11-12-26/"

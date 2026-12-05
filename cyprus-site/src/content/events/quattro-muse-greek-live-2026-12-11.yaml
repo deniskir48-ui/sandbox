@@ -1,0 +1,17 @@
+# week-import
+# Строка 345 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Quattro Muse: Greek Live"
+status: published
+type: concert
+priority: 4
+date: "2026-12-11"
+time: "21:00"
+city: "Лимассол"
+venue: "Vinylio Wine Etc"
+summary: "Живой вечер греческой музыки: энтехно, ребетико и лаико."
+ticket_url: "https://allevents.in/limassol/quattro-muse-%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C-live/200031153889026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/limassol/quattro-muse-%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C-live/200031153889026"

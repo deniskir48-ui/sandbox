@@ -1,0 +1,18 @@
+# week-import
+# Строка 8 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · сеансы SoldOut и Atria
+# Замечание редактора: Три города сохранены отдельными карточками; в Лимассоле 11 декабря 19:30.
+title: "Vienna Mozart Orchestra: Imperial Gala Concert — Лимассол"
+status: published
+type: concert
+priority: 1
+date: "2026-12-11"
+time: "19:30"
+city: "Лимассол"
+venue: "Pattihio Theatre"
+summary: "Солисты Vienna Mozart Orchestra, вокалисты и артисты балета исполняют Моцарта, Штрауса и Вивальди."
+price: "от €49"
+ticket_url: "https://soldout.com.cy/en/event/wiener-mozart-orchester-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/wiener-mozart-orchester-2026"

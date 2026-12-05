@@ -1,0 +1,18 @@
+# week-import
+# Строка 144 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по продавцу
+# Замечание редактора: Один билет действует оба дня, 11–12 декабря. Ранние категории 1 000 и 1 200 TRY распроданы. Backstage — 2 000 TRY. Северная Никосия, Red Moon.
+title: "CULT presents: Afterworld Festival"
+status: published
+type: festival
+priority: 3
+date: "2026-12-11"
+end_date: "2026-12-12"
+city: "Северная Никосия"
+venue: "RedMoon Club"
+summary: "Двухдневный электронный фестиваль CULT: первая ночь с трансом и мелодичным техно, вторая с hard techno."
+price: "1 400 TRY; 1 600 TRY на входе; 5 200 TRY за 4"
+ticket_url: "https://www.adatickets.com/etkinlik-detay/cult-presents-afterworld-festival"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adatickets.com/etkinlik-detay/cult-presents-afterworld-festival"

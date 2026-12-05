@@ -1,0 +1,17 @@
+# week-import
+# Строка 167 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "𝐒𝐄𝐍𝐒𝐔𝐀𝐋 𝐒𝐔𝐍𝐃𝐀𝐘 𝗟𝗮𝘁𝗶𝗻 𝗣𝗮𝗿𝘁𝘆 🔥"
+status: published
+type: party
+priority: 3
+date: "2026-12-13"
+time: "19:30"
+city: "Строволос"
+venue: "Bailemos Dance School"
+summary: "Воскресная латино-вечеринка Sensual Sunday в танцевальной школе Bailemos."
+ticket_url: "https://cypruseventsmap.com/events/sensual-sunday-latin-party-bailemos-dance-school/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/sensual-sunday-latin-party-bailemos-dance-school/"

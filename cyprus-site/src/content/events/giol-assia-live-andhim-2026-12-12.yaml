@@ -1,0 +1,18 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · ETKO, организатор
+# Замечание редактора: Организатор подтверждает 19:00. 21:00 на отдельной электронной афише не использовано.
+title: "Giolì & Assia (Live) / Andhim"
+status: published
+type: party
+priority: 1
+date: "2026-12-12"
+time: "19:00"
+city: "Лимассол"
+venue: "ETKO Hangar, Tsiflikoudia 31"
+summary: "Giolì & Assia соединяют электронную музыку, вокал и живые инструменты; Andhim играют клубный сет."
+price: "Цена по выбранной категории у ETKO"
+ticket_url: "https://etkocyprus.com/events/gioliassiaandhim"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://etkocyprus.com/events/gioliassiaandhim"

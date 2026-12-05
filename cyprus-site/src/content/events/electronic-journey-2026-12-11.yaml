@@ -1,0 +1,17 @@
+# week-import
+# Строка 280 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Electronic Journey"
+status: published
+type: party
+priority: 3
+date: "2026-12-11"
+time: "23:00"
+city: "Никосия"
+venue: "S//IP Slip Nightclub"
+summary: "Клубная ночь Electronic Journey в S//IP."
+ticket_url: "https://www.instagram.com/p/Dgf3ZaCEV4T/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.instagram.com/p/Dgf3ZaCEV4T/"

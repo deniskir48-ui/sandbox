@@ -1,0 +1,19 @@
+# week-import
+# Строка 158 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Planting Experience"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "11:00"
+city: "Никосия"
+venue: "42Multispace"
+summary: "Мастерская Christmas Planting Experience с созданием праздничной растительной композиции."
+price: "€70.0"
+ticket_url: "https://cypruseventsmap.com/events/christmas-planting-experience/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-planting-experience/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 268 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса.
+title: "Tanerman × Shamrock Live"
+status: published
+type: party
+priority: 3
+date: "2026-12-09"
+time: "22:00"
+city: "Фамагуста (северная часть)"
+venue: "Shamrock Live"
+summary: "Клубное выступление Tanerman."
+price: "500 TRY"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/tanerman-x-shamrock-live"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/tanerman-x-shamrock-live"

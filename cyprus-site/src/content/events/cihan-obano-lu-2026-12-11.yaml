@@ -1,0 +1,19 @@
+# week-import
+# Строка 275 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: 2 500 TRY не включает меню. Категория 36 000 TRY рассчитана на 6 человек и не представлена как цена одного билета.
+title: "Cihan Çobanoğlu"
+status: published
+type: concert
+priority: 3
+date: "2026-12-11"
+time: "20:00"
+city: "Гирне (северная часть)"
+venue: "Rocks LYRA Musical Club"
+summary: "Живое выступление Джихана Чобаноглу; доступны варианты посещения с ужином."
+end_time: "23:59"
+price: "2 500 TRY — вход с лимитом трат; 4 800 TRY — с меню"
+ticket_url: "https://www.adatickets.com/etkinlik-detay/cihan-cobanoglu-rocks-lyra-musical-girne-11-aralik"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adatickets.com/etkinlik-detay/cihan-cobanoglu-rocks-lyra-musical-girne-11-aralik"

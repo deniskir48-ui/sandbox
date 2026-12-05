@@ -1,0 +1,18 @@
+# week-import
+# Строка 375 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "World Day against Corruption – The Ecologists honor Simos Angelidis"
+status: published
+type: talk
+priority: 4
+date: "2026-12-09"
+time: "19:00"
+city: "Никосия"
+venue: "Dimosiografiki Estia"
+summary: "Встреча ко Дню борьбы с коррупцией с выступлением юриста Симоса Ангелидиса."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/world-day-against-corruption-the-ecologists-honor-simos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/world-day-against-corruption-the-ecologists-honor-simos/"

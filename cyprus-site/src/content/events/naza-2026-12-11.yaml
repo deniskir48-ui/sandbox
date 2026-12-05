@@ -1,0 +1,18 @@
+# week-import
+# Строка 338 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Naza"
+status: published
+type: cinema
+priority: 4
+date: "2026-12-11"
+time: "20:30"
+city: "Никосия"
+venue: "Pantheon Theatre"
+summary: "Документальное кино о механизмах военной разведки и анонимных свидетельствах участников системы."
+price: "€7.0"
+ticket_url: "https://www.pantheon-theatre.com/product/naza-2/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.pantheon-theatre.com/product/naza-2/"

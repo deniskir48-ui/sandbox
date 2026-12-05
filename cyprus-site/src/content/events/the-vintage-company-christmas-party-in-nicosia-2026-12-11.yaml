@@ -1,0 +1,18 @@
+# week-import
+# Строка 281 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The Vintage Company Christmas Party in Nicosia"
+status: published
+type: festival
+priority: 3
+date: "2026-12-11"
+time: "22:00"
+city: "Никосия"
+venue: "The Vintage Company"
+summary: "Рождественская вечеринка The Vintage Company."
+ticket_url: "https://eventor.com.cy/events/nicosia/the-vintage-company-christmas-party-in-nicosia-13961"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventor.com.cy/events/nicosia/the-vintage-company-christmas-party-in-nicosia-13961"
+tags: [christmas, christmas-other]

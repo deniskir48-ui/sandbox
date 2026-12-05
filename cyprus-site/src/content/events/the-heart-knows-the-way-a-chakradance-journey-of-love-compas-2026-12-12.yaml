@@ -1,0 +1,18 @@
+# week-import
+# Строка 359 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The Heart Knows the Way – A Chakradance Journey of Love, Compassion & Connection"
+status: published
+type: other
+priority: 4
+date: "2026-12-12"
+time: "15:30"
+city: "Пафос"
+venue: "Chlorakas"
+summary: "Танцевальная практика Chakradance на тему любви, сострадания и связи с другими."
+price: "€20.0"
+ticket_url: "https://cypruseventsmap.com/events/the-heart-knows-the-way-a-chakradance-journey-of-love/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-heart-knows-the-way-a-chakradance-journey-of-love/"

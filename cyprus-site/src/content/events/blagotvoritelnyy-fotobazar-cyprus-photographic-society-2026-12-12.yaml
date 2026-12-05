@@ -1,0 +1,16 @@
+# week-import
+# Строка 301 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Благотворительный фотобазар Cyprus Photographic Society"
+status: published
+type: other
+priority: 3
+date: "2026-12-12"
+city: "Никосия"
+venue: "Eleftheria Square"
+summary: "Фотографическое общество Кипра продаёт работы на благотворительном базаре."
+ticket_url: "https://allevents.in/nicosia/%CE%97-%CE%A6%CE%A9%CE%A4%CE%9F%CE%93%CE%A1%CE%91%CE%A6%CE%99%CE%91-%CE%93%CE%99%CE%9D%CE%95%CE%A4%CE%91%CE%99-%CE%A0%CE%A1%CE%9F%CE%A3%CE%A6%CE%9F%CE%A1%CE%91-%CE%91%CE%93%CE%91%CE%A0%CE%97%CE%A3/200031110991232"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/nicosia/%CE%97-%CE%A6%CE%A9%CE%A4%CE%9F%CE%93%CE%A1%CE%91%CE%A6%CE%99%CE%91-%CE%93%CE%99%CE%9D%CE%95%CE%A4%CE%91%CE%99-%CE%A0%CE%A1%CE%9F%CE%A3%CE%A6%CE%9F%CE%A1%CE%91-%CE%91%CE%93%CE%91%CE%A0%CE%97%CE%A3/200031110991232"

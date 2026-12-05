@@ -1,0 +1,17 @@
+# week-import
+# Строка 108 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Fuse back @ Savino Live!"
+status: published
+type: concert
+priority: 3
+date: "2026-12-12"
+time: "23:00"
+city: "Ларнака"
+venue: "Savino Rock Bar"
+summary: "Группа Fuse возвращается на сцену Savino Live."
+ticket_url: "https://cypruseventsmap.com/events/fuse-back-savino-live/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/fuse-back-savino-live/"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 4 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · Atria: конкретный сеанс
+# Замечание редактора: Atria и календарь SoldOut: 7 декабря, 18:30, Пафос. 19:00 в части афиш неверно.
+title: "Alice in Wonderland on Ice"
+status: published
+type: festival
+priority: 1
+date: "2026-12-07"
+time: "18:30"
+city: "Пафос"
+venue: "Markideio Theatre, Andrea Geroude 27"
+summary: "Ледовое шоу по истории Льюиса Кэрролла с фигурным катанием и сказочными персонажами."
+price: "от €49"
+ticket_url: "https://tickets.atriamusic.com/index.php/en/alice-in-wonderland-show-on-ice-07-dec-2026/eid/397"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.atriamusic.com/index.php/en/alice-in-wonderland-show-on-ice-07-dec-2026/eid/397"
+tags: [christmas, christmas-other]

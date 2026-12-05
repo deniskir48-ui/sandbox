@@ -1,0 +1,18 @@
+# week-import
+# Строка 133 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Midas Touch 2 at Sllip Club Nicosia"
+status: published
+type: party
+priority: 3
+date: "2026-12-12"
+time: "23:00"
+city: "Никосия"
+venue: "SLLIP club"
+summary: "Клубная ночь Midas Touch II с румынским артистом Octave."
+price: "€20.0"
+ticket_url: "https://cypruseventsmap.com/events/midas-touch-2-at-sllip-club-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/midas-touch-2-at-sllip-club-nicosia/"

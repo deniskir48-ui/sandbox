@@ -1,0 +1,19 @@
+# week-import
+# Строка 68 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Interactive Christmas show for kids Grinch"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "12:00"
+city: "Пафос"
+venue: "13th Primary School"
+summary: "Интерактивное рождественское шоу для детей с Гринчем."
+price: "€10.0"
+ticket_url: "https://cypruseventsmap.com/events/interactive-christmas-show-for-kids-grinch/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/interactive-christmas-show-for-kids-grinch/"
+tags: [christmas, christmas-other]

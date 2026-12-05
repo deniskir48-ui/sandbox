@@ -1,0 +1,19 @@
+# week-import
+# Строка 220 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The snow begins to melt… The Snow Queen bids farewell to the stage in 4 performances!"
+status: published
+type: kids
+priority: 3
+date: "2026-12-13"
+time: "11:00"
+city: "Никосия"
+venue: "Satiriko Theatro"
+summary: "Семейный спектакль «Снежная королева»."
+price: "€13.0"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/the-snow-begins-to-melt-the-snow-queen-bids-farewell/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-snow-begins-to-melt-the-snow-queen-bids-farewell/"

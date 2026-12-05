@@ -1,0 +1,20 @@
+# week-import
+# Строка 109 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "ME GUSTA: Christmas Afternoon Party in Larnaca"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "17:00"
+city: "Ларнака"
+venue: "Stories Cocktail & Wine Bar"
+summary: "Дневная рождественская вечеринка ME GUSTA с DJ KOZZ в Stories Bar."
+end_time: "21:00"
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/me-gusta-christmas-afternoon-party-in-larnaca/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/me-gusta-christmas-afternoon-party-in-larnaca/"
+tags: [christmas, christmas-other]

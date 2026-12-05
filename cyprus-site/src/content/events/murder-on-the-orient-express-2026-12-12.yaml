@@ -1,0 +1,18 @@
+# week-import
+# Строка 177 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Murder on the Orient Express"
+status: published
+type: other
+priority: 3
+date: "2026-12-12"
+time: "20:00"
+city: "Никосия"
+venue: "THOC, Evis Gabrielides Auditorium"
+summary: "Детектив Агаты Кристи: Эркюль Пуаро расследует убийство в остановленном снегом Восточном экспрессе."
+price: "€15; льготные €6"
+ticket_url: "https://tickets.thoc.org.cy/event/15202/?eventid=15202&showid=101542"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/15202/?eventid=15202&showid=101542"

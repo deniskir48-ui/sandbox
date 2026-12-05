@@ -1,0 +1,16 @@
+# week-import
+# Строка 243 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Missing Fetine: показ и обсуждение"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-07"
+city: "Никосия"
+venue: "Ledra Palace"
+summary: "Документальный фильм о поисках пропавших близких; после показа встреча с героиней и режиссёром."
+ticket_url: "https://allevents.in/nicosia/screening-of-the-documentary-missing-fetine/200030971035327"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/nicosia/screening-of-the-documentary-missing-fetine/200030971035327"

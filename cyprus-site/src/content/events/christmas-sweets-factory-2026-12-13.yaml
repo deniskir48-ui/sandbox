@@ -1,0 +1,19 @@
+# week-import
+# Строка 322 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Christmas Sweets Factory"
+status: published
+type: festival
+priority: 3
+date: "2026-12-13"
+time: "11:00"
+city: "Ларнака"
+venue: "ENTOS Heroes Academy"
+summary: "Дети готовят шоколадные ёлки, Oreo Pops и украшают праздничное печенье."
+end_time: "12:30"
+ticket_url: "https://t.me/cyprus_kids/190"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://t.me/cyprus_kids/190"
+tags: [christmas, christmas-lights]

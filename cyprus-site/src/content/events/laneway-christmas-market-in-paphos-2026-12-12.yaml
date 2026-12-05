@@ -1,0 +1,18 @@
+# week-import
+# Строка 137 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Laneway Christmas market in Paphos"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "11:00"
+city: "Пафос"
+venue: "Alkmene Street Pedestrian Street"
+summary: "Уличный рождественский маркет в Пафосе с подарками и изделиями местных участников."
+ticket_url: "https://cypruseventsmap.com/events/laneway-christmas-market-in-paphos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/laneway-christmas-market-in-paphos/"
+tags: [christmas, christmas-markets]

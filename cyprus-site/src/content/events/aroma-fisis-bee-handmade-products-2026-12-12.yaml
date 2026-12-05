@@ -1,0 +1,17 @@
+# week-import
+# Строка 405 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Aroma Fisis – Bee Handmade Products"
+status: published
+type: other
+priority: 4
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Лимассол"
+venue: "My Mall Limassol, Entrance A"
+summary: "Поп-ап Aroma Fisis с изделиями из продуктов пчеловодства."
+ticket_url: "https://cypruseventsmap.com/events/aroma-fisis-bee-handmade-products/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/aroma-fisis-bee-handmade-products/"

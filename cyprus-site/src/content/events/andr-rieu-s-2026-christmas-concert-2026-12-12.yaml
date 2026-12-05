@@ -1,0 +1,19 @@
+# week-import
+# Строка 66 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "André Rieu’s 2026 Christmas Concert"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "19:00"
+city: "Лимассол"
+venue: "Rialto Theatre"
+summary: "Экранный показ рождественского концерта Андре Рьё Let It Snow с оркестром Иоганна Штрауса."
+price: "€15; льготный €10"
+ticket_url: "https://rialto.interticket.com/program/andre-rieus-2026-christmas-concert-3534/7686"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://rialto.interticket.com/program/andre-rieus-2026-christmas-concert-3534/7686"
+tags: [christmas, christmas-other]

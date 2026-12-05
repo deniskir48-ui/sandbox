@@ -1,0 +1,19 @@
+# week-import
+# Строка 324 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Филармония Ливадии: праздничная музыка"
+status: published
+type: concert
+priority: 3
+date: "2026-12-13"
+time: "11:30"
+city: "Ларнака"
+venue: "Tasos Mitsopoulos Park"
+summary: "Музыкальная программа филармонии муниципального округа Ливадия."
+end_time: "12:30"
+price: "Бесплатно"
+ticket_url: "https://www.larnaka.org.cy/en/events/mousiko-programma-apo-ton-maestro-tis-filarmonikis-d-d-livadion/?occurrence=2026-12-13"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.larnaka.org.cy/en/events/mousiko-programma-apo-ton-maestro-tis-filarmonikis-d-d-livadion/?occurrence=2026-12-13"

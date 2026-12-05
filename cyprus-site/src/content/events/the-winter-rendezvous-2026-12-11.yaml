@@ -1,0 +1,17 @@
+# week-import
+# Строка 397 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "The Winter Rendezvous"
+status: published
+type: concert
+priority: 4
+date: "2026-12-11"
+time: "20:00"
+city: "Лимассол"
+venue: "ARARAT La Piazza"
+summary: "Праздничный вечер с ужином, выступлениями MOHANA, Марианны Россет и Олеси Чайковски и DJ-сетом."
+ticket_url: "https://cypruseventsmap.com/events/the-winter-rendezvous/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-winter-rendezvous/"

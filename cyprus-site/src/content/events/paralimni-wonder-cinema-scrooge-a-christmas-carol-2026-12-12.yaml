@@ -1,0 +1,19 @@
+# week-import
+# Строка 136 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Paralimni Wonder Cinema: Scrooge — A Christmas Carol"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "11:00"
+city: "Паралимни"
+venue: "зал муниципалитета"
+summary: "Рождественский кинопоказ истории Скруджа в программе ProjectFilms101."
+language: "греческий, английские субтитры"
+ticket_url: "https://eventor.com.cy/events/famagusta/paralimni-wonder-cinema-2026-christmas-film-screenings-in-paralimni-14116"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventor.com.cy/events/famagusta/paralimni-wonder-cinema-2026-christmas-film-screenings-in-paralimni-14116"
+tags: [christmas, christmas-other]

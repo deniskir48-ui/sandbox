@@ -1,0 +1,17 @@
+# week-import
+# Строка 418 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Xmas kiosk – Exotica Plants flower shop"
+status: published
+type: festival
+priority: 4
+date: "2026-12-13"
+city: "Лимассол"
+venue: "My Mall Limassol – Entrance D"
+summary: "Праздничный поп-ап цветочного магазина Exotica Plants."
+ticket_url: "https://cypruseventsmap.com/events/xmas-kiosk-exotica-plants-flower-shop/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/xmas-kiosk-exotica-plants-flower-shop/"
+tags: [christmas, christmas-other]

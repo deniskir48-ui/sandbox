@@ -1,0 +1,18 @@
+# week-import
+# Строка 130 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "A Cyprus of Fairy Tales"
+status: published
+type: kids
+priority: 3
+date: "2026-12-12"
+time: "15:30"
+city: "Никосия"
+venue: "Pantheon Theatre"
+summary: "Семейное представление кипрских сказок."
+price: "Бесплатно"
+ticket_url: "https://www.pantheon-theatre.com/product/mia-kipros-paramithkia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.pantheon-theatre.com/product/mia-kipros-paramithkia/"

@@ -1,0 +1,20 @@
+# week-import
+# Строка 21 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: У театра «Остров» название «Приключения Ёжика». В SoldOut категория NEW YEAR’S TREE; это один сеанс 12 декабря в 17:00.
+title: "«Приключения Ёжика»: новогодняя ёлка"
+status: published
+type: festival
+priority: 2
+date: "2026-12-12"
+time: "17:00"
+city: "Ипсонас"
+venue: "муниципальный театр"
+summary: "Ёжик, Белочка и Зайчик разбираются, как праздновать Новый год: подарки, украшения и загадочная гирлянда."
+price: "Дети от €35; взрослые от €20"
+language: "русский"
+ticket_url: "https://ostrov.theater/show/priklyucheniya-ezhika-12-12-26/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ostrov.theater/show/priklyucheniya-ezhika-12-12-26/"
+tags: [christmas, christmas-lights]

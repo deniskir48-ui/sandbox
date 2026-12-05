@@ -1,0 +1,17 @@
+# week-import
+# Строка 240 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо. Выставка продолжается с предыдущих недель; дата открытия не является сеансом этой недели.
+title: "The Tree in Me"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-07"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "Diatopos Art Centre"
+summary: "Персональная выставка Елены Кума The Tree in Me."
+ticket_url: "https://cyprus-mail.com/2026/11/12/the-tree-in-me-solo-exhibition-in-nicosia"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/11/12/the-tree-in-me-solo-exhibition-in-nicosia"

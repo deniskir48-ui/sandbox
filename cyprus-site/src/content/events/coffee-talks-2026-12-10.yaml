@@ -1,0 +1,19 @@
+# week-import
+# Строка 81 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Coffee Talks"
+status: published
+type: festival
+priority: 3
+date: "2026-12-10"
+time: "09:30"
+city: "Лимассол"
+venue: "The Republic"
+summary: "Неформальная утренняя встреча женщин за кофе для общения и новых знакомств."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/coffee-talks/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/coffee-talks/"
+tags: [christmas, christmas-other]

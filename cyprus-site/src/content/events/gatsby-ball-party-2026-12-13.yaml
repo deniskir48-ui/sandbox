@@ -1,0 +1,17 @@
+# week-import
+# Строка 321 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+title: "Gatsby Ball Party"
+status: published
+type: party
+priority: 3
+date: "2026-12-13"
+time: "21:00"
+city: "Гирне (северная часть)"
+venue: "Cheetah Club"
+summary: "Тематическая вечеринка в стиле 1920-х; заявлен дресс-код Classy & Elegant."
+price: "400 TRY — Early Bird; 2 000 TRY за группу из 6"
+ticket_url: "https://www.adatickets.com/etkinlik-detay/gatsby-ball-party-cheetah-club-girne-etkinlikleri"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adatickets.com/etkinlik-detay/gatsby-ball-party-cheetah-club-girne-etkinlikleri"

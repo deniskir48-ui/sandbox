@@ -1,0 +1,20 @@
+# week-import
+# Строка 74 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Camelot And The Knights Of The Desk"
+status: published
+type: festival
+priority: 3
+date: "2026-12-08"
+end_date: "2026-12-12"
+city: "Эмба, район Пафоса"
+venue: "Stage One Theatre"
+summary: "Семейная английская пантомима об артуровском дворе с песнями и участием зрителей."
+price: "Взрослые €15; дети €8"
+language: "английский"
+ticket_url: "https://stageonetheatre.net/tickets/ticketchoose.php"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://stageonetheatre.net/tickets/ticketchoose.php"
+tags: [christmas, christmas-other]

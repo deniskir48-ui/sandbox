@@ -1,0 +1,18 @@
+# week-import
+# Строка 286 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · даты / место по первоисточнику
+# Замечание редактора: Валюта — турецкая лира (TRY). Цена категории по текущему каталогу билетного сервиса.
+title: "Bar Psikoloğu: Psikogösteri"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-11"
+time: "20:00"
+city: "Северная Никосия"
+venue: "Mısırlızade Sahnesi"
+summary: "Сценическое интерактивное шоу психолога Ферхата Айдына."
+price: "Цена по категории продавца"
+ticket_url: "https://www.gisekibris.com/en/etkinlikler/bar-psikologu-psikogosteri"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gisekibris.com/en/etkinlikler/bar-psikologu-psikogosteri"

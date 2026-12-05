@@ -1,0 +1,19 @@
+# week-import
+# Строка 111 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · конкретный анонс СМИ
+# Замечание редактора: Дата и место приведены по анонсу СМИ; первоисточник не сверён независимо.
+title: "Christmas Workshops in Vavla 2026"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-12"
+time: "14:30"
+city: "Лимассол"
+venue: "Cultural Centre Vavla, Vavla"
+summary: "Рождественские мастерские в Вавле: ремёсла и местные традиции."
+price: "€20.0"
+ticket_url: "https://cyprus-mail.com/2026/11/28/a-festive-afternoon-in-vavla"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprus-mail.com/2026/11/28/a-festive-afternoon-in-vavla"
+tags: [christmas, christmas-other]

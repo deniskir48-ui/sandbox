@@ -1,0 +1,17 @@
+# week-import
+# Строка 333 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "ΚΟΝΝΟΣ – ΑΓ. ΑΝΑΡΓΥΡΟΙ – ΘΑΛΑΣΣΙΝΕΣ ΣΠΗΛΙΕΣ ΚΑΒΟ ΓΚΡΕΚΟ"
+status: published
+type: tour
+priority: 3
+date: "2026-12-13"
+time: "09:15"
+city: "Паралимни"
+venue: "Κόννος Beach, Cavo Greco"
+summary: "Поход по побережью Каво Греко от Коннос через Айи Анаргири к морским пещерам."
+ticket_url: "https://cypruseventsmap.com/events/konnos-ag-anargyroi-thalassines-spilies-kavo-gkreko/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/konnos-ag-anargyroi-thalassines-spilies-kavo-gkreko/"

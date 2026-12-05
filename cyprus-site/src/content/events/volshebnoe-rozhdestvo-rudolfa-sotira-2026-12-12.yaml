@@ -1,0 +1,20 @@
+# week-import
+# Строка 172 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "«Волшебное Рождество Рудольфа» — Сотира"
+status: published
+type: kids
+priority: 3
+date: "2026-12-12"
+time: "11:00"
+city: "Сотира"
+venue: "муниципальный театр"
+summary: "Детский рождественский спектакль Theatro Vestiario с профессиональными актёрами и театральными костюмами."
+price: "€12"
+language: "греческий"
+ticket_url: "https://www.ticketmaster.cy/showEventInformation.html?idEvent=7624"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.ticketmaster.cy/showEventInformation.html?idEvent=7624"
+tags: [christmas, christmas-other]

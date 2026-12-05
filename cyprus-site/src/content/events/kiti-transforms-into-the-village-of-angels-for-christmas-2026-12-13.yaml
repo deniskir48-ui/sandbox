@@ -1,0 +1,17 @@
+# week-import
+# Строка 57 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Kiti transforms into the 'Village of Angels' for Christmas"
+status: published
+type: festival
+priority: 2
+date: "2026-12-13"
+city: "Кити, район Ларнаки"
+venue: "площадь / Village of Angels"
+summary: "Рождественские встречи «Деревни ангелов» на площади Кити."
+ticket_url: "https://cypruseventsmap.com/events/kiti-transforms-into-the-village-of-angels-for-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kiti-transforms-into-the-village-of-angels-for-christmas/"
+tags: [christmas, christmas-other]

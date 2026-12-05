@@ -1,0 +1,17 @@
+# week-import
+# Строка 242 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "LESECLUB: Deutsch als Literatursprache"
+status: published
+type: other
+priority: 3
+date: "2026-12-07"
+time: "18:30"
+city: "Никосия"
+venue: "Goethe-Institut Zypern"
+summary: "Чтение и обсуждение немецкой литературы для изучающих язык от уровня A2; участники от 16 лет."
+ticket_url: "https://cypruseventsmap.com/events/leseclub-deutsch-als-literatursprache-goethe-institut-cyprus/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/leseclub-deutsch-als-literatursprache-goethe-institut-cyprus/"

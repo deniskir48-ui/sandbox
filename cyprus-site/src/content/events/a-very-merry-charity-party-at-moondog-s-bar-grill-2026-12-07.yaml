@@ -1,0 +1,18 @@
+# week-import
+# Строка 71 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "A Very Merry Charity Party at Moondog's Bar & Grill"
+status: published
+type: festival
+priority: 3
+date: "2026-12-07"
+time: "17:00"
+city: "Никосия"
+venue: "Moondog's Bar & Grill"
+summary: "Благотворительная ярмарка более 15 участников, выступление фокусника, живая музыка и встреча с Сантой."
+ticket_url: "https://cypruseventsmap.com/events/a-very-merry-charity-party-at-moondog-s-bar-grill/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-very-merry-charity-party-at-moondog-s-bar-grill/"
+tags: [christmas, christmas-other]

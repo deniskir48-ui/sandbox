@@ -1,0 +1,18 @@
+# week-import
+# Строка 38 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Forest Market / Forest Beach: одна ярмарка, объединены её общий и воскресный анонсы.
+title: "Traditional Christmas market 2026"
+status: published
+type: festival
+priority: 2
+date: "2026-12-11"
+end_date: "2026-12-13"
+city: "Пила, район Ларнаки"
+venue: "Forest Beach / Dhekelia Road"
+summary: "Традиционная рождественская ярмарка Forest Market с подарками, едой и множеством местных участников."
+ticket_url: "https://allevents.in/larnaca/traditional-christmas-market-2026/200030834680815"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/larnaca/traditional-christmas-market-2026/200030834680815"
+tags: [christmas, christmas-markets]

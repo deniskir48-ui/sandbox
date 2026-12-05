@@ -1,0 +1,19 @@
+# week-import
+# Строка 96 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · страница первоисточника открыта
+# Замечание редактора: Исходная карточка и первоисточник открыты. Статус не подтверждает наличие свободных билетов.
+title: "Christmas Sip & Paint | Ayia Napa 🎄"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+time: "16:00"
+city: "Айя-Напа"
+venue: "Limanaki Da Vinci Café & Bar"
+summary: "Рождественский Sip & Paint: рисование с напитками; есть взрослый и детский формат."
+price: "Взрослые €35; дети €15; до 5 лет бесплатно"
+ticket_url: "https://buytickets.at/canvascocktailscyprus/2546180"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://buytickets.at/canvascocktailscyprus/2546180"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 312 листа «Все события» таблицы «АФИША КИПРА · 7–13 ДЕКАБРЯ 2026».
+# Проверка в таблице: 05.12 · вторичный анонс
+# Замечание редактора: Открыта конкретная страница афиши; независимого подтверждения у организатора нет.
+title: "Φiza × Little Shops: рождественский маркет"
+status: published
+type: festival
+priority: 3
+date: "2026-12-12"
+end_date: "2026-12-13"
+city: "Никосия"
+venue: "Yfantourgeio TheWorkplace"
+summary: "Поп-ап Φiza на маркете Yfantourgeio с дегустацией продукции и встречей с командой."
+ticket_url: "https://allevents.in/nicosia/%CE%A6iza-goes-xmas-market-vol1/200031170813631"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://allevents.in/nicosia/%CE%A6iza-goes-xmas-market-vol1/200031170813631"
+tags: [christmas, christmas-markets]
