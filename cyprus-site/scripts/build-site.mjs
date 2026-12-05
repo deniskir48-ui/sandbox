@@ -724,7 +724,7 @@ ${proto ? PROTO_CSS : ''}  </style>
   </main>
     <footer>
       <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
-      <span>${esc(SITE_NAME)}: куда сходить на Кипре и к кому обратиться.</span>${artifact ? '' : `
+      <span>${esc(SITE_NAME)}: гид по Кипру. Всё о Кипре в одном месте.</span>${artifact ? '' : `
       <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>
       <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</nav>`}
     </footer>
@@ -1240,12 +1240,12 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
   const s0 = shell('/', false), url = `${SITE_URL}/`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'ru' },
     { '@context': 'https://schema.org', '@type': 'Organization', name: SITE_NAME, url, logo: `${SITE_URL}/favicon.svg` }];
-  const home = `${head({ title: `${SITE_NAME}: куда сходить на Кипре и к кому обратиться`, description: 'Что происходит на Кипре на этой неделе: концерты, спектакли, праздники и события для детей. И проверенные компании: аренда авто, частные школы, заказ машин из Японии.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
+  const home = `${head({ title: `${SITE_NAME}: гид по Кипру. Всё о Кипре в одном месте`, description: 'Что происходит на Кипре на этой неделе: концерты, спектакли, праздники и события для детей. И проверенные компании: аренда авто, частные школы, заказ машин из Японии.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
 <div class="wrap">
   ${s0.top}
   <main class="home">
     <h1>${esc(SITE_NAME)}</h1>
-    <p class="sub">Куда сходить на Кипре и к кому обратиться.</p>
+    <p class="sub">Гид по Кипру. Всё о Кипре в одном месте.</p>
 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="${AFISHA.path}">Вся афиша →</a></div>
