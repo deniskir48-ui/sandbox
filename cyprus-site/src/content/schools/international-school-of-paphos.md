@@ -1,6 +1,6 @@
 ---
 name: "The International School of Paphos"
-name_ru: "Международная школа Пафоса"
+name_ru: "Интернешнл скул Пафос"
 status: published
 city: "Пафос"
 area: "Анаваргос"
