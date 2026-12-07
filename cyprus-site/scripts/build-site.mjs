@@ -1346,7 +1346,15 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     const ld = JSON.parse(jsonLd([e], cfg))[0]; ld.url = url;
     const row = ([k, v, h]) => `<li><b>${esc(k)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
     const map = mapUrl(e), s = shell(sec.path, false);
-    const page = `${head({ title: `${title}: ${whenFull(e)}, ${e.city}`, description: (e.summary ?? e.description ?? `${cfg.typeOf(e, true)}, ${e.city}`).slice(0, 160), url, image: `${SITE_URL}${cfg.path}og.png`, type: 'website',
+    // Заголовок и описание для поиска (DEC-W109): название, дата, город; описание — краткое описание, затем дата, место и цена,
+    // чтобы короткие стали содержательнее, а у повторяющихся (Blunchers, Coffee Date, Vienna Mozart) — разными.
+    const when = isLong(e) ? `${full(e.date)} – ${full(e.end_date)}` : full(e.date);
+    const place = [e.city, e.venue && e.venue !== e.city ? e.venue : null].filter(Boolean).join(', ');
+    const price = e.price ? e.price.replace(/\.$/, '').replace(/^./, (c) => c.toUpperCase()) : '';
+    const tail = `${when}, ${place}.${price ? ` ${price}.` : ''}`;
+    let lead = (e.summary ?? e.description ?? cfg.typeOf(e, true)).trim().replace(/([^.!?…])$/, '$1.');
+    if (lead.length + 1 + tail.length > 160) { const room = Math.max(40, 157 - tail.length); lead = lead.slice(0, room).replace(/\s+\S*$/, '').replace(/[.,;:!?…]+$/, '') + '…'; }
+    const page = `${head({ title: `${title}, ${when}, ${e.city}`, description: `${lead} ${tail}`.slice(0, 200), url, image: `${SITE_URL}${cfg.path}og.png`, type: 'website',
       ld: [ld, { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: cfg.nav, item: `${SITE_URL}${cfg.path}` }, { '@type': 'ListItem', position: 2, name: title, item: url }] }] })}
 <div class="wrap">
   ${s.top}
