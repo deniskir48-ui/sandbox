@@ -188,6 +188,10 @@ const linkRow = (e) => {
 const isLong = (e) => !!e.end_date && e.end_date !== e.date;
 // «Главное» — приоритет 1, но без того, что идёт дольше недели (рождественские деревни и парки, выставки на месяц):
 // иначе они сидят в главном весь сезон (решение владельца 05.12, DEC-W99). На своих страницах и в списке они остаются.
+// Отдельная страница события (DEC-W106): только у главного и интересного (приоритет 1–2), у «Знакомств»
+// и у того, что идёт дольше недели (деревни, парки, выставки). Остальное — на афише, в подборках и поиске, без своей страницы
+// и без карты сайта: Google не индексирует сотни коротких страниц на пару дней, а они тянут вниз остальной сайт.
+const hasPage = (e) => (e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 const isPick = (e) => (e.priority ?? 3) === 1 && !(isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 // Метки на плитке (как «бесплатно» и «сегодня» на больших афишах): только когда это прямо сказано в данных события.
 const isFree = (e) => (e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
@@ -213,7 +217,7 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
-    description: (e.summary ?? e.description ?? '').slice(0, 160), url: `${SITE_URL}/cyprus/afisha/${e.id.slice(2)}/`,
+    description: (e.summary ?? e.description ?? '').slice(0, 160), url: hasPage(e) ? `${SITE_URL}/cyprus/afisha/${e.id.slice(2)}/` : `${SITE_URL}${cfg.path}#${e.id}`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
     image: [`${SITE_URL}${cfg.path}og.png`],
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
@@ -438,7 +442,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
   // Данные для карточки события — только публичные поля.
   const detail = Object.fromEntries(list.map((e) => [e.id, {
-    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${e.id.slice(2)}/`]],
+    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ...(hasPage(e) ? [['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${e.id.slice(2)}/`]] : [])],
     // Подробное описание из источников (description), если есть; иначе — строка из таблицы.
     summary: e.description ?? e.summary ?? '', map: mapUrl(e),
     start: e.date, end: e.end_date ?? e.date, park: (e.tags ?? []).includes('christmas-parks'),
@@ -1331,7 +1335,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
   const seen = new Set();
   let n = 0;
   for (const cfg of [DATING, XMAS, AFISHA]) for (const e of cfg.events) {
-    if (seen.has(e.id)) continue; seen.add(e.id); n++;
+    if (seen.has(e.id) || !hasPage(e)) continue; seen.add(e.id); n++;
     const slug = e.id.slice(2), url = `${SITE_URL}${AFISHA.path}${slug}/`, title = e.display_title ?? e.title, sec = cfg.navAs ?? cfg;
     const ld = JSON.parse(jsonLd([e], cfg))[0]; ld.url = url;
     const row = ([k, v, h]) => `<li><b>${esc(k)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
