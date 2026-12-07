@@ -1,5 +1,6 @@
 ---
 name: "ICan School"
+name_ru: "Айкэн"
 status: published
 city: "Лимассол"
 area: "Лимассол"

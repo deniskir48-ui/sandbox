@@ -1,5 +1,6 @@
 ---
 name: "St Mary's School / Agia Maria"
+name_ru: "Сент-Мэрис"
 status: published
 city: "Лимассол"
 area: "Лимассол"

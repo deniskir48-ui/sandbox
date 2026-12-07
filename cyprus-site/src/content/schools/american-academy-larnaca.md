@@ -1,5 +1,6 @@
 ---
 name: "American Academy Larnaca"
+name_ru: "Американ академи"
 status: published
 city: "Ларнака"
 area: "Ларнака"

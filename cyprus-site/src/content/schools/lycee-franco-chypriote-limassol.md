@@ -1,5 +1,6 @@
 ---
 name: "Lycée franco-chypriote — Лимассол"
+name_ru: "Французский лицей"
 status: published
 city: "Лимассол"
 area: "Лимассол"

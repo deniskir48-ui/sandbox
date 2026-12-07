@@ -1,5 +1,6 @@
 ---
 name: "IMS Private School"
+name_ru: "ИМС"
 status: published
 city: "Лимассол"
 area: "Лимассол"

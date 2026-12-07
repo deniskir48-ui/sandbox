@@ -1,5 +1,6 @@
 ---
 name: "Morfosis"
+name_ru: "Морфосис"
 status: published
 city: "Лимассол"
 area: "Лимассол и Колосси"

@@ -1,5 +1,6 @@
 ---
 name: "Trinity Private School"
+name_ru: "Тринити"
 status: published
 city: "Лимассол"
 area: "Лимассол"

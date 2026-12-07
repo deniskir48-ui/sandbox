@@ -1,5 +1,6 @@
 ---
 name: "Forum Private Greek School"
+name_ru: "Форум"
 status: published
 city: "Никосия"
 area: "Нису"

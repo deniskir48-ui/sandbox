@@ -1,5 +1,6 @@
 ---
 name: "PASCAL Lemesos"
+name_ru: "Паскаль"
 status: published
 city: "Лимассол"
 area: "Агия Фила"

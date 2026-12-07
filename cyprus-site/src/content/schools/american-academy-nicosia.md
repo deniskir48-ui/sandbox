@@ -1,5 +1,6 @@
 ---
 name: "American Academy Nicosia"
+name_ru: "Американ академи"
 status: published
 city: "Никосия"
 area: "Агиос Андреас"

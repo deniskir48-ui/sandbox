@@ -1,5 +1,6 @@
 ---
 name: "KASA High School"
+name_ru: "КАСА"
 status: published
 city: "Никосия"
 area: "Никосия"

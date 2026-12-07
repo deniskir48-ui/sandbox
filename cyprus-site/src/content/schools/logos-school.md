@@ -1,5 +1,6 @@
 ---
 name: "The Logos School of English Education"
+name_ru: "Логос"
 status: published
 city: "Лимассол"
 area: "Лимассол"

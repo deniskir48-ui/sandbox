@@ -1,5 +1,6 @@
 ---
 name: "Neo Study"
+name_ru: "Нео Стади"
 status: published
 city: "Лимассол"
 area: "Лимассол"

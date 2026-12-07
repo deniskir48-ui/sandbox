@@ -1,5 +1,6 @@
 ---
 name: "Lumio Private School"
+name_ru: "Люмио"
 status: published
 city: "Пафос"
 area: "Ахелия"

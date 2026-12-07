@@ -1,5 +1,6 @@
 ---
 name: "Olympion"
+name_ru: "Олимпион"
 status: published
 city: "Никосия"
 area: "Палиометохо"

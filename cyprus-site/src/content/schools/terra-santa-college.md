@@ -1,5 +1,6 @@
 ---
 name: "Terra Santa College"
+name_ru: "Терра Санта"
 status: published
 city: "Никосия"
 area: "Акрополис"

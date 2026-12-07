@@ -1,5 +1,6 @@
 ---
 name: "The G C School of Careers"
+name_ru: "Джи Си Скул"
 status: published
 city: "Никосия"
 area: "Строволос и Акрополис"

@@ -1,5 +1,6 @@
 ---
 name: "International School of Nicosia (ISN)"
+name_ru: "Международная школа Никосии"
 status: published
 city: "Никосия"
 area: "Лакатамия"

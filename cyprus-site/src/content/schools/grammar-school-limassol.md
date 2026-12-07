@@ -1,5 +1,6 @@
 ---
 name: "The Grammar School Limassol"
+name_ru: "Граммар скул"
 status: published
 city: "Лимассол"
 area: "Панфея"

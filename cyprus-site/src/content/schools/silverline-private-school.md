@@ -1,5 +1,6 @@
 ---
 name: "Silverline Private School"
+name_ru: "Сильверлайн"
 status: published
 city: "Лимассол"
 area: "Трахони"

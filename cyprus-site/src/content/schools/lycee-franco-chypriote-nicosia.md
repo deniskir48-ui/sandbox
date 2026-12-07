@@ -1,5 +1,6 @@
 ---
 name: "Lycée franco-chypriote — Никосия"
+name_ru: "Французский лицей"
 status: published
 city: "Никосия"
 area: "Аглантзия"

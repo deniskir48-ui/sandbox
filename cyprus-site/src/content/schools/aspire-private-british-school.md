@@ -1,5 +1,6 @@
 ---
 name: "Aspire Private British School"
+name_ru: "Аспайр"
 status: published
 city: "Пафос"
 area: "Пафос"

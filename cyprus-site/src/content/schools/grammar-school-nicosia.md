@@ -1,5 +1,6 @@
 ---
 name: "The Grammar School и Grammar Junior School"
+name_ru: "Граммар скул"
 status: published
 city: "Никосия"
 area: "Пано Дефтера"

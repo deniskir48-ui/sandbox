@@ -1,5 +1,6 @@
 ---
 name: "The English School"
+name_ru: "Инглиш скул"
 status: published
 city: "Никосия"
 area: "Строволос"

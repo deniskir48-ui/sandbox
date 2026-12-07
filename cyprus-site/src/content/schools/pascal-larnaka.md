@@ -1,5 +1,6 @@
 ---
 name: "PASCAL Larnaka"
+name_ru: "Паскаль"
 status: published
 city: "Ларнака"
 area: "Арадиппу"

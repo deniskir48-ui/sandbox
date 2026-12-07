@@ -1,5 +1,6 @@
 ---
 name: "Morningside Montessori Elementary"
+name_ru: "Морнингсайд Монтессори"
 status: published
 city: "Никосия"
 area: "Латсия"

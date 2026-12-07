@@ -1,5 +1,6 @@
 ---
 name: "Xenion"
+name_ru: "Ксенион"
 status: published
 city: "Паралимни"
 area: "Паралимни"

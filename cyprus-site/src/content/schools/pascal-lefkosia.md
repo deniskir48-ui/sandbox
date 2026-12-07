@@ -1,5 +1,6 @@
 ---
 name: "PASCAL Lefkosia"
+name_ru: "Паскаль"
 status: published
 city: "Никосия"
 area: "Лакатамия"

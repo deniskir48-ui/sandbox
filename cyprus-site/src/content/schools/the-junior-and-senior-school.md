@@ -1,5 +1,6 @@
 ---
 name: "The Junior and Senior School (TJS)"
+name_ru: "Джуниор энд Сениор скул"
 status: published
 city: "Никосия"
 area: "Никосия и Латсия"

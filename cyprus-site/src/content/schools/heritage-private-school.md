@@ -1,5 +1,6 @@
 ---
 name: "The Heritage Private School"
+name_ru: "Херитейдж"
 status: published
 city: "Лимассол"
 area: "Палодия"

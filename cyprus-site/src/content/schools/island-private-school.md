@@ -1,5 +1,6 @@
 ---
 name: "The Island Private School"
+name_ru: "Айленд"
 status: published
 city: "Лимассол"
 area: "Палодия"

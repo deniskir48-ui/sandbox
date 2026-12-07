@@ -1,5 +1,6 @@
 ---
 name: "American International School in Cyprus (AISC)"
+name_ru: "Американская международная школа"
 status: published
 city: "Никосия"
 area: "Никосия"

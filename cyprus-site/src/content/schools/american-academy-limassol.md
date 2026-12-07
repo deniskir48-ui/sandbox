@@ -1,5 +1,6 @@
 ---
 name: "American Academy Limassol"
+name_ru: "Американ академи"
 status: published
 city: "Лимассол"
 area: "Лимассол"

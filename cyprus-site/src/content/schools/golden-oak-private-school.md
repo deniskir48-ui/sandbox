@@ -1,5 +1,6 @@
 ---
 name: "Golden Oak Private School"
+name_ru: "Голден Оук"
 status: published
 city: "Лимассол"
 area: "Агиос Афанасиос"

@@ -1,5 +1,6 @@
 ---
 name: "The Falcon School"
+name_ru: "Фалкон"
 status: published
 city: "Никосия"
 area: "Строволос"

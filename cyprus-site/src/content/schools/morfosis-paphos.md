@@ -1,5 +1,6 @@
 ---
 name: "Morfosis — Пафос"
+name_ru: "Морфосис"
 status: published
 city: "Пафос"
 area: "Пафос"

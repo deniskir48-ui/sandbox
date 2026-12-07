@@ -1,5 +1,6 @@
 ---
 name: "New Hope"
+name_ru: "Нью Хоуп"
 status: published
 city: "Никосия"
 area: "Акрополис"

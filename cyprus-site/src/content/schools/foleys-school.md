@@ -1,5 +1,6 @@
 ---
 name: "Foley's School"
+name_ru: "Фолейс"
 status: published
 city: "Лимассол"
 area: "Агиос Афанасиос"

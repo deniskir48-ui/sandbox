@@ -1,5 +1,6 @@
 ---
 name: "TLC Private School"
+name_ru: "ТЛС"
 status: published
 city: "Пафос"
 area: "Пейя"

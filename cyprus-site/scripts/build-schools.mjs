@@ -357,8 +357,10 @@ ${filterJs(false, pre)}
     const url = `${SITE_URL}${IDX}${s.slug}/`, sp = shell(HUB, false);
     const ld = { '@context': 'https://schema.org', '@type': 'School', name: s.name.split(' — ')[0], url: s.website || url,
       address: { '@type': 'PostalAddress', streetAddress: first(s.address) || undefined, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
-    const description = `${s.name}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`.slice(0, 200);
-    const page = `${head({ title: `${s.name}: частная школа ${CITY_IN[s.city]}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl], [s.name, url]])] })}
+    // Русское написание названия (name_ru) — только в title и description для поиска («тринити школа»), на странице не показывается (DEC-W107).
+    const nm = s.name_ru ? `${s.name} (${s.name_ru})` : s.name;
+    const description = `${nm}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`.slice(0, 200);
+    const page = `${head({ title: `${nm}: частная школа ${CITY_IN[s.city]}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Частные школы', idxUrl], [s.name, url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(s, false)}

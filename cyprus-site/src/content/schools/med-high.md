@@ -1,5 +1,6 @@
 ---
 name: "Med High"
+name_ru: "Мед Хай"
 status: published
 city: "Ларнака"
 area: "Ларнака"

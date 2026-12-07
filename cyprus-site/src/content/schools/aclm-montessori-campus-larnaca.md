@@ -1,5 +1,6 @@
 ---
 name: "Montessori Campus Larnaca (ACLM)"
+name_ru: "Монтессори Ларнака"
 status: published
 city: "Ларнака"
 area: "Ларнака"

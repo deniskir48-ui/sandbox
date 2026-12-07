@@ -1,5 +1,6 @@
 ---
 name: "Lighthouse Private School"
+name_ru: "Лайтхаус"
 status: published
 city: "Лимассол"
 area: "Агия Фила"
