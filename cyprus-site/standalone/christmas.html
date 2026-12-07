@@ -3129,7 +3129,11 @@
       function close() {
         if (history.length > 1 && last) history.back(); else { location.hash = ''; }
       }
-      document.addEventListener('click', function (e) { var a = e.target.closest('.ev, .pc'); if (a) last = a; });
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('.ev, .pc'); if (!a) return; last = a;
+        // Ссылка на страницу события: обычный клик открывает карточку здесь же; Ctrl/Cmd/средняя кнопка — страницу в новой вкладке.
+        if (a.getAttribute('href').charAt(0) !== '#' && a.dataset.id && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) { e.preventDefault(); location.hash = a.dataset.id; }
+      });
       el('s-close').addEventListener('click', close);
       shade.addEventListener('click', function (e) { if (e.target === shade) close(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !shade.hidden) close(); });

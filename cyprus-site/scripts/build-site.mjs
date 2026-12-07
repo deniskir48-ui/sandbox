@@ -417,9 +417,11 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   // Атрибуты для фильтров — одни и те же у плитки списка и у карточки «Главного».
   const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${!isLong(e) && e.end_time ? ` data-et="${e.end_time}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
   const tagsOf = (e) => (isFree(e) || isRu(e) ? `<span class="ev-tags">${isFree(e) ? '<span class="tag free">Бесплатно</span>' : ''}${isRu(e) ? '<span class="tag ru">На русском</span>' : ''}</span>` : '');
+  // Плитка ведёт на страницу события, если она есть (DEC-W108): в коде страницы прямые ссылки для поисковиков; клик скрипт перехватывает и открывает карточку, как раньше.
+  const evHref = (e) => (!artifact && hasPage(e) ? `/cyprus/afisha/${e.id.slice(2)}/` : `#${e.id}`);
   const card = (e) => `
         <li ${attrs(e)}>
-          <a class="ev" href="#${e.id}" data-id="${e.id}">
+          <a class="ev" href="${evHref(e)}" data-id="${e.id}">
             <span class="ev-day" aria-hidden="true"></span>
             <span class="ev-title">${esc(e.display_title ?? e.title)}</span>
             <span class="ev-meta">
@@ -432,7 +434,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
         </li>`;
   // «Главное» — события первого приоритета из таблицы недели: крупнее, с одной строкой о том, что будет.
   const pickCard = (e) => `
-        <a class="pc" href="#${e.id}" ${attrs(e)} hidden>
+        <a class="pc" href="${evHref(e)}" ${attrs(e)} hidden>
           <span class="ev-type">${use(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
           <span class="pc-title">${esc(e.display_title ?? e.title)}</span>
           ${e.summary ? `<span class="pc-why">${esc(e.summary)}</span>` : ''}
@@ -1141,7 +1143,11 @@ ${artifact ? '' : `      // «В календарь»: файл .ics — его 
 `}      function close() {
         if (history.length > 1 && last) history.back(); else { location.hash = ''; }
       }
-      document.addEventListener('click', function (e) { var a = e.target.closest('.ev, .pc'); if (a) last = a; });
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('.ev, .pc'); if (!a) return; last = a;
+        // Ссылка на страницу события: обычный клик открывает карточку здесь же; Ctrl/Cmd/средняя кнопка — страницу в новой вкладке.
+        if (a.getAttribute('href').charAt(0) !== '#' && a.dataset.id && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) { e.preventDefault(); location.hash = a.dataset.id; }
+      });
       el('s-close').addEventListener('click', close);
       shade.addEventListener('click', function (e) { if (e.target === shade) close(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !shade.hidden) close(); });
