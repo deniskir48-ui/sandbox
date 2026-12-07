@@ -199,9 +199,15 @@ def test_threads_report_sends_summary_and_table(bot, monkeypatch):
     posts = [{"id": "1", "text": "Belly fat myth", "views": 900}, {"id": "2", "text": "Protein", "views": 50}]
     monkeypatch.setattr(threads, "fetch_posts", lambda token: posts)
     monkeypatch.setattr(threads.ThreadsAuth, "token", lambda self: "T")
+    from video_agents import threads_report
+
+    monkeypatch.setattr(threads, "fetch_own_replies", lambda token: [])
+    monkeypatch.setattr(threads_report, "fetch_account", lambda token, user_id, first=None: {
+        "followers": 120, "views_by_day": {}, "demographics": {}, "error": ""})
     bot.handle(message(THREADS))
     summary = bot.api.texts()[-1]
-    assert "постов 2" in summary and summary.index("Belly fat myth") < summary.index("Protein")
+    assert "постов: 2" in summary and "подписчиков: 120" in summary
+    assert summary.index("Belly fat myth") < summary.index("Protein")
     document = bot.api.calls[-1]
     assert document[0] == "sendDocument" and document[2]["document"][0] == "threads_posts.xlsx"
 

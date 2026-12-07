@@ -485,18 +485,18 @@ class Bot:
     def _threads_report(self) -> None:
         from pathlib import Path
 
-        from ..threads import describe, refresh, top_posts
+        from ..threads import describe, top_posts
+        from ..threads_report import build_report, summary
 
-        workspace = Path(self.pipeline.settings.workspace)
-        posts: list[dict] = []
-        self._with_progress("Выгружаю посты и статистику из Threads",
-                            lambda: posts.extend(refresh(self.pipeline.settings.secrets, workspace)))
-        best = top_posts(posts)
-        lines = [f"📊 Threads: выгружено постов {len(posts)}. Лучшие по просмотрам:", ""]
-        lines += [f"{n}. {describe(post)}" for n, post in enumerate(best, 1)]
-        lines += ["", "Агент идей теперь учитывает эти посты."]
-        self.api.send(self.chat_id, "\n".join(lines))
-        self.api.send_document(self.chat_id, workspace / "threads_posts.xlsx", "Все посты со статистикой - таблица Excel")
+        settings = self.pipeline.settings
+        reports: list[dict] = []
+        self._with_progress("Собираю статистику Threads: посты, разбор, рост", lambda: reports.append(build_report(
+            settings.secrets, Path(settings.workspace), self.pipeline.llms["metadata"], self.pipeline.llms["critic"])))
+        report = reports[0]
+        lines = [f"📊 Threads. {summary(report)}", "", "Лучшие по просмотрам:"]
+        lines += [f"{n}. {describe(post)}" for n, post in enumerate(top_posts(report["posts"], 5), 1)]
+        self.api.send(self.chat_id, "\n".join(lines)[:4000])
+        self.api.send_document(self.chat_id, report["path"], "Таблица: все посты, разбор «что заходит», рост аккаунта")
 
     def _task_failed(self, title: str, exc: Exception) -> None:
         try:
