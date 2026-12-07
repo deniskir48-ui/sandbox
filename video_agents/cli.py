@@ -446,19 +446,17 @@ def _threads(settings) -> int:
     from pathlib import Path
 
     from . import threads
+    from .threads_report import build_report, report_llms, summary
 
     try:
-        posts = threads.refresh(settings.secrets, Path(settings.workspace))
+        topics_llm, findings_llm = report_llms(settings)
+        report = build_report(settings.secrets, Path(settings.workspace), topics_llm, findings_llm, print)
     except threads.ThreadsError as exc:
         print(f"Ошибка: {exc}")
         return 1
-    table = Path(settings.workspace) / "threads_posts.xlsx"
-    print(f"Выгружено постов: {len(posts)}. Таблица Excel: {table}\n")
-    print("Лучшие по просмотрам:")
-    for number, post in enumerate(threads.top_posts(posts), 1):
-        print(f"{number}. {threads.describe(post)}")
+    print(f"\n{summary(report)}\n\nТаблица Excel (листы «Посты», «Разбор», «Рост»): {report['path']}")
     if os.name == "nt":
-        os.startfile(table)  # noqa: S606 - открыть таблицу в Excel
+        os.startfile(report["path"])  # noqa: S606 - открыть таблицу в Excel
     return 0
 
 

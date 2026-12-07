@@ -198,20 +198,29 @@ def engagement(post: dict) -> float | None:
     return sum(post.get(m, 0) for m in METRICS if m != "views") / post["views"]
 
 
-def save_posts(posts: list[dict], workspace: Path) -> Path:
-    """JSON для программы и таблица Excel для аналитики (фильтры, закреплённая шапка, даты - датами)."""
+def save_posts(posts: list[dict], workspace: Path, table: bool = True) -> Path:
+    """JSON для программы и (table=True) таблица Excel для аналитики. Полный отчёт с разбором и ростом -
+    threads_report.build_report."""
     from openpyxl import Workbook
-    from openpyxl.styles import Font
-    from openpyxl.utils import get_column_letter
 
     workspace.mkdir(parents=True, exist_ok=True)
     (workspace / "threads_posts.json").write_text(
         json.dumps({"fetched_at": time.time(), "format": SAVE_FORMAT, "posts": posts}, ensure_ascii=False, indent=2),
         encoding="utf-8")
+    path = workspace / "threads_posts.xlsx"
+    if table:
+        book = Workbook()
+        fill_posts_sheet(book.active, posts)
+        book.save(path)
+    return path
 
-    book = Workbook()
-    sheet = book.active
-    sheet.title = "Посты Threads"
+
+def fill_posts_sheet(sheet, posts: list[dict]) -> None:
+    """Лист со всеми постами: фильтры, закреплённая шапка, даты - датами."""
+    from openpyxl.styles import Font
+    from openpyxl.utils import get_column_letter
+
+    sheet.title = "Посты"
     sheet.append([title for title, _ in COLUMNS])
     for post in posts:
         moment = published_at(post)
@@ -234,9 +243,6 @@ def save_posts(posts: list[dict], workspace: Path) -> Path:
         row[10].number_format = "0.00%"
     sheet.freeze_panes = "A2"
     sheet.auto_filter.ref = sheet.dimensions
-    table = workspace / "threads_posts.xlsx"
-    book.save(table)
-    return table
 
 
 def has_continuations_info(workspace: Path) -> bool:
@@ -273,9 +279,10 @@ def describe(post: dict) -> str:
     return f"[{stats or 'нет данных'}] {text[:200]}"
 
 
-def refresh(secrets, workspace: Path) -> list[dict]:
+def refresh(secrets, workspace: Path, table: bool = False) -> list[dict]:
+    """Свежие посты в workspace/threads_posts.json. Таблицу Excel не трогаем (там полный отчёт с разбором)."""
     posts = fetch_posts_with_continuations(ThreadsAuth(secrets).token())
-    save_posts(posts, workspace)
+    save_posts(posts, workspace, table=table)
     return posts
 
 

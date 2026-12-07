@@ -379,16 +379,18 @@ class DesktopApp:
 
     def do_threads_report(self, data: dict) -> str:
         def work() -> None:
-            from . import threads
+            from .threads_report import build_report, report_llms, summary
 
             settings = self.settings()
-            posts = threads.refresh(settings.secrets, Path(settings.workspace))
-            table = Path(settings.workspace) / "threads_posts.xlsx"
-            self.tasks.say(f"Выгружено постов: {len(posts)}. Открываю таблицу.", "ok")
-            open_path(table)
+            topics_llm, findings_llm = report_llms(settings)
+            report = build_report(settings.secrets, Path(settings.workspace), topics_llm, findings_llm, self.tasks.say)
+            for line in summary(report).splitlines():
+                if line.strip():
+                    self.tasks.say(line, "ok")
+            open_path(report["path"])
 
-        self.tasks.submit("Выгружаю посты из Threads", work)
-        return "Выгружаю"
+        self.tasks.submit("Статистика Threads", work)
+        return "Собираю статистику: посты, разбор, рост - пара минут"
 
     def do_setting(self, data: dict) -> str:
         from .config_edit import set_value
