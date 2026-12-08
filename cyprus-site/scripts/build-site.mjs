@@ -49,7 +49,9 @@ const REG = JSON.parse(fs.readFileSync(path.resolve('src/data/regions.json'), 'u
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const day = (iso) => new Date(iso + 'T12:00:00Z');
 const short = (iso) => `${day(iso).getUTCDate()} ${MON[day(iso).getUTCMonth()]}`;
-const full = (iso) => `${day(iso).getUTCDate()} ${MON_FULL[day(iso).getUTCMonth()]}`;
+// Год пишем, только если событие не в текущем году (концерт Дженнифер Лопес — июль 2027).
+const THIS_YEAR = new Date().getUTCFullYear();
+const full = (iso) => `${day(iso).getUTCDate()} ${MON_FULL[day(iso).getUTCMonth()]}${day(iso).getUTCFullYear() !== THIS_YEAR ? ` ${day(iso).getUTCFullYear()}` : ''}`;
 
 // Ссылка на карту только по Кипру: известное место — «место, город, Cyprus», иначе — город или деревня.
 // Города нет в словаре (например, «Несколько городов») — кнопки нет.
@@ -1350,7 +1352,9 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     // чтобы короткие стали содержательнее, а у повторяющихся (Blunchers, Coffee Date, Vienna Mozart) — разными.
     const when = isLong(e) ? `${full(e.date)} – ${full(e.end_date)}` : full(e.date);
     const place = [e.city, e.venue && e.venue !== e.city ? e.venue : null].filter(Boolean).join(', ');
-    const price = e.price ? e.price.replace(/\.$/, '').replace(/^./, (c) => c.toUpperCase()) : '';
+    // Длинный список цен (по категориям) в описание не влезает — тогда «Билеты от €…» по самой низкой цене из списка.
+    const low = e.price && e.price.length > 40 ? [...e.price.matchAll(/€\s?(\d+(?:[.,]\d+)?)/g)].map((m) => m[1]).sort((a, b) => parseFloat(a.replace(',', '.')) - parseFloat(b.replace(',', '.')))[0] : null;
+    const price = low ? `Билеты от €${low}` : e.price ? e.price.replace(/\.$/, '').replace(/^./, (c) => c.toUpperCase()) : '';
     const tail = `${when}, ${place}.${price ? ` ${price}.` : ''}`;
     let lead = (e.summary ?? e.description ?? cfg.typeOf(e, true)).trim().replace(/([^.!?…])$/, '$1.');
     if (lead.length + 1 + tail.length > 160) { const room = Math.max(40, 157 - tail.length); lead = lead.slice(0, room).replace(/\s+\S*$/, '').replace(/[.,;:!?…]+$/, '') + '…'; }
