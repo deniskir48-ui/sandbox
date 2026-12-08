@@ -180,7 +180,7 @@ const facts = (e) => [
 
 // Ссылка события (ticket_url или первый источник): «Билеты», если это сайт продажи, иначе «Подробнее»; адрес сайта виден (DEC-W104).
 // Не повторяем ссылку, которая уже стоит в «Запись» или «Подробнее».
-const SELLERS = /(^|\.)(soldout\.com\.cy|soldoutticketbox\.com|livemusiczone\.fun|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
+const SELLERS = /(^|\.)(soldout\.com\.cy|soldoutticketbox\.com|livemusiczone\.fun|radario\.ru|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
 const linkRow = (e) => {
   const u = e.ticket_url ?? e.sources?.[0]?.url;
   if (!u || u === e.booking_url || u === e.info_url) return null;
