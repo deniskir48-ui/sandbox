@@ -1,0 +1,20 @@
+# Заведено вручную 08.12.2026 по просьбе владельца (подборка «Большие концерты»). Источник: страница продажи Radario и текст/скриншот владельца 08.12.2026:
+# 9 апреля, пт, 20:00, Music Hall, 6+, €40 / €50 / €60; тур к 20-летию альбома «Stigmata».
+title: "Stigmata"
+display_title: "Stigmata в Лимассоле"
+status: published
+type: concert
+priority: 1
+tags: [big-concert]
+date: "2027-04-09"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+age: "6+"
+price: "€40, €50, €60 (по местам)"
+summary: "Российская альтернативная группа Stigmata в туре к 20-летию альбома «Stigmata»."
+description: "Stigmata, российская альтернативная группа, основанная в середине 2000-х, выступит в Лимассоле 9 апреля 2027 года в Music Hall. В звучании группы метал, пост-хардкор и альтернативный рок. Тур посвящён 20-летию альбома «Stigmata». Начало в 20:00. Возраст 6+. Билеты на Radario: €40, €50 и €60 в зависимости от места."
+ticket_url: "https://lims.radario.ru/events/2901707/tickets#event/2901707"
+sources:
+  - title: "Radario, продажа билетов"
+    url: "https://lims.radario.ru/events/2901707/tickets#event/2901707"
