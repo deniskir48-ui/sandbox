@@ -1,0 +1,18 @@
+# Заведено вручную 08.12.2026 по просьбе владельца (подборка «Большие концерты»). Источник: пресс-релиз в Cyprus Mail 24.11.2026.
+# Время начала и возрастные ограничения не объявлены — не пишем. Страница события на Ticketmaster.cy не найдена, ссылка на кассу.
+title: "Robbie Williams"
+display_title: "Робби Уильямс (Robbie Williams) на Кипре"
+status: published
+type: concert
+priority: 1
+tags: [big-concert]
+date: "2027-07-24"
+city: "Ларнака"
+venue: "Land of Tomorrow"
+price: "Arena €84,50; Golden Ring €176,03; Grandstand Seating A и B €321,18; Grandstand Premium €361,19; VIP Seating €501,23. Цены с учётом всех сборов и НДС 19%"
+summary: "Концерт Робби Уильямса в Ларнаке на площадке Land of Tomorrow."
+description: "Робби Уильямс выступит на Кипре 24 июля 2027 года в Ларнаке на площадке Land of Tomorrow, где в 2024 году выступал Эд Ширан. Время начала пока не объявлено. Билеты продаются только на Ticketmaster.cy, продажа открылась 25 ноября 2026 года. VIP Seating включает место на премиальной трибуне, парковку, отдельный вход, VIP-зону и обслуживание до концерта. Билеты для людей с инвалидностью: €80. При отмене концерта сборы не возвращаются. Телефон Ticketmaster.cy: 77 77 70 40, 7000 7066. Организатор: Moonlight Show Productions."
+ticket_url: "https://www.ticketmaster.cy/"
+sources:
+  - title: "Пресс-релиз, Cyprus Mail, 24.11.2026"
+    url: "https://cyprus-mail.com/2026/11/24/robbie-williams-live-in-larnaca-on-24-july-2027"

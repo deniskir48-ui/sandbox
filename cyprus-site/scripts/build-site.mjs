@@ -180,7 +180,7 @@ const facts = (e) => [
 
 // Ссылка события (ticket_url или первый источник): «Билеты», если это сайт продажи, иначе «Подробнее»; адрес сайта виден (DEC-W104).
 // Не повторяем ссылку, которая уже стоит в «Запись» или «Подробнее».
-const SELLERS = /(^|\.)(soldout\.com\.cy|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
+const SELLERS = /(^|\.)(soldout\.com\.cy|soldoutticketbox\.com|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
 const linkRow = (e) => {
   const u = e.ticket_url ?? e.sources?.[0]?.url;
   if (!u || u === e.booking_url || u === e.info_url) return null;
@@ -1413,10 +1413,10 @@ if (BIG.length) {
       <p>Звёзды, которые уже объявили концерты на Кипре в 2027 году: даты, площадки, цены и где покупать билеты. Список пополняется по мере новых анонсов.</p>
       <ul class="bigs">${BIG.map((e) => { const lr = linkRow(e); return `
         <li><h2><a href="${AFISHA.path}${e.id.slice(2)}/">${esc(e.display_title ?? e.title)}</a></h2>
-          ${e.display_title ? `<span class="o">${esc(e.title)}</span>` : ''}
+          ${e.display_title && !e.display_title.includes(e.title) ? `<span class="o">${esc(e.title)}</span>` : ''}
           <span class="w">${esc(whenFull(e))} · ${esc([e.city, e.venue].filter(Boolean).join(', '))}</span>
           ${low(e) ? `<span>${esc(low(e))}</span>` : ''}
-          <span class="acts"><a href="${AFISHA.path}${e.id.slice(2)}/">Подробнее, цены по категориям</a>${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${esc(lr[0])}: ${esc(lr[1])} ↗</a>` : ''}</span>
+          <span class="acts"><a href="${AFISHA.path}${e.id.slice(2)}/">Страница концерта</a>${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${esc(lr[0])}: ${esc(lr[1])} ↗</a>` : ''}</span>
         </li>`; }).join('')}
       </ul>
     </div>

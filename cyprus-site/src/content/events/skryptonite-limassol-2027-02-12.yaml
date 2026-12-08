@@ -1,0 +1,18 @@
+# Заведено вручную 08.12.2026 по просьбе владельца (подборка «Большие концерты»). Источник: страница события на rsrvin (дата, время, площадка);
+# цены и касса на странице не указаны — не пишем.
+title: "SKRYPTONITE"
+display_title: "Скриптонит (Skryptonite) в Лимассоле"
+status: published
+type: concert
+priority: 1
+tags: [big-concert]
+date: "2027-02-12"
+time: "20:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+summary: "Большой концерт Скриптонита в рамках европейского тура."
+description: "Скриптонит выступит в Лимассоле 12 февраля 2027 года в Monte Caputo. Это большой концерт в рамках европейского тура. Начало в 20:00. Билеты уже в продаже."
+ticket_url: "https://rsrvin.com/en/events/6a35a4256dd82410e5c48574-SKRYPTONITE"
+sources:
+  - title: "Страница события на rsrvin"
+    url: "https://rsrvin.com/en/events/6a35a4256dd82410e5c48574-SKRYPTONITE"
