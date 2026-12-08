@@ -241,6 +241,14 @@ const TREE_SVG = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS
 
 // Плашка «Знакомства на Рождество» (DEC-W85): на «Рождестве» — сразу под заголовком, на афише — под плашкой Рождества.
 const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.heart}</svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+// Большие концерты 2027 (DEC-W110): события с меткой big-concert — своя страница-подборка и плашка на главной и афише, пока продажа идёт.
+const BIG_PATH = '/cyprus/concerts-2027/';
+const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
+const bigBanner = (artifact) => {
+  if (!BIG.length) return '';
+  const e = BIG[0], more = BIG.length > 1 ? ` и ещё ${BIG.length - 1}` : '';
+  return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Большие концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+};
 const XMAS = {
   top: datingBanner,
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
@@ -275,7 +283,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '';
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -381,7 +389,7 @@ const PROTO_CSS = `
     .tag.free { color: var(--patina); } .tag.ru { color: #1F5FA3; }
     .more { background: var(--card); }
 
-    .xbanner + .xbanner { margin-top: 0; border-top: 0; }
+    .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
     header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
@@ -1242,7 +1250,7 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
     .hcols a .ic { width: 16px; height: 16px; color: var(--patina); } .hcols a:hover { border-color: var(--text); }
     .hban { display: grid; gap: 10px; } .hban a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hban a[hidden] { display: none; } .hban b { display: block; font: 700 1.35rem/1.1 var(--display); } .hban small { color: #c9d3dc; } .hban .ic { width: 28px; height: 28px; color: #6fe3a5; flex: none; }
-    .hban a.dating .ic { color: #ff9ec4; } .hban .go { margin-left: auto; font-size: 1.3rem; }
+    .hban a.dating .ic { color: #ff9ec4; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
     .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
@@ -1286,6 +1294,7 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
 
     <section class="hsec hban" aria-label="Сезон">
       <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Большие концерты 2027</b><small>${esc(BIG[0].display_title ?? BIG[0].title)}: ${esc(full(BIG[0].date))}, ${esc(BIG[0].city)}${BIG.length > 1 ? ` и ещё ${BIG.length - 1}` : ''}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
 
@@ -1381,6 +1390,45 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     fs.writeFileSync(path.join(SITE_DIR, AFISHA.path, slug, 'index.html'), page);
   }
   console.log(`site${AFISHA.path}<событие>/: ${n} страниц событий`);
+}
+// Страница «Большие концерты на Кипре в 2027 году» (DEC-W110): карточки событий с меткой big-concert — дата, место, цены, ссылки.
+if (BIG.length) {
+  const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })), css: ART_CSS + `
+    .body .bigs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+    .bigs li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 18px; display: grid; gap: 8px; }
+    .bigs h2 { font: 700 1.7rem/1.05 var(--display); margin: 0; } .bigs h2 a { color: inherit; text-decoration: none; } .bigs h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .bigs .o { color: var(--muted); font-size: .92rem; } .bigs .w { font-weight: 600; } .bigs .acts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; font-weight: 600; }
+    .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }` });
+  const url = `${SITE_URL}${BIG_PATH}`, s0 = shell(AFISHA.path, false);
+  const low = (e) => { const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)/g)].map((m) => m[1]).sort((a, b) => parseFloat(a.replace(',', '.')) - parseFloat(b.replace(',', '.'))); return n[0] ? `Билеты от €${n[0]}` : ''; };
+  const page = `${head({ title: 'Большие концерты на Кипре в 2027 году: даты, площадки, билеты', description: `Звёзды, которые уже объявили концерты на Кипре в 2027 году: ${BIG.map((e) => `${e.display_title ?? e.title} (${full(e.date)}, ${e.city})`).join(', ')}. Даты, площадки, цены и где покупать билеты.`.slice(0, 200), url, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Большие концерты на Кипре в 2027 году', itemListElement: BIG.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${AFISHA.path}${e.id.slice(2)}/` })) }] })}
+<div class="wrap">
+  ${s0.top}
+  <main class="art">
+    <p class="crumb"><a href="${AFISHA.path}">Афиша</a></p>
+    <h1>Большие концерты на Кипре в 2027 году</h1>
+    <div class="body">
+      <p>Звёзды, которые уже объявили концерты на Кипре в 2027 году: даты, площадки, цены и где покупать билеты. Список пополняется по мере новых анонсов.</p>
+      <ul class="bigs">${BIG.map((e) => { const lr = linkRow(e); return `
+        <li><h2><a href="${AFISHA.path}${e.id.slice(2)}/">${esc(e.display_title ?? e.title)}</a></h2>
+          ${e.display_title ? `<span class="o">${esc(e.title)}</span>` : ''}
+          <span class="w">${esc(whenFull(e))} · ${esc([e.city, e.venue].filter(Boolean).join(', '))}</span>
+          ${low(e) ? `<span>${esc(low(e))}</span>` : ''}
+          <span class="acts"><a href="${AFISHA.path}${e.id.slice(2)}/">Подробнее, цены по категориям</a>${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${esc(lr[0])}: ${esc(lr[1])} ↗</a>` : ''}</span>
+        </li>`; }).join('')}
+      </ul>
+    </div>
+  </main>
+  ${s0.foot}
+</div>
+</body>
+</html>
+`;
+  fs.mkdirSync(path.join(SITE_DIR, BIG_PATH), { recursive: true });
+  fs.writeFileSync(path.join(SITE_DIR, BIG_PATH, 'index.html'), page);
+  console.log(`site${BIG_PATH}: ${BIG.length} концертов`);
 }
 // Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
 // Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
