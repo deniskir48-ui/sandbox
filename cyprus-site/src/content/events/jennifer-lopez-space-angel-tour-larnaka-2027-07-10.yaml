@@ -1,5 +1,5 @@
 # Заведено вручную 08.12.2026 по просьбе владельца. Источники: пресс-релиз организатора в Cyprus Mail (07.12.2026) и Politis (07.12.2026);
-# страница Ticketmaster.cy не открылась (403), цены и условия сверены по двум публикациям, совпадают.
+# Схема зала и цены сверены со страницей Ticketmaster.cy (скриншот владельца 08.12.2026): совпадают; места для людей с инвалидностью €89,16.
 # Cyprus Mail 03.12.2026 называл площадку Larnaca Festival Ground; более поздний пресс-релиз организатора — Land of Tomorrow, берём его.
 # Время начала и открытия дверей, возрастные ограничения не объявлены — не пишем.
 title: "Jennifer Lopez: Space Angel Summer Tour 2027"
@@ -13,12 +13,12 @@ city: "Ларнака"
 venue: "Land of Tomorrow"
 price: "Arena (стоя) €89,16; Golden Ring (стоя) €189,74; Grandstand Standard A и B (сидя) €280–330,33; Grandstand Premium (сидя) €360,05; VIP Seating €602,37. Цены с учётом всех сборов и НДС 19%"
 summary: "Концерт Дженнифер Лопес в Ларнаке в рамках европейского тура Space Angel Summer Tour 2027."
-description: "Дженнифер Лопес выступит на Кипре 10 июля 2027 года: концерт в Ларнаке на площадке Land of Tomorrow входит в европейский тур Space Angel Summer Tour 2027 из 32 концертов. Время начала пока не объявлено. Билеты продаются только на Ticketmaster.cy, продажа открылась 8 декабря 2026 года в 10:00. VIP Seating включает место на премиальной трибуне, парковку, отдельный вход, VIP-зону и обслуживание до концерта. При отмене концерта сборы не возвращаются. Билеты для людей с инвалидностью: cy-info@ticketmaster.cy. Телефон Ticketmaster.cy: 77 77 70 40, 7000 7066. Организатор: Moonlight Show Productions."
-ticket_url: "https://www.ticketmaster.cy/showEventInformation.html?changeLanguageTo=en&idEvent=8832"
+description: "Дженнифер Лопес выступит на Кипре 10 июля 2027 года: концерт в Ларнаке на площадке Land of Tomorrow входит в европейский тур Space Angel Summer Tour 2027 из 32 концертов. Время начала пока не объявлено. Билеты продаются только на Ticketmaster.cy, продажа открылась 8 декабря 2026 года в 10:00. VIP Seating включает место на премиальной трибуне, парковку, отдельный вход, VIP-зону и обслуживание до концерта. При отмене концерта сборы не возвращаются. Места для людей с инвалидностью: €89,16, запрос на cy-info@ticketmaster.cy. Телефон Ticketmaster.cy: 77 77 70 40, 7000 7066. Организатор: Moonlight Show Productions."
+ticket_url: "https://www.ticketmaster.cy/showEventInformation.html?idEvent=8832"
 sources:
   - title: "Пресс-релиз организатора, Cyprus Mail, 07.12.2026"
     url: "https://cyprus-mail.com/2026/12/07/jennifer-lopez-space-angel-summer-tour-2027-live-in-cyprus"
   - title: "Politis, 07.12.2026"
     url: "https://en.politis.com.cy/culture/music/1080291/jennifer-lopez-cyprus-concert-tickets-to-cost-up-to-eur602"
   - title: "Ticketmaster.cy"
-    url: "https://www.ticketmaster.cy/showEventInformation.html?changeLanguageTo=en&idEvent=8832"
+    url: "https://www.ticketmaster.cy/showEventInformation.html?idEvent=8832"
