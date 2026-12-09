@@ -10,7 +10,7 @@ import { CSS as SCH_CSS } from './build-schools.mjs';
 import yaml from 'js-yaml';
 
 // «Проверено лично» — компании, которыми автор пользовался сам (слова владельца, 04.12).
-const CHECKED = new Set(['freshcar', 'car-from-japan']); // car-from-japan — Car From Japan (Mizuho Medtrade), промокод владельца
+const CHECKED = new Set(['freshcar']); // 09.12.2026: Car From Japan (Mizuho Medtrade) убран из «Проверено лично» (владелец)
 // Та же компания есть в аренде авто (FreshCar, SunCars) — город и контакты берём оттуда, чтобы не расходились (DEC-W95).
 const RENT = path.resolve('src/content/rentals');
 const rental = (slug) => { const f = path.join(RENT, `${slug}.yaml`); return fs.existsSync(f) ? yaml.load(fs.readFileSync(f, 'utf8')) : null; };

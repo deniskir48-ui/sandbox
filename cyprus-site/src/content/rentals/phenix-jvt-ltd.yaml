@@ -1,6 +1,6 @@
 name: Phenix JVT LTD
 status: published
-order: 2
+order: 62.5
 type: Частный прокат
 cities: Лимассол
 airports: нет
@@ -18,9 +18,8 @@ payment: любым способом
 deposit: 200 евро
 north: как договоритесь
 russian: да
-features: Автор дважды брал у неё Nissan Qashqai. К мелким потёртостям относятся спокойно. Можно сказать, что от Дениса.
 verified: 01.12.2026
-author_review: true
+author_review: false
 sources:
 - личный опыт автора
 kind: local
@@ -29,4 +28,5 @@ city_codes:
 term: month
 term_label: От месяца
 deposit_flag: 'yes'
-checked: true
+checked: false
+keep_manual: true  # 09.12.2026 владелец: убрать из «Проверено лично» и с верха списка; личный отзыв снят
