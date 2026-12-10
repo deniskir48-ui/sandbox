@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F3F5F4">
+<title>Green Points Cyprus: map, opening hours, what they accept</title>
+<meta name="description" content="All Green Points in Cyprus on one map: where to drop off old furniture, appliances, branches, batteries and paint. Opening hours, phone numbers and directions.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="City Compas">
+<meta property="og:title" content="Green Points in Cyprus on a map">
+<meta property="og:description" content="Where to drop off furniture, appliances, branches and batteries for free: all Green Points in Cyprus, opening hours and phone numbers.">
+<meta property="og:url" content="https://citycompas.com/en/cyprus/articles/green-points/">
+<meta property="og:image" content="https://citycompas.com/cyprus/articles/green-points/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://citycompas.com/en/cyprus/articles/green-points/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  /* Same look as the What's on page: "Copper and poster column" (pale limestone, dark blue ink, copper and patina). */
+  :root {
+    color-scheme: light;
+    --night: #F3F5F4; --card: #FFFFFF; --card-hi: #E8EEEB; --line: #D4DDD9; --text: #13263B; --muted: #566675;
+    --sky: #1B6E62; --sun: #A24F22; --warm: #A24F22; --ok: #1B6E62; --copper: #A24F22; --patina: #1B6E62;
+    --gutter: max(16px, env(safe-area-inset-left, 0px));
+    --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif;
+    --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  html { background: var(--night); }
+  body { margin: 0; background: var(--night); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.5;
+    padding-left: var(--gutter); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 40px; }
+  .wrap { max-width: 1240px; margin: 0 auto; }
+  .ic { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Top bar: the same as on the other pages of the site. */
+  .topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 1200; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding-block: 10px; background: var(--night); border-bottom: 1px solid transparent; }
+  .topbar.stuck { border-bottom-color: var(--line); }
+  .tb-brand { display: inline-flex; align-items: center; gap: 8px; min-width: 0; color: var(--text); text-decoration: none; font-family: "Onest", system-ui, sans-serif; font-weight: 700; font-size: .86rem; white-space: nowrap; }
+  .tb-brand svg { flex: none; }
+  @media (min-width: 640px) { .tb-brand { font-size: .95rem; } }
+  @media (max-width: 479px) { .tb-brand span { display: none; } }
+  .tabs { display: flex; gap: 3px; padding: 3px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; }
+  .tabs a { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; box-sizing: border-box; padding: 7px 10px; border-radius: 999px; color: var(--muted); font: 600 .86rem var(--body); text-decoration: none; white-space: nowrap; }
+  @media (min-width: 640px) { .tabs a { padding: 7px 13px; font-size: .9rem; } }
+  .tabs a .ic { width: 16px; height: 16px; color: var(--c, var(--sky)); }
+  @media (max-width: 419px) { .tabs a .ic { display: none; } }
+  .tabs a:hover { color: var(--text); }
+  .tabs a[aria-current] { background: var(--text); color: #fff; }
+  .tabs a[aria-current] .ic { color: inherit; }
+  .tb-brand:focus-visible, .tabs a:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
+
+  header { padding-block: 10px 6px; }
+  .crumb { margin: 4px 0 8px; font-size: .9rem; } .crumb a { color: var(--patina); text-underline-offset: 3px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(1.9rem, 6.4vw, 2.7rem); letter-spacing: -.005em; line-height: 1; margin: 0; text-wrap: balance; }
+  .lead { margin: 10px 0 0; max-width: 62ch; color: var(--muted); text-wrap: pretty; }
+  .lead b { color: var(--text); font-weight: 600; }
+
+  /* District filter and "near me": white pills, the selected one in ink. */
+  .strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 16px calc(-1 * var(--gutter)) 0; padding-inline: var(--gutter); }
+  .strip::-webkit-scrollbar { display: none; }
+  @media (min-width: 900px) { .strip { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; } }
+  .chip { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; box-sizing: border-box; padding: 6px 12px;
+    border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .86rem var(--body); white-space: nowrap; cursor: pointer; }
+  .chip:hover { border-color: #3a4d74; }
+  .chip .n { color: var(--muted); font-weight: 500; }
+  .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; }
+  .chip[aria-pressed="true"] .n { color: rgba(255,255,255,.7); }
+  .chip.geo { color: var(--patina); }
+  .chip.geo .ic { width: 17px; height: 17px; }
+  .chip.geo[aria-pressed="true"] { background: var(--patina); border-color: var(--patina); color: #fff; }
+  .chip:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+
+  /* Layout: on a phone the map is on top with the list below it; on a computer the list is on the left and the map on the right, and it stays in place. */
+  .gp { display: grid; gap: 14px; margin-top: 14px; }
+  #map { height: min(52vh, 440px); min-height: 300px; border-radius: 16px; border: 1px solid var(--line); background: var(--card-hi); z-index: 0; }
+  @media (min-width: 900px) {
+    .gp { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); align-items: start; }
+    .gp .mapcol { position: sticky; top: 70px; order: 2; }
+    #map { height: calc(100vh - 100px); max-height: 760px; }
+  }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; color: var(--muted); font-size: .82rem; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--copper); border: 2px solid #fff; box-shadow: 0 0 0 1px var(--copper); }
+  .dot.approx { background: #fff; border: 2px dashed var(--copper); box-shadow: none; width: 10px; height: 10px; }
+
+  .list { display: grid; gap: 8px; }
+  .dist { margin: 14px 0 2px; font: 700 1.15rem var(--display); letter-spacing: .01em; }
+  .dist:first-child { margin-top: 0; }
+  .pt { display: grid; gap: 4px; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; cursor: pointer; }
+  .pt:hover { border-color: #b9c6c1; }
+  .pt.on { border-color: var(--copper); box-shadow: 0 0 0 1px var(--copper); }
+  .pt:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+  .pt-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .pt-name { margin: 0; font: 700 1.2rem/1.1 var(--display); }
+  .pt-km { flex: none; color: var(--patina); font-weight: 600; font-size: .86rem; }
+  .pt-place { color: var(--muted); font-size: .9rem; }
+  .pt-hours { font-size: .9rem; }
+  .pt-hours .lbl { color: var(--muted); }
+  .pt-hours .closed { color: var(--copper); }
+  .pt-approx { color: var(--muted); font-size: .8rem; }
+  .pt-act { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; box-sizing: border-box; padding: 6px 12px; border-radius: 999px; font: 600 .84rem var(--body); text-decoration: none; border: 1px solid var(--line); color: var(--text); background: var(--night); }
+  .btn.go { background: var(--text); border-color: var(--text); color: #fff; }
+  .btn .ic { width: 15px; height: 15px; }
+  .btn:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+
+  /* Hint inside the map. */
+  .leaflet-popup-content-wrapper { border-radius: 12px; font-family: var(--body); }
+  .leaflet-popup-content { margin: 12px 14px; font-size: .88rem; line-height: 1.4; }
+  .pop-name { font: 700 1.05rem/1.1 var(--display); margin-bottom: 3px; }
+  .pop-muted { color: var(--muted); }
+  .pop-a { display: inline-block; margin-top: 6px; color: var(--patina); font-weight: 600; }
+  .mk { width: 16px; height: 16px; border-radius: 50%; background: var(--copper); border: 2.5px solid #fff; box-shadow: 0 1px 4px rgba(19,38,59,.35); box-sizing: border-box; transition: transform .15s; }
+  .mk.approx { background: #fff; border: 2.5px dashed var(--copper); box-shadow: none; }
+  .mk.on { transform: scale(1.45); }
+  .mk.me { background: var(--patina); }
+
+  /* What you can drop off. */
+  .what { margin-top: 30px; display: grid; gap: 14px; }
+  @media (min-width: 900px) { .what { grid-template-columns: 1fr 1fr; } }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+  .box h2 { margin: 0 0 8px; font: 700 1.35rem/1.1 var(--display); }
+  .box ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
+  .box li::marker { color: var(--copper); }
+  .box.no li::marker { color: var(--muted); }
+  .box p { margin: 10px 0 0; color: var(--muted); font-size: .9rem; }
+  .src { margin-top: 18px; color: var(--muted); font-size: .85rem; max-width: 80ch; }
+  .src a { color: var(--sky); text-underline-offset: 3px; }
+
+  footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
+  footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+  .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+  .fnav a { color: var(--sky); text-underline-offset: 3px; }
+  .fnav span { color: var(--text); }
+  .fnav a:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { .mk { transition: none; } }
+</style>
+<link rel="alternate" hreflang="ru" href="https://citycompas.com/cyprus/articles/green-points/"><link rel="alternate" hreflang="en" href="https://citycompas.com/en/cyprus/articles/green-points/"><link rel="alternate" hreflang="x-default" href="https://citycompas.com/cyprus/articles/green-points/"><style>.lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:34px;box-sizing:border-box;padding:6px 10px;border-radius:999px;border:1px solid #d5dde3;background:#fff;color:#13263B;font:700 .8rem system-ui,sans-serif;letter-spacing:.04em;text-decoration:none}.topbar .tabs{margin-left:auto}@media (max-width:420px){.topbar:has(.lang) .tabs a{padding-left:7px;padding-right:7px}.topbar:has(.lang){gap:5px}.lang{min-width:34px;padding:6px 6px}}</style>
+</head>
+<body>
+<div class="wrap" lang="en">
+  <nav class="topbar" aria-label="Sections">
+    <a class="tb-brand" aria-label="City Compas" href="/en/cyprus/afisha/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg><span>City Compas</span></a>
+    <div class="tabs"><a href="/en/cyprus/afisha/" data-kind=""><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/></svg>What's on</a><a href="/en/cyprus/guide/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>Guide</a><a href="/en/cyprus/articles/" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Articles</a></div>
+  <a class="lang" href="/cyprus/articles/green-points/" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a></nav>
+
+  <main>
+    <header>
+      <p class="crumb"><a href="/en/cyprus/articles/">Articles</a></p>
+      <h1>Green Points in Cyprus</h1>
+      <p class="lead">Sites that accept <b>free of charge</b> what cannot go in an ordinary bin: furniture, appliances, branches, batteries, paint. Private individuals only, and only sorted items.</p>
+    </header>
+
+    <div class="strip" id="filters" role="group" aria-label="District">
+      <button type="button" class="chip geo" id="near" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/></svg>Near me</button>
+    </div>
+
+    <div class="gp">
+      <div class="mapcol">
+        <div id="map" role="region" aria-label="Map of Green Points"></div>
+        <div class="legend"><span><i class="dot"></i>exact location</span><span><i class="dot approx"></i>approximate, directions lead to the exact spot</span></div>
+      </div>
+      <div class="list" id="list" aria-live="polite"></div>
+    </div>
+
+    <section class="what" aria-label="What they accept">
+      <div class="box">
+        <h2>What you can drop off</h2>
+        <ul>
+          <li>furniture, mattresses, carpets</li>
+          <li>household appliances and electronics, whole only</li>
+          <li>branches, leaves and other garden waste</li>
+          <li>plastic, paper and cardboard, glass, metal, wood</li>
+          <li>clothing, textiles and toys</li>
+          <li>batteries and accumulators, including car batteries</li>
+          <li>paints, glue, vegetable and motor oil, medicines, lamps, thermometers</li>
+          <li>a small amount of construction waste from DIY renovation</li>
+        </ul>
+        <p>There are volume limits for large items and building materials, and each district has its own. If you are bringing a lot, it is better to call ahead.</p>
+      </div>
+      <div class="box no">
+        <h2>What they will not accept</h2>
+        <ul>
+          <li>ordinary mixed waste and food waste</li>
+          <li>waste from businesses, shops and contractors</li>
+          <li>appliances taken apart into pieces</li>
+          <li>tyres, asbestos, plasterboard</li>
+        </ul>
+        <p>Sort items in advance: on site, a member of staff will show you which container to use for what.</p>
+      </div>
+    </section>
+
+    <p class="src">Addresses, hours and phone numbers are based on data from the district self-government organisations (EOA) of Limassol and Larnaca and the Green Points operators in Nicosia and Paphos, November 2026. Hours sometimes change and some sites close temporarily, so it is best to call before you go. General line for Green Points in Nicosia district: <a href="tel:+35777111216">77 11 12 16</a>.</p>
+  </main>
+
+  <footer>
+    <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
+    <span>City Compas: Cyprus guide. Everything about Cyprus in one place.</span>
+    <nav class="fnav" aria-label="Site sections"><a href="/en/cyprus/afisha/">What's on</a><a href="/en/cyprus/guide/">Guide</a><a href="/en/cyprus/articles/">Articles</a></nav>
+  </footer>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+/* DATA. To correct a point, change only this list.
+   exact: true: the coordinates are exact (official website, OpenStreetMap or a plus code from Google Maps);
+   exact: false: the marker is approximate, in the centre of the village, and the "Directions" button leads to Google Maps by name.
+   hours: { w: winter schedule (October–March), s: summer schedule (April–September) } or null if there are no official hours. */
+const D = { nic: "Nicosia district", lim: "Limassol district", lar: "Larnaca district", paf: "Paphos district" };
+const LIM_H = "Mon–Sat 08:00–16:00, Sun and public holidays closed";
+const POINTS = [
+  { id: "kolossi", d: "lim", name: "Kolossi", place: "by the Limassol–Paphos highway", lat: 34.689347, lng: 32.935723, exact: true, tel: "99244578", hours: { w: LIM_H, s: LIM_H } },
+  { id: "avdimou", d: "lim", name: "Avdimou", place: "Avdimou, on the road to Pissouri", lat: 34.696843, lng: 32.770598, exact: true, tel: "99240678", hours: { w: LIM_H, s: LIM_H } },
+  { id: "fasoula", d: "lim", name: "Fasoula", place: "Fasoula", lat: 34.73285, lng: 33.03795, exact: true, tel: "99240687", hours: { w: LIM_H, s: LIM_H } },
+  { id: "parekklisia", d: "lim", name: "Parekklisia", place: "Parekklisia", lat: 34.758999, lng: 33.159638, exact: true, tel: "99245203", hours: { w: LIM_H, s: LIM_H } },
+
+  { id: "larnaca", d: "lar", name: "Larnaca", place: "Vasilis Michaelides Street", lat: 34.89692, lng: 33.63386, exact: true, tel: "24501000",
+    hours: { w: "Tue–Sat 08:00–16:00, Sun 09:00–14:00, Mon closed", s: "Tue–Sat 07:00–17:00, Sun 09:00–14:00, Mon closed" } },
+  { id: "aradippou", d: "lar", name: "Aradippou", place: "Aradippou", lat: 34.94962, lng: 33.59268, exact: false, tel: "24501000",
+    hours: { w: "Mon–Fri 08:00–16:00, Sat 07:00–17:00, Sun 09:00–14:00", s: "Mon–Fri 07:00–17:00, Sat 07:00–16:00, Sun 09:00–14:00" } },
+  { id: "dromolaxia", d: "lar", name: "Dromolaxia", place: "Dromolaxia", lat: 34.87306, lng: 33.58715, exact: false, tel: "24501000",
+    hours: { w: "Mon–Fri 08:00–16:00, Sat 07:00–16:00, Sun 09:00–14:00", s: "Mon–Sat 07:00–17:00, Sun 09:00–14:00" } },
+  { id: "athienou", d: "lar", name: "Athienou", place: "Athienou", lat: 35.06186, lng: 33.5405, exact: false, tel: "24501000",
+    hours: { w: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00", s: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00" } },
+  { id: "pyrga", d: "lar", name: "Pyrga", place: "Pyrga", lat: 34.92617, lng: 33.43211, exact: false, tel: "24501000",
+    hours: { w: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00", s: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00" } },
+  { id: "kofinou", d: "lar", name: "Kofinou", place: "Kofinou", lat: 34.82459, lng: 33.39202, exact: false, tel: "24501000",
+    hours: { w: "Mon and Wed 09:00–17:00, Sat 09:00–15:00", s: "Mon 09:00–17:00, Wed and Sat 09:00–16:00" } },
+  { id: "anafotia", d: "lar", name: "Anafotia", place: "Anafotia", lat: 34.82511, lng: 33.46347, exact: false, tel: "24501000",
+    hours: { w: "Mon, Wed and Sat 09:00–15:00", s: "Mon 09:00–15:00, Wed and Sat 09:00–16:00" } },
+  { id: "troulloi", d: "lar", name: "Troulloi", place: "Troulloi", lat: 35.03298, lng: 33.61589, exact: false, tel: "24501000",
+    hours: { w: "Tue 09:00–15:00, Fri 09:00–16:00", s: "Tue and Fri 09:00–16:00" } },
+
+  { id: "strovolos", d: "nic", name: "Strovolos", place: "11 Chalkidikis Street", lat: 35.12116, lng: 33.37382, exact: true, tel: "77111216", hours: null },
+  { id: "alampra", d: "nic", name: "Alampra", place: "near Pera Chorio", lat: 35.008488, lng: 33.409672, exact: true, tel: "99950162", hours: null },
+  { id: "ergates", d: "nic", name: "Ergates", place: "Ergates", lat: 35.05405, lng: 33.24302, exact: false, tel: "99950290", hours: null, g: "https://maps.google.com/?cid=6039902350799622395" },
+  { id: "malounta", d: "nic", name: "Malounta", place: "Malounta", lat: 35.03546, lng: 33.18328, exact: false, tel: "99950266", hours: null },
+  { id: "kokkinotrimithia", d: "nic", name: "Kokkinotrimithia", place: "Kokkinotrimithia", lat: 35.15427, lng: 33.19865, exact: false, tel: "99950163", hours: null },
+  { id: "peristerona", d: "nic", name: "Peristerona", place: "Peristerona", lat: 35.12988, lng: 33.08, exact: false, tel: "99950170", hours: null },
+  { id: "astromeritis", d: "nic", name: "Astromeritis", place: "Astromeritis", lat: 35.13999, lng: 33.03749, exact: false, tel: "99950277", hours: null, g: "https://maps.google.com/?cid=6203254614702628955" },
+  { id: "linou", d: "nic", name: "Linou", place: "Linou, Solea valley", lat: 35.07333, lng: 32.89291, exact: false, tel: "99950288", hours: null },
+
+  { id: "paphos", d: "paf", name: "Paphos", place: "Mutallos area", lat: 34.78611, lng: 32.41934, exact: true, tel: "99655985", hours: null },
+  { id: "geroskipou", d: "paf", name: "Geroskipou", place: "Makarios III Avenue, Koloni", lat: 34.748762, lng: 32.469672, exact: true, tel: "99655985", hours: null },
+  { id: "polis", d: "paf", name: "Polis Chrysochous", place: "F753 road near Chrysochou", lat: 35.00205, lng: 32.42011, exact: true, tel: "99655985", hours: null }
+];
+const QUERY = { aradippou: "Aradippou", dromolaxia: "Dromolaxia", athienou: "Athienou", pyrga: "Pyrga Larnaca", kofinou: "Kofinou", anafotia: "Anafotida", troulloi: "Troulloi",
+  malounta: "Malounta", kokkinotrimithia: "Kokkinotrimithia", peristerona: "Peristerona", linou: "Linou" };
+
+const summer = (m => m >= 3 && m <= 8)(new Date().getMonth());
+const telFmt = t => t.length === 8 ? t.slice(0, 2) + " " + t.slice(2, 5) + " " + t.slice(5) : t;
+const route = p => p.exact ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng
+  : (p.g || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Green Point " + (QUERY[p.id] || p.name) + " Cyprus"));
+const hoursHTML = p => p.hours
+  ? '<span class="lbl">' + (summer ? "Summer: " : "Winter: ") + '</span>' + (summer ? p.hours.s : p.hours.w)
+  : '<span class="lbl">Please check the hours by phone</span>';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+/* Map. */
+const map = L.map("map", { scrollWheelZoom: false, zoomControl: true, zoomSnap: 0.25 }).setView([34.95, 33.1], 9);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
+map.on("focus", () => map.scrollWheelZoom.enable());
+map.on("blur", () => map.scrollWheelZoom.disable());
+
+const icon = (p, on) => L.divIcon({ className: "", html: '<div class="mk' + (p.exact ? "" : " approx") + (on ? " on" : "") + '"></div>', iconSize: [16, 16], iconAnchor: [8, 8], popupAnchor: [0, -8] });
+const popup = p => '<div class="pop-name">Green Point ' + esc(p.name) + '</div><div class="pop-muted">' + esc(p.place) + '</div><div>' + hoursHTML(p) + '</div>' +
+  '<a class="pop-a" href="tel:+357' + p.tel + '">' + telFmt(p.tel) + '</a> &nbsp; <a class="pop-a" href="' + route(p) + '" target="_blank" rel="noopener">Directions</a>' +
+  (p.exact ? "" : '<div class="pop-muted" style="margin-top:4px;font-size:.8rem">The marker is approximate, directions lead to the exact spot</div>');
+const markers = {};
+POINTS.forEach(p => {
+  markers[p.id] = L.marker([p.lat, p.lng], { icon: icon(p, false), title: "Green Point " + p.name, keyboard: false }).bindPopup(popup(p)).addTo(map)
+    .on("click", () => select(p.id, false));
+});
+
+/* List and filters. */
+let district = "", me = null, active = null;
+const list = document.getElementById("list"), filters = document.getElementById("filters"), near = document.getElementById("near");
+const km = (a, b) => { const R = 6371, r = x => x * Math.PI / 180, dLat = r(b.lat - a.lat), dLng = r(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLng / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); };
+
+[["", "All Cyprus"], ["lim", "Limassol"], ["nic", "Nicosia"], ["lar", "Larnaca"], ["paf", "Paphos"]].forEach(([k, t]) => {
+  const b = document.createElement("button");
+  b.type = "button"; b.className = "chip"; b.dataset.d = k; b.setAttribute("aria-pressed", k === "" ? "true" : "false");
+  b.innerHTML = esc(t) + ' <span class="n">' + POINTS.filter(p => !k || p.d === k).length + "</span>";
+  b.addEventListener("click", () => { district = k; filters.querySelectorAll("[data-d]").forEach(x => x.setAttribute("aria-pressed", String(x === b))); render(true); });
+  filters.insertBefore(b, near);
+});
+
+function card(p) {
+  const el = document.createElement("article");
+  el.className = "pt"; el.tabIndex = 0; el.id = "pt-" + p.id;
+  el.innerHTML = '<div class="pt-h"><h3 class="pt-name">' + esc(p.name) + '</h3>' + (me ? '<span class="pt-km">≈ ' + Math.round(km(me, p)) + ' km</span>' : "") + '</div>' +
+    '<div class="pt-place">' + esc(p.place) + '</div><div class="pt-hours">' + hoursHTML(p) + '</div>' +
+    (p.exact ? "" : '<div class="pt-approx">The marker on the map is approximate, directions lead to the exact spot</div>') +
+    '<div class="pt-act"><a class="btn go" href="' + route(p) + '" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>Directions</a>' +
+    '<a class="btn" href="tel:+357' + p.tel + '"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>' + telFmt(p.tel) + '</a></div>';
+  el.addEventListener("click", e => { if (!e.target.closest("a")) select(p.id, true); });
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(p.id, true); } });
+  return el;
+}
+
+function render(fit) {
+  const shown = POINTS.filter(p => !district || p.d === district);
+  list.replaceChildren();
+  if (me) {
+    shown.slice().sort((a, b) => km(me, a) - km(me, b)).forEach(p => list.append(card(p)));
+  } else {
+    ["lim", "nic", "lar", "paf"].forEach(k => {
+      const g = shown.filter(p => p.d === k); if (!g.length) return;
+      const h = document.createElement("h2"); h.className = "dist"; h.textContent = D[k]; list.append(h);
+      g.forEach(p => list.append(card(p)));
+    });
+  }
+  POINTS.forEach(p => { const m = markers[p.id], vis = !district || p.d === district; if (vis && !map.hasLayer(m)) m.addTo(map); if (!vis && map.hasLayer(m)) map.removeLayer(m); });
+  if (fit) { const pts = shown.map(p => [p.lat, p.lng]); if (me && !district) pts.push([me.lat, me.lng]); map.fitBounds(pts, { padding: [18, 18], maxZoom: 12 }); }
+  if (active) { const c = document.getElementById("pt-" + active); if (c) c.classList.add("on"); }
+}
+
+function select(id, fromList) {
+  if (active && markers[active]) markers[active].setIcon(icon(POINTS.find(p => p.id === active), false));
+  active = id;
+  const p = POINTS.find(x => x.id === id);
+  markers[id].setIcon(icon(p, true));
+  document.querySelectorAll(".pt.on").forEach(x => x.classList.remove("on"));
+  const c = document.getElementById("pt-" + id); if (c) c.classList.add("on");
+  if (fromList) {
+    map.setView([p.lat, p.lng], Math.max(map.getZoom(), 12));
+    markers[id].openPopup();
+    if (window.matchMedia("(max-width: 899px)").matches) document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "center" });
+  } else if (c && window.matchMedia("(min-width: 900px)").matches) {
+    c.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+}
+
+let meMarker = null;
+near.addEventListener("click", () => {
+  if (me) { me = null; near.setAttribute("aria-pressed", "false"); if (meMarker) { map.removeLayer(meMarker); meMarker = null; } render(true); return; }
+  if (!navigator.geolocation) { near.lastChild.textContent = "Geolocation unavailable"; return; }
+  near.disabled = true;
+  navigator.geolocation.getCurrentPosition(pos => {
+    near.disabled = false;
+    me = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+    near.setAttribute("aria-pressed", "true");
+    meMarker = L.marker([me.lat, me.lng], { icon: L.divIcon({ className: "", html: '<div class="mk me"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }), title: "You are here", keyboard: false }).addTo(map);
+    district = ""; filters.querySelectorAll("[data-d]").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.d === "")));
+    render(false);
+    const closest = POINTS.slice().sort((a, b) => km(me, a) - km(me, b)).slice(0, 3).map(p => [p.lat, p.lng]);
+    map.fitBounds(closest.concat([[me.lat, me.lng]]), { padding: [36, 36], maxZoom: 12 });
+  }, () => { near.disabled = false; near.lastChild.textContent = "No access to geolocation"; }, { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 });
+});
+
+/* The top bar gets a border when the page is scrolled. */
+const tb = document.querySelector(".topbar");
+addEventListener("scroll", () => tb.classList.toggle("stuck", scrollY > 4), { passive: true });
+
+render(true);
+</script>
+</body>
+</html>

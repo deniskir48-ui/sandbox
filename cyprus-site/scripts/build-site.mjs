@@ -1238,12 +1238,13 @@ const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', 
 // Английская страница есть у события, у которого есть перевод и своя русская страница (hasPage); список — /en/cyprus/afisha/.
 const EV_EN_DIR = path.resolve('src/content/events-en');
 const EV_EN = new Map(fs.existsSync(EV_EN_DIR) ? fs.readdirSync(EV_EN_DIR).filter((f) => f.endsWith('.yaml')).map((f) => [f.slice(0, -5), parse(fs.readFileSync(path.join(EV_EN_DIR, f), 'utf8'))]) : []);
-const enEvents = ALL.filter((e) => EV_EN.has(e.id.slice(2)) && hasPage(e)).sort((a, b) => key(a).localeCompare(key(b))).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));
+const enAll = ALL.filter((e) => EV_EN.has(e.id.slice(2))).sort((a, b) => key(a).localeCompare(key(b))).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));
+const enEvents = enAll.filter(hasPage);
 const EV_CITY_EN = { 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Пафос': 'Paphos', 'Никосия': 'Nicosia', 'Паралимни': 'Paralimni', 'Айя-Напа': 'Ayia Napa', 'Протарас': 'Protaras',
   'Агрос': 'Agros', 'Дериния': 'Deryneia', 'Какопетрия': 'Kakopetria', 'Калопанайотис': 'Kalopanayiotis', 'Киперунда': 'Kyperounta', 'Лефкара': 'Lefkara', 'Лофу': 'Lofou', 'Фикарду': 'Fikardou',
   'Статос–Айос-Фотиос': 'Statos–Agios Fotios', 'Авгору, район Фамагусты': 'Avgorou, Famagusta district', 'Пано Полемидия, район Лимассола': 'Pano Polemidia, Limassol district' };
 const EV_TYPE_EN = { concert: 'Concert', festival: 'Festival', party: 'Party', sport: 'Sport', standup: 'Stand-up', talk: 'Talk', theatre: 'Theatre', exhibition: 'Exhibition', kids: 'For kids', workshop: 'Workshop', market: 'Market', tour: 'Tour', food: 'Food and wine', cinema: 'Cinema' };
-const evCityEn = (e) => EV_CITY_EN[e.city] ?? e.city;
+const evCityEn = (e) => e.en?.city ?? EV_CITY_EN[e.city] ?? e.city;
 const evDateEn = (iso, wd = true) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { ...(wd ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const evWhenEn = (e) => (isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : `${evDateEn(e.date)}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`);
 if (enEvents.length) EN_NAV.unshift({ path: '/en/cyprus/afisha/', tab: "What's on", nav: "What's on", icon: 'calendar', art: null });
@@ -1253,8 +1254,10 @@ const enArts = buildArticlesEn({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 if (enArts.length) EN_NAV.push({ path: '/en/cyprus/articles/', tab: 'Articles', nav: 'Articles', icon: 'book', art: null });
 const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  ...enRentals, ...enJapan } });
+  ...enRentals, ...enJapan, ...enSpa, ...enGlamp } });
 {
   const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
   const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
@@ -1270,7 +1273,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
     .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
     .hbig { display: grid; gap: 4px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
-    .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; }
+    .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; } .hbigs { display: grid; gap: 10px; }
     .home ~ footer { max-width: 1040px; }` });
   const url = `${SITE_URL}/en/`, s0 = shell('/en/', false);
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'en' }];
@@ -1278,6 +1281,8 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees, with links to sources', label: `${enSchools.n} schools →` },
     { href: '/en/cyprus/guide/car-rental/', title: 'Car rental', text: enRentals['car-rental'].text, label: `${enRentals['car-rental'].label} →` },
     { href: '/en/cyprus/guide/japan-import/', title: 'Car import from Japan', text: enJapan['japan-import'].text, label: `${enJapan['japan-import'].label} →` },
+    ...(enSpa.spa ? [{ href: enSpa.spa.href, title: 'Saunas and spa', text: enSpa.spa.text, label: `${enSpa.spa.label} →` }] : []),
+    ...(enGlamp.glamping ? [{ href: enGlamp.glamping.href, title: 'Glamping and yurts', text: enGlamp.glamping.text, label: `${enGlamp.glamping.label} →` }] : []),
   ];
   const page = `${head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: 'Cyprus guide: private schools with 2026/27 fees, curricula and sources. More sections in English are on the way.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
 <div class="wrap">
@@ -1285,6 +1290,11 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   <main class="home">
     <h1>${esc(SITE_NAME)}</h1>
     <p class="sub">Cyprus guide. Everything about Cyprus in one place.</p>
+    ${(() => { const T = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), H = new Date(Date.parse(T) + 7 * 864e5).toISOString().slice(0, 10);
+      const wk = enAll.filter((e) => isPick(e) && !tags(e).includes('dating') && (e.end_date ?? e.date) >= T && e.date <= H).slice(0, 6);
+      return wk.length ? `<section class="hsec" aria-labelledby="h-week"><div class="hhead"><h2 id="h-week">This week</h2><a href="/en/cyprus/afisha/">What's on →</a></div>
+      <div class="hguide">${wk.map((e) => `<a href="${hasPage(e) ? `/en/cyprus/afisha/${e.id.slice(2)}/` : '/en/cyprus/afisha/'}"><small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span></a>`).join('')}</div></section>` : ''; })()}
+    <section class="hsec hbigs">${enAll.some((e) => tags(e).includes('christmas')) ? `<a class="hbig" href="/en${XMAS.path}"><b>Christmas in Cyprus</b><span>Christmas villages, theme parks, fairs and tree lighting</span></a>` : ''}${enAll.some((e) => tags(e).includes('dating')) ? `<a class="hbig" href="/en${DATING.path}"><b>Meet people this Christmas</b><span>Dates, singles parties and meetups you can go to on your own</span></a>` : ''}</section>
     ${BIG.length ? `<section class="hsec"><a class="hbig" href="/en${BIG_PATH}"><b>Big concerts in Cyprus 2027</b><span>Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more</span></a></section>` : ''}
     <section class="hsec" aria-labelledby="h-guide">
       <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
@@ -1477,7 +1487,11 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     .evl { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); } .evl li { border-bottom: 1px solid var(--line); }
     .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl a:hover b { text-decoration: underline; text-underline-offset: 3px; }
     .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); } .evl span { color: var(--muted); font-size: .92rem; }
-    .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; }` });
+    .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; } .evg[hidden], .evl[hidden], .evl li[hidden] { display: none; }
+    .evl em { font-style: normal; color: var(--text); font-size: .95rem; } .evl .na { display: grid; gap: 4px; padding: 14px 0; }
+    .fch { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; } .ch { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .9rem var(--body); cursor: pointer; }
+    .ch[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; } .cnt { color: var(--muted); margin: 14px 0 0; }
+    .more { min-height: 42px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--text); background: transparent; color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .more[hidden] { display: none; }` });
     const EP = '/en/cyprus/afisha/';
     for (const e of enEvents) {
       const slug = e.id.slice(2), url = `${SITE_URL}${EP}${slug}/`, x = e.en, s = k.shell(EP, false), map = mapUrl(e), lr = linkRow(e);
@@ -1508,29 +1522,63 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
 </html>
 `);
     }
-    // Список: что идёт сейчас долго (рождественские деревни и парки) и события по датам.
-    const long = enEvents.filter((e) => isLong(e)), dated = enEvents.filter((e) => !isLong(e));
-    const card = (e) => `<li data-end="${e.end_date ?? e.date}"><a href="${EP}${e.id.slice(2)}/"><small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span></a></li>`;
-    const s0 = k.shell(EP, false);
-    fs.mkdirSync(path.join(SITE_DIR, EP), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, EP, 'index.html'), `${k.head({ title: "What's on in Cyprus: main events", description: 'The main events in Cyprus: concerts, shows, Christmas villages and festivals. Dates, venues, prices and ticket links.', url: `${SITE_URL}${EP}`, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website' })}
+    // Списки (WEB-130): афиша, Рождество и Знакомства на английском. Фильтры: район и подборки (вместе, как на русской афише);
+    // по умолчанию главное и интересное (приоритет 1–2), остальное по кнопке «Show all».
+    const REG_EN = { 'Никосия': 'Nicosia', 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Пафос': 'Paphos', 'Айя-Напа и Протарас': 'Ayia Napa and Protaras', 'Троодос': 'Troodos', 'Северный Кипр': 'Northern Cyprus', 'Онлайн': 'Online' };
+    const COL_EN = { deti: 'For kids', music: 'Concerts and music', stage: 'Theatre, cinema and stand-up', expo: 'Exhibitions', party: 'Parties and clubs', learn: 'Workshops', active: 'Sport and outdoors', tours: 'Tours and walks', food: 'Food and wine', markets: 'Fairs and markets', talks: 'Talks and meetups' };
+    const hrefOf = (e) => (hasPage(e) ? `${EP}${e.id.slice(2)}/` : (linkRow(e)?.[2] ?? null));
+    const item = (e) => { const h = hrefOf(e), ext = h && /^https?:/.test(h), regs = regionsOfEvent(e).map((r) => REG.regions.indexOf(r)).filter((x) => x >= 0);
+      return `<li data-end="${e.end_date ?? e.date}" data-p="${e.priority ?? 3}" data-r="${regs.join(' ')}" data-c="${collectionsOf(e).join(' ')}"${(e.priority ?? 3) > 2 ? ' hidden' : ''}>${h ? `<a href="${esc(h)}"${ext ? ' target="_blank" rel="noopener"' : ''}>` : '<div class="na">'}<small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}${ext ? ' ↗' : ''}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span>${e.en.text ? `<em>${esc(e.en.text.length > 140 ? `${e.en.text.slice(0, 140).replace(/\s+\S*$/, '')}…` : e.en.text)}</em>` : ''}${h ? '</a>' : '</div>'}</li>`; };
+    const listPage = ({ path: lp, title, description, h1, lead, events, layers = true }) => {
+      const regs = REG.regions.map((r, i) => [i, REG_EN[r] ?? r]).filter(([i]) => events.some((e) => regionsOfEvent(e).includes(REG.regions[i])));
+      const cols = COLLECTIONS.filter((c) => events.some((e) => collectionsOf(e).includes(c.t)));
+      const long = events.filter((e) => isLong(e)), dated = events.filter((e) => !isLong(e)), s1 = k.shell(EP, false);
+      fs.mkdirSync(path.join(SITE_DIR, lp), { recursive: true });
+      fs.writeFileSync(path.join(SITE_DIR, lp, 'index.html'), `${k.head({ title, description, url: `${SITE_URL}${lp}`, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website' })}
 <div class="wrap">
-  ${s0.top}
+  ${s1.top}
   <main class="art">
-    <h1>What's on in Cyprus</h1>
+    <h1>${esc(h1)}</h1>
     <div class="body">
-      <p>The main events in Cyprus picked by City Compas: concerts, shows, festivals and Christmas villages. The full listing with hundreds of events is <a href="${AFISHA.path}" hreflang="ru">in Russian</a>.</p>
-      ${dated.length ? `<h2 class="evg">Coming up</h2><ul class="evl">${dated.map(card).join('')}</ul>` : ''}
-      ${long.length ? `<h2 class="evg">On for a while</h2><ul class="evl">${long.map(card).join('')}</ul>` : ''}
+      <p>${lead}</p>
+      ${regs.length > 1 ? `<div class="fch" role="group" aria-label="Area"><button type="button" class="ch" data-r="" aria-pressed="true">All areas</button>${regs.map(([i, t]) => `<button type="button" class="ch" data-r="${i}" aria-pressed="false">${esc(t)}</button>`).join('')}</div>` : ''}
+      ${cols.length > 1 ? `<div class="fch" role="group" aria-label="Collections">${cols.map((c) => `<button type="button" class="ch" data-c="${c.t}" aria-pressed="false">${esc(COL_EN[c.t])}</button>`).join('')}</div>` : ''}
+      <p class="cnt" id="cnt" aria-live="polite"></p>
+      ${dated.length ? `<h2 class="evg">Coming up</h2><ul class="evl" id="l1">${dated.map(item).join('')}</ul>` : ''}
+      ${long.length ? `<h2 class="evg">On for a while</h2><ul class="evl" id="l2">${long.map(item).join('')}</ul>` : ''}
+      ${layers && events.some((e) => (e.priority ?? 3) > 2) ? `<p><button type="button" class="more" id="more">Show all events</button></p>` : ''}
     </div>
   </main>
-  ${s0.foot}
+  ${s1.foot}
 </div>
-<script>(function () { var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }); document.querySelectorAll('.evl li').forEach(function (li) { if (li.dataset.end < t) li.hidden = true; }); })();</script>
+<script>(function () {
+  var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), all = ${layers ? 'false' : 'true'}, r = '', c = [];
+  var items = [].slice.call(document.querySelectorAll('.evl li')), more = document.getElementById('more'), cnt = document.getElementById('cnt');
+  function apply() {
+    var n = 0, hid = 0;
+    items.forEach(function (li) { var d = li.dataset, ok = d.end >= t && (!r || (' ' + d.r + ' ').indexOf(' ' + r + ' ') >= 0) && c.every(function (x) { return (' ' + d.c + ' ').indexOf(' ' + x + ' ') >= 0; });
+      var show = ok && (all || +d.p <= 2 || c.length > 0); li.hidden = !show; if (show) n++; else if (ok) hid++; });
+    document.querySelectorAll('.evl').forEach(function (ul) { var h = ul.previousElementSibling; var any = [].some.call(ul.children, function (li) { return !li.hidden; }); ul.hidden = !any; if (h) h.hidden = !any; });
+    cnt.textContent = n + (n === 1 ? ' event' : ' events');
+    if (more) { more.hidden = !hid; more.textContent = 'Show all events: ' + hid + ' more'; }
+  }
+  document.querySelectorAll('.ch[data-r]').forEach(function (b) { b.addEventListener('click', function () { r = b.dataset.r; document.querySelectorAll('.ch[data-r]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); apply(); }); });
+  document.querySelectorAll('.ch[data-c]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); c = on ? c.concat(b.dataset.c) : c.filter(function (x) { return x !== b.dataset.c; }); apply(); }); });
+  if (more) more.addEventListener('click', function () { all = true; apply(); });
+  apply();
+})();</script>
 </body>
 </html>
 `);
-    console.log(`site${EP}: ${enEvents.length} EN events`);
+    };
+    listPage({ path: EP, title: "What's on in Cyprus: events this week and beyond", description: 'Events in Cyprus: concerts, theatre, stand-up, parties, kids, workshops, Christmas villages and festivals. Dates, venues, prices and ticket links.',
+      h1: "What's on in Cyprus", lead: 'Events across Cyprus, updated every week. By default you see the main and most interesting ones; filter by area and collections, or show everything.', events: enAll });
+    const XM = enAll.filter((e) => tags(e).includes('christmas')), DT = enAll.filter((e) => tags(e).includes('dating'));
+    if (XM.length) listPage({ path: `/en${XMAS.path}`, title: 'Christmas in Cyprus: villages, parks, fairs and lights', description: 'Christmas in Cyprus: Christmas villages, theme parks, fairs, tree lighting and festive events. Dates, venues and links.',
+      h1: 'Christmas in Cyprus', lead: 'Christmas villages, theme parks, fairs, tree lighting and other festive events across Cyprus.', events: XM, layers: false });
+    if (DT.length) listPage({ path: `/en${DATING.path}`, title: 'Meet people at Christmas in Cyprus: singles parties and meetups', description: 'Dating and meetups in Cyprus over Christmas: singles parties, speed dating and events you can go to on your own.',
+      h1: 'Meet people this Christmas', lead: 'Dates, singles parties and meetups you can go to on your own.', events: DT, layers: false });
+    console.log(`site${EP}: ${enAll.length} EN events, ${enEvents.length} pages`);
   }
 }
 // Страница «Большие концерты на Кипре в 2027 году» (DEC-W110): карточки событий с меткой big-concert — дата, место, цены, ссылки.
@@ -1612,7 +1660,9 @@ if (BIG.length) {
 {
   const add = (file, links, sw) => {
     let h = fs.readFileSync(file, 'utf8');
-    h = h.replace('</head>', `${links}\n</head>`);
+    // Страницы, сделанные вручную (Green Points), не знают стиля кнопки RU / EN: добавляем его.
+    const css = h.includes('.lang {') ? '' : '<style>.lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-width:40px;min-height:34px;box-sizing:border-box;padding:6px 10px;border-radius:999px;border:1px solid #d5dde3;background:#fff;color:#13263B;font:700 .8rem system-ui,sans-serif;letter-spacing:.04em;text-decoration:none}.topbar .tabs{margin-left:auto}@media (max-width:420px){.topbar:has(.lang) .tabs a{padding-left:7px;padding-right:7px}.topbar:has(.lang){gap:5px}.lang{min-width:34px;padding:6px 6px}}</style>';
+    h = h.replace('</head>', `${links}${css}\n</head>`);
     const i = h.indexOf('<nav class="topbar"'), j = i < 0 ? -1 : h.indexOf('</nav>', i);
     if (j > 0) h = h.slice(0, j) + sw + h.slice(j);
     fs.writeFileSync(file, h);

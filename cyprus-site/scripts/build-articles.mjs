@@ -281,7 +281,8 @@ ${render(a.body)}
   <main class="idx">
     <h1>Useful articles</h1>
     <ul class="list">${list.filter((a) => a.listed !== false).map((a) => `
-      <li><a href="${IDX}${a.slug}/"><b>${esc(a.title)}</b><span>${esc(a.description)}</span><small>${dateEn(a.published_at)}, ${read(a)}</small></a></li>`).join('')}
+      <li><a href="${IDX}${a.slug}/"><b>${esc(a.title)}</b><span>${esc(a.description)}</span><small>${dateEn(a.published_at)}, ${read(a)}</small></a></li>`).join('')}${fs.existsSync(path.resolve('static/en/cyprus/articles/green-points/index.html')) ? `
+      <li><a href="${IDX}green-points/"><b>Green Points in Cyprus: map, opening hours, what they accept</b><span>Where to drop off old furniture, appliances, garden waste, batteries and paint for free: all sites on a map, with hours and phone numbers.</span><small>Map</small></a></li>` : ''}
     </ul>
   </main>
   ${si.foot}
