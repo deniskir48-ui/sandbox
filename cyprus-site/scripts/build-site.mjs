@@ -1342,7 +1342,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 
     <section class="hsec hban" aria-label="Сезон">
       <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
-      ${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Большие концерты 2027</b><small>${esc(BIG[0].display_title ?? BIG[0].title)}: ${esc(full(BIG[0].date))}, ${esc(BIG[0].city)}${BIG.length > 1 ? ` и ещё ${BIG.length - 1}` : ''}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Большие концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG.length > 3 ? ` и ещё ${BIG.length - 3} ${plural(BIG.length - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
 
