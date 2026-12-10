@@ -1,0 +1,14 @@
+cities: all of Cyprus
+day: depends on the rental company
+week: depends on the rental company
+month: depends on the rental company
+age: depends on the rental company
+licence: depends on the rental company
+no_credit_card: depends on the rental company
+payment: depends on the rental company
+deposit: depends on the rental company
+north: depends on the rental company
+features: 'Aggregates local rental companies. According to them, a third of cars are rented without a deposit; these are marked "No deposit". Prepayment is 15–20%, and you pay the rest to the rental company on pickup. An IDP is not needed for CIS licences duplicated in Latin script (according to the platform). Website in Russian.'
+sources:
+- https://localrent.com/ru/cyprus/
+- https://www.localrent.com/en/cyprus/terms/

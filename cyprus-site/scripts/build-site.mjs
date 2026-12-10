@@ -1226,10 +1226,11 @@ const { buildJapan } = await import('./build-japan.mjs');
 const japanLive = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive } });
-// Английская версия (WEB-130, шаг 1): /en/ — главная, Гид и частные школы. Аренда авто и заказ из Японии пока на русском: в Гиде ссылка с пометкой.
+// Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
+const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  'car-rental': { href: '/cyprus/guide/car-rental/', label: 'in Russian' }, 'japan-import': { href: '/cyprus/guide/japan-import/', label: 'in Russian' } } });
+  ...enRentals, 'japan-import': { href: '/cyprus/guide/japan-import/', label: 'in Russian' } } });
 {
   const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
   const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
@@ -1247,7 +1248,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'en' }];
   const cards = [
     { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees, with links to sources', label: `${enSchools.n} schools →` },
-    { href: '/cyprus/guide/car-rental/', title: 'Car rental', text: 'Car rental companies across Cyprus', label: 'In Russian for now', ru: true },
+    { href: '/en/cyprus/guide/car-rental/', title: 'Car rental', text: enRentals['car-rental'].text, label: `${enRentals['car-rental'].label} →` },
     { href: '/cyprus/guide/japan-import/', title: 'Car import from Japan', text: 'Importers, exporters and brokers for ordering a car from Japan', label: 'In Russian for now', ru: true },
   ];
   const page = `${head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: 'Cyprus guide: private schools with 2026/27 fees, curricula and sources. More sections in English are on the way.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}

@@ -1,0 +1,22 @@
+cities: Larnaca, delivery across Cyprus
+office: 9 Grigori Afxentiou, Shop 2, Larnaca 6301
+airports: Larnaca (free), Paphos (€70)
+delivery: free within Larnaca; Limassol, Nicosia, Ayia Napa, Paphos €50
+phone: +357 94 004 999
+messengers: WhatsApp +357 94 004 999
+email: info@laythcar.com
+day: from 3 days (shorter on a different tariff)
+week: yes, with a discount
+month: yes, with a discount
+long_term: yes
+age: surcharge under 27 years or with driving experience under 3 years
+licence: EU and UK licences without an IDP, others with an IDP
+no_credit_card: yes
+payment: cash or Revolut on pick-up
+deposit: no deposit
+north: allowed, coverage to be agreed separately
+russian: website in Russian
+features: All cars are automatic. Second driver and child seats are free. Free cancellation up to 48 hours before.
+sources:
+- https://www.laythcar.com/
+- https://www.laythcar.com/en/monthly-car-rental-cyprus

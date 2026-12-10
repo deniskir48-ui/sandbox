@@ -12,22 +12,30 @@ import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS, NEWTAB } from './build-schools.mjs';
 
 const DIR = path.resolve('src/content/rentals');
-const HUB = '/cyprus/guide/';
-const IDX = '/cyprus/guide/car-rental/';
+const HUB_RU = '/cyprus/guide/';
+const IDX_RU = '/cyprus/guide/car-rental/';
 const GUIDE_ART = 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J';
 // Где для заголовка страницы (поиск: «аренда авто Ларнака»): один-два города — по названию, больше или агрегатор — «на Кипре».
 const CITY_PATH = { limassol: 'limassol', larnaca: 'larnaca', nicosia: 'nicosia', paphos: 'paphos', east: 'ayia-napa-protaras', north: 'north' };
-const CITY_IN = { limassol: 'в Лимассоле', larnaca: 'в Ларнаке', nicosia: 'в Никосии', paphos: 'в Пафосе', east: 'в Айя-Напе и Протарасе', north: 'на севере Кипра' };
-const whereIn = (r) => { const c = r.kind === 'aggregator' ? [] : r.city_codes.filter((x) => CITY_IN[x]);
-  return c.length === 1 ? CITY_IN[c[0]] : c.length === 2 && !c.some((x) => x === 'east' || x === 'north') ? `${CITY_IN[c[0]]} и ${CITY_IN[c[1]].slice(2)}` : 'на Кипре'; };
+const CITY_IN_EN = { limassol: 'in Limassol', larnaca: 'in Larnaca', nicosia: 'in Nicosia', paphos: 'in Paphos', east: 'in Ayia Napa and Protaras', north: 'in Northern Cyprus' };
+const CITY_IN_RU = { limassol: 'в Лимассоле', larnaca: 'в Ларнаке', nicosia: 'в Никосии', paphos: 'в Пафосе', east: 'в Айя-Напе и Протарасе', north: 'на севере Кипра' };
 export const RENTALS_ART = 'https://claude.ai/artifact/AUyMnxJfM9ud84n9NBaKTC';
-const CITIES = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['nicosia', 'Никосия', 'в Никосии'], ['paphos', 'Пафос', 'в Пафосе'],
+const CITIES_EN = [['limassol', 'Limassol', 'in Limassol'], ['larnaca', 'Larnaca', 'in Larnaca'], ['nicosia', 'Nicosia', 'in Nicosia'], ['paphos', 'Paphos', 'in Paphos'],
+  ['east', 'Ayia Napa and Protaras', 'in Ayia Napa and Protaras'], ['north', 'North', 'in the north']];
+const KIND_EN = { local: 'Local company', network: 'Chain', carsharing: 'Car sharing', aggregator: 'Aggregator' };
+const KINDS_EN = { local: 'Local', network: 'Chain', carsharing: 'Car sharing', aggregator: 'Aggregators' };
+const TERM_EN = { minutes: 'From a few minutes', day: 'From one day', month: 'From one month', long: 'Long-term only' };
+const TERM_LABEL_EN = { 'От дня': 'From one day', 'От 2–3 дней': 'From 2–3 days', 'От 3 дней': 'From 3 days', 'От 4 дней': 'From 4 days', 'От месяца': 'From one month',
+  'От нескольких минут': 'From a few minutes', 'Только долгий срок': 'Long-term only', 'Зависит от проката': 'Depends on the company' };
+const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const verifiedEn = (v) => { const m = String(v || '').match(/^(\d\d)\.(\d\d)(?:–(\d\d)\.(\d\d))?\.(\d{4})$/);
+  if (!m) return v || ''; const d = (dd, mm) => `${+dd} ${MON_EN[+mm - 1]}`; return m[3] ? `${d(m[1], m[2])} and ${d(m[3], m[4])} ${m[5]}` : `${d(m[1], m[2])} ${m[5]}`; };
+const CITIES_RU = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['nicosia', 'Никосия', 'в Никосии'], ['paphos', 'Пафос', 'в Пафосе'],
   ['east', 'Айя-Напа и Протарас', 'в Айя-Напе и Протарасе'], ['north', 'Север', 'на севере']];
 // Фильтры владельца (DEC-W75): тип, минимальный срок, депозит, город. Тип и срок считает импорт (kind, term, term_label).
 const KINDS = [['local', 'Местный прокат', 'Местный'], ['network', 'Сеть', 'Сеть'], ['carsharing', 'Каршеринг', 'Каршеринг'], ['aggregator', 'Агрегатор', 'Агрегаторы']];
-const KIND_LABEL = Object.fromEntries(KINDS.map(([k, t]) => [k, t]));
+const KIND_LABEL_RU = Object.fromEntries(KINDS.map(([k, t]) => [k, t]));
 const TERMS = [['minutes', 'От нескольких минут'], ['day', 'От дня'], ['month', 'От месяца'], ['long', 'Только долгий срок']];
-const kindOf = (r) => KIND_LABEL[r.kind] || r.type;
 // Хлебные крошки для поисковиков (BreadcrumbList): [['Гид', url], …].
 const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
@@ -40,21 +48,31 @@ const verifiedRu = (v) => {
   return m[3] ? `${d(m[1], m[2])} и ${d(m[3], m[4])} ${m[5]} года` : `${d(m[1], m[2])} ${m[5]} года`;
 };
 const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
-const rentWord = (n) => plural(n, 'прокат', 'проката', 'прокатов');
-const NA = 'не указано';
+const rentWordRu = (n) => plural(n, 'прокат', 'проката', 'прокатов');
+const NA_RU = 'не указано';
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 // Позиция города в тексте «Города» (для «Айя-Напа и Протарас» — первое из названий).
 const CITY_RX = { limassol: /Лимассол/, larnaca: /Ларнак/, nicosia: /Никоси/, paphos: /Пафос|Корал-Бэй|Полис|Лачи/, east: /Айя-Нап|Протарас|Паралимни/, north: /Фамагуст|Искеле|Кирени|север/ };
-const pos = (r, [c]) => { const i = String(r.cities || '').search(CITY_RX[c]); return i < 0 ? 1e9 : i; };
+
 // В строке списка города — в одну строку (DEC-W78): больше двух — «Ларнака, Пафос и ещё 6»,
 // доставка — словом «доставка»; полный текст — в карточке и во всплывающей подсказке.
-const cityLine = (t, keep) => { const [base, ...rest] = t.split(/, (?=доставка)/); const c = base.split(', ');
-  return cap(c.length > Math.max(keep, 2) ? `${c.slice(0, keep).join(', ')} и ещё ${c.length - keep}` : base) + (rest.length ? ' · доставка' : ''); };
+
 const plainName = (n) => n.replace(/\s*\(.*?\)\s*$/, '');
 
-export function loadRentals() {
-  return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => ({ slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
-    .filter((r) => r.status === 'published').sort((a, b) => a.order - b.order);
+// Английская версия (WEB-130, шаг 2): src/content/rentals-en/<slug>.yaml — переведённые текстовые поля (города, офис, контакты, сроки, условия,
+// особенности, источники). Название, тип, коды для фильтров и отметки — из русской карточки (r._ru). Прокат без перевода в английский список не попадает.
+// После нового импорта таблицы (scripts/import-rentals.py) перевод изменившихся карточек нужно обновить.
+const DIR_EN = path.resolve('src/content/rentals-en');
+export function loadRentals(lang = 'ru') {
+  return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => {
+    const ru = { slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) };
+    if (lang !== 'en') return ru;
+    const fe = path.join(DIR_EN, f);
+    if (!fs.existsSync(fe)) return null;
+    // Голые yes/no YAML читает как true/false: возвращаем словами.
+    const en = Object.fromEntries(Object.entries(yaml.load(fs.readFileSync(fe, 'utf8'))).map(([k, v]) => [k, v === true ? 'yes' : v === false ? 'no' : v]));
+    return { ...ru, ...en, _ru: ru };
+  }).filter((r) => r && r.status === 'published').sort((a, b) => a.order - b.order);
 }
 
 export const CSS = `${SCH_CSS}
@@ -86,13 +104,26 @@ export const CSS = `${SCH_CSS}
     .kicker { margin: 6px 0 0; color: var(--muted); font-weight: 600; }
 `;
 
-export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut }) {
-  const all = loadRentals();
+export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, artifactOut, lang = 'ru' }) {
+  const EN = lang === 'en', t = (ru, en) => (EN ? en : ru);
+  const HUB = `${EN ? '/en' : ''}${HUB_RU}`, IDX = `${EN ? '/en' : ''}${IDX_RU}`;
+  if (EN) artifactOut = null;
+  const CITIES = EN ? CITIES_EN : CITIES_RU, CITY_IN = EN ? CITY_IN_EN : CITY_IN_RU, NA = EN ? 'not stated' : NA_RU;
+  const KIND_LABEL = EN ? KIND_EN : KIND_LABEL_RU, kindOf = (r) => KIND_LABEL[r.kind] || r.type;
+  const rentWord = (n) => (EN ? (n === 1 ? 'rental company' : 'rental companies') : rentWordRu(n));
+  const termLabel = (r) => (EN ? TERM_LABEL_EN[r.term_label] ?? TERM_EN[r.term] ?? r.term_label : r.term_label);
+  const whereIn = (r) => { const c = r.kind === 'aggregator' ? [] : r.city_codes.filter((x) => CITY_IN[x]);
+    return c.length === 1 ? CITY_IN[c[0]] : c.length === 2 && !c.some((x) => x === 'east' || x === 'north') ? `${CITY_IN[c[0]]} ${t('и', 'and')} ${CITY_IN[c[1]].slice(EN ? 3 : 2)}` : t('на Кипре', 'in Cyprus'); };
+  const verified = (v) => (EN ? verifiedEn(v) : verifiedRu(v));
+  const cityLine = (tx, keep) => { const [base, ...rest] = tx.split(/, (?=доставка|delivery)/); const c = base.split(', ');
+    return cap(c.length > Math.max(keep, 2) ? `${c.slice(0, keep).join(', ')} ${t('и ещё', 'and')} ${c.length - keep}${t('', ' more')}` : base) + (rest.length ? ` · ${t('доставка', 'delivery')}` : ''); };
+  const pos = (r, [c]) => { const i = String((r._ru ?? r).cities || '').search(CITY_RX[c]); return i < 0 ? 1e9 : i; };
+  const all = loadRentals(lang);
   // Агрегаторы — в общем списке последними, отдельным типом (DEC-W76).
   const list = all;
   const aggs = all.filter((r) => r.kind === 'aggregator');
   const firms = all.length - aggs.length;
-  const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS });
+  const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS, lang });
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((r) => r.city_codes.includes(c)).length]));
 
   // Телефоны и мессенджеры — ссылками: +357/+90 → tel или wa.me (если в той же части стоит WhatsApp), @ник → Telegram или Instagram.
@@ -109,20 +140,20 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
 
   // Кнопки карты — на каждый офис с адресом латиницей («Лимассол: Amathountos Ave…»); город без адреса на карту не ставим.
   const offices = (r) => (r.office || '').split('; ').map((p) => { const m = p.match(/^([^:]{2,30}): (.+)$/); return m ? [m[1], m[2]] : [null, p]; })
-    .filter(([, a]) => /[A-Za-zİı]{3}/.test(a)).map(([l, a]) => [l, a.replace(/\s*\((ежедневно|напротив)[^)]*\)/, '')]);
+    .filter(([, a]) => /[A-Za-zİı]{3}/.test(a)).map(([l, a]) => [l, a.replace(/\s*\((ежедневно|напротив|daily|opposite)[^)]*\)/, '')]);
   const maps = (r) => {
     const o = offices(r), url = (a) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${plainName(r.name)}, ${a}, Cyprus`)}`;
     if (!o.length) return '';
-    return `<div class="acts">${o.length === 1 ? `<a class="btn" href="${url(o[0][1])}" target="_blank" rel="noopener">Открыть на карте ↗</a>`
-      : o.map(([l, a]) => `<a class="btn" href="${url(a)}" target="_blank" rel="noopener">${esc(cap(l || 'Офис'))} на карте ↗</a>`).join('')}</div>`;
+    return `<div class="acts">${o.length === 1 ? `<a class="btn" href="${url(o[0][1])}" target="_blank" rel="noopener">${t('Открыть на карте', 'Open in Google Maps')} ↗</a>`
+      : o.map(([l, a]) => `<a class="btn" href="${url(a)}" target="_blank" rel="noopener">${esc(cap(l || t('Офис', 'Office')))} ${t('на карте', 'on the map')} ↗</a>`).join('')}</div>`;
   };
 
   // Плитка: название и тип; города; одна плашка — минимальный срок аренды (у всех об одном); метка «Проверено лично».
   const tile = (r, href) => `
       <li data-city="${r.city_codes.join(' ')}" data-kind="${r.kind}" data-term="${r.term}" data-dep="${r.deposit_flag || ''}"><a href="${href}">
-        <span class="nm"><b>${esc(r.name)}</b>${r.checked ? '<span class="tag" title="Автор City Compas пользовался этим прокатом сам">Проверено лично</span>' : ''}</span>
-        <span class="ct"${r.cities && r.cities !== NA ? ` title="${esc(cap(r.cities))}"` : ''}>${r.cities && r.cities !== NA ? esc(cityLine(r.cities, 2)) : 'Города не указаны'}</span>
-        <span class="tm"><span class="pill" title="Минимальный срок аренды">${esc(r.term_label)}</span></span>
+        <span class="nm"><b>${esc(r.name)}</b>${r.checked ? `<span class="tag" title="${t('Автор City Compas пользовался этим прокатом сам', 'The City Compas author has used this company himself')}">${t('Проверено лично', 'Personally checked')}</span>` : ''}</span>
+        <span class="ct"${r.cities && r.cities !== NA ? ` title="${esc(cap(r.cities))}"` : ''}>${r.cities && r.cities !== NA ? esc(cityLine(r.cities, 2)) : t('Города не указаны', 'Cities not stated')}</span>
+        <span class="tm"><span class="pill" title="${t('Минимальный срок аренды', 'Minimum rental period')}">${esc(termLabel(r))}</span></span>
         <span class="kd">${esc(kindOf(r))}</span>
       </a></li>`;
 
@@ -136,43 +167,49 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = [...near.filter((x) => x.type === r.type), ...near.filter((x) => x.type !== r.type)].slice(0, 12);
     const link = (x) => (artifact ? `#r-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · <a href="${artifact ? '#' : IDX}">Аренда авто</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Аренда авто', 'Car rental')}</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
     <h1>${esc(r.name)}</h1>
-    <p class="kicker">${esc([r.type === 'Агрегатор' ? 'Агрегатор' : kindOf(r), r.term_label && `минимальный срок: ${r.term_label.toLowerCase()}`].filter(Boolean).join(' · '))}</p>
+    <p class="kicker">${esc([r.type === 'Агрегатор' ? t('Агрегатор', 'Aggregator') : kindOf(r), termLabel(r) && `${t('минимальный срок', 'minimum period')}: ${termLabel(r).toLowerCase()}`].filter(Boolean).join(' · '))}</p>
     ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
-    ${r.checked ? `<section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas пользовался ${r.kind === 'carsharing' ? 'этим сервисом' : 'этим прокатом'} сам.</p>${r.author_review && r.features ? `<p>${esc(r.features)}</p>` : ''}</section>` : ''}
-    <h2 class="grp">Где и как связаться</h2>
+    ${r.checked ? `<section class="op"><h2>${t('Проверено лично', 'Personally checked')}</h2><p class="who">${EN ? `The City Compas author has used this ${r.kind === 'carsharing' ? 'service' : 'company'} himself.` : `Автор City Compas пользовался ${r.kind === 'carsharing' ? 'этим сервисом' : 'этим прокатом'} сам.`}</p>${r.author_review && r.features ? `<p>${esc(r.features)}</p>` : ''}</section>` : ''}
+    <h2 class="grp">${t('Где и как связаться', 'Where and how to contact')}</h2>
     <dl class="facts">
-      ${row('Города', r.cities)}${row('Офис', r.office, (t) => t.split('; ').map(esc).join('<br>'))}${row('Аэропорты', r.airports)}${row('Доставка', r.delivery)}
-      ${agg ? '' : row('Телефон', r.phone || NA, phones, true)}${row('Мессенджеры', r.messengers, messengers)}${row('Email', r.email, mail)}${row('Сайт', r.website, site)}
+      ${row(t('Города', 'Cities'), r.cities)}${row(t('Офис', 'Office'), r.office, (x) => x.split('; ').map(esc).join('<br>'))}${row(t('Аэропорты', 'Airports'), r.airports)}${row(t('Доставка', 'Delivery'), r.delivery)}
+      ${agg ? '' : row(t('Телефон', 'Phone'), r.phone || NA, phones, true)}${row(t('Мессенджеры', 'Messengers'), r.messengers, messengers)}${row('Email', r.email, mail)}${row(t('Сайт', 'Website'), r.website, site)}
     </dl>
     ${maps(r)}
-    ${agg ? `<p class="note">Площадка собирает предложения разных прокатов. Срок, возраст, права, оплата, депозит и выезд на север зависят от проката и тарифа, которые вы выберете.</p>` : `
-    <h2 class="grp">Сроки</h2>
-    <dl class="facts">${row('На день', r.day, esc, true)}${row('На неделю', r.week, esc, true)}${row('На месяц', r.month, esc, true)}${row('Долгий срок', r.long_term, esc, true)}</dl>
-    <h2 class="grp">Условия</h2>
-    <dl class="facts">${row('Возраст и стаж', r.age, esc, true)}${row('Права не из ЕС и МВУ', r.licence, esc, true)}${row('Без кредитной карты', r.no_credit_card, esc, true)}${row('Оплата', r.payment, esc, true)}${row('Депозит', r.deposit, esc, true)}${row('Выезд на север', r.north, esc, true)}${row('Русский язык', r.russian || NA, esc, true)}</dl>`}
-    ${r.features && !r.author_review ? `<h2 class="grp">Особенности</h2><p class="ftext">${esc(r.features)}</p>` : ''}
-    ${r.sources?.length ? `<h2 class="grp">Источники</h2><ul class="src">${r.sources.map((s) => `<li>${srcLink(s)}</li>`).join('')}</ul>` : ''}
-    <p class="meta">Проверено ${esc(verifiedRu(r.verified))}. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.</p>
-    ${others.length ? `<nav class="more" aria-label="Другие прокаты"><h2>Ещё прокаты ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">Все ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
+    ${agg ? `<p class="note">${t('Площадка собирает предложения разных прокатов. Срок, возраст, права, оплата, депозит и выезд на север зависят от проката и тарифа, которые вы выберете.', 'The platform collects offers from different rental companies. Rental period, age, licence, payment, deposit and driving to the north depend on the company and rate you choose.')}</p>` : `
+    <h2 class="grp">${t('Сроки', 'Rental periods')}</h2>
+    <dl class="facts">${row(t('На день', 'One day'), r.day, esc, true)}${row(t('На неделю', 'One week'), r.week, esc, true)}${row(t('На месяц', 'One month'), r.month, esc, true)}${row(t('Долгий срок', 'Long term'), r.long_term, esc, true)}</dl>
+    <h2 class="grp">${t('Условия', 'Conditions')}</h2>
+    <dl class="facts">${row(t('Возраст и стаж', 'Age and experience'), r.age, esc, true)}${row(t('Права не из ЕС и МВУ', 'Non-EU licence and IDP'), r.licence, esc, true)}${row(t('Без кредитной карты', 'Without a credit card'), r.no_credit_card, esc, true)}${row(t('Оплата', 'Payment'), r.payment, esc, true)}${row(t('Депозит', 'Deposit'), r.deposit, esc, true)}${row(t('Выезд на север', 'Driving to the north'), r.north, esc, true)}${row(t('Русский язык', 'Russian language'), r.russian || NA, esc, true)}</dl>`}
+    ${r.features && !r.author_review ? `<h2 class="grp">${t('Особенности', 'Notes')}</h2><p class="ftext">${esc(r.features)}</p>` : ''}
+    ${r.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${r.sources.map((s) => `<li>${srcLink(s)}</li>`).join('')}</ul>` : ''}
+    <p class="meta">${EN ? `Checked on ${esc(verified(r.verified))}. “Not stated” means the company does not publish this on its website or in its terms; it does not mean there is no restriction or fee. Conditions, deposits and licence requirements change, so confirm with the company before booking.` : `Проверено ${esc(verifiedRu(r.verified))}. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.`}</p>
+    ${others.length ? `<nav class="more" aria-label="${t('Другие прокаты', 'Other rental companies')}"><h2>${t('Ещё прокаты', 'More rental companies')} ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${t('Все', 'All')} ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
   };
 
-  const intro = (artifact, h1 = 'Аренда авто на Кипре') => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">Гид</a> · Автомобили</p>
+  const intro = (artifact, h1 = t('Аренда авто на Кипре', 'Car rental in Cyprus')) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · ${t('Автомобили', 'Cars')}</p>
     <h1>${esc(h1)}</h1>
-    <p class="lead">Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.</p>`;
-  const chips = `<div class="chips" role="group" aria-label="Город">
-      <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
+    <p class="lead">${t('Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.', 'Rental companies, car sharing and aggregators across Cyprus. Each card shows where to pick up the car, the minimum age, whether you need a credit card, the deposit and whether you can drive to the north. With links to the companies’ own websites and terms.')}</p>`;
+  const chips = `<div class="chips" role="group" aria-label="${t('Город', 'City')}">
+      <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
     </div>`;
   const opt = (id, label, allText, items) => `<label class="sel"><span>${label}</span><select id="${id}"><option value="">${allText}</option>${items.map(([v, t]) => `<option value="${v}">${esc(t)}</option>`).join('')}</select></label>`;
   const sels = `<div class="sels s3">
-      ${opt('f-kind', 'Тип', 'Любой', KINDS.filter(([k]) => list.some((r) => r.kind === k)).map(([k, , t]) => [k, t]))}
-      ${opt('f-term', 'Срок аренды', 'Любой', TERMS.filter(([t]) => list.some((r) => r.term === t)))}
-      ${opt('f-dep', 'Депозит', 'Любой', [['yes', 'Есть'], ['no', 'Нет']])}
+      ${opt('f-kind', t('Тип', 'Type'), t('Любой', 'Any'), KINDS.filter(([k]) => list.some((r) => r.kind === k)).map(([k, , x]) => [k, EN ? KINDS_EN[k] : x]))}
+      ${opt('f-term', t('Срок аренды', 'Rental period'), t('Любой', 'Any'), TERMS.filter(([x]) => list.some((r) => r.term === x)).map(([k, x]) => [k, EN ? TERM_EN[k] : x]))}
+      ${opt('f-dep', t('Депозит', 'Deposit'), t('Любой', 'Any'), [['yes', t('Есть', 'Yes')], ['no', t('Нет', 'No')]])}
     </div>
-    <p class="found"><span id="found" aria-live="polite">${list.length} ${rentWord(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>`;
-  const howto = `<section class="howto" aria-labelledby="howto">
+    <p class="found"><span id="found" aria-live="polite">${list.length} ${rentWord(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>${t('Сбросить фильтры', 'Reset filters')}</button></p>`;
+  const howto = EN ? `<section class="howto" aria-labelledby="howto">
+      <h2 id="howto">What to check before booking</h2>
+      <p><b>Card and deposit.</b> In the cards, the deposit means a security deposit, not the insurance excess; where an excess is given, it is marked. Many chains block the deposit only on the main driver’s credit card. Some local companies accept a debit card or cash.</p>
+      <p><b>Licence.</b> For licences not in Latin script, many companies ask for an international driving permit (IDP). If the requirement is not stated, check it before booking.</p>
+      <p><b>The north.</b> With many companies from the south, the insurance does not cover the north, and some do not allow driving there at all. Companies that operate in the north are under the “North” button.</p>
+      <p><b>“Not stated”.</b> The company does not publish this on its website or in its terms. It does not mean there is no restriction or fee.</p>
+    </section>` : `<section class="howto" aria-labelledby="howto">
       <h2 id="howto">Что проверить перед бронью</h2>
       <p><b>Карта и депозит.</b> Депозит в карточках означает залог, а не франшизу; где указана франшиза, это отмечено. Многие сети блокируют залог только на кредитной карте основного водителя. У части местных прокатов подходит дебетовая карта или наличные.</p>
       <p><b>Права.</b> Для прав не на латинице многие прокаты просят международное водительское удостоверение (МВУ). Если требование не указано, уточните его до брони.</p>
@@ -184,7 +221,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
     sel = { kind: document.getElementById('f-kind'), term: document.getElementById('f-term'), dep: document.getElementById('f-dep') },
     st = { city: '', kind: '', term: '', dep: '' };
-  function word(n) { var a = n % 10, b = n % 100, w = st.kind === 'aggregator' ? ['агрегатор', 'агрегатора', 'агрегаторов'] : ['прокат', 'проката', 'прокатов']; return a === 1 && b !== 11 ? w[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? w[1] : w[2]; }
+  ${EN ? "function word(n) { return st.kind === 'aggregator' ? (n === 1 ? 'aggregator' : 'aggregators') : (n === 1 ? 'rental company' : 'rental companies'); }" : "function word(n) { var a = n % 10, b = n % 100, w = st.kind === 'aggregator' ? ['агрегатор', 'агрегатора', 'агрегаторов'] : ['прокат', 'проката', 'прокатов']; return a === 1 && b !== 11 ? w[0] : a >= 2 && a <= 4 && (b < 12 || b > 14) ? w[1] : w[2]; }"}
   function has(list, v) { return (' ' + list + ' ').indexOf(' ' + v + ' ') >= 0; }
   function ok(li) {
     var d = li.dataset;
@@ -216,17 +253,17 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${sels}
     <ul class="slist rl" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}
     </ul>
-    <p class="empty" id="empty" hidden>Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.</p>
+    <p class="empty" id="empty" hidden>${t('Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.', 'No rental companies match. Try removing one of the filters.')}</p>
     ${howto}${artifact ? '' : `
-    <p class="cities">Прокаты по городам: ${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `<a href="${IDX}${CITY_PATH[c]}/">${esc(t)}</a>`).join(' · ')}</p>`}`;
+    <p class="cities">${t('Прокаты по городам', 'Rental companies by city')}: ${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `<a href="${IDX}${CITY_PATH[c]}/">${esc(t)}</a>`).join(' · ')}</p>`}`;
 
   // --- Сайт.
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   fs.mkdirSync(path.join(SITE_DIR, IDX), { recursive: true });
   // Список: общий и по городам (DEC-W86, страницы для поиска «аренда авто Лимассол»): тот же каталог с выбранным городом.
-  const indexPage = ({ url, title, description, h1, items, pre }) => `${head({ title, description, url, image: `${idxUrl}og.png`, type: 'website',
+  const indexPage = ({ url, title, description, h1, items, pre }) => `${head({ title, description, url, image: `${SITE_URL}${IDX_RU}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: items.length, itemListElement: items.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: plainName(r.name), url: `${idxUrl}${r.slug}/` })) },
-      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], ...(pre ? [[h1, url]] : [])])] })}
+      crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Аренда авто', 'Car rental'), idxUrl], ...(pre ? [[h1, url]] : [])])] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">${listMain(false, h1)}
@@ -237,13 +274,18 @@ ${filterJs(false, pre)}
 </body>
 </html>
 `;
-  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), indexPage({ url: idxUrl, title: 'Аренда авто на Кипре: прокаты, условия и депозиты', h1: 'Аренда авто на Кипре', items: all, pre: '',
+  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), indexPage(EN ? { url: idxUrl, title: 'Car rental in Cyprus: companies, conditions and deposits', h1: 'Car rental in Cyprus', items: all, pre: '',
+    description: `${firms} rental companies and ${aggs.length} aggregators in Cyprus: cities and airports, rental periods, age, licence, credit card, deposit and driving to the north. With links to official sources.` }
+    : { url: idxUrl, title: 'Аренда авто на Кипре: прокаты, условия и депозиты', h1: 'Аренда авто на Кипре', items: all, pre: '',
     description: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов Кипра: города и аэропорты, сроки, возраст, права, кредитная карта, депозит и выезд на север. Со ссылками на официальные источники.` }));
   for (const [c, , where] of CITIES.filter(([c]) => counts[c])) {
     const items = all.filter((r) => r.city_codes.includes(c)), n = items.filter((r) => r.kind !== 'aggregator').length, url = `${idxUrl}${CITY_PATH[c]}/`;
-    const place = c === 'north' ? 'на севере Кипра' : where;
+    const place = c === 'north' ? t('на севере Кипра', 'in Northern Cyprus') : where;
     fs.mkdirSync(path.join(SITE_DIR, IDX, CITY_PATH[c]), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, IDX, CITY_PATH[c], 'index.html'), indexPage({ url, pre: c, items, h1: `Аренда авто ${place}`,
+    fs.writeFileSync(path.join(SITE_DIR, IDX, CITY_PATH[c], 'index.html'), indexPage(EN ? { url, pre: c, items, h1: `Car rental ${place}`,
+      title: `Car rental ${place}: ${n} ${rentWord(n)}, conditions and deposits`,
+      description: `${n} ${rentWord(n)} ${place}: where to pick up the car, minimum age, whether you need a credit card, the deposit and driving to the north. With links to sources.` }
+      : { url, pre: c, items, h1: `Аренда авто ${place}`,
       title: `Аренда авто ${place}: ${n} ${rentWord(n)}, условия и депозиты`,
       description: `${n} ${rentWord(n)} ${place}: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на источники.` }));
   }
@@ -251,9 +293,10 @@ ${filterJs(false, pre)}
     const url = `${SITE_URL}${IDX}${r.slug}/`, sp = shell(HUB, false);
     const tel = r.phone?.match(/\+\d{2,3}(?: ?\d)+/);
     const ld = { '@context': 'https://schema.org', '@type': 'AutoRental', name: plainName(r.name), url: /^https?:/.test(r.website || '') ? r.website : url, ...(tel ? { telephone: tel[0] } : {}) };
-    const description = `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`.slice(0, 200);
+    const description = (EN ? `${plainName(r.name)}: ${[kindOf(r).toLowerCase(), r.cities].filter(Boolean).join(', ')}. Rental periods, age, licence, payment, deposit and sources.`
+      : `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`).slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, r.slug), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: ${r.kind === 'carsharing' ? 'каршеринг' : 'аренда авто'} ${whereIn(r)}`, description, url, image: `${idxUrl}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Аренда авто', idxUrl], [plainName(r.name), url]])] })}
+    fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: ${r.kind === 'carsharing' ? t('каршеринг', 'car sharing') : t('аренда авто', 'car rental')} ${whereIn(r)}`, description, url, image: `${SITE_URL}${IDX_RU}og.png`, type: 'website', ld: [ld, crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Аренда авто', 'Car rental'), idxUrl], [plainName(r.name), url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(r, false)}
@@ -298,6 +341,7 @@ ${filterJs(true)}
   console.log(`site${IDX}: ${firms} прокатов и ${aggs.length} агрегаторов (${CITIES.map(([c, t]) => `${t} ${counts[c]}`).join(', ')})`);
   // Для главной Гида.
   return { 'car-rental': { n: all.length, label: `${all.length} ${rentWord(all.length)}`, href: IDX, art: RENTALS_ART,
-    text: `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов: где забрать машину, сроки, возраст, кредитная карта, депозит и выезд на север`,
-    filters: 'Фильтры по городу, типу, сроку аренды и депозиту' } };
+    text: EN ? `${firms} rental companies and ${aggs.length} aggregators: where to pick up the car, rental periods, age, credit card, deposit and driving to the north`
+      : `${firms} ${rentWord(firms)} и ${aggs.length} агрегаторов: где забрать машину, сроки, возраст, кредитная карта, депозит и выезд на север`,
+    filters: t('Фильтры по городу, типу, сроку аренды и депозиту', 'Filters by city, type, rental period and deposit') } };
 }
