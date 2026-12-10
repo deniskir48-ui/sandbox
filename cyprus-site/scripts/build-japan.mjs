@@ -111,7 +111,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   <main class="sch">
     <p class="crumb"><a href="${HUB}">${t('Гид', 'Guide')}</a> · ${t('Автомобили', 'Cars')}</p>
     <h1>${t('Заказ машины из Японии', 'Importing a car from Japan')}</h1>
-    <p class="lead">${esc(intro)} ${EN ? '<a href="/cyprus/articles/car-from-japan/" hreflang="ru">Step-by-step guide (in Russian)</a>' : '<a href="/cyprus/articles/car-from-japan/">Как проходит заказ по шагам</a>'}.</p>
+    <p class="lead">${esc(intro)} ${EN ? '<a href="/en/cyprus/articles/car-from-japan/">How ordering works, step by step</a>' : '<a href="/cyprus/articles/car-from-japan/">Как проходит заказ по шагам</a>'}.</p>
     <div class="chips" role="group" aria-label="${t('Город', 'City')}">
       <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${items.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}

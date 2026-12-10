@@ -106,6 +106,8 @@
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
     .hguide a.ru small { color: var(--muted); }
+    .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
+    .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
     .hbig { display: grid; gap: 4px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; }
     .home ~ footer { max-width: 1040px; }</style>
@@ -116,7 +118,7 @@
 <div class="wrap">
   <nav class="topbar" aria-label="Sections">
     <a class="tb-brand" aria-label="City Compas" href="/en/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg><span>City Compas</span></a>
-    <div class="tabs"><a href="/en/cyprus/guide/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Guide</a></div>
+    <div class="tabs"><a href="/en/cyprus/guide/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Guide</a><a href="/en/cyprus/articles/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Articles</a></div>
   <a class="lang" href="/" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a></nav>
   <main class="home">
     <h1>City Compas</h1>
@@ -126,11 +128,15 @@
       <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
       <div class="hguide"><a href="/en/cyprus/guide/private-schools/"><b>Private schools</b><span>Curriculum, ages, language of instruction and 2026/27 fees, with links to sources</span><small>47 schools →</small></a><a href="/en/cyprus/guide/car-rental/"><b>Car rental</b><span>62 rental companies and 6 aggregators: where to pick up the car, rental periods, age, credit card, deposit and driving to the north</span><small>68 rental companies →</small></a><a href="/en/cyprus/guide/japan-import/"><b>Car import from Japan</b><span>52 companies: how they work, deposit, delivery time and what the price includes</span><small>52 companies →</small></a></div>
     </section>
+    <section class="hsec" aria-labelledby="h-arts">
+      <div class="hhead"><h2 id="h-arts">Articles</h2><a href="/en/cyprus/articles/">All articles →</a></div>
+      <ul class="harts"><li><a href="/en/cyprus/articles/car-from-japan/"><b>How to Order a Car from Japan to Cyprus</b><span>Ordering a car from Japan to Cyprus step by step: request, auction sheet, contract, 0% or 10% duty and 19% VAT, sea shipping, customs clearance and registration with number plates.</span></a></li><li><a href="/en/cyprus/articles/buy-used-car/"><b>How to Buy a Used Car in Cyprus: A Complete Guide</b><span>The whole path from search to first drive: inspection, checking documents and mileage, insurance, transfer of ownership, plus MOT and road tax.</span></a></li></ul>
+    </section>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
     <span>City Compas: Cyprus guide. Everything about Cyprus in one place.</span>
-    <nav class="fnav" aria-label="Site sections"><a href="/en/cyprus/guide/">Cyprus guide</a></nav>
+    <nav class="fnav" aria-label="Site sections"><a href="/en/cyprus/guide/">Cyprus guide</a><a href="/en/cyprus/articles/">Articles</a></nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
