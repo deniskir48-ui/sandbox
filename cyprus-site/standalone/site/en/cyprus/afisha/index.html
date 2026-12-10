@@ -149,6 +149,8 @@
   document.querySelectorAll('.ch[data-r]').forEach(function (b) { b.addEventListener('click', function () { r = b.dataset.r; document.querySelectorAll('.ch[data-r]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); apply(); }); });
   document.querySelectorAll('.ch[data-c]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); c = on ? c.concat(b.dataset.c) : c.filter(function (x) { return x !== b.dataset.c; }); apply(); }); });
   if (more) more.addEventListener('click', function () { all = true; apply(); });
+  var q = new URLSearchParams(location.search);
+  (q.get('c') || '').split(',').filter(Boolean).forEach(function (x) { var b = document.querySelector('.ch[data-c="' + x + '"]'); if (b) { b.setAttribute('aria-pressed', 'true'); c.push(x); } });
   apply();
 })();</script>
 </body>

@@ -1258,67 +1258,12 @@ const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
   ...enRentals, ...enJapan, ...enSpa, ...enGlamp } });
-{
-  const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
-  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
-    .home { max-width: 1040px; margin: 0 auto; padding-top: 18px; }
-    .home h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); } .home .sub { margin: 10px 0 0; font-size: 1.1rem; color: var(--muted); max-width: 46ch; }
-    .home h2 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.05; margin: 0; }
-    .hsec { margin-top: 38px; } .hhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-    .hhead a { color: var(--patina); font-weight: 600; text-underline-offset: 3px; white-space: nowrap; }
-    .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
-    .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
-    .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
-    .hguide a.ru small { color: var(--muted); }
-    .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
-    .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
-    .hbig { display: grid; gap: 4px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
-    .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; } .hbigs { display: grid; gap: 10px; }
-    .home ~ footer { max-width: 1040px; }` });
-  const url = `${SITE_URL}/en/`, s0 = shell('/en/', false);
-  const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'en' }];
-  const cards = [
-    { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees, with links to sources', label: `${enSchools.n} schools →` },
-    { href: '/en/cyprus/guide/car-rental/', title: 'Car rental', text: enRentals['car-rental'].text, label: `${enRentals['car-rental'].label} →` },
-    { href: '/en/cyprus/guide/japan-import/', title: 'Car import from Japan', text: enJapan['japan-import'].text, label: `${enJapan['japan-import'].label} →` },
-    ...(enSpa.spa ? [{ href: enSpa.spa.href, title: 'Saunas and spa', text: enSpa.spa.text, label: `${enSpa.spa.label} →` }] : []),
-    ...(enGlamp.glamping ? [{ href: enGlamp.glamping.href, title: 'Glamping and yurts', text: enGlamp.glamping.text, label: `${enGlamp.glamping.label} →` }] : []),
-  ];
-  const page = `${head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: 'Cyprus guide: private schools with 2026/27 fees, curricula and sources. More sections in English are on the way.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
-<div class="wrap">
-  ${s0.top}
-  <main class="home">
-    <h1>${esc(SITE_NAME)}</h1>
-    <p class="sub">Cyprus guide. Everything about Cyprus in one place.</p>
-    ${(() => { const T = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), H = new Date(Date.parse(T) + 7 * 864e5).toISOString().slice(0, 10);
-      const wk = enAll.filter((e) => isPick(e) && !tags(e).includes('dating') && (e.end_date ?? e.date) >= T && e.date <= H).slice(0, 6);
-      return wk.length ? `<section class="hsec" aria-labelledby="h-week"><div class="hhead"><h2 id="h-week">This week</h2><a href="/en/cyprus/afisha/">What's on →</a></div>
-      <div class="hguide">${wk.map((e) => `<a href="${hasPage(e) ? `/en/cyprus/afisha/${e.id.slice(2)}/` : '/en/cyprus/afisha/'}"><small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span></a>`).join('')}</div></section>` : ''; })()}
-    <section class="hsec hbigs">${enAll.some((e) => tags(e).includes('christmas')) ? `<a class="hbig" href="/en${XMAS.path}"><b>Christmas in Cyprus</b><span>Christmas villages, theme parks, fairs and tree lighting</span></a>` : ''}${enAll.some((e) => tags(e).includes('dating')) ? `<a class="hbig" href="/en${DATING.path}"><b>Meet people this Christmas</b><span>Dates, singles parties and meetups you can go to on your own</span></a>` : ''}</section>
-    ${BIG.length ? `<section class="hsec"><a class="hbig" href="/en${BIG_PATH}"><b>Big concerts in Cyprus 2027</b><span>Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more</span></a></section>` : ''}
-    <section class="hsec" aria-labelledby="h-guide">
-      <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
-      <div class="hguide">${cards.map((g) => `<a${g.ru ? ' class="ru" hreflang="ru"' : ''} href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)}</small></a>`).join('')}</div>
-    </section>
-    ${enArts.length ? `<section class="hsec" aria-labelledby="h-arts">
-      <div class="hhead"><h2 id="h-arts">Articles</h2><a href="/en/cyprus/articles/">All articles →</a></div>
-      <ul class="harts">${enArts.slice(0, 3).map((x) => `<li><a href="/en/cyprus/articles/${x.slug}/"><b>${esc(x.title)}</b><span>${esc(x.description)}</span></a></li>`).join('')}</ul>
-    </section>` : ''}
-  </main>
-  ${s0.foot}
-</div>
-</body>
-</html>
-`;
-  fs.mkdirSync(path.join(SITE_DIR, 'en'), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, 'en', 'index.html'), page);
-}
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
 // Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
 {
   const { pageKit, CSS: ART_CSS, loadArticles } = await import('./build-articles.mjs');
   const { loadSchools } = await import('./build-schools.mjs');
-  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, css: ART_CSS + `
+  const HOME_CSS = ART_CSS + `
     .home { max-width: 1040px; margin: 0 auto; padding-top: 18px; }
     .home h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); } .home .sub { margin: 10px 0 0; font-size: 1.1rem; color: var(--muted); max-width: 46ch; }
     .home h2 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.05; margin: 0; }
@@ -1343,7 +1288,8 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
     .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
     .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
-    .home ~ footer { max-width: 1040px; }` });
+    .home ~ footer { max-width: 1040px; }`;
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, css: HOME_CSS });
   const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
   const picks = ALL.filter((e) => !tags(e).includes('dating') && isPick(e)).sort((a, b) => key(a).localeCompare(key(b)));
   // Видимые сразу — по дате сборки (сборка каждую ночь, DEC-W103), чтобы при загрузке ничего не прыгало; скрипт сверяет с сегодняшней датой.
@@ -1410,6 +1356,73 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 </html>
 `;
   fs.writeFileSync(path.join(SITE_DIR, 'index.html'), home);
+  // Английская главная (WEB-130): тот же шаблон и облик, что у русской; события, Гид и статьи — из английских переводов.
+  {
+    const K = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: HOME_CSS });
+    const WD_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO_EN = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const sh = (iso) => `${day(iso).getUTCDate()} ${MO_EN[day(iso).getUTCMonth()]}`;
+    const dShort = (e) => { const end = e.end_date ?? e.date; if (end === e.date) return `${WD_EN[day(e.date).getUTCDay()]}, ${sh(e.date)}`;
+      return day(e.date).getUTCMonth() === day(end).getUTCMonth() ? `${day(e.date).getUTCDate()}–${sh(end)}` : `${sh(e.date)} – ${sh(end)}`; };
+    const enPicks = picks.filter((e) => EV_EN.has(e.id.slice(2))).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));
+    const COL_EN = { deti: 'For kids', music: 'Concerts and music', stage: 'Theatre, cinema and stand-up', expo: 'Exhibitions', party: 'Parties and clubs', learn: 'Workshops', active: 'Sport and outdoors', tours: 'Tours and walks', food: 'Food and wine', markets: 'Fairs and markets', talks: 'Talks and meetups' };
+    const enGuide = [
+      { href: '/en/cyprus/guide/car-rental/', title: 'Car rental', text: enRentals['car-rental'].text, label: enRentals['car-rental'].label },
+      { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees', label: `${enSchools.n} schools` },
+      { href: '/en/cyprus/guide/japan-import/', title: 'Car import from Japan', text: enJapan['japan-import'].text, label: enJapan['japan-import'].label },
+      ...(enSpa.spa ? [{ href: enSpa.spa.href, title: 'Saunas and spa', text: enSpa.spa.text, label: enSpa.spa.label }] : []),
+      ...(enGlamp.glamping ? [{ href: enGlamp.glamping.href, title: 'Glamping and yurts', text: enGlamp.glamping.text, label: enGlamp.glamping.label }] : []),
+    ];
+    const eu = `${SITE_URL}/en/`, e0 = K.shell('/en/', false);
+    const enHome = `${K.head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: "What's on in Cyprus this week: concerts, shows, festivals and events for kids. Plus verified companies: car rental, private schools, car import from Japan, saunas and glamping.", url: eu, image: `${SITE_URL}/og.png`, type: 'website',
+      ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: eu, inLanguage: 'en' }] })}
+<div class="wrap">
+  ${e0.top}
+  <main class="home">
+    <h1>${esc(SITE_NAME)}</h1>
+    <p class="sub">Cyprus guide. Everything about Cyprus in one place.</p>
+
+    <section class="hsec" aria-labelledby="h-week">
+      <div class="hhead"><h2 id="h-week">This week’s highlights</h2><a href="/en/cyprus/afisha/">All events →</a></div>
+      <ul class="hpicks" id="hp">${enPicks.map((e) => `
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${hasPage(e) ? `/en/cyprus/afisha/${e.id.slice(2)}/` : '/en/cyprus/afisha/'}">
+          <span class="k">${svg(AFISHA.iconOf(e))}${esc(EV_TYPE_EN[e.type] ?? 'Event')}</span>
+          <b>${esc(e.en.title)}</b>
+          <span class="w">${esc(dShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(evCityEn(e))}</span>
+        </a></li>`).join('')}
+      </ul>
+      <div class="hcols">${COLLECTIONS.map((c) => `<a href="/en/cyprus/afisha/?c=${c.t}">${svg(c.icon)}${esc(COL_EN[c.t])}</a>`).join('')}</div>
+    </section>
+
+    <section class="hsec hban" aria-label="Season">
+      <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Big concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG.length > 3 ? ` and ${BIG.length - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      <a class="dating" href="/en${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Meet people this Christmas</b><small>Dates, singles parties and meetups you can go to on your own</small></span><span class="go" aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="hsec" aria-labelledby="h-guide">
+      <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
+      <div class="hguide">${enGuide.map((g) => `<a href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)} →</small></a>`).join('')}</div>
+    </section>
+
+    ${enArts.length ? `<section class="hsec" aria-labelledby="h-arts">
+      <div class="hhead"><h2 id="h-arts">Articles</h2><a href="/en/cyprus/articles/">All articles →</a></div>
+      <ul class="harts">${enArts.slice(0, 3).map((a) => `<li><a href="/en/cyprus/articles/${a.slug}/"><b>${esc(a.title)}</b><span>${esc(a.description)}</span></a></li>`).join('')}</ul>
+    </section>` : ''}
+  </main>
+  ${e0.foot}
+</div>
+<script>(function () {
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+  var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
+  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
+  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today; });
+})();</script>
+</body>
+</html>
+`;
+    fs.mkdirSync(path.join(SITE_DIR, 'en'), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, 'en', 'index.html'), enHome);
+  }
   console.log(`site/: главная (${picks.length} кандидатов в главное, ${arts.length} статьи)`);
 }
 fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
@@ -1565,6 +1578,8 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
   document.querySelectorAll('.ch[data-r]').forEach(function (b) { b.addEventListener('click', function () { r = b.dataset.r; document.querySelectorAll('.ch[data-r]').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); apply(); }); });
   document.querySelectorAll('.ch[data-c]').forEach(function (b) { b.addEventListener('click', function () { var on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(on)); c = on ? c.concat(b.dataset.c) : c.filter(function (x) { return x !== b.dataset.c; }); apply(); }); });
   if (more) more.addEventListener('click', function () { all = true; apply(); });
+  var q = new URLSearchParams(location.search);
+  (q.get('c') || '').split(',').filter(Boolean).forEach(function (x) { var b = document.querySelector('.ch[data-c="' + x + '"]'); if (b) { b.setAttribute('aria-pressed', 'true'); c.push(x); } });
   apply();
 })();</script>
 </body>
