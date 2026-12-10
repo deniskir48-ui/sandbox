@@ -1225,7 +1225,10 @@ const guideNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p
 const { buildJapan } = await import('./build-japan.mjs');
 const japanLive = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive } });
+// Бани и SPA (WEB-116, DEC-W113).
+const { buildSpa } = await import('./build-spa.mjs');
+const spaLive = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
 const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
@@ -1312,6 +1315,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     { href: '/cyprus/guide/car-rental/', title: 'Аренда авто', text: rentalsLive['car-rental'].text, label: rentalsLive['car-rental'].label },
     { href: '/cyprus/guide/private-schools/', title: 'Частные школы', text: 'Программа, возраст, язык обучения и плата на 2026/27', label: `${schools.length} ${plural(schools.length, 'школа', 'школы', 'школ')}` },
     { href: '/cyprus/guide/japan-import/', title: 'Заказ машины из Японии', text: japanLive['japan-import'].text, label: japanLive['japan-import'].label },
+    ...(spaLive.spa ? [{ href: spaLive.spa.href, title: 'Бани и SPA', text: spaLive.spa.text, label: spaLive.spa.label }] : []),
   ];
   const arts = loadArticles().filter((a) => !a.path && a.listed !== false).slice(0, 3);
   const s0 = shell('/', false), url = `${SITE_URL}/`;
