@@ -1234,6 +1234,10 @@ const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc,
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
+// Статьи на английском (WEB-130): вкладка появляется, когда есть хотя бы один перевод.
+const { buildArticlesEn } = await import('./build-articles.mjs');
+const enArts = buildArticlesEn({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: [...EN_NAV, { path: '/en/cyprus/articles/', tab: 'Articles', nav: 'Articles', icon: 'book', art: null }] });
+if (enArts.length) EN_NAV.push({ path: '/en/cyprus/articles/', tab: 'Articles', nav: 'Articles', icon: 'book', art: null });
 const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
@@ -1250,6 +1254,8 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
     .hguide a.ru small { color: var(--muted); }
+    .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
+    .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
     .hbig { display: grid; gap: 4px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; }
     .home ~ footer { max-width: 1040px; }` });
@@ -1271,6 +1277,10 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
       <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
       <div class="hguide">${cards.map((g) => `<a${g.ru ? ' class="ru" hreflang="ru"' : ''} href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)}</small></a>`).join('')}</div>
     </section>
+    ${enArts.length ? `<section class="hsec" aria-labelledby="h-arts">
+      <div class="hhead"><h2 id="h-arts">Articles</h2><a href="/en/cyprus/articles/">All articles →</a></div>
+      <ul class="harts">${enArts.slice(0, 3).map((x) => `<li><a href="/en/cyprus/articles/${x.slug}/"><b>${esc(x.title)}</b><span>${esc(x.description)}</span></a></li>`).join('')}</ul>
+    </section>` : ''}
   </main>
   ${s0.foot}
 </div>

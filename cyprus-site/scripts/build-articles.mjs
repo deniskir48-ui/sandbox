@@ -237,3 +237,58 @@ ${render(a.body)}
   if (artifactOut && first) fs.writeFileSync(artifactOut, articlePage(first, true));
   console.log(`site${IDX}: ${list.length} ${plural(list.length, 'статья', 'статьи', 'статей')} + Green Points`);
 }
+
+// Английские статьи (WEB-130): src/content/articles-en/<slug>.md — переведённые title, description, h1 и текст; дата и порядок из русской статьи.
+// Статья без перевода в английский раздел не попадает. Страницы /en/cyprus/articles/ и /en/cyprus/articles/<slug>/.
+export function buildArticlesEn({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }) {
+  const DIR_EN = path.resolve('src/content/articles-en');
+  if (!fs.existsSync(DIR_EN)) return [];
+  const list = loadArticles().filter((a) => !a.path && fs.existsSync(path.join(DIR_EN, `${a.slug}.md`))).map((a) => {
+    const m = fs.readFileSync(path.join(DIR_EN, `${a.slug}.md`), 'utf8').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+    return { ...a, h1: undefined, ...yaml.load(m[1]), body: m[2] };
+  });
+  if (!list.length) return [];
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS, lang: 'en' });
+  const IDX = '/en/cyprus/articles/';
+  const dateEn = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const read = (a) => `${minutes(a.body)} min read`;
+  for (const a of list) {
+    const own = `${IDX}${a.slug}/`, url = `${SITE_URL}${own}`, s = shell(IDX, false), og = `${SITE_URL}/cyprus/articles/${a.slug}/og.png`;
+    const ld = { '@context': 'https://schema.org', '@type': 'Article', headline: a.title, description: a.description, datePublished: iso(a.published_at),
+      dateModified: iso(a.updated_at ?? a.published_at), inLanguage: 'en', mainEntityOfPage: url, image: og, publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL } };
+    fs.mkdirSync(path.join(SITE_DIR, own), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, own, 'index.html'), `${head({ title: a.title, description: a.description, url, image: og, type: 'article', ld })}
+<div class="wrap">
+  ${s.top}
+  <main class="art">
+    <p class="crumb"><a href="${IDX}">Articles</a></p>
+    <h1>${esc(a.h1 ?? a.title)}</h1>
+    <p class="meta">${dateEn(a.updated_at ?? a.published_at)}, ${read(a)}</p>
+    <div class="body">
+${render(a.body)}
+    </div>
+  </main>
+  ${s.foot}
+</div>
+</body>
+</html>
+`);
+  }
+  const si = shell(IDX, false);
+  fs.writeFileSync(path.join(SITE_DIR, IDX, 'index.html'), `${head({ title: 'Useful articles about life in Cyprus', description: 'Practical guides to life in Cyprus: how to buy a used car, how to import a car from Japan and more.', url: `${SITE_URL}${IDX}`, image: `${SITE_URL}/cyprus/articles/og.png`, type: 'website' })}
+<div class="wrap">
+  ${si.top}
+  <main class="idx">
+    <h1>Useful articles</h1>
+    <ul class="list">${list.filter((a) => a.listed !== false).map((a) => `
+      <li><a href="${IDX}${a.slug}/"><b>${esc(a.title)}</b><span>${esc(a.description)}</span><small>${dateEn(a.published_at)}, ${read(a)}</small></a></li>`).join('')}
+    </ul>
+  </main>
+  ${si.foot}
+</div>
+</body>
+</html>
+`);
+  console.log(`site${IDX}: ${list.length} EN`);
+  return list;
+}
