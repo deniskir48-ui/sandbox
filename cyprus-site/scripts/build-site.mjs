@@ -1235,8 +1235,9 @@ buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, art
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
 const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  ...enRentals, 'japan-import': { href: '/cyprus/guide/japan-import/', label: 'in Russian' } } });
+  ...enRentals, ...enJapan } });
 {
   const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
   const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
@@ -1249,13 +1250,15 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
     .hguide a.ru small { color: var(--muted); }
+    .hbig { display: grid; gap: 4px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
+    .hbig b { font: 700 1.35rem/1.1 var(--display); } .hbig span { color: #c9d3dc; }
     .home ~ footer { max-width: 1040px; }` });
   const url = `${SITE_URL}/en/`, s0 = shell('/en/', false);
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'en' }];
   const cards = [
     { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees, with links to sources', label: `${enSchools.n} schools →` },
     { href: '/en/cyprus/guide/car-rental/', title: 'Car rental', text: enRentals['car-rental'].text, label: `${enRentals['car-rental'].label} →` },
-    { href: '/cyprus/guide/japan-import/', title: 'Car import from Japan', text: 'Importers, exporters and brokers for ordering a car from Japan', label: 'In Russian for now', ru: true },
+    { href: '/en/cyprus/guide/japan-import/', title: 'Car import from Japan', text: enJapan['japan-import'].text, label: `${enJapan['japan-import'].label} →` },
   ];
   const page = `${head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: 'Cyprus guide: private schools with 2026/27 fees, curricula and sources. More sections in English are on the way.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
 <div class="wrap">
@@ -1263,6 +1266,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   <main class="home">
     <h1>${esc(SITE_NAME)}</h1>
     <p class="sub">Cyprus guide. Everything about Cyprus in one place.</p>
+    ${BIG.length ? `<section class="hsec"><a class="hbig" href="/en${BIG_PATH}"><b>Big concerts in Cyprus 2027</b><span>Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more</span></a></section>` : ''}
     <section class="hsec" aria-labelledby="h-guide">
       <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
       <div class="hguide">${cards.map((g) => `<a${g.ru ? ' class="ru" hreflang="ru"' : ''} href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)}</small></a>`).join('')}</div>
@@ -1481,6 +1485,42 @@ if (BIG.length) {
   fs.mkdirSync(path.join(SITE_DIR, BIG_PATH), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, BIG_PATH, 'index.html'), page);
   console.log(`site${BIG_PATH}: ${BIG.length} концертов`);
+  // Английская версия (WEB-130, шаг 3): /en/cyprus/concerts-2027/ — те же концерты, оригинальные названия, ссылки на продавцов билетов.
+  // Страницы отдельных концертов пока только на русском: ссылка с пометкой.
+  const enKit = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
+    .body .bigs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
+    .bigs li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 18px; display: grid; gap: 8px; }
+    .bigs h2 { font: 700 1.7rem/1.05 var(--display); margin: 0; } .bigs .w { font-weight: 600; } .bigs .acts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; font-weight: 600; }
+    .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }` });
+  const CITY_EN = { 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Никосия': 'Nicosia', 'Пафос': 'Paphos', 'Айя-Напа': 'Ayia Napa' };
+  const NAME_EN = { 'АлоэВера': 'AloeVera (АлоэВера)', SKRYPTONITE: 'Skryptonite' };
+  const whenEn = (e) => `${new Date(`${e.date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}${e.time ? `, ${e.time}` : ''}`;
+  const lowEn = (e) => { const m = low(e); return m ? m.replace('Билеты от', 'Tickets from') : ''; };
+  const enUrl = `${SITE_URL}/en${BIG_PATH}`;
+  const enPage = `${enKit.head({ title: 'Big concerts in Cyprus in 2027: dates, venues, tickets', description: `Stars who have announced concerts in Cyprus in 2027: ${BIG.map((e) => `${NAME_EN[e.title] ?? e.title.split(':')[0]} (${CITY_EN[e.city] ?? e.city})`).join(', ')}. Dates, venues, prices and where to buy tickets.`.slice(0, 200), url: enUrl, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website',
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Big concerts in Cyprus in 2027', itemListElement: BIG.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: NAME_EN[e.title] ?? e.title })) }] })}
+<div class="wrap">
+  ${enKit.shell('/en/', false).top}
+  <main class="art">
+    <h1>Big concerts in Cyprus in 2027</h1>
+    <div class="body">
+      <p>Stars who have already announced concerts in Cyprus in 2027: dates, venues, prices and where to buy tickets. The list grows as new shows are announced.</p>
+      <ul class="bigs">${BIG.map((e) => { const lr = linkRow(e); return `
+        <li><h2>${esc(NAME_EN[e.title] ?? e.title)}</h2>
+          <span class="w">${esc(whenEn(e))} · ${esc([CITY_EN[e.city] ?? e.city, e.venue].filter(Boolean).join(', '))}</span>
+          ${lowEn(e) ? `<span>${esc(lowEn(e))}</span>` : ''}
+          <span class="acts">${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${lr[0] === 'Билеты' ? 'Tickets' : 'Details'}: ${esc(lr[1])} ↗</a>` : ''}<a href="${AFISHA.path}${e.id.slice(2)}/" hreflang="ru">Concert page (in Russian)</a></span>
+        </li>`; }).join('')}
+      </ul>
+    </div>
+  </main>
+  ${enKit.shell('/en/', false).foot}
+</div>
+</body>
+</html>
+`;
+  fs.mkdirSync(path.join(SITE_DIR, 'en', BIG_PATH), { recursive: true });
+  fs.writeFileSync(path.join(SITE_DIR, 'en', BIG_PATH, 'index.html'), enPage);
 }
 // Языковые пары (WEB-130): у страницы /en/X/ и её русской пары /X/ — ссылки hreflang (ru, en, x-default = ru) и переключатель RU / EN в верхней полосе.
 {
