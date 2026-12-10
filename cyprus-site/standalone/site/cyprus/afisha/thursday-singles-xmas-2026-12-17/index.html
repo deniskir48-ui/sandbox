@@ -37,6 +37,12 @@
     .tabs a { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; box-sizing: border-box; padding: 7px 10px; border-radius: 999px; color: var(--muted); font: 600 .86rem var(--body); text-decoration: none; white-space: nowrap; }
     @media (min-width: 640px) { .tabs a { padding: 7px 13px; font-size: .9rem; } }
     .tabs a .ic { color: var(--patina); }
+    /* Переключатель языка RU / EN (WEB-130): ставится в верхнюю полосу на страницах, у которых есть пара на другом языке. */
+    .lang { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 34px; box-sizing: border-box; padding: 6px 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); font: 700 .8rem var(--body); letter-spacing: .04em; text-decoration: none; }
+    .topbar .tabs { margin-left: auto; }
+    @media (max-width: 420px) { .topbar:has(.lang) .tabs a { padding-inline: 8px; } .topbar:has(.lang) { gap: 6px; } .lang { min-width: 36px; padding-inline: 7px; } }
+    .lang:hover { border-color: var(--text); } .lang:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
     @media (max-width: 419px) { .tabs a .ic { display: none; } }
     .tabs a:hover { color: var(--text); }
     .tabs a[aria-current] { background: var(--text); color: #fff; } .tabs a[aria-current] .ic { color: inherit; }
