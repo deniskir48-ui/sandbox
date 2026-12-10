@@ -27,8 +27,8 @@ export function loadGlamping() {
   if (!fs.existsSync(DIR)) return [];
   return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => ({ slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
     .filter((s) => s.status === 'published')
-    // По типу жилья (купола, юрты, шатры, домики, необычное), внутри по городу и названию.
-    .sort((a, b) => TYPES.findIndex(([t]) => t === a.type) - TYPES.findIndex(([t]) => t === b.type)
+    // Проверенные автором лично — первыми (как в аренде авто); дальше по типу жилья (купола, юрты, шатры, домики, необычное), внутри по городу и названию.
+    .sort((a, b) => (b.checked === true) - (a.checked === true) || TYPES.findIndex(([t]) => t === a.type) - TYPES.findIndex(([t]) => t === b.type)
       || CITIES.findIndex(([c]) => c === a.city) - CITIES.findIndex(([c]) => c === b.city) || a.name.localeCompare(b.name, 'en'));
 }
 
@@ -45,13 +45,13 @@ export function buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   const ig = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">@${esc(u.replace(/^https?:\/\/(www\.)?instagram\.com\//, '').replace(/\/.*$/, ''))}</a>`;
   const site = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>`;
   const tel = (p) => p.split(/,\s*/).map((x) => `<a href="tel:${x.replace(/[^\d+]/g, '')}">${esc(x)}</a>`).join(', ');
-  const src = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURI(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').replace(/^(.{70}).+$/, '$1…'))}</a>`;
+  const src = (u) => (!/^https?:/.test(u) ? esc(u.charAt(0).toUpperCase() + u.slice(1)) : `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURI(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').replace(/^(.{70}).+$/, '$1…'))}</a>`);
   const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name}, ${s.address || s.area || ''}, Cyprus`)}`;
   const row = (dt, v, fmt = esc) => (v ? `<dt>${dt}</dt><dd>${fmt(v)}</dd>` : '');
 
   const tile = (s) => `
       <li data-city="${s.city}" data-type="${s.type}"><a href="${IDX}${s.slug}/">
-        <span class="top"><b>${esc(s.name)}</b><span class="kind">${esc(TYPE[s.type])}</span></span>
+        <span class="top"><span class="nmw"><b>${esc(s.name)}</b>${s.checked ? '<span class="tag" title="Автор City Compas был здесь сам">Проверено лично</span>' : ''}</span><span class="kind">${esc(TYPE[s.type])}</span></span>
         <span class="where">${esc(where(s))}${s.capacity ? ` · ${esc(s.capacity)}` : ''}</span>
         ${s.units || s.price ? `<span class="lng">${esc([s.units, s.price].filter(Boolean).join(' · '))}</span>` : ''}
       </a></li>`;
@@ -62,6 +62,7 @@ export function buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     <p class="crumb"><a href="${HUB}">Гид</a> · <a href="${IDX}">Глэмпинги и юрты</a> · <a href="${IDX}?city=${s.city}">${esc(CITY[s.city])}</a></p>
     <h1>${esc(s.name)}</h1>
     <p class="kicker">${esc(TYPE[s.type])}</p>
+    ${s.checked ? `<section class="op"><h2>Проверено лично</h2><p class="who">Автор City Compas был здесь сам.</p>${s.review ? `<p>${esc(s.review)}</p>` : ''}</section>` : ''}
     ${s.summary ? `<p class="ftext">${esc(s.summary)}</p>` : ''}
     <dl class="facts">
       <dt>Где</dt><dd>${esc(where(s))}${s.address ? `<br>${esc(s.address)}` : ''}</dd>
