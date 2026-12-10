@@ -77,6 +77,12 @@ export const CSS = `
     .tabs a { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; box-sizing: border-box; padding: 7px 10px; border-radius: 999px; color: var(--muted); font: 600 .86rem var(--body); text-decoration: none; white-space: nowrap; }
     @media (min-width: 640px) { .tabs a { padding: 7px 13px; font-size: .9rem; } }
     .tabs a .ic { color: var(--patina); }
+    /* Переключатель языка RU / EN (WEB-130): ставится в верхнюю полосу на страницах, у которых есть пара на другом языке. */
+    .lang { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 34px; box-sizing: border-box; padding: 6px 10px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); font: 700 .8rem var(--body); letter-spacing: .04em; text-decoration: none; }
+    .topbar .tabs { margin-left: auto; }
+    @media (max-width: 420px) { .topbar:has(.lang) .tabs a { padding-inline: 8px; } .topbar:has(.lang) { gap: 6px; } .lang { min-width: 36px; padding-inline: 7px; } }
+    .lang:hover { border-color: var(--text); } .lang:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
     @media (max-width: 419px) { .tabs a .ic { display: none; } }
     .tabs a:hover { color: var(--text); }
     .tabs a[aria-current] { background: var(--text); color: #fff; } .tabs a[aria-current] .ic { color: inherit; }
@@ -133,23 +139,25 @@ export const CSS = `
 `;
 
 // Общие для страниц раздела шапка, подвал и <head> (статьи, каталог школ).
-export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
+// lang: 'ru' (по умолчанию) или 'en' — английская версия (WEB-130): /en/…, свой подвал и lang/og:locale.
+export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css, lang = 'ru' }) {
+  const EN = lang === 'en', HOME = EN ? '/en/' : '/';
   const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">';
   // Верхняя полоса и подвал — те же разделы, что на афише; в артефакте ссылки ведут на сайт.
   const shell = (current, artifact) => ({
-    top: `<nav class="topbar" aria-label="Разделы">
-    <a class="tb-brand" aria-label="City Compas" href="${artifact ? (nav[0].art ? `${nav[0].art}" target="_blank" rel="noopener` : `${SITE_URL}/`) : '/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
+    top: `<nav class="topbar" aria-label="${EN ? 'Sections' : 'Разделы'}">
+    <a class="tb-brand" aria-label="City Compas" href="${artifact ? (nav[0].art ? `${nav[0].art}" target="_blank" rel="noopener` : `${SITE_URL}/`) : HOME}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
     <div class="tabs">${nav.map((n) => `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}"${n.path === current ? ' aria-current="page"' : ''}>${svg(n.icon)}${esc(n.tab)}</a>`).join('')}</div>
   </nav>`,
     foot: `<footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
-    <span>${esc(SITE_NAME)}: гид по Кипру. Всё о Кипре в одном месте.</span>
-    <nav class="fnav" aria-label="Разделы сайта">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}</nav>
+    <span>${esc(SITE_NAME)}${EN ? ': Cyprus guide. Everything about Cyprus in one place.' : ': гид по Кипру. Всё о Кипре в одном месте.'}</span>
+    <nav class="fnav" aria-label="${EN ? 'Site sections' : 'Разделы сайта'}">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}</nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>`,
   });
   const head = ({ title, description, url, image, type, ld }) => `<!doctype html>
-<html lang="ru">
+<html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -158,7 +166,7 @@ export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
-<meta property="og:type" content="${type}"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="${esc(SITE_NAME)}">
+<meta property="og:type" content="${type}"><meta property="og:locale" content="${EN ? 'en_GB' : 'ru_RU'}"><meta property="og:site_name" content="${esc(SITE_NAME)}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 ${fonts}

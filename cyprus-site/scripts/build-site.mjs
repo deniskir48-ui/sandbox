@@ -1226,6 +1226,49 @@ const { buildJapan } = await import('./build-japan.mjs');
 const japanLive = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/rentals.html') });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive } });
+// Английская версия (WEB-130, шаг 1): /en/ — главная, Гид и частные школы. Аренда авто и заказ из Японии пока на русском: в Гиде ссылка с пометкой.
+const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
+const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
+  'car-rental': { href: '/cyprus/guide/car-rental/', label: 'in Russian' }, 'japan-import': { href: '/cyprus/guide/japan-import/', label: 'in Russian' } } });
+{
+  const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
+    .home { max-width: 1040px; margin: 0 auto; padding-top: 18px; }
+    .home h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); } .home .sub { margin: 10px 0 0; font-size: 1.1rem; color: var(--muted); max-width: 46ch; }
+    .home h2 { font-family: var(--display); font-weight: 700; font-size: 1.7rem; line-height: 1.05; margin: 0; }
+    .hsec { margin-top: 38px; } .hhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .hhead a { color: var(--patina); font-weight: 600; text-underline-offset: 3px; white-space: nowrap; }
+    .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
+    .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
+    .hguide a.ru small { color: var(--muted); }
+    .home ~ footer { max-width: 1040px; }` });
+  const url = `${SITE_URL}/en/`, s0 = shell('/en/', false);
+  const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'en' }];
+  const cards = [
+    { href: '/en/cyprus/guide/private-schools/', title: 'Private schools', text: 'Curriculum, ages, language of instruction and 2026/27 fees, with links to sources', label: `${enSchools.n} schools →` },
+    { href: '/cyprus/guide/car-rental/', title: 'Car rental', text: 'Car rental companies across Cyprus', label: 'In Russian for now', ru: true },
+    { href: '/cyprus/guide/japan-import/', title: 'Car import from Japan', text: 'Importers, exporters and brokers for ordering a car from Japan', label: 'In Russian for now', ru: true },
+  ];
+  const page = `${head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: 'Cyprus guide: private schools with 2026/27 fees, curricula and sources. More sections in English are on the way.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
+<div class="wrap">
+  ${s0.top}
+  <main class="home">
+    <h1>${esc(SITE_NAME)}</h1>
+    <p class="sub">Cyprus guide. Everything about Cyprus in one place.</p>
+    <section class="hsec" aria-labelledby="h-guide">
+      <div class="hhead"><h2 id="h-guide">Guide: verified companies</h2><a href="/en/cyprus/guide/">Full guide →</a></div>
+      <div class="hguide">${cards.map((g) => `<a${g.ru ? ' class="ru" hreflang="ru"' : ''} href="${g.href}"><b>${esc(g.title)}</b><span>${esc(g.text)}</span><small>${esc(g.label)}</small></a>`).join('')}</div>
+    </section>
+  </main>
+  ${s0.foot}
+</div>
+</body>
+</html>
+`;
+  fs.mkdirSync(path.join(SITE_DIR, 'en'), { recursive: true });
+  fs.writeFileSync(path.join(SITE_DIR, 'en', 'index.html'), page);
+}
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
 // Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
 {
@@ -1429,6 +1472,29 @@ if (BIG.length) {
   fs.mkdirSync(path.join(SITE_DIR, BIG_PATH), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, BIG_PATH, 'index.html'), page);
   console.log(`site${BIG_PATH}: ${BIG.length} концертов`);
+}
+// Языковые пары (WEB-130): у страницы /en/X/ и её русской пары /X/ — ссылки hreflang (ru, en, x-default = ru) и переключатель RU / EN в верхней полосе.
+{
+  const add = (file, links, sw) => {
+    let h = fs.readFileSync(file, 'utf8');
+    h = h.replace('</head>', `${links}\n</head>`);
+    const i = h.indexOf('<nav class="topbar"'), j = i < 0 ? -1 : h.indexOf('</nav>', i);
+    if (j > 0) h = h.slice(0, j) + sw + h.slice(j);
+    fs.writeFileSync(file, h);
+  };
+  let n = 0;
+  (function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = path.join(dir, e.name);
+    if (e.isDirectory()) { walk(f); continue; }
+    if (e.name !== 'index.html') continue;
+    const en = `/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`, ru = en.replace(/^\/en\//, '/'), ruFile = path.join(SITE_DIR, ru, 'index.html');
+    if (!fs.existsSync(ruFile)) continue;
+    const links = `<link rel="alternate" hreflang="ru" href="${SITE_URL}${ru}"><link rel="alternate" hreflang="en" href="${SITE_URL}${en}"><link rel="alternate" hreflang="x-default" href="${SITE_URL}${ru}">`;
+    add(f, links, `<a class="lang" href="${ru}" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a>`);
+    add(ruFile, links, `<a class="lang" href="${en}" hreflang="en" lang="en" aria-label="English version">EN</a>`);
+    n++;
+  } })(path.join(SITE_DIR, 'en'));
+  console.log(`hreflang: ${n} пар RU / EN`);
 }
 // Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
 // Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
