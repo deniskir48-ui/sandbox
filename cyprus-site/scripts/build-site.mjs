@@ -176,7 +176,7 @@ const dateShort = (e) => {
 };
 const whenFull = (e) => {
   const end = e.end_date ?? e.date;
-  if (end !== e.date) return `${full(e.date)} — ${full(end)}`;
+  if (end !== e.date) return `${full(e.date)} ${LANG === 'en' ? '–' : '—'} ${full(end)}`;
   if (LANG === 'en') return `${WD_FULL[day(e.date).getUTCDay()]}, ${full(e.date)}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`;
   return `${full(e.date)}, ${WD_FULL[day(e.date).getUTCDay()]}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`;
 };
