@@ -35,6 +35,13 @@ const MON = ['янв', 'фев', 'мар', 'апр', 'мая', 'июн', 'июл
 const MON_FULL = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
 const WD_FULL = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
+// Английская афиша (WEB-130): та же buildPage, на время сборки массивы дат и подписи фактов переключаются на английский.
+const DATE_RU = { MON: [...MON], MON_FULL: [...MON_FULL], WD: [...WD], WD_FULL: [...WD_FULL] };
+const DATE_EN = { MON: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], MON_FULL: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  WD: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], WD_FULL: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] };
+let LANG = 'ru';
+const setLang = (l) => { LANG = l; const src = l === 'en' ? DATE_EN : DATE_RU; MON.splice(0, 12, ...src.MON); MON_FULL.splice(0, 12, ...src.MON_FULL); WD.splice(0, 7, ...src.WD); WD_FULL.splice(0, 7, ...src.WD_FULL); };
+const FACT_EN = { 'Когда': 'When', 'Сеансы': 'Sessions', 'Ещё даты': 'More dates', 'Где': 'Where', 'Адрес': 'Address', 'Часы': 'Hours', 'Стоимость': 'Price', 'Язык': 'Language', 'Возраст': 'Age', 'Запись': 'Booking', 'Подробнее': 'Details', 'Билеты': 'Tickets' };
 // [метка, фильтр, тип на плитке, тип в карточке события]. Вся страница про Рождество — на плитке тип короткий.
 const KINDS = [
   ['christmas-parks', 'Парки', 'Парк', 'Рождественский парк'],
@@ -44,6 +51,7 @@ const KINDS = [
   ['christmas-other', 'Другое', 'Праздник', 'Праздник'],
 ];
 const PLACES = JSON.parse(fs.readFileSync(path.resolve('src/data/map-places.json'), 'utf8'));
+import { trAfisha } from './i18n-afisha.mjs';
 const REG = JSON.parse(fs.readFileSync(path.resolve('src/data/regions.json'), 'utf8'));
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -58,6 +66,7 @@ const full = (iso) => `${day(iso).getUTCDate()} ${MON_FULL[day(iso).getUTCMonth(
 const noMap = new Set(), unplaced = new Set();
 const LATIN = /^[^\u0400-\u04FF]+$/;
 const mapUrl = (e) => {
+  if (e._ru) return mapUrl({ ...e._ru, venue: e._ru.venue });
   const city = PLACES.cities[e.city] ?? PLACES.cities[e.city.split(/\s*[,/]\s*/)[0]];  // «Спилья, Троодос» → Спилья
   if (!city) { noMap.add(e.city); return null; }
   const venue = PLACES.venues[e.venue ?? ''] ?? (e.venue && LATIN.test(e.venue) ? e.venue : null);
@@ -76,6 +85,7 @@ const regionsOf = (place) => {
   return [...out];
 };
 const regionsOfEvent = (e) => {
+  if (e._ru) return regionsOfEvent(e._ru);
   const own = regionsOf(e.city).filter((r) => r !== REG.unknown);
   return own.length ? own : regionsOf(e.venue).filter((r) => r !== REG.unknown);
 };
@@ -152,7 +162,7 @@ const COLLECTIONS = [
   { t: 'markets', label: 'Ярмарки и маркеты', icon: 'market', test: (e, x) => /ярмарк|маркет|market|базар|bazaar|bazar|pop-up|блошин/i.test(x) },
   { t: 'talks', label: 'Лекции и встречи', icon: 'book', test: (e, x) => e.type === 'talk' || /лекци|нетворкинг|networking|дискусси|книжн[а-я]* клуб|book club|конференц|семинар|summit|саммит/i.test(x) },
 ];
-const collectionsOf = (e) => e.collections ?? COLLECTIONS.filter((c) => c.test(e, `${e.display_title ?? ''} ${e.title} ${e.summary ?? ''}`)).map((c) => c.t);
+const collectionsOf = (e) => (e._ru ? collectionsOf(e._ru) : e.collections ?? COLLECTIONS.filter((c) => c.test(e, `${e.display_title ?? ''} ${e.title} ${e.summary ?? ''}`)).map((c) => c.t));
 // На плитке — коротко, чтобы помещалось в строку; полностью — в карточке события.
 const TYPE_SHORT = { tour: 'Экскурсия', talk: 'Лекция, встреча' };
 const groupOf = (e) => GROUPS.find((g) => g.types.includes(e.type)) ?? GROUPS[GROUPS.length - 1];
@@ -167,10 +177,12 @@ const dateShort = (e) => {
 const whenFull = (e) => {
   const end = e.end_date ?? e.date;
   if (end !== e.date) return `${full(e.date)} — ${full(end)}`;
+  if (LANG === 'en') return `${WD_FULL[day(e.date).getUTCDay()]}, ${full(e.date)}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`;
   return `${full(e.date)}, ${WD_FULL[day(e.date).getUTCDay()]}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`;
 };
 // Факты карточки события в порядке чтения; пустые не показываются.
-const facts = (e) => [
+const facts = (e) => (LANG === 'en' ? factsRu(e).map((r) => [FACT_EN[r[0]] ?? r[0], ...r.slice(1)]) : factsRu(e));
+const factsRu = (e) => [
   ['Когда', whenFull(e)], ['Сеансы', e.sessions], ['Ещё даты', e.more_dates], ['Где', `${e.city}${e.venue ? ` · ${e.venue}` : ''}`], ['Адрес', e.address],
   ['Часы', e.hours], ['Стоимость', e.price], ['Язык', e.language], ['Возраст', e.age], ['Запись', e.booking, e.booking_url],
   // Ссылка на анонс или организатора — строкой в фактах (DEC-W85), без отдельной кнопки.
@@ -196,9 +208,9 @@ const isLong = (e) => !!e.end_date && e.end_date !== e.date;
 const hasPage = (e) => (e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 const isPick = (e) => (e.priority ?? 3) === 1 && !(isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 // Метки на плитке (как «бесплатно» и «сегодня» на больших афишах): только когда это прямо сказано в данных события.
-const isFree = (e) => (e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
+const isFree = (e) => (e._ru ? isFree(e._ru) : e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
   : /бесплатн|вход свободный|free entry/i.test(e.summary ?? '') && !/€/.test(e.summary ?? ''));
-const isRu = (e) => /русск/i.test(e.language ?? '') || /русскоязычн|на русском/i.test(`${e.title} ${e.display_title ?? ''} ${e.summary ?? ''} ${e.description ?? ''}`);
+const isRu = (e) => (e._ru ? isRu(e._ru) : false) || !e._ru && /русск/i.test(e.language ?? '') || /русскоязычн|на русском/i.test(`${e.title} ${e.display_title ?? ''} ${e.summary ?? ''} ${e.description ?? ''}`);
 // Текст для поиска: название, оригинальное название, место, город (строчными, ё → е).
 // Латинские названия ищутся и русскими буквами: «каста» находит Kasta, «кевин» — Kevin de Vries (грубая транслитерация).
 const LAT = [['sch', 'щ'], ['sh', 'ш'], ['ch', 'ч'], ['zh', 'ж'], ['kh', 'х'], ['ts', 'ц'], ['ya', 'я'], ['yu', 'ю'], ['yo', 'ё'], ['th', 'т'], ['ph', 'ф'], ['ck', 'к'], ['ou', 'у'], ['oo', 'у'], ['ee', 'и'],
@@ -206,7 +218,7 @@ const LAT = [['sch', 'щ'], ['sh', 'ш'], ['ch', 'ч'], ['zh', 'ж'], ['kh', 'х
 const translit = (t) => { let r = t.toLowerCase(); for (const [a, b] of LAT) r = r.split(a).join(b); return r; };
 const searchText = (e, cfg) => { const base = `${e.display_title ?? ''} ${e.title} ${e.venue ?? ''} ${e.city} ${cfg.typeOf(e, true)}`.toLowerCase();
   const lat = base.match(/[a-z][a-z' -]+/g)?.join(' ') ?? '';
-  return `${base} ${translit(lat)}`.replace(/ё/g, 'е').replace(/\s+/g, ' ').trim(); };
+  return `${base}${LANG === 'en' ? '' : ` ${translit(lat)}`}`.replace(/ё/g, 'е').replace(/\s+/g, ' ').trim(); };
 // Цена для разметки: цена начинается с «бесплатно» / «вход свободный» → 0, иначе меньшая сумма в евро («€15, студентам бесплатно» → 15) («от €20» → 20, «€22 / €18» → 18); нет суммы — нет offers.
 const offerPrice = (e) => { if (isFree(e) || /^(вход[^,;€]*)?(бесплатн|свободн|free)/i.test(e.price ?? '')) return 0;
   const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)|(\d+(?:[.,]\d+)?)\s?€/g)].map((m) => Number((m[1] ?? m[2]).replace(',', '.')));
@@ -305,9 +317,9 @@ const PAGES = [AFISHA, XMAS, DATING];
 const ARTICLES = { nav: 'Статьи', tab: 'Статьи', tabIcon: 'book', path: '/cyprus/articles/', artifactUrl: null };
 // Гид (DEC-W71, W72) — основной раздел: школы и дальше компании; в превью ведёт на превью главной Гида.
 const GUIDE = { nav: 'Гид по Кипру', tab: 'Гид', tabIcon: 'grid', path: '/cyprus/guide/', artifactUrl: 'https://claude.ai/artifact/AAVZbHwPj51BxqjWjEsS5J' };
-const NAV = [AFISHA, XMAS, GUIDE, ARTICLES];
+let NAV = [AFISHA, XMAS, GUIDE, ARTICLES];
 // Ссылки в подвале афиш (DEC-W89): самые посещаемые разделы Гида и страницы по городам, чтобы поисковики и читатели их находили.
-const FOOT_LINKS = [['/cyprus/christmas/znakomstva/', 'Знакомства на Рождество'], ['/cyprus/guide/car-rental/', 'Аренда авто'], ['/cyprus/guide/car-rental/limassol/', 'Аренда авто в Лимассоле'],
+let FOOT_LINKS = [['/cyprus/christmas/znakomstva/', 'Знакомства на Рождество'], ['/cyprus/guide/car-rental/', 'Аренда авто'], ['/cyprus/guide/car-rental/limassol/', 'Аренда авто в Лимассоле'],
   ['/cyprus/guide/car-rental/paphos/', 'Аренда авто в Пафосе'], ['/cyprus/guide/car-rental/larnaca/', 'Аренда авто в Ларнаке'], ['/cyprus/guide/private-schools/', 'Частные школы'],
   ['/cyprus/guide/private-schools/limassol/', 'Школы Лимассола'], ['/cyprus/guide/private-schools/nicosia/', 'Школы Никосии'], ['/cyprus/articles/buy-used-car/', 'Как купить машину']];
 // Облик «Медь и афишная тумба» (DEC-W51): поверх основных стилей; proto: false в buildPage вернёт прежний тёмный облик.
@@ -700,10 +712,10 @@ ${proto ? PROTO_CSS : ''}  </style>
   ${sprite(list.map(cfg.iconOf))}
   <div class="wrap" lang="ru">
   <nav class="topbar" aria-label="Разделы">
-    <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : '/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
+    <a class="tb-brand" aria-label="City Compas" href="${artifact ? AFISHA.artifactUrl + '" target="_blank" rel="noopener' : LANG === 'en' ? '/en/' : '/'}"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg><span>${esc(SITE_NAME)}</span></a>
     <div class="tabs">${NAV.map((p) => p === cfg || p === cfg.navAs
-      ? `<a href="${p === cfg ? '#' : p.path}" aria-current="page" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`
-      : `<a href="${artifact ? (p.artifactUrl ?? SITE_URL + p.path) + '" target="_blank" rel="noopener' : p.path}" data-kind="${p === XMAS ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`).join('')}</div>
+      ? `<a href="${p === cfg ? '#' : p.path}" aria-current="page" data-kind="${p === XMAS || p.tabIcon === 'tree' ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`
+      : `<a href="${artifact ? (p.artifactUrl ?? SITE_URL + p.path) + '" target="_blank" rel="noopener' : p.path}" data-kind="${p === XMAS || p.tabIcon === 'tree' ? 'christmas-lights' : ''}">${svg(p.tabIcon)}${esc(p.tab)}</a>`).join('')}</div>
   </nav>
   <main>
   ${cfg.garland ? GARLAND : ''}  <header>${cfg.navAs ? `
@@ -1513,7 +1525,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
         ['Hours', x.hours], ['Price', x.price], ['Language', x.language], ['Age', x.age], ['Booking', x.booking, e.booking_url],
         ['Details', e.info_url && new URL(e.info_url).hostname.replace(/^www\./, ''), e.info_url], lr && [lr[0] === 'Билеты' ? 'Tickets' : 'Details', lr[1], lr[2]]].filter((r) => r && r[1]);
       const row = ([kk, v, h]) => `<li><b>${esc(kk)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
-      const ld = JSON.parse(jsonLd([e], AFISHA))[0]; ld.url = url; ld.name = x.title; ld.description = (x.text ?? '').slice(0, 160); ld.location.address.addressLocality = evCityEn(e);
+      const ld = JSON.parse(jsonLd([e], AFISHA))[0]; ld.url = url; ld.name = x.title; ld.description = (x.text ?? '').slice(0, 160); ld.location.address.addressLocality = evCityEn(e); ld.location.name = x.venue ?? (/[А-Яа-яЁё]/.test(ld.location.name ?? '') ? evCityEn(e) : ld.location.name); if (/[А-Яа-яЁё]/.test(ld.location.address.streetAddress ?? '')) ld.location.address.streetAddress = x.address;
       const desc = `${(x.text ?? '').replace(/\s+\S*$/, '').slice(0, 110)}… ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${place}.`;
       fs.mkdirSync(path.join(SITE_DIR, EP, slug), { recursive: true });
       fs.writeFileSync(path.join(SITE_DIR, EP, slug, 'index.html'), `${k.head({ title: `${x.title}, ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${evCityEn(e)}`, description: desc.slice(0, 200), url, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website', ld: [ld] })}
@@ -1586,13 +1598,76 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
 </html>
 `);
     };
-    listPage({ path: EP, title: "What's on in Cyprus: events this week and beyond", description: 'Events in Cyprus: concerts, theatre, stand-up, parties, kids, workshops, Christmas villages and festivals. Dates, venues, prices and ticket links.',
-      h1: "What's on in Cyprus", lead: 'Events across Cyprus, updated every week. By default you see the main and most interesting ones; filter by area and collections, or show everything.', events: enAll });
-    const XM = enAll.filter((e) => tags(e).includes('christmas')), DT = enAll.filter((e) => tags(e).includes('dating'));
-    if (XM.length) listPage({ path: `/en${XMAS.path}`, title: 'Christmas in Cyprus: villages, parks, fairs and lights', description: 'Christmas in Cyprus: Christmas villages, theme parks, fairs, tree lighting and festive events. Dates, venues and links.',
-      h1: 'Christmas in Cyprus', lead: 'Christmas villages, theme parks, fairs, tree lighting and other festive events across Cyprus.', events: XM, layers: false });
-    if (DT.length) listPage({ path: `/en${DATING.path}`, title: 'Meet people at Christmas in Cyprus: singles parties and meetups', description: 'Dating and meetups in Cyprus over Christmas: singles parties, speed dating and events you can go to on your own.',
-      h1: 'Meet people this Christmas', lead: 'Dates, singles parties and meetups you can go to on your own.', events: DT, layers: false });
+    // Афиша, Рождество и Знакомства на английском — той же buildPage, что и русские (плитки, «Главное», календарь, поиск, карточка события).
+    // События — с английскими полями (e._ru — русская запись для районов, подборок и карты); подписи интерфейса — словарь AF_EN ниже.
+    const enEv = (e) => ({ ...e, _ru: e, title: e.en.title, display_title: undefined, summary: e.en.text ?? '', description: undefined, city: evCityEn(e),
+      venue: e.en.venue ?? e.venue, address: e.en.address ?? (/[А-Яа-яЁё]/.test(e.address ?? '') ? undefined : e.address), price: e.en.price, hours: e.en.hours, booking: e.en.booking,
+      language: e.en.language, age: e.en.age, sessions: e.en.sessions, more_dates: e.en.more_dates, format: e.en.format });
+    const byId = new Map(enAll.map((e) => [e.id, enEv(e)]));
+    const pick = (list) => list.filter((e) => byId.has(e.id)).map((e) => byId.get(e.id));
+    const GROUPS_EN = { 'g-kids': 'Kids', 'g-music': 'Music', 'g-stage': 'Theatre and cinema', 'g-fest': 'Festivals', 'g-learn': 'Workshops', 'g-active': 'Sport and tours', 'g-other': 'Other' };
+    const XK_EN = { 'christmas-parks': ['Parks', 'Park', 'Christmas park'], 'christmas-villages': ['Villages', 'Village', 'Christmas village'], 'christmas-lights': ['Tree lighting', 'Tree lighting', 'Tree lighting'], 'christmas-markets': ['Fairs', 'Fair', 'Christmas fair'], 'christmas-other': ['Other', 'Festive event', 'Festive event'] };
+    const OTHER_EN = { workshop: 'Workshop', concert: 'Concert', kids: 'For kids', theatre: 'Theatre and shows' };
+    const TYPE_FULL_EN = { ...EV_TYPE_EN, theatre: 'Theatre and shows', tour: 'Tour and walk', talk: 'Talk and meetup', kids: 'For kids', other: 'Other' };
+    const xban = (cls, href, icon, b, sm, until) => `  <a class="xbanner${cls ? ` ${cls}` : ''}" href="${href}"${until ? ` data-until="${until}"` : ''}>${icon}<span><b>${b}</b><small>${sm}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+    const datingBan = () => xban('dating', `/en${DATING.path}`, svg('heart'), 'Meet people this Christmas', 'Dates, singles parties and meetups you can go to on your own');
+    const lastDay = (l) => l.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
+    const EN_AF = { ...AFISHA, path: `/en${AFISHA.path}`, nav: "What's on", tab: "What's on", artifactUrl: null, og: AFISHA.og,
+      title: "What's on in Cyprus this week: concerts, shows, festivals", ogTitle: "What's on in Cyprus: concerts, shows, festivals",
+      description: 'Where to go in Cyprus: concerts, shows, exhibitions, events for kids and festivals in the coming days. Dates, prices, venues and a map.',
+      kicker: "What's happening", h1: "What's on <em>in&nbsp;Cyprus</em>", events: pick(AFISHA.events), kinds: GROUPS.map((g) => ({ ...g, label: GROUPS_EN[g.t] })),
+      typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
+      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() : '')
+        + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Big concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more concerts`, lastDay(BIG)) : ''); } };
+    const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
+      title: 'Christmas in Cyprus 2026: parks, villages, fairs and lights', ogTitle: 'Christmas in Cyprus, 2026–2027 season',
+      description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
+      kicker: '2026–2027 season', h1: 'Christmas <em>in&nbsp;Cyprus</em>', events: pick(XMAS.events), kinds: XMAS.kinds.map((k) => ({ ...k, label: XK_EN[k.t][0] })),
+      typeOf: (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_EN[e.type] ?? 'Festive event' : XK_EN[xmasKind(e)[0]][full ? 2 : 1]),
+      top: () => datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
+    const EN_DT = { ...DATING, path: `/en${DATING.path}`, nav: 'Meet people this Christmas', tab: 'Christmas', navAs: EN_XM, artifactUrl: null,
+      title: 'Meet people this Christmas in Cyprus 2026: dates, parties and new friends', ogTitle: 'Meet people this Christmas in Cyprus 2026',
+      description: 'Events for singles in Cyprus in December 2026: speed dating, coffee dates, Christmas parties, plus dinners and meetups to find new friends.',
+      kicker: 'Christmas 2026', h1: 'Dating and new friends this Christmas',
+      after: 'Know a meetup that is missing here? <a href="https://www.threads.com/@junky2s" target="_blank" rel="noopener">Message me on Threads</a> and I will add it.',
+      events: pick(DATING.events), kinds: DATING_KINDS.map((k) => ({ ...k, label: k.t === 'dating-singles' ? 'For singles' : 'New friends' })),
+      typeOf: (e) => e.format ?? 'Meetup' };
+    const EN_PAGES = [EN_AF, EN_XM, EN_DT].filter((c) => c.events.length);
+    const navEn = [EN_AF, EN_XM, { nav: 'Cyprus guide', tab: 'Guide', tabIcon: 'grid', path: '/en/cyprus/guide/', artifactUrl: null }, { nav: 'Articles', tab: 'Articles', tabIcon: 'book', path: '/en/cyprus/articles/', artifactUrl: null }];
+    const keepNav = NAV, keepFoot = FOOT_LINKS;
+    NAV = navEn; FOOT_LINKS = [['/en/cyprus/guide/car-rental/', 'Car rental'], ['/en/cyprus/guide/private-schools/', 'Private schools'], ['/en/cyprus/guide/japan-import/', 'Car import from Japan'], ['/en/cyprus/guide/spa/', 'Saunas and spa'], ['/en/cyprus/guide/glamping/', 'Glamping and yurts'], ['/en/cyprus/articles/buy-used-car/', 'How to buy a used car']];
+    setLang('en');
+    for (const cfg of EN_PAGES) {
+      const { html } = buildPage(cfg);
+      const cutAt = html.indexOf('</style>\n') + '</style>\n'.length;
+      const hd = html.slice(0, cutAt).replace('<meta name="claude:viewport-fit-sides" content="cover">\n', '');
+      const doc = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F3F5F4">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="${esc(SITE_NAME)}">
+<meta property="og:title" content="${esc(cfg.ogTitle)}">
+<meta property="og:description" content="${esc(cfg.description)}">
+<meta property="og:url" content="${SITE_URL}${cfg.path}">
+<link rel="canonical" href="${SITE_URL}${cfg.path}">
+<meta property="og:image" content="${SITE_URL}${cfg.path.replace(/^\/en/, '')}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+${hd}</head>
+<body>
+${html.slice(cutAt)}</body>
+</html>
+`;
+      fs.mkdirSync(path.join(SITE_DIR, cfg.path), { recursive: true });
+      fs.writeFileSync(path.join(SITE_DIR, cfg.path, 'index.html'), trAfisha(doc));
+    }
+    setLang('ru'); NAV = keepNav; FOOT_LINKS = keepFoot;
     console.log(`site${EP}: ${enAll.length} EN events, ${enEvents.length} pages`);
   }
 }
