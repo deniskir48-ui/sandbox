@@ -1,0 +1,13 @@
+name: Oasis Trip
+status: published
+type: sauna
+city: limassol
+area: Диерона
+address: R49G+WC, Dierona 4564, Limassol
+phone: +357 94 315005
+hours: до 23:00 (по Google Картам)
+summary: Сауна в горной деревне Диерона, район Лимассола. В Google Картах 5,0 по 11 отзывам (декабрь 2026).
+access: по записи по телефону
+sources:
+- https://www.google.com/maps/search/?api=1&query=Oasis%20Trip%20Dierona
+verified_at: '2026-12-10'

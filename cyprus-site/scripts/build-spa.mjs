@@ -12,9 +12,9 @@ import { CSS as SCH_CSS } from './build-schools.mjs';
 const DIR = path.resolve('src/content/spa');
 const HUB = '/cyprus/guide/';
 const IDX = '/cyprus/guide/spa/';
-const CITIES = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['paphos', 'Пафос', 'в Пафосе'], ['nicosia', 'Никосия', 'в Никосии']];
+const CITIES = [['limassol', 'Лимассол', 'в Лимассоле'], ['larnaca', 'Ларнака', 'в Ларнаке'], ['paphos', 'Пафос', 'в Пафосе'], ['nicosia', 'Никосия', 'в Никосии'], ['east', 'Айя-Напа и Протарас', 'в Айя-Напе и Протарасе']];
 const CITY = Object.fromEntries(CITIES.map(([c, t]) => [c, t]));
-const TYPES = [['banya', 'Баня на дровах'], ['hammam', 'Хамам'], ['day_spa', 'Спа-центр'], ['hotel_spa', 'Спа при отеле']];
+const TYPES = [['banya', 'Русская баня'], ['sauna', 'Сауна'], ['hammam', 'Хамам'], ['day_spa', 'Спа-центр'], ['hotel_spa', 'Спа при отеле']];
 const TYPE = Object.fromEntries(TYPES);
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const dateRu = (d) => { const x = new Date(d); return `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()} года`; };
@@ -27,7 +27,7 @@ export function loadSpa() {
   if (!fs.existsSync(DIR)) return [];
   return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => ({ slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
     .filter((s) => s.status === 'published')
-    // Бани на дровах первыми, затем хамамы, спа-центры и спа при отелях; внутри по городу и названию.
+    // Русские бани первыми, затем хамамы, спа-центры и спа при отелях; внутри по городу и названию.
     .sort((a, b) => TYPES.findIndex(([t]) => t === a.type) - TYPES.findIndex(([t]) => t === b.type)
       || CITIES.findIndex(([c]) => c === a.city) - CITIES.findIndex(([c]) => c === b.city) || a.name.localeCompare(b.name, 'en'));
 }
@@ -75,7 +75,7 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav })
   };
 
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
-  const page = `${head({ title: 'Бани и SPA на Кипре: русские бани, хамамы и спа-центры', description: `${list.length} ${word(list.length)} на Кипре: бани на дровах, хамамы и спа с сауной в Лимассоле, Ларнаке, Пафосе и Никосии. Адреса, часы, как попасть и источники.`,
+  const page = `${head({ title: 'Бани и SPA на Кипре: русские бани, хамамы и спа-центры', description: `${list.length} ${word(list.length)} на Кипре: русские бани, сауны, хамамы и спа в Лимассоле, Ларнаке, Пафосе, Никосии и Айя-Напе. Адреса, часы, как попасть и источники.`,
     url: idxUrl, image: `${SITE_URL}${HUB}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Бани и SPA на Кипре', numberOfItems: list.length, itemListElement: list.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: s.name, url: `${idxUrl}${s.slug}/` })) },
       crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Бани и SPA', idxUrl]])] })}
@@ -84,7 +84,7 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav })
   <main class="sch">
     <p class="crumb"><a href="${HUB}">Гид</a> · Отели и SPA</p>
     <h1>Бани и SPA на Кипре</h1>
-    <p class="lead">Русские бани на дровах, хамамы, спа-центры и спа при отелях, куда можно прийти не живя в отеле. У каждого места адрес, телефон, часы и ссылки на источники.</p>
+    <p class="lead">Русские бани, сауны, хамамы, спа-центры и спа при отелях, куда можно прийти не живя в отеле. У каждого места адрес, телефон, часы и ссылки на источники.</p>
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
@@ -142,5 +142,5 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav })
 `);
   }
   console.log(`site${IDX}: ${list.length} мест (${CITIES.map(([c, t]) => `${t} ${counts[c]}`).join(', ')})`);
-  return { spa: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`, text: `Бани на дровах, хамамы и спа с сауной: адреса, часы, как попасть` } };
+  return { spa: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`, text: `Русские бани, сауны, хамамы и спа: адреса, часы, как попасть` } };
 }
