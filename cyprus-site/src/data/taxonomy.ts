@@ -54,6 +54,7 @@ export const SECTIONS: Section[] = [
     categories: [
       { slug: 'hotels', title: 'Отели и размещение', sourceCategories: ['Отели и размещение'] },
       { slug: 'spa', title: 'Бани и SPA', sourceCategories: ['Бани и SPA'] },
+      { slug: 'glamping', title: 'Глэмпинги и юрты', sourceCategories: [] },
     ],
   },
   {

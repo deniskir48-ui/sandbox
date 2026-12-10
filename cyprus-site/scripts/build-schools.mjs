@@ -49,7 +49,7 @@ const SECTIONS_EN = { cars: 'Cars', education: 'Education', 'property-home': 'Pr
   food: 'Cafes and restaurants', entertainment: 'Leisure and entertainment', other: 'Other services' };
 const CATS_EN = { 'japan-import': 'Import from Japan', 'car-selection': 'Car buying help', 'new-cars': 'New cars', 'car-rental': 'Car rental', 'private-schools': 'Private schools',
   greek: 'Greek language', 'real-estate': 'Developers and agencies', mortgage: 'Mortgages and finance', legal: 'Legal services', 'home-repair': 'Home and repairs',
-  hotels: 'Hotels and accommodation', spa: 'Saunas and spa', medical: 'Medicine and dentistry', tattoo: 'Tattoo and tattoo removal', cafes: 'Cafes and restaurants',
+  hotels: 'Hotels and accommodation', spa: 'Saunas and spa', glamping: 'Glamping and yurts', medical: 'Medicine and dentistry', tattoo: 'Tattoo and tattoo removal', cafes: 'Cafes and restaurants',
   boats: 'Boat and yacht hire', cinema: 'Cinema and entertainment', organizers: 'Organisers and venues', tickets: 'Ticket services', sport: 'Sport and fitness', shops: 'Shops', flowers: 'Flowers and gifts' };
 const PRICES_EN = { '0-7500': 'up to €7,500', '7500-9000': '€7,500–9,000', '9000-11000': '€9,000–11,000', '11000-99999': 'from €11,000' };
 const CITY_IN = { 'Лимассол': 'в Лимассоле', 'Никосия': 'в Никосии', 'Ларнака': 'в Ларнаке', 'Пафос': 'в Пафосе', 'Паралимни': 'в Паралимни' };
