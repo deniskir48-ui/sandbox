@@ -1234,6 +1234,19 @@ const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc,
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
+// Главные события афиши на английском (WEB-130): src/content/events-en/<событие>.yaml — переведённые название, текст и поля.
+// Английская страница есть у события, у которого есть перевод и своя русская страница (hasPage); список — /en/cyprus/afisha/.
+const EV_EN_DIR = path.resolve('src/content/events-en');
+const EV_EN = new Map(fs.existsSync(EV_EN_DIR) ? fs.readdirSync(EV_EN_DIR).filter((f) => f.endsWith('.yaml')).map((f) => [f.slice(0, -5), parse(fs.readFileSync(path.join(EV_EN_DIR, f), 'utf8'))]) : []);
+const enEvents = ALL.filter((e) => EV_EN.has(e.id.slice(2)) && hasPage(e)).sort((a, b) => key(a).localeCompare(key(b))).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));
+const EV_CITY_EN = { 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Пафос': 'Paphos', 'Никосия': 'Nicosia', 'Паралимни': 'Paralimni', 'Айя-Напа': 'Ayia Napa', 'Протарас': 'Protaras',
+  'Агрос': 'Agros', 'Дериния': 'Deryneia', 'Какопетрия': 'Kakopetria', 'Калопанайотис': 'Kalopanayiotis', 'Киперунда': 'Kyperounta', 'Лефкара': 'Lefkara', 'Лофу': 'Lofou', 'Фикарду': 'Fikardou',
+  'Статос–Айос-Фотиос': 'Statos–Agios Fotios', 'Авгору, район Фамагусты': 'Avgorou, Famagusta district', 'Пано Полемидия, район Лимассола': 'Pano Polemidia, Limassol district' };
+const EV_TYPE_EN = { concert: 'Concert', festival: 'Festival', party: 'Party', sport: 'Sport', standup: 'Stand-up', talk: 'Talk', theatre: 'Theatre', exhibition: 'Exhibition', kids: 'For kids', workshop: 'Workshop', market: 'Market', tour: 'Tour', food: 'Food and wine', cinema: 'Cinema' };
+const evCityEn = (e) => EV_CITY_EN[e.city] ?? e.city;
+const evDateEn = (iso, wd = true) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { ...(wd ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const evWhenEn = (e) => (isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : `${evDateEn(e.date)}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`);
+if (enEvents.length) EN_NAV.unshift({ path: '/en/cyprus/afisha/', tab: "What's on", nav: "What's on", icon: 'calendar', art: null });
 // Статьи на английском (WEB-130): вкладка появляется, когда есть хотя бы один перевод.
 const { buildArticlesEn } = await import('./build-articles.mjs');
 const enArts = buildArticlesEn({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: [...EN_NAV, { path: '/en/cyprus/articles/', tab: 'Articles', nav: 'Articles', icon: 'book', art: null }] });
@@ -1456,6 +1469,69 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     fs.writeFileSync(path.join(SITE_DIR, AFISHA.path, slug, 'index.html'), page);
   }
   console.log(`site${AFISHA.path}<событие>/: ${n} страниц событий`);
+  if (enEvents.length) {
+    const k = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
+    .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
+    .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .facts a, .acts a { color: var(--patina); text-underline-offset: 3px; }
+    .acts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 18px; font-weight: 600; }
+    .evl { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); } .evl li { border-bottom: 1px solid var(--line); }
+    .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); } .evl span { color: var(--muted); font-size: .92rem; }
+    .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; }` });
+    const EP = '/en/cyprus/afisha/';
+    for (const e of enEvents) {
+      const slug = e.id.slice(2), url = `${SITE_URL}${EP}${slug}/`, x = e.en, s = k.shell(EP, false), map = mapUrl(e), lr = linkRow(e);
+      const place = [evCityEn(e), x.venue ?? (e.venue && e.venue !== e.city ? e.venue : null)].filter(Boolean).join(', ');
+      const rows = [['When', evWhenEn(e)], ['Sessions', x.sessions], ['More dates', x.more_dates], ['Where', place], ['Address', x.address ?? (/[А-Яа-яЁё]/.test(e.address ?? '') ? null : e.address)],
+        ['Hours', x.hours], ['Price', x.price], ['Language', x.language], ['Age', x.age], ['Booking', x.booking, e.booking_url],
+        ['Details', e.info_url && new URL(e.info_url).hostname.replace(/^www\./, ''), e.info_url], lr && [lr[0] === 'Билеты' ? 'Tickets' : 'Details', lr[1], lr[2]]].filter((r) => r && r[1]);
+      const row = ([kk, v, h]) => `<li><b>${esc(kk)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
+      const ld = JSON.parse(jsonLd([e], AFISHA))[0]; ld.url = url; ld.name = x.title; ld.description = (x.text ?? '').slice(0, 160); ld.location.address.addressLocality = evCityEn(e);
+      const desc = `${(x.text ?? '').replace(/\s+\S*$/, '').slice(0, 110)}… ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${place}.`;
+      fs.mkdirSync(path.join(SITE_DIR, EP, slug), { recursive: true });
+      fs.writeFileSync(path.join(SITE_DIR, EP, slug, 'index.html'), `${k.head({ title: `${x.title}, ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${evCityEn(e)}`, description: desc.slice(0, 200), url, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website', ld: [ld] })}
+<div class="wrap">
+  ${s.top}
+  <main class="art">
+    <p class="crumb"><a href="${EP}">What's on</a></p>
+    <h1>${esc(x.title)}</h1>
+    <p class="meta">${esc(EV_TYPE_EN[e.type] ?? 'Event')}</p>
+    <div class="body">
+      ${x.text ? `<p>${esc(x.text)}</p>` : ''}
+      <ul class="facts">${rows.map(row).join('')}</ul>
+      <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Open in Google Maps ↗</a>` : ''}<a href="${EP}">All main events</a></p>
+    </div>
+  </main>
+  ${s.foot}
+</div>
+</body>
+</html>
+`);
+    }
+    // Список: что идёт сейчас долго (рождественские деревни и парки) и события по датам.
+    const long = enEvents.filter((e) => isLong(e)), dated = enEvents.filter((e) => !isLong(e));
+    const card = (e) => `<li data-end="${e.end_date ?? e.date}"><a href="${EP}${e.id.slice(2)}/"><small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span></a></li>`;
+    const s0 = k.shell(EP, false);
+    fs.mkdirSync(path.join(SITE_DIR, EP), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, EP, 'index.html'), `${k.head({ title: "What's on in Cyprus: main events", description: 'The main events in Cyprus: concerts, shows, Christmas villages and festivals. Dates, venues, prices and ticket links.', url: `${SITE_URL}${EP}`, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website' })}
+<div class="wrap">
+  ${s0.top}
+  <main class="art">
+    <h1>What's on in Cyprus</h1>
+    <div class="body">
+      <p>The main events in Cyprus picked by City Compas: concerts, shows, festivals and Christmas villages. The full listing with hundreds of events is <a href="${AFISHA.path}" hreflang="ru">in Russian</a>.</p>
+      ${dated.length ? `<h2 class="evg">Coming up</h2><ul class="evl">${dated.map(card).join('')}</ul>` : ''}
+      ${long.length ? `<h2 class="evg">On for a while</h2><ul class="evl">${long.map(card).join('')}</ul>` : ''}
+    </div>
+  </main>
+  ${s0.foot}
+</div>
+<script>(function () { var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }); document.querySelectorAll('.evl li').forEach(function (li) { if (li.dataset.end < t) li.hidden = true; }); })();</script>
+</body>
+</html>
+`);
+    console.log(`site${EP}: ${enEvents.length} EN events`);
+  }
 }
 // Страница «Большие концерты на Кипре в 2027 году» (DEC-W110): карточки событий с меткой big-concert — дата, место, цены, ссылки.
 if (BIG.length) {
@@ -1519,7 +1595,7 @@ if (BIG.length) {
         <li><h2>${esc(NAME_EN[e.title] ?? e.title)}</h2>
           <span class="w">${esc(whenEn(e))} · ${esc([CITY_EN[e.city] ?? e.city, e.venue].filter(Boolean).join(', '))}</span>
           ${lowEn(e) ? `<span>${esc(lowEn(e))}</span>` : ''}
-          <span class="acts">${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${lr[0] === 'Билеты' ? 'Tickets' : 'Details'}: ${esc(lr[1])} ↗</a>` : ''}<a href="${AFISHA.path}${e.id.slice(2)}/" hreflang="ru">Concert page (in Russian)</a></span>
+          <span class="acts">${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${lr[0] === 'Билеты' ? 'Tickets' : 'Details'}: ${esc(lr[1])} ↗</a>` : ''}${EV_EN.has(e.id.slice(2)) ? `<a href="/en${AFISHA.path}${e.id.slice(2)}/">Concert page</a>` : `<a href="${AFISHA.path}${e.id.slice(2)}/" hreflang="ru">Concert page (in Russian)</a>`}</span>
         </li>`; }).join('')}
       </ul>
     </div>
