@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2  # для IndexNow: какие страницы изменились в последнем коммите
+          fetch-depth: 50  # для IndexNow: какие страницы изменились с прошлой выкладки
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -40,4 +40,6 @@ jobs:
       # IndexNow (Яндекс, Bing): сообщить об изменённых страницах; ошибка здесь выкладку не ломает.
       - name: IndexNow
         continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
         run: node scripts/indexnow.mjs
