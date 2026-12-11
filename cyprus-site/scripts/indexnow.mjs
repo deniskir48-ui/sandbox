@@ -13,7 +13,7 @@ const key = fs.readdirSync(path.resolve('static')).find((f) => /^[0-9a-f]{32}\.t
 if (!key) { console.log('IndexNow: ключа нет, пропускаю'); process.exit(0); }
 let changed = [];
 try {
-  changed = execSync('git diff --name-only HEAD~1 HEAD -- standalone/site', { encoding: 'utf8' }).split('\n')
+  changed = execSync('git diff --name-only --relative HEAD~1 HEAD -- standalone/site', { encoding: 'utf8' }).split('\n')
     .filter((f) => f.endsWith('/index.html')).map((f) => `/${f.replace(/^standalone\/site\//, '').replace(/index\.html$/, '')}`.replace(/^\/\//, '/'));
 } catch { /* нет предыдущего коммита — только постоянные страницы */ }
 const always = ['/', '/cyprus/afisha/', '/cyprus/christmas/', '/en/', '/en/cyprus/afisha/'];
