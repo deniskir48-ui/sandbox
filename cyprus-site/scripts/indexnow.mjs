@@ -18,8 +18,11 @@ try {
 } catch { /* нет предыдущего коммита — только постоянные страницы */ }
 const always = ['/', '/cyprus/afisha/', '/cyprus/christmas/', '/en/', '/en/cyprus/afisha/'];
 const urls = [...new Set([...always, ...changed])].map((p) => `https://${HOST}${p}`).slice(0, 10000);
-const res = await fetch('https://api.indexnow.org/indexnow', {
+// Сразу после выкладки файл-ключ может ещё не открываться — тогда IndexNow отвечает 403; повторяем через 30 секунд, до 4 раз.
+const send = () => fetch('https://api.indexnow.org/indexnow', {
   method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' },
   body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${key}.txt`, urlList: urls }),
 }).catch((e) => ({ status: 0, statusText: e.message }));
+let res = await send();
+for (let i = 0; i < 3 && (res.status === 403 || res.status === 0); i++) { await new Promise((r) => setTimeout(r, 30000)); res = await send(); }
 console.log(`IndexNow: ${urls.length} адресов, ответ ${res.status} ${res.statusText ?? ''}`);
