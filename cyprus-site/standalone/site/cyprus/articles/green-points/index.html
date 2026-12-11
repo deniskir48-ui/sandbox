@@ -62,7 +62,7 @@
   .lead { margin: 10px 0 0; max-width: 62ch; color: var(--muted); text-wrap: pretty; }
   .lead b { color: var(--text); font-weight: 600; }
 
-  /* Фильтр по району и «рядом со мной»: белые таблетки, выбранное — чернилами. */
+  /* Фильтр по району и «рядом со мной»: белые таблетки, выбранное – чернилами. */
   .strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 16px calc(-1 * var(--gutter)) 0; padding-inline: var(--gutter); }
   .strip::-webkit-scrollbar { display: none; }
   @media (min-width: 900px) { .strip { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; } }
@@ -202,7 +202,7 @@
 
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
-    <span>City Compas — гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>
+    <span>City Compas – гид по Кипру на русском: что происходит, куда сходить и к кому обратиться.</span>
     <nav class="fnav" aria-label="Разделы сайта"><a href="/cyprus/afisha/">Афиша</a><a href="/cyprus/christmas/">Рождество на Кипре</a><a href="/cyprus/articles/">Статьи</a></nav>
   </footer>
 </div>
@@ -210,8 +210,8 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script>
 /* ДАННЫЕ. Чтобы поправить точку, меняйте только этот список.
-   exact: true — координаты точные (официальный сайт, OpenStreetMap или plus code из Google Maps);
-   exact: false — метка стоит примерно, в центре деревни, а кнопка «Маршрут» ведёт в Google Maps по названию.
+   exact: true – координаты точные (официальный сайт, OpenStreetMap или plus code из Google Maps);
+   exact: false – метка стоит примерно, в центре деревни, а кнопка «Маршрут» ведёт в Google Maps по названию.
    hours: { w: зимнее расписание (октябрь–март), s: летнее (апрель–сентябрь) } или null, если официальных часов нет. */
 const D = { nic: "Никосийский район", lim: "Лимассольский район", lar: "Ларнакский район", paf: "Пафосский район" };
 const LIM_H = "Пн–Сб 08:00–16:00, Вс и праздники закрыто";

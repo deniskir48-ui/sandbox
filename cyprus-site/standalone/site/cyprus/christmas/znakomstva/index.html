@@ -42,15 +42,15 @@
     @media (prefers-reduced-motion: reduce) { .bulb { animation: none; } }
     header { padding-block: 10px 6px; }
     .kicker { font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sky); margin: 0; }
-    /* Заголовок скромный: экран телефона — для событий, а не для шапки. */
+    /* Заголовок скромный: экран телефона – для событий, а не для шапки. */
     h1 { font-family: var(--display); font-weight: 800; font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.1; margin: 0; text-wrap: balance; }
     h1 em { font-style: normal; color: var(--warm); }
   
-    /* У каждого вида свой цвет: парки — оранжевый, деревни — голубой, зажжение огней — зелёный, ярмарки — жёлтый, остальное — сиреневый. */
+    /* У каждого вида свой цвет: парки – оранжевый, деревни – голубой, зажжение огней – зелёный, ярмарки – жёлтый, остальное – сиреневый. */
     [data-kind="christmas-parks"] { --c: #ffa463; } [data-kind="christmas-villages"] { --c: #8fd0f5; } [data-kind="christmas-lights"] { --c: #6fe3a5; }
     [data-kind="christmas-markets"] { --c: #ffd166; } [data-kind="christmas-other"] { --c: #c4b0ff; }
-    /* Группы афиши: музыка — голубой, театр — оранжевый, детям — розовый, мастер-классы — сиреневый,
-       фестивали — жёлтый, спорт и прогулки — зелёный, остальное — серо-голубой. */
+    /* Группы афиши: музыка – голубой, театр – оранжевый, детям – розовый, мастер-классы – сиреневый,
+       фестивали – жёлтый, спорт и прогулки – зелёный, остальное – серо-голубой. */
     [data-kind="g-music"] { --c: #8fd0f5; } [data-kind="g-stage"] { --c: #ffa463; } [data-kind="g-kids"] { --c: #ff9ec4; }
     [data-kind="g-learn"] { --c: #c4b0ff; } [data-kind="g-fest"] { --c: #ffd166; } [data-kind="g-active"] { --c: #6fe3a5; } [data-kind="g-other"] { --c: #a9b8cc; }
     .top { height: 14px; }
@@ -70,7 +70,7 @@
     .tabs a { display: inline-flex; align-items: center; gap: 5px; min-height: 34px; box-sizing: border-box; padding: 7px 10px; border-radius: 999px; color: var(--muted); font: 600 .86rem var(--body); text-decoration: none; white-space: nowrap; }
     @media (min-width: 640px) { .tabs a { padding: 7px 13px; font-size: .9rem; } }
     .tabs a .ic { width: 16px; height: 16px; color: var(--c, var(--sky)); }
-    @media (max-width: 419px) { .tabs a .ic { display: none; } }  /* на узком телефоне — только слова, чтобы название не прижималось */
+    @media (max-width: 419px) { .tabs a .ic { display: none; } }  /* на узком телефоне – только слова, чтобы название не прижималось */
     .tabs a:hover { color: var(--text); }
     .tabs a[aria-current] { background: var(--text); color: var(--night); }
     .tabs a[aria-current] .ic { color: inherit; }
@@ -89,8 +89,8 @@
     .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
     .fnav a { color: var(--sky); text-underline-offset: 3px; } .fnav span { color: var(--text); }
   
-    /* Фильтры — как на больших афишах: поиск, лента дней на две недели, ряд видов кнопками, район и переключатели.
-       Всё видно сразу; выпадающий список остался только у района — районов мало, и его меняют реже всего. */
+    /* Фильтры – как на больших афишах: поиск, лента дней на две недели, ряд видов кнопками, район и переключатели.
+       Всё видно сразу; выпадающий список остался только у района – районов мало, и его меняют реже всего. */
     .fbar { position: sticky; top: calc(env(safe-area-inset-top, 0px) + var(--tbh, 60px)); z-index: 11; display: grid; gap: 8px; padding-block: 10px; background: var(--night);
       margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); border-bottom: 1px solid transparent; }
     .fbar.stuck { border-bottom-color: var(--line); box-shadow: 0 10px 18px -14px rgba(0, 0, 0, .8); }
@@ -106,11 +106,11 @@
     .search input::-webkit-search-cancel-button { display: none; }
     .q-clear { position: absolute; right: 6px; width: 34px; height: 34px; border-radius: 999px; border: 0; background: transparent; color: var(--muted); font-size: 1.3rem; line-height: 1; cursor: pointer; }
     .q-clear[hidden] { display: none; }
-    /* Ленты на телефоне прокручиваются вбок и уходят под край экрана — так видно, что дальше есть ещё. */
+    /* Ленты на телефоне прокручиваются вбок и уходят под край экрана – так видно, что дальше есть ещё. */
     .strip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
     .strip::-webkit-scrollbar { display: none; }
     @media (min-width: 1272px) { .strip { margin-inline: 0; padding-inline: 0; } }
-    /* На компьютере прокрутка вбок неудобна — дни и виды переносятся на следующую строку. */
+    /* На компьютере прокрутка вбок неудобна – дни и виды переносятся на следующую строку. */
     @media (min-width: 900px) { .fbar .strip { flex-wrap: wrap; overflow: visible; margin-inline: 0; padding-inline: 0; gap: 5px; } .chip { padding-inline: 9px; } .tb-search { padding: 0; } .sep { margin-inline: 1px; } }
     .chip { flex: none; position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; box-sizing: border-box; padding: 6px 10px;
       border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .86rem var(--body); white-space: nowrap; cursor: pointer; }
@@ -121,7 +121,7 @@
     .chip[aria-pressed="true"] { background: var(--c, var(--text)); border-color: var(--c, var(--text)); color: var(--night); }
     .chip[aria-pressed="true"] .ic { color: inherit; }
     .chip:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
-    /* День в ленте одной строкой: «Сегодня», «Завтра», «пн 23»; выходные — тёплым. */
+    /* День в ленте одной строкой: «Сегодня», «Завтра», «пн 23»; выходные – тёплым. */
     .day { font-variant-numeric: tabular-nums; }
     .day small { font-weight: 500; color: var(--muted); margin-right: 1px; }
     .day.we small { color: var(--warm); }
@@ -159,7 +159,7 @@
     .lhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 26px 0 12px; }
     .lhead h2 { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.2; margin: 0; }
     .lhead span { flex: none; color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
-    /* «Главное» — первый приоритет из таблицы недели: крупные карточки лентой (на компьютере — сеткой по три). */
+    /* «Главное» – первый приоритет из таблицы недели: крупные карточки лентой (на компьютере – сеткой по три). */
     .picks[hidden] { display: none; }
     /* Пока скрипт не выбрал «Главное», место под карточки занято: иначе всё ниже прыгает при загрузке (CLS, DEC-W90). */
     .picks.pending .strip { min-height: 259px; } @media (min-width: 900px) { .picks.pending .strip { min-height: 400px; } }
@@ -173,7 +173,7 @@
     .pc-title { font-family: var(--display); font-weight: 700; font-size: 1.04rem; line-height: 1.28; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-why { color: #cfdae7; font-size: .88rem; line-height: 1.42; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-foot { margin-top: auto; display: grid; gap: 2px; padding-top: 4px; }
-    /* На компьютере «Главное» — тоже лента по три карточки со стрелками (раньше сетка из 6, остальное было не долистать). */
+    /* На компьютере «Главное» – тоже лента по три карточки со стрелками (раньше сетка из 6, остальное было не долистать). */
     @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pc { width: calc((100% - 20px) / 3); } }
     .picks .lhead { justify-content: flex-start; gap: 12px; } #picks-when { margin-left: auto; }
     .pk-nav { display: none; gap: 6px; } @media (min-width: 900px) { .pk-nav { display: inline-flex; } }
@@ -234,7 +234,7 @@
     .s-btn:hover { border-color: #3a4d74; background: var(--card-hi); }
     .s-btn .ic { width: 18px; height: 18px; }
     .s-btn[hidden], .s-map[hidden] { display: none; }
-    /* «В эти дни рядом» — чтобы из карточки можно было перейти к соседнему событию, не возвращаясь к списку. */
+    /* «В эти дни рядом» – чтобы из карточки можно было перейти к соседнему событию, не возвращаясь к списку. */
     .s-rel { display: grid; gap: 2px; margin-top: 6px; padding-top: 14px; border-top: 1px solid var(--line); }
     .s-rel[hidden] { display: none; }
     .s-rel h3 { margin: 0 0 6px; font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -250,8 +250,8 @@
     .brand { display: inline-flex; align-items: center; gap: 8px; font-family: var(--display); font-weight: 600; color: var(--text); }
 
     /* Облик «Медь и афишная тумба» (DEC-W51).
-       Кипр назван по меди: акцент — медь и её патина. Светлый «известняковый» фон и тёмно-синие чернила — днём на солнце читается лучше.
-       Раскладка — расписание: слева крупно день и число (это единственный смелый элемент), справа узким «плакатным» шрифтом название,
+       Кипр назван по меди: акцент – медь и её патина. Светлый «известняковый» фон и тёмно-синие чернила – днём на солнце читается лучше.
+       Раскладка – расписание: слева крупно день и число (это единственный смелый элемент), справа узким «плакатным» шрифтом название,
        под ним вид, время и место. Без заглавных подписей, стрелок и выделенного слова в заголовке. */
     :root {
       color-scheme: light;
@@ -265,7 +265,7 @@
     [data-kind="g-active"], [data-kind="christmas-lights"] { --c: #28744A; } [data-kind="g-other"] { --c: #566675; } [data-kind="christmas-parks"] { --c: #A24F22; }
     .garland path { stroke: #9aa9b5; }
 
-    /* Верх: знак, вкладки, заголовок — спокойно. */
+    /* Верх: знак, вкладки, заголовок – спокойно. */
     .topbar { background: var(--night); }
     .tabs { background: var(--card); }
     .tabs a[aria-current] { background: var(--text); color: #fff; }
@@ -276,7 +276,7 @@
     .after { margin: 22px 0 0; color: var(--muted); } .after a { color: var(--text); text-underline-offset: 3px; }
     .tb-brand { font-family: "Onest", system-ui, sans-serif; font-weight: 700; }
 
-    /* Фильтры: белые таблетки, выбранное — чернилами; вид — своим цветом. */
+    /* Фильтры: белые таблетки, выбранное – чернилами; вид – своим цветом. */
     .chip, .pick { background: var(--card); }
     .chip[aria-pressed="true"] { background: var(--c, var(--text)); border-color: var(--c, var(--text)); color: #fff; }
     .chip.tg[aria-pressed="true"] { --c: var(--patina); }
@@ -290,7 +290,7 @@
     .cal-g button.has::after { background: var(--copper); }
     .search input:focus, .chip:focus-visible, .pick:focus-within { outline-color: var(--copper); }
 
-    /* Заголовки разделов — плакатным шрифтом, без подписей капсом. */
+    /* Заголовки разделов – плакатным шрифтом, без подписей капсом. */
     .lhead h2 { font-size: 1.45rem; font-weight: 700; }
 
     /* «Главное»: белые листы с медной кромкой сверху, без градиентов. */
@@ -300,7 +300,7 @@
     .pc-why { color: var(--muted); }
     .pc .ev-type { font-weight: 600; }
 
-    /* Список — расписание. Строки без карточек: крупная дата слева, текст справа, тонкая линия между строками. */
+    /* Список – расписание. Строки без карточек: крупная дата слева, текст справа, тонкая линия между строками. */
     .evs { grid-template-columns: minmax(0, 1fr); gap: 0; grid-auto-rows: auto; border-top: 1px solid var(--line); }
     @media (min-width: 640px) { .evs { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; } }
     @media (min-width: 900px) { .evs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -328,13 +328,13 @@
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
     header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; }
-    /* Ссылка на Рождество — строкой, без плашки и стрелки. */
+    /* Ссылка на Рождество – строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
     .xbanner b { font-family: var(--display); font-size: 1.3rem; font-weight: 700; }
     .xbanner .ic { color: #28744A; }
 
-    /* Карточка события — белый лист. */
+    /* Карточка события – белый лист. */
     .shade { background: rgba(19, 38, 59, .42); }
     .sheet { background: var(--card); border-color: var(--line); }
     .close { background: var(--card); }
@@ -368,7 +368,7 @@
       <h1>Знакомства и новая компания на Рождество</h1>
     </header>
   
-    <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск — по значку лупы. -->
+    <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск – по значку лупы. -->
     <div class="fbar" id="fbar" role="group" aria-label="Фильтры">
       <div class="search" id="searchrow" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="f-q" type="search" placeholder="Название, место или город" autocomplete="off" enterkeyhint="search" aria-label="Поиск по афише"><button type="button" class="q-clear" id="q-clear" aria-label="Очистить поиск" hidden>×</button></div>
       <div class="strip" id="days" role="group" aria-label="Когда"><button type="button" class="chip tb-search" id="tb-search" aria-label="Поиск" aria-expanded="false" aria-controls="searchrow"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button></div>
@@ -693,10 +693,10 @@
       setTb(); window.addEventListener('resize', setTb);
       if (bar) { var onScroll = function () { bar.classList.toggle('stuck', window.scrollY > 4); if (fbar) fbar.classList.toggle('stuck', fbar.getBoundingClientRect().top <= bar.offsetHeight + 1 && window.scrollY > 4); }; window.addEventListener('scroll', onScroll, { passive: true }); onScroll(); }
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
-      // Прошедшее убираем; баннер Рождества — до конца сезона.
+      // Прошедшее убираем; баннер Рождества – до конца сезона.
       all('.xbanner').forEach(function (b) { if (b.dataset.until < today) b.hidden = true; });
       all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
-      // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет — через 2 часа после начала.
+      // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет – через 2 часа после начала.
       // Через полночь (23:00–02:00) не убираем до конца дня.
       var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
       var nowHM = function () {
@@ -719,13 +719,13 @@
         return d(x).getUTCMonth() === d(y).getUTCMonth() ? d(x).getUTCDate() + '–' + shortD(y) : shortD(x) + ' – ' + shortD(y);
       };
       var plural = function (n, one, few, many) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? few : many; };
-      // Ближайшие выходные начиная с дня iso; в воскресенье — только оно.
+      // Ближайшие выходные начиная с дня iso; в воскресенье – только оно.
       var weekend = function (iso) { var wd = d(iso).getUTCDay(); if (wd === 0) return [iso]; var sat = plus(iso, 6 - wd); return [sat, plus(sat, 1)]; };
       var seasonEnd = items.reduce(function (m, li) { return li.dataset.end > m ? li.dataset.end : m; }, today);
       var we1 = weekend(today);
 
       // Даты на плитках словами, как на больших афишах: «Сегодня, 20:00», «Завтра», «сб, 28 ноя, 19:30»;
-      // у долгого события, которое уже идёт, — «до 17 янв».
+      // у долгого события, которое уже идёт, – «до 17 янв».
       var whenLabel = function (x) {
         if (x.long) return x.start > today ? null : x.end === today ? 'Последний день' : 'до ' + shortD(x.end);
         if (running(x)) return x.et && x.et > x.time ? 'Идёт сейчас, до ' + x.et : 'Идёт сейчас, с ' + x.time;
@@ -734,19 +734,19 @@
       var labels = function () { items.concat(pcs).forEach(function (n) { var w = whenLabel(n.dataset), t = n.querySelector('.ev-date'); if (w && t) t.textContent = w; }); };
       labels();
 
-      // «Когда» — лента дней на две недели вперёд (как у Яндекс Афиши): все дни, выходные, каждый день, другая дата из календаря.
+      // «Когда» – лента дней на две недели вперёд (как у Яндекс Афиши): все дни, выходные, каждый день, другая дата из календаря.
       var daysEl = el('days'), MONTH0 = today.slice(5, 7);
       var chip = function (v, html, cls, label) {
         var b = document.createElement('button'); b.type = 'button'; b.className = 'chip' + (cls ? ' ' + cls : ''); b.dataset.v = v;
         b.setAttribute('aria-pressed', 'false'); b.innerHTML = html; if (label) b.setAttribute('aria-label', label); daysEl.appendChild(b); return b;
       };
-      // Четыре кнопки, как на обычных афишах: «Сегодня», «Завтра», «Выходные», «Дата» (любой день — в календаре).
-      // Повторное нажатие снимает выбор — это и есть «все дни».
+      // Четыре кнопки, как на обычных афишах: «Сегодня», «Завтра», «Выходные», «Дата» (любой день – в календаре).
+      // Повторное нажатие снимает выбор – это и есть «все дни».
       var PERIODS = {};
       PERIODS['d:' + today] = [today]; chip('d:' + today, 'Сегодня', '', 'Сегодня, ' + dayLabel(today));
       if (tomorrow <= seasonEnd) { PERIODS['d:' + tomorrow] = [tomorrow]; chip('d:' + tomorrow, 'Завтра', '', 'Завтра, ' + dayLabel(tomorrow)); }
       if (we1[0] <= seasonEnd && d(today).getUTCDay() !== 0) { PERIODS.we = we1; chip('we', 'Выходные', '', 'Выходные, ' + span(we1)); }
-      // Календарь — значком, как поиск; когда выбран день — на кнопке его дата.
+      // Календарь – значком, как поиск; когда выбран день – на кнопке его дата.
       var other = chip('pick', ICONS.calendar + '<span></span>', 'cal-b', 'Выбрать дату');
 
       var LAYERS = false, state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }, shown = 0;
@@ -756,13 +756,13 @@
       var match = function (n, s) {
         if (s.kind && n.dataset.kind !== s.kind) return false;
         if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.dataset.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
-        // Без подборки и поиска на афише — главное и интересное (приоритет 1–2); остальное — по кнопке «Показать все» (WEB-128).
+        // Без подборки и поиска на афише – главное и интересное (приоритет 1–2); остальное – по кнопке «Показать все» (WEB-128).
         if (LAYERS && !s.all && !(s.cs && s.cs.length) && !s.q && +(n.dataset.prio || 3) >= 3) return false;
         if (s.reg && n.dataset.reg.split('|').indexOf(s.reg) < 0) return false;
         if (s.free && !n.dataset.free) return false;
         if (s.ru && !n.dataset.ru) return false;
         if (s.q && !s.q.split(' ').every(function (w) { return n.dataset.q.indexOf(w) >= 0; })) return false;
-        // Однодневное — если оно в один из выбранных дней; долгое — если в один из них открыто (у деревень — дни из open_days).
+        // Однодневное – если оно в один из выбранных дней; долгое – если в один из них открыто (у деревень – дни из open_days).
         if (s.days) return s.days.some(function (x) { return n.dataset.long ? openOn(n, x) : n.dataset.start === x; });
         return true;
       };
@@ -773,7 +773,7 @@
       function sync() {
         all('#days .chip[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.v || (b === other && state.v.indexOf('x:') === 0))); });
         all('#opts .chip[data-k]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.k === state.kind)); });
-        // У каждой подборки — сколько событий будет, если её нажать (вместе с уже выбранным); где ноль — кнопка бледная.
+        // У каждой подборки – сколько событий будет, если её нажать (вместе с уже выбранным); где ноль – кнопка бледная.
         all('#opts .chip[data-c]').forEach(function (b) {
           var on = state.cs.indexOf(b.dataset.c) >= 0, s2 = Object.assign({}, state, { cs: on ? state.cs : state.cs.concat(b.dataset.c) });
           var n = items.filter(function (li) { return match(li, s2); }).length;
@@ -794,9 +794,9 @@
         tiles.forEach(function (t) { if (t.offsetParent) h = Math.max(h, t.getBoundingClientRect().height); });
         if (h) tiles.forEach(function (t) { t.style.minHeight = Math.ceil(h) + 'px'; });
       };
-      // Порядок: сначала приоритет из рабочей таблицы недели (1 — в первую очередь, 2 — интересно, 3 — дополнительно, DEC-W45),
-      // внутри приоритета — ближайшее. Уже идущее стоит как «сегодня» или как выбранный день;
-      // в один день — сначала однодневные по времени, потом долгие.
+      // Порядок: сначала приоритет из рабочей таблицы недели (1 – в первую очередь, 2 – интересно, 3 – дополнительно, DEC-W45),
+      // внутри приоритета – ближайшее. Уже идущее стоит как «сегодня» или как выбранный день;
+      // в один день – сначала однодневные по времени, потом долгие.
       var effDay = function (n) {
         var from = state.days ? state.days[0] : today, eff = n.dataset.start < from ? from : n.dataset.start;
         if (n.dataset.days) eff = n.dataset.days.split(' ').filter(function (x) { return x >= from; })[0] || n.dataset.end;
@@ -812,7 +812,7 @@
         if (state.v === 'we') return 'на выходные';
         return state.days[0] === today ? 'на сегодня' : state.days[0] === tomorrow ? 'на завтра' : 'на ' + dayLabel(state.days[0]);
       };
-      // Колонка даты (видна в облике-прототипе): день недели, число, месяц; у уже идущего долгого — «до» и дата конца.
+      // Колонка даты (видна в облике-прототипе): день недели, число, месяц; у уже идущего долгого – «до» и дата конца.
       var dayCol = function (n) {
         var box = n.querySelector('.ev-day'); if (!box) return;
         var x = n.dataset, iso = x.long && x.start <= today && !state.days ? x.end : effDay(n), pre;
@@ -828,7 +828,7 @@
         items.forEach(function (li) { list.appendChild(li); });
         var vis = items.filter(function (li) { return match(li, state); });
         if (!keep) shown = page();
-        // Под кнопкой осталось бы 1–2 плитки — показываем всё.
+        // Под кнопкой осталось бы 1–2 плитки – показываем всё.
         var limit = vis.length - shown <= 2 ? vis.length : shown;
         items.forEach(function (li) { li.hidden = true; });
         vis.forEach(function (li, i) { li.hidden = i >= limit; });
@@ -840,8 +840,8 @@
         if (LAYERS) { var hid = state.all || state.cs.length || state.q ? 0 : items.filter(function (li) { return match(li, Object.assign({}, state, { all: true })); }).length - vis.length;
           el('all').hidden = !hid || !more.hidden; el('all').textContent = 'Показать все события: ещё ' + hid; }
         el('count').textContent = vis.length + ' ' + plural(vis.length, 'событие', 'события', 'событий');
-        // «Главное»: первый приоритет по тем же фильтрам, ближайшее первым; без выбранного дня — на неделю вперёд.
-        // Если событий и так мало, подборка только повторила бы список — тогда её нет.
+        // «Главное»: первый приоритет по тем же фильтрам, ближайшее первым; без выбранного дня – на неделю вперёд.
+        // Если событий и так мало, подборка только повторила бы список – тогда её нет.
         if (!keep) {
           var horizon = plus(today, 7);
           var top = pcs.filter(function (n) { return match(n, state) && (state.days || effDay(n) <= horizon); })
@@ -855,7 +855,7 @@
         }
         equalize();
       }
-      // После смены фильтра результат должен быть виден: если начало результатов выше полосы фильтров или далеко внизу — прокручиваем к нему.
+      // После смены фильтра результат должен быть виден: если начало результатов выше полосы фильтров или далеко внизу – прокручиваем к нему.
       var reveal = function () {
         var fb = el('fbar').getBoundingClientRect().bottom, tgt = el('picks').hidden ? el('list-h').parentNode : el('picks');
         var y = tgt.getBoundingClientRect().top;
@@ -886,7 +886,7 @@
         var open = sRow.hidden;
         if (!open && qIn.value) { qIn.focus(); return; }  // со словом в поиске строка остаётся, значок просто ставит курсор
         sRow.hidden = !open; tbS.setAttribute('aria-expanded', String(open));
-        if (open) qIn.focus();  // строка поиска внутри прилипшей полосы — видна при любой прокрутке
+        if (open) qIn.focus();  // строка поиска внутри прилипшей полосы – видна при любой прокрутке
       });
 
       // «Дата»: свой календарь в пределах сезона (с сегодняшнего дня до конца последнего события).
@@ -922,7 +922,7 @@
       el('cal-g').addEventListener('click', function (e) {
         var b = e.target.closest('button[data-d]'); if (!b || b.disabled) return;
         var iso = b.dataset.d, inStrip = PERIODS['d:' + iso];
-        // День из ленты — нажимаем его; дальше двух недель — подпись «Другой даты» меняется на выбранный день.
+        // День из ленты – нажимаем его; дальше двух недель – подпись «Другой даты» меняется на выбранный день.
         other.querySelector('span').textContent = inStrip ? '' : dayLabel(iso);
         setDays(inStrip ? 'd:' + iso : 'x:' + iso, [iso]);
         var on = daysEl.querySelector('[aria-pressed="true"]'); if (on) { on.focus(); on.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
@@ -957,7 +957,7 @@
       }, 5 * 60 * 1000);
       var raf = 0;
       window.addEventListener('resize', function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(equalize); });
-      // Шрифты приходят позже первого расчёта — пересчитываем, когда они загрузятся.
+      // Шрифты приходят позже первого расчёта – пересчитываем, когда они загрузятся.
       if (document.fonts) { document.fonts.addEventListener('loadingdone', equalize); if (document.fonts.ready) document.fonts.ready.then(equalize); }
       window.addEventListener('load', equalize);
 
@@ -965,7 +965,7 @@
       var shade = el('shade'), last = null, cur = null, keepY = null;
       var toastT = 0;
       var toast = function (t) { var x = el('toast'); x.textContent = t; x.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { x.hidden = true; }, 2200); };
-      // «В эти дни рядом»: до четырёх событий в том же районе в тот же день (у долгого — сегодня или выбранный день).
+      // «В эти дни рядом»: до четырёх событий в том же районе в тот же день (у долгого – сегодня или выбранный день).
       function related(id) {
         var me = byId[id]; if (!me) return [];
         var reg = me.dataset.reg.split('|')[0], x = DATA[id];
@@ -1017,7 +1017,7 @@
         if (navigator.share) navigator.share({ title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
         else copy();
       });
-      // «В календарь»: файл .ics — его открывают календари iPhone, Android и Outlook.
+      // «В календарь»: файл .ics – его открывают календари iPhone, Android и Outlook.
       var pad = function (n) { return (n < 10 ? '0' : '') + n; };
       var icsEsc = function (t) { return String(t).replace(/\\/g, '\\\\').replace(/[,;]/g, function (c) { return '\\' + c; }).replace(/\n/g, '\\n'); };
       if (el('s-cal')) el('s-cal').addEventListener('click', function () {
@@ -1039,7 +1039,7 @@
       }
       document.addEventListener('click', function (e) {
         var a = e.target.closest('.ev, .pc'); if (!a) return; last = a;
-        // Ссылка на страницу события: обычный клик открывает карточку здесь же; Ctrl/Cmd/средняя кнопка — страницу в новой вкладке.
+        // Ссылка на страницу события: обычный клик открывает карточку здесь же; Ctrl/Cmd/средняя кнопка – страницу в новой вкладке.
         if (a.getAttribute('href').charAt(0) !== '#' && a.dataset.id && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) { e.preventDefault(); location.hash = a.dataset.id; }
       });
       el('s-close').addEventListener('click', close);

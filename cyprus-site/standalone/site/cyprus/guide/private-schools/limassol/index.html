@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
 <style>
     /* Статьи в облике сайта: известняк, чернила, медь и патина; узкий плакатный шрифт в заголовках, Onest в тексте.
-       Колонка текста ~68 знаков; шаги — крупными медными цифрами. */
+       Колонка текста ~68 знаков; шаги – крупными медными цифрами. */
     :root {
       color-scheme: light;
       --night: #F3F5F4; --card: #FFFFFF; --line: #D4DDD9; --text: #13263B; --muted: #566675; --copper: #A24F22; --patina: #1B6E62;
@@ -64,7 +64,7 @@
     .body strong { font-weight: 650; }
     .body a { color: var(--patina); text-underline-offset: 3px; text-decoration-thickness: 1px; }
     .body a:hover { text-decoration-thickness: 2px; }
-    /* «Коротко: весь путь» — оглавление шагов. */
+    /* «Коротко: весь путь» – оглавление шагов. */
     .body #steps + ol { list-style: none; counter-reset: s; padding: 14px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; gap: 2px; }
     .body #steps + ol li { counter-increment: s; display: grid; grid-template-columns: 30px minmax(0, 1fr); align-items: baseline; }
     .body #steps + ol li::before { content: counter(s); font: 700 1.4rem/1 var(--display); color: var(--copper); }
@@ -97,7 +97,7 @@
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
     .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
-    /* Каталог школ: плитки-строки, фильтр городов — как чипы афиши. */
+    /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
     .sch { max-width: 860px; margin: 0 auto; padding-top: 14px; }
     .lead { margin: 14px 0 0; color: var(--muted); max-width: 680px; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 0; }
@@ -161,7 +161,7 @@
     /* «Ещё школы / прокаты»: строки высотой ~40px, чтобы пальцем попадать в нужную (WEB-129). */
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; } .more a { display: block; padding: 9px 0; color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории – ссылками с числом, остальные – серым «скоро». */
     .guide { max-width: 860px; }
     .guide ~ footer, .sch ~ footer { max-width: 860px; }
     .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
@@ -177,7 +177,7 @@
     .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
     .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 </style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"ItemList","name":"Частные школы Лимассола","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"name":"American Academy Limassol","url":"https://citycompas.com/cyprus/guide/private-schools/american-academy-limassol/"},{"@type":"ListItem","position":2,"name":"Foley's School","url":"https://citycompas.com/cyprus/guide/private-schools/foleys-school/"},{"@type":"ListItem","position":3,"name":"Golden Oak Private School","url":"https://citycompas.com/cyprus/guide/private-schools/golden-oak-private-school/"},{"@type":"ListItem","position":4,"name":"ICan School","url":"https://citycompas.com/cyprus/guide/private-schools/ican-school/"},{"@type":"ListItem","position":5,"name":"IMS Private School","url":"https://citycompas.com/cyprus/guide/private-schools/ims-private-school/"},{"@type":"ListItem","position":6,"name":"Lighthouse Private School","url":"https://citycompas.com/cyprus/guide/private-schools/lighthouse-private-school/"},{"@type":"ListItem","position":7,"name":"Lycée franco-chypriote — Лимассол","url":"https://citycompas.com/cyprus/guide/private-schools/lycee-franco-chypriote-limassol/"},{"@type":"ListItem","position":8,"name":"Morfosis","url":"https://citycompas.com/cyprus/guide/private-schools/morfosis-limassol/"},{"@type":"ListItem","position":9,"name":"PASCAL Lemesos","url":"https://citycompas.com/cyprus/guide/private-schools/pascal-lemesos/"},{"@type":"ListItem","position":10,"name":"Silverline Private School","url":"https://citycompas.com/cyprus/guide/private-schools/silverline-private-school/"},{"@type":"ListItem","position":11,"name":"St Mary's School / Agia Maria","url":"https://citycompas.com/cyprus/guide/private-schools/st-marys-school-limassol/"},{"@type":"ListItem","position":12,"name":"The Grammar School Limassol","url":"https://citycompas.com/cyprus/guide/private-schools/grammar-school-limassol/"},{"@type":"ListItem","position":13,"name":"The Heritage Private School","url":"https://citycompas.com/cyprus/guide/private-schools/heritage-private-school/"},{"@type":"ListItem","position":14,"name":"The Island Private School","url":"https://citycompas.com/cyprus/guide/private-schools/island-private-school/"},{"@type":"ListItem","position":15,"name":"The Logos School of English Education","url":"https://citycompas.com/cyprus/guide/private-schools/logos-school/"},{"@type":"ListItem","position":16,"name":"Trinity Private School","url":"https://citycompas.com/cyprus/guide/private-schools/trinity-private-school/"},{"@type":"ListItem","position":17,"name":"То Крифо Схолио (Το Κρυφό Σχολειό)","url":"https://citycompas.com/cyprus/guide/private-schools/to-kryfo-scholeio/"},{"@type":"ListItem","position":18,"name":"Ученики Пифагора","url":"https://citycompas.com/cyprus/guide/private-schools/pupils-of-pythagoras/"},{"@type":"ListItem","position":19,"name":"Neo Study","url":"https://citycompas.com/cyprus/guide/private-schools/neo-study/"},{"@type":"ListItem","position":20,"name":"Крила / Wings","url":"https://citycompas.com/cyprus/guide/private-schools/krila-wings/"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Гид","item":"https://citycompas.com/cyprus/guide/"},{"@type":"ListItem","position":2,"name":"Частные школы","item":"https://citycompas.com/cyprus/guide/private-schools/"},{"@type":"ListItem","position":3,"name":"Частные школы Лимассола","item":"https://citycompas.com/cyprus/guide/private-schools/limassol/"}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"ItemList","name":"Частные школы Лимассола","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"name":"American Academy Limassol","url":"https://citycompas.com/cyprus/guide/private-schools/american-academy-limassol/"},{"@type":"ListItem","position":2,"name":"Foley's School","url":"https://citycompas.com/cyprus/guide/private-schools/foleys-school/"},{"@type":"ListItem","position":3,"name":"Golden Oak Private School","url":"https://citycompas.com/cyprus/guide/private-schools/golden-oak-private-school/"},{"@type":"ListItem","position":4,"name":"ICan School","url":"https://citycompas.com/cyprus/guide/private-schools/ican-school/"},{"@type":"ListItem","position":5,"name":"IMS Private School","url":"https://citycompas.com/cyprus/guide/private-schools/ims-private-school/"},{"@type":"ListItem","position":6,"name":"Lighthouse Private School","url":"https://citycompas.com/cyprus/guide/private-schools/lighthouse-private-school/"},{"@type":"ListItem","position":7,"name":"Lycée franco-chypriote – Лимассол","url":"https://citycompas.com/cyprus/guide/private-schools/lycee-franco-chypriote-limassol/"},{"@type":"ListItem","position":8,"name":"Morfosis","url":"https://citycompas.com/cyprus/guide/private-schools/morfosis-limassol/"},{"@type":"ListItem","position":9,"name":"PASCAL Lemesos","url":"https://citycompas.com/cyprus/guide/private-schools/pascal-lemesos/"},{"@type":"ListItem","position":10,"name":"Silverline Private School","url":"https://citycompas.com/cyprus/guide/private-schools/silverline-private-school/"},{"@type":"ListItem","position":11,"name":"St Mary's School / Agia Maria","url":"https://citycompas.com/cyprus/guide/private-schools/st-marys-school-limassol/"},{"@type":"ListItem","position":12,"name":"The Grammar School Limassol","url":"https://citycompas.com/cyprus/guide/private-schools/grammar-school-limassol/"},{"@type":"ListItem","position":13,"name":"The Heritage Private School","url":"https://citycompas.com/cyprus/guide/private-schools/heritage-private-school/"},{"@type":"ListItem","position":14,"name":"The Island Private School","url":"https://citycompas.com/cyprus/guide/private-schools/island-private-school/"},{"@type":"ListItem","position":15,"name":"The Logos School of English Education","url":"https://citycompas.com/cyprus/guide/private-schools/logos-school/"},{"@type":"ListItem","position":16,"name":"Trinity Private School","url":"https://citycompas.com/cyprus/guide/private-schools/trinity-private-school/"},{"@type":"ListItem","position":17,"name":"То Крифо Схолио (Το Κρυφό Σχολειό)","url":"https://citycompas.com/cyprus/guide/private-schools/to-kryfo-scholeio/"},{"@type":"ListItem","position":18,"name":"Ученики Пифагора","url":"https://citycompas.com/cyprus/guide/private-schools/pupils-of-pythagoras/"},{"@type":"ListItem","position":19,"name":"Neo Study","url":"https://citycompas.com/cyprus/guide/private-schools/neo-study/"},{"@type":"ListItem","position":20,"name":"Крила / Wings","url":"https://citycompas.com/cyprus/guide/private-schools/krila-wings/"}]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Гид","item":"https://citycompas.com/cyprus/guide/"},{"@type":"ListItem","position":2,"name":"Частные школы","item":"https://citycompas.com/cyprus/guide/private-schools/"},{"@type":"ListItem","position":3,"name":"Частные школы Лимассола","item":"https://citycompas.com/cyprus/guide/private-schools/limassol/"}]}]</script>
 <link rel="alternate" hreflang="ru" href="https://citycompas.com/cyprus/guide/private-schools/limassol/"><link rel="alternate" hreflang="en" href="https://citycompas.com/en/cyprus/guide/private-schools/limassol/"><link rel="alternate" hreflang="x-default" href="https://citycompas.com/cyprus/guide/private-schools/limassol/">
 </head>
 <body>
@@ -189,7 +189,7 @@
   <main class="sch">
     <p class="crumb"><a href="/cyprus/guide/">Гид</a> · Образование</p>
     <h1>Частные школы Лимассола</h1>
-    <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа — реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы — ссылки на источники. Метка «Отзыв автора» — у школ, где в карточке есть личные впечатления автора City Compas.</p>
+    <p class="lead">47 школ и кампусов: программа, возраст, язык обучения и плата на 2026/27. Основа – реестры Министерства образования, официальные сайты и тарифы школ, инспекции и экзаменационные данные; у каждой школы – ссылки на источники. Метка «Отзыв автора» – у школ, где в карточке есть личные впечатления автора City Compas.</p>
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>47</small></button>
       <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>20</small></button>
@@ -209,35 +209,35 @@
       <li data-city="limassol" data-amin="2" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="5250" data-fmax="9750"><a href="/cyprus/guide/private-schools/american-academy-limassol/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/american-academy-limassol.png" alt="" width="40" height="40" loading="lazy"><b>American Academy Limassol</b></span><span class="fee">€5 250–9 750 <small>в год</small></span></span>
         <span class="where">Лимассол · 2–18 лет · пансион</span>
-        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="7500" data-fmax="12600"><a href="/cyprus/guide/private-schools/foleys-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/foleys-school.png" alt="" width="40" height="40" loading="lazy"><b>Foley&#39;s School</b></span><span class="fee">€7 500–12 600 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="11" data-prog="british montessori" data-lang="en" data-fmin="6050" data-fmax="7700"><a href="/cyprus/guide/private-schools/golden-oak-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/golden-oak-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Golden Oak Private School</b></span><span class="fee">€6 050–7 700 <small>в год</small></span></span>
         <span class="where">Лимассол, Агиос Афанасиос · 3–11 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">Монтессори</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="british" data-lang="en" data-fmin="12000" data-fmax="13950"><a href="/cyprus/guide/private-schools/ican-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/ican-school.png" alt="" width="40" height="40" loading="lazy"><b>ICan School</b></span><span class="fee">€1 200–1 395 в месяц</span></span>
         <span class="where">Лимассол · 6–12 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="14" data-amax="18" data-prog="british" data-lang="en" data-fmin="11500" data-fmax="11500"><a href="/cyprus/guide/private-schools/ims-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/ims-private-school.png" alt="" width="40" height="40" loading="lazy"><b>IMS Private School</b></span><span class="fee">€11 500 <small>в год</small></span></span>
         <span class="where">Лимассол · 14–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="14" data-prog="british" data-lang="en" data-fmin="6000" data-fmax="9500"><a href="/cyprus/guide/private-schools/lighthouse-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/lighthouse-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Lighthouse Private School</b></span><span class="fee">€600–950 в месяц</span></span>
         <span class="where">Лимассол, Агия Фила · 4–14 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="11" data-prog="french" data-lang="fr" data-fmin="4305" data-fmax="5460"><a href="/cyprus/guide/private-schools/lycee-franco-chypriote-limassol/">
-        <span class="top"><span class="nmw"><span class="lg mono" style="background:#AD2E68;width:40px;height:40px" aria-hidden="true">LЛ</span><b>Lycée franco-chypriote — Лимассол</b></span><span class="fee">€4 305–5 460 <small>в год</small></span></span>
+        <span class="top"><span class="nmw"><span class="lg mono" style="background:#AD2E68;width:40px;height:40px" aria-hidden="true">LЛ</span><b>Lycée franco-chypriote – Лимассол</b></span><span class="fee">€4 305–5 460 <small>в год</small></span></span>
         <span class="where">Лимассол · 3–11 лет</span>
         <span class="pills"><span class="pill">Французская</span></span>
       </a></li>
@@ -249,12 +249,12 @@
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british ib greek" data-lang="en el" data-fmin="8050" data-fmax="13300"><a href="/cyprus/guide/private-schools/pascal-lemesos/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/pascal.png" alt="" width="40" height="40" loading="lazy"><b>PASCAL Lemesos</b></span><span class="fee">€8 050–13 300 <small>в год</small></span></span>
         <span class="where">Лимассол, Агия Фила · 3–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="pill">IB</span><span class="pill">Греческая</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="18" data-prog="british" data-lang="en" data-fmin="5961" data-fmax="9248"><a href="/cyprus/guide/private-schools/silverline-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/silverline-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Silverline Private School</b></span><span class="fee">€5 961–9 248 <small>в год</small></span></span>
         <span class="where">Лимассол, Трахони · 3–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="british greek" data-lang="en el" data-fmin="3300" data-fmax="9300"><a href="/cyprus/guide/private-schools/st-marys-school-limassol/">
         <span class="top"><span class="nmw"><span class="lg mono" style="background:#1F5FA3;width:40px;height:40px" aria-hidden="true">SM</span><b>St Mary&#39;s School / Agia Maria</b></span><span class="fee long">начальная €2 600–3 100 за четверть, средняя €3 300–3 600</span></span>
@@ -264,17 +264,17 @@
       <li data-city="limassol" data-amin="4" data-amax="18" data-prog="british" data-lang="en" data-fmin="5450" data-fmax="10650"><a href="/cyprus/guide/private-schools/grammar-school-limassol/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/grammar-school-limassol.png" alt="" width="40" height="40" loading="lazy"><b>The Grammar School Limassol</b></span><span class="fee">€5 450–10 650 <small>в год</small></span></span>
         <span class="where">Лимассол, Панфея · 4–18 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="2" data-amax="19" data-prog="british" data-lang="en" data-fmin="7020" data-fmax="13200"><a href="/cyprus/guide/private-schools/heritage-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/heritage-private-school.png" alt="" width="40" height="40" loading="lazy"><b>The Heritage Private School</b></span><span class="fee">€7 020–13 200 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 2–19 лет</span>
-        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">Британская</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="3" data-amax="19" data-prog="ib montessori" data-lang="en" data-fmin="9650" data-fmax="18550"><a href="/cyprus/guide/private-schools/island-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/island-private-school.png" alt="" width="40" height="40" loading="lazy"><b>The Island Private School</b></span><span class="fee long">€9 650–18 550 <small>в год</small></span></span>
         <span class="where">Лимассол, Палодия · 3–19 лет · пансион</span>
-        <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">IB</span><span class="pill">Монтессори</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="4" data-amax="19" data-prog="british" data-lang="en" data-fmin="5391" data-fmax="7833"><a href="/cyprus/guide/private-schools/logos-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/logos-school.png" alt="" width="40" height="40" loading="lazy"><b>The Logos School of English Education</b></span><span class="fee">€5 391–7 833 <small>в год</small></span></span>
@@ -284,7 +284,7 @@
       <li data-city="limassol" data-amin="6" data-amax="18" data-prog="ib" data-lang="en ru" data-fmin="16000" data-fmax="17500"><a href="/cyprus/guide/private-schools/trinity-private-school/">
         <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/trinity-private-school.png" alt="" width="40" height="40" loading="lazy"><b>Trinity Private School</b></span><span class="fee long">€1 600–1 750 в месяц</span></span>
         <span class="where">Лимассол · 6–18 лет</span>
-        <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag" title="В карточке — впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
+        <span class="pills"><span class="pill">IB</span><span class="lng">на английском и русском</span><span class="tag" title="В карточке – впечатления автора City Compas, который выбирал школу для дочери">Отзыв автора</span></span>
       </a></li>
       <li data-city="limassol" data-amin="6" data-amax="12" data-prog="greek" data-lang="el" data-fmin="3550" data-fmax="4000"><a href="/cyprus/guide/private-schools/to-kryfo-scholeio/">
         <span class="top"><span class="nmw"><span class="lg mono" style="background:#AD2E68;width:40px;height:40px" aria-hidden="true">ТК</span><b>То Крифо Схолио (Το Κρυφό Σχολειό)</b></span><span class="fee">€3 550–4 000 <small>в год</small></span></span>
@@ -332,7 +332,7 @@
         <span class="pills"><span class="lng">на английском</span></span>
       </a></li>
       <li data-city="nicosia" data-amin="3" data-amax="18" data-prog="french" data-lang="el fr" data-fmin="4305" data-fmax="7298"><a href="/cyprus/guide/private-schools/lycee-franco-chypriote-nicosia/">
-        <span class="top"><span class="nmw"><span class="lg mono" style="background:#AD2E68;width:40px;height:40px" aria-hidden="true">LН</span><b>Lycée franco-chypriote — Никосия</b></span><span class="fee">€4 305–7 298 <small>в год</small></span></span>
+        <span class="top"><span class="nmw"><span class="lg mono" style="background:#AD2E68;width:40px;height:40px" aria-hidden="true">LН</span><b>Lycée franco-chypriote – Никосия</b></span><span class="fee">€4 305–7 298 <small>в год</small></span></span>
         <span class="where">Никосия, Аглантзия · 3–18 лет</span>
         <span class="pills"><span class="pill">Французская</span><span class="lng">на греческом и французском</span></span>
       </a></li>
@@ -427,7 +427,7 @@
         <span class="pills"><span class="pill">Британская</span></span>
       </a></li>
       <li data-city="paphos" data-amin="6" data-amax="18" data-prog="russian" data-lang="ru" data-fmin="4950" data-fmax="7150"><a href="/cyprus/guide/private-schools/morfosis-paphos/">
-        <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis — Пафос</b></span><span class="fee long">€495–715 в месяц</span></span>
+        <span class="top"><span class="nmw"><img class="lg" src="/cyprus/guide/private-schools/logos/morfosis.png" alt="" width="40" height="40" loading="lazy"><b>Morfosis – Пафос</b></span><span class="fee long">€495–715 в месяц</span></span>
         <span class="where">Пафос · 6–18 лет</span>
         <span class="pills"><span class="pill">Российская</span><span class="tag warn">Нет в реестре школ</span></span>
       </a></li>
@@ -442,13 +442,13 @@
         <span class="pills"><span class="pill">Британская</span><span class="pill">Греческая</span></span>
       </a></li>
     </ul>
-    <p class="empty" id="empty" hidden>Таких школ в каталоге нет — попробуйте убрать один из фильтров.</p>
+    <p class="empty" id="empty" hidden>Таких школ в каталоге нет – попробуйте убрать один из фильтров.</p>
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как сравнивать школы</h2>
-      <p><b>Стоимость.</b> Суммы даны за конкретный учебный год и ступень. В фильтре по цене каждая школа стоит в одной группе — по плате за самый дорогой класс. Первый счёт может включать вступительный тест, регистрационный сбор и депозит. Питание, автобус, форма, учебники, поддержка и внешние экзамены часто оплачиваются отдельно. Плату всех частных школ по классам публикует <a href="https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html" target="_blank" rel="noopener">Министерство образования</a>.</p>
-      <p><b>Поступление.</b> Экзамены для перехода из кипрского 6 класса в первый класс средней школы на 2027/28 — с 27 февраля по 13 марта 2027 года, зачисление 17–19 марта (<a href="https://enimerosi.moec.gov.cy/archeia/1/ypp20850a" target="_blank" rel="noopener">календарь министерства</a>). В другие классы школы принимают по своим срокам и при наличии мест.</p>
+      <p><b>Стоимость.</b> Суммы даны за конкретный учебный год и ступень. В фильтре по цене каждая школа стоит в одной группе – по плате за самый дорогой класс. Первый счёт может включать вступительный тест, регистрационный сбор и депозит. Питание, автобус, форма, учебники, поддержка и внешние экзамены часто оплачиваются отдельно. Плату всех частных школ по классам публикует <a href="https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html" target="_blank" rel="noopener">Министерство образования</a>.</p>
+      <p><b>Поступление.</b> Экзамены для перехода из кипрского 6 класса в первый класс средней школы на 2027/28 – с 27 февраля по 13 марта 2027 года, зачисление 17–19 марта (<a href="https://enimerosi.moec.gov.cy/archeia/1/ypp20850a" target="_blank" rel="noopener">календарь министерства</a>). В другие классы школы принимают по своим срокам и при наличии мест.</p>
       <p><b>Реестр.</b> Частная школа работает только с разрешения министерства: <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_dimotiki.pdf" target="_blank" rel="noopener">реестр начальных школ</a>, <a href="https://archeia.moec.gov.cy/mc/360/el_idiotika_mesi_geniki.pdf" target="_blank" rel="noopener">реестр средних школ</a>. Организации, которых в реестре нет, отмечены отдельно.</p>
-      <p><b>Отзывы и результаты.</b> Оценки приведены с площадкой и числом отзывов, если оно известно. Анонимные истории передают опыт их авторов, награды и поступления — достижения отдельных учеников. Единого независимого рейтинга школ Кипра с сопоставимыми данными нет.</p>
+      <p><b>Отзывы и результаты.</b> Оценки приведены с площадкой и числом отзывов, если оно известно. Анонимные истории передают опыт их авторов, награды и поступления – достижения отдельных учеников. Единого независимого рейтинга школ Кипра с сопоставимыми данными нет.</p>
     </section>
     <p class="cities">Частные школы по городам: <a href="/cyprus/guide/private-schools/limassol/">Лимассол</a> · <a href="/cyprus/guide/private-schools/nicosia/">Никосия</a> · <a href="/cyprus/guide/private-schools/larnaca/">Ларнака</a> · <a href="/cyprus/guide/private-schools/paphos/">Пафос</a></p>
   </main>

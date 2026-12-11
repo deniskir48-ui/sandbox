@@ -1771,6 +1771,21 @@ if (BIG.length) {
   } })(path.join(SITE_DIR, 'en'));
   console.log(`hreflang: ${n} пар RU / EN`);
 }
+// Без длинных тире (правило владельца): на всех страницах (текст, данные карточек в скрипте, разметка) «—» заменяется коротким «–»;
+// исходные файлы (таблицы, карточки) остаются как есть, поэтому новые тексты исправляются сами при каждой сборке.
+{
+  let n = 0;
+  (function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = path.join(dir, e.name);
+    if (e.isDirectory()) { walk(f); continue; }
+    if (!e.name.endsWith('.html')) continue;
+    const h = fs.readFileSync(f, 'utf8');
+    if (!h.includes('—')) continue;
+    const out = h.replaceAll('—', '–');
+    if (out !== h) { fs.writeFileSync(f, out); n++; }
+  } })(SITE_DIR);
+  console.log(`длинные тире заменены на коротком в ${n} страницах`);
+}
 // Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
 // Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
 const pages = [];
