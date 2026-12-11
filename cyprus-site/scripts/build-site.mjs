@@ -1786,6 +1786,34 @@ if (BIG.length) {
   } })(SITE_DIR);
   console.log(`длинные тире заменены на коротком в ${n} страницах`);
 }
+// Узкие телефоны (320–400px): вкладки верхней полосы не помещались и заходили на значок сайта — чуть меньше шрифт и отступы на всех страницах.
+{
+  const NARROW = '<style>@media (max-width:400px){.topbar .tabs{gap:1px}.topbar .tabs a{padding-left:6px!important;padding-right:6px!important;font-size:.78rem!important}.topbar .lang{min-width:32px!important;padding-left:5px!important;padding-right:5px!important}}@media (max-width:340px){.topbar .tabs a{padding-left:3px!important;padding-right:3px!important;font-size:.7rem!important}}</style>';
+  (function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = path.join(dir, e.name);
+    if (e.isDirectory()) { walk(f); continue; }
+    if (!e.name.endsWith('.html')) continue;
+    const h = fs.readFileSync(f, 'utf8');
+    if (h.includes('class="topbar"') && !h.includes('max-width:400px){.topbar .tabs')) fs.writeFileSync(f, h.replace('</head>', `${NARROW}\n</head>`));
+  } })(SITE_DIR);
+}
+// Картинки-превью английских страниц (WEB-130): ближайшая og.png из static/en/… по пути страницы (раздел, затем выше до /en/).
+{
+  const EN_DIR = path.join(SITE_DIR, 'en');
+  let n = 0;
+  (function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = path.join(dir, e.name);
+    if (e.isDirectory()) { walk(f); continue; }
+    if (e.name !== 'index.html') continue;
+    let d = dir, og = null;
+    while (d.startsWith(EN_DIR)) { if (fs.existsSync(path.join(d, 'og.png'))) { og = d; break; } d = path.dirname(d); }
+    if (!og) continue;
+    const url = `${SITE_URL}/${path.relative(SITE_DIR, og).split(path.sep).join('/')}/og.png`;
+    const h = fs.readFileSync(f, 'utf8'), out = h.replace(/(<meta property="og:image" content=")[^"]*(")/, `$1${url}$2`);
+    if (out !== h) { fs.writeFileSync(f, out); n++; }
+  } })(EN_DIR);
+  console.log(`английские картинки-превью: ${n} страниц`);
+}
 // Карта сайта для Google Search Console и Яндекс Вебмастера (DEC-W81): все страницы index.html, кроме 404; robots.txt со ссылкой на неё.
 // Cloudflare добавляет к robots.txt свои строки о контенте, индексацию это не запрещает.
 const pages = [];
