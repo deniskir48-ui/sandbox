@@ -1,24 +1,24 @@
 title: 'Рождественский грузовик Coca-Cola: маршрут 2026'
 source: Расписание прислал владелец 12.12.2026 (анонс маршрута)
 checked: '2026-12-12'
-geo: 'Координаты по OpenStreetMap (Nominatim) и адресам с сайтов магазинов, 12.12.2026. approx: true — точный адрес не найден, точка в районе или городе из расписания.'
+geo: 'Координаты по OpenStreetMap (Nominatim, Photon) и адресам: с сайтов магазинов и от владельца 12.12.2026 (Gazebo Mare, Barleys, MAS Mikropolis, Lysiotis, Karseras, Papa Johns). approx: true — дом на карте не найден, точка на улице или в посёлке; ссылка «Карта» ведёт по адресу.'
 days:
 - date: '2026-12-17'
   stops:
-  - venue: Gazebo
+  - venue: Gazebo Mare
     area: Лимассол
     area_en: Limassol
     time: 16:00–16:30
-    lat: 34.6693
-    lon: 33.0385
-    approx: true
+    lat: 34.66963
+    lon: 33.04022
+    address: 'Limassol Marina, Limassol'
   - venue: Barleys Bar & Lounge
     area: Лимассол
     area_en: Limassol
     time: 17:00–17:30
-    lat: 34.697
-    lon: 33.093
-    approx: true
+    lat: 34.6998
+    lon: 33.1
+    address: "Vasileos Georgiou A' 107, Germasogeia 4048"
   - venue: Rio Bravo Saloon
     area: Лимассол
     area_en: Limassol
@@ -49,9 +49,9 @@ days:
     area: Палиометохо
     area_en: Paliometoho
     time: 16:00–17:30
-    lat: 35.1247
-    lon: 33.1917
-    approx: true
+    lat: 35.13291
+    lon: 33.20288
+    address: 'Archiepiskopou Makariou III 87, Palaiometocho 2682'
   - venue: Alphamega Hypermarket
     area: Энгоми, Никосия
     area_en: Engomi, Nicosia
@@ -123,19 +123,19 @@ days:
 - date: '2026-12-27'
   stops:
   - venue: Lysiotis Hypermarket
-    area: Лимассол
-    area_en: Limassol
+    area: Эпископи, Лимассол
+    area_en: Episkopi, Limassol
     time: 16:00–17:00
-    lat: 34.6853
-    lon: 33.0333
-    approx: true
+    lat: 34.66829
+    lon: 32.90558
+    address: 'MW94+868 Episkopi'
   - venue: MAS Karseras Hypermarket
     area: Лимассол
     area_en: Limassol
     time: 17:30–18:30
-    lat: 34.6975
-    lon: 33.0115
-    approx: true
+    lat: 34.6865
+    lon: 33.0275
+    address: 'Le Corbusier 47, Limassol'
   - venue: Sklavenitis Hypermarket (Columbia)
     area: Гермасойя, Лимассол
     area_en: Germasogeia, Limassol
@@ -158,13 +158,15 @@ days:
     lat: 34.98228
     lon: 33.65586
     approx: true
+    address: 'Aphrodite 2, Oroklini 7041'
   - venue: Papa Johns
     area: Дали
     area_en: Dali
     time: 14:00–14:30
-    lat: 35.02257
-    lon: 33.42181
+    lat: 35.01889
+    lon: 33.41605
     approx: true
+    address: 'Chalkanoros 47A, Dali 2540'
 - date: '2026-12-30'
   stops:
   - venue: Paramythoupoli

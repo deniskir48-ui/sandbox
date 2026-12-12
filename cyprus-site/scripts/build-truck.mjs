@@ -16,7 +16,7 @@ const MON = { ru: ['января', 'февраля', 'марта', 'апреля
 export function loadTruck() { return fs.existsSync(SRC) ? yaml.load(fs.readFileSync(SRC, 'utf8')) : null; }
 
 function truckMap(T, EN, esc) {
-  const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.area_en}, Cyprus`)}`;
+  const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.address ?? s.area_en}, Cyprus`)}`;
   const daysJs = JSON.stringify(T.days.map((d) => ({ d: d.date, s: d.stops.map((s) => ({ p: [s.lon, s.lat], a: s.approx ? 1 : 0, t: s.time, v: EN ? s.venue_en ?? s.venue : s.venue, r: EN ? s.area_en : s.area, u: mapUrl(s) })) })));
   const WD = EN ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] : ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
   const chips = T.days.map((d) => `<button type="button" class="tchip" data-date="${d.date}"><small>${WD[new Date(`${d.date}T12:00:00Z`).getUTCDay()]}</small>${+d.date.slice(8)}</button>`).join('');
@@ -26,7 +26,7 @@ function truckMap(T, EN, esc) {
     <div class="tbox" id="tbox" aria-label="${EN ? 'Truck route map for the selected day' : 'Карта маршрута грузовика в выбранный день'}"></div>
     <figcaption class="tcap" id="tcap" aria-live="polite"></figcaption>
     <ol class="tlist" id="tlist"></ol>
-    <p class="tsrc">${EN ? '≈ exact address not found, the point is in the area from the schedule. Points: OpenStreetMap and store websites. Map: OpenFreeMap, © OpenStreetMap contributors.' : '≈ точный адрес не нашли, точка стоит в районе из расписания. Точки: OpenStreetMap и сайты магазинов. Карта: OpenFreeMap, © участники OpenStreetMap.'}</p>
+    <p class="tsrc">${EN ? '<span id="tapx">≈ approximate point: the building is not on the map, the “Map” link goes to the exact address. </span>Points: OpenStreetMap and store websites. Map: OpenFreeMap, © OpenStreetMap contributors.' : '<span id="tapx">≈ точка примерная: дома нет на карте, ссылка «Карта» ведёт по точному адресу. </span>Точки: OpenStreetMap и сайты магазинов. Карта: OpenFreeMap, © участники OpenStreetMap.'}</p>
     <template id="ttruck">${truck}</template>
   </figure>
 <script>(function () {
@@ -48,6 +48,7 @@ function truckMap(T, EN, esc) {
     var s = stops(date), d = new Date(date + 'T12:00:00Z'), wd = WDL[d.getUTCDay()];
     cap.innerHTML = '<b>' + (date === today ? (EN ? 'Today' : 'Сегодня') : wd.charAt(0).toUpperCase() + wd.slice(1) + ', ' + d.getUTCDate() + (EN ? ' December' : ' декабря')) + '</b> · ' + s.length + ' ' + plural(s.length) + ', ' + s[0].t.split('–')[0] + '–' + s[s.length - 1].t.split('–')[1];
     list.innerHTML = s.map(function (x, i) { return '<li data-i="' + i + '"><span class="n' + (x.a ? ' ap' : '') + '">' + (i + 1) + '</span><span class="tm">' + esc(x.t) + '</span><span class="v"><b>' + esc(x.v) + '</b> · ' + esc(x.r) + (x.a ? ' <abbr title="' + (EN ? 'approximate point' : 'точка примерная') + '">≈</abbr>' : '') + '</span><a href="' + x.u + '" target="_blank" rel="noopener">' + (EN ? 'Map' : 'Карта') + ' ↗</a></li>'; }).join('');
+    document.getElementById('tapx').hidden = !s.some(function (x) { return x.a; });
     list.querySelectorAll('li').forEach(function (li) { li.addEventListener('click', function (e) { if (e.target.tagName === 'A') return; var i = +li.dataset.i; mark(i); if (M) M.easeTo({ center: stops(cur)[i].p, zoom: Math.max(M.getZoom(), 15.5), duration: still ? 0 : 700 }); }); });
   }
   function declutter() { // близкие номера на экране разводим в стороны, чтобы не слипались
@@ -153,7 +154,7 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .tsrc { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }` });
   const d = (iso) => new Date(`${iso}T12:00:00Z`);
   const dayTitle = (iso) => `${EN ? `${WD.en[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.en[d(iso).getUTCMonth()]}` : `${WD.ru[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.ru[d(iso).getUTCMonth()]}`}`;
-  const map = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.area_en}, Cyprus`)}`;
+  const map = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.address ?? s.area_en}, Cyprus`)}`;
   const n = T.days.reduce((k, x) => k + x.stops.length, 0), first = T.days[0].date, last = T.days[T.days.length - 1].date;
   const url = `${SITE_URL}${P}`, s0 = shell(X, false);
   const page = `${head({ title: t('Рождественский грузовик Coca-Cola на Кипре 2026: маршрут и остановки', 'Coca-Cola Christmas truck in Cyprus 2026: route and stops'),
