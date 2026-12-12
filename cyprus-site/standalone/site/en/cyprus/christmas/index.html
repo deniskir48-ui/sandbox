@@ -296,12 +296,13 @@
 
     
     .evs { grid-template-columns: minmax(0, 1fr); gap: 0; grid-auto-rows: auto; border-top: 1px solid var(--line); }
-    @media (min-width: 640px) { .evs { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; } }
+    @media (min-width: 640px) { .evs { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; } }
     @media (min-width: 900px) { .evs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    .ev { min-height: 0 !important; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 0 14px; align-items: start; padding: 14px 4px 15px 0;
+    .ev { min-height: 0 !important; display: grid; grid-template-columns: 58px minmax(0, 1fr); gap: 0 14px; align-items: start; padding: 14px 14px 15px 12px;
       background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; transition: background .15s; }
     .ev:hover { background: var(--card); border-color: var(--line); }
-    .ev-day { grid-row: 1 / span 2; display: grid; justify-items: start; line-height: 1; font-family: var(--display); color: var(--text); }
+    
+    .ev-day { grid-row: 1 / span 2; display: grid; justify-items: center; line-height: 1; font-family: var(--display); color: var(--text); }
     .ev-day small { font-family: "Onest", system-ui, sans-serif; font-size: .74rem; font-weight: 600; color: var(--muted); }
     .ev-day small.we { color: var(--copper); }
     .ev-day b { font-size: 2.6rem; font-weight: 700; letter-spacing: -.02em; font-variant-numeric: tabular-nums; margin: 1px 0 2px; }
