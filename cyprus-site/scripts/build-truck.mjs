@@ -50,11 +50,12 @@ function truckMap(T, EN, esc) {
     list.innerHTML = s.map(function (x, i) { return '<li data-i="' + i + '"><span class="n b' + (i % 3) + '">' + (i + 1) + '</span><span class="tm">' + esc(x.t) + '</span><span class="v"><b>' + esc(x.v) + '</b> · ' + esc(x.r) + '</span><a href="' + x.u + '" target="_blank" rel="noopener">' + (EN ? 'Map' : 'Карта') + ' ↗</a></li>'; }).join('');
     list.querySelectorAll('li').forEach(function (li) { li.addEventListener('click', function (e) { if (e.target.tagName === 'A') return; var i = +li.dataset.i; mark(i); if (M) M.easeTo({ center: stops(cur)[i].p, zoom: Math.max(M.getZoom(), 17), duration: still ? 0 : 700 }); }); });
   }
-  function render() { // остановки ближе 34 px на экране — один шар на их общем месте с номерами «3·4»; приблизишь — разойдутся
+  function render() { // остановки ближе 17 px на экране — один шар на их общем месте с номерами «3·4»; приблизишь — разойдутся
     pins.forEach(function (p) { p.remove(); }); pins = []; groups = []; if (!cs.length) return;
     var pt = cs.map(function (x) { return M.project(x.p); }), used = [];
     cs.forEach(function (x, k) { if (used[k]) return; var g = [k]; used[k] = 1;
-      for (var j = k + 1; j < cs.length; j++) if (!used[j] && g.some(function (m) { return Math.hypot(pt[m].x - pt[j].x, pt[m].y - pt[j].y) < 34; })) { g.push(j); used[j] = 1; }
+      for (var grow = true; grow;) { grow = false; for (var j = k + 1; j < cs.length; j++) if (!used[j] && g.some(function (m) { return Math.hypot(pt[m].x - pt[j].x, pt[m].y - pt[j].y) < 17; })) { g.push(j); used[j] = 1; grow = true; } }
+      g.sort(function (x, y) { return x - y; });
       groups.push(g); });
     groups.forEach(function (g) {
       var lng = 0, lat = 0; g.forEach(function (k) { lng += cs[k].p[0]; lat += cs[k].p[1]; }); lng /= g.length; lat /= g.length;
@@ -142,15 +143,15 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .tmap { margin: 22px 0 8px; }
     .tbox { height: 420px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; } .tbox[hidden] { display: none; }
     @media (max-width: 520px) { .tbox { height: 360px; } }
-    .tpin { width: 32px; height: 32px; border: 0; padding: 0; background: none; cursor: pointer; z-index: 2; } .tpin.on { z-index: 3; }
-    .tpin .ball { position: relative; width: 32px; height: 32px; border-radius: 50%; color: #fff; font: 800 14px/1 var(--body); display: grid; place-items: center;
-      background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .75) 0 3px, rgba(255, 255, 255, 0) 8px), var(--ball); box-shadow: inset -4px -5px 8px rgba(0, 0, 0, .22), 0 3px 6px rgba(19, 38, 59, .35); }
-    .tpin i { position: absolute; left: 50%; top: -7px; width: 12px; height: 7px; margin-left: -6px; border-radius: 2px 2px 1px 1px; background: linear-gradient(90deg, #B8860B, #F6D365 45%, #B8860B); }
-    .tpin i::before { content: ""; position: absolute; left: 50%; top: -6px; width: 7px; height: 7px; margin-left: -3.5px; border: 1.8px solid #B8860B; border-radius: 50%; }
+    .tpin { width: 22px; height: 22px; border: 0; padding: 0; background: none; cursor: pointer; z-index: 2; } .tpin.on { z-index: 3; }
+    .tpin .ball { position: relative; width: 22px; height: 22px; border-radius: 50%; color: #fff; font: 800 11px/1 var(--body); display: grid; place-items: center;
+      background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .75) 0 2px, rgba(255, 255, 255, 0) 6px), var(--ball); box-shadow: inset -3px -3px 5px rgba(0, 0, 0, .22), 0 2px 4px rgba(19, 38, 59, .35); }
+    .tpin i { position: absolute; left: 50%; top: -5px; width: 9px; height: 5px; margin-left: -4.5px; border-radius: 2px 2px 1px 1px; background: linear-gradient(90deg, #B8860B, #F6D365 45%, #B8860B); }
+    .tpin i::before { content: ""; position: absolute; left: 50%; top: -5px; width: 5px; height: 5px; margin-left: -2.5px; border: 1.5px solid #B8860B; border-radius: 50%; }
     .tpin span { position: relative; text-shadow: 0 1px 1px rgba(0, 0, 0, .35); }
-    .tpin.multi { width: auto; } .tpin.multi .ball { width: auto; min-width: 32px; padding: 0 9px; border-radius: 16px; }
+    .tpin.multi { width: auto; } .tpin.multi .ball { width: auto; min-width: 22px; padding: 0 6px; border-radius: 11px; }
     .b0 { --ball: #C8102E; } .b1 { --ball: #1E7A4C; } .b2 { --ball: #D9A21B; }
-    .tpin.on .ball { box-shadow: inset -4px -5px 8px rgba(0, 0, 0, .22), 0 0 0 3px #fff, 0 0 14px 5px rgba(246, 211, 101, .95); animation: tswing 1.6s ease-in-out infinite; transform-origin: 50% -10px; }
+    .tpin.on .ball { box-shadow: inset -3px -3px 5px rgba(0, 0, 0, .22), 0 0 0 2px #fff, 0 0 10px 4px rgba(246, 211, 101, .95); animation: tswing 1.6s ease-in-out infinite; transform-origin: 50% -10px; }
     @keyframes tswing { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
     @media (prefers-reduced-motion: reduce) { .tpin.on .ball { animation: none; } }
     .ttruck { pointer-events: none; transition: opacity .3s; filter: drop-shadow(0 3px 3px rgba(19, 38, 59, .3)); z-index: 1; } .ttruck svg { display: block; }
