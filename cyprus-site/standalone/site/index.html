@@ -115,7 +115,7 @@
     .hcols a .ic { width: 16px; height: 16px; color: var(--patina); } .hcols a:hover { border-color: var(--text); }
     .hban { display: grid; gap: 10px; } .hban a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hban a[hidden] { display: none; } .hban b { display: block; font: 700 1.35rem/1.1 var(--display); } .hban small { color: #c9d3dc; } .hban .ic { width: 28px; height: 28px; color: #6fe3a5; flex: none; }
-    .hban a.dating .ic { color: #ff9ec4; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
+    .hban a.dating .ic { color: #ff9ec4; } .hban a.camps .ic { color: #ffb38a; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
     .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
@@ -139,17 +139,7 @@
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="/cyprus/afisha/">Вся афиша →</a></div>
       <ul class="hpicks" id="hp">
-        <li data-start="2026-12-10" data-end="2026-12-10" hidden><a href="/cyprus/afisha/cyprus-youth-symphony-orchestra-la-traviata-9-10-december-20-2026-12-10/">
-          <span class="k"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A1.5 1.5 0 0 1 5.5 6h13A1.5 1.5 0 0 1 20 7.5V10a2 2 0 0 0 0 4v2.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5V14a2 2 0 0 0 0-4z"/><path d="M14.5 6.5v2M14.5 11v2M14.5 15.5v2"/></svg>Театр и шоу</span>
-          <b>Cyprus Youth Symphony Orchestra LA TRAVIATA – 9-10 December 2026</b>
-          <span class="w">чт, 10 дек, 19:30 · Никосия</span>
-        </a></li>
-        <li data-start="2026-12-10" data-end="2026-12-10" hidden><a href="/cyprus/afisha/ed-macaberidze-novaya-stendap-programma-2026-12-10/">
-          <span class="k"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A1.5 1.5 0 0 1 5.5 6h13A1.5 1.5 0 0 1 20 7.5V10a2 2 0 0 0 0 4v2.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5V14a2 2 0 0 0 0-4z"/><path d="M14.5 6.5v2M14.5 11v2M14.5 15.5v2"/></svg>Стендап</span>
-          <b>Эд Мацаберидзе: новая стендап-программа</b>
-          <span class="w">чт, 10 дек, 20:00 · Лимассол</span>
-        </a></li>
-        <li data-start="2026-12-11" data-end="2026-12-11"><a href="/cyprus/afisha/vienna-mozart-orchestra-imperial-gala-concert-limassol-2026-12-11/">
+        <li data-start="2026-12-11" data-end="2026-12-11" hidden><a href="/cyprus/afisha/vienna-mozart-orchestra-imperial-gala-concert-limassol-2026-12-11/">
           <span class="k"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="17.5" r="3"/><path d="M10.5 17.5V4l7.5 3.5"/></svg>Концерт</span>
           <b>Vienna Mozart Orchestra: Imperial Gala Concert – Лимассол</b>
           <span class="w">пт, 11 дек, 19:30 · Лимассол</span>
@@ -179,7 +169,7 @@
           <b>Vienna Mozart Orchestra: Imperial Gala Concert – Пафос</b>
           <span class="w">сб, 12 дек, 20:00 · Пафос</span>
         </a></li>
-        <li data-start="2026-12-13" data-end="2026-12-13" hidden><a href="/cyprus/afisha/cfc-xi-mma-combat-night-in-limassol-2026-12-13/">
+        <li data-start="2026-12-13" data-end="2026-12-13"><a href="/cyprus/afisha/cfc-xi-mma-combat-night-in-limassol-2026-12-13/">
           <span class="k"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19.5 9.5 8.5l4 6.5 2.5-3.8 5 8.3z"/><circle cx="17" cy="5.8" r="1.8"/></svg>Спорт</span>
           <b>CFC XI: MMA Combat Night in Limassol</b>
           <span class="w">вс, 13 дек, 17:00 · Пано Полемидия, район Лимассола</span>
@@ -236,6 +226,7 @@
     <section class="hsec hban" aria-label="Сезон">
       <a href="/cyprus/christmas/" data-until="2027-01-31"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 7.5 9H10l-4 5.5h3.5L5 20h14l-4.5-5.5H18L14 9h2.5zM12 20v2"/></svg><span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
       <a class="big" href="/cyprus/concerts-2027/" data-until="2027-07-24"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg><span><b>Большие концерты 2027</b><small>Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars и ещё 5 концертов</small></span><span class="go" aria-hidden="true">→</span></a>
+      <a class="camps" href="/cyprus/kids-camps/" data-until="2027-01-08"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16c-3.5 0-6-3.4-6-7a6 6 0 0 1 12 0c0 3.6-2.5 7-6 7zM11 17.5h2L12 16zM12 17.5c-1.5 1.5 1.5 2.5 0 4.5"/></svg><span><b>Детские лагеря на каникулах</b><small>17 дневных программ и 5 смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>
       <a class="dating" href="/cyprus/christmas/znakomstva/" data-until="2026-12-26"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
 

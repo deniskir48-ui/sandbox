@@ -1,0 +1,31 @@
+name: RoboLab Minecraft Winter Club
+status: published
+order: 7
+city: limassol
+type: day
+ages: 7,5–10 лет
+age_min: 7.5
+age_max: 10.0
+days: 21 22 23 24 25 28 29 30
+language: не указан
+food: false
+lead: Группа до восьми детей. У этого клуба и Christmas School разные программы и расписания.
+facts:
+- k: Даты
+  v: 21–25 и 28–30 декабря по афише
+- k: Время
+  v: 08:00–13:30
+- k: Место
+  v: Гермасойя, RoboLab
+- k: Язык
+  v: не указан
+- k: Цена
+  v: €50 за день. При записи на четыре дня и более — €40 за день.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Занятия на тему Minecraft, новогодние поделки, логические задачи и настольные игры.
+sources:
+- title: events.letsgo.cy ↗
+  url: https://events.letsgo.cy/en/event/robolab-minecraft-winter-club-2026-12-21-1416
+verified_at: '2026-12-12'

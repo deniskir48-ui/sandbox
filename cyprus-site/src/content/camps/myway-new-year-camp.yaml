@@ -1,0 +1,38 @@
+name: MyWay New Year Camp
+status: published
+order: 22
+city: troodos
+type: overnight
+ages: 13–17 лет
+age_min: 13.0
+age_max: 17.0
+days: 3 4 5 6
+language: русский, английский по афише
+food: true
+lead: Программа для подростков с дебатами и выступлениями на публике.
+facts:
+- k: Даты
+  v: 3–6 января
+- k: Время
+  v: 4 дня, 3 ночи. Заезд и выезд в 12:00.
+- k: Место
+  v: Агрос, Rodon Mount Hotel по афише
+- k: Язык
+  v: русский, английский по афише
+- k: Цена
+  v: €405 по SummerAfter, €390 по Morning Bell. Окончательная цена не подтверждена.
+- k: Питание
+  v: Включено, число приёмов пищи не указано.
+- k: Программа
+  v: Проживание, занятия по самопрезентации, командные игры, театр и новогодняя вечеринка.
+- k: Контакт
+  v: infomywaycamp@gmail.com
+note: На сайте организатора указано 13–17 лет. В каталогах есть и группа 9–12 лет, её набор нужно подтвердить.
+sources:
+- title: mywaycamp.com ↗
+  url: https://mywaycamp.com/newyearcyprus
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/myway-new-year-camp/
+- title: morningbell.com ↗
+  url: https://www.morningbell.com/limassol/camps/winter/myway-new-year-camp?from=residential-camps-near-limassol
+verified_at: '2026-12-12'

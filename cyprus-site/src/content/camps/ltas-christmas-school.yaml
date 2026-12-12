@@ -1,0 +1,35 @@
+name: LTAS Christmas School
+status: published
+order: 1
+city: limassol
+type: day
+ages: 4–13 лет
+age_min: 4.0
+age_max: 13.0
+days: 21 22 23 28 29 30 4 5 7 8
+language: английский
+food: true
+lead: Занятия в театральной школе. Можно привести ребёнка до 09:30 и забрать с 13:30.
+facts:
+- k: Даты
+  v: 21–23, 28–30 декабря и 4–5, 7–8 января
+- k: Время
+  v: 08:30–14:30
+- k: Место
+  v: Limassol Theatre Arts School, Ouralion 3
+- k: Язык
+  v: английский
+- k: Цена
+  v: €25 за день или €30 с обедом. Скидка 10% для братьев и сестёр.
+- k: Питание
+  v: Обед в тарифе за €30.
+- k: Программа
+  v: Вокал, музыка, танцы, театральные игры, поделки и учебные задания.
+- k: Контакт
+  v: +357 99 117173
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/christmas-school-by-ltas/
+- title: morningbell.com ↗
+  url: https://www.morningbell.com/limassol/camps/winter/ltas-christmas-school
+verified_at: '2026-12-12'

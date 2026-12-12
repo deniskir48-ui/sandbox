@@ -1,0 +1,36 @@
+name: Art Seekers Christmas Creative Camp
+status: published
+order: 14
+city: nicosia
+type: day
+ages: Возраст уточнить
+days: 23 28 29 30 4 5
+language: греческий по афише
+food: false
+lead: Творческая программа с поисками сокровищ.
+facts:
+- k: Даты
+  v: 23, 28–30 декабря и 4–5 января
+- k: Время
+  v: 07:30–14:30
+- k: Место
+  v: Пера-Хорио, Art Seekers
+- k: Язык
+  v: греческий по афише
+- k: Цена
+  v: €120 за шесть дней. В среднем €20 в день.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Рисование, изготовление украшений, кулинария, музыка и квесты.
+- k: Контакт
+  v: +357 99 408312
+note: Возраст и возможность купить отдельный день не указаны.
+sources:
+- title: rsrvin.com ↗
+  url: https://rsrvin.com/events/6af61ba64621c631d08982a1-christmas-creative-camp-in-nicosia-30-12
+- title: cyprus.bz ↗
+  url: https://cyprus.bz/event/3c89/christmas-creative-camp-in-nicosia-2026
+- title: outcy.com ↗
+  url: https://outcy.com/christmas-creative-camp-in-nicosia
+verified_at: '2026-12-12'

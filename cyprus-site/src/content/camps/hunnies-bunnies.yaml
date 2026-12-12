@@ -1,0 +1,35 @@
+name: Hunnies & Bunnies
+status: published
+order: 3
+city: limassol
+type: day
+ages: 3–8 лет
+age_min: 3.0
+age_max: 8.0
+days: 21 22 23 24 28 29 30 31 4 5 6 7 8
+language: не указан
+food: true
+lead: В группе до 10 детей. Каждую неделю новая программа.
+facts:
+- k: Даты
+  v: 21–24, 28–31 декабря и 4–8 января
+- k: Время
+  v: 08:45–15:15, продлёнка до 17:15
+- k: Место
+  v: Трахони, Hunnies Private Venue
+- k: Язык
+  v: не указан
+- k: Цена
+  v: От €224 за неделю. Стоимость продлёнки не указана.
+- k: Питание
+  v: Обед и перекусы с собственной кухни.
+- k: Программа
+  v: Поделки, кулинария, игры с красками и разными материалами. Фото и новости в чате родителей.
+- k: Контакт
+  v: WhatsApp +357 94 054772
+sources:
+- title: kids.cy ↗
+  url: https://kids.cy/ru/events/christmas-camp-at-hunnies-bunnies-trachoni-2026-12-21
+- title: paidotopia.com ↗
+  url: https://www.paidotopia.com/en/events/christmas-camp-hunnies-bunnies-trachoni-2026
+verified_at: '2026-12-12'

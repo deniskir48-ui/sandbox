@@ -1,0 +1,33 @@
+name: Genius Babies Christmas Camp
+status: published
+order: 18
+city: troodos
+type: overnight
+ages: 6–14 лет
+age_min: 6.0
+age_max: 14.0
+days: 20 21 22 23 24 25 26
+language: русский
+food: true
+lead: Дети снимают свой фильм. Возможна запись на отдельные дни.
+facts:
+- k: Даты
+  v: 20–26 декабря
+- k: Время
+  v: 7 дней с проживанием. Праздник 25 декабря в 17:00.
+- k: Место
+  v: Зоопиги, The Retreat Centre
+- k: Язык
+  v: русский
+- k: Цена
+  v: €550 за смену. Отдельно €100 за ночь или €70 за посещение праздника.
+- k: Питание
+  v: 6 раз в день.
+- k: Программа
+  v: Проживание, походы, театральные сценки, съёмки и рождественский праздник.
+- k: Контакт
+  v: '@gbc.cy · +357 96 385577'
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/genius-babies-christmas-camp/
+verified_at: '2026-12-12'

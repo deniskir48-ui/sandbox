@@ -1,0 +1,35 @@
+name: Survival Academy Winter Camp
+status: published
+order: 20
+city: troodos
+type: overnight
+ages: 7–15 лет
+age_min: 7.0
+age_max: 15.0
+days: 2 3 4 5 6
+language: русский, английский
+food: true
+lead: Зимние ночёвки в палатках, программа без телефонов. Всего 20 мест.
+facts:
+- k: Даты
+  v: 2–6 января
+- k: Время
+  v: 5 дней с ночёвками
+- k: Место
+  v: Какопетрия, Onoufriou Kliridi 29 по афише
+- k: Язык
+  v: русский, английский
+- k: Цена
+  v: €550 за смену.
+- k: Питание
+  v: 4 раза в день.
+- k: Программа
+  v: Палаточное размещение с тёплыми спальниками, походы, верёвочный парк, командные задания и вечера у костра.
+- k: Контакт
+  v: 70 000028
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/survival-academy-winter-camp/
+- title: gokidscyprus.com ↗
+  url: https://gokidscyprus.com/listing/survival-academy-winter-camp/
+verified_at: '2026-12-12'

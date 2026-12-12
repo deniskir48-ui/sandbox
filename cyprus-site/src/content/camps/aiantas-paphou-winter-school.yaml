@@ -1,0 +1,35 @@
+name: AIANTAS Paphou Winter School
+status: published
+order: 17
+city: paphos
+type: day
+ages: 5–10 лет
+age_min: 5.0
+age_max: 10.0
+days: 28 29 30 31
+language: не указан
+food: false
+lead: Короткая утренняя программа со скидкой для семей.
+facts:
+- k: Даты
+  v: 28–31 декабря
+- k: Время
+  v: 08:00–12:00
+- k: Место
+  v: 10-я начальная школа Пафоса
+- k: Язык
+  v: не указан
+- k: Цена
+  v: €50 за утро или €150 за четыре утра. На двоих детей скидка 10%, на троих 20%.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Спорт, командные игры, творческие мастер-классы, ёлочные украшения и музыка.
+- k: Контакт
+  v: +357 97 682375
+sources:
+- title: aiantaspaphou.com ↗
+  url: https://www.aiantaspaphou.com/winter-school-2026
+- title: mamabandita.com ↗
+  url: https://mamabandita.com/en/place/aiantas-winter-school-paphos-2026/
+verified_at: '2026-12-12'

@@ -1,0 +1,33 @@
+name: The Giving Tree Winter School
+status: published
+order: 12
+city: nicosia
+type: day
+ages: 1,5–10 лет
+age_min: 1.5
+age_max: 10.0
+days: 21 22 23 28 29 30 31
+language: английский
+food: false
+lead: Каждый день новая тема. Для двух групп запланирован выезд в кулинарную школу.
+facts:
+- k: Даты
+  v: 21–23 и 28–31 декабря
+- k: Время
+  v: 08:00–14:00
+- k: Место
+  v: Агиос-Дометиос, The Giving Tree Centre
+- k: Язык
+  v: английский
+- k: Цена
+  v: €30 за день.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Спортивные игры, выпечка, творчество, квест, эксперименты со льдом и вечеринка 31 декабря.
+- k: Контакт
+  v: Mlemona@thegivingtreecentre.com
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/winter-school-at-the-giving-tree/
+verified_at: '2026-12-12'

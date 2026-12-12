@@ -1,0 +1,36 @@
+name: North Star • Северная звезда
+status: published
+order: 21
+city: troodos
+type: overnight
+ages: 7–17 лет
+age_min: 7.0
+age_max: 17.0
+days: 2 3 4 5 6
+language: русский
+food: true
+lead: Группы до 10 человек по возрасту и подготовке. Для проведения смены нужно от 10 участников.
+facts:
+- k: Даты
+  v: 2–6 января по SummerAfter
+- k: Время
+  v: 5 дней по датам афиши
+- k: Место
+  v: Какопетрия, отель Linos Inn
+- k: Язык
+  v: русский
+- k: Цена
+  v: €600 за смену по SummerAfter.
+- k: Питание
+  v: 4 раза в день.
+- k: Программа
+  v: Проживание в отеле, походы, скалолазание, ориентирование, верёвочный парк, снаряжение и материалы.
+- k: Контакт
+  v: +357 99 267594
+note: На общей странице школы указано 6 дней без дат, а в афише на январь 2027 года — 5. Стоит подтвердить продолжительность.
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/winter-adventure-camp-by-north-star/
+- title: northstar-adventure.com ↗
+  url: https://northstar-adventure.com/winter
+verified_at: '2026-12-12'

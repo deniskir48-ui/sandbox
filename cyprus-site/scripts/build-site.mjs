@@ -254,6 +254,10 @@ const TREE_SVG = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS
 // Плашка «Знакомства на Рождество» (DEC-W85): на «Рождестве» — сразу под заголовком, на афише — под плашкой Рождества.
 const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.heart}</svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 // Большие концерты 2027 (DEC-W110): события с меткой big-concert — своя страница-подборка и плашка на главной и афише, пока продажа идёт.
+// Детские лагеря на каникулах (DEC-W116): плашка на афише и главной до 8 января.
+const { loadCamps, CAMPS_PATH } = await import('./build-camps.mjs');
+const CAMPS = loadCamps();
+const campsBanner = () => (CAMPS.length ? `  <a class="xbanner camps" href="${CAMPS_PATH}" data-until="2027-01-08"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.kids}</svg><span><b>Детские лагеря на каникулах</b><small>${CAMPS.filter((c) => c.type === 'day').length} дневных программ и ${CAMPS.filter((c) => c.type !== 'day').length} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
 const BIG_PATH = '/cyprus/concerts-2027/';
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
 const bigBanner = (artifact) => {
@@ -295,7 +299,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + bigBanner(artifact);
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : campsBanner()) + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -402,7 +406,7 @@ const PROTO_CSS = `
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
-    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; }
+    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.camps .ic { color: #A8432A; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -1243,6 +1247,9 @@ const spaLive = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: g
 // Глэмпинги и юрты (DEC-W114).
 const { buildGlamping } = await import('./build-glamping.mjs');
 const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+// Детские лагеря на зимних каникулах (DEC-W116).
+const { buildCamps } = await import('./build-camps.mjs');
+const campsLive = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
@@ -1294,7 +1301,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hcols a .ic { width: 16px; height: 16px; color: var(--patina); } .hcols a:hover { border-color: var(--text); }
     .hban { display: grid; gap: 10px; } .hban a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hban a[hidden] { display: none; } .hban b { display: block; font: 700 1.35rem/1.1 var(--display); } .hban small { color: #c9d3dc; } .hban .ic { width: 28px; height: 28px; color: #6fe3a5; flex: none; }
-    .hban a.dating .ic { color: #ff9ec4; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
+    .hban a.dating .ic { color: #ff9ec4; } .hban a.camps .ic { color: #ffb38a; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
     .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
@@ -1342,6 +1349,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec hban" aria-label="Сезон">
       <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
       ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Большие концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG.length > 3 ? ` и ещё ${BIG.length - 3} ${plural(BIG.length - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      ${campsLive ? `<a class="camps" href="${campsLive.path}" data-until="${campsLive.until}">${svg('kids')}<span><b>Детские лагеря на каникулах</b><small>${campsLive.nDay} дневных программ и ${campsLive.nNight} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
 

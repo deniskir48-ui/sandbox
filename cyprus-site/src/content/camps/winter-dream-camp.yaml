@@ -1,0 +1,35 @@
+name: Winter Dream Camp
+status: published
+order: 19
+city: troodos
+type: overnight
+ages: 9–13 лет
+age_min: 9.0
+age_max: 13.0
+days: 23 24 25 26 27 28 29
+language: русский, английский
+food: true
+lead: Команды формируют по жребию. В конце смены дети выступают для родителей.
+facts:
+- k: Даты
+  v: 23–29 декабря
+- k: Время
+  v: 7 дней, 6 ночей
+- k: Место
+  v: База отдыха у деревни Пелендри
+- k: Язык
+  v: русский, английский
+- k: Цена
+  v: €630 за смену. Трансфер из Лимассола за доплату.
+- k: Питание
+  v: 4 раза в день.
+- k: Программа
+  v: Проживание, прогулки, квесты с шифрами, турниры, приготовление вафель и вечера у камина.
+- k: Контакт
+  v: +357 97 888882
+sources:
+- title: dreamcamp.by ↗
+  url: https://dreamcamp.by/summer-2024/cyprus/240-winter-cyprus-2.html
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/winter-dream-camp/
+verified_at: '2026-12-12'

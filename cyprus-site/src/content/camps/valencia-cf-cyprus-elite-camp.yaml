@@ -1,0 +1,36 @@
+name: Valencia CF Cyprus Elite Camp
+status: published
+order: 15
+city: nicosia
+type: day
+ages: 9–15 лет
+age_min: 9.0
+age_max: 15.0
+days: 28 29 30 31
+language: не указан
+food: false
+lead: Для юных футболистов и футболисток 2011–2017 г. р. из разных клубов. Возраст в фильтре приблизительный.
+facts:
+- k: Даты
+  v: 28–31 декабря
+- k: Время
+  v: 2015–2017 г. р. с 09:00 до 10:30. 2011–2014 г. р. с 10:30 до 12:30.
+- k: Место
+  v: Лакатамия, International School of Nicosia
+- k: Язык
+  v: не указан
+- k: Цена
+  v: €160 за четыре тренировки по форме записи.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Четыре тренировки с Жорди Сеги Мартинесом и индивидуальный отчёт об уровне игры.
+- k: Контакт
+  v: 70 008815
+note: Заголовок формы и анонс указывают 2026 год. В описании формы стоит 2015 год. Уточните тариф и часы при записи.
+sources:
+- title: app.360player.com ↗
+  url: https://app.360player.com/registration/valencia-cf-soccer-academy-cyprus/967c1194-43a7-42e7-97ec-81d3d92f911c
+- title: gipedo.politis.com.cy ↗
+  url: https://gipedo.politis.com.cy/deltia-tipoy/1073068/stis-28-me-31-dekemvrioy-to-valencia-cf-cyprus-elite-camp
+verified_at: '2026-12-12'

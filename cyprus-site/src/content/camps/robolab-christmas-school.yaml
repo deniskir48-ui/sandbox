@@ -1,0 +1,36 @@
+name: Robolab Christmas School
+status: published
+order: 8
+city: limassol
+type: day
+ages: 5–12 лет
+age_min: 5.0
+age_max: 12.0
+days: 28 29 30
+language: русский, английский
+food: false
+lead: Дети создают собственные игры в Roblox и Minecraft.
+facts:
+- k: Даты
+  v: 28–30 декабря
+- k: Время
+  v: 08:30–13:30
+- k: Место
+  v: Dimitriou Mitropoulou, 4005
+- k: Язык
+  v: русский, английский
+- k: Цена
+  v: €50 за день или €120 за три дня.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Сборка и программирование роботов, анимация в Scratch и музыкальный клип с помощью ИИ.
+- k: Контакт
+  v: +357 99 611112
+note: В SummerAfter возраст указан до 13 лет, в Cyprus Events Map до 12. Участие в 13 лет нужно подтвердить.
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/robolab-christmas-school/
+- title: cypruseventsmap.com ↗
+  url: https://cypruseventsmap.com/events/robolab-s-christmas-school/
+verified_at: '2026-12-12'

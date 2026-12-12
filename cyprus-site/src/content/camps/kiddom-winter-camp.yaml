@@ -1,0 +1,36 @@
+name: KIDDOM Winter Camp
+status: published
+order: 4
+city: limassol
+type: day
+ages: 5–12 лет
+age_min: 5.0
+age_max: 12.0
+days: 23 24 26 27 28 29 30 31 2 3 4 5
+language: русский
+food: true
+lead: Дети играют на крытых и открытых площадках парка площадью 5 000 м².
+facts:
+- k: Даты
+  v: 23 декабря – 5 января, кроме 25 декабря и 1 января
+- k: Время
+  v: 08:00–18:00, продлёнка до 19:00. Полдня 08:00–13:30 или 13:00–18:00.
+- k: Место
+  v: Гермасойя, Spyrou Kyprianou 48
+- k: Язык
+  v: русский
+- k: Цена
+  v: €55 за полдня, €75 за день. Ещё €10 за продлёнку с ужином.
+- k: Питание
+  v: Обед и полдник. На продлёнке дают ужин.
+- k: Программа
+  v: Программа по возрастам, батуты, мини-гольф, спорт, театр, выпечка и шахматы.
+- k: Контакт
+  v: +357 96 101191
+note: 31 декабря только полдня. Уточните часы и питание для короткого дня.
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/kiddom-winter-camp/
+- title: kiddom.com.cy ↗
+  url: https://www.kiddom.com.cy/ru/kontaktnaya-informaciya.html
+verified_at: '2026-12-12'

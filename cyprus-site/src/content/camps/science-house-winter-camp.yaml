@@ -1,0 +1,36 @@
+name: Science House Winter Camp
+status: published
+order: 9
+city: limassol
+type: day
+ages: Возраст уточнить
+days: 21 22 23 24 25 28 29 30 31
+language: английский по афише
+food: false
+lead: Лаборатория спецэффектов и опыты с иллюзиями восприятия.
+facts:
+- k: Даты
+  v: 21–25 и 28–31 декабря по Cyprus.BZ
+- k: Время
+  v: 09:00–17:00 по Cyprus.BZ. В Cyproplan указано 12:00–13:00.
+- k: Место
+  v: April 1st 10, 3116
+- k: Язык
+  v: английский по афише
+- k: Цена
+  v: В афише €60. Не уточняется, за какой период.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Научные занятия, создание механизмов и эксперименты с продуктами.
+- k: Контакт
+  v: '@science.house.cy'
+note: Даты и часы в афишах расходятся. Особенно важно уточнить 25 декабря. Возраст 5–13 лет указан для других смен центра.
+sources:
+- title: cyproplan.com ↗
+  url: https://cyproplan.com/event/winter-camp-at-science-house
+- title: cyprus.bz ↗
+  url: https://cyprus.bz/ru/event/3f7a/winter-camp-at-science-house-2026
+- title: cypruseventsmap.com ↗
+  url: https://cypruseventsmap.com/events/winter-camp-at-science-house/
+verified_at: '2026-12-12'

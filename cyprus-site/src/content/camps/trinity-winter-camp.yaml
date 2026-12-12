@@ -1,0 +1,35 @@
+name: Trinity Winter Camp
+status: published
+order: 5
+city: limassol
+type: day
+ages: 5–8 лет
+age_min: 5.0
+age_max: 8.0
+days: 26 28 29 30
+language: русский, английский
+food: true
+lead: Можно выбрать отдельный день, в том числе субботу 26 декабря.
+facts:
+- k: Даты
+  v: 26, 28–30 декабря
+- k: Время
+  v: 09:00–18:00
+- k: Место
+  v: Trinity Primary School, Agiou Andreou
+- k: Язык
+  v: русский, английский
+- k: Цена
+  v: €125 за день или €400 за четыре дня.
+- k: Питание
+  v: Завтрак, обед и два перекуса.
+- k: Программа
+  v: Выпечка, пижамная вечеринка, эстафеты, рождественские традиции разных стран и творческие занятия. Материалы включены.
+- k: Контакт
+  v: +357 99 933326
+sources:
+- title: trinity.cy ↗
+  url: https://trinity.cy/winter-camp-at-trinity-four-festive-days/
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/trinity-winter-camp/
+verified_at: '2026-12-12'

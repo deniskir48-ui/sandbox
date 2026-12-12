@@ -1,0 +1,33 @@
+name: PASCAL Lefkosia Winter Camp
+status: published
+order: 13
+city: nicosia
+type: day
+ages: 3–14 лет
+age_min: 3.0
+age_max: 14.0
+days: 23 24 28 29 30 31 4 5
+language: не указан
+food: true
+lead: Можно выбрать отдельные дни. Есть занятия по космосу и инженерные задачи.
+facts:
+- k: Даты
+  v: 23–24, 28–31 декабря и 4–5 января
+- k: Время
+  v: 08:00–15:00, приём с 07:30
+- k: Место
+  v: Лакатамия, PASCAL Lefkosia, Kopegchagis 177
+- k: Язык
+  v: не указан
+- k: Цена
+  v: €50 за день или €350 за восемь дней.
+- k: Питание
+  v: Все приёмы пищи включены. Меню не опубликовано.
+- k: Программа
+  v: Творчество, кулинария, спортивные и научные задания, музыка, театр и командные игры.
+- k: Контакт
+  v: +357 22 509210
+sources:
+- title: pascal.ac.cy ↗
+  url: https://www.pascal.ac.cy/lefkosia/winter-camp
+verified_at: '2026-12-12'

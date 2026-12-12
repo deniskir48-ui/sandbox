@@ -1,0 +1,33 @@
+name: JoyBow Christmas Camp
+status: published
+order: 6
+city: limassol
+type: day
+ages: 4–7 лет
+age_min: 4.0
+age_max: 7.0
+days: 28 29 30 4 5
+language: греческий, английский
+food: true
+lead: Небольшая группа с педагогом. Ранний приём с 07:30.
+facts:
+- k: Даты
+  v: 28–30 декабря и 4–5 января
+- k: Время
+  v: 07:30–13:30 или до 15:30
+- k: Место
+  v: JoyBow Coffee & Play, Laiou 6
+- k: Язык
+  v: греческий, английский
+- k: Цена
+  v: Полдня / полный день — €40 / €55. Пять дней — €190 / €240.
+- k: Питание
+  v: Горячий сэндвич и фрукты. На полный день также горячий обед.
+- k: Программа
+  v: Мастер-классы, рисование, поделки, командные игры и посещение игровой зоны.
+- k: Контакт
+  v: +357 99 922123
+sources:
+- title: joybowcoffeeandplay.com ↗
+  url: https://www.joybowcoffeeandplay.com/christmas-camp
+verified_at: '2026-12-12'
