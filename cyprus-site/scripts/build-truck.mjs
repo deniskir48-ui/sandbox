@@ -17,7 +17,7 @@ export function loadTruck() { return fs.existsSync(SRC) ? yaml.load(fs.readFileS
 
 function truckMap(T, EN, esc) {
   const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.address ?? s.area_en}, Cyprus`)}`;
-  const daysJs = JSON.stringify(T.days.map((d) => ({ d: d.date, s: d.stops.map((s) => ({ p: [s.lon, s.lat], a: s.approx ? 1 : 0, t: s.time, v: EN ? s.venue_en ?? s.venue : s.venue, r: EN ? s.area_en : s.area, u: mapUrl(s) })) })));
+  const daysJs = JSON.stringify(T.days.map((d) => ({ d: d.date, s: d.stops.map((s) => ({ p: [s.lon, s.lat], t: s.time, v: EN ? s.venue_en ?? s.venue : s.venue, r: EN ? s.area_en : s.area, u: mapUrl(s) })) })));
   const WD = EN ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] : ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
   const chips = T.days.map((d) => `<button type="button" class="tchip" data-date="${d.date}"><small>${WD[new Date(`${d.date}T12:00:00Z`).getUTCDay()]}</small>${+d.date.slice(8)}</button>`).join('');
   const truck = `<svg viewBox="0 0 78 46" width="58" height="34" aria-hidden="true"><g transform="translate(0 2)"><rect x="0" y="6" width="54" height="30" rx="5" fill="#C8102E"/><path d="M54 14h12l10 11v11H54z" fill="#A50D25"/><path d="M58 17h7l6 7h-13z" fill="#DDEFF5"/><path d="M6 24c8-7 16 5 26-2s14 3 18-1" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="14" cy="38" r="6.5" fill="#13263B"/><circle cx="14" cy="38" r="2.5" fill="#fff"/><circle cx="62" cy="38" r="6.5" fill="#13263B"/><circle cx="62" cy="38" r="2.5" fill="#fff"/><circle cx="74" cy="31" r="2.2" fill="#FFE08A"/></g></svg>`;
@@ -26,7 +26,7 @@ function truckMap(T, EN, esc) {
     <div class="tbox" id="tbox" aria-label="${EN ? 'Truck route map for the selected day' : 'Карта маршрута грузовика в выбранный день'}"></div>
     <figcaption class="tcap" id="tcap" aria-live="polite"></figcaption>
     <ol class="tlist" id="tlist"></ol>
-    <p class="tsrc">${EN ? '<span id="tapx">≈ approximate point: the building is not on the map, the “Map” link goes to the exact address. </span>Points: OpenStreetMap and store websites. Map: OpenFreeMap, © OpenStreetMap contributors.' : '<span id="tapx">≈ точка примерная: дома нет на карте, ссылка «Карта» ведёт по точному адресу. </span>Точки: OpenStreetMap и сайты магазинов. Карта: OpenFreeMap, © участники OpenStreetMap.'}</p>
+    <p class="tsrc">${EN ? 'Points: OpenStreetMap and store websites. Map: OpenFreeMap, © OpenStreetMap contributors.' : 'Точки: OpenStreetMap и сайты магазинов. Карта: OpenFreeMap, © участники OpenStreetMap.'}</p>
     <template id="ttruck">${truck}</template>
   </figure>
 <script>(function () {
@@ -47,14 +47,13 @@ function truckMap(T, EN, esc) {
   function text(date) {
     var s = stops(date), d = new Date(date + 'T12:00:00Z'), wd = WDL[d.getUTCDay()];
     cap.innerHTML = '<b>' + (date === today ? (EN ? 'Today' : 'Сегодня') : wd.charAt(0).toUpperCase() + wd.slice(1) + ', ' + d.getUTCDate() + (EN ? ' December' : ' декабря')) + '</b> · ' + s.length + ' ' + plural(s.length) + ', ' + s[0].t.split('–')[0] + '–' + s[s.length - 1].t.split('–')[1];
-    list.innerHTML = s.map(function (x, i) { return '<li data-i="' + i + '"><span class="n' + (x.a ? ' ap' : '') + '">' + (i + 1) + '</span><span class="tm">' + esc(x.t) + '</span><span class="v"><b>' + esc(x.v) + '</b> · ' + esc(x.r) + (x.a ? ' <abbr title="' + (EN ? 'approximate point' : 'точка примерная') + '">≈</abbr>' : '') + '</span><a href="' + x.u + '" target="_blank" rel="noopener">' + (EN ? 'Map' : 'Карта') + ' ↗</a></li>'; }).join('');
-    document.getElementById('tapx').hidden = !s.some(function (x) { return x.a; });
+    list.innerHTML = s.map(function (x, i) { return '<li data-i="' + i + '"><span class="n b' + (i % 3) + '">' + (i + 1) + '</span><span class="tm">' + esc(x.t) + '</span><span class="v"><b>' + esc(x.v) + '</b> · ' + esc(x.r) + '</span><a href="' + x.u + '" target="_blank" rel="noopener">' + (EN ? 'Map' : 'Карта') + ' ↗</a></li>'; }).join('');
     list.querySelectorAll('li').forEach(function (li) { li.addEventListener('click', function (e) { if (e.target.tagName === 'A') return; var i = +li.dataset.i; mark(i); if (M) M.easeTo({ center: stops(cur)[i].p, zoom: Math.max(M.getZoom(), 15.5), duration: still ? 0 : 700 }); }); });
   }
   function declutter() { // близкие номера на экране разводим в стороны, чтобы не слипались
     if (!pins.length) return; var pt = pins.map(function (m) { return M.project(m.getLngLat()); }), sh = pt.map(function (p) { return { x: p.x, y: p.y }; }), i, j;
     for (var pass = 0; pass < 6; pass++) for (i = 1; i < sh.length; i++) for (j = 0; j < sh.length; j++) { if (j === i) continue; var dx = sh[i].x - sh[j].x, dy = sh[i].y - sh[j].y, d = Math.hypot(dx, dy);
-      if (d < 30) { var a = d > .5 ? Math.atan2(dy, dx) : -Math.PI / 3 + i; sh[i].x = sh[j].x + Math.cos(a) * 30; sh[i].y = sh[j].y + Math.sin(a) * 30; } }
+      if (d < 38) { var a = d > .5 ? Math.atan2(dy, dx) : -Math.PI / 3 + i; sh[i].x = sh[j].x + Math.cos(a) * 38; sh[i].y = sh[j].y + Math.sin(a) * 38; } }
     pins.forEach(function (m, k) { m.setOffset([sh[k].x - pt[k].x, sh[k].y - pt[k].y]); });
   }
   function pick(date) {
@@ -67,7 +66,7 @@ function truckMap(T, EN, esc) {
     var line = [], segs = [];
     for (i = 1; i < s.length; i++) { var c = curve(s[i - 1].p, s[i].p, i % 2 ? 1 : -1); segs.push(c); line = line.concat(i > 1 ? c.slice(1) : c); }
     M.getSource('troute').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: line.length ? line : [s[0].p, s[0].p] } });
-    s.forEach(function (x, k) { var el = document.createElement('button'); el.type = 'button'; el.className = 'tpin' + (x.a ? ' ap' : ''); el.textContent = k + 1; el.setAttribute('aria-label', (k + 1) + '. ' + x.v);
+    s.forEach(function (x, k) { var el = document.createElement('button'); el.type = 'button'; el.className = 'tpin b' + (k % 3); el.innerHTML = '<b class="ball"><i></i><span>' + (k + 1) + '</span></b>'; el.setAttribute('aria-label', (k + 1) + '. ' + x.v);
       el.addEventListener('click', function () { mark(k); }); pins.push(new maplibregl.Marker({ element: el }).setLngLat(x.p).addTo(M)); });
     var b = new maplibregl.LngLatBounds(s[0].p, s[0].p); s.forEach(function (x) { b.extend(x.p); });
     truck.setLngLat(s[0].p); truck.getElement().style.opacity = 0; mark(0);
@@ -100,8 +99,8 @@ function truckMap(T, EN, esc) {
         M.on('load', function () {
           lang();
           M.addSource('troute', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: [] } } });
-          M.addLayer({ id: 'troute-halo', type: 'line', source: 'troute', paint: { 'line-color': '#fff', 'line-width': 7, 'line-opacity': .8 }, layout: { 'line-cap': 'round' } });
-          M.addLayer({ id: 'troute', type: 'line', source: 'troute', paint: { 'line-color': '#C8102E', 'line-width': 3.5, 'line-dasharray': [.6, 2] }, layout: { 'line-cap': 'round' } });
+          M.addLayer({ id: 'troute-halo', type: 'line', source: 'troute', paint: { 'line-color': '#fff', 'line-width': 6.5, 'line-opacity': .95 }, layout: { 'line-cap': 'round' } });
+          M.addLayer({ id: 'troute', type: 'line', source: 'troute', paint: { 'line-color': '#C8102E', 'line-width': 6.5, 'line-dasharray': [1.1, 1.1] }, layout: { 'line-cap': 'round' } });
           var t = document.createElement('div'); t.className = 'ttruck'; t.appendChild(document.getElementById('ttruck').content.firstElementChild.cloneNode(true));
           truck = new maplibregl.Marker({ element: t, anchor: 'bottom', offset: [0, -14] }).setLngLat([33.2, 34.95]).addTo(M);
           var at = box.querySelector('.maplibregl-ctrl-attrib'); if (at) at.classList.remove('maplibregl-compact-show');
@@ -136,9 +135,17 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .tmap { margin: 22px 0 8px; }
     .tbox { height: 420px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; } .tbox[hidden] { display: none; }
     @media (max-width: 520px) { .tbox { height: 360px; } }
-    .tpin { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; background: #C8102E; color: #fff; font: 800 14px/1 var(--body); display: grid; place-items: center; padding: 0; cursor: pointer; box-shadow: 0 2px 6px rgba(19, 38, 59, .3); }
-    .tpin.ap { background: #fff; color: #C8102E; border: 2.5px dashed #C8102E; } .tpin.on { outline: 3px solid #13263B; outline-offset: 1px; z-index: 2; }
-    .ttruck { pointer-events: none; transition: opacity .3s; filter: drop-shadow(0 3px 3px rgba(19, 38, 59, .3)); z-index: 3; } .ttruck svg { display: block; }
+    .tpin { width: 32px; height: 32px; border: 0; padding: 0; background: none; cursor: pointer; z-index: 2; } .tpin.on { z-index: 3; }
+    .tpin .ball { position: relative; width: 32px; height: 32px; border-radius: 50%; color: #fff; font: 800 14px/1 var(--body); display: grid; place-items: center;
+      background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .75) 0 3px, rgba(255, 255, 255, 0) 8px), var(--ball); box-shadow: inset -4px -5px 8px rgba(0, 0, 0, .22), 0 3px 6px rgba(19, 38, 59, .35); }
+    .tpin i { position: absolute; left: 50%; top: -7px; width: 12px; height: 7px; margin-left: -6px; border-radius: 2px 2px 1px 1px; background: linear-gradient(90deg, #B8860B, #F6D365 45%, #B8860B); }
+    .tpin i::before { content: ""; position: absolute; left: 50%; top: -6px; width: 7px; height: 7px; margin-left: -3.5px; border: 1.8px solid #B8860B; border-radius: 50%; }
+    .tpin span { position: relative; text-shadow: 0 1px 1px rgba(0, 0, 0, .35); }
+    .b0 { --ball: #C8102E; } .b1 { --ball: #1E7A4C; } .b2 { --ball: #D9A21B; }
+    .tpin.on .ball { box-shadow: inset -4px -5px 8px rgba(0, 0, 0, .22), 0 0 0 3px #fff, 0 0 14px 5px rgba(246, 211, 101, .95); animation: tswing 1.6s ease-in-out infinite; transform-origin: 50% -10px; }
+    @keyframes tswing { 0%, 100% { rotate: -7deg; } 50% { rotate: 7deg; } }
+    @media (prefers-reduced-motion: reduce) { .tpin.on .ball { animation: none; } }
+    .ttruck { pointer-events: none; transition: opacity .3s; filter: drop-shadow(0 3px 3px rgba(19, 38, 59, .3)); z-index: 1; } .ttruck svg { display: block; }
     .tchips { display: flex; gap: 6px; overflow-x: auto; padding: 0 0 12px; scrollbar-width: none; } .tchips::-webkit-scrollbar { display: none; }
     .tchip { flex: none; min-width: 48px; border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 5px 8px 6px; font: 700 1.05rem/1.1 var(--body); color: var(--text); cursor: pointer; display: grid; justify-items: center; }
     .tchip small { font: 600 .72rem var(--body); color: var(--muted); } .tchip[hidden] { display: none; }
@@ -146,9 +153,9 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .tcap { margin-top: 12px; font-size: 1.05rem; }
     .tlist { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
     .tlist li { display: grid; grid-template-columns: 26px 118px minmax(0, 1fr) auto; gap: 4px 10px; align-items: baseline; padding: 9px 2px; border-bottom: 1px solid var(--line); cursor: pointer; }
-    .tlist .n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #C8102E; color: #fff; font: 800 .8rem var(--body); align-self: center; } .tlist .n.ap { background: #fff; color: #C8102E; border: 2px dashed #C8102E; }
+    .tlist .n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; color: #fff; font: 800 .8rem var(--body); align-self: center; background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .7) 0 2px, rgba(255, 255, 255, 0) 6px), var(--ball); box-shadow: inset -3px -3px 5px rgba(0, 0, 0, .2); }
     .tlist li.on { background: #FCEFF1; } .tlist .tm { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; } .tlist .v { color: var(--muted); font-size: .95rem; } .tlist .v b { color: var(--text); font-weight: 650; }
-    .tlist abbr { text-decoration: none; color: #C8102E; font-weight: 700; } .tlist a { color: var(--patina); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+    .tlist a { color: var(--patina); font-weight: 600; font-size: .9rem; white-space: nowrap; }
     @media (max-width: 520px) { .tlist li { grid-template-columns: 26px minmax(0, 1fr) auto; } .tlist .v { grid-column: 2 / 4; grid-row: 2; } }
     .tall { font: 700 1.6rem/1.1 var(--display); margin: 34px 0 0; }
     .tsrc { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }` });
