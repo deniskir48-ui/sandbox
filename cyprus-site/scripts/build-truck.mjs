@@ -9,18 +9,6 @@ import yaml from 'js-yaml';
 import { pageKit, CSS as ART_CSS } from './build-articles.mjs';
 
 const SRC = path.resolve('src/data/coca-cola-truck-2026.yaml');
-const OUTLINE = path.resolve('src/data/cyprus-outline.json');
-// Узлы схемы: центры городов и посёлков по OpenStreetMap (Nominatim, 12.12.2026). Остановки привязаны к городу, не к точному адресу:
-// точное место — по ссылке «На карте» у каждой остановки. Ларнака — середина между Ливадией и Оруклини (обе остановки там).
-const TOWNS = [
-  { id: 'pal', ru: 'Палиометохо', en: 'Paliometocho', lat: 35.1247, lon: 33.1917, m: /Paliometoho|Paliometocho/, at: 'L' },
-  { id: 'lar', ru: 'Ларнака', en: 'Larnaca', lat: 34.968, lon: 33.652, m: /Larnaca/, at: 'R' },
-  { id: 'paf', ru: 'Пафос', en: 'Paphos', lat: 34.7744, lon: 32.4232, m: /Paphos/, at: 'B' },
-  { id: 'dal', ru: 'Дали', en: 'Dali', lat: 35.0226, lon: 33.4218, m: /^Dali/, at: 'L' },
-  { id: 'nic', ru: 'Никосия', en: 'Nicosia', lat: 35.1747, lon: 33.3639, m: /Nicosia|Strovolos|Lakatamia|Engomi/, at: 'R' },
-  { id: 'lim', ru: 'Лимассол', en: 'Limassol', lat: 34.6853, lon: 33.0333, m: /Limassol/, at: 'B' },
-];
-const townOf = (s) => TOWNS.find((x) => x.m.test(s.area_en)) ?? null;
 export const TRUCK_PATH = '/cyprus/christmas/coca-cola-truck/';
 const WD = { ru: ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'], en: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] };
 const MON = { ru: ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'], en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] };
@@ -28,108 +16,106 @@ const MON = { ru: ['января', 'февраля', 'марта', 'апреля
 export function loadTruck() { return fs.existsSync(SRC) ? yaml.load(fs.readFileSync(SRC, 'utf8')) : null; }
 
 function truckMap(T, EN, esc) {
-  if (!fs.existsSync(OUTLINE)) return '';
-  const O = JSON.parse(fs.readFileSync(OUTLINE, 'utf8'));
-  const xy = (t) => [+((t.lon - O.lon0) * O.k * O.sx).toFixed(1), +((O.lat1 - t.lat) * O.sx).toFixed(1)];
-  const short = (iso) => +iso.slice(8);
-  // визиты: подряд идущие остановки в одном городе — один визит
-  const visits = [];
-  for (const d of T.days) for (const s of d.stops) {
-    const tw = townOf(s); if (!tw) throw new Error(`truck map: нет города для ${s.area_en}`);
-    const v = visits[visits.length - 1];
-    if (v && v.t === tw.id) { if (!v.days.includes(d.date)) v.days.push(d.date); } else visits.push({ t: tw.id, days: [d.date] });
-  }
-  const used = TOWNS.filter((t) => visits.some((v) => v.t === t.id));
-  const P = Object.fromEntries(used.map((t) => [t.id, xy(t)]));
-  const segs = visits.slice(1).map((v, i) => {
-    const [x1, y1] = P[visits[i].t], [x2, y2] = P[v.t], dx = x2 - x1, dy = y2 - y1, L = Math.hypot(dx, dy) || 1, o = (i % 2 ? -1 : 1) * Math.min(70, L * 0.28);
-    return `<path class="seg" d="M${x1} ${y1}Q${((x1 + x2) / 2 - (dy / L) * o).toFixed(1)} ${((y1 + y2) / 2 + (dx / L) * o).toFixed(1)} ${x2} ${y2}"/>`;
-  });
-  const dayStops = Object.fromEntries(T.days.map((d) => [d.date, d.stops]));
-  const dates = (id) => [...new Set(visits.filter((v) => v.t === id).flatMap((v) => v.days))];
-  const mon = EN ? 'Dec' : 'дек';
-  const nodes = used.map((t) => {
-    const [x, y] = P[t.id], lx = t.at === 'B' ? x : t.at === 'R' ? x + 28 : x - 28, ly = t.at === 'B' ? y + 52 : y - 2, an = t.at === 'B' ? 'middle' : t.at === 'R' ? 'start' : 'end', n = dates(t.id).reduce((k, d) => k + dayStops[d].filter((s) => townOf(s).id === t.id).length, 0);
-    return `<g class="node" data-t="${t.id}" data-days="${dates(t.id).join(' ')}" tabindex="0" role="button" aria-label="${esc(EN ? t.en : t.ru)}">
-      <circle class="halo" cx="${x}" cy="${y}" r="30"/><circle class="dot" cx="${x}" cy="${y}" r="17"/><text class="num" x="${x}" y="${y + 7}">${n}</text>
-      <text class="lbl" x="${lx}" y="${ly}" text-anchor="${an}">${esc(EN ? t.en : t.ru)}<tspan class="dts" x="${lx}" dy="24">${dates(t.id).map(short).join(' · ')} ${mon}</tspan></text></g>`;
-  }).join('');
-  const flakes = [[60, 120], [150, 60], [330, 70], [470, 120], [700, 330], [760, 480], [560, 560], [90, 590], [300, 600], [880, 420], [640, 70]]
-    .map(([x, y], i) => `<text class="flake" x="${x}" y="${y}" style="font-size:${18 + (i % 3) * 8}px">✻</text>`).join('');
-  const truck = `<g id="truck"><g id="truckFlip"><g transform="translate(-38 -66)">
-      <rect x="0" y="6" width="54" height="30" rx="5" fill="#C8102E"/><path d="M54 14h12l10 11v11H54z" fill="#A50D25"/><path d="M58 17h7l6 7h-13z" fill="#DDEFF5"/>
-      <path d="M6 24c8-7 16 5 26-2s14 3 18-1" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
-      <circle cx="14" cy="38" r="6.5" fill="#13263B"/><circle cx="14" cy="38" r="2.5" fill="#fff"/><circle cx="62" cy="38" r="6.5" fill="#13263B"/><circle cx="62" cy="38" r="2.5" fill="#fff"/>
-      <circle cx="74" cy="31" r="2.2" fill="#FFE08A"/></g></g></g>`;
-  const visitsJs = JSON.stringify(visits.map((v) => ({ t: v.t, d: v.days })));
-  const daysJs = JSON.stringify(T.days.map((d) => ({ d: d.date, s: d.stops.map((s) => [townOf(s).id, s.time]) })));
-  const namesJs = JSON.stringify(Object.fromEntries(used.map((t) => [t.id, EN ? t.en : t.ru])));
+  const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.area_en}, Cyprus`)}`;
+  const daysJs = JSON.stringify(T.days.map((d) => ({ d: d.date, s: d.stops.map((s) => ({ p: [s.lon, s.lat], a: s.approx ? 1 : 0, t: s.time, v: EN ? s.venue_en ?? s.venue : s.venue, r: EN ? s.area_en : s.area, u: mapUrl(s) })) })));
   const WD = EN ? ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'] : ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
-  const chips = T.days.map((d) => `<button type="button" class="tchip" data-date="${d.date}"><small>${WD[new Date(`${d.date}T12:00:00Z`).getUTCDay()]}</small>${short(d.date)}</button>`).join('');
+  const chips = T.days.map((d) => `<button type="button" class="tchip" data-date="${d.date}"><small>${WD[new Date(`${d.date}T12:00:00Z`).getUTCDay()]}</small>${+d.date.slice(8)}</button>`).join('');
+  const truck = `<svg viewBox="0 0 78 46" width="58" height="34" aria-hidden="true"><g transform="translate(0 2)"><rect x="0" y="6" width="54" height="30" rx="5" fill="#C8102E"/><path d="M54 14h12l10 11v11H54z" fill="#A50D25"/><path d="M58 17h7l6 7h-13z" fill="#DDEFF5"/><path d="M6 24c8-7 16 5 26-2s14 3 18-1" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="14" cy="38" r="6.5" fill="#13263B"/><circle cx="14" cy="38" r="2.5" fill="#fff"/><circle cx="62" cy="38" r="6.5" fill="#13263B"/><circle cx="62" cy="38" r="2.5" fill="#fff"/><circle cx="74" cy="31" r="2.2" fill="#FFE08A"/></g></svg>`;
   return `<figure class="tmap" id="tmap">
-    <svg viewBox="-20 130 760 495" role="img" aria-label="${EN ? 'Truck route map' : 'Схема маршрута грузовика'}">
-      <rect x="-20" y="130" width="760" height="495" class="sea"/>${flakes}
-      <path class="isl" d="${O.d}"/>
-      <g class="route">${segs.join('')}</g>${nodes}${truck}
-    </svg>
-    <div class="tchips" role="tablist">${chips}</div>
+    <div class="tchips" role="tablist" aria-label="${EN ? 'Day' : 'День'}">${chips}</div>
+    <div class="tbox" id="tbox" aria-label="${EN ? 'Truck route map for the selected day' : 'Карта маршрута грузовика в выбранный день'}"></div>
     <figcaption class="tcap" id="tcap" aria-live="polite"></figcaption>
-    <p class="tsrc">${EN ? 'Schematic: stops are shown by town, the exact place is in the “On the map” link. Island outline © OpenStreetMap contributors.' : 'Схема: остановки показаны по городам, точное место — по ссылке «На карте». Контур острова © участники OpenStreetMap.'}</p>
+    <ol class="tlist" id="tlist"></ol>
+    <p class="tsrc">${EN ? '≈ exact address not found, the point is in the area from the schedule. Points: OpenStreetMap and store websites. Map: OpenFreeMap, © OpenStreetMap contributors.' : '≈ точный адрес не нашли, точка стоит в районе из расписания. Точки: OpenStreetMap и сайты магазинов. Карта: OpenFreeMap, © участники OpenStreetMap.'}</p>
+    <template id="ttruck">${truck}</template>
   </figure>
 <script>(function () {
-  var V = ${visitsJs}, D = ${daysJs}, N = ${namesJs}, EN = ${EN ? 'true' : 'false'};
-  var M = EN ? ['', '', '', '', '', '', '', '', '', '', '', 'December'] : ['', '', '', '', '', '', '', '', '', '', '', 'декабря'];
+  var D = ${daysJs}, EN = ${EN ? 'true' : 'false'};
   var WDL = EN ? ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'] : ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
-  var map = document.getElementById('tmap'), segs = map.querySelectorAll('.seg'), truck = document.getElementById('truck'), flip = document.getElementById('truckFlip'), cap = document.getElementById('tcap');
-  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var pos = 0, busy = null;
-  function pt(i) { var s = segs[i]; if (i < 0) { var p = segs[0].getPointAtLength(0); return p; } return s.getPointAtLength(s.getTotalLength()); }
-  function place(p, dir) { truck.setAttribute('transform', 'translate(' + p.x.toFixed(1) + ' ' + p.y.toFixed(1) + ')'); if (dir) flip.setAttribute('transform', dir < 0 ? 'scale(-1 1)' : ''); }
-  function stops(date) { var x = D.filter(function (d) { return d.d === date; })[0]; return x ? x.s : []; }
+  var fig = document.getElementById('tmap'), box = document.getElementById('tbox'), cap = document.getElementById('tcap'), list = document.getElementById('tlist');
+  var now = new Date(), today = now.toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), hm = now.toLocaleTimeString('en-GB', { timeZone: 'Europe/Nicosia', hour: '2-digit', minute: '2-digit', hour12: false });
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches, M = null, pins = [], truck = null, raf = null, cur = null, ready = false;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function stops(date) { return (D.filter(function (d) { return d.d === date; })[0] || { s: [] }).s; }
   function plural(n) { if (EN) return n === 1 ? 'stop' : 'stops'; var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'остановка' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'остановки' : 'остановок'; }
-  function caption(date) {
-    if (!date) { cap.innerHTML = EN ? 'The truck’s route for this season is over.' : 'Маршрут грузовика на этот сезон закончился.'; return; }
-    var s = stops(date), d = new Date(date + 'T12:00:00Z'), towns = [], i;
-    for (i = 0; i < s.length; i++) if (towns.indexOf(N[s[i][0]]) < 0) towns.push(N[s[i][0]]);
-    var when = date === today ? (EN ? 'Today' : 'Сегодня') : WDL[d.getUTCDay()].charAt(0).toUpperCase() + WDL[d.getUTCDay()].slice(1) + ', ' + (EN ? d.getUTCDate() + ' ' + M[11] : d.getUTCDate() + ' ' + M[11]);
-    cap.innerHTML = '<b>' + when + '</b> · ' + towns.join(', ') + ' · ' + s.length + ' ' + plural(s.length) + ', ' + s[0][1].split('–')[0] + '–' + s[s.length - 1][1].split('–')[1] + ' <a href="#d-' + date + '">' + (EN ? 'Stops ↓' : 'Остановки ↓') + '</a>';
+  function mark(i) { pins.forEach(function (p, k) { p.getElement().classList.toggle('on', k === i); }); list.querySelectorAll('li').forEach(function (li) { li.classList.toggle('on', +li.dataset.i === i); }); }
+  function curve(a, b, side) { // плавная дуга между точками: 24 шага квадратичной кривой
+    var mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, k = .18 * side, c = [mx - (b[1] - a[1]) * k, my + (b[0] - a[0]) * k], out = [];
+    for (var i = 0; i <= 24; i++) { var t = i / 24, u = 1 - t; out.push([u * u * a[0] + 2 * u * t * c[0] + t * t * b[0], u * u * a[1] + 2 * u * t * c[1] + t * t * b[1]]); }
+    return out;
   }
-  function visitOf(date) { for (var i = 0; i < V.length; i++) if (V[i].d.indexOf(date) >= 0) return i; return 0; }
-  function drive(to, done) {
-    if (busy) cancelAnimationFrame(busy);
-    if (still || to === pos) { pos = to; place(pt(to - 1)); done && done(); return; }
-    var dir = to > pos ? 1 : -1, i = dir > 0 ? pos : pos - 1, t0 = null, seg, len, from = 0;
-    function step(ts) {
-      seg = segs[i]; len = seg.getTotalLength(); if (t0 === null) t0 = ts;
-      var k = Math.min(1, (ts - t0) / Math.max(380, len * 2.6)), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2, l = dir > 0 ? e * len : (1 - e) * len;
-      var p = seg.getPointAtLength(l), q = seg.getPointAtLength(Math.min(len, Math.max(0, l + dir * 2)));
-      place(p, q.x - p.x === 0 ? 0 : q.x - p.x > 0 ? 1 : -1);
-      if (k < 1) { busy = requestAnimationFrame(step); return; }
-      pos += dir; i += dir; t0 = null;
-      if (pos !== to) busy = requestAnimationFrame(step); else { busy = null; done && done(); }
-    }
-    busy = requestAnimationFrame(step);
+  function text(date) {
+    var s = stops(date), d = new Date(date + 'T12:00:00Z'), wd = WDL[d.getUTCDay()];
+    cap.innerHTML = '<b>' + (date === today ? (EN ? 'Today' : 'Сегодня') : wd.charAt(0).toUpperCase() + wd.slice(1) + ', ' + d.getUTCDate() + (EN ? ' December' : ' декабря')) + '</b> · ' + s.length + ' ' + plural(s.length) + ', ' + s[0].t.split('–')[0] + '–' + s[s.length - 1].t.split('–')[1];
+    list.innerHTML = s.map(function (x, i) { return '<li data-i="' + i + '"><span class="n' + (x.a ? ' ap' : '') + '">' + (i + 1) + '</span><span class="tm">' + esc(x.t) + '</span><span class="v"><b>' + esc(x.v) + '</b> · ' + esc(x.r) + (x.a ? ' <abbr title="' + (EN ? 'approximate point' : 'точка примерная') + '">≈</abbr>' : '') + '</span><a href="' + x.u + '" target="_blank" rel="noopener">' + (EN ? 'Map' : 'Карта') + ' ↗</a></li>'; }).join('');
+    list.querySelectorAll('li').forEach(function (li) { li.addEventListener('click', function (e) { if (e.target.tagName === 'A') return; var i = +li.dataset.i; mark(i); if (M) M.easeTo({ center: stops(cur)[i].p, zoom: Math.max(M.getZoom(), 15.5), duration: still ? 0 : 700 }); }); });
   }
-  function pick(date, anim) {
-    map.querySelectorAll('.tchip').forEach(function (c) { c.setAttribute('aria-selected', c.dataset.date === date ? 'true' : 'false'); });
-    var v = visitOf(date), ts = {}; stops(date).forEach(function (s) { ts[s[0]] = 1; });
-    map.querySelectorAll('.node').forEach(function (n) { n.classList.toggle('on', !!ts[n.dataset.t]); });
-    caption(date); drive(anim === false ? pos : v);
-    if (anim === false) { pos = v; place(pt(v - 1)); }
-    document.querySelectorAll('.tday').forEach(function (s) { s.classList.toggle('sel', s.dataset.date === date); });
+  function declutter() { // близкие номера на экране разводим в стороны, чтобы не слипались
+    if (!pins.length) return; var pt = pins.map(function (m) { return M.project(m.getLngLat()); }), sh = pt.map(function (p) { return { x: p.x, y: p.y }; }), i, j;
+    for (var pass = 0; pass < 6; pass++) for (i = 1; i < sh.length; i++) for (j = 0; j < sh.length; j++) { if (j === i) continue; var dx = sh[i].x - sh[j].x, dy = sh[i].y - sh[j].y, d = Math.hypot(dx, dy);
+      if (d < 30) { var a = d > .5 ? Math.atan2(dy, dx) : -Math.PI / 3 + i; sh[i].x = sh[j].x + Math.cos(a) * 30; sh[i].y = sh[j].y + Math.sin(a) * 30; } }
+    pins.forEach(function (m, k) { m.setOffset([sh[k].x - pt[k].x, sh[k].y - pt[k].y]); });
   }
-  var chips = map.querySelectorAll('.tchip'), next = null;
+  function pick(date) {
+    cur = date; if (raf) cancelAnimationFrame(raf);
+    fig.querySelectorAll('.tchip').forEach(function (c) { c.setAttribute('aria-selected', c.dataset.date === date ? 'true' : 'false'); });
+    text(date); if (!ready) return;
+    var s = stops(date), target = s.length - 1, i;
+    if (date === today) for (i = 0; i < s.length; i++) if (s[i].t.split('–')[1] > hm) { target = i; break; }
+    pins.forEach(function (p) { p.remove(); }); pins = [];
+    var line = [], segs = [];
+    for (i = 1; i < s.length; i++) { var c = curve(s[i - 1].p, s[i].p, i % 2 ? 1 : -1); segs.push(c); line = line.concat(i > 1 ? c.slice(1) : c); }
+    M.getSource('troute').setData({ type: 'Feature', geometry: { type: 'LineString', coordinates: line.length ? line : [s[0].p, s[0].p] } });
+    s.forEach(function (x, k) { var el = document.createElement('button'); el.type = 'button'; el.className = 'tpin' + (x.a ? ' ap' : ''); el.textContent = k + 1; el.setAttribute('aria-label', (k + 1) + '. ' + x.v);
+      el.addEventListener('click', function () { mark(k); }); pins.push(new maplibregl.Marker({ element: el }).setLngLat(x.p).addTo(M)); });
+    var b = new maplibregl.LngLatBounds(s[0].p, s[0].p); s.forEach(function (x) { b.extend(x.p); });
+    truck.setLngLat(s[0].p); truck.getElement().style.opacity = 0; mark(0);
+    M.fitBounds(b, { padding: { top: 70, bottom: 40, left: 50, right: 50 }, maxZoom: 14.5, duration: still ? 0 : 1600, essential: true });
+    M.once('moveend', function () { if (cur !== date) return; declutter(); drive(segs, target); });
+  }
+  function drive(segs, to) {
+    var el = truck.getElement(); el.style.opacity = 1;
+    if (still || !to) { truck.setLngLat(to ? segs[to - 1][24] : stops(cur)[0].p); mark(to); return; }
+    var k = 0, t0 = null, dur = 1100;
+    function step(ts) { if (t0 === null) t0 = ts; var f = Math.min(1, (ts - t0) / dur), e = f < .5 ? 2 * f * f : 1 - Math.pow(-2 * f + 2, 2) / 2, c = segs[k], j = Math.min(23, Math.floor(e * 24)), r = e * 24 - j;
+      var p = [c[j][0] + (c[j + 1][0] - c[j][0]) * r, c[j][1] + (c[j + 1][1] - c[j][1]) * r]; truck.setLngLat(p);
+      el.firstElementChild.style.transform = c[j + 1][0] < c[j][0] ? 'scaleX(-1)' : '';
+      if (f < 1) { raf = requestAnimationFrame(step); return; }
+      k++; mark(k); if (k < to) { t0 = null; setTimeout(function () { raf = requestAnimationFrame(step); }, 350); } }
+    raf = requestAnimationFrame(step);
+  }
+  function lang() { var f = EN ? ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']] : ['coalesce', ['get', 'name:ru'], ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
+    M.getStyle().layers.forEach(function (l) { if (l.type === 'symbol' && l.layout && l.layout['text-field'] && JSON.stringify(l.layout['text-field']).indexOf('name') > -1) M.setLayoutProperty(l.id, 'text-field', f); }); }
+  function boot() {
+    var css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css'; document.head.appendChild(css);
+    var js = document.createElement('script'); js.src = 'https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js';
+    js.onerror = function () { box.hidden = true; };
+    js.onload = function () {
+      try {
+        M = new maplibregl.Map({ container: box, style: 'https://tiles.openfreemap.org/styles/positron', center: [33.2, 34.95], zoom: 7.3, attributionControl: { compact: true }, cooperativeGestures: true,
+          locale: EN ? {} : { 'CooperativeGesturesHandler.WindowsHelpText': 'Чтобы приблизить, крутите колесо с Ctrl', 'CooperativeGesturesHandler.MacHelpText': 'Чтобы приблизить, крутите колесо с ⌘', 'CooperativeGesturesHandler.MobileHelpText': 'Двигайте карту двумя пальцами', 'NavigationControl.ZoomIn': 'Приблизить', 'NavigationControl.ZoomOut': 'Отдалить' } });
+        M.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
+        M.on('error', function () {});
+        M.on('load', function () {
+          lang();
+          M.addSource('troute', { type: 'geojson', data: { type: 'Feature', geometry: { type: 'LineString', coordinates: [] } } });
+          M.addLayer({ id: 'troute-halo', type: 'line', source: 'troute', paint: { 'line-color': '#fff', 'line-width': 7, 'line-opacity': .8 }, layout: { 'line-cap': 'round' } });
+          M.addLayer({ id: 'troute', type: 'line', source: 'troute', paint: { 'line-color': '#C8102E', 'line-width': 3.5, 'line-dasharray': [.6, 2] }, layout: { 'line-cap': 'round' } });
+          var t = document.createElement('div'); t.className = 'ttruck'; t.appendChild(document.getElementById('ttruck').content.firstElementChild.cloneNode(true));
+          truck = new maplibregl.Marker({ element: t, anchor: 'bottom', offset: [0, -14] }).setLngLat([33.2, 34.95]).addTo(M);
+          var at = box.querySelector('.maplibregl-ctrl-attrib'); if (at) at.classList.remove('maplibregl-compact-show');
+          M.on('zoomend', declutter);
+          ready = true; pick(cur);
+        });
+      } catch (e) { box.hidden = true; }
+    };
+    document.head.appendChild(js);
+  }
+  var chips = fig.querySelectorAll('.tchip'), next = null;
   chips.forEach(function (c) { if (c.dataset.date < today) c.hidden = true; else if (!next) next = c.dataset.date; c.addEventListener('click', function () { pick(c.dataset.date); }); });
-  map.querySelectorAll('.node').forEach(function (n) {
-    var go = function () { var ds = n.dataset.days.split(' '), d = ds.filter(function (x) { return x >= today; })[0]; if (d) pick(d); };
-    n.addEventListener('click', go); n.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
-    if (n.dataset.days.split(' ').every(function (x) { return x < today; })) n.classList.add('past');
-  });
-  place(pt(-1), 1);
-  if (!next) { pos = V.length - 1; place(pt(pos - 1)); caption(null); map.classList.add('done'); return; }
-  var started = false, go = function () { if (started) return; started = true; map.classList.add('draw'); setTimeout(function () { pick(next); }, still ? 0 : 500); };
-  if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); go(); } }, { threshold: .4 }); io.observe(map); } else go();
-  caption(next);
+  if (!next) { chips.forEach(function (c) { c.hidden = false; }); next = D[D.length - 1].d; }
+  pick(next);
+  if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); boot(); } }, { rootMargin: '300px' }); io.observe(box); } else boot();
 })();</script>`;
 }
 
@@ -146,25 +132,25 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .stops a { grid-column: 2; color: var(--patina); font-weight: 600; font-size: .9rem; text-underline-offset: 3px; }
     @media (max-width: 480px) { .stops li { grid-template-columns: 1fr; } .stops a { grid-column: 1; } }
     .tnone { margin-top: 24px; color: var(--muted); } .tnone[hidden] { display: none; }
-    .tmap { margin: 22px 0 8px; } .tmap svg { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
-    .tmap .sea { fill: #E4EFF2; } .tmap .flake { fill: #fff; opacity: .9; text-anchor: middle; }
-    .tmap .isl { fill: #FBF7EE; stroke: #D9CCB3; stroke-width: 2; stroke-linejoin: round; }
-    .tmap .seg { fill: none; stroke: #C8102E; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 2 11; opacity: .75; }
-    .tmap .node { cursor: pointer; outline: none; } .tmap .dot { fill: #fff; stroke: #C8102E; stroke-width: 4; } .tmap .halo { fill: #C8102E; opacity: 0; transform-box: fill-box; transform-origin: center; }
-    .tmap .num { font: 800 19px var(--body); fill: #C8102E; text-anchor: middle; } .tmap .lbl { font: 700 26px var(--display); fill: var(--text); paint-order: stroke; stroke: #FBF7EE; stroke-width: 6px; stroke-linejoin: round; }
-    .tmap .dts { font: 600 19px var(--body); fill: var(--muted); }
-    .tmap .node.on .dot { fill: #C8102E; } .tmap .node.on .num { fill: #fff; } .tmap .node.on .halo { animation: tpulse 1.8s ease-out infinite; }
-    .tmap .node.past { opacity: .4; } .tmap .node:focus-visible .dot { stroke: var(--patina); }
-    @keyframes tpulse { 0% { opacity: .35; transform: scale(.6); } 100% { opacity: 0; transform: scale(1.6); } }
-    .tmap #truck { filter: drop-shadow(0 3px 3px rgba(19, 38, 59, .25)); }
-    .tchips { display: flex; gap: 6px; overflow-x: auto; padding: 12px 0 4px; scrollbar-width: none; } .tchips::-webkit-scrollbar { display: none; }
+    .tmap { margin: 22px 0 8px; }
+    .tbox { height: 420px; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; } .tbox[hidden] { display: none; }
+    @media (max-width: 520px) { .tbox { height: 360px; } }
+    .tpin { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; background: #C8102E; color: #fff; font: 800 14px/1 var(--body); display: grid; place-items: center; padding: 0; cursor: pointer; box-shadow: 0 2px 6px rgba(19, 38, 59, .3); }
+    .tpin.ap { background: #fff; color: #C8102E; border: 2.5px dashed #C8102E; } .tpin.on { outline: 3px solid #13263B; outline-offset: 1px; z-index: 2; }
+    .ttruck { pointer-events: none; transition: opacity .3s; filter: drop-shadow(0 3px 3px rgba(19, 38, 59, .3)); z-index: 3; } .ttruck svg { display: block; }
+    .tchips { display: flex; gap: 6px; overflow-x: auto; padding: 0 0 12px; scrollbar-width: none; } .tchips::-webkit-scrollbar { display: none; }
     .tchip { flex: none; min-width: 48px; border: 1px solid var(--line); background: var(--card); border-radius: 12px; padding: 5px 8px 6px; font: 700 1.05rem/1.1 var(--body); color: var(--text); cursor: pointer; display: grid; justify-items: center; }
     .tchip small { font: 600 .72rem var(--body); color: var(--muted); } .tchip[hidden] { display: none; }
     .tchip[aria-selected="true"] { background: #C8102E; border-color: #C8102E; color: #fff; } .tchip[aria-selected="true"] small { color: #FFE3E7; }
-    .tcap { margin-top: 8px; font-size: 1rem; min-height: 1.5em; } .tcap a { color: var(--patina); font-weight: 600; white-space: nowrap; }
-    .tsrc { margin: 6px 0 0; font-size: .8rem; color: var(--muted); }
-    .tday.sel h2 { color: #C8102E; } .tday { scroll-margin-top: 16px; }
-    @media (prefers-reduced-motion: reduce) { .tmap .node.on .halo { animation: none; opacity: .2; } }` });
+    .tcap { margin-top: 12px; font-size: 1.05rem; }
+    .tlist { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
+    .tlist li { display: grid; grid-template-columns: 26px 118px minmax(0, 1fr) auto; gap: 4px 10px; align-items: baseline; padding: 9px 2px; border-bottom: 1px solid var(--line); cursor: pointer; }
+    .tlist .n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #C8102E; color: #fff; font: 800 .8rem var(--body); align-self: center; } .tlist .n.ap { background: #fff; color: #C8102E; border: 2px dashed #C8102E; }
+    .tlist li.on { background: #FCEFF1; } .tlist .tm { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; } .tlist .v { color: var(--muted); font-size: .95rem; } .tlist .v b { color: var(--text); font-weight: 650; }
+    .tlist abbr { text-decoration: none; color: #C8102E; font-weight: 700; } .tlist a { color: var(--patina); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+    @media (max-width: 520px) { .tlist li { grid-template-columns: 26px minmax(0, 1fr) auto; } .tlist .v { grid-column: 2 / 4; grid-row: 2; } }
+    .tall { font: 700 1.6rem/1.1 var(--display); margin: 34px 0 0; }
+    .tsrc { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }` });
   const d = (iso) => new Date(`${iso}T12:00:00Z`);
   const dayTitle = (iso) => `${EN ? `${WD.en[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.en[d(iso).getUTCMonth()]}` : `${WD.ru[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.ru[d(iso).getUTCMonth()]}`}`;
   const map = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.area_en}, Cyprus`)}`;
@@ -185,6 +171,7 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     <div class="body">
       <p>${t('Расписание по анонсу маршрута. Время на месте может сдвигаться, поэтому лучше приходить к началу остановки. Прошедшие дни скрываются сами.', 'Schedule from the route announcement. Times on the day can shift, so it is best to arrive at the start of a stop. Past days are hidden automatically.')}</p>
       ${truckMap(T, EN, esc)}
+      <h2 class="tall">${t('Всё расписание', 'Full schedule')}</h2>
       ${T.days.map((x) => `<section class="tday" id="d-${x.date}" data-date="${x.date}"><h2>${esc(dayTitle(x.date))} <small hidden>${t('сегодня', 'today')}</small></h2><ul class="stops">${x.stops.map((s) => `
         <li><span class="tm">${esc(s.time)}</span><div><b>${esc(EN ? s.venue_en ?? s.venue : s.venue)}</b> <span>· ${esc(EN ? s.area_en : s.area)}</span></div><a href="${map(s)}" target="_blank" rel="noopener">${t('На карте', 'On the map')} ↗</a></li>`).join('')}
       </ul></section>`).join('\n      ')}
