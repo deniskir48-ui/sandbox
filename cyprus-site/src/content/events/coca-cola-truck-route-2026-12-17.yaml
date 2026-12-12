@@ -1,0 +1,15 @@
+# manual — маршрут грузовика прислал владелец 12.12.2026, страница маршрута /cyprus/christmas/coca-cola-truck/ (DEC-W117).
+title: "Рождественский грузовик Coca-Cola: маршрут"
+status: published
+type: festival
+priority: 2
+date: "2026-12-17"
+end_date: "2026-12-30"
+city: "Лимассол, Никосия, Пафос, Ларнака"
+venue: "24 остановки по маршруту"
+summary: "Грузовик Coca-Cola с Санта-Клаусом объезжает Лимассол, Никосию, Пафос и Ларнаку: 24 остановки у торговых центров, гипермаркетов и баров с 17 по 30 декабря."
+info_url: "https://citycompas.com/cyprus/christmas/coca-cola-truck/"
+sources:
+  - title: "Маршрут по анонсу (прислал владелец)"
+    url: "https://citycompas.com/cyprus/christmas/coca-cola-truck/"
+tags: [christmas, christmas-other]

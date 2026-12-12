@@ -1,0 +1,119 @@
+title: 'Рождественский грузовик Coca-Cola: маршрут 2026'
+source: Расписание прислал владелец 12.12.2026 (анонс маршрута)
+checked: '2026-12-12'
+days:
+- date: '2026-12-17'
+  stops:
+  - venue: Gazebo
+    area: Лимассол
+    area_en: Limassol
+    time: 16:00–16:30
+  - venue: Barleys Bar & Lounge
+    area: Лимассол
+    area_en: Limassol
+    time: 17:00–17:30
+  - venue: Rio Bravo Saloon
+    area: Лимассол
+    area_en: Limassol
+    time: 17:45–18:15
+  - venue: Aristos & Kiki
+    area: Лимассол
+    area_en: Limassol
+    time: 18:30–19:00
+  - venue: The Nags Head
+    area: Лимассол
+    area_en: Limassol
+    time: 19:15–19:45
+  - venue: Chesters Bar & Restaurant
+    area: Лимассол
+    area_en: Limassol
+    time: 20:00–20:30
+- date: '2026-12-18'
+  stops:
+  - venue: MAS Mikropolis Hypermarket
+    area: Палиометохо
+    area_en: Paliometoho
+    time: 16:00–17:30
+  - venue: Alphamega Hypermarket
+    area: Энгоми, Никосия
+    area_en: Engomi, Nicosia
+    time: 19:00–21:00
+- date: '2026-12-19'
+  stops:
+  - venue: Metro Hypermarket
+    area: Строволос
+    area_en: Strovolos
+    time: 16:00–17:30
+  - venue: Alphamega Hypermarket
+    area: Лакатамия
+    area_en: Lakatamia
+    time: 19:00–21:00
+- date: '2026-12-20'
+  stops:
+  - venue: MyMall
+    area: Лимассол
+    area_en: Limassol
+    time: 17:30–19:30
+  - venue: Pizza Hut
+    area: Гермасойя, Лимассол
+    area_en: Germasogeia, Limassol
+    time: 20:30–21:30
+- date: '2026-12-21'
+  stops:
+  - venue: Alphamega Hypermarket
+    area: Капсалос, Лимассол
+    area_en: Kapsalos, Limassol
+    time: 16:00–18:00
+  - venue: Metro Hypermarket
+    area: Агия Фила, Лимассол
+    area_en: Agia Fyla, Limassol
+    time: 18:30–20:00
+- date: '2026-12-23'
+  stops:
+  - venue: Sklavenitis Hypermarket (Ellados Street)
+    area: Пафос
+    area_en: Paphos
+    time: 15:00–17:00
+  - venue: Kings Avenue Mall
+    area: Пафос
+    area_en: Paphos
+    time: 17:30–19:30
+  - venue: Pizza Hut
+    area: Героскипу, Пафос
+    area_en: Geroskipou, Paphos
+    time: 20:00–21:00
+- date: '2026-12-27'
+  stops:
+  - venue: Lysiotis Hypermarket
+    area: Лимассол
+    area_en: Limassol
+    time: 16:00–17:00
+  - venue: MAS Karseras Hypermarket
+    area: Лимассол
+    area_en: Limassol
+    time: 17:30–18:30
+  - venue: Sklavenitis Hypermarket (Columbia)
+    area: Гермасойя, Лимассол
+    area_en: Germasogeia, Limassol
+    time: 19:00–20:30
+- date: '2026-12-29'
+  stops:
+  - venue: рядом с Stelios Andreou Hypermarket
+    venue_en: Near Stelios Andreou Hypermarket
+    area: Ливадия, Ларнака
+    area_en: Livadia, Larnaca
+    time: 10:00–12:00
+  - venue: Papa Johns
+    area: Ороклини, Ларнака
+    area_en: Oroklini, Larnaca
+    time: 12:30–13:15
+  - venue: Papa Johns
+    area: Дали
+    area_en: Dali
+    time: 14:00–14:30
+- date: '2026-12-30'
+  stops:
+  - venue: Paramythoupoli
+    area: Никосия
+    area_en: Nicosia
+    time: 19:00–21:00

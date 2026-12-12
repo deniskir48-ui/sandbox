@@ -258,6 +258,10 @@ const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact
 const { loadCamps, CAMPS_PATH } = await import('./build-camps.mjs');
 const CAMPS = loadCamps();
 const campsBanner = () => (CAMPS.length ? `  <a class="xbanner camps" href="${CAMPS_PATH}" data-until="2027-01-08"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.kids}</svg><span><b>Детские лагеря на каникулах</b><small>${CAMPS.filter((c) => c.type === 'day').length} дневных программ и ${CAMPS.filter((c) => c.type !== 'day').length} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
+// Рождественский грузовик Coca-Cola (DEC-W117): плашка на «Рождестве» и афише, пока идёт маршрут.
+const { loadTruck, TRUCK_PATH } = await import('./build-truck.mjs');
+const TRUCK = loadTruck();
+const truckBanner = (en) => (TRUCK ? `  <a class="xbanner truck" href="${en ? '/en' : ''}${TRUCK_PATH}" data-until="${TRUCK.days[TRUCK.days.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'Coca-Cola Christmas truck: route' : 'Грузовик Coca-Cola: маршрут'}</b><small>${en ? 'Where and when Santa’s truck stops, 17–30 December' : 'Где и когда останавливается грузовик с Сантой, 17–30 декабря'}</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
 const BIG_PATH = '/cyprus/concerts-2027/';
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
 const bigBanner = (artifact) => {
@@ -266,7 +270,7 @@ const bigBanner = (artifact) => {
   return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Большие концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 };
 const XMAS = {
-  top: datingBanner,
+  top: (artifact) => (artifact ? '' : truckBanner(false)) + datingBanner(artifact),
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
   title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
@@ -299,7 +303,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : campsBanner()) + bigBanner(artifact);
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : truckBanner(false) + campsBanner()) + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -407,7 +411,7 @@ const PROTO_CSS = `
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
-    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.camps .ic { color: #A8432A; }
+    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.camps .ic { color: #A8432A; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -1251,6 +1255,8 @@ const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc,
 // Детские лагеря на зимних каникулах (DEC-W116).
 const { buildCamps } = await import('./build-camps.mjs');
 const campsLive = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+const { buildTruck } = await import('./build-truck.mjs');
+buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
@@ -1277,6 +1283,7 @@ const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav:
 const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
   ...enRentals, ...enJapan, ...enSpa, ...enGlamp } });
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
@@ -1628,7 +1635,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Where to go in Cyprus: concerts, shows, exhibitions, events for kids and festivals in the coming days. Dates, prices, venues and a map.',
       kicker: "What's happening", h1: "What's on <em>in&nbsp;Cyprus</em>", events: pick(AFISHA.events), kinds: GROUPS.map((g) => ({ ...g, label: GROUPS_EN[g.t] })),
       typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
-      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() : '')
+      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + truckBanner(true) : '')
         + (enCamps ? xban('camps', enCamps.path, svg('kids'), 'Kids’ camps over the holidays', `${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January`, enCamps.until) : '')
         + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Big concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more concerts`, lastDay(BIG)) : ''); } };
     const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
@@ -1636,7 +1643,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
       kicker: '2026–2027 season', h1: 'Christmas <em>in&nbsp;Cyprus</em>', events: pick(XMAS.events), kinds: XMAS.kinds.map((k) => ({ ...k, label: XK_EN[k.t][0] })),
       typeOf: (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_EN[e.type] ?? 'Festive event' : XK_EN[xmasKind(e)[0]][full ? 2 : 1]),
-      top: () => datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
+      top: () => truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
     const EN_DT = { ...DATING, path: `/en${DATING.path}`, nav: 'Meet people this Christmas', tab: 'Christmas', navAs: EN_XM, artifactUrl: null,
       title: 'Meet people this Christmas in Cyprus 2026: dates, parties and new friends', ogTitle: 'Meet people this Christmas in Cyprus 2026',
       description: 'Events for singles in Cyprus in December 2026: speed dating, coffee dates, Christmas parties, plus dinners and meetups to find new friends.',
