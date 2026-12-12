@@ -1275,6 +1275,7 @@ const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
   ...enRentals, ...enJapan, ...enSpa, ...enGlamp } });
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
@@ -1416,6 +1417,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec hban" aria-label="Season">
       <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
       ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Big concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG.length > 3 ? ` and ${BIG.length - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      ${enCamps ? `<a class="camps" href="${enCamps.path}" data-until="${enCamps.until}">${svg('kids')}<span><b>Kids’ camps over the holidays</b><small>${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="/en${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Meet people this Christmas</b><small>Dates, singles parties and meetups you can go to on your own</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
 
@@ -1626,6 +1628,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       kicker: "What's happening", h1: "What's on <em>in&nbsp;Cyprus</em>", events: pick(AFISHA.events), kinds: GROUPS.map((g) => ({ ...g, label: GROUPS_EN[g.t] })),
       typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
       banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() : '')
+        + (enCamps ? xban('camps', enCamps.path, svg('kids'), 'Kids’ camps over the holidays', `${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January`, enCamps.until) : '')
         + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Big concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more concerts`, lastDay(BIG)) : ''); } };
     const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
       title: 'Christmas in Cyprus 2026: parks, villages, fairs and lights', ogTitle: 'Christmas in Cyprus, 2026–2027 season',
