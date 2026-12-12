@@ -41,6 +41,8 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   const list = loadCamps(lang);
   if (!list.length) return null;
   const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
+    .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; } .slist .pr { font-weight: 700; } .pr { font-weight: 700; margin: 8px 0 0; } .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
+    .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .camps { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }
     .camp { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 16px 18px; }
     .camp[hidden] { display: none; } .camp.night { border-top-color: var(--patina); }
@@ -67,21 +69,34 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     const parts = v.split(/\.\s+(?=[A-ZА-ЯЁ€])/); let out = parts[0].replace(/\.$/, '');
     if (!/(^|[\s(])(за|по|до|per|for|a day|a week|each)(?=[\s,.)]|$)|\//i.test(out) && parts[1]) out += `. ${parts[1].replace(/\.$/, '')}`;
     return out; };
-  const card = (c) => `
-      <li class="camp${c.type === 'overnight' ? ' night' : ''}" data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-food="${c.food ? 1 : ''}" data-days=" ${c.days} ">
-        <div class="ln"><span>${esc(CITY[c.city])} · ${esc(TYPE[c.type])}</span><span class="a">${esc(c.ages)}</span></div>
-        <h2>${esc(c.name)}</h2>
-        ${priceShort(c) ? `<p class="pr">${esc(priceShort(c))}</p>` : ''}
-        ${c.lead ? `<p class="lead2">${esc(c.lead)}</p>` : ''}
-        <dl>${c.facts.map((f) => `<dt>${esc(f.k)}</dt><dd>${dd(f)}</dd>`).join('')}</dl>
-        ${c.note ? `<p class="warn">${esc(c.note)}</p>` : ''}
-        ${c.sources?.length ? `<p class="src">${c.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title.replace(/\s*↗$/, ''))} ↗</a>`).join('')}</p>` : ''}
-      </li>`;
+  // Как во всём Гиде: в списке короткая плитка, у каждого лагеря своя страница (решение владельца 12.12).
+  const datesOf = (c) => (c.facts.find((f) => f.k === 'Даты' || f.k === 'Dates') ?? {}).v ?? '';
+  const tile = (c) => `
+      <li data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-food="${c.food ? 1 : ''}" data-days=" ${c.days} "><a href="${P}${c.slug}/">
+        <span class="top"><b>${esc(c.name)}</b><span class="kind">${esc(TYPE[c.type])}</span></span>
+        <span class="where">${esc([CITY[c.city], c.ages].join(' · '))}</span>
+        <span class="where">${esc(datesOf(c))}</span>
+        ${priceShort(c) ? `<span class="lng pr">${esc(priceShort(c))}</span>` : ''}
+      </a></li>`;
+  const detail = (c) => {
+    const others = list.filter((x) => x.city === c.city && x.slug !== c.slug);
+    return `
+    <p class="crumb"><a href="${AF}">${t('Афиша', 'What’s on')}</a> · <a href="${P}">${t('Детские лагеря', 'Kids’ camps')}</a> · <a href="${P}?city=${c.city}">${esc(CITY[c.city])}</a></p>
+    <h1>${esc(c.name)}</h1>
+    <p class="kicker">${esc(TYPE[c.type])} · ${esc(c.ages)}</p>
+    ${priceShort(c) ? `<p class="pr">${esc(priceShort(c))}</p>` : ''}
+    ${c.lead ? `<p class="ftext">${esc(c.lead)}</p>` : ''}
+    <dl class="facts">${c.facts.map((f) => `<dt>${esc(f.k)}</dt><dd>${dd(f)}</dd>`).join('')}</dl>
+    ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
+    ${c.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${c.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title.replace(/\s*↗$/, ''))} ↗</a></li>`).join('')}</ul>` : ''}
+    <p class="meta">${t('Проверено 12 декабря 2026 года по сайтам организаторов и афишам. Наличие мест не проверялось: перед записью уточняйте у организатора.', 'Checked on 12 December 2026 against organisers’ websites and listings. Availability was not checked: confirm with the organiser before booking.')}</p>
+    ${others.length ? `<nav class="more" aria-label="${t('Другие лагеря', 'Other camps')}"><h2>${t('Ещё лагеря', 'More camps')}: ${esc(CITY[c.city])}</h2><ul>${others.map((x) => `<li><a href="${P}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
+  };
   const nDay = list.filter((c) => c.type === 'day').length, nNight = list.length - nDay;
   const url = `${SITE_URL}${P}`, s = shell(AF, false);
   const page = `${head({ title: t('Детские лагеря на Кипре на зимних каникулах 2026/27', 'Kids’ winter camps in Cyprus 2026/27'), description: EN ? `${list.length} programmes over Christmas and New Year: ${nDay} day camps in Limassol, Nicosia, Larnaca and Paphos and ${nNight} overnight camps in Troodos. Dates, prices, ages and contacts.` : `${list.length} ${plural(list.length, 'программа', 'программы', 'программ')} на Рождество и Новый год: ${nDay} дневных лагерей в Лимассоле, Никосии, Ларнаке и Пафосе и ${nNight} смен с проживанием в Троодосе. Даты, цены, возраст и контакты.`,
     url, image: `${SITE_URL}/cyprus/afisha/og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Детские лагеря на Кипре на зимних каникулах 2026/27', 'Kids’ winter camps in Cyprus 2026/27'), numberOfItems: list.length, itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${url}#${c.slug}` })) }] })}
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Детские лагеря на Кипре на зимних каникулах 2026/27', 'Kids’ winter camps in Cyprus 2026/27'), numberOfItems: list.length, itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${url}${c.slug}/` })) }] })}
 <div class="wrap">
   ${s.top}
   <main class="sch">
@@ -100,7 +115,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
       <label class="sel"><span>${t('День', 'Day')}</span><select id="f-day"><option value="">${t('Любой', 'Any')}</option>${DAYS.map((n) => `<option value="${n}">${dayLabel(n)}</option>`).join('')}</select></label>
     </div>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${plural(list.length, t('программа', 'programme'), t('программы', 'programmes'), 'программ')}</span><button class="reset" id="f-reset" type="button" hidden>${t('Сбросить фильтры', 'Reset filters')}</button></p>
-    <ul class="camps" id="cl">${list.map((c) => card(c).replace('<li class="camp', `<li id="${c.slug}" class="camp`)).join('')}
+    <ul class="slist" id="cl">${list.map(tile).join('')}
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких программ нет. Попробуйте убрать один из фильтров.', 'No programmes match. Try removing one of the filters.')}</p>
     <section class="howto" aria-labelledby="howto">
@@ -112,7 +127,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   ${s.foot}
 </div>
 <script>(function () {
-  var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#cl .camp'), found = document.getElementById('found'), reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
+  var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#cl li'), found = document.getElementById('found'), reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
     sel = { type: document.getElementById('f-type'), age: document.getElementById('f-age'), lang: document.getElementById('f-lang'), day: document.getElementById('f-day'), food: document.getElementById('f-food') }, st = { city: '', type: '', age: '', lang: '', day: '', food: '' };
   ${EN ? "function w(n) { return n === 1 ? 'programme' : 'programmes'; }" : "function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'программа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'программы' : 'программ'; }"}
   function ok(li) { var d = li.dataset;
@@ -139,6 +154,21 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
 `;
   fs.mkdirSync(path.join(SITE_DIR, P), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, P, 'index.html'), page);
+  for (const c of list) {
+    const u = `${url}${c.slug}/`, sp = shell(AF, false);
+    const desc = `${c.name}: ${[TYPE[c.type].toLowerCase(), CITY[c.city], c.ages, datesOf(c)].filter(Boolean).join(', ')}. ${priceShort(c)}`.slice(0, 200);
+    fs.mkdirSync(path.join(SITE_DIR, P, c.slug), { recursive: true });
+    fs.writeFileSync(path.join(SITE_DIR, P, c.slug, 'index.html'), `${head({ title: `${c.name}: ${t('детский лагерь', 'kids’ camp')}, ${CITY[c.city]}, ${t('зимние каникулы 2026/27', 'winter holidays 2026/27')}`, description: desc, url: u, image: `${SITE_URL}/cyprus/afisha/og.png`, type: 'website' })}
+<div class="wrap">
+  ${sp.top}
+  <main class="art">${detail(c)}
+  </main>
+  ${sp.foot}
+</div>
+</body>
+</html>
+`);
+  }
   console.log(`site${P}: ${list.length} программ (дневных ${nDay}, с ночёвкой ${nNight})`);
   return { path: P, n: list.length, nDay, nNight, until: '2027-01-08' };
 }
