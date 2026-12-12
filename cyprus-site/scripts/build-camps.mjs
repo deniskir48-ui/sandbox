@@ -46,13 +46,13 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .camp[hidden] { display: none; } .camp.night { border-top-color: var(--patina); }
     .camp .ln { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; color: var(--muted); font-size: .9rem; font-weight: 600; }
     .camp .ln .a { color: var(--copper); } .camp.night .ln .a { color: var(--patina); }
-    .camp h2 { font: 700 1.5rem/1.1 var(--display); margin: 6px 0 0; } .camp .lead2 { margin: 6px 0 0; }
+    .camp h2 { font: 700 1.5rem/1.1 var(--display); margin: 6px 0 0; } .camp .pr { margin: 6px 0 0; font-weight: 700; font-variant-numeric: tabular-nums; } .camp .lead2 { margin: 6px 0 0; }
     .camp dl { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 6px 14px; margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); font-size: .95rem; }
     .camp dt { color: var(--muted); } .camp dd { margin: 0; } .camp dd a, .camp .src a { color: var(--patina); text-underline-offset: 3px; }
     @media (max-width: 520px) { .camp dl { grid-template-columns: 1fr; gap: 0; } .camp dd { margin-bottom: 8px; } }
     .camp .warn { margin: 10px 0 0; padding: 10px 12px; background: #F6E9E0; border-radius: 6px; font-size: .92rem; }
     .camp .src { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 10px 0 0; font-size: .9rem; font-weight: 600; }
-    .sels.s4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } @media (max-width: 640px) { .sels.s4 { grid-template-columns: 1fr 1fr; } }` });
+    .sels.s4 { grid-template-columns: repeat(5, minmax(0, 1fr)); } @media (max-width: 640px) { .sels.s4 { grid-template-columns: 1fr 1fr; } .sels.s4 > :last-child { grid-column: 1 / -1; } }` });
   // Дни сезона: 20 декабря — 8 января.
   const DAYS = [...Array(12).keys()].map((k) => 20 + k).concat([...Array(8).keys()].map((k) => 1 + k));
   const dayIso = (n) => (n >= 15 ? `2026-12-${String(n).padStart(2, '0')}` : `2027-01-${String(n).padStart(2, '0')}`);
@@ -62,10 +62,16 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     .replace(/(^|[\s·(])@([A-Za-z0-9_.]+[A-Za-z0-9_])/g, (_, p, h) => `${p}<a href="https://www.instagram.com/${h}/" target="_blank" rel="noopener">@${h}</a>`)
     .replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>');
   const dd = (f) => (f.links?.length ? f.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t.replace(/\s*↗$/, ''))} ↗</a>`).join(' · ') : f.k === 'Контакт' || f.k === 'Contact' ? tel(f.v) : esc(f.v));
+  // Короткая цена в карточке (просьба владельца 12.12): первое предложение из «Цена»; если в нём нет, за что цена, — и второе.
+  const priceShort = (c) => { const v = (c.facts.find((f) => f.k === 'Цена' || f.k === 'Price') ?? {}).v; if (!v) return '';
+    const parts = v.split(/\.\s+(?=[A-ZА-ЯЁ€])/); let out = parts[0].replace(/\.$/, '');
+    if (!/(^|[\s(])(за|по|до|per|for|a day|a week|each)(?=[\s,.)]|$)|\//i.test(out) && parts[1]) out += `. ${parts[1].replace(/\.$/, '')}`;
+    return out; };
   const card = (c) => `
-      <li class="camp${c.type === 'overnight' ? ' night' : ''}" data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-days=" ${c.days} ">
+      <li class="camp${c.type === 'overnight' ? ' night' : ''}" data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-food="${c.food ? 1 : ''}" data-days=" ${c.days} ">
         <div class="ln"><span>${esc(CITY[c.city])} · ${esc(TYPE[c.type])}</span><span class="a">${esc(c.ages)}</span></div>
         <h2>${esc(c.name)}</h2>
+        ${priceShort(c) ? `<p class="pr">${esc(priceShort(c))}</p>` : ''}
         ${c.lead ? `<p class="lead2">${esc(c.lead)}</p>` : ''}
         <dl>${c.facts.map((f) => `<dt>${esc(f.k)}</dt><dd>${dd(f)}</dd>`).join('')}</dl>
         ${c.note ? `<p class="warn">${esc(c.note)}</p>` : ''}
@@ -90,6 +96,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
       <label class="sel"><span>${t('Формат', 'Format')}</span><select id="f-type"><option value="">${t('Любой', 'Any')}</option><option value="day">${TYPE.day}</option><option value="overnight">${TYPE.overnight}</option></select></label>
       <label class="sel"><span>${t('Возраст ребёнка', 'Child’s age')}</span><select id="f-age"><option value="">${t('Любой', 'Any')}</option>${[...Array(17).keys()].map((k) => k + 1).map((a) => `<option value="${a}">${a} ${plural(a, t('год', 'year'), t('года', 'years'), 'лет')}</option>`).join('')}</select></label>
       <label class="sel"><span>${t('Язык', 'Language')}</span><select id="f-lang"><option value="">${t('Любой', 'Any')}</option>${LANGS.map(([v, x]) => `<option value="${v}">${x}</option>`).join('')}</select></label>
+      <label class="sel"><span>${t('Питание', 'Meals')}</span><select id="f-food"><option value="">${t('Любое', 'Any')}</option><option value="1">${t('Включено', 'Included')}</option></select></label>
       <label class="sel"><span>${t('День', 'Day')}</span><select id="f-day"><option value="">${t('Любой', 'Any')}</option>${DAYS.map((n) => `<option value="${n}">${dayLabel(n)}</option>`).join('')}</select></label>
     </div>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${plural(list.length, t('программа', 'programme'), t('программы', 'programmes'), 'программ')}</span><button class="reset" id="f-reset" type="button" hidden>${t('Сбросить фильтры', 'Reset filters')}</button></p>
@@ -99,14 +106,14 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">${t('Перед записью', 'Before booking')}</h2>
       <p>${t('<b>Даты и дни.</b> В фильтре «День» учитываются все дни программы, в том числе дни внутри смены с ночёвкой. Купить отдельный день можно не везде.', '<b>Dates and days.</b> The “Day” filter counts every day of a programme, including days within an overnight camp. Buying a single day is not possible everywhere.')}</p>
-      <p>${t('<b>Возраст, язык и питание.</b> Если организатор не указал возраст или язык, при выборе этого фильтра программа скрывается. Где данные в разных афишах расходятся, это отмечено в карточке.', '<b>Age and language.</b> If the organiser has not stated the age or language, the programme is hidden when you use that filter. Where listings disagree, this is noted in the card.')}</p>
+      <p>${t('<b>Возраст, язык и питание.</b> Если организатор не указал возраст или язык, при выборе этого фильтра программа скрывается. Где данные в разных афишах расходятся, это отмечено в карточке.', '<b>Age, language and meals.</b> If the organiser has not stated the age, language or meals, the programme is hidden when you use that filter. Where listings disagree, this is noted in the card.')}</p>
     </section>
   </main>
   ${s.foot}
 </div>
 <script>(function () {
   var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#cl .camp'), found = document.getElementById('found'), reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
-    sel = { type: document.getElementById('f-type'), age: document.getElementById('f-age'), lang: document.getElementById('f-lang'), day: document.getElementById('f-day') }, st = { city: '', type: '', age: '', lang: '', day: '' };
+    sel = { type: document.getElementById('f-type'), age: document.getElementById('f-age'), lang: document.getElementById('f-lang'), day: document.getElementById('f-day'), food: document.getElementById('f-food') }, st = { city: '', type: '', age: '', lang: '', day: '', food: '' };
   ${EN ? "function w(n) { return n === 1 ? 'programme' : 'programmes'; }" : "function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'программа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'программы' : 'программ'; }"}
   function ok(li) { var d = li.dataset;
     if (st.city && d.city !== st.city) return false;
@@ -114,12 +121,13 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     if (st.age && !(d.min !== '' && +d.min <= +st.age && +st.age <= (d.max !== '' ? +d.max : 99))) return false;
     if (st.lang && d.lang.indexOf(st.lang) < 0) return false;
     if (st.day && d.days.indexOf(' ' + st.day + ' ') < 0) return false;
+    if (st.food && !d.food) return false;
     return true; }
   function apply(push) { var n = 0;
     items.forEach(function (li) { var v = ok(li); li.hidden = !v; if (v) n++; });
     chips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
     Object.keys(sel).forEach(function (k) { sel[k].value = st[k]; sel[k].classList.toggle('on', !!st[k]); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.city || st.type || st.age || st.lang || st.day);
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.city || st.type || st.age || st.lang || st.day || st.food);
     if (push) { var q = new URLSearchParams(); Object.keys(st).forEach(function (k) { if (st[k]) q.set(k, st[k]); }); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); } }
   chips.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; apply(true); }); });
   Object.keys(sel).forEach(function (k) { sel[k].addEventListener('change', function () { st[k] = sel[k].value; apply(true); }); });
