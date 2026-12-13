@@ -42,7 +42,6 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     .flg span.h24 { color: #fff; background: #B3261E; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
-    .tog { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .sos { margin: 18px 0 0; padding: 14px 16px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 14px; }
     .sos b { display: block; font: 700 1.15rem/1.15 var(--display); } .sos ul { list-style: none; padding: 0; margin: 8px 0 0; } .sos li { margin: 4px 0; }
     .sos a { color: #B3261E; font-weight: 700; white-space: nowrap; text-underline-offset: 3px; }
@@ -84,7 +83,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     </dl>
     <div class="acts"><a class="btn" href="tel:${v.phone.split(',')[0].replace(/[^\d+]/g, '')}">Позвонить</a>${v.zone !== 'mobile' ? `<a class="btn" href="${mapUrl(v)}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}</div>
     ${v.sources?.length ? `<h2 class="grp">Источники</h2><ul class="src">${v.sources.map((u) => `<li>${link(u)}</li>`).join('')}<li>Google Карты</li></ul>` : ''}
-    <p class="meta">${v.site_checked ? `Адрес, часы и услуги сверены с сайтом клиники ${dateRu(v.verified_at)}.` : `Адрес и часы по Google Картам на ${dateRu(v.verified_at)}: у клиники нет сайта, с которым можно сверить.`} Часы меняются, особенно в праздники: перед визитом позвоните.</p>
+    <p class="meta">Проверено ${dateRu(v.verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.</p>
     ${others.length ? `<nav class="more" aria-label="Другие клиники"><h2>Ещё ветклиники ${ZONES.find(([z]) => z === v.zone)[2]}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
@@ -104,9 +103,6 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
       <button class="chip" type="button" data-zone="" aria-pressed="true">Все <small>${list.length}</small></button>${ZONES.filter(([z]) => counts[z]).map(([z, t]) => `
       <button class="chip" type="button" data-zone="${z}" aria-pressed="false">${esc(t)} <small>${counts[z]}</small></button>`).join('')}
     </div>
-    <div class="tog" role="group" aria-label="Что важно">${FLAGS.filter(([f]) => list.some((v) => flags(v).includes(f))).map(([f, t]) => `
-      <button class="chip" type="button" data-f="${f}" aria-pressed="false">${esc(t)} <small>${list.filter((v) => flags(v).includes(f)).length}</small></button>`).join('')}
-    </div>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${word(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
@@ -114,27 +110,25 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как читать список</h2>
       <p><b>Рейтинг и отзывы</b> из Google Карт на ${dateRu(list[0].verified_at)}: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.</p>
-      <p><b>Часы и экстренные линии</b> сверены с сайтами клиник, где сайт есть и открывается; у остальных по Google Картам. Перед визитом лучше позвонить: многие принимают только по записи.</p>
+      <p><b>Перед визитом</b> лучше позвонить: многие клиники принимают только по записи.</p>
     </section>
   </main>
   ${si.foot}
 </div>
 <script>(function () {
-  var zc = document.querySelectorAll('.chips .chip'), fc = document.querySelectorAll('.tog .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '', f: [] };
+  var zc = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
+    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '' };
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
-    items.forEach(function (li) { var fl = li.dataset.f.split(' '); var v = (!st.zone || li.dataset.zone === st.zone) && st.f.every(function (f) { return fl.indexOf(f) > -1; }); li.hidden = !v; if (v) n++; });
+    items.forEach(function (li) { var v = !st.zone || li.dataset.zone === st.zone; li.hidden = !v; if (v) n++; });
     zc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    fc.forEach(function (b) { b.setAttribute('aria-pressed', String(st.f.indexOf(b.dataset.f) > -1)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.zone || st.f.length);
-    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); if (st.f.length) q.set('f', st.f.join(',')); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !st.zone;
+    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   zc.forEach(function (b) { b.addEventListener('click', function () { st.zone = b.getAttribute('aria-pressed') === 'true' && b.dataset.zone ? '' : b.dataset.zone; apply(true); }); });
-  fc.forEach(function (b) { b.addEventListener('click', function () { var i = st.f.indexOf(b.dataset.f); if (i > -1) st.f.splice(i, 1); else st.f.push(b.dataset.f); apply(true); }); });
-  reset.addEventListener('click', function () { st.zone = ''; st.f = []; apply(true); });
-  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; st.f = (q.get('f') || '').split(',').filter(Boolean); apply(false);
+  reset.addEventListener('click', function () { st.zone = ''; apply(true); });
+  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; apply(false);
 })();</script>
 </body>
 </html>

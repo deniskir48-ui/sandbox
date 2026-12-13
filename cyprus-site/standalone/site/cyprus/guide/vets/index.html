@@ -182,7 +182,6 @@
     .flg span.h24 { color: #fff; background: #B3261E; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
-    .tog { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
     .sos { margin: 18px 0 0; padding: 14px 16px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 14px; }
     .sos b { display: block; font: 700 1.15rem/1.15 var(--display); } .sos ul { list-style: none; padding: 0; margin: 8px 0 0; } .sos li { margin: 4px 0; }
     .sos a { color: #B3261E; font-weight: 700; white-space: nowrap; text-underline-offset: 3px; }
@@ -209,13 +208,6 @@
       <button class="chip" type="button" data-zone="east" aria-pressed="false">Восток <small>7</small></button>
       <button class="chip" type="button" data-zone="west" aria-pressed="false">Запад <small>9</small></button>
       <button class="chip" type="button" data-zone="mobile" aria-pressed="false">Выездной врач <small>1</small></button>
-    </div>
-    <div class="tog" role="group" aria-label="Что важно">
-      <button class="chip" type="button" data-f="h24" aria-pressed="false">Экстренно 24/7 <small>4</small></button>
-      <button class="chip" type="button" data-f="sunday" aria-pressed="false">Открыто в воскресенье <small>2</small></button>
-      <button class="chip" type="button" data-f="home" aria-pressed="false">Выезд на дом <small>2</small></button>
-      <button class="chip" type="button" data-f="russian" aria-pressed="false">Говорят по-русски <small>2</small></button>
-      <button class="chip" type="button" data-f="exotic" aria-pressed="false">Кролики и экзотика <small>2</small></button>
     </div>
     <p class="found"><span id="found" aria-live="polite">28 клиник</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="sl">
@@ -336,7 +328,7 @@
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как читать список</h2>
       <p><b>Рейтинг и отзывы</b> из Google Карт на 13 декабря 2026 года: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.</p>
-      <p><b>Часы и экстренные линии</b> сверены с сайтами клиник, где сайт есть и открывается; у остальных по Google Картам. Перед визитом лучше позвонить: многие принимают только по записи.</p>
+      <p><b>Перед визитом</b> лучше позвонить: многие клиники принимают только по записи.</p>
     </section>
   </main>
   <footer>
@@ -347,21 +339,19 @@
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
 <script>(function () {
-  var zc = document.querySelectorAll('.chips .chip'), fc = document.querySelectorAll('.tog .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '', f: [] };
+  var zc = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
+    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '' };
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
-    items.forEach(function (li) { var fl = li.dataset.f.split(' '); var v = (!st.zone || li.dataset.zone === st.zone) && st.f.every(function (f) { return fl.indexOf(f) > -1; }); li.hidden = !v; if (v) n++; });
+    items.forEach(function (li) { var v = !st.zone || li.dataset.zone === st.zone; li.hidden = !v; if (v) n++; });
     zc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    fc.forEach(function (b) { b.setAttribute('aria-pressed', String(st.f.indexOf(b.dataset.f) > -1)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.zone || st.f.length);
-    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); if (st.f.length) q.set('f', st.f.join(',')); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !st.zone;
+    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   zc.forEach(function (b) { b.addEventListener('click', function () { st.zone = b.getAttribute('aria-pressed') === 'true' && b.dataset.zone ? '' : b.dataset.zone; apply(true); }); });
-  fc.forEach(function (b) { b.addEventListener('click', function () { var i = st.f.indexOf(b.dataset.f); if (i > -1) st.f.splice(i, 1); else st.f.push(b.dataset.f); apply(true); }); });
-  reset.addEventListener('click', function () { st.zone = ''; st.f = []; apply(true); });
-  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; st.f = (q.get('f') || '').split(',').filter(Boolean); apply(false);
+  reset.addEventListener('click', function () { st.zone = ''; apply(true); });
+  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; apply(false);
 })();</script>
 </body>
 </html>
