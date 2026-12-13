@@ -1,0 +1,24 @@
+name: Premier Veterinary Clinic
+status: published
+city: nicosia
+zone: n_east
+district: Агландзия
+address: 1C Thessalonikis St, Platy, Aglantzia 2122
+phone: +357 22 252826
+website: https://vetcy.com/
+hours: Пн–Пт 09:00–13:00, 15:30–18:30; Сб 09:00–13:00; Вс выходной
+flags:
+- home
+- exotic
+google:
+  rating: 4.8
+  reviews: 52
+  checked: false
+reviews_summary: Оснащена УЗИ, эндоскопией и стоматологией; врачи выезжают и на дом.
+sources:
+- https://vetcy.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+email: michaelvet@live.com
+services: Терапия с УЗИ и эндоскопией, хирургия, стоматология с рентгеном, анализы крови, чипирование, вакцинация, выезд на дом. Кошки, собаки, кролики и экзотические животные

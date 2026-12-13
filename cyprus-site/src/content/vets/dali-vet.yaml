@@ -1,0 +1,25 @@
+name: Dali Vet Clinic
+status: published
+city: nicosia
+zone: n_suburbs
+district: Пера Хорио Нису (Дали)
+address: 30 Archiepiskopou Makariou III Ave, Pera Chorio Nisou 2572
+phone: +357 22 262626
+emergency_phone: +357 96 500092
+website: https://dalivetclinic.com/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
+flags:
+- h24
+- exotic
+- hospital
+- grooming
+google:
+  rating: 4.9
+  reviews: 19
+  checked: false
+reviews_summary: Одна из немногих клиник округа Никосии с опытом лечения экзотических животных (птицы, рептилии, грызуны); есть хирургия, стационар и груминг.
+sources:
+- https://dalivetclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

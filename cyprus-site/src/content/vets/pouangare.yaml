@@ -1,0 +1,23 @@
+name: Vet-Clinic Christina Pouangare
+status: published
+city: nicosia
+zone: n_engomi
+district: Энгоми
+address: 1 Tempon St, Engomi 2408
+phone: +357 22 025733, +357 95 118219
+website: https://vetclinic-cpouangare.com/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–13:00, Вс выходной
+flags:
+- grooming
+google:
+  rating: 4.1
+  reviews: 82
+  checked: false
+reviews_summary: Клиника в Энгоми с терапией, срочной помощью, своим груминг-салоном и длинным рабочим днём без перерыва.
+sources:
+- https://vetclinic-cpouangare.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+email: info@vetclinic-cpouangare.com
+services: Терапия, хирургия, лаборатория, рентген, УЗИ, эндоскопия, питание, груминг

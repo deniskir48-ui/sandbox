@@ -1,0 +1,17 @@
+name: Ayios Minas Vet Clinic
+status: published
+city: nicosia
+zone: n_east
+district: Агиос Дометиос
+address: 8 Grigori Afxentiou St, Agios Dometios 2360
+phone: +357 22 777030
+hours: Пн–Пт 09:00–12:45, 16:00–19:00; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.3
+  reviews: 16
+  checked: false
+reviews_summary: Районная клиника рядом с центром Агиос Дометиоса с вечерним приёмом до 19:00.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -1,0 +1,18 @@
+name: Vet Cross, Mavroudes Veterinary Clinic
+status: published
+city: nicosia
+zone: n_engomi
+district: Македонитисса
+address: 26C Lykavitou Ave, Makedonitissa, Engomi 2401
+phone: +357 22 263560
+email: vetcross.cy@gmail.com
+hours: Пн, Вт, Чт, Пт 10:00–14:00, 16:00–18:30; Ср 10:00–14:30; Сб, Вс выходной
+google:
+  rating: 5.0
+  reviews: 11
+  checked: false
+reviews_summary: Небольшая районная клиника в Македонитиссе с максимальной оценкой от постоянных клиентов.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

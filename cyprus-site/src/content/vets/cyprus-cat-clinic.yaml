@@ -1,0 +1,19 @@
+name: Cyprus Cat Clinic
+status: published
+city: nicosia
+zone: n_center
+district: Ликавитос
+address: 53 Kallipoleos Ave, Lykavitos, Nicosia
+phone: +357 22 533053
+hours: По предварительной записи
+flags:
+- cats
+google:
+  rating: 4.3
+  reviews: 12
+  checked: false
+reviews_summary: 'Клиника только для кошек: в зале ожидания нет собак, поэтому пугливым кошкам спокойнее.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

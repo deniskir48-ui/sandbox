@@ -1,0 +1,13 @@
+name: Pet & Health SD Veterinary Clinic
+status: published
+city: nicosia
+zone: n_suburbs
+district: Лация
+address: 2A Pafou St, Latsia 2236
+phone: +357 22 005040, +357 96 231113
+email: pet_health.vetclinic@yahoo.com
+hours: По записи по телефону
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

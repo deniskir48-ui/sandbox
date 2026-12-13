@@ -1,0 +1,24 @@
+name: Nicosia Veterinary Center
+status: published
+city: nicosia
+zone: n_center
+district: Центр Никосии
+address: 27C Kyriakou Matsi Ave, Nicosia 1082
+phone: +357 22 345111
+emergency_phone: +357 22 345111 (нажать 0)
+email: reception@nicosiavetcenter.com
+website: https://nicosiavetcenter.com/
+hours: Пн–Ср, Пт 08:30–13:00, 15:30–18:30; Чт 08:30–13:00; Сб 09:00–13:30; Вс выходной
+flags:
+- hospital
+google:
+  rating: 4.7
+  reviews: 140
+  checked: false
+reviews_summary: 'Хвалят современное оборудование: УЗИ, рентген, лаборатория, стационар. Одна из врачей специализируется на офтальмологии, другая получает сертификацию по кардиологии.'
+sources:
+- https://nicosiavetcenter.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Осмотры глаз, УЗИ, рентген, хирургия, стоматология, дерматология, лаборатория, стационар, чипирование

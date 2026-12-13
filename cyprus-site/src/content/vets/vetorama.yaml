@@ -1,0 +1,17 @@
+name: VETORAMA Veterinary Clinic
+status: published
+city: nicosia
+zone: n_suburbs
+district: Цери
+address: 38 Strovolou St, Tseri 2480
+phone: +357 22 341234
+hours: Пн–Пт 08:30–19:00, Сб 09:00–14:00, Вс выходной
+google:
+  rating: 4.9
+  reviews: 95
+  checked: false
+reviews_summary: 'Одна из лучших клиник южных пригородов: отмечают прозрачные и умеренные цены и готовность ответить на ночной экстренный звонок.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

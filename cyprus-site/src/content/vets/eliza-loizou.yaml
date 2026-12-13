@@ -1,0 +1,25 @@
+name: Eliza Loizou Vet Clinic
+status: published
+city: nicosia
+zone: n_center
+district: Центр Никосии
+address: 23 Nikodimou Mylona St, Nicosia 1071
+phone: +357 22 260203
+emergency_phone: +357 22 260203 (для клиентов клиники)
+email: elizaloizouvet@gmail.com
+website: https://elizaloizouvetclinic.com/
+hours: Пн–Ср, Пт 09:00–13:00, 15:00–18:30; Чт 09:00–13:00; Сб 09:00–13:00; Вс выходной
+flags:
+- h24
+- hospital
+google:
+  rating: 4.6
+  reviews: 98
+  checked: false
+reviews_summary: Отмечают быструю собственную лабораторию, отдельные палаты стационара, чтобы животные меньше нервничали, и готовность врачей помочь в нерабочие и праздничные дни.
+sources:
+- https://elizaloizouvetclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Хирургия (ортопедия, стоматология, мягкие ткани), терапия, УЗИ и рентген, своя лаборатория, стационар с раздельными палатами для кошек и собак; дежурный врач 24 часа

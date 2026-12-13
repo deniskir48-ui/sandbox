@@ -1,0 +1,20 @@
+name: Staris Veterinary Clinic
+status: published
+city: nicosia
+zone: n_strovolos
+district: Строволос
+address: 8 Vyzantiou St, Strovolos 2064
+phone: +357 22 274264
+email: info@starisvetclinic.com
+website: https://starisvetclinic.com/
+hours: Пн–Ср, Пт 09:00–13:00, 15:30–18:30; Чт, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.8
+  reviews: 61
+  checked: false
+reviews_summary: Владельцы отмечают, что доктор Старис подробно объясняет каждое назначение и успешно проводит сложные ортопедические операции; в клинике есть блок интенсивной терапии.
+sources:
+- https://starisvetclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'

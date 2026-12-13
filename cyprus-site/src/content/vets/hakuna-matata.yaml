@@ -1,0 +1,21 @@
+name: Hakuna Matata Vet (Dr. Solonas Kyriakidis)
+status: published
+city: nicosia
+zone: n_suburbs
+district: Палеометохо
+address: 32 Georgiou Griva Digeni St, Paleometocho
+phone: +357 96 370796, +357 96 066343
+email: hakuna_matatavet@mail.ru
+website: https://hakunamatatavet.wixsite.com/veterinaryclinic
+hours: Пн, Вт, Чт, Пт 09:00–13:00, 16:00–19:00; Ср, Сб 09:00–15:00; Вс выходной
+flags:
+- russian
+- grooming
+- hotel
+sources:
+- https://hakunamatatavet.wixsite.com/veterinaryclinic
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+languages: греческий, английский, русский
+services: Осмотр, хирургия, вакцинация, чипирование, стоматология, анализы, экстренная помощь, груминг, передержка, зоомагазин. Врачи Солонас и Ксения Кириакиду

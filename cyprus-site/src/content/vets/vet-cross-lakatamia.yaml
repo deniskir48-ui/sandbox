@@ -1,0 +1,17 @@
+name: Vet Cross Veterinary Clinic, Лакатамия
+status: published
+city: nicosia
+zone: n_lakatamia
+district: Лакатамия
+address: 267 Archiepiskopou Makariou III Ave, Lakatamia 2311
+phone: +357 22 721133, +357 96 331360, +357 99 481758
+hours: Пн–Ср, Пт 09:00–13:00, 15:30–18:30; Сб 09:00–13:30; Чт, Вс выходной
+google:
+  rating: 4.8
+  reviews: 23
+  checked: false
+reviews_summary: Хвалят аккуратное обращение с животными и приём без спешки.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

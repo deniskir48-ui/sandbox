@@ -1,0 +1,21 @@
+name: Univets Veterinary Center (с Christoforou VetClinic)
+status: published
+city: nicosia
+zone: n_lakatamia
+district: Лакатамия
+address: 2 Tamasou St, Lakatamia 2322
+phone: +357 22 004003
+emergency_phone: +357 22 004003
+website: https://christoforouvet.wixsite.com/univets
+hours: Пн–Пт 08:30–19:00, Сб 08:30–14:00, Вс выходной
+google:
+  rating: 4.9
+  reviews: 253
+  checked: false
+reviews_summary: Один из самых высоких рейтингов в Никосии при большом числе отзывов. В 2026 году две клиники объединились в большой центр, работающий без дневного перерыва.
+sources:
+- https://christoforouvet.wixsite.com/univets
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Профилактика, вакцинация, стоматология. В июне 2026 года две клиники объединились в один центр

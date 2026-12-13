@@ -1,0 +1,17 @@
+name: Agios Modestos Veterinary Clinic
+status: published
+city: nicosia
+zone: n_center
+district: Центр Никосии
+address: 71 Larnakos Ave, Nicosia 1046
+phone: +357 22 431800, +357 99 668066, +357 99 423110
+hours: Пн–Пт 09:00–13:00, 15:00–18:30; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.3
+  reviews: 6
+  checked: false
+reviews_summary: 'Городская клиника: терапия, вакцинация и хирургия.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -1,0 +1,25 @@
+name: AnimalCare Veterinary Center
+status: published
+city: nicosia
+zone: n_strovolos
+district: Акрополис, Строволос
+address: 30 D-E Glyfadas St, Acropolis, Strovolos 2023
+phone: +357 22 515251
+emergency_phone: +357 22 515251
+email: reception@animalcare.com.cy
+website: https://animalcare.com.cy/
+hours: Пн–Пт 08:30–18:30, Сб 09:00–13:30, Вс выходной; экстренная линия 24/7
+flags:
+- h24
+- hospital
+google:
+  rating: 4.6
+  reviews: 161
+  checked: false
+reviews_summary: 'Крупный реферальный госпиталь, больше 10 врачей: онкология, нейрохирургия, ортопедия, УЗИ, рентген. Хвалят чистоту, внимательных ассистентов и SMS-напоминания о прививках и обработках.'
+sources:
+- https://animalcare.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Терапия, рентген, УЗИ, лаборатория, онкология, нейрохирургия, стоматология, мягкотканная и ортопедическая хирургия; реферальный центр, приём по записи

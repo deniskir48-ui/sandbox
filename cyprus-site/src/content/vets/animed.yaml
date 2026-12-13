@@ -1,0 +1,17 @@
+name: Animed CS Veterinary Clinic
+status: published
+city: nicosia
+zone: n_lakatamia
+district: Лакатамия
+address: 1A-B Evoias St, Lakatamia 2303
+phone: +357 22 250056, +357 7000 9979
+hours: Пн–Пт 09:00–13:00, 15:00–18:30; Сб 09:00–13:00; Вс выходной; после закрытия звонки переводятся на мобильный врача
+google:
+  rating: 4.9
+  reviews: 94
+  checked: false
+reviews_summary: Жители пригорода хвалят внимательную диагностику и то, что ночью звонок переводится на врача.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

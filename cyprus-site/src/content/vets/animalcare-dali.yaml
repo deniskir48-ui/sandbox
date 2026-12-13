@@ -1,0 +1,23 @@
+name: AnimalCare Veterinary Center, Каллифея (Дали)
+status: published
+city: nicosia
+zone: n_suburbs
+district: Дали
+address: 7 Inomenon Ethnon St, Kallithea, Dali 2548
+phone: +357 22 450190
+emergency_phone: +357 22 515251
+email: reception@animalcare.com.cy
+website: https://animalcare.com.cy/
+hours: Пн–Пт 09:00–18:00, Сб 09:00–13:30, Вс выходной; экстренная линия 24/7 главного госпиталя
+flags:
+- h24
+google:
+  rating: 4.9
+  reviews: 36
+  checked: false
+reviews_summary: Филиал сети AnimalCare с общей электронной картой пациента; сложные случаи направляют в главный госпиталь в Строволосе.
+sources:
+- https://animalcare.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'

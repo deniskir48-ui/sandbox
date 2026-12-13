@@ -1,0 +1,24 @@
+name: PetLife Veterinary Clinic
+status: published
+city: nicosia
+zone: n_strovolos
+district: Акрополис, Строволос
+address: 4 Agamemnonos St, Acropolis, Strovolos 2000
+phone: +357 22 515490
+emergency_phone: +357 96 747372 (автоответчик с инструкциями)
+website: https://petlifeclinic.com/
+hours: Пн–Пт 09:00–18:30, Сб 09:00–13:00, Вс выходной; вечером и в воскресенье только экстренно
+flags:
+- h24
+- hospital
+google:
+  rating: 4.7
+  reviews: 211
+  checked: false
+reviews_summary: Четыре врача, раздельные стационары для кошек и собак. В отзывах выделяют хирургию и тактичность персонала.
+sources:
+- https://petlifeclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Ежегодные осмотры, ЭКГ, стационар, своя лаборатория, рентген

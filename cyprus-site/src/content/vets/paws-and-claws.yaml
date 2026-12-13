@@ -1,0 +1,18 @@
+name: Paws & Claws Veterinary Clinic
+status: published
+city: nicosia
+zone: n_lakatamia
+district: Лакатамия
+address: 44 Agiou Georgiou Ave, Lakatamia 2310
+phone: +357 99 044404
+email: mvdr.evgenia@gmail.com
+hours: Пн–Ср, Пт 09:00–13:00, 15:30–18:00; Чт, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.6
+  reviews: 121
+  checked: false
+reviews_summary: Практика доктора Евгении Антониу для собак и кошек; клиенты отмечают спокойную атмосферу и доверительный подход.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

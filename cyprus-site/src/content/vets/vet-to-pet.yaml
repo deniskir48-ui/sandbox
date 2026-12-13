@@ -1,0 +1,21 @@
+name: Vet to Pet Veterinary Clinic
+status: published
+city: nicosia
+zone: n_east
+district: Каймакли
+address: 58A Nikolaou V. Ioannou St, Kaimakli 1036
+phone: +357 22 015979
+email: vet.to.pet.clinic@gmail.com
+website: https://vet.com.cy/
+hours: Пн, Вт, Чт, Пт 09:00–13:00, 15:30–18:30; Ср, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.3
+  reviews: 82
+  checked: false
+reviews_summary: Каждый раз принимает один и тот же врач, доктор Джордж Карантос. Есть цифровой рентген, УЗИ и осмотр ушей мини-эндоскопом.
+sources:
+- https://vet.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Только собаки и кошки, приём по записи. Терапия, хирургия, цифровой рентген, УЗИ, анализы крови за 12 минут, измерение давления, чипирование, паспорта ЕС
