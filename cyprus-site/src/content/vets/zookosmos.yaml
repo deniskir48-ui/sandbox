@@ -1,0 +1,26 @@
+name: Zookosmos Veterinary Clinic
+status: published
+city: larnaca
+zone: l_suburbs
+district: Арадиппу
+address: Grigori Auxentiou 18, Aradippou, Larnaca
+phone: +357 24 531139
+email: zookosmos@gmail.com
+website: https://zookosmos.vet/
+hours: Пн, Вт, Чт, Пт 08:30–18:30; Ср 08:30–16:00; Сб 08:30–13:30; Вс выходной
+flags:
+- exotic
+- hospital
+- grooming
+google:
+  rating: 4.8
+  reviews: 167
+  checked: false
+reviews_summary: Семейная клиника докторов Павла и Натальи Киприану, работают с 2006 года. Отмечают хирургию, включая удаление опухолей, груминг, УЗИ и рентген и внимательное сопровождение.
+sources:
+- https://zookosmos.vet/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+languages: у клиники есть русская версия сайта
+services: Анализы крови и биохимия, УЗИ, рентген, стационар, хирургия (стерилизация, удаление опухолей, стоматология), груминг собак и кошек, аптека. Собаки, кошки, кролики и другие мелкие животные

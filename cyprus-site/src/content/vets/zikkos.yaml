@@ -1,0 +1,16 @@
+name: Zikkos Vets Veterinary Clinic
+status: published
+city: larnaca
+zone: l_city
+district: Ларнака
+address: Georgiou Griva Digeni 65, Larnaca
+phone: +357 24 668255
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
+google:
+  rating: 4.7
+  reviews: 71
+  checked: false
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -13,7 +13,7 @@ import { CSS as SCH_CSS } from './build-schools.mjs';
 const DIR = path.resolve('src/content/vets');
 const HUB = '/cyprus/guide/';
 const IDX = '/cyprus/guide/vets/';
-const CITIES = [['limassol', 'Лимассол', 'Limassol'], ['nicosia', 'Никосия', 'Nicosia'], ['paphos', 'Пафос', 'Paphos'], ['famagusta', 'Айя-Напа и Протарас', 'Paralimni']];
+const CITIES = [['limassol', 'Лимассол', 'Limassol'], ['nicosia', 'Никосия', 'Nicosia'], ['larnaca', 'Ларнака', 'Larnaca'], ['paphos', 'Пафос', 'Paphos'], ['famagusta', 'Айя-Напа и Протарас', 'Paralimni']];
 const CITY = Object.fromEntries(CITIES.map(([c, t]) => [c, t]));
 // Районы внутри города короткими кнопками (видны после выбора города); какие места входят — в подписи на плитке.
 const ZONES = [['center', 'Центр', 'в центре Лимассола и Меса Гитонии', 'limassol'], ['east', 'Восток', 'на востоке Лимассола', 'limassol'],
@@ -24,7 +24,8 @@ const ZONES = [['center', 'Центр', 'в центре Лимассола и �
   ['n_engomi', 'Энгоми', 'в Энгоми и Македонитиссе', 'nicosia'], ['n_east', 'Агландзия, Каймакли, Агиос Дометиос', 'в Агландзии, Каймакли и Агиос Дометиосе', 'nicosia'],
   ['n_suburbs', 'Цери, Дали, Лация, Палеометохо', 'в южных и западных пригородах Никосии', 'nicosia'],
   ['f_paralimni', 'Паралимни и Протарас', 'в Паралимни и Протарасе', 'famagusta'], ['f_napa', 'Сотира и Айя-Напа', 'рядом с Айя-Напой', 'famagusta'],
-  ['f_villages', 'Дериния и Френарос', 'в Деринии и Френаросе', 'famagusta']];
+  ['f_villages', 'Дериния и Френарос', 'в Деринии и Френаросе', 'famagusta'],
+  ['l_city', 'Ларнака', 'в Ларнаке', 'larnaca'], ['l_suburbs', 'Арадиппу, Ливадия, Ороклини', 'в пригородах Ларнаки', 'larnaca'], ['l_rural', 'Скарину и Кофину', 'в Скарину и Кофину', 'larnaca']];
 const ZONE = Object.fromEntries(ZONES.map(([z, t]) => [z, t]));
 const FLAGS = [['h24', 'Экстренно 24/7'], ['cats', 'Только кошки'], ['sunday', 'Открыто в воскресенье'], ['home', 'Выезд на дом'], ['russian', 'Говорят по-русски'], ['exotic', 'Кролики и экзотика']];
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
@@ -118,7 +119,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   };
 
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
-  const page = `${head({ title: 'Ветклиники Кипра: Лимассол, Никосия, Пафос, Айя-Напа и Протарас — адреса, часы, экстренная помощь и отзывы', description: `${list.length} ${word(list.length)} Лимассола, Никосии, Пафоса, Айя-Напы и Протараса по районам: круглосуточные и экстренные линии, выезд на дом, где говорят по-русски, часы работы и что пишут в отзывах Google.`,
+  const page = `${head({ title: 'Ветклиники Кипра: Лимассол, Никосия, Ларнака, Пафос, Айя-Напа — адреса, часы, экстренная помощь и отзывы', description: `${list.length} ${word(list.length)} Лимассола, Никосии, Ларнаки, Пафоса, Айя-Напы и Протараса по районам: круглосуточные и экстренные линии, выезд на дом, где говорят по-русски, часы работы и что пишут в отзывах Google.`,
     url: idxUrl, image: `${SITE_URL}${HUB}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Ветклиники Кипра', numberOfItems: list.length, itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: `${idxUrl}${v.slug}/` })) },
       crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Ветклиники', idxUrl]])] })}
@@ -197,5 +198,5 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
 `);
   }
   console.log(`site${IDX}: ${list.length} ${word(list.length)} (${CITIES.map(([c, t]) => `${t} ${ccounts[c]}`).join(', ')})`);
-  return { vets: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`, text: 'Ветклиники Лимассола, Никосии, Пафоса и Протараса: часы, экстренные линии и отзывы' } };
+  return { vets: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`, text: 'Ветклиники Лимассола, Никосии, Ларнаки, Пафоса и Протараса: часы, экстренные линии и отзывы' } };
 }

@@ -1,0 +1,25 @@
+name: City Vet (Dr. Christina Kyriacou)
+status: published
+city: larnaca
+zone: l_city
+district: Ларнака
+address: Giannou Kranidioti 9, Larnaca 6046
+phone: +357 24 633343
+website: https://cityvet.com.cy/
+hours: Пн–Пт 08:30–18:30, Сб 09:00–13:00, Вс выходной
+flags:
+- exotic
+- hospital
+google:
+  rating: 4.8
+  reviews: 150
+  checked: false
+reviews_summary: 'Клиника открыта в 2019 году: кабинет, удобный для кошек, отдельный изолятор и стационар для собак, принимают кроликов и мелких грызунов. Выделяют чистоту, спокойную атмосферу для пугливых
+  кошек и помощь с документами для вылета.'
+sources:
+- https://cityvet.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+email: info@cityvet.com.cy
+services: ЭКГ, УЗИ, своя лаборатория, доступ к специализированным лабораториям и реферальным центрам; кролики, грызуны и экзотические животные

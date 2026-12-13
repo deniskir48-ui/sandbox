@@ -1,0 +1,26 @@
+name: V3ts Veterinary Clinic
+status: published
+city: larnaca
+zone: l_city
+district: Ларнака
+address: Manou Katraki 62, Larnaca 6041
+phone: +357 24 253373
+website: https://v3tshospital.com.cy/
+hours: Пн–Пт 08:00–22:00, Сб, Вс 08:00–20:00
+flags:
+- sunday
+- hospital
+google:
+  rating: 4.6
+  reviews: 597
+  checked: false
+reviews_summary: 'Крупнейший ветцентр Ларнаки: основан в 2014 году тремя врачами, сейчас в команде 35 человек. Хвалят масштаб, дежурных врачей вечером и в выходные и быструю помощь при травмах; в часы пик
+  бывают очереди.'
+sources:
+- https://v3tshospital.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+emergency_phone: +357 99 253372
+email: v3tsvks@gmail.com
+services: Дерматология, кардиология, неврология и нейрохирургия, онкология, стоматология, ортопедия, офтальмология, терапия и эндокринология, профилактика, физиотерапия, мягкотканная хирургия

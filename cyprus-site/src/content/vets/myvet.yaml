@@ -1,0 +1,16 @@
+name: MyVet Veterinary Centre
+status: published
+city: larnaca
+zone: l_city
+district: Ларнака
+address: 1is Apriliou 92A, Larnaca
+phone: +357 24 250270
+hours: Пн–Ср, Пт 09:30–13:00, 16:00–19:00; Чт 09:30–13:00; Вс выходной
+google:
+  rating: 4.8
+  reviews: 50
+  checked: false
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

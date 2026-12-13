@@ -1,0 +1,17 @@
+name: Veterinary Clinic Skarinou
+status: published
+city: larnaca
+zone: l_rural
+district: Скарину
+address: Kiki Efthymiou 2B, Skarinou
+phone: +357 24 333123
+hours: Пн–Ср, Пт 09:00–13:00, 15:00–18:00; Чт, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.8
+  reviews: 72
+  checked: false
+reviews_summary: Удобная точка на развязке трасс между Лимассолом, Ларнакой и Никосией.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'
