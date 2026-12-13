@@ -1,0 +1,17 @@
+name: M&A Pet-Care
+status: published
+city: larnaca
+zone: l_south
+district: Перволия
+address: Pervolion, Kiti 7550
+phone: +357 99 665394
+hours: Пн, Вт, Чт, Пт 09:00–18:00; Ср 09:00–13:00; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.6
+  reviews: 24
+  checked: false
+  place_id: ChIJ94bLX2Ob4BQRwHr841O3j-k
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

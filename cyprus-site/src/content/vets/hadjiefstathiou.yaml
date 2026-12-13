@@ -3,8 +3,8 @@ status: published
 city: larnaca
 zone: l_city
 district: Ларнака, дорога в аэропорт
-address: Cybarco C, Shop 1, 95 Artemidos Ave, Larnaca
-phone: +357 99 654730
+address: Cybarco C, Shop 1, 95 Artemidos Ave, Larnaca 6027
+phone: +357 99 654730, +357 24 650329
 hours: Ежедневно 08:00–20:00
 flags:
 - sunday
@@ -12,6 +12,7 @@ google:
   rating: 3.7
   reviews: 34
   checked: false
+  place_id: ChIJ0cJBSDmD4BQRSqOZoBMm0CE
 sources: []
 data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
 site_checked: false

@@ -1,0 +1,17 @@
+name: KITI VETERINARY CENTER
+status: published
+city: larnaca
+zone: l_south
+district: Кити
+address: Archiepiskopou Makariou III 56C, Kiti 7550
+phone: +357 24 423487
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
+google:
+  rating: 4.9
+  reviews: 38
+  checked: false
+  place_id: ChIJjwUsjlab4BQRhzAeG40j8X8
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -1,0 +1,17 @@
+name: Zopiros
+status: published
+city: larnaca
+zone: l_city
+district: Ларнака
+address: Archiepiskopou Kyprianou, Larnaca 6018 (WJFP+M3G)
+phone: +357 24 668833
+hours: Пн–Ср, Пт 09:00–13:00, 15:00–18:30; Чт 09:00–13:00; Сб 09:30–13:00; Вс выходной
+google:
+  rating: 4.7
+  reviews: 52
+  checked: false
+  place_id: ChIJWUdRwB4o3hQRZB2pz84Sabg
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

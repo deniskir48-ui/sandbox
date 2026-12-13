@@ -1,0 +1,17 @@
+name: Cure & Care Veterinary Clinic
+status: published
+city: larnaca
+zone: l_suburbs
+district: Арадиппу
+address: Eleftherias 81, Aradippou 7102
+phone: +357 24 252680
+hours: Пн–Пт 09:00–13:00, 15:30–18:30; Сб, Вс выходной
+google:
+  rating: 5.0
+  reviews: 56
+  checked: false
+  place_id: ChIJhQh1lc4n3hQRQ_WZP-BlYaU
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

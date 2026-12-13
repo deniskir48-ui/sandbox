@@ -1,9 +1,9 @@
-name: Zookosmos Veterinary Clinic
+name: Zookosmos (ΖΩΟΚΟΣΜΟΣ)
 status: published
 city: larnaca
 zone: l_suburbs
 district: Арадиппу
-address: Grigori Auxentiou 18, Aradippou, Larnaca
+address: Leoforos Grigori Afxentiou 18, Aradippou 7103
 phone: +357 24 531139
 email: zookosmos@gmail.com
 website: https://zookosmos.vet/
@@ -16,6 +16,7 @@ google:
   rating: 4.8
   reviews: 167
   checked: false
+  place_id: ChIJvVppYJEn3hQRSSr3d3zF3wM
 reviews_summary: Семейная клиника докторов Павла и Натальи Киприану, работают с 2006 года. Отмечают хирургию, включая удаление опухолей, груминг, УЗИ и рентген и внимательное сопровождение.
 sources:
 - https://zookosmos.vet/

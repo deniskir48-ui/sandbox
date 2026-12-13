@@ -1,0 +1,17 @@
+name: Animals Lovers Vet Clinic
+status: published
+city: larnaca
+zone: l_south
+district: Менеу
+address: Meg. Alexandrou 26, Meneou 7000
+phone: +357 24 332392
+hours: Пн–Пт 09:00–13:00, 15:30–19:00; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.7
+  reviews: 25
+  checked: false
+  place_id: ChIJRZzM0CWd4BQRUx-dSEjm5f4
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -6,8 +6,13 @@ district: Ливадия
 address: Grigori Afxentiou 9, Livadia 7060, Larnaca
 phone: +357 24 400029
 email: animalinavetclinic@gmail.com
-hours: Часы уточняйте по телефону
+hours: Пн–Пт 09:00–13:00, 14:30–18:30; Сб 09:00–13:00; Вс выходной
 sources: []
 data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
 site_checked: false
 verified_at: '2026-12-13'
+google:
+  rating: 4.7
+  reviews: 81
+  checked: false
+  place_id: ChIJ9fXG4xUp3hQRRIjfbkGxO_A

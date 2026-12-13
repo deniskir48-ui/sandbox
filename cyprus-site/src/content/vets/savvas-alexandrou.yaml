@@ -1,4 +1,4 @@
-name: Dr. Savvas S. Alexandrou Veterinary Clinic
+name: Savvas Alexandrou Vet Clinic
 status: published
 city: larnaca
 zone: l_suburbs
@@ -15,6 +15,7 @@ google:
   rating: 4.6
   reviews: 150
   checked: false
+  place_id: ChIJb9AAvvEn3hQRHA9WB-E0x-4
 reviews_summary: Врач говорит по-русски (выпускник Киевского ветеринарного института). Удобна приёмом в воскресенье утром, раздельным стационаром для кошек и собак и зоогостиницей без ограничений по весу;
   есть выезд при срочных случаях.
 sources: []

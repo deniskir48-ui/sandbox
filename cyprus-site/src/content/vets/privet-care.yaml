@@ -1,0 +1,17 @@
+name: PriVet Care Veterinary Clinic
+status: published
+city: larnaca
+zone: l_south
+district: Кити, у Менеу
+address: Meneou 95, Kiti 7550
+phone: +357 99 832761, +357 70 070098
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
+google:
+  rating: 5.0
+  reviews: 249
+  checked: false
+  place_id: ChIJfcZosbqb4BQRaiTl8T2J800
+sources: []
+data_source: Gemini по Google Картам (с карточкой места), прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

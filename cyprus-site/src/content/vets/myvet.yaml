@@ -3,13 +3,14 @@ status: published
 city: larnaca
 zone: l_city
 district: Ларнака
-address: 1is Apriliou 92A, Larnaca
+address: 1is Apriliou 92A, Larnaca 6035
 phone: +357 24 250270
-hours: Пн–Ср, Пт 09:30–13:00, 16:00–19:00; Чт 09:30–13:00; Вс выходной
+hours: Пн–Ср, Пт 09:30–13:00, 16:00–19:00; Чт 09:30–13:00; Сб, Вс выходной
 google:
   rating: 4.8
   reviews: 50
   checked: false
+  place_id: ChIJ8x06X0md4BQRh0wF0jipOf0
 sources: []
 data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
 site_checked: false

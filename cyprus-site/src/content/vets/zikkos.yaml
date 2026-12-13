@@ -3,13 +3,14 @@ status: published
 city: larnaca
 zone: l_city
 district: Ларнака
-address: Georgiou Griva Digeni 65, Larnaca
+address: Georgiou Griva Digeni 65, Larnaca 6046
 phone: +357 24 668255
 hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
 google:
   rating: 4.7
   reviews: 71
   checked: false
+  place_id: ChIJXROGlFOd4BQRTnh_DxO5xgw
 sources: []
 data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
 site_checked: false

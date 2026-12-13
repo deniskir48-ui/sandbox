@@ -25,7 +25,7 @@ const ZONES = [['center', 'Центр', 'в центре Лимассола и �
   ['n_suburbs', 'Цери, Дали, Лация, Палеометохо', 'в южных и западных пригородах Никосии', 'nicosia'],
   ['f_paralimni', 'Паралимни и Протарас', 'в Паралимни и Протарасе', 'famagusta'], ['f_napa', 'Сотира и Айя-Напа', 'рядом с Айя-Напой', 'famagusta'],
   ['f_villages', 'Дериния и Френарос', 'в Деринии и Френаросе', 'famagusta'],
-  ['l_city', 'Ларнака', 'в Ларнаке', 'larnaca'], ['l_suburbs', 'Арадиппу, Ливадия, Ороклини', 'в пригородах Ларнаки', 'larnaca'], ['l_rural', 'Скарину и Кофину', 'в Скарину и Кофину', 'larnaca']];
+  ['l_city', 'Ларнака', 'в Ларнаке', 'larnaca'], ['l_suburbs', 'Арадиппу, Ливадия, Ороклини', 'в пригородах Ларнаки', 'larnaca'], ['l_south', 'Кити и Менеу', 'в Кити и Менеу', 'larnaca'], ['l_rural', 'Скарину и Кофину', 'в Скарину и Кофину', 'larnaca']];
 const ZONE = Object.fromEntries(ZONES.map(([z, t]) => [z, t]));
 const FLAGS = [['h24', 'Экстренно 24/7'], ['cats', 'Только кошки'], ['sunday', 'Открыто в воскресенье'], ['home', 'Выезд на дом'], ['russian', 'Говорят по-русски'], ['exotic', 'Кролики и экзотика']];
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
@@ -83,7 +83,8 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   const tel = (p) => p.split(/,\s*(?![^(]*\))/).map((x) => `<a href="tel:${th(x)}">${esc(x)}</a>`).join(', ');
   const link = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').replace(/^(.{60}).+$/, '$1…'))}</a>`;
   const mail = (m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`;
-  const mapUrl = (v) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${v.name.replace(/\s*\(.*\)$/, '')}, ${mobile(v) ? CITIES.find(([c]) => c === v.city)[2] : v.address}, Cyprus`)}`;
+  // Карточка места в Google Картах по place_id, если он есть; иначе поиск по названию и адресу.
+  const mapUrl = (v) => `https://www.google.com/maps/search/?api=1${v.google?.place_id ? `&query_place_id=${v.google.place_id}` : ''}&query=${encodeURIComponent(`${v.name.replace(/\s*\(.*\)$/, '')}, ${mobile(v) ? CITIES.find(([c]) => c === v.city)[2] : v.address}, Cyprus`)}`;
   const row = (dt, v, fmt = esc) => (v ? `<dt>${dt}</dt><dd>${fmt(v)}</dd>` : '');
   const g = (v) => (v.google && !v.google.hidden ? v.google : null);
   const stars = (v) => (g(v) ? `★ ${g(v).rating.toFixed(1)} <small>· ${g(v).reviews}</small>` : '');
