@@ -25,6 +25,21 @@ const word = (n) => plural(n, 'клиника', 'клиники', 'клиник'
 const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 
+const D = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
+// Часы из текста «Пн–Пт 09:00–13:00, 16:00–19:00; Сб …; Вс выходной» → {день недели (0 = Вс): [[с, до], …]} для «Открыто сейчас».
+function parseHours(t) {
+  const out = {}; if (!t) return null;
+  const day = '(?:Пн|Вт|Ср|Чт|Пт|Сб|Вс)', grp = `${day}(?:\\s*[–-]\\s*${day})?`, re = new RegExp(`(${grp}(?:\\s*,\\s*${grp})*)\\s+([^;]*?)(?=(?:[,;]\\s*${grp}(?:\\s*,\\s*${grp})*\\s+)|;|$)`, 'g');
+  let m;
+  while ((m = re.exec(t))) {
+    const days = new Set();
+    for (const g of m[1].split(/\s*,\s*/)) { const [a, b] = g.split(/\s*[–-]\s*/); const ia = D.indexOf(a), ib = b ? D.indexOf(b) : ia; for (let i = ia; ; i = (i + 1) % 7) { days.add(i); if (i === ib) break; } }
+    const times = [...m[2].matchAll(/(\d{2}:\d{2})\s*[–-]\s*(\d{2}:\d{2})/g)].map((x) => [x[1], x[2]]);
+    for (const d of days) out[d] = /выходной/.test(m[2]) ? [] : times;
+  }
+  return Object.keys(out).length ? out : null;
+}
+
 export function loadVets() {
   if (!fs.existsSync(DIR)) return [];
   const score = (v) => (v.google?.rating ?? 0) * Math.log10(10 + (v.google?.reviews ?? 0));
@@ -40,6 +55,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     .slist .rt { color: var(--text); font-size: .9rem; font-weight: 700; white-space: nowrap; } .slist .rt small { color: var(--muted); font-weight: 500; }
     .flg { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; } .flg span { font-size: .76rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
     .flg span.h24 { color: #fff; background: #B3261E; }
+    .oh { color: #1B6E3A; font-weight: 700; } .oh:not(:empty)::before { content: ' · '; color: var(--muted); font-weight: 400; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
     .sos { margin: 18px 0 0; padding: 14px 16px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 14px; }
@@ -60,9 +76,9 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   const badges = (v) => (flags(v).length ? `<span class="flg">${flags(v).map((f) => `<span class="${f}">${esc(FLAGS.find(([k]) => k === f)[1])}</span>`).join('')}</span>` : '');
 
   const tile = (v) => `
-      <li data-zone="${v.zone}" data-f="${flags(v).join(' ')}"><a href="${IDX}${v.slug}/">
+      <li data-zone="${v.zone}" data-h="${esc(JSON.stringify(parseHours(v.hours) || {}))}"><a href="${IDX}${v.slug}/">
         <span class="top"><b>${esc(v.name)}</b><span class="rt">${stars(v)}</span></span>
-        <span class="where">${esc(v.district)}</span>${badges(v)}
+        <span class="where">${esc(v.district)}<span class="oh"></span></span>${badges(v)}
       </a></li>`;
 
   const sosList = list.filter((v) => v.emergency_phone);
@@ -103,6 +119,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
       <button class="chip" type="button" data-zone="" aria-pressed="true">Все <small>${list.length}</small></button>${ZONES.filter(([z]) => counts[z]).map(([z, t]) => `
       <button class="chip" type="button" data-zone="${z}" aria-pressed="false">${esc(t)} <small>${counts[z]}</small></button>`).join('')}
     </div>
+    <div class="chips" role="group" aria-label="Время"><button class="chip" id="f-open" type="button" aria-pressed="false">Открыто сейчас <small id="n-open"></small></button></div>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${word(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
@@ -116,19 +133,26 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   ${si.foot}
 </div>
 <script>(function () {
-  var zc = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '' };
+  var zc = document.querySelectorAll('.chips .chip[data-zone]'), ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
+    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '', open: false };
+  var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
+  p.forEach(function (x) { P[x.type] = x.value; });
+  var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute, nOpen = 0;
+  items.forEach(function (li) { var h = JSON.parse(li.dataset.h || '{}')[wd] || [], till = ''; h.forEach(function (r) { if (hm >= r[0] && hm < r[1]) till = r[1]; });
+    li.dataset.open = till ? '1' : ''; if (till) { nOpen++; li.querySelector('.oh').textContent = 'открыто до ' + till; } });
+  no.textContent = nOpen;
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
-    items.forEach(function (li) { var v = !st.zone || li.dataset.zone === st.zone; li.hidden = !v; if (v) n++; });
+    items.forEach(function (li) { var v = (!st.zone || li.dataset.zone === st.zone) && (!st.open || li.dataset.open === '1'); li.hidden = !v; if (v) n++; });
     zc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !st.zone;
-    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
+    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); if (st.open) q.set('open', '1'); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   zc.forEach(function (b) { b.addEventListener('click', function () { st.zone = b.getAttribute('aria-pressed') === 'true' && b.dataset.zone ? '' : b.dataset.zone; apply(true); }); });
-  reset.addEventListener('click', function () { st.zone = ''; apply(true); });
-  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; apply(false);
+  ob.addEventListener('click', function () { st.open = !st.open; apply(true); });
+  reset.addEventListener('click', function () { st.zone = ''; st.open = false; apply(true); });
+  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; st.open = q.get('open') === '1'; apply(false);
 })();</script>
 </body>
 </html>

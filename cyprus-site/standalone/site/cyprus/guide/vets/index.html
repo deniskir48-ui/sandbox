@@ -180,6 +180,7 @@
     .slist .rt { color: var(--text); font-size: .9rem; font-weight: 700; white-space: nowrap; } .slist .rt small { color: var(--muted); font-weight: 500; }
     .flg { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; } .flg span { font-size: .76rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
     .flg span.h24 { color: #fff; background: #B3261E; }
+    .oh { color: #1B6E3A; font-weight: 700; } .oh:not(:empty)::before { content: ' · '; color: var(--muted); font-weight: 400; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
     .sos { margin: 18px 0 0; padding: 14px 16px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 14px; }
@@ -209,119 +210,120 @@
       <button class="chip" type="button" data-zone="west" aria-pressed="false">Запад <small>9</small></button>
       <button class="chip" type="button" data-zone="mobile" aria-pressed="false">Выездной врач <small>1</small></button>
     </div>
+    <div class="chips" role="group" aria-label="Время"><button class="chip" id="f-open" type="button" aria-pressed="false">Открыто сейчас <small id="n-open"></small></button></div>
     <p class="found"><span id="found" aria-live="polite">28 клиник</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="sl">
-      <li data-zone="center" data-f="h24 sunday"><a href="/cyprus/guide/vets/sh-pet-care/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[[&quot;10:00&quot;,&quot;18:00&quot;]],&quot;1&quot;:[[&quot;08:00&quot;,&quot;23:00&quot;]],&quot;2&quot;:[[&quot;08:00&quot;,&quot;23:00&quot;]],&quot;3&quot;:[[&quot;08:00&quot;,&quot;23:00&quot;]],&quot;4&quot;:[[&quot;08:00&quot;,&quot;23:00&quot;]],&quot;5&quot;:[[&quot;08:00&quot;,&quot;23:00&quot;]],&quot;6&quot;:[[&quot;08:00&quot;,&quot;18:00&quot;]]}"><a href="/cyprus/guide/vets/sh-pet-care/">
         <span class="top"><b>Small Animal Hospital (SH Pet Care)</b><span class="rt">★ 4.6 <small>· 809</small></span></span>
-        <span class="where">Меса Гитония</span><span class="flg"><span class="h24">Экстренно 24/7</span><span class="sunday">Открыто в воскресенье</span></span>
+        <span class="where">Меса Гитония<span class="oh"></span></span><span class="flg"><span class="h24">Экстренно 24/7</span><span class="sunday">Открыто в воскресенье</span></span>
       </a></li>
-      <li data-zone="center" data-f="h24"><a href="/cyprus/guide/vets/animal-health/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]]}"><a href="/cyprus/guide/vets/animal-health/">
         <span class="top"><b>Animal Health Veterinary Clinic</b><span class="rt">★ 4.5 <small>· 400</small></span></span>
-        <span class="where">Центр</span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
+        <span class="where">Центр<span class="oh"></span></span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/vetcure/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/vetcure/">
         <span class="top"><b>VetCure Veterinary Clinic</b><span class="rt">★ 4.7 <small>· 157</small></span></span>
-        <span class="where">Центр</span>
+        <span class="where">Центр<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f="exotic"><a href="/cyprus/guide/vets/love4pets/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[]}"><a href="/cyprus/guide/vets/love4pets/">
         <span class="top"><b>Love4Pets Veterinary Clinic</b><span class="rt">★ 4.7 <small>· 97</small></span></span>
-        <span class="where">Центр</span><span class="flg"><span class="exotic">Кролики и экзотика</span></span>
+        <span class="where">Центр<span class="oh"></span></span><span class="flg"><span class="exotic">Кролики и экзотика</span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/savvides/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/savvides/">
         <span class="top"><b>Veterinary Clinic Dr. Haris Savvides</b><span class="rt">★ 4.9 <small>· 78</small></span></span>
-        <span class="where">Центр</span>
+        <span class="where">Центр<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/hospetal-vasiadou/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/hospetal-vasiadou/">
         <span class="top"><b>C. Vasiadou hosPETal Vet Clinic</b><span class="rt">★ 4.9 <small>· 76</small></span></span>
-        <span class="where">Центр</span>
+        <span class="where">Центр<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/maratheftis/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;18:30&quot;]],&quot;2&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;18:30&quot;]],&quot;3&quot;:[[&quot;08:00&quot;,&quot;13:30&quot;]],&quot;4&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;18:30&quot;]],&quot;5&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;18:30&quot;]],&quot;6&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/maratheftis/">
         <span class="top"><b>Veterinary Clinic Dr. Akis Maratheftis</b><span class="rt">★ 4.7 <small>· 83</small></span></span>
-        <span class="where">Центр</span>
+        <span class="where">Центр<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f="home"><a href="/cyprus/guide/vets/smart-vet/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;18:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/smart-vet/">
         <span class="top"><b>Smart Vet Hub &amp; Mobile Services</b><span class="rt">★ 4.6 <small>· 91</small></span></span>
-        <span class="where">Меса Гитония</span><span class="flg"><span class="home">Выезд на дом</span></span>
+        <span class="where">Меса Гитония<span class="oh"></span></span><span class="flg"><span class="home">Выезд на дом</span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/pet-center/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/pet-center/">
         <span class="top"><b>Pet Center</b><span class="rt">★ 5.0 <small>· 32</small></span></span>
-        <span class="where">Меса Гитония</span>
+        <span class="where">Меса Гитония<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/at-the-vets/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;],[&quot;16:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;],[&quot;16:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;],[&quot;16:30&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;],[&quot;16:30&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;],[&quot;16:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/at-the-vets/">
         <span class="top"><b>At The Vets</b><span class="rt">★ 5.0 <small>· 29</small></span></span>
-        <span class="where">Меса Гитония</span>
+        <span class="where">Меса Гитония<span class="oh"></span></span>
       </a></li>
-      <li data-zone="center" data-f=""><a href="/cyprus/guide/vets/pashias/">
+      <li data-zone="center" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[],&quot;5&quot;:[[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:30&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/pashias/">
         <span class="top"><b>Veterinary Clinic Dr. Georgia Pashias (Cyprus Luxury Pets)</b><span class="rt">★ 4.9 <small>· 14</small></span></span>
-        <span class="where">Меса Гитония</span>
+        <span class="where">Меса Гитония<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/tooulou/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;18:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;18:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;18:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;18:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/tooulou/">
         <span class="top"><b>Dr. Despo Tooulou Vet Clinic</b><span class="rt">★ 5.0 <small>· 87</small></span></span>
-        <span class="where">Агиос Афанасиос</span>
+        <span class="where">Агиос Афанасиос<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/healthy-paws/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;16:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;6&quot;:[]}"><a href="/cyprus/guide/vets/healthy-paws/">
         <span class="top"><b>Healthy Paws Veterinary Services</b><span class="rt">★ 4.9 <small>· 91</small></span></span>
-        <span class="where">Гермасойя</span>
+        <span class="where">Гермасойя<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/akiravet/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;2&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;3&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;5&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;6&quot;:[[&quot;08:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/akiravet/">
         <span class="top"><b>AKIRAVET Veterinary Clinic</b><span class="rt">★ 4.9 <small>· 37</small></span></span>
-        <span class="where">Гермасойя</span>
+        <span class="where">Гермасойя<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f="russian"><a href="/cyprus/guide/vets/healthy-pet/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;13:30&quot;],[&quot;15:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;13:30&quot;],[&quot;15:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;15:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;13:30&quot;],[&quot;15:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;13:30&quot;],[&quot;15:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;15:00&quot;]]}"><a href="/cyprus/guide/vets/healthy-pet/">
         <span class="top"><b>Healthy Pet Veterinary Clinic</b><span class="rt">★ 4.8 <small>· 36</small></span></span>
-        <span class="where">Агиос Афанасиос</span><span class="flg"><span class="russian">Говорят по-русски</span></span>
+        <span class="where">Агиос Афанасиос<span class="oh"></span></span><span class="flg"><span class="russian">Говорят по-русски</span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/vetapet/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;17:30&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;17:30&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;17:30&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;17:30&quot;]],&quot;6&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/vetapet/">
         <span class="top"><b>VETAPET Veterinary Clinic</b><span class="rt">★ 3.9 <small>· 82</small></span></span>
-        <span class="where">Потамос Гермасойяс</span>
+        <span class="where">Потамос Гермасойяс<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/sp-vethealth/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/sp-vethealth/">
         <span class="top"><b>S.P VETHEALTH Clinic</b><span class="rt">★ 4.3 <small>· 44</small></span></span>
-        <span class="where">Парекклисия</span>
+        <span class="where">Парекклисия<span class="oh"></span></span>
       </a></li>
-      <li data-zone="east" data-f=""><a href="/cyprus/guide/vets/animal-house/">
+      <li data-zone="east" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/animal-house/">
         <span class="top"><b>Animal House Vet Clinic</b><span class="rt">★ 4.6 <small>· 24</small></span></span>
-        <span class="where">Гермасойя</span>
+        <span class="where">Гермасойя<span class="oh"></span></span>
       </a></li>
-      <li data-zone="west" data-f="h24"><a href="/cyprus/guide/vets/pelekanis/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]]}"><a href="/cyprus/guide/vets/pelekanis/">
         <span class="top"><b>Veterinary Clinic Pelekanis</b><span class="rt">★ 4.9 <small>· 250</small></span></span>
-        <span class="where">Эпископи</span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
+        <span class="where">Эпископи<span class="oh"></span></span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
       </a></li>
-      <li data-zone="west" data-f=""><a href="/cyprus/guide/vets/the-limassol-vets/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;16:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/the-limassol-vets/">
         <span class="top"><b>The Limassol Vets</b><span class="rt">★ 4.8 <small>· 156</small></span></span>
-        <span class="where">Ипсонас</span>
+        <span class="where">Ипсонас<span class="oh"></span></span>
       </a></li>
-      <li data-zone="west" data-f=""><a href="/cyprus/guide/vets/pawsitive/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:30&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:30&quot;]]}"><a href="/cyprus/guide/vets/pawsitive/">
         <span class="top"><b>Pawsitive Animal Care Vet Clinic</b><span class="rt">★ 4.9 <small>· 102</small></span></span>
-        <span class="where">Като Полемидия</span>
+        <span class="where">Като Полемидия<span class="oh"></span></span>
       </a></li>
-      <li data-zone="west" data-f=""><a href="/cyprus/guide/vets/vmc/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;09:00&quot;,&quot;18:30&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;18:30&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;18:30&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;18:30&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;18:30&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/vmc/">
         <span class="top"><b>Veterinary Medical Center (VMC)</b><span class="rt">★ 4.7 <small>· 100</small></span></span>
-        <span class="where">Като Полемидия</span>
+        <span class="where">Като Полемидия<span class="oh"></span></span>
       </a></li>
-      <li data-zone="west" data-f="h24"><a href="/cyprus/guide/vets/limassol-vet/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;08:30&quot;,&quot;14:00&quot;]]}"><a href="/cyprus/guide/vets/limassol-vet/">
         <span class="top"><b>Limassol Veterinary Clinic (Dr. Markos Ktori)</b><span class="rt">★ 4.4 <small>· 126</small></span></span>
-        <span class="where">Като Полемидия</span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
+        <span class="where">Като Полемидия<span class="oh"></span></span><span class="flg"><span class="h24">Экстренно 24/7</span></span>
       </a></li>
-      <li data-zone="west" data-f=""><a href="/cyprus/guide/vets/blue-cross/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;13:30&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:30&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:30&quot;]]}"><a href="/cyprus/guide/vets/blue-cross/">
         <span class="top"><b>Blue Cross Vet Clinic</b><span class="rt">★ 4.7 <small>· 55</small></span></span>
-        <span class="where">Като Полемидия</span>
+        <span class="where">Като Полемидия<span class="oh"></span></span>
       </a></li>
-      <li data-zone="west" data-f="exotic"><a href="/cyprus/guide/vets/constantinou/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;08:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;08:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;08:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;08:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;08:00&quot;,&quot;14:00&quot;]]}"><a href="/cyprus/guide/vets/constantinou/">
         <span class="top"><b>C. Constantinou Veterinary Clinic</b><span class="rt">★ 4.0 <small>· 85</small></span></span>
-        <span class="where">Ипсонас</span><span class="flg"><span class="exotic">Кролики и экзотика</span></span>
+        <span class="where">Ипсонас<span class="oh"></span></span><span class="flg"><span class="exotic">Кролики и экзотика</span></span>
       </a></li>
-      <li data-zone="west" data-f="sunday russian"><a href="/cyprus/guide/vets/happy-valley/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[[&quot;10:00&quot;,&quot;12:00&quot;]],&quot;1&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/happy-valley/">
         <span class="top"><b>Happy Valley Veterinary Clinic &amp; Pet Hotel</b><span class="rt">★ 4.2 <small>· 49</small></span></span>
-        <span class="where">Эрими</span><span class="flg"><span class="sunday">Открыто в воскресенье</span><span class="russian">Говорят по-русски</span></span>
+        <span class="where">Эрими<span class="oh"></span></span><span class="flg"><span class="sunday">Открыто в воскресенье</span><span class="russian">Говорят по-русски</span></span>
       </a></li>
-      <li data-zone="west" data-f=""><a href="/cyprus/guide/vets/antoniou/">
+      <li data-zone="west" data-h="{&quot;0&quot;:[],&quot;1&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;2&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;3&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;4&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;5&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;],[&quot;15:00&quot;,&quot;18:30&quot;]],&quot;6&quot;:[[&quot;08:30&quot;,&quot;13:00&quot;]]}"><a href="/cyprus/guide/vets/antoniou/">
         <span class="top"><b>Veterinary Clinic Dr. Andreas Antoniou</b><span class="rt">★ 4.4 <small>· 13</small></span></span>
-        <span class="where">Колосси</span>
+        <span class="where">Колосси<span class="oh"></span></span>
       </a></li>
-      <li data-zone="mobile" data-f="home"><a href="/cyprus/guide/vets/call-the-vet/">
+      <li data-zone="mobile" data-h="{}"><a href="/cyprus/guide/vets/call-the-vet/">
         <span class="top"><b>Call the Vet (Dr. Malvina Hadjiantona)</b><span class="rt">★ 5.0 <small>· 10</small></span></span>
-        <span class="where">Выезд по Лимассолу</span><span class="flg"><span class="home">Выезд на дом</span></span>
+        <span class="where">Выезд по Лимассолу<span class="oh"></span></span><span class="flg"><span class="home">Выезд на дом</span></span>
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.</p>
@@ -339,19 +341,26 @@
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
 <script>(function () {
-  var zc = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '' };
+  var zc = document.querySelectorAll('.chips .chip[data-zone]'), ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
+    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { zone: '', open: false };
+  var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
+  p.forEach(function (x) { P[x.type] = x.value; });
+  var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute, nOpen = 0;
+  items.forEach(function (li) { var h = JSON.parse(li.dataset.h || '{}')[wd] || [], till = ''; h.forEach(function (r) { if (hm >= r[0] && hm < r[1]) till = r[1]; });
+    li.dataset.open = till ? '1' : ''; if (till) { nOpen++; li.querySelector('.oh').textContent = 'открыто до ' + till; } });
+  no.textContent = nOpen;
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
-    items.forEach(function (li) { var v = !st.zone || li.dataset.zone === st.zone; li.hidden = !v; if (v) n++; });
+    items.forEach(function (li) { var v = (!st.zone || li.dataset.zone === st.zone) && (!st.open || li.dataset.open === '1'); li.hidden = !v; if (v) n++; });
     zc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !st.zone;
-    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
+    if (push) { var q = new URLSearchParams(); if (st.zone) q.set('zone', st.zone); if (st.open) q.set('open', '1'); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   zc.forEach(function (b) { b.addEventListener('click', function () { st.zone = b.getAttribute('aria-pressed') === 'true' && b.dataset.zone ? '' : b.dataset.zone; apply(true); }); });
-  reset.addEventListener('click', function () { st.zone = ''; apply(true); });
-  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; apply(false);
+  ob.addEventListener('click', function () { st.open = !st.open; apply(true); });
+  reset.addEventListener('click', function () { st.zone = ''; st.open = false; apply(true); });
+  var q = new URLSearchParams(location.search); st.zone = q.get('zone') || ''; st.open = q.get('open') === '1'; apply(false);
 })();</script>
 </body>
 </html>
