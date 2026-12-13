@@ -8,16 +8,13 @@
   "39": "деревня уже на сайте на весь сезон (christmas-village-kakopetriya-2026-11-21)",
   "40": "деревня уже на сайте на весь сезон (christmas-village-lofu-2026-11-21)",
   "41": "деревня уже на сайте на весь сезон (christmas-village-lefkara-2026-11-21)",
-  "42": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)"
+  "42": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)",
+  "17": "отменено, по словам владельца 13.12 (на странице-источнике события уже нет)"
  },
  "merge": {},
  "set": {
   "16": {
    "priority": 1
-  },
-  "17": {
-   "priority": 1,
-   "type": "sport"
   },
   "19": {
    "priority": 1,
