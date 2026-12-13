@@ -39,6 +39,7 @@ const D = ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'];
 // Часы из текста «Пн–Пт 09:00–13:00, 16:00–19:00; Сб …; Вс выходной» → {день недели (0 = Вс): [[с, до], …]} для «Открыто сейчас».
 function parseHours(t) {
   const out = {}; if (!t) return null;
+  t = t.replace(/Ежедневно/g, 'Пн–Вс');
   const day = '(?:Пн|Вт|Ср|Чт|Пт|Сб|Вс)', grp = `${day}(?:\\s*[–-]\\s*${day})?`, re = new RegExp(`(${grp}(?:\\s*,\\s*${grp})*)\\s+([^;]*?)(?=(?:[,;]\\s*${grp}(?:\\s*,\\s*${grp})*\\s+)|;|$)`, 'g');
   let m;
   while ((m = re.exec(t))) {
@@ -143,6 +144,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
     <p class="empty" id="empty" hidden>Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.</p>
+    <p class="empty" id="empty-open" hidden>Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.</p>
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как читать список</h2>
       <p><b>Рейтинг и отзывы</b> из Google Карт на ${dateRu(list[0].verified_at)}: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.</p>
@@ -153,13 +155,12 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
 </div>
 <script>(function () {
   var cc = document.querySelectorAll('.chips .chip[data-city]'), zc = document.querySelectorAll('.chips .chip[data-zone]'), ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
+    reset = document.getElementById('f-reset'), eo = document.getElementById('empty-open'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
   var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
   p.forEach(function (x) { P[x.type] = x.value; });
   var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute, nOpen = 0;
   items.forEach(function (li) { var h = JSON.parse(li.dataset.h || '{}')[wd] || [], till = ''; h.forEach(function (r) { if (hm >= r[0] && hm < r[1]) till = r[1]; });
     li.dataset.open = till ? '1' : ''; if (till) { nOpen++; li.querySelector('.oh').textContent = 'открыто до ' + till; } });
-  no.textContent = nOpen;
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
@@ -167,7 +168,8 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     cc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
     document.querySelectorAll('.sos li').forEach(function (li) { li.hidden = !!st.city && li.dataset.city !== st.city; });
     zc.forEach(function (b) { b.hidden = !st.city || b.dataset.zc !== st.city; b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
+    var no2 = 0; items.forEach(function (li) { if ((!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && li.dataset.open === '1') no2++; }); no.textContent = no2;
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0 || st.open; eo.hidden = n > 0 || !st.open; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
     if (push) { var q = new URLSearchParams(); if (st.city) q.set('city', st.city); if (st.zone) q.set('zone', st.zone); if (st.open) q.set('open', '1'); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   cc.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; st.zone = ''; apply(true); }); });

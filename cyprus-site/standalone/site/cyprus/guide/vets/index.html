@@ -474,7 +474,7 @@
         <span class="top"><b>Zopiros</b><span class="rt">★ 4.7 <small>· 52</small></span></span>
         <span class="where">Ларнака<span class="oh"></span></span>
       </a></li>
-      <li data-city="larnaca" data-zone="l_city" data-h="{}"><a href="/cyprus/guide/vets/hadjiefstathiou/">
+      <li data-city="larnaca" data-zone="l_city" data-h="{&quot;0&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;1&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;2&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;3&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;4&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;5&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]],&quot;6&quot;:[[&quot;08:00&quot;,&quot;20:00&quot;]]}"><a href="/cyprus/guide/vets/hadjiefstathiou/">
         <span class="top"><b>Hadjiefstathiou Constantinos</b><span class="rt">★ 3.7 <small>· 34</small></span></span>
         <span class="where">Ларнака, дорога в аэропорт<span class="oh"></span></span><span class="flg"><span class="sunday">Открыто в воскресенье</span></span>
       </a></li>
@@ -546,7 +546,7 @@
         <span class="top"><b>VETNCCY Veterinary Clinic, Героскипу</b><span class="rt">★ 4.6 <small>· 143</small></span></span>
         <span class="where">Героскипу<span class="oh"></span></span>
       </a></li>
-      <li data-city="paphos" data-zone="paphos" data-h="{}"><a href="/cyprus/guide/vets/paphiakos/">
+      <li data-city="paphos" data-zone="paphos" data-h="{&quot;0&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;1&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;2&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;3&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;4&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;5&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]],&quot;6&quot;:[[&quot;07:00&quot;,&quot;19:00&quot;]]}"><a href="/cyprus/guide/vets/paphiakos/">
         <span class="top"><b>Paphiakos &amp; CCP Animal Welfare Veterinary Clinic</b><span class="rt">★ 4.0 <small>· 274</small></span></span>
         <span class="where">Като Пафос<span class="oh"></span></span><span class="flg"><span class="h24">Экстренно 24/7</span><span class="sunday">Открыто в воскресенье</span></span>
       </a></li>
@@ -590,7 +590,7 @@
         <span class="top"><b>Dr. Ioannis Antoniou</b><span class="rt"></span></span>
         <span class="where">Полис Хрисохус<span class="oh"></span></span>
       </a></li>
-      <li data-city="paphos" data-zone="north" data-h="{}"><a href="/cyprus/guide/vets/paphiakos-polis/">
+      <li data-city="paphos" data-zone="north" data-h="{&quot;0&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;1&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;2&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;3&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;4&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;5&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]],&quot;6&quot;:[[&quot;09:00&quot;,&quot;14:00&quot;]]}"><a href="/cyprus/guide/vets/paphiakos-polis/">
         <span class="top"><b>Paphiakos &amp; CCP Animal Welfare, Полис</b><span class="rt"></span></span>
         <span class="where">Полис Хрисохус<span class="oh"></span></span><span class="flg"><span class="sunday">Открыто в воскресенье</span></span>
       </a></li>
@@ -632,6 +632,7 @@
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.</p>
+    <p class="empty" id="empty-open" hidden>Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.</p>
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Как читать список</h2>
       <p><b>Рейтинг и отзывы</b> из Google Карт на 13 декабря 2026 года: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.</p>
@@ -647,13 +648,12 @@
 </div>
 <script>(function () {
   var cc = document.querySelectorAll('.chips .chip[data-city]'), zc = document.querySelectorAll('.chips .chip[data-zone]'), ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
-    reset = document.getElementById('f-reset'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
+    reset = document.getElementById('f-reset'), eo = document.getElementById('empty-open'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
   var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
   p.forEach(function (x) { P[x.type] = x.value; });
   var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute, nOpen = 0;
   items.forEach(function (li) { var h = JSON.parse(li.dataset.h || '{}')[wd] || [], till = ''; h.forEach(function (r) { if (hm >= r[0] && hm < r[1]) till = r[1]; });
     li.dataset.open = till ? '1' : ''; if (till) { nOpen++; li.querySelector('.oh').textContent = 'открыто до ' + till; } });
-  no.textContent = nOpen;
   function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
   function apply(push) {
     var n = 0;
@@ -661,7 +661,8 @@
     cc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
     document.querySelectorAll('.sos li').forEach(function (li) { li.hidden = !!st.city && li.dataset.city !== st.city; });
     zc.forEach(function (b) { b.hidden = !st.city || b.dataset.zc !== st.city; b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
-    found.textContent = n + ' ' + w(n); empty.hidden = n > 0; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
+    var no2 = 0; items.forEach(function (li) { if ((!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && li.dataset.open === '1') no2++; }); no.textContent = no2;
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0 || st.open; eo.hidden = n > 0 || !st.open; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
     if (push) { var q = new URLSearchParams(); if (st.city) q.set('city', st.city); if (st.zone) q.set('zone', st.zone); if (st.open) q.set('open', '1'); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   cc.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; st.zone = ''; apply(true); }); });
