@@ -1,0 +1,27 @@
+name: Vethouse / Pafos Home Vet (Dr. Katerina Vidl)
+status: published
+city: paphos
+zone: mobile_paphos
+district: Выезд по округу Пафоса
+address: Alexandrou Papagou Ave 72, Paphos 8027 (база и груминг-студия)
+phone: +357 99 764271
+email: katerinach@outlook.com
+website: https://www.vethousepaphos.com/
+hours: Пн, Пт 10:00–18:00; Вт, Чт 09:00–17:00; Ср 10:00–14:00; Сб 09:00–13:00; Вс выходной; выезды по договорённости
+flags:
+- home
+- grooming
+google:
+  rating: 5.0
+  reviews: 27
+  checked: false
+reviews_summary: 'Первая выездная ветслужба Пафоса, с 2017 года: выезжает по всему округу, от Пейи и Тала до Полиса и Куклии. Подходит для тревожных кошек и собак: вакцинация, забор крови и паспорта ЕС
+  дома без стресса.'
+sources:
+- https://www.vethousepaphos.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+languages: греческий, английский, немецкий
+services: 'Выезд по всему округу Пафоса, включая Пейю, Корал-Бэй, Талу, Героскипу, Полис и Лачи: осмотры, вакцинация, анализы крови дома, чипирование и паспорта ЕС; хирургия и стерилизация; груминг-студия
+  с забором и доставкой животного'

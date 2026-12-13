@@ -1,0 +1,17 @@
+name: PaphosVets, Пейя (бывш. Onlyvets)
+status: published
+city: paphos
+zone: north
+district: Пейя
+address: Michalaki Kyprianou 51, Peyia, Paphos
+phone: +357 7000 0714
+hours: Пн, Вт, Чт, Пт 09:00–16:00; Ср 09:00–13:00; Сб, Вс выходной
+google:
+  rating: 4.8
+  reviews: 36
+  checked: false
+reviews_summary: 'Филиал PaphosVets с ветаптекой и зоомагазином: плановые осмотры, прививки, препараты. Сложная диагностика и операции в главном здании в Киссонерге.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

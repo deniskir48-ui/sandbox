@@ -1,0 +1,25 @@
+name: Animal Medical Center Polis Chrysochous
+status: published
+city: paphos
+zone: north
+district: Полис Хрисохус
+address: Michali Kouppari 11, Polis Chrysochous, Paphos
+phone: +357 26 220237
+email: animalmedicalcenter@cytanet.com.cy
+website: https://animalmedicalpolis.com/
+hours: Пн, Вт, Чт, Пт 08:30–13:00, 14:30–18:00; Ср, Сб 08:30–13:00; Вс выходной
+flags:
+- home
+- hospital
+- grooming
+google:
+  rating: 4.8
+  reviews: 38
+  checked: false
+reviews_summary: 'Основная частная клиника на севере округа (Полис Хрисохус и Лачи): приём, хирургия, стационар, вакцинация, выезды на дом, груминг и зоомагазин.'
+sources:
+- https://animalmedicalpolis.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Стационар и лечение, хирургия, вакцинация, чипирование, выезд на дом, груминг, зоомагазин

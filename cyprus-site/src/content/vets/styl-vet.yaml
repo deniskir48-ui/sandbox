@@ -1,0 +1,25 @@
+name: Styl. Vet Clinic (Dr. Yiannis Stylianou)
+status: published
+city: paphos
+zone: north
+district: Эмба
+address: St. Raphael 2, Emba, Paphos
+phone: +357 26 270677
+emergency_phone: +357 99 603499
+email: drstylianou@cytanet.com.cy
+website: http://www.styl-vetclinic.com/
+hours: Пн, Вт, Чт, Пт 08:00–13:00, 14:30–18:00; Ср, Сб 08:00–13:00; Вс выходной
+google:
+  rating: 3.7
+  reviews: 3
+  checked: false
+reviews_summary: 'Семейная клиника доктора Янниса Стилиану: лабораторные анализы на месте, рентген и УЗИ, хирургия, стоматология и чипирование.'
+sources:
+- http://www.styl-vetclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+flags:
+- russian
+languages: греческий, английский, русский
+services: Осмотры, хирургия (стерилизация, мягкие ткани, ортопедия), стоматология, рентген и УЗИ, лаборатория, аптека, чипирование, корма

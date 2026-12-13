@@ -1,0 +1,17 @@
+name: VETNCCY Veterinary Clinic, Героскипу
+status: published
+city: paphos
+zone: paphos
+district: Героскипу
+address: Sotiri Papalazarou 26, Geroskipou 8201, Paphos
+phone: +357 26 963033
+hours: Пн, Вт, Чт, Пт 08:30–18:30; Ср 09:00–17:00; Сб 09:00–15:00; Вс выходной
+google:
+  rating: 4.6
+  reviews: 143
+  checked: false
+reviews_summary: Основная клиника для Героскипу и восточных районов Пафоса. Владельцы кошек отмечают доброжелательность врача и базовый ассортимент кормов и наполнителей на месте.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -1,0 +1,27 @@
+name: Fettas Vet Clinic
+status: published
+city: paphos
+zone: paphos
+district: Пафос
+address: Eleftheriou Venizelou 95, Paphos 8026
+phone: +357 26 911468
+emergency_phone: +357 99 359181
+email: info@fettasvet.cy
+website: https://fettasvet.cy/
+hours: Пн–Пт 09:00–18:30, Сб 09:00–13:00, Вс выходной; экстренная связь вне часов работы
+flags:
+- h24
+- russian
+- exotic
+- hospital
+google:
+  rating: 4.9
+  reviews: 81
+  checked: false
+reviews_summary: Клиника доктора Ариса Феттаса, в феврале 2026 года переехала в новое здание со своей лабораторией, рентгеном, УЗИ, стационаром и зоомагазином. Персонал говорит на русском, английском, греческом
+  и болгарском; принимают в том числе кроликов, птиц и рептилий.
+sources:
+- https://fettasvet.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

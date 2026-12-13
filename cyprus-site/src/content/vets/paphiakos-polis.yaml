@@ -1,0 +1,18 @@
+name: Paphiakos & CCP Animal Welfare, Полис
+status: published
+city: paphos
+zone: north
+district: Полис Хрисохус
+address: Polis Chrysochous, Paphos District
+phone: +357 26 321546
+emergency_phone: +357 99 655581
+website: https://animalrescuecyprus.com/
+hours: Ежедневно 09:00–14:00
+flags:
+- sunday
+reviews_summary: Отделение сети Paphiakos в Полисе; работает и по воскресеньям утром.
+sources:
+- https://animalrescuecyprus.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

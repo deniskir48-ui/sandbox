@@ -1,0 +1,29 @@
+name: D & N Vet Veterinary Clinic
+status: published
+city: paphos
+zone: paphos
+district: Месоги
+address: Mesogi Avenue 124, Mesogi 8280, Paphos
+phone: +357 7000 7055
+emergency_phone: +357 99 371508
+email: info@dnvet.com
+website: https://www.dnvet.com/
+hours: Пн, Вт, Чт, Пт 08:00–19:00; Ср 08:00–13:00, 15:00–19:00; Сб 08:00–15:00; Вс выходной; неотложная помощь 24/7
+flags:
+- h24
+- russian
+- hospital
+- grooming
+google:
+  rating: 4.8
+  reviews: 360
+  checked: false
+reviews_summary: Клиника с наибольшим числом отзывов в округе. Руководят доктор Димитрис Димитриу и хирург доктор Наталия Димитриу, выпускники Московской ветеринарной академии; приём на русском, английском
+  и греческом. Своя экспресс-лаборатория, цифровой рентген, УЗИ, стационар, груминг и зоомагазин.
+sources:
+- https://www.dnvet.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+languages: греческий, английский, русский
+services: Цифровой рентген, УЗИ, лаборатория IDEXX, хирургия (ортопедия и мягкие ткани), стоматология, стационар, груминг, зоомагазин

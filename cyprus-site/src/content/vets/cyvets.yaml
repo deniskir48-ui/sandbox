@@ -1,0 +1,24 @@
+name: CYVETS Veterinary Centre
+status: published
+city: paphos
+zone: paphos
+district: Пафос
+address: Leoforos Tassou Papadopoulou 138, Paphos 8025
+phone: +357 26 811111
+email: reception@cyvets.com
+website: https://cyvets.com/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–13:00
+flags:
+- hospital
+google:
+  rating: 4.7
+  reviews: 208
+  checked: false
+reviews_summary: 'Один из главных реферальных ветцентров Кипра под руководством доктора Христоса Япаниса: сложная диагностика, включая МРТ, ортопедия и хирургия. Владельцы отмечают профессионализм в нестандартных
+  случаях и прозрачное согласование сметы до начала лечения.'
+sources:
+- https://cyvets.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+services: Хирургия, внутренние болезни, расширенная визуальная диагностика; реферальный центр (направления от других врачей, второе мнение)

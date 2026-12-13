@@ -1,0 +1,26 @@
+name: iVet Animal Clinic
+status: published
+city: paphos
+zone: paphos
+district: Пафос
+address: Eleftheriou Venizelou 44, Paphos 8010
+phone: +357 97 769249
+website: https://www.ivet.com.cy/
+hours: Пн, Вт, Чт, Пт 09:00–18:00; Ср 09:00–14:00; Сб 10:00–15:00; Вс выходной
+flags:
+- russian
+- exotic
+google:
+  rating: 5.0
+  reviews: 120
+  checked: false
+reviews_summary: Максимальная оценка среди клиник Пафоса. Доктор Якуб Винц ведёт приём на русском, английском, словацком и греческом; принимают собак, кошек, кроликов и птиц. Отмечают бережное отношение
+  без спешки, успешные сложные операции, помощь с уличными кошками и оформление паспортов ЕС для перелётов.
+sources:
+- https://www.ivet.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
+email: ivet.paphos@gmail.com
+languages: английский, русский, словацкий, греческий
+services: Осмотры и вакцинация, диагностика и лаборатория, хирургия, стоматология, чипирование и паспорта ЕС. Кошки, собаки, кролики, птицы и другие мелкие животные

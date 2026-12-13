@@ -1,0 +1,24 @@
+name: Paphiakos & CCP Animal Welfare Veterinary Clinic
+status: published
+city: paphos
+zone: paphos
+district: Като Пафос
+address: 12 Dedalos Building, Kato Paphos 8049
+phone: +357 26 946461
+emergency_phone: +357 99 655581
+website: https://animalrescuecyprus.com/what-we-do/veterinary-clinic/
+hours: Ежедневно 07:00–19:00; экстренные выезды 24/7
+flags:
+- h24
+- sunday
+google:
+  rating: 4.0
+  reviews: 274
+  checked: false
+reviews_summary: 'Клиника при крупнейшем центре спасения животных Пафоса: работает без выходных с 7 утра, принимает домашних животных платно, а также найденных раненых и бездомных. Отзывы противоречивые
+  из-за большой загрузки экстренными пациентами и базовых условий приюта.'
+sources:
+- https://animalrescuecyprus.com/what-we-do/veterinary-clinic/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'

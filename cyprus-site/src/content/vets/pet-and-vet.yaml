@@ -1,0 +1,20 @@
+name: Pet & Vet Veterinary Clinic
+status: published
+city: paphos
+zone: paphos
+district: Хлорака
+address: Leoforos Eleftherias 102-2, Chloraka 8220, Paphos
+phone: +357 26 600456, +357 26 600345
+emergency_phone: +357 97 669762
+hours: Пн, Вт, Чт, Пт 09:00–19:00; Ср, Сб 09:00–15:00; Вс выходной
+flags:
+- h24
+google:
+  rating: 4.8
+  reviews: 145
+  checked: false
+reviews_summary: Востребованная клиника в Хлораке, в здании зоомагазина One Blue Monkey. Хвалят внимательное отношение врачей и сотрудничество с зоозащитниками.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

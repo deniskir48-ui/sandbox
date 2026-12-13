@@ -1,0 +1,15 @@
+name: Pet Wellness Vets
+status: draft
+city: paphos
+zone: paphos
+district: Хлорака
+address: Chloraka, Paphos
+email: contact@petwellnessvets.com
+website: https://www.petwellnessvets.com/
+hours: По записи через сайт или email
+reviews_summary: Небольшая практика в Хлораке для собак и кошек; местные волонтёры упоминают её за помощь в лечении и стоматологии бездомных животных.
+sources:
+- https://www.petwellnessvets.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'
