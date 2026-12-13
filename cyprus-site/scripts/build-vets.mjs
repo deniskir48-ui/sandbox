@@ -69,7 +69,9 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     .oh { color: #1B6E3A; font-weight: 700; } .oh:not(:empty)::before { content: ' · '; color: var(--muted); font-weight: 400; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
-    .sos { margin: 18px 0 0; padding: 14px 16px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 14px; }
+    .vrow { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 10px; } .vrow .sel { flex: 1 1 0; min-width: 0; max-width: 320px; } .vrow .chip { flex: none; } .vrow .chip { min-height: 40px; }
+    .sos { margin: 12px 0 0; padding: 10px 14px; border: 1px solid #E9B8B4; background: #FCF1F0; border-radius: 12px; }
+    .sos summary { cursor: pointer; font-weight: 700; color: #B3261E; } .sos[open] summary { margin-bottom: 4px; }
     .sos b { display: block; font: 700 1.15rem/1.15 var(--display); } .sos ul { list-style: none; padding: 0; margin: 8px 0 0; } .sos li { margin: 4px 0; }
     .chips .chip[hidden], .sos li[hidden] { display: none; }
     .sos li.sc { margin: 10px 0 2px; font-weight: 700; color: var(--muted); font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; }
@@ -131,15 +133,16 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     <p class="crumb"><a href="${HUB}">Гид</a> · Другие сервисы</p>
     <h1>Ветклиники Кипра</h1>
     <p class="lead">${list.length} ${word(list.length)} по районам: часы, экстренные линии, выезд на дом и что пишут владельцы животных в отзывах Google.</p>
-    <div class="sos"><b>Если срочно ночью или в выходной</b><ul>${CITIES.filter(([c]) => sosList.some((v) => v.city === c)).map(([c, ct]) => `<li class="sc" data-city="${c}">${esc(ct)}</li>${sosList.filter((v) => v.city === c).map((v) => `<li data-city="${c}"><a href="tel:${th(v.emergency_phone)}">${esc(v.emergency_phone.replace(/\s*\(.*\)/, ''))}</a> · <a href="${IDX}${v.slug}/" style="color:inherit;font-weight:600;white-space:normal">${esc(v.name.replace(/\s*\(.*\)$/, ''))}</a>${/\(.*\)/.test(v.emergency_phone) ? ` <small style="color:var(--muted)">${esc(v.emergency_phone.match(/\((.*)\)/)[1])}</small>` : ''}</li>`).join('')}`).join('')}</ul></div>
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => ccounts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${ccounts[c]}</small></button>`).join('')}
     </div>
-    <div class="chips" role="group" aria-label="Район" id="zones">${ZONES.filter(([z]) => counts[z]).map(([z, t, , c]) => `
-      <button class="chip" type="button" data-zone="${z}" data-zc="${c}" aria-pressed="false" hidden>${esc(t)} <small>${counts[z]}</small></button>`).join('')}
+    <div class="vrow">
+      <label class="sel"><span>Район</span><select id="f-zone" disabled><option value="">Сначала выберите город</option></select></label>
+      <button class="chip" id="f-open" type="button" aria-pressed="false">Открыто сейчас <small id="n-open"></small></button>
     </div>
-    <div class="chips" role="group" aria-label="Время"><button class="chip" id="f-open" type="button" aria-pressed="false">Открыто сейчас <small id="n-open"></small></button></div>
+    <script>var VZ = ${JSON.stringify(ZONES.filter(([z]) => counts[z]).map(([z, t, , c]) => [z, t, c, counts[z]]))};</script>
+    <details class="sos"><summary>Срочно? Экстренные номера</summary><ul>${CITIES.filter(([c]) => sosList.some((v) => v.city === c)).map(([c, ct]) => `<li class="sc" data-city="${c}">${esc(ct)}</li>${sosList.filter((v) => v.city === c).map((v) => `<li data-city="${c}"><a href="tel:${th(v.emergency_phone)}">${esc(v.emergency_phone.replace(/\s*\(.*\)/, ''))}</a> · <a href="${IDX}${v.slug}/" style="color:inherit;font-weight:600;white-space:normal">${esc(v.name.replace(/\s*\(.*\)$/, ''))}</a>${/\(.*\)/.test(v.emergency_phone) ? ` <small style="color:var(--muted)">${esc(v.emergency_phone.match(/\((.*)\)/)[1])}</small>` : ''}</li>`).join('')}`).join('')}</ul></details>
     <p class="found"><span id="found" aria-live="polite">${list.length} ${word(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
@@ -154,7 +157,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   ${si.foot}
 </div>
 <script>(function () {
-  var cc = document.querySelectorAll('.chips .chip[data-city]'), zc = document.querySelectorAll('.chips .chip[data-zone]'), ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
+  var cc = document.querySelectorAll('.chips .chip[data-city]'), zs = document.getElementById('f-zone'), zcity = null, ob = document.getElementById('f-open'), no = document.getElementById('n-open'), items = document.querySelectorAll('#sl li'), found = document.getElementById('found'),
     reset = document.getElementById('f-reset'), eo = document.getElementById('empty-open'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
   var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
   p.forEach(function (x) { P[x.type] = x.value; });
@@ -167,13 +170,14 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     items.forEach(function (li) { var v = (!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && (!st.open || li.dataset.open === '1'); li.hidden = !v; if (v) n++; });
     cc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
     document.querySelectorAll('.sos li').forEach(function (li) { li.hidden = !!st.city && li.dataset.city !== st.city; });
-    zc.forEach(function (b) { b.hidden = !st.city || b.dataset.zc !== st.city; b.setAttribute('aria-pressed', String(b.dataset.zone === st.zone)); });
+    if (zcity !== st.city) { zcity = st.city; zs.innerHTML = st.city ? '<option value="">Все районы</option>' + VZ.filter(function (z) { return z[2] === st.city; }).map(function (z) { return '<option value="' + z[0] + '">' + z[1] + ' (' + z[3] + ')</option>'; }).join('') : '<option value="">Сначала выберите город</option>'; zs.disabled = !st.city; }
+    zs.value = st.zone; zs.classList.toggle('on', !!st.zone);
     var no2 = 0; items.forEach(function (li) { if ((!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && li.dataset.open === '1') no2++; }); no.textContent = no2;
     found.textContent = n + ' ' + w(n); empty.hidden = n > 0 || st.open; eo.hidden = n > 0 || !st.open; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
     if (push) { var q = new URLSearchParams(); if (st.city) q.set('city', st.city); if (st.zone) q.set('zone', st.zone); if (st.open) q.set('open', '1'); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
   cc.forEach(function (b) { b.addEventListener('click', function () { st.city = b.getAttribute('aria-pressed') === 'true' && b.dataset.city ? '' : b.dataset.city; st.zone = ''; apply(true); }); });
-  zc.forEach(function (b) { b.addEventListener('click', function () { st.zone = b.getAttribute('aria-pressed') === 'true' ? '' : b.dataset.zone; apply(true); }); });
+  zs.addEventListener('change', function () { st.zone = zs.value; apply(true); });
   ob.addEventListener('click', function () { st.open = !st.open; apply(true); });
   reset.addEventListener('click', function () { st.city = ''; st.zone = ''; st.open = false; apply(true); });
   var q = new URLSearchParams(location.search); st.city = q.get('city') || ''; st.zone = q.get('zone') || ''; st.open = q.get('open') === '1'; apply(false);
