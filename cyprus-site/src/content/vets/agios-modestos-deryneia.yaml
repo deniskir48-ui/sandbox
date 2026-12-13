@@ -1,0 +1,17 @@
+name: Agios Modestos Veterinary Clinic, Дериния
+status: published
+city: famagusta
+zone: f_villages
+district: Дериния
+address: Stadiou 51, Deryneia 5380
+phone: +357 23 824321, +357 99 622747
+hours: Часы уточняйте по телефону
+google:
+  rating: 4.8
+  reviews: 5
+  checked: false
+reviews_summary: 'Небольшая клиника в центре Деринии: вакцинация, чипирование и базовая терапия.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

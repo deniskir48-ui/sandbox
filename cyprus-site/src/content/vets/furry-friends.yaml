@@ -1,0 +1,23 @@
+name: Furry Friends Veterinary Clinic
+status: published
+city: famagusta
+zone: f_paralimni
+district: Паралимни
+address: 249 Protaras Avenue, Paralimni 5291
+phone: +357 23 744494
+email: info@furryfriends.com.cy
+website: https://furryfriends.com.cy/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–13:00, Вс выходной
+flags:
+- grooming
+google:
+  rating: 4.9
+  reviews: 257
+  checked: false
+reviews_summary: Больше всего отзывов в районе. Клинику основал доктор Панайотис Цуккас, работавший в ветеринарных госпиталях Великобритании. Цифровой рентген, УЗИ, своя лаборатория, хирургия мягких тканей,
+  стоматология и груминг.
+sources:
+- https://furryfriends.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

@@ -1,0 +1,19 @@
+name: Adamos Zartilas Veterinary Clinic (Pet Priority Medical Care)
+status: published
+city: famagusta
+zone: f_napa
+district: Сотира
+address: Georgiou Griva Digeni 31, Sotira 5390
+phone: +357 23 828882, +357 99 715852
+hours: Пн–Пт 09:00–19:00, Сб 09:00–13:00, Вс выходной
+google:
+  rating: 4.8
+  reviews: 105
+  checked: false
+reviews_summary: Ближайшая ветклиника к западной части Айя-Напы, Айя-Фекле и Сотире; её регулярно советуют местные волонтёры.
+sources:
+- https://facebook.com/sotiraveterinaryclinic
+social: https://facebook.com/sotiraveterinaryclinic
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

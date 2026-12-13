@@ -1,0 +1,23 @@
+name: Tasos Kefalas Veterinary Center
+status: published
+city: famagusta
+zone: f_paralimni
+district: Паралимни
+address: 1st April Avenue 131, Paralimni 5280
+phone: +357 23 741800
+emergency_phone: +357 99 477775
+email: tasosvet@cytanet.com.cy
+hours: Пн–Пт 09:00–19:00, Сб 09:00–13:00, Вс выходной; экстренная линия 24/7
+flags:
+- h24
+- home
+google:
+  rating: 4.9
+  reviews: 131
+  checked: false
+reviews_summary: 'Старейший ветцентр района, работает с 2000 года: пять врачей и три ассистента. Хвалят опыт доктора Тасоса и Марии Кефалас, деликатный подход к сложным и возрастным пациентам, выезд на
+  дом в экстренных случаях и SMS-напоминания о прививках и обработках.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: false
+verified_at: '2026-12-13'

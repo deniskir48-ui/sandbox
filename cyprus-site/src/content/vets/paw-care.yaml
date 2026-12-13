@@ -1,0 +1,26 @@
+name: Paw Care Veterinary Clinic
+status: published
+city: famagusta
+zone: f_paralimni
+district: Паралимни
+address: Cheimaras 4, Paralimni 5285
+phone: +357 23 816060
+emergency_phone: +357 97 736060
+email: info@pawcarevet.com.cy
+website: https://pawcarevet.com.cy/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной
+flags:
+- hospital
+- grooming
+- hotel
+google:
+  rating: 4.9
+  reviews: 189
+  checked: false
+reviews_summary: 'Большая клиника: шесть ветеринаров, медсестра и грумер. Владельцы отмечают чистоту, спокойную обстановку без спешки и прозрачные цены; есть отдельные зоны ожидания и стационары для кошек
+  и собак, гостиница для кошек и онлайн-запись.'
+sources:
+- https://pawcarevet.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+site_checked: true
+verified_at: '2026-12-13'
