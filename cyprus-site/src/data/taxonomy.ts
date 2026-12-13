@@ -86,8 +86,9 @@ export const SECTIONS: Section[] = [
   {
     slug: 'other',
     title: 'Другие сервисы',
-    intro: 'Спорт и фитнес, магазины, цветы и другое.',
+    intro: 'Ветклиники, спорт и фитнес, магазины, цветы и другое.',
     categories: [
+      { slug: 'vets', title: 'Ветклиники', sourceCategories: [] },
       { slug: 'sport', title: 'Спорт и фитнес', sourceCategories: ['Спорт и фитнес', 'Спорт и досуг'] },
       { slug: 'shops', title: 'Магазины', sourceCategories: ['Магазины'] },
       { slug: 'flowers', title: 'Цветы и подарки', sourceCategories: ['Цветы и подарки'] },

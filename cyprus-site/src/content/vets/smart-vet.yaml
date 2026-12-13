@@ -1,0 +1,21 @@
+name: Smart Vet Hub & Mobile Services
+status: published
+zone: center
+district: Меса Гитония
+address: Agias Zonis 26, Mesa Geitonia, Limassol 4003
+phone: +357 70 000820
+social: https://www.instagram.com/smartvet_mobserv
+hours: Пн–Пт 09:00–18:00, Сб 09:00–13:00, Вс выходной
+flags:
+- home
+google:
+  rating: 4.6
+  reviews: 91
+  checked: false
+reviews_summary: Современная клиника с выездом врача на дом. Отмечают доктора Ангелу за бережное отношение к пожилым животным и кошкам со стрессом, чистоту и готовность помочь в сложной ситуации даже в
+  выходные.
+sources:
+- https://www.instagram.com/smartvet_mobserv
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

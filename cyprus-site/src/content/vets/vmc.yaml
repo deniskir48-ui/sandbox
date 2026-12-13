@@ -1,0 +1,16 @@
+name: Veterinary Medical Center (VMC)
+status: published
+zone: west
+district: Като Полемидия
+address: Vasilissis Sofias 18C, Kato Polemidia, Limassol 4150
+phone: +357 25 250035
+hours: Пн–Пт 09:00–18:30, Сб 09:00–13:00, Вс выходной
+google:
+  rating: 4.7
+  reviews: 100
+  checked: false
+reviews_summary: Выделяют врачей за глубокую диагностику, спокойную атмосферу без стресса для животных и готовность разобраться в хронических случаях, где в других местах не могли поставить диагноз.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

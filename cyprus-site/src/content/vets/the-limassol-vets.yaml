@@ -1,0 +1,21 @@
+name: The Limassol Vets
+status: published
+zone: west
+district: Ипсонас
+address: Agiou Georgiou 45, Ypsonas, Limassol 4188
+phone: +357 25 352040
+email: info@thelimassolvets.com
+website: https://thelimassolvets.com/
+hours: Пн, Вт, Чт, Пт 09:00–13:00, 16:00–19:00; Ср, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.8
+  reviews: 156
+  checked: false
+reviews_summary: Современный центр с лабораторией, рентгеном и хирургией, включая ортопедию и офтальмологию. Хвалят профессионализм врачей, работу не только с собаками и кошками, но и с кроликами, и просторную
+  парковку.
+sources:
+- https://thelimassolvets.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+services: Хирургия (мягкие ткани, офтальмология, ортопедия), своя лаборатория, рентген. Приём по записи

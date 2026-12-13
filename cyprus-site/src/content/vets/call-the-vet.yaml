@@ -1,0 +1,22 @@
+name: Call the Vet (Dr. Malvina Hadjiantona)
+status: published
+zone: mobile
+district: Выезд по Лимассолу
+address: Выезд на дом по Лимассолу и окрестностям
+phone: +357 97 875336
+website: https://callthevet.cy/
+flags:
+- home
+google:
+  rating: 5.0
+  reviews: 10
+  checked: false
+reviews_summary: Для животных, которые тяжело переносят поездки и переноски. Отмечают, что врач приезжает быстро, в экстренных случаях за 15–20 минут, мягко проводит осмотр, вакцинацию и забор анализов
+  дома.
+sources:
+- https://callthevet.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+email: info@callthevet.cy
+services: Осмотр и консультация на дому, вакцинация и профилактика, анализы крови и мочи. Можно записаться на онлайн-консультацию

@@ -1,0 +1,18 @@
+name: Healthy Paws Veterinary Services
+status: published
+zone: east
+district: Гермасойя
+address: Agias Paraskevis 44, Shop 3, Germasogeia, Limassol 4044
+phone: +357 25 103325
+website: https://healthypawscy.com/
+hours: Пн, Вт, Чт, Пт 08:30–13:00, 15:00–18:30; Ср 08:30–16:00; Сб, Вс выходной
+google:
+  rating: 4.9
+  reviews: 91
+  checked: false
+reviews_summary: Одна из самых популярных клиник Гермасойи. Хвалят профессионализм доктора Кристины Трасивулу, прозрачные цены, ветеринарные диеты в продаже и приём приглашённого кардиолога из Никосии.
+sources:
+- https://healthypawscy.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

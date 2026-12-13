@@ -1249,6 +1249,8 @@ const rentalsLive = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc
 // Бани и SPA (WEB-116, DEC-W113).
 const { buildSpa } = await import('./build-spa.mjs');
 const spaLive = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+const { buildVets } = await import('./build-vets.mjs');
+const vetsLive = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 // Глэмпинги и юрты (DEC-W114).
 const { buildGlamping } = await import('./build-glamping.mjs');
 const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
@@ -1257,7 +1259,7 @@ const { buildCamps } = await import('./build-camps.mjs');
 const campsLive = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const { buildTruck } = await import('./build-truck.mjs');
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive } });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive, ...vetsLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
 // Главные события афиши на английском (WEB-130): src/content/events-en/<событие>.yaml — переведённые название, текст и поля.

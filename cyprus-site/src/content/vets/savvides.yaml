@@ -1,0 +1,19 @@
+name: Veterinary Clinic Dr. Haris Savvides
+status: published
+zone: center
+district: Центр
+address: Thesalonikis 32, Limassol 3025
+phone: +357 25 254141, +357 25 366302, +357 99 436303
+social: https://www.facebook.com/profile.php?id=100050141933973
+hours: Пн, Вт, Чт, Пт 09:00–13:00, 16:00–19:00; Ср, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.9
+  reviews: 78
+  checked: false
+reviews_summary: Отмечают деликатное обращение с возрастными и тревожными животными, точные диагнозы без лишних назначений и поддержку в период восстановления после операций, а также хорошее отношение к
+  бездомным животным.
+sources:
+- https://www.facebook.com/profile.php?id=100050141933973
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

@@ -1,0 +1,19 @@
+name: C. Vasiadou hosPETal Vet Clinic
+status: published
+zone: center
+district: Центр
+address: Agias Filaxeos 80, Limassol 3025
+phone: +357 25 253939, +357 99 911579
+social: https://www.facebook.com/CVasiadou-hosPETal-Vet-Clinic-104008528131726
+hours: Пн, Вт, Чт, Пт 09:00–18:00; Ср, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.9
+  reviews: 76
+  checked: false
+reviews_summary: 'Клиника доктора Кристины Васиаду: стабильно высокие оценки за сильную хирургию, точную раннюю диагностику и подробные разъяснения для владельцев. Подчёркивают чистоту, спокойную атмосферу
+  и вовлечённость команды в нестандартных случаях.'
+sources:
+- https://www.facebook.com/CVasiadou-hosPETal-Vet-Clinic-104008528131726
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

@@ -1,0 +1,16 @@
+name: Pet Center
+status: published
+zone: center
+district: Меса Гитония
+address: Mesa Geitonia, Limassol 4000
+phone: +357 25 310792
+hours: Пн–Ср, Пт 09:00–13:00, 15:30–19:00; Чт, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 32
+  checked: false
+reviews_summary: Выделяют доктора Мариоса за внимание к деталям, отзывчивость и помощь не только домашним питомцам, но и волонтёрам, спасающим уличных кошек.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

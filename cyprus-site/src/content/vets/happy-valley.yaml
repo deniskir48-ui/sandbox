@@ -1,0 +1,27 @@
+name: Happy Valley Veterinary Clinic & Pet Hotel
+status: published
+zone: west
+district: Эрими
+address: Konstantinou Kavafi 9, Erimi, Limassol 4630
+phone: +357 25 821750
+email: info@happyvalley.com.cy
+website: https://www.happyvalley.com.cy/
+hours: Пн–Пт 09:00–13:00, 15:00–18:00; Сб 09:00–13:00; Вс 10:00–12:00
+flags:
+- sunday
+- russian
+- hospital
+- grooming
+- hotel
+google:
+  rating: 4.2
+  reviews: 49
+  checked: false
+reviews_summary: Ветклиника и большая зоогостиница в Эрими. Хвалят доктора Джорджию Лампру за ежедневные отчёты при стационарном лечении, спокойную загородную обстановку и удобство совмещать лечение с передержкой.
+sources:
+- https://www.happyvalley.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+services: Стационар, лаборатория, диагностика, ортопедическая и мягкотканная хирургия, стоматология, дерматология, офтальмология; зоогостиница, груминг, зоомагазин
+languages: английский, греческий, русский, чешский

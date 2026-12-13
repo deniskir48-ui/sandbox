@@ -1,0 +1,18 @@
+name: VetCure Veterinary Clinic
+status: published
+zone: center
+district: Центр
+address: Aisopou 1, Limassol 3100
+phone: +357 25 251323
+social: https://www.facebook.com/vetcurevetclinic
+hours: Пн–Пт 08:30–13:00, 16:00–19:00; Сб 08:30–13:00; Вс выходной
+google:
+  rating: 4.7
+  reviews: 157
+  checked: false
+reviews_summary: Постоянные клиенты, многие больше 10 лет, хвалят врачей Константиноса и Теодору за терпеливый сбор анамнеза, быстрый приём при травмах и понятные инструкции по уходу дома.
+sources:
+- https://www.facebook.com/vetcurevetclinic
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

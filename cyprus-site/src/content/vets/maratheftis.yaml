@@ -1,0 +1,16 @@
+name: Veterinary Clinic Dr. Akis Maratheftis
+status: published
+zone: center
+district: Центр
+address: Vasileos Konstantinou 83A, Ourania Court, Limassol 3077
+phone: +357 25 736147, +357 99 672673
+hours: Пн, Вт, Чт, Пт 08:00–13:00, 16:00–18:30; Ср 08:00–13:30; Сб 08:00–13:00; Вс выходной
+google:
+  rating: 4.7
+  reviews: 83
+  checked: false
+reviews_summary: Давно работающая районная клиника с постоянными клиентами. Выделяют опыт доктора Акиса в спасении животных в критических состояниях, доброжелательный ресепшен и тёплое отношение к питомцам.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

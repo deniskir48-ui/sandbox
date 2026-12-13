@@ -1,0 +1,24 @@
+name: Veterinary Clinic Pelekanis
+status: published
+zone: west
+district: Эпископи
+address: Kremastis Rodou 38, Episkopi, Limassol
+phone: +357 25 933555
+website: https://www.pelekanisvetclinic.com/en/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной; номер 24h для срочных случаев
+google:
+  rating: 4.9
+  reviews: 250
+  checked: false
+reviews_summary: Одна из самых высокооценённых клиник западного пригорода. Отмечают сильную диагностику, честность врачей без ненужных анализов, качественную хирургию и реабилитацию, гуманное отношение
+  к бездомным животным.
+sources:
+- https://www.pelekanisvetclinic.com/en/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+emergency_phone: +357 99 150823
+flags:
+- h24
+- grooming
+services: Вакцинация, стоматология, хирургия, КТ (есть радиолог), груминг, зоомагазин. У сайта есть русская версия

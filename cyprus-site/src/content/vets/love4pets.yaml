@@ -1,0 +1,23 @@
+name: Love4Pets Veterinary Clinic
+status: published
+zone: center
+district: Центр
+address: Omonoias 26, Limassol 3052
+phone: +357 70 009082
+website: https://www.love4petsclinic.com/
+hours: Пн–Пт 09:00–19:00; Сб, Вс выходной
+google:
+  rating: 4.7
+  reviews: 97
+  checked: false
+reviews_summary: Хвалят доктора Димитру и команду за честный подход без лишних процедур, внимательность при офтальмологических и терапевтических проблемах и готовность оставаться на связи с владельцами.
+sources:
+- https://www.love4petsclinic.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+email: love4pets@cytanet.com.cy
+flags:
+- exotic
+- hospital
+services: Приём только по записи. Собаки, кошки, кролики, черепахи, морские свинки; отдельный стационар для собак и кошек

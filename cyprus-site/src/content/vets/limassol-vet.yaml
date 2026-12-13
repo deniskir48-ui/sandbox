@@ -1,0 +1,23 @@
+name: Limassol Veterinary Clinic (Dr. Markos Ktori)
+status: published
+zone: west
+district: Като Полемидия
+address: Katsantonaion 21, Kato Polemidia, Limassol 4154
+phone: +357 25 338877
+email: info@limassolvet.com
+website: https://www.limassolvet.com/
+hours: Пн–Пт 08:30–19:00, Сб 08:30–14:00, Вс выходной; экстренная помощь по звонку 24/7
+flags:
+- h24
+- grooming
+google:
+  rating: 4.4
+  reviews: 126
+  checked: false
+reviews_summary: Крупная клиника с пятью ветеринарами и грумером, рядом с развязкой Полемидии. Особенно хвалят доктора Маркоса Ктори за ортопедическую и мягкотканную хирургию и внимательное сопровождение
+  после операций.
+sources:
+- https://www.limassolvet.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

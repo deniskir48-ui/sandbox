@@ -1,0 +1,16 @@
+name: AKIRAVET Veterinary Clinic
+status: published
+zone: east
+district: Гермасойя
+address: Georgiou A' 73, Germasogeia, Limassol 4047
+phone: +357 25 710701
+hours: Пн, Вт, Чт, Пт 08:00–13:00, 15:00–18:00; Ср, Сб 08:00–13:00; Вс выходной
+google:
+  rating: 4.9
+  reviews: 37
+  checked: false
+reviews_summary: Выделяют доктора Нину как сильного диагноста, который быстро ставит точный диагноз и умеет успокоить животное; отмечают быструю запись и умеренные цены.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

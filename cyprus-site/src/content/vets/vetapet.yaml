@@ -1,0 +1,17 @@
+name: VETAPET Veterinary Clinic
+status: published
+zone: east
+district: Потамос Гермасойяс
+address: Georgiou A' 107, Potamos Germasogeias, Limassol 4048
+phone: +357 25 522523
+hours: Пн, Вт, Чт, Пт 08:30–17:30; Ср, Сб 08:30–13:00; Вс выходной
+google:
+  rating: 3.9
+  reviews: 82
+  checked: false
+reviews_summary: Клиника и зоомагазин в туристической зоне Гермасойи, удобно без машины. Хвалят ассортимент, вакцинацию и стерилизацию; в критических отзывах жалуются, что дверь бывала закрыта в рабочие
+  часы, поэтому лучше звонить заранее.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

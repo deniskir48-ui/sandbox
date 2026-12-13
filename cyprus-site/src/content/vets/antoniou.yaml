@@ -1,0 +1,16 @@
+name: Veterinary Clinic Dr. Andreas Antoniou
+status: published
+zone: west
+district: Колосси
+address: Agias Marinas 4, Kolossi, Limassol 4632
+phone: +357 99 725411
+hours: Пн–Пт 08:30–13:00, 15:00–18:30; Сб 08:30–13:00; Вс выходной
+google:
+  rating: 4.4
+  reviews: 13
+  checked: false
+reviews_summary: Удобный вариант для Колосси, Эрими и Эпископи. Хвалят доктора Андреаса и ассистента за чистоту, внимательное лечение дерматологических проблем, в том числе у сфинксов, и поддержку владельцев.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

@@ -1,0 +1,16 @@
+name: Blue Cross Vet Clinic
+status: published
+zone: west
+district: Като Полемидия
+address: Marilena Residence, Agaristis 5, Kato Polemidia, Limassol 4154
+phone: +357 25 570444
+hours: Пн, Вт, Чт, Пт 08:30–13:00, 15:30–19:00; Ср 08:30–13:30; Сб 09:00–13:30; Вс выходной
+google:
+  rating: 4.7
+  reviews: 55
+  checked: false
+reviews_summary: Отмечают справедливые цены, готовность принять без записи в срочной ситуации и подробные рекомендации по уходу после операций.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

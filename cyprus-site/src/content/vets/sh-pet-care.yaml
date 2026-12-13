@@ -1,0 +1,28 @@
+name: Small Animal Hospital (SH Pet Care)
+status: published
+zone: center
+district: Меса Гитония
+address: Lesvou 5, Halkoutsa, Limassol 3096
+phone: +357 25 724437, +357 25 728902
+emergency_phone: +357 99 664080
+email: info@shpetcare.com
+website: https://shpetcare.com/
+hours: Пн–Пт 08:00–23:00, Сб 08:00–18:00, Вс 10:00–18:00; после закрытия экстренная линия 24/7
+flags:
+- h24
+- sunday
+- hospital
+- grooming
+- hotel
+google:
+  rating: 4.6
+  reviews: 809
+  checked: false
+reviews_summary: Крупнейший и наиболее технически оснащённый ветеринарный госпиталь Лимассола с несколькими узкими специалистами, включая работу с птицами и экзотическими животными. Владельцы особенно хвалят
+  готовность принять ночью в экстренной ситуации, реанимацию и сложную хирургию; в отдельных отзывах отмечают, что качество приёма зависит от дежурного врача.
+sources:
+- https://shpetcare.com/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+services: 6 ветеринаров, экстренная помощь, диагностика и хирургия, груминг, передержка собак и кошек, документы для перевозки животных

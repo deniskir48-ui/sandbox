@@ -1,0 +1,16 @@
+name: S.P VETHEALTH Clinic
+status: published
+zone: east
+district: Парекклисия
+address: Gianni Kranidioti 20, Parekklisia, Limassol 4520
+phone: +357 25 584800
+hours: Пн–Ср, Пт 09:00–13:00, 15:30–19:00; Чт, Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.3
+  reviews: 44
+  checked: false
+reviews_summary: Основная клиника для восточных деревень (Парекклисия, Пиргос, Монагрулли). Хвалят быструю помощь при травмах, чистоту, парковку и фото- и видеоотчёты врача при ночном стационаре.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

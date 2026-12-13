@@ -1,0 +1,18 @@
+name: C. Constantinou Veterinary Clinic
+status: published
+zone: west
+district: Ипсонас
+address: Agiou Georgiou 28, Ypsonas, Limassol 4188
+phone: +357 25 393418, +357 99 636526
+hours: Пн–Пт 08:00–19:00, Сб 08:00–14:00, Вс выходной
+flags:
+- exotic
+google:
+  rating: 4.0
+  reviews: 85
+  checked: false
+reviews_summary: Отмечают график без дневного перерыва в будни, разумные цены и успешное лечение не только собак и кошек, но и декоративных кроликов.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

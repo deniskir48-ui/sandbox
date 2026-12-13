@@ -1,0 +1,16 @@
+name: Animal House Vet Clinic
+status: published
+zone: east
+district: Гермасойя
+address: Spyrou Kyprianou 58, Germasogeia, Limassol 4042
+phone: +357 25 822001
+hours: Пн–Пт 08:30–19:00, Сб 09:00–13:00, Вс выходной
+google:
+  rating: 4.6
+  reviews: 24
+  checked: false
+reviews_summary: Светлая современная клиника с парковкой. Отмечают слаженную работу врачей при острых состояниях, готовность проконсультировать поздно и бережное отношение к животным.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

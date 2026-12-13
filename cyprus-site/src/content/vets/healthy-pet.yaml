@@ -1,0 +1,29 @@
+name: Healthy Pet Veterinary Clinic
+status: published
+zone: east
+district: Агиос Афанасиос
+address: Katinas Paxinou 66, Agios Athanasios, Limassol 4105
+phone: +357 25 101352
+email: vetdr2000cy@gmail.com
+website: http://www.healthypetcy.com/
+social: http://www.facebook.com/HealthyPetLimassol
+hours: Пн, Вт, Чт, Пт 08:30–13:30, 15:00–19:00; Ср 08:30–15:00; Сб 09:00–15:00; Вс выходной
+flags:
+- russian
+- grooming
+- rehab
+google:
+  rating: 4.8
+  reviews: 36
+  checked: false
+reviews_summary: Доктор Августинос Теодору говорит на греческом, английском и русском, занимается также физиотерапией и реабилитацией (лазер, ультразвук, гидротерапия). Хвалят обновлённое помещение, груминг,
+  выезд на дом и чуткость врача в сложных случаях.
+sources:
+- http://www.healthypetcy.com/
+- http://www.facebook.com/HealthyPetLimassol
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: true
+services: 'Физиотерапия и иглоукалывание, гидротерапия, лаборатория, цифровой рентген, УЗИ, эндоскопия, ортопедическая и мягкотканная хирургия, дерматология, груминг, зоомагазин. Отдельно работает мобильный
+  ветврач (Dr. House): +357 95 952663'
+languages: русский, греческий, английский

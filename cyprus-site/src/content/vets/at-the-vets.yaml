@@ -1,0 +1,18 @@
+name: At The Vets
+status: published
+zone: center
+district: Меса Гитония
+address: Markou Eugenikou 10, Mesa Geitonia, Limassol 4002
+phone: +357 25 722120
+social: https://www.facebook.com/atthevetsveterinaryclinic/
+hours: Пн–Пт 09:30–13:00, 16:30–19:00; Сб 09:30–13:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 29
+  checked: false
+reviews_summary: 'Камерная клиника: хвалят врачей за эмпатию, быструю помощь в экстренных случаях, разумные цены и спокойное объяснение всех этапов лечения.'
+sources:
+- https://www.facebook.com/atthevetsveterinaryclinic/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

@@ -1,0 +1,16 @@
+name: Pawsitive Animal Care Vet Clinic
+status: published
+zone: west
+district: Като Полемидия
+address: Spyrou Kyprianou Ave 45, Kato Polemidia, Limassol 4154
+phone: +357 25 011611
+hours: Пн, Вт, Чт, Пт 09:00–19:00; Ср, Сб 09:00–13:30; Вс выходной
+google:
+  rating: 4.9
+  reviews: 102
+  checked: false
+reviews_summary: 'Клиника доктора Алики: тёплая атмосфера, бесплатная парковка, аккуратная стоматология и помощь волонтёрам с уличными кошками, вплоть до переносок напрокат.'
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

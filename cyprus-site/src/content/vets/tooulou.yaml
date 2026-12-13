@@ -1,0 +1,16 @@
+name: Dr. Despo Tooulou Vet Clinic
+status: published
+zone: east
+district: Агиос Афанасиос
+address: Charalambou Evagorou 48, Agios Athanasios, Limassol 4107
+phone: +357 25 552001
+hours: Пн, Вт, Чт, Пт 08:30–18:00; Ср 08:30–13:00; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 87
+  checked: false
+reviews_summary: Все отзывы в Google с максимальной оценкой. Клиенты приезжают даже из других городов на офтальмологические осмотры и сложные операции у котят, отмечают отсутствие спешки и заботу персонала.
+sources: []
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false

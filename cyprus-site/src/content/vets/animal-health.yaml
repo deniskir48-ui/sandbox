@@ -1,0 +1,24 @@
+name: Animal Health Veterinary Clinic
+status: published
+zone: center
+district: Центр
+address: Georgiou Griva Digeni 130, Limassol 3101
+phone: +357 25 583334
+emergency_phone: +357 99 232023
+email: info@animalhealth.com.cy
+website: https://www.animalhealth.com.cy/
+hours: Пн–Пт 09:00–19:00, Сб 09:00–14:00, Вс выходной; стационар и экстренная линия 24/7
+flags:
+- h24
+- hospital
+google:
+  rating: 4.5
+  reviews: 400
+  checked: false
+reviews_summary: Один из старейших ветеринарных центров на Кипре. Отмечают большой клинический опыт врачей (в частности, доктора Мариноса Николау), УЗИ и собственную лабораторию, быструю очередь и внимательное
+  ведение тяжёлых инфекционных и послеоперационных случаев.
+sources:
+- https://www.animalhealth.com.cy/
+data_source: Сводка Gemini по Google Картам, прислал владелец 13.12.2026
+verified_at: '2026-12-13'
+site_checked: false
