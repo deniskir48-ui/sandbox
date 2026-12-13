@@ -1,0 +1,18 @@
+# week-import
+# Строка 205 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Новогодний женский круг"
+status: published
+type: festival
+priority: 4
+date: "2026-12-20"
+time: "18:00"
+city: "Лимассол"
+venue: "Aleph"
+summary: "Предновогодняя встреча для женщин в пространстве Aleph."
+price: "€50"
+ticket_url: "https://cypruseventsmap.com/events/novogodnii-zhenskii-krug-vremya-nastoyashchikh-zhelanii/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/novogodnii-zhenskii-krug-vremya-nastoyashchikh-zhelanii/"
+tags: [christmas, christmas-other]

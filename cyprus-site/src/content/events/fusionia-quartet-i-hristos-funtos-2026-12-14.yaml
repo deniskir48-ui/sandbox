@@ -1,0 +1,17 @@
+# week-import
+# Строка 83 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · fusioniaquartet.com
+title: "Fusionia Quartet и Христос Фунтос"
+status: published
+type: concert
+priority: 3
+date: "2026-12-14"
+time: "20:30"
+city: "Никосия"
+venue: "Pallas Theatre"
+summary: "Струнный квартет и пианист сыграют квинтеты и впервые представят «Румынскую сюиту»."
+price: "€15–35"
+ticket_url: "https://www.fusioniaquartet.com/event-details/nicosia-fusionia-string-quartet-meets-christos-fountos"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.fusioniaquartet.com/event-details/nicosia-fusionia-string-quartet-meets-christos-fountos"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 58 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Forest Hike from Platania"
+status: published
+type: tour
+priority: 2
+date: "2026-12-20"
+time: "10:30"
+city: "Платания"
+venue: "зона для пикников"
+summary: "Лесной маршрут с крутым подъёмом к Мнимата Пископон и возвращением тем же путём."
+end_time: "14:00"
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/forest-hike-from-platania/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/forest-hike-from-platania/"

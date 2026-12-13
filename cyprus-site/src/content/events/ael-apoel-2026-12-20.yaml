@@ -1,0 +1,17 @@
+# week-import
+# Строка 107 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "АЕЛ — АПОЭЛ"
+status: published
+type: sport
+priority: 3
+date: "2026-12-20"
+time: "19:00"
+city: "Лимассол"
+venue: "Alphamega Stadium"
+summary: "Матч кипрской футбольной лиги между клубами Лимассола и Никосии."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/ael-limassol-vs-apoel-cyprus-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/ael-limassol-vs-apoel-cyprus-league/"

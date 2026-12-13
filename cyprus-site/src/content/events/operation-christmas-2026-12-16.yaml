@@ -1,0 +1,18 @@
+# week-import
+# Строка 215 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Operation Christmas"
+status: published
+type: kids
+priority: 4
+date: "2026-12-16"
+time: "19:00"
+city: "Никосия"
+venue: "PASYDY Theatre"
+summary: "Семейный спектакль о загадочном исчезновении праздничных украшений."
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/operation-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/operation-christmas/"
+tags: [christmas, christmas-other]

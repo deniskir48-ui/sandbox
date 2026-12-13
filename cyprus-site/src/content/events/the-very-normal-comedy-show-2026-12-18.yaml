@@ -1,0 +1,17 @@
+# week-import
+# Строка 132 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "The Very Normal Comedy Show"
+status: published
+type: standup
+priority: 3
+date: "2026-12-18"
+time: "20:00"
+city: "Лимассол"
+venue: "TGI Fridays, Marina"
+summary: "Грекоязычный стендап в марине Лимассола."
+price: "€12"
+ticket_url: "https://cypruseventsmap.com/events/the-very-normal-comedy-show-en-eteleiosa/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-very-normal-comedy-show-en-eteleiosa/"

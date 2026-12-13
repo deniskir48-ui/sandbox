@@ -1,0 +1,20 @@
+# week-import
+# Строка 116 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · visitpafos.org.cy
+# Замечание редактора: В 19:00 концерт Tradition Meets Rap. Субботний парад вынесен отдельно.
+title: "Рождество в Полисе"
+status: published
+type: festival
+priority: 3
+date: "2026-12-20"
+time: "11:00"
+city: "Полис-Хрисохус"
+venue: "рождественская деревня"
+summary: "Рождественский городок с детскими играми, танцами и мастерскими. В воскресенье вечером выступят Стефанос Пелеканис и STONE."
+end_time: "21:00"
+price: "Не указана"
+ticket_url: "https://www.visitpafos.org.cy/events/polis-chrysochous-xmas-festivities/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitpafos.org.cy/events/polis-chrysochous-xmas-festivities/"
+tags: [christmas, christmas-other]

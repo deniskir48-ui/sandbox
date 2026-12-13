@@ -1,0 +1,17 @@
+# week-import
+# Строка 241 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · artoshouse.org
+title: "Лунная соната"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-16"
+end_date: "2026-12-17"
+city: "Никосия"
+venue: "ARTos House"
+summary: "Мария Алифери прочтёт «Лунную сонату» Янниса Рицоса."
+price: "€15"
+ticket_url: "https://www.artoshouse.org/events/%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CE%BD%CE%B1%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF-%CE%BC%CE%B5-%CF%84%CE%B7-%CE%BC%CE%B1%CF%81%CE%AF%CE%B1-%CE%B1%CE%BB%CE%B9%CF%86%CE%AD%CF%81%CE%B7"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.artoshouse.org/events/%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%B1%CE%BD%CE%B1%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF-%CE%BC%CE%B5-%CF%84%CE%B7-%CE%BC%CE%B1%CF%81%CE%AF%CE%B1-%CE%B1%CE%BB%CE%B9%CF%86%CE%AD%CF%81%CE%B7"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 322 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор · Eudaimonia
+# Замечание редактора: Организатор закрыл регистрацию. Билеты на сайте распроданы.
+title: "The Festive Edition Vol. 02"
+status: published
+type: festival
+priority: 4
+date: "2026-12-20"
+time: "14:00"
+city: "Пелендри"
+venue: "Tsiakkas Winery"
+summary: "Глинтвейн, музыка и костры на горной винодельне. С 14:00 до 16:00 в стоимость включён приветственный напиток."
+end_time: "20:00"
+ticket_url: "https://www.eudaimoniaevents.com/event-details/the-festive-edition-vol-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.eudaimoniaevents.com/event-details/the-festive-edition-vol-02"
+tags: [christmas, christmas-other]

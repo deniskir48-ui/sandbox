@@ -1,0 +1,17 @@
+# week-import
+# Строка 253 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "A Pierced Stone"
+status: published
+type: talk
+priority: 4
+date: "2026-12-17"
+time: "18:30"
+city: "Никосия"
+venue: "Bank of Cyprus Cultural Foundation"
+summary: "Разговор о колониальной археологии Кипра в культурном фонде Банка Кипра."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/a-pierced-stone-how-colonial-archaeology-shaped-the-history/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-pierced-stone-how-colonial-archaeology-shaped-the-history/"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 152 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "The 39 Steps"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-18"
+end_date: "2026-12-19"
+city: "Никосия"
+venue: "Theatro Dentro"
+summary: "Четыре актёра играют больше ста ролей в шпионской комедии по мотивам фильма Хичкока."
+price: "€22"
+ticket_url: "https://soldout.com.cy/en/event/the-39-steps-theatro-lexi"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/the-39-steps-theatro-lexi"

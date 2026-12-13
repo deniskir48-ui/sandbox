@@ -1,0 +1,17 @@
+# week-import
+# Строка 90 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · ra.co
+title: "Electronica · W49"
+status: published
+type: party
+priority: 3
+date: "2026-12-19"
+time: "20:00"
+city: "Строволос"
+venue: "Warehouse 49"
+summary: "Вечер электронной музыки в Warehouse 49."
+price: "€10"
+ticket_url: "https://ra.co/events/2591258"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2591258"

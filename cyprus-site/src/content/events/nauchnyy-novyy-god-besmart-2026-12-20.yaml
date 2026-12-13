@@ -1,0 +1,20 @@
+# week-import
+# Строка 48 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+# Замечание редактора: Скидка действовала до 10 декабря.
+title: "Научный Новый год · BeSmart"
+status: published
+type: kids
+priority: 2
+date: "2026-12-20"
+time: "15:00"
+city: "Лимассол"
+venue: "BeSmart"
+summary: "Новогодняя программа с научными экспериментами для школьников."
+price: "€55"
+language: "русский"
+ticket_url: "https://soldout.com.cy/en/event/science-new-year"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/science-new-year"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 290 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Anagennisi Deryneia — Chalkanoras"
+status: published
+type: talk
+priority: 4
+date: "2026-12-19"
+time: "14:30"
+city: "Деринья"
+venue: "Anagennisi Deryneia Stadium"
+summary: "Футбольная встреча в Деринье."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/anagennisi-deryneia-vs-chalkanoras-idaliou-second-division/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/anagennisi-deryneia-vs-chalkanoras-idaliou-second-division/"

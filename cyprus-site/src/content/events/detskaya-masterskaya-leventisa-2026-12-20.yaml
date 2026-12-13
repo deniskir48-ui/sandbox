@@ -1,0 +1,17 @@
+# week-import
+# Строка 211 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Детская мастерская Левентиса"
+status: published
+type: kids
+priority: 4
+date: "2026-12-20"
+time: "11:30"
+city: "Никосия"
+venue: "A. G. Leventis Gallery"
+summary: "Творческое занятие для детей в галерее Левентиса."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/oikogeneiako-dimiourgiko-ergastiri-gia-paidia-a-creative/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/oikogeneiako-dimiourgiko-ergastiri-gia-paidia-a-creative/"

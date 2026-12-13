@@ -1,0 +1,20 @@
+# week-import
+# Строка 11 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · goethe.de
+# Замечание редактора: Регистрация по ссылке в программе.
+title: "Under One Sky · телескопы в буферной зоне"
+status: published
+type: talk
+priority: 2
+date: "2026-12-19"
+time: "17:00"
+city: "Никосия"
+venue: "Goethe-Institut, у Ledra Palace"
+summary: "Семейный фестиваль астрономии в буферной зоне. Разговоры о звёздах и световом загрязнении, при ясном небе наблюдения в телескоп."
+end_time: "21:00"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.goethe.de/ins/cy/en/ver.cfm?event_id=27404232"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.goethe.de/ins/cy/en/ver.cfm?event_id=27404232"

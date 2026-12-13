@@ -1,0 +1,17 @@
+# week-import
+# Строка 146 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "The Ladderman"
+status: published
+type: concert
+priority: 3
+date: "2026-12-17"
+time: "21:30"
+city: "Никосия"
+venue: "New Division"
+summary: "Кипрская рок-группа сыграет в баре New Division."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/the-ladderman-at-new-division/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-ladderman-at-new-division/"

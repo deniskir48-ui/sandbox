@@ -1,0 +1,19 @@
+# week-import
+# Строка 161 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: 18 декабря встречается в общей афише. В детальном расписании только 19–20.
+title: "Prozak’s Christmas Market"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Никосия"
+venue: "Prozak, Medondos 3A"
+summary: "Более 20 местных авторов представят керамику, иллюстрации, украшения, кукол и книги."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/prozak-s-xmas-market/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/prozak-s-xmas-market/"
+tags: [christmas, christmas-markets]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 216 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Christmas at Dimos Kouriou"
+status: published
+type: festival
+priority: 4
+date: "2026-12-18"
+time: "18:00"
+city: "Курион"
+venue: "Agia Foteini Square"
+summary: "Музыкальная программа муниципалитета Курион на площади Айя-Фотини."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-at-dimos-kouriou-christmas-events-megaro/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-at-dimos-kouriou-christmas-events-megaro/"
+tags: [christmas, christmas-other]

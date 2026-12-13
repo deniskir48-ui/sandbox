@@ -1,0 +1,18 @@
+# week-import
+# Строка 220 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "The Christmas Witch"
+status: published
+type: kids
+priority: 4
+date: "2026-12-19"
+time: "16:30"
+city: "Никосия"
+venue: "Wherehaus 612"
+summary: "Премьера детского спектакля Марилены Ахиллеос в постановке Praxis Theatre Group."
+price: "€10"
+ticket_url: "https://cypruseventsmap.com/events/the-christmas-witch/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-christmas-witch/"
+tags: [christmas, christmas-other]

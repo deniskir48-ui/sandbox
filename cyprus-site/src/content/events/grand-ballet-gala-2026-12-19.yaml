@@ -1,0 +1,18 @@
+# week-import
+# Строка 15 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · lefkosiayouthballet.com
+# Замечание редактора: Продажа через Ticketmaster Cyprus и ACS Courier.
+title: "Grand Ballet Gala"
+status: published
+type: theatre
+priority: 1
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Никосия"
+venue: "муниципальный театр"
+summary: "Приглашённые солисты из разных стран и Lefkosia Youth Ballet исполнят фрагменты «Лебединого озера», «Баядерки» и «Эсмеральды»."
+price: "от €20"
+ticket_url: "https://www.lefkosiayouthballet.com/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.lefkosiayouthballet.com/"

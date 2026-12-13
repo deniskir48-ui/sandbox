@@ -1,0 +1,18 @@
+# week-import
+# Строка 54 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "A Very Merry Wine Party"
+status: published
+type: food
+priority: 2
+date: "2026-12-18"
+time: "18:00"
+city: "Никосия"
+venue: "Wine and More by French Depot"
+summary: "Дегустация вин из разных стран с музыкой и закусками."
+price: "€20"
+ticket_url: "https://cypruseventsmap.com/events/a-very-merry-wine-party-an-international-wine-tasting-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-very-merry-wine-party-an-international-wine-tasting-nicosia/"
+tags: [christmas, christmas-other]

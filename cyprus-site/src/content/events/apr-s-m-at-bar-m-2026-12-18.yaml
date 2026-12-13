@@ -1,0 +1,18 @@
+# week-import
+# Строка 123 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Après-M at Bar-M"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "16:00"
+city: "Цада"
+venue: "Minthis, Bar-M"
+summary: "Вечеринка в баре курорта Minthis."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/apres-m-at-bar-m-with-dj-sets/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/apres-m-at-bar-m-with-dj-sets/"
+tags: [christmas, christmas-other]

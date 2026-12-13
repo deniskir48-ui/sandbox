@@ -1,0 +1,17 @@
+# week-import
+# Строка 19 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Русский рок. От Цоя до наших дней"
+status: published
+type: concert
+priority: 1
+date: "2026-12-17"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+summary: "Музыканты Music Hall сыграют песни «Кино», ДДТ, Земфиры, «Короля и Шута», «Би-2» и других групп."
+price: "€10"
+ticket_url: "https://events.letsgo.cy/ru/event/russian-rock-from-tsoi-to-today-2026-12-17-969"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/russian-rock-from-tsoi-to-today-2026-12-17-969"

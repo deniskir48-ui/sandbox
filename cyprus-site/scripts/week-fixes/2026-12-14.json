@@ -1,0 +1,165 @@
+{
+ "_comment": "Неделя 14–20 декабря 2026. Главное (priority 1) — строки с галочкой «В пост?» (владелец, 13.12); строка 11 без галочки → 2. Приоритеты 1–2 (63 строки) сверены со страницами-источниками 13.12; программы деревень (PDF visitcyprus) прочитаны целиком. Не открылись проверке (soldout.com.cy, goethe.de, pafos.org.cy, visitpafos.org.cy, gov.cy — отказ автоматическим запросам; 404 у строки 21) — оставлены по проверке составителя таблицы. Приоритеты 3–4: ссылки открываются (234 × 200, 20 × 403). set.type — вид события у приоритетов 1–2 проверен вручную 13.12.",
+ "skip": {
+  "4": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
+  "5": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
+  "29": "деревня уже на сайте на весь сезон (christmas-village-deriniya-2026-11-21)",
+  "38": "деревня уже на сайте на весь сезон (christmas-village-agros-2026-11-21)",
+  "39": "деревня уже на сайте на весь сезон (christmas-village-kakopetriya-2026-11-21)",
+  "40": "деревня уже на сайте на весь сезон (christmas-village-lofu-2026-11-21)",
+  "41": "деревня уже на сайте на весь сезон (christmas-village-lefkara-2026-11-21)",
+  "42": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)"
+ },
+ "merge": {},
+ "set": {
+  "16": {
+   "priority": 1
+  },
+  "17": {
+   "priority": 1,
+   "type": "sport"
+  },
+  "19": {
+   "priority": 1,
+   "type": "concert"
+  },
+  "11": {
+   "priority": 2,
+   "type": "talk"
+  },
+  "6": {
+   "date": "2026-12-18",
+   "end_date": null,
+   "time": "17:00",
+   "hours": ""
+  },
+  "7": {
+   "date": "2026-12-19",
+   "end_date": null,
+   "time": "19:00",
+   "hours": "",
+   "type": "festival"
+  },
+  "8": {
+   "date": "2026-12-19",
+   "end_date": "2026-12-20",
+   "time": "18:30",
+   "hours": "",
+   "summary": "19 и 20 декабря в 18:30 световое шоу дронов. В воскресенье в полдень детский спектакль. В программе деревни также кино, квест, мастерские и почта Санты."
+  },
+  "20": {
+   "end_time": ""
+  },
+  "22": {
+   "price": "",
+   "type": "market"
+  },
+  "31": {
+   "venue": ""
+  },
+  "34": {
+   "price": "от €30,50",
+   "type": "concert"
+  },
+  "52": {
+   "title": "A Christmas Wine Journey Around the World",
+   "type": "food"
+  },
+  "53": {
+   "title": "A Christmas Wine Journey Around the World",
+   "time": "18:30",
+   "venue": "Wine and More, Гермасойя",
+   "type": "food"
+  },
+  "61": {
+   "price": "€7"
+  },
+  "79": {
+   "city": "Лимассол",
+   "venue": "Tzar, Агиос Афанасиос",
+   "time": "22:00"
+  },
+  "23": {
+   "price": "Бесплатно",
+   "type": "market"
+  },
+  "57": {
+   "type": "festival"
+  },
+  "54": {
+   "type": "food"
+  },
+  "43": {
+   "type": "kids"
+  },
+  "36": {
+   "type": "concert"
+  },
+  "35": {
+   "type": "concert"
+  },
+  "63": {
+   "type": "kids"
+  },
+  "51": {
+   "type": "tour"
+  },
+  "59": {
+   "type": "kids"
+  },
+  "27": {
+   "type": "kids"
+  },
+  "10": {
+   "type": "market"
+  },
+  "45": {
+   "type": "kids"
+  },
+  "68": {
+   "type": "concert"
+  },
+  "33": {
+   "type": "kids"
+  },
+  "28": {
+   "type": "market"
+  },
+  "64": {
+   "type": "cinema"
+  },
+  "25": {
+   "type": "kids"
+  },
+  "46": {
+   "type": "kids"
+  },
+  "26": {
+   "type": "theatre"
+  },
+  "50": {
+   "type": "kids"
+  },
+  "48": {
+   "type": "kids"
+  },
+  "60": {
+   "type": "cinema"
+  },
+  "47": {
+   "type": "theatre"
+  },
+  "49": {
+   "type": "theatre"
+  },
+  "12": {
+   "type": "cinema"
+  },
+  "66": {
+   "type": "standup"
+  },
+  "15": {
+   "type": "theatre"
+  }
+ }
+}

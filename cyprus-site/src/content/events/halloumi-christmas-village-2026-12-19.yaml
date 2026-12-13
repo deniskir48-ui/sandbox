@@ -1,0 +1,19 @@
+# week-import
+# Строка 30 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · checkincyprus.com
+title: "Halloumi Christmas Village"
+status: published
+type: festival
+priority: 2
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Прастейо Авдиму"
+venue: "район Лимассола"
+summary: "Рождественская ярмарка в деревне Прастейо Авдиму с местными продуктами и халлуми."
+hours: "14:00–21:00"
+price: "Не указана"
+ticket_url: "https://www.checkincyprus.com/article/90654/halloumi-christmas-village-ena-giortino-diemero-sto-prasteio-audemou/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.checkincyprus.com/article/90654/halloumi-christmas-village-ena-giortino-diemero-sto-prasteio-audemou/"
+tags: [christmas, christmas-villages]

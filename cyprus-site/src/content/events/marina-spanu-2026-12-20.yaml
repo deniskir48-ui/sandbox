@@ -1,0 +1,17 @@
+# week-import
+# Строка 81 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · rialto.com.cy
+title: "Марина Спану"
+status: published
+type: concert
+priority: 3
+date: "2026-12-20"
+time: "20:30"
+city: "Лимассол"
+venue: "Rialto Theatre"
+summary: "Греческая певица Марина Спану представит концертную программу в Rialto."
+price: "от €20, обычный €25"
+ticket_url: "https://www.rialto.com.cy/el/post/%CE%B7-%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1-%CF%83%CF%80%CE%B1%CE%BD%CE%BF%CF%8D-%CE%B3%CE%B9%CE%B1-%CF%80%CF%81%CF%8E%CF%84%CE%B7-%CF%86%CE%BF%CF%81%CE%AC-%CF%83%CF%84%CE%BF-%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF-%CF%81%CE%B9%CE%AC%CE%BB%CF%84%CE%BF"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.rialto.com.cy/el/post/%CE%B7-%CE%BC%CE%B1%CF%81%CE%AF%CE%BD%CE%B1-%CF%83%CF%80%CE%B1%CE%BD%CE%BF%CF%8D-%CE%B3%CE%B9%CE%B1-%CF%80%CF%81%CF%8E%CF%84%CE%B7-%CF%86%CE%BF%CF%81%CE%AC-%CF%83%CF%84%CE%BF-%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF-%CF%81%CE%B9%CE%AC%CE%BB%CF%84%CE%BF"

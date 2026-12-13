@@ -1,0 +1,19 @@
+# week-import
+# Строка 92 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Нужна запись.
+title: "Santa Loves STEAM"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "10:00"
+city: "Никосия"
+venue: "INQUIRY FUSE LTD"
+summary: "Научные и инженерные задания с праздничной тематикой. Материалы входят в программу."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/santa-loves-steam-a-christmas-adventure-with-vr-upcycling/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/santa-loves-steam-a-christmas-adventure-with-vr-upcycling/"
+tags: [christmas, christmas-other]

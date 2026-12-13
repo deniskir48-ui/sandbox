@@ -1,0 +1,17 @@
+# week-import
+# Строка 228 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Lemesos Volleyball — Anorthosis"
+status: published
+type: sport
+priority: 4
+date: "2026-12-14"
+time: "20:00"
+city: "Лимассол"
+venue: "Λύκειο Πολεμιδιών"
+summary: "Женский волейбол. Домашняя игра Лимассола."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/volleyball-lemesos-volleyball-vs-anorthosis-women-s-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/volleyball-lemesos-volleyball-vs-anorthosis-women-s-league/"

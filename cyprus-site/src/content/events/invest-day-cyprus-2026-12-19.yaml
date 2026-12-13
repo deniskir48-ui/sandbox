@@ -1,0 +1,17 @@
+# week-import
+# Строка 288 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · fienta.com
+title: "Invest Day Cyprus"
+status: published
+type: talk
+priority: 4
+date: "2026-12-19"
+time: "12:15"
+city: "Лимассол"
+venue: "SYNCLERY LTD"
+summary: "Дневная встреча об инвестициях на Кипре."
+price: "от €250"
+ticket_url: "https://fienta.com/investday"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://fienta.com/investday"

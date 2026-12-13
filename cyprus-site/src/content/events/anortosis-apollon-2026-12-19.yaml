@@ -1,0 +1,17 @@
+# week-import
+# Строка 207 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Анортосис — Аполлон"
+status: published
+type: sport
+priority: 4
+date: "2026-12-19"
+time: "19:00"
+city: "Ларнака"
+venue: "ΑΝΤΩΝΗΣ ΠΑΠΑΔΟΠΟΥΛΟΣ"
+summary: "Матч чемпионата Кипра по футболу на стадионе «Антонис Пападопулос»."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/anorthosis-vs-apollon-limassol-cyprus-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/anorthosis-vs-apollon-limassol-cyprus-league/"

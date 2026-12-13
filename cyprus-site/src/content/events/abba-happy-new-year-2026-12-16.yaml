@@ -1,0 +1,19 @@
+# week-import
+# Строка 185 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "ABBA · Happy New Year!"
+status: published
+type: festival
+priority: 4
+date: "2026-12-16"
+time: "20:00"
+city: "Лимассол"
+venue: "Арт-подвал"
+summary: "Дмитрий Шевченко расскажет об истории шведской группы и её хитах с музыкальным сопровождением."
+end_time: "22:00"
+price: "€72"
+ticket_url: "https://events.letsgo.cy/ru/event/abba-happy-new-year-2026-12-16-1834"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/abba-happy-new-year-2026-12-16-1834"
+tags: [christmas, christmas-other]

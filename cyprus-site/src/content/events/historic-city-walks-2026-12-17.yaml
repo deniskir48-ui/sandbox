@@ -1,0 +1,17 @@
+# week-import
+# Строка 97 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Historic City Walks"
+status: published
+type: tour
+priority: 3
+date: "2026-12-17"
+time: "10:00"
+city: "Лимассол"
+venue: "Old Port"
+summary: "Историческая экскурсия от старого порта Лимассола."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/historic-city-walks/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/historic-city-walks/"

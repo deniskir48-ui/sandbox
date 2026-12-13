@@ -1,0 +1,17 @@
+# week-import
+# Строка 219 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Sanctuary of Calliope"
+status: published
+type: exhibition
+priority: 4
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Лимассол"
+venue: "PSI Foundation"
+summary: "На интерактивной выставке зрители участвуют в создании работы."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/sanctuary-of-calliope-participatory-art-exhibition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/sanctuary-of-calliope-participatory-art-exhibition/"

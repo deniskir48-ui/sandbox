@@ -1,0 +1,17 @@
+# week-import
+# Строка 96 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Old Town & Craftsmen Walk"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-16"
+time: "10:00"
+city: "Ларнака"
+venue: "Tourist information centre"
+summary: "Гид проведёт по старому городу и мастерским ремесленников."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/old-town-craftsmen-walk/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/old-town-craftsmen-walk/"

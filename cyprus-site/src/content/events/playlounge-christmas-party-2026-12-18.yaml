@@ -1,0 +1,19 @@
+# week-import
+# Строка 104 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "PlayLounge Christmas Party"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "16:00"
+city: "Лимассол"
+venue: "Agora, PlayLounge"
+summary: "Трёхчасовой детский праздник на игровой площадке в здании старого рынка."
+end_time: "19:00"
+price: "€30"
+ticket_url: "https://cypruseventsmap.com/events/kids-christmas-party-at-playlounge-in-limassol/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kids-christmas-party-at-playlounge-in-limassol/"
+tags: [christmas, christmas-other]

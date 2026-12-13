@@ -1,0 +1,18 @@
+# week-import
+# Строка 79 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Новогодняя супердискотека"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "22:00"
+city: "Лимассол"
+venue: "Tzar, Агиос Афанасиос"
+summary: "Новогодняя танцевальная вечеринка в клубе Tzar."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/novogodnyaya-super-diskoteka/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/novogodnyaya-super-diskoteka/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 166 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · kind.events
+title: "Festive Jazz Night"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "20:00"
+city: "Айя-Напа"
+venue: "GlassHouse"
+summary: "Праздничный джазовый вечер в GlassHouse."
+price: "Не указана"
+ticket_url: "https://kind.events/events/festive-jazz-night-at-glasshouse-adams-beach-hotel-ayia-napa"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://kind.events/events/festive-jazz-night-at-glasshouse-adams-beach-hotel-ayia-napa"
+tags: [christmas, christmas-other]

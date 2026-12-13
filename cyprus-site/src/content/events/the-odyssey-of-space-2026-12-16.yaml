@@ -1,0 +1,17 @@
+# week-import
+# Строка 240 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "The Odyssey of Space"
+status: published
+type: talk
+priority: 4
+date: "2026-12-16"
+time: "18:30"
+city: "Никосия"
+venue: "центр ETEK"
+summary: "Презентация книги Хариса Христодулу в культурном центре ETEK."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/the-odyssey-of-space/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-odyssey-of-space/"

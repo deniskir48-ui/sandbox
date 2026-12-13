@@ -1,0 +1,19 @@
+# week-import
+# Строка 242 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Билеты на месте.
+title: "Christmas Is Cancelled"
+status: published
+type: kids
+priority: 4
+date: "2026-12-16"
+time: "19:00"
+city: "Строволос"
+venue: "муниципальный театр"
+summary: "Музыкальный спектакль учеников The Falcon School."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/musical-theatrical-performance-christmas-is-cancelled/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/musical-theatrical-performance-christmas-is-cancelled/"
+tags: [christmas, christmas-other]

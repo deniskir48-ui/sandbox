@@ -1,0 +1,18 @@
+# week-import
+# Строка 189 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "ИИ-итоги года на THE HUB"
+status: published
+type: festival
+priority: 4
+date: "2026-12-18"
+time: "19:00"
+city: "Пафос"
+venue: "Beon"
+summary: "Сергей Цыпцын выступит с ИИ-стендапом на встрече об итогах года в технологиях."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/ru/event/ai-year-in-review-christmas-party-at-the-hub-2026-12-18-1882"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/ai-year-in-review-christmas-party-at-the-hub-2026-12-18-1882"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 59 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Нужен абонемент планетария на этот день.
+title: "Christmas Science Lab"
+status: published
+type: kids
+priority: 2
+date: "2026-12-20"
+time: "11:00"
+city: "Эпископио"
+venue: "Cyprus Planetarium"
+summary: "Научная мастерская в планетарии для посетителей с дневным билетом."
+price: "€2 сверх стоимости Day Pass"
+ticket_url: "https://cypruseventsmap.com/events/christmas-science-lab/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-science-lab/"
+tags: [christmas, christmas-other]

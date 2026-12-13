@@ -1,0 +1,18 @@
+# week-import
+# Строка 252 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "NOW · Designing Reconciliation in Cyprus"
+status: published
+type: talk
+priority: 4
+date: "2026-12-17"
+time: "17:00"
+city: "Никосия"
+venue: "Goethe-Institut Zypern"
+summary: "Презентация английского издания книги Мине Балман о примирении на Кипре."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/english-book-launch-and-panel-discussion/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/english-book-launch-and-panel-discussion/"

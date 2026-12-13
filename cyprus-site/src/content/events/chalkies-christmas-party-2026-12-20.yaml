@@ -1,0 +1,18 @@
+# week-import
+# Строка 131 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Chalkies Christmas Party"
+status: published
+type: festival
+priority: 3
+date: "2026-12-20"
+time: "14:00"
+city: "Пейя"
+venue: "Coral Bay, Chalkies"
+summary: "Вечеринка в Chalkies на Корал-Бей."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/chalkies-christmas-party-coral-bay-strip/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/chalkies-christmas-party-coral-bay-strip/"
+tags: [christmas, christmas-other]

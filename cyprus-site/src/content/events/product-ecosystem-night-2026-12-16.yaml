@@ -1,0 +1,18 @@
+# week-import
+# Строка 246 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · mu.se
+title: "Product Ecosystem Night"
+status: published
+type: concert
+priority: 4
+date: "2026-12-16"
+time: "19:00"
+city: "Лимассол"
+venue: "Muse Group"
+summary: "Команда Muse расскажет о продуктовых экспериментах, целях и ИИ. В программе живая музыка."
+end_time: "21:30"
+price: "Бесплатно"
+ticket_url: "https://www.mu.se/events/how-product-ecosystems-grow-experiments-goals-and-ai"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.mu.se/events/how-product-ecosystems-grow-experiments-goals-and-ai"

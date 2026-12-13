@@ -1,0 +1,18 @@
+# week-import
+# Строка 69 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+# Замечание редактора: Для обычного билета нужна KOA Fan Card.
+title: "Маккаби Тель-Авив — Жальгирис"
+status: published
+type: sport
+priority: 3
+date: "2026-12-15"
+time: "19:00"
+city: "Лимассол"
+venue: "Spyros Kyprianou"
+summary: "Матч баскетбольной Евролиги между командами из Тель-Авива и Каунаса."
+price: "€100, у площадки €200–400"
+ticket_url: "https://soldout.com.cy/en/event/maccambi-rapyd-tel-aviv-euroleague-games-cyprus"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/maccambi-rapyd-tel-aviv-euroleague-games-cyprus"

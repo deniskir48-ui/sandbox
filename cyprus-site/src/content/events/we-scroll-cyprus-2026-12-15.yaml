@@ -1,0 +1,17 @@
+# week-import
+# Строка 234 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "We Scroll Cyprus!"
+status: published
+type: talk
+priority: 4
+date: "2026-12-15"
+time: "19:00"
+city: "Никосия"
+venue: "YALLA Collective Space & Café"
+summary: "Разговор о том, как соцсети формируют наше представление о Кипре."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/dipla-syffona-7-we-scroll-cyprus/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/dipla-syffona-7-we-scroll-cyprus/"

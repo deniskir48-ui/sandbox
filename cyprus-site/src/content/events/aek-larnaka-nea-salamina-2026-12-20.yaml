@@ -1,0 +1,17 @@
+# week-import
+# Строка 204 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "АЕК Ларнака — Неа Саламина"
+status: published
+type: sport
+priority: 4
+date: "2026-12-20"
+time: "15:00"
+city: "Ларнака"
+venue: "AEK Arena"
+summary: "Игра чемпионата Кипра по футболу."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/aek-larnaca-vs-nea-salamis-cyprus-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/aek-larnaca-vs-nea-salamis-cyprus-league/"

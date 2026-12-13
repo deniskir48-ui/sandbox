@@ -1,0 +1,17 @@
+# week-import
+# Строка 84 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · themeetingbar.com
+# Замечание редактора: Время не указано.
+title: "Amy Winehouse Tribute"
+status: published
+type: concert
+priority: 3
+date: "2026-12-20"
+city: "Пафос"
+venue: "The Meeting Bar"
+summary: "Эмма Шивон споёт джазовые и соул-композиции Эми Уайнхаус."
+price: "Не указана"
+ticket_url: "https://themeetingbar.com/entertainers/emma-siobhan"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://themeetingbar.com/entertainers/emma-siobhan"

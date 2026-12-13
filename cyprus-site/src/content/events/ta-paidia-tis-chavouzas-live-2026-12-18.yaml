@@ -1,0 +1,17 @@
+# week-import
+# Строка 278 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Ta Paidia tis Chavouzas live"
+status: published
+type: concert
+priority: 4
+date: "2026-12-18"
+time: "21:00"
+city: "Никосия"
+venue: "Antonakis Bar Restaurant"
+summary: "Концерт группы Ta Paidia tis Chavouzas в ресторане Antonakis."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/ta-paidia-tis-chavouzas-live/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/ta-paidia-tis-chavouzas-live/"

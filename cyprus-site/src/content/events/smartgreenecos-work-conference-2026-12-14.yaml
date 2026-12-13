@@ -1,0 +1,17 @@
+# week-import
+# Строка 221 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "SmartGreenEcos Work Conference"
+status: published
+type: talk
+priority: 4
+date: "2026-12-14"
+time: "08:30"
+city: "Никосия"
+venue: "Αίθουσα Εκδηλώσεων ΟΕΛΜΕΚ"
+summary: "Рабочая конференция проекта SmartGreenEcos."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/smartgreenecos-work-conference/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/smartgreenecos-work-conference/"

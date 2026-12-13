@@ -1,0 +1,19 @@
+# week-import
+# Строка 115 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Указаны интервалы 15:00–01:00 и 13:00–19:00. Сверить по дням. Время не указано.
+title: "Ayia Napa Christmas Square"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Айя-Напа"
+venue: "парковка у старой почты"
+summary: "Рождественская площадка на первом уровне парковки у старой почты."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/ayia-napa-gets-its-own-christmas-square-for-two-days/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/ayia-napa-gets-its-own-christmas-square-for-two-days/"
+tags: [christmas, christmas-other]

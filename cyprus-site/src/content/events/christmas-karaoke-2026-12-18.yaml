@@ -1,0 +1,18 @@
+# week-import
+# Строка 110 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Christmas Karaoke"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "19:30"
+city: "Мандрия"
+venue: "IL Vesuvio"
+summary: "Вечер караоке с рождественскими песнями в ресторане на площади."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/en/event/xmas-songs-karaoke-special-at-iv-mandria-2026-12-18-1248"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/xmas-songs-karaoke-special-at-iv-mandria-2026-12-18-1248"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 35 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · Fever
+# Замечание редактора: У Fever два сеанса в один день. Цены зависят от зоны и времени.
+title: "Candlelight · Christmas Classics"
+status: published
+type: concert
+priority: 2
+date: "2026-12-19"
+time: "18:00"
+city: "Никосия"
+venue: "Pallas Theatre"
+summary: "Концерт рождественской классики при свечах в театре Pallas."
+price: "от €29"
+ticket_url: "https://feverup.com/m/807787/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/807787/en"
+tags: [christmas, christmas-other]

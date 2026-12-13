@@ -1,0 +1,18 @@
+# week-import
+# Строка 93 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Santa Challenge"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "09:00"
+city: "Лимассол"
+venue: "Crowne Plaza"
+summary: "Благотворительная акция у отеля Crowne Plaza."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/en/event/santa-challenge-2026-fundraising-event-2026-12-19-1713"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/santa-challenge-2026-fundraising-event-2026-12-19-1713"
+tags: [christmas, christmas-other]

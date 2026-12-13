@@ -1,0 +1,18 @@
+# week-import
+# Строка 266 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Self-driving Cafe Cyprus"
+status: published
+type: talk
+priority: 4
+date: "2026-12-18"
+time: "09:00"
+city: "Лимассол"
+venue: "Wagmi Coffee"
+summary: "Команда PostHog расскажет за кофе о последних обновлениях продукта."
+end_time: "11:30"
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/en/event/self-driving-cafe-cyprus-2026-12-18-1835"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/self-driving-cafe-cyprus-2026-12-18-1835"

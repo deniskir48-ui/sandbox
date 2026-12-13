@@ -1,0 +1,18 @@
+# week-import
+# Строка 170 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Christmas Choral Morning"
+status: published
+type: festival
+priority: 3
+date: "2026-12-20"
+time: "10:00"
+city: "Никосия"
+venue: "проспект Макариу, Ледра, площадь Элефтерия"
+summary: "Хоровые коллективы споют на улицах и площадях столицы."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-choral-morning-of-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-choral-morning-of-nicosia/"
+tags: [christmas, christmas-other]

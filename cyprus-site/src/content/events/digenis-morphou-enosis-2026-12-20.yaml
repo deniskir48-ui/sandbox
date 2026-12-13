@@ -1,0 +1,17 @@
+# week-import
+# Строка 313 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · sportytrader.com
+title: "Digenis Morphou — Enosis"
+status: published
+type: sport
+priority: 4
+date: "2026-12-20"
+time: "17:00"
+city: "Никосия"
+venue: "Lefkotheo Indoor Arena"
+summary: "Матч баскетбольной лиги Кипра."
+price: "Не указана"
+ticket_url: "https://www.sportytrader.com/en/results-live/digenis-akritas-nba-enosis-neon-paralimni-9014948/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.sportytrader.com/en/results-live/digenis-akritas-nba-enosis-neon-paralimni-9014948/"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 187 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "A Lie of the Mind"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-17"
+time: "20:30"
+city: "Пафос"
+venue: "Markideio"
+summary: "Постановка по пьесе Сэма Шепарда о двух американских семьях."
+price: "€15, льготный €12"
+ticket_url: "https://soldout.com.cy/en/event/ena-psema-tou-mialou-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/ena-psema-tou-mialou-2026"

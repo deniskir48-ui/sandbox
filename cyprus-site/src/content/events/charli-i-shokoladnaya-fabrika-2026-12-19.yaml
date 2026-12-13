@@ -1,0 +1,18 @@
+# week-import
+# Строка 100 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Чарли и шоколадная фабрика"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "15:00"
+city: "Никосия"
+venue: "Diagorou 29, 1097"
+summary: "Детский сеанс фильма Тима Бёртона о фабрике Вилли Вонки."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/children-s-film-screening-charlie-and-the-chocolate-factory-diagorou-29-1097/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/children-s-film-screening-charlie-and-the-chocolate-factory-diagorou-29-1097/"
+tags: [christmas, christmas-other]

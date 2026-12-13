@@ -1,0 +1,21 @@
+# week-import
+# Строка 8 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · visitcyprus.com
+# Замечание редактора: Время по программе кинотеатра. Пятничная экскурсия по записи.
+title: "Шоу дронов и рождественская деревня в Киперунде"
+status: published
+type: festival
+priority: 1
+date: "2026-12-19"
+end_date: "2026-12-20"
+time: "18:30"
+city: "Киперунда"
+venue: "площадь и мастерские"
+summary: "19 и 20 декабря в 18:30 световое шоу дронов. В воскресенье в полдень детский спектакль. В программе деревни также кино, квест, мастерские и почта Санты."
+end_time: "19:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf"
+tags: [christmas, christmas-villages]

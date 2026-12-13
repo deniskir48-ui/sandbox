@@ -1,0 +1,18 @@
+# week-import
+# Строка 86 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · Resident Advisor
+# Замечание редактора: Начало вечеринки в 21:30. Время выхода Argia отдельно не объявлено. Цена по LetsGo.
+title: "Coterie Selects · Argia"
+status: published
+type: party
+priority: 3
+date: "2026-12-19"
+time: "21:30"
+city: "Лимассол"
+venue: "Mason Bar, Zik Zak 10"
+summary: "За пультом испанская диджей Argia, разогревает Madimiel."
+end_time: "03:30"
+ticket_url: "https://ra.co/events/2508726"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2508726"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 184 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Спектакли лауреатов THOC"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-15"
+end_date: "2026-12-17"
+city: "Никосия"
+venue: "THOC, Grigori Afxentiou 9"
+summary: "Три отмеченных наградами любительских спектакля на главной сцене театра."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/three-award-winning-amateur-productions-free-entry-at-thok/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/three-award-winning-amateur-productions-free-entry-at-thok/"

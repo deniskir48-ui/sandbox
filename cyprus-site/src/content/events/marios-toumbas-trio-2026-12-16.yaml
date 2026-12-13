@@ -1,0 +1,17 @@
+# week-import
+# Строка 142 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Marios Toumbas Trio"
+status: published
+type: concert
+priority: 3
+date: "2026-12-16"
+time: "21:00"
+city: "Никосия"
+venue: "Sarah's Jazz & Blues Club"
+summary: "Трио Мариоса Тумбаса открывает джазовый джем."
+price: "€13"
+ticket_url: "https://cypruseventsmap.com/events/jam-session-led-by-the-marios-toumbas-trio/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/jam-session-led-by-the-marios-toumbas-trio/"

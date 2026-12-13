@@ -1,0 +1,19 @@
+# week-import
+# Строка 46 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "Варежка"
+status: published
+type: kids
+priority: 2
+date: "2026-12-18"
+time: "15:00"
+city: "Лимассол"
+venue: "Станиславский в отпуске"
+summary: "Камерная лесная сказка о мышке, которая ищет хозяина варежки."
+price: "€20"
+language: "русский"
+ticket_url: "https://soldout.com.cy/en/event/christmas-at-stanislavskiy-theatre-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/christmas-at-stanislavskiy-theatre-2026"
+tags: [christmas, christmas-other]

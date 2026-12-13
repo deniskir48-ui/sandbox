@@ -1,0 +1,17 @@
+# week-import
+# Строка 295 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Stories Across Mediums"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-19"
+time: "15:00"
+city: "Никосия"
+venue: "Pantheon Theatre Cinema"
+summary: "Мастерская о том, как рассказать одну историю разными средствами."
+price: "€10,00"
+ticket_url: "https://cypruseventsmap.com/events/stories-across-mediums-workshop/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/stories-across-mediums-workshop/"

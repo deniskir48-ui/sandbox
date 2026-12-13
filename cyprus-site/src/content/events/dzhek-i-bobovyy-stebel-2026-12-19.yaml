@@ -1,0 +1,18 @@
+# week-import
+# Строка 194 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "Джек и бобовый стебель"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-19"
+time: "15:00"
+city: "Лация"
+venue: "муниципальный театр"
+summary: "Сценическая версия сказки о мальчике, волшебных бобах и великане."
+price: "от €16"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/en/event/o-tzak-kai-i-fasolia-2026-2027"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/o-tzak-kai-i-fasolia-2026-2027"

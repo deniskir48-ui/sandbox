@@ -1,0 +1,19 @@
+# week-import
+# Строка 102 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "DJ Technology Museum"
+status: published
+type: festival
+priority: 3
+date: "2026-12-14"
+time: "18:00"
+city: "Никосия"
+venue: "Old Town Hall, Eleftheria Square"
+summary: "Вечер открытых дверей в музее диджейской техники в старой мэрии."
+end_time: "21:00"
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/open-evenings-at-the-dj-technology-museum-in-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/open-evenings-at-the-dj-technology-museum-in-nicosia/"
+tags: [christmas, christmas-other]

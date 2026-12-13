@@ -1,0 +1,18 @@
+# week-import
+# Строка 65 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Двери в 19:30.
+title: "Time Surfers Live"
+status: published
+type: concert
+priority: 2
+date: "2026-12-20"
+time: "20:30"
+city: "Лимассол"
+venue: "Kiklos Mousiki"
+summary: "Хиты четырёх десятилетий от 1970-х до 2000-х. Перед группой выступит DJ Claudio."
+price: "Вход свободный, минимальный заказ €20 с человека"
+ticket_url: "https://events.letsgo.cy/en/event/time-surfers-live-at-kiklos-mousiki-2026-12-20-1240"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/time-surfers-live-at-kiklos-mousiki-2026-12-20-1240"

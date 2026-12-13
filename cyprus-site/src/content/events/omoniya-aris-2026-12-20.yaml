@@ -1,0 +1,17 @@
+# week-import
+# Строка 106 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Омония — Арис"
+status: published
+type: sport
+priority: 3
+date: "2026-12-20"
+time: "17:00"
+city: "Никосия"
+venue: "GSP Stadium"
+summary: "Никосийская «Омония» сыграет с лимассольским «Арисом» в чемпионате Кипра."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/omonia-vs-aris-limassol-cyprus-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/omonia-vs-aris-limassol-cyprus-league/"

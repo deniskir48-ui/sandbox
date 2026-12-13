@@ -1,0 +1,19 @@
+# week-import
+# Строка 64 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Место сверено с LetsGo. В навигации Cyprus Events Map по ошибке стоит Ларнака.
+title: "The Muppet Christmas Carol"
+status: published
+type: cinema
+priority: 2
+date: "2026-12-20"
+time: "17:30"
+city: "Никосия"
+venue: "Pantheon, Diagorou 29"
+summary: "Кукольная версия «Рождественской песни» Диккенса с Майклом Кейном."
+price: "€5"
+ticket_url: "https://cypruseventsmap.com/events/the-muppets-christmas-carol/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-muppets-christmas-carol/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 124 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Island Ritual"
+status: published
+type: party
+priority: 3
+date: "2026-12-18"
+time: "21:00"
+city: "Пафос"
+venue: "Deloubak Bar n’ Bites"
+summary: "Сет Sunset Society в Deloubak."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/sunset-society-cyprus-pres-island-ritual/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/sunset-society-cyprus-pres-island-ritual/"

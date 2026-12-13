@@ -1,0 +1,18 @@
+# week-import
+# Строка 233 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Обязательная регистрация.
+title: "День рождения Resource Networking Club"
+status: published
+type: talk
+priority: 4
+date: "2026-12-15"
+time: "18:30"
+city: "Лимассол"
+venue: "Baloo Restaurant"
+summary: "Клуб профессиональных знакомств отмечает вторую годовщину."
+price: "За пожертвование"
+ticket_url: "https://events.letsgo.cy/ru/event/resource-networking-club-2nd-anniversary-2026-12-15-1253"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/resource-networking-club-2nd-anniversary-2026-12-15-1253"

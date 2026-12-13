@@ -1,0 +1,17 @@
+# week-import
+# Строка 243 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Keravnos — BC Vienna"
+status: published
+type: sport
+priority: 4
+date: "2026-12-16"
+time: "19:00"
+city: "Строволос"
+venue: "Αίθ. Κώστας Παπαέλληνας"
+summary: "Баскетбол. «Керавнос» принимает соперника из Вены в Кубке Европы ФИБА."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/basketball-keravnos-bc-vs-bc-vienna-fiba-europe-cup/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/basketball-keravnos-bc-vs-bc-vienna-fiba-europe-cup/"

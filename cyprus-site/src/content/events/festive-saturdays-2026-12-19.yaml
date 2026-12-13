@@ -1,0 +1,19 @@
+# week-import
+# Строка 32 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · limassolmarina.com
+title: "Festive Saturdays"
+status: published
+type: festival
+priority: 2
+date: "2026-12-19"
+time: "16:00"
+city: "Лимассол"
+venue: "Limassol Marina"
+summary: "Санта встретится с детьми и раздаст подарки в марине."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://www.limassolmarina.com/event/festive-saturdays-limassol-marina2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassolmarina.com/event/festive-saturdays-limassol-marina2026"
+tags: [christmas, christmas-other]

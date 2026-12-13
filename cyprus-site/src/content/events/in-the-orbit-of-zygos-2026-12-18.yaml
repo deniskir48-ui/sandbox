@@ -1,0 +1,17 @@
+# week-import
+# Строка 281 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Время не указано.
+title: "In the Orbit of Zygos"
+status: published
+type: exhibition
+priority: 4
+date: "2026-12-18"
+city: "Никосия"
+venue: "GKARAZ"
+summary: "Выставка фонда Лефтериса Эконому об искусстве вокруг журнала Zygos."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/en/event/in-their-space-and-our-time-in-the-orbit-of-zygos-2026-12-18-1843"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/in-their-space-and-our-time-in-the-orbit-of-zygos-2026-12-18-1843"

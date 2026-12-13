@@ -1,0 +1,19 @@
+# week-import
+# Строка 145 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · technopolis20.com
+title: "Enchanted Christmas"
+status: published
+type: festival
+priority: 3
+date: "2026-12-17"
+time: "20:00"
+city: "Пафос"
+venue: "Technopolis 20"
+summary: "Оперная программа в исполнении Смирновой и Ступак под аккомпанемент фортепиано."
+end_time: "21:00"
+price: "€15–20 + сбор €0,38–0,50"
+ticket_url: "https://www.technopolis20.com/event-details/enchanted-christmas-a-musical-journey-through-the-world-of-opera-operetta-and-musical-theatre"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.technopolis20.com/event-details/enchanted-christmas-a-musical-journey-through-the-world-of-opera-operetta-and-musical-theatre"
+tags: [christmas, christmas-other]

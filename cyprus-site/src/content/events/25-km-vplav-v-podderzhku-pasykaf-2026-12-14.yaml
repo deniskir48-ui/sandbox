@@ -1,0 +1,17 @@
+# week-import
+# Строка 80 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "25 км вплавь в поддержку PASYKAF"
+status: published
+type: sport
+priority: 3
+date: "2026-12-14"
+time: "15:00"
+city: "Лимассол"
+venue: "Sanctum Spa & Fitness, Studio 2, Marina"
+summary: "Встреча на финише 25-километрового заплыва Павлоса Пападопулоса в поддержку онкопациентов и их семей."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/en/event/25km-swimming-for-a-good-cause-pavlos-papadopoulos-for-pasykaf-2026-12-14-173"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/25km-swimming-for-a-good-cause-pavlos-papadopoulos-for-pasykaf-2026-12-14-173"

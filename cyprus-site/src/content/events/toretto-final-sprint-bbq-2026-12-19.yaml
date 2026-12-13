@@ -1,0 +1,17 @@
+# week-import
+# Строка 101 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · karting.cy
+title: "Toretto Final Sprint + BBQ"
+status: published
+type: sport
+priority: 3
+date: "2026-12-19"
+time: "18:00"
+city: "Нису"
+venue: "Daytona Raceway"
+summary: "Заключительная спринтерская гонка на картах и барбекю после финиша."
+price: "€80"
+ticket_url: "https://karting.cy/en/races/final-sprint-bbq"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://karting.cy/en/races/final-sprint-bbq"

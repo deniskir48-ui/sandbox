@@ -1,0 +1,19 @@
+# week-import
+# Строка 280 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Проверить состав пакета. Время не указано.
+title: "Christmas Evening"
+status: published
+type: festival
+priority: 4
+date: "2026-12-18"
+end_date: "2026-12-20"
+city: "Като-Пиргос"
+venue: "E.J. Pyrgos Bay Hotel"
+summary: "Выезд на рождественский вечер в отеле на побережье Тиллирии."
+price: "€110"
+ticket_url: "https://cypruseventsmap.com/events/kato-pyrgos-tyllirias-christmas-evening/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kato-pyrgos-tyllirias-christmas-evening/"
+tags: [christmas, christmas-other]

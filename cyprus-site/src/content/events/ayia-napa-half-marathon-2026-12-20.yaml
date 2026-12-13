@@ -1,0 +1,18 @@
+# week-import
+# Строка 67 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · nireastriathlon.com
+# Замечание редактора: Проверить регистрацию и выдачу номеров.
+title: "Ayia Napa Half Marathon"
+status: published
+type: sport
+priority: 2
+date: "2026-12-20"
+time: "08:00"
+city: "Айя-Напа"
+venue: "Nissi Beach Resort"
+summary: "Прибрежный полумарафон с эстафетой 3 × 7 км и забегами на 5 и 10 км."
+price: "21,1 км €35, 5 и 10 км €25, эстафета €60"
+ticket_url: "https://nireastriathlon.com/ayia-napa-half-marathon/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://nireastriathlon.com/ayia-napa-half-marathon/"

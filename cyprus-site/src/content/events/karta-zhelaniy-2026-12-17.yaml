@@ -1,0 +1,17 @@
+# week-import
+# Строка 250 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Карта желаний"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-17"
+time: "10:30"
+city: "Лимассол"
+venue: "The Republic"
+summary: "Создание коллажа с планами на новый год."
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/karta-zhelanii/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/karta-zhelanii/"

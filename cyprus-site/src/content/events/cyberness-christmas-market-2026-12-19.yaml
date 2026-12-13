@@ -1,0 +1,20 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · limassoltourism.com
+# Замечание редактора: Вход свободный. Стоимость катания отдельно не подтверждена. Можно с питомцами.
+title: "Cyberness Christmas Market"
+status: published
+type: market
+priority: 1
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Лимассол"
+venue: "Kolla Factory"
+summary: "На бывшем заводе соберутся более 150 местных марок и мастеров. Будут каток, живая музыка, уличная еда и встречи с Сантой. Оба дня в 17:00 зажгут ёлку."
+hours: "14:00–23:00"
+price: "Бесплатно"
+ticket_url: "https://www.limassoltourism.com/events/kolla-cyberness-christmas-market-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassoltourism.com/events/kolla-cyberness-christmas-market-2026/"
+tags: [christmas, christmas-markets]

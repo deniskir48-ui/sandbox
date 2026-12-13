@@ -1,0 +1,17 @@
+# week-import
+# Строка 66 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Пафосный квартирник с Татьяной Лазаревой"
+status: published
+type: standup
+priority: 2
+date: "2026-12-17"
+time: "19:30"
+city: "Пафос"
+venue: "Beon by INEX"
+summary: "Татьяна Лазарева расскажет историю книги «Запрещёнка». После разговора можно получить автограф."
+price: "€72,50–194,25"
+ticket_url: "https://events.letsgo.cy/en/event/tatiana-lazareva-at-pafosny-kvartirnik-2026-12-17-1212"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/tatiana-lazareva-at-pafosny-kvartirnik-2026-12-17-1212"

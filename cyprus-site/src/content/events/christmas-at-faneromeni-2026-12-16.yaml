@@ -1,0 +1,18 @@
+# week-import
+# Строка 140 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · nicosia.org.cy
+title: "Christmas at Faneromeni"
+status: published
+type: festival
+priority: 3
+date: "2026-12-16"
+time: "19:30"
+city: "Никосия"
+venue: "церковь Фанеромени"
+summary: "В церкви прозвучат византийские гимны и популярные песни в классической обработке."
+price: "Не указана"
+ticket_url: "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22936/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.nicosia.org.cy/el-GR/news/events/list/2026/12/22936/"
+tags: [christmas, christmas-other]

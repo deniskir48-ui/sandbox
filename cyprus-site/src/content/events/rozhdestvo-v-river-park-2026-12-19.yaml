@@ -1,0 +1,18 @@
+# week-import
+# Строка 20 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · wgolimassol.com
+title: "Рождество в River Park"
+status: published
+type: festival
+priority: 2
+date: "2026-12-19"
+time: "16:00"
+city: "Гермасойя"
+venue: "River Park, Mikis Theodorakis"
+summary: "Праздник в парке с поездками на паровозике, выпечкой печенья и фокусами."
+price: "Бесплатно"
+ticket_url: "https://wgolimassol.com/ru/event/germasogeia-river-park-christmas-2026-12-19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://wgolimassol.com/ru/event/germasogeia-river-park-christmas-2026-12-19"
+tags: [christmas, christmas-other]

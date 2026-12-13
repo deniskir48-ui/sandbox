@@ -1,0 +1,17 @@
+# week-import
+# Строка 238 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Debts"
+status: published
+type: talk
+priority: 4
+date: "2026-12-16"
+time: "18:30"
+city: "Никосия"
+venue: "To Erma"
+summary: "Встреча с автором книги «Долги»."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/debts-presentation-of-the-book-by-kosta-nikolaidi/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/debts-presentation-of-the-book-by-kosta-nikolaidi/"

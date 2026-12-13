@@ -1,0 +1,17 @@
+# week-import
+# Строка 247 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Вечер солидарности в Kiklos"
+status: published
+type: concert
+priority: 4
+date: "2026-12-16"
+time: "19:30"
+city: "Лимассол"
+venue: "Kiklos Mousiki"
+summary: "Концерт с участием детей с особыми потребностями."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/an-evening-of-love-offering-and-solidarity/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/an-evening-of-love-offering-and-solidarity/"

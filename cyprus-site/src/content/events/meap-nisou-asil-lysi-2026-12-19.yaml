@@ -1,0 +1,17 @@
+# week-import
+# Строка 294 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · thesportsdb.com
+title: "MEAP Nisou — ASIL Lysi"
+status: published
+type: sport
+priority: 4
+date: "2026-12-19"
+time: "14:30"
+city: "Пера-Хорио Нису"
+venue: "стадион Теодорион"
+summary: "Матч второго футбольного дивизиона."
+price: "Не указана"
+ticket_url: "https://www.thesportsdb.com/event/2555490-meap-nisou-vs-asil-lysi"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.thesportsdb.com/event/2555490-meap-nisou-vs-asil-lysi"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 98 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Сбор в 09:15.
+title: "Meet the Locals"
+status: published
+type: tour
+priority: 3
+date: "2026-12-17"
+time: "09:30"
+city: "Пафос"
+venue: "остановка Market"
+summary: "Пешеходная экскурсия по старому Пафосу с местным гидом."
+end_time: "12:00"
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/meet-the-locals-free-guided-tour-returns/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/meet-the-locals-free-guided-tour-returns/"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 49 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Билеты в школе.
+title: "Щелкунчик · FOUETTE"
+status: published
+type: theatre
+priority: 2
+date: "2026-12-19"
+time: "18:30"
+city: "Ларнака"
+venue: "театр Георгиоса Ликургоса"
+summary: "Школа FOUETTE представит свою балетную постановку по сказке о Щелкунчике."
+price: "€15"
+ticket_url: "https://events.letsgo.cy/en/event/the-nutcracker-fouette-ballet-school-2026-12-19-1662"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/the-nutcracker-fouette-ballet-school-2026-12-19-1662"
+tags: [christmas, christmas-lights]

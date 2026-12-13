@@ -1,0 +1,19 @@
+# week-import
+# Строка 28 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · gov.cy
+# Замечание редактора: Даты и время по gov.cy. В двух версиях вторичной афиши разные сведения об оплате.
+title: "Рождественская ярмарка в амфитеатре президентского дворца"
+status: published
+type: market
+priority: 2
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Никосия"
+venue: "амфитеатр президентского дворца"
+summary: "Два дня местные мастера будут продавать подарки в амфитеатре на территории дворца. Посещение самого дворца в анонсе не заявлено."
+hours: "11:00–20:00"
+ticket_url: "https://www.gov.cy/en/president-of-the-republic-presidency/invitation-for-expression-of-interest-for-participating-in-the-christmas-village-at-the-amphitheatre-of-the-presidential-palace-christmas-at-the-presidential-palace-1920-decemb/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.gov.cy/en/president-of-the-republic-presidency/invitation-for-expression-of-interest-for-participating-in-the-christmas-village-at-the-amphitheatre-of-the-presidential-palace-christmas-at-the-presidential-palace-1920-decemb/"
+tags: [christmas, christmas-markets]

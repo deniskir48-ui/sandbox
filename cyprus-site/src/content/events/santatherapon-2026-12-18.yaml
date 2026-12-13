@@ -1,0 +1,19 @@
+# week-import
+# Строка 154 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Время не указано.
+title: "SantaTherapon"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+end_date: "2026-12-20"
+city: "Айос-Терапон"
+venue: "культурный центр"
+summary: "В культурном центре деревни на три дня откроется праздничная площадка Санты."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/christmas-village-santatherapon/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-village-santatherapon/"
+tags: [christmas, christmas-other]

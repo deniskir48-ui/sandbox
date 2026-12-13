@@ -1,0 +1,19 @@
+# week-import
+# Строка 36 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · limassol.org.cy
+# Замечание редактора: Время по сайту города.
+title: "Baroque Christmas"
+status: published
+type: concert
+priority: 2
+date: "2026-12-19"
+time: "20:00"
+city: "Лимассол"
+venue: "церковь Святой Екатерины"
+summary: "Струнный квартет муниципалитета Лимассола исполнит барочную музыку в католической церкви."
+price: "Бесплатно"
+ticket_url: "https://www.limassol.org.cy/en/event/baroque-christmas-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CF%85%CE%BB%CE%AF%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%BA%CE%BF%CF%85%CE%B1%CF%81%CF%84%CE%AD%CF%84%CE%BF-%CE%B5%CE%B3%CF%87%CF%8C%CF%81%CE%B4%CF%89%CE%BD-%CE%B4%CE%AE%CE%BC%CE%BF%CF%85-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassol.org.cy/en/event/baroque-christmas-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CF%85%CE%BB%CE%AF%CE%B1-%CE%B1%CF%80%CF%8C-%CF%84%CE%BF-%CE%BA%CE%BF%CF%85%CE%B1%CF%81%CF%84%CE%AD%CF%84%CE%BF-%CE%B5%CE%B3%CF%87%CF%8C%CF%81%CE%B4%CF%89%CE%BD-%CE%B4%CE%AE%CE%BC%CE%BF%CF%85-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D"
+tags: [christmas, christmas-other]

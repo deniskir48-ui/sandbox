@@ -1,0 +1,17 @@
+# week-import
+# Строка 229 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Olympiada — Nea Salamis"
+status: published
+type: sport
+priority: 4
+date: "2026-12-14"
+time: "20:00"
+city: "Строволос"
+venue: "Νεάπολη-Επιστροφή"
+summary: "Женский волейбол в Строволосе."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/volleyball-olympiada-n-vs-nea-salamis-women-s-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/volleyball-olympiada-n-vs-nea-salamis-women-s-league/"

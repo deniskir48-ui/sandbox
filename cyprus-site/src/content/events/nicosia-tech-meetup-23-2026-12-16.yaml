@@ -1,0 +1,17 @@
+# week-import
+# Строка 248 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Nicosia Tech Meetup №23"
+status: published
+type: talk
+priority: 4
+date: "2026-12-16"
+time: "20:00"
+city: "Никосия"
+venue: "New Division"
+summary: "Неформальная встреча специалистов из технологических компаний Кипра."
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/en/event/nicosia-tech-meetup-23-2026-12-16-1545"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/nicosia-tech-meetup-23-2026-12-16-1545"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 306 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · cfa.com.cy
+title: "Pegeia Akamas — Apollon Ladies"
+status: published
+type: sport
+priority: 4
+date: "2026-12-20"
+time: "11:00"
+city: "Пейя"
+venue: "муниципальный стадион"
+summary: "Женский футбол. Пейя принимает «Аполлон Ледис»."
+price: "Не указана"
+ticket_url: "https://www.cfa.com.cy/En/fixtures/68354866"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cfa.com.cy/En/fixtures/68354866"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 111 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Old Skool RNB"
+status: published
+type: party
+priority: 3
+date: "2026-12-18"
+time: "21:30"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Танцевальный вечер с классикой R&B."
+price: "€12"
+ticket_url: "https://cypruseventsmap.com/events/old-skool-rnb-larnaka-edition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/old-skool-rnb-larnaka-edition/"

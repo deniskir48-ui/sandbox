@@ -1,0 +1,19 @@
+# week-import
+# Строка 6 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Офиц. программа · visitcyprus.com
+# Замечание редактора: Отдельные занятия по записи.
+title: "Шоу дронов и средневековое Рождество в Фикарду"
+status: published
+type: festival
+priority: 1
+date: "2026-12-18"
+time: "17:00"
+city: "Фикарду"
+venue: "исторический центр"
+summary: "18 декабря в 17:00 над деревней покажут шоу дронов. С 15:00 до 17:00 играет живая музыка. В программе деревни также ремесленные мастерские, местный мёд и коммандария."
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf"
+tags: [christmas, christmas-other]

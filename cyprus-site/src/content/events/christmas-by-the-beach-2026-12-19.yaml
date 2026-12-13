@@ -1,0 +1,18 @@
+# week-import
+# Строка 74 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Christmas by the Beach"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Лимассол"
+venue: "Columbia Beach"
+summary: "Два праздничных вечера под открытым небом у моря."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-by-the-beach-at-columbia-beach/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-by-the-beach-at-columbia-beach/"
+tags: [christmas, christmas-other]

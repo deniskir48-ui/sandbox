@@ -1,0 +1,17 @@
+# week-import
+# Строка 202 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Fairy Tale Readings"
+status: published
+type: kids
+priority: 4
+date: "2026-12-20"
+time: "11:00"
+city: "Никосия"
+venue: "Θέατρο Ένα"
+summary: "Бесплатные чтения сказок для детей в Theatro Ena."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/free-fairy-tale-readings-for-children-at-theatro-ena/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/free-fairy-tale-readings-for-children-at-theatro-ena/"

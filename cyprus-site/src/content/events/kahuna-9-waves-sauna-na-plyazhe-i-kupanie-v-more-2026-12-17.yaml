@@ -1,0 +1,19 @@
+# week-import
+# Строка 17 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Групповые места по записи.
+title: "Kahuna × 9 Waves · сауна на пляже и купание в море"
+status: published
+type: sport
+priority: 1
+date: "2026-12-17"
+time: "17:30"
+city: "Софтэдес"
+venue: "Kahuna Surfhouse"
+summary: "Дровяная шведская сауна на пляже и купание в море."
+end_time: "19:30"
+price: "€12,70"
+ticket_url: "https://cypruseventsmap.com/events/wood-fired-sauna-and-a-sea-plunge-at-kahuna-surfhouse/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/wood-fired-sauna-and-a-sea-plunge-at-kahuna-surfhouse/"

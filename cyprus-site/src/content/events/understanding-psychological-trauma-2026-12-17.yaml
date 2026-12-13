@@ -1,0 +1,17 @@
+# week-import
+# Строка 254 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Understanding Psychological Trauma"
+status: published
+type: talk
+priority: 4
+date: "2026-12-17"
+time: "18:30"
+city: "Строволос"
+venue: "Δημοτικό Μέγαρο Στροβόλου"
+summary: "Открытая лекция о психологической травме и восстановлении."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/understanding-psychological-trauma-the-road-to-healing/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/understanding-psychological-trauma-the-road-to-healing/"

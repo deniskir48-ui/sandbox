@@ -1,0 +1,17 @@
+# week-import
+# Строка 268 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · plansradar.com
+title: "Anorthosis — APOEL"
+status: published
+type: sport
+priority: 4
+date: "2026-12-18"
+time: "19:00"
+city: "Лимассол"
+venue: "Αίθ. Β' Τεχν. Σχολής Λεμεσού"
+summary: "Матч кипрской баскетбольной лиги."
+price: "Не указана"
+ticket_url: "https://plansradar.com/en/cyprus/event/anorthosis-vs-apoel-2026-12-18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://plansradar.com/en/cyprus/event/anorthosis-vs-apoel-2026-12-18"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 174 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Christmas Market at Studio Taps Bar"
+status: published
+type: festival
+priority: 3
+date: "2026-12-20"
+time: "14:00"
+city: "Никосия"
+venue: "Studio Taps Bar"
+summary: "Рынок изделий местных авторов и небольших брендов в Studio Taps Bar."
+price: "€10"
+ticket_url: "https://cypruseventsmap.com/events/christmas-market-at-studio-taps-bar/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-market-at-studio-taps-bar/"
+tags: [christmas, christmas-markets]

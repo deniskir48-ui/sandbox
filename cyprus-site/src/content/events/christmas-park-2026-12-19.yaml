@@ -1,0 +1,18 @@
+# week-import
+# Строка 163 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Christmas Park"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "17:30"
+city: "Никосия"
+venue: "71on Systima Proskopon Kaimakliou"
+summary: "Вечерний праздник у скаутов Каймакли с едой и играми."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-park-in-lefkosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-park-in-lefkosia/"
+tags: [christmas, christmas-other]

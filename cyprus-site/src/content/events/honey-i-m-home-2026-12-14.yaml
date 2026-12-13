@@ -1,0 +1,17 @@
+# week-import
+# Строка 231 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Honey, I’m Home!"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-14"
+time: "20:30"
+city: "Никосия"
+venue: "Flea Theatre"
+summary: "Одна актриса играет двух героинь из разных эпох в спектакле по мотивам Дарио Фо и Франки Раме."
+price: "€12"
+ticket_url: "https://cypruseventsmap.com/events/honey-i-m-home/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/honey-i-m-home/"

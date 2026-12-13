@@ -1,0 +1,18 @@
+# week-import
+# Строка 155 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · philenews.com
+# Замечание редактора: Время зависит от программы.
+title: "The Voice of the Double Reed"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-18"
+end_date: "2026-12-20"
+city: "Платрес"
+venue: "культурный центр"
+summary: "Фестиваль гобоя и фагота. Можно послушать концерты и открытые репетиции, поучаствовать в мастер-классах."
+price: "Не указана"
+ticket_url: "https://www.philenews.com/events/i-foni-tis-diplis-glottidas-triimero-festival-me-epikentro-to-ompoe-ke-to-fagkoto-stis-platres/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.philenews.com/events/i-foni-tis-diplis-glottidas-triimero-festival-me-epikentro-to-ompoe-ke-to-fagkoto-stis-platres/"

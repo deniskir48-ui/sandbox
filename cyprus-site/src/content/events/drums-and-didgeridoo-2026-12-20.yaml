@@ -1,0 +1,17 @@
+# week-import
+# Строка 177 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Drums and Didgeridoo"
+status: published
+type: concert
+priority: 3
+date: "2026-12-20"
+time: "17:00"
+city: "Ларнака"
+venue: "Spileon Restaurant"
+summary: "Концерт при свечах с диджериду, ударными и ужином."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/candlelit-concert-drums-and-didgeridoo-spileon-restaurant/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/candlelit-concert-drums-and-didgeridoo-spileon-restaurant/"

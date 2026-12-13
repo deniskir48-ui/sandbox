@@ -1,0 +1,18 @@
+# week-import
+# Строка 26 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Зимняя сказка"
+status: published
+type: theatre
+priority: 2
+date: "2026-12-19"
+time: "18:00"
+city: "Никосия"
+venue: "Российский центр науки и культуры"
+summary: "Семейная постановка Светланы Самариной с русскими песнями, хором и танцами."
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/ru/event/winter-tale-svetlana-samarinas-theatre-and-music-performance-2026-12-19-1084"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/winter-tale-svetlana-samarinas-theatre-and-music-performance-2026-12-19-1084"
+tags: [christmas, christmas-other]

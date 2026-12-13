@@ -1,0 +1,17 @@
+# week-import
+# Строка 249 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "Το γάλα / Молоко"
+status: published
+type: kids
+priority: 4
+date: "2026-12-16"
+end_date: "2026-12-17"
+city: "Никосия"
+venue: "Theatro Dentro"
+summary: "Семейная драма Василиса Кацаконуриса о матери и двух сыновьях."
+price: "€22"
+ticket_url: "https://soldout.com.cy/en/event/to-gala-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/to-gala-2026"

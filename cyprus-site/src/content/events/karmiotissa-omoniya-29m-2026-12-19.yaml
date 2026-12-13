@@ -1,0 +1,17 @@
+# week-import
+# Строка 297 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Кармиотисса — Омония 29М"
+status: published
+type: sport
+priority: 4
+date: "2026-12-19"
+time: "17:00"
+city: "Пафос"
+venue: "Stelios Kyriakides Stadium"
+summary: "Игра чемпионата Кипра по футболу."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/karmiotissa-vs-omonia-29m-cyprus-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/karmiotissa-vs-omonia-29m-cyprus-league/"

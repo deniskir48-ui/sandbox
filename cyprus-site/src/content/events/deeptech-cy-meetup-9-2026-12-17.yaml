@@ -1,0 +1,17 @@
+# week-import
+# Строка 255 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "DeepTech CY Meetup №9"
+status: published
+type: talk
+priority: 4
+date: "2026-12-17"
+time: "19:00"
+city: "Никосия"
+venue: "CYENS Centre of Excellence"
+summary: "Три выступления о технологических разработках на последней в этом году встрече DeepTech CY."
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/en/event/deeptech-cy-meetup-9-2026-12-17-1805"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/deeptech-cy-meetup-9-2026-12-17-1805"

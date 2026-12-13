@@ -1,0 +1,19 @@
+# week-import
+# Строка 34 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · Fever
+# Замечание редактора: На момент проверки на 18 декабря оставались билеты в зоне B.
+title: "Candlelight: Christmas Classics"
+status: published
+type: concert
+priority: 2
+date: "2026-12-18"
+time: "20:30"
+city: "Лимассол"
+venue: "The GrandResort"
+summary: "Праздничная классика при свете свечей в бальном зале отеля."
+price: "от €30,50"
+ticket_url: "https://feverup.com/m/765340/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/765340/en"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 193 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Регистрация до 12 декабря. Проверить возможность записи.
+title: "AKademy New Year Math Day"
+status: published
+type: festival
+priority: 4
+date: "2026-12-19"
+time: "12:00"
+city: "Пафос"
+venue: "Neapolis University"
+summary: "Призёры международных олимпиад расскажут о науке, затем пройдёт командная математическая регата."
+end_time: "18:00"
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/en/event/akademy-new-year-math-day-2026-12-19-1854"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/akademy-new-year-math-day-2026-12-19-1854"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 192 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Время не указано.
+title: "EpiDrasi"
+status: published
+type: festival
+priority: 4
+date: "2026-12-18"
+end_date: "2026-12-20"
+city: "Эпископи"
+venue: "площадь Элефтерия"
+summary: "Праздничная деревня на центральной площади Эпископи. Среди участников клуб коллекционеров Crazy Couple Collectors."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-village-epidrasi-plateia-eleftherias-episkopi/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-village-epidrasi-plateia-eleftherias-episkopi/"
+tags: [christmas, christmas-other]

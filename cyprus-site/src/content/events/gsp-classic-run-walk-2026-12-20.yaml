@@ -1,0 +1,18 @@
+# week-import
+# Строка 78 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "GSP Classic Run & Walk"
+status: published
+type: sport
+priority: 3
+date: "2026-12-20"
+time: "08:00"
+city: "Никосия"
+venue: "GSP Stadium"
+summary: "Бег на 10 км, бег или ходьба на 5 км и благотворительная дистанция 1 км для детей до 13 лет."
+end_time: "13:30"
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/gsp-classic-run-walk/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/gsp-classic-run-walk/"

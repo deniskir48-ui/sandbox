@@ -1,0 +1,18 @@
+# week-import
+# Строка 60 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Полярный экспресс"
+status: published
+type: cinema
+priority: 2
+date: "2026-12-19"
+time: "12:30"
+city: "Паралимни"
+venue: "зал муниципалитета"
+summary: "Семейный показ анимационного фильма о путешествии на поезде к Северному полюсу."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/the-polar-express-paralimni-wonder-cinema/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-polar-express-paralimni-wonder-cinema/"
+tags: [christmas, christmas-other]

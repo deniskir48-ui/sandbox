@@ -1,0 +1,17 @@
+# week-import
+# Строка 179 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · tickets.thoc.org.cy
+title: "Frost/Nixon"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-17"
+time: "20:30"
+city: "Лимассол"
+venue: "Rialto Theatre"
+summary: "Пьеса Питера Моргана о телеинтервью Дэвида Фроста с Ричардом Никсоном в 1977 году."
+price: "€15, льготный €6"
+ticket_url: "https://tickets.thoc.org.cy/event/15282/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/15282/"

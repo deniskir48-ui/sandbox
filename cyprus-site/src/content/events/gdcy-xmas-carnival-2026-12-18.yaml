@@ -1,0 +1,19 @@
+# week-import
+# Строка 88 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: Открытый бар для первых 100 зарегистрированных.
+title: "GDCy Xmas Carnival"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "19:00"
+city: "Лимассол"
+venue: "Gerrard’s Kitchen & Bar"
+summary: "Предновогодний карнавал сообщества разработчиков игр при поддержке Xsolla."
+price: "Не указана"
+ticket_url: "https://events.letsgo.cy/en/event/gdcy-xmas-carnival-powered-by-xsolla-2026-12-18-1860"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/gdcy-xmas-carnival-powered-by-xsolla-2026-12-18-1860"
+tags: [christmas, christmas-other]

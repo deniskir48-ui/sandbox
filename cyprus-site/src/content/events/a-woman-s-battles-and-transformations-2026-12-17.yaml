@@ -1,0 +1,18 @@
+# week-import
+# Строка 226 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+title: "A Woman’s Battles and Transformations"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-17"
+end_date: "2026-12-19"
+city: "Никосия"
+venue: "Satiriko, нижняя сцена"
+summary: "Спектакль по автобиографической книге Эдуара Луи о жизни его матери."
+price: "€15, льготный €12"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/en/event/agones-kai-metamorfoseis-mias-gynekas-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/agones-kai-metamorfoseis-mias-gynekas-2026"

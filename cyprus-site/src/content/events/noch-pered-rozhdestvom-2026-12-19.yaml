@@ -1,0 +1,19 @@
+# week-import
+# Строка 13 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · SoldOut
+# Замечание редактора: В карточке 4+, в тексте приглашение с 5 лет.
+title: "Ночь перед Рождеством"
+status: published
+type: kids
+priority: 1
+date: "2026-12-19"
+time: "11:30"
+city: "Ипсонас"
+venue: "муниципальный театр"
+summary: "Семейный спектакль по повести Гоголя о кузнеце Вакуле и рождественских чудесах в Диканьке."
+price: "Дети от €35, взрослые от €20"
+ticket_url: "https://soldout.com.cy/en/event/the-night-before-christmas-dec-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/the-night-before-christmas-dec-2026"
+tags: [christmas, christmas-other]

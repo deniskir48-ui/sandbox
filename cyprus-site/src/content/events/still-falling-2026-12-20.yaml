@@ -1,0 +1,17 @@
+# week-import
+# Строка 317 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Still Falling"
+status: published
+type: concert
+priority: 4
+date: "2026-12-20"
+time: "19:00"
+city: "Никосия"
+venue: "ARTos House"
+summary: "Музыкальный монолог по мотивам реальных событий с живым сопровождением."
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/still-falling/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/still-falling/"

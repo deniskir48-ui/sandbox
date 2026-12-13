@@ -1,0 +1,19 @@
+# week-import
+# Строка 31 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Даты и часы дополнительно сверены по Cyprus.BZ.
+title: "Santa’s Embassy"
+status: published
+type: festival
+priority: 2
+date: "2026-12-19"
+end_date: "2026-12-20"
+city: "Пано-Ародес"
+summary: "Дом Санты с костюмами для фото, ярмарка подарков, живой джаз и хоровое пение."
+hours: "12:00–20:00"
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/santa-s-embassy-in-pano-arodes-paphos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/santa-s-embassy-in-pano-arodes-paphos/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 112 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Santa Claus Is Coming to Biamo"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "10:30"
+city: "Ларнака"
+venue: "Biamo Cafe"
+summary: "Встреча и фото с Сантой в кафе Biamo."
+end_time: "13:00"
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/santa-claus-is-coming-to-biamo/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/santa-claus-is-coming-to-biamo/"
+tags: [christmas, christmas-other]

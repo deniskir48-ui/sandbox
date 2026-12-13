@@ -1,0 +1,19 @@
+# week-import
+# Строка 53 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · wineandmore.com.cy
+# Замечание редактора: Сверить точное начало с магазином.
+title: "A Christmas Wine Journey Around the World"
+status: published
+type: food
+priority: 2
+date: "2026-12-17"
+time: "18:30"
+city: "Лимассол"
+venue: "Wine and More, Гермасойя"
+summary: "Дегустация вин разных стран в лимассольском магазине Wine and More."
+price: "€20"
+ticket_url: "https://wineandmore.com.cy/product/wm-exp-lim-20261217/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://wineandmore.com.cy/product/wm-exp-lim-20261217/"
+tags: [christmas, christmas-other]

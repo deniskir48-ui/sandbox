@@ -1,0 +1,18 @@
+# week-import
+# Строка 188 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Καλήν Εσπέραν Άρχοντες"
+status: published
+type: festival
+priority: 4
+date: "2026-12-17"
+time: "20:30"
+city: "Лимассол"
+venue: "Pattihio Theatre"
+summary: "Ежегодный рождественский концерт Лимассольской митрополии."
+price: "€12–14"
+ticket_url: "https://cypruseventsmap.com/events/kalin-esperan-archontes/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/kalin-esperan-archontes/"
+tags: [christmas, christmas-other]

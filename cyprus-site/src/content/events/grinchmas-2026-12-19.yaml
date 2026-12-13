@@ -1,0 +1,19 @@
+# week-import
+# Строка 45 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Grinchmas"
+status: published
+type: kids
+priority: 2
+date: "2026-12-19"
+time: "10:30"
+city: "Лимассол"
+venue: "Pattihio Theatre"
+summary: "Часовая семейная постановка о Гринче, который хочет сорвать праздник."
+end_time: "11:30"
+price: "€12"
+ticket_url: "https://cypruseventsmap.com/events/grinchmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/grinchmas/"
+tags: [christmas, christmas-other]

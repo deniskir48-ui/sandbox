@@ -1,0 +1,17 @@
+# week-import
+# Строка 223 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Организатор / площадка · technodromio.org
+title: "The Odyssey of Space"
+status: published
+type: talk
+priority: 4
+date: "2026-12-14"
+time: "18:30"
+city: "Лимассол"
+venue: "Τεχνοδρόμιο"
+summary: "Харис Христодулу представит свою книгу о пространстве."
+price: "Не указана"
+ticket_url: "https://www.technodromio.org/event-details/e-odysseia-tou-chorou-ste-lemeso"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.technodromio.org/event-details/e-odysseia-tou-chorou-ste-lemeso"

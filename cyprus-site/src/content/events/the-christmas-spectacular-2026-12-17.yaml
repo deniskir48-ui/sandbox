@@ -1,0 +1,19 @@
+# week-import
+# Строка 103 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Бронь по телефону в анонсе.
+title: "The Christmas Spectacular"
+status: published
+type: festival
+priority: 3
+date: "2026-12-17"
+time: "19:30"
+city: "Ларнака"
+venue: "театр Георгиоса Ликургоса"
+summary: "Праздничное выступление школы русского балета Deborah."
+price: "€12"
+ticket_url: "https://cypruseventsmap.com/events/the-christmas-spectacular/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-christmas-spectacular/"
+tags: [christmas, christmas-other]

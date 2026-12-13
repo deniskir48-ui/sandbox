@@ -1,0 +1,18 @@
+# week-import
+# Строка 109 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Рождественский квартирник в The Hill"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "19:00"
+city: "Пареклисия"
+venue: "The Hill"
+summary: "Владислав Карпов исполнит праздничные и авторские песни на квартирнике."
+price: "€35"
+ticket_url: "https://events.letsgo.cy/en/event/christmas-music-living-room-evening-at-the-hill-2026-12-18-1749"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/en/event/christmas-music-living-room-evening-at-the-hill-2026-12-18-1749"
+tags: [christmas, christmas-other]

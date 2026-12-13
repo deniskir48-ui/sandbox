@@ -1,0 +1,18 @@
+# week-import
+# Строка 147 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Wreath of Minthis"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "15:00"
+city: "Цада"
+venue: "Minthis, The Plateia"
+summary: "Мастерская рождественских венков в зимнем городке Minthis."
+price: "€30"
+ticket_url: "https://cypruseventsmap.com/events/make-your-own-christmas-wreath-at-winter-forest-minthis/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/make-your-own-christmas-wreath-at-winter-forest-minthis/"
+tags: [christmas, christmas-other]

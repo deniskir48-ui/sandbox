@@ -1,0 +1,18 @@
+# week-import
+# Строка 125 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Serenity Bar Christmas Party"
+status: published
+type: festival
+priority: 3
+date: "2026-12-18"
+time: "16:00"
+city: "Кирения"
+venue: "Караогланоглу, Serenity Bar"
+summary: "Вечеринка в честь Рождества и конца года."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/serenity-bar-christmas-end-of-the-year-party/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/serenity-bar-christmas-end-of-the-year-party/"
+tags: [christmas, christmas-other]

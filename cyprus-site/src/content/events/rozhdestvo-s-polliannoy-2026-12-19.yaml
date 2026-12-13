@@ -1,0 +1,18 @@
+# week-import
+# Строка 296 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Рождество с Поллианной"
+status: published
+type: festival
+priority: 4
+date: "2026-12-19"
+time: "16:00"
+city: "Кити"
+venue: "библиотека Dandelion, Kitiou 25"
+summary: "Рождественская литературная встреча с историей Поллианны."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christougenna-me-tin-polyanna-kai-to-paichnidi-tis-charas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christougenna-me-tin-polyanna-kai-to-paichnidi-tis-charas/"
+tags: [christmas, christmas-other]

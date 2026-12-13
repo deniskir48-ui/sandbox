@@ -1,0 +1,18 @@
+# week-import
+# Строка 143 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · events.letsgo.cy
+title: "Рождественская живопись маслом"
+status: published
+type: festival
+priority: 3
+date: "2026-12-17"
+time: "19:00"
+city: "Лимассол"
+venue: "Арт-подвал"
+summary: "Участники выберут праздничный сюжет и напишут картину маслом."
+price: "€50"
+ticket_url: "https://events.letsgo.cy/ru/event/christmas-oil-painting-masterclass-2026-12-17-1870"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/christmas-oil-painting-masterclass-2026-12-17-1870"
+tags: [christmas, christmas-other]

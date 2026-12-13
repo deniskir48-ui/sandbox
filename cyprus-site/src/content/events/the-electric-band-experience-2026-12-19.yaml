@@ -1,0 +1,17 @@
+# week-import
+# Строка 167 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "The Electric Band Experience"
+status: published
+type: party
+priority: 3
+date: "2026-12-19"
+time: "20:30"
+city: "Никосия"
+venue: "Antonakis Bar"
+summary: "The Electric Band исполнит хиты семидесятых и восьмидесятых."
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/the-ultimate-party-of-the-70s-80s/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-ultimate-party-of-the-70s-80s/"

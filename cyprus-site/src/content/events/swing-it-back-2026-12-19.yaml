@@ -1,0 +1,18 @@
+# week-import
+# Строка 105 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Swing It Back"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "13:30"
+city: "Лимассол"
+venue: "Zara Square"
+summary: "Свинг в исполнении двух вокалистов, скрипача и пианиста."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/swing-it-back-2-singers-piano-violin-live-music-at-zara/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/swing-it-back-2-singers-piano-violin-live-music-at-zara/"
+tags: [christmas, christmas-other]

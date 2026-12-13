@@ -1,0 +1,17 @@
+# week-import
+# Строка 178 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Время не указано.
+title: "Jeffrey Hoffens в Jubilee Hotel"
+status: published
+type: other
+priority: 3
+date: "2026-12-20"
+city: "Троодос"
+venue: "Jubilee Hotel"
+summary: "Шеф Джеффри Хоффенс готовит на открытом огне в отеле на Троодосе."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/famous-chef-jeffrey-hoffens-moves-again-to-troodos/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/famous-chef-jeffrey-hoffens-moves-again-to-troodos/"

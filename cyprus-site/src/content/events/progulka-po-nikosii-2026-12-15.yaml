@@ -1,0 +1,17 @@
+# week-import
+# Строка 95 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Прогулка по Никосии"
+status: published
+type: tour
+priority: 3
+date: "2026-12-15"
+time: "17:30"
+city: "Никосия"
+venue: "Eleftheria Square"
+summary: "Вечерняя экскурсия с гидом от площади Элефтерия."
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/free-guided-city-walks-nicosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/free-guided-city-walks-nicosia/"

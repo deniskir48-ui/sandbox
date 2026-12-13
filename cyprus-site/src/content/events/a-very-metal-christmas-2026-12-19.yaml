@@ -1,0 +1,19 @@
+# week-import
+# Строка 87 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Проверить текущий тариф.
+title: "A Very Metal Christmas"
+status: published
+type: festival
+priority: 3
+date: "2026-12-19"
+time: "19:00"
+city: "Пафос"
+venue: "Groovy Garden Café Bar"
+summary: "DJ Nicos поставит хард-рок, метал и хиты 1980-х и 1990-х."
+price: "Ранний билет €5, на двоих €8"
+ticket_url: "https://cypruseventsmap.com/events/a-very-metal-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/a-very-metal-christmas/"
+tags: [christmas, christmas-other]

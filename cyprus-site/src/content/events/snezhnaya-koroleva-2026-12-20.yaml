@@ -1,0 +1,18 @@
+# week-import
+# Строка 108 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Снежная королева"
+status: published
+type: festival
+priority: 3
+date: "2026-12-20"
+time: "11:00"
+city: "Никосия"
+venue: "Satiriko Theatro"
+summary: "Музыкальная адаптация сказки Андерсена для всей семьи."
+price: "€13"
+ticket_url: "https://cypruseventsmap.com/events/the-snow-begins-to-melt-the-snow-queen-bids-farewell/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/the-snow-begins-to-melt-the-snow-queen-bids-farewell/"
+tags: [christmas, christmas-other]

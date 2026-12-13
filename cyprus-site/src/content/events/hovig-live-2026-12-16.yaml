@@ -1,0 +1,17 @@
+# week-import
+# Строка 141 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Hovig Live"
+status: published
+type: concert
+priority: 3
+date: "2026-12-16"
+time: "20:00"
+city: "Лимассол"
+venue: "Bordello Bar"
+summary: "Живое выступление певца Ховига в Bordello Bar."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/hovig-live/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/hovig-live/"

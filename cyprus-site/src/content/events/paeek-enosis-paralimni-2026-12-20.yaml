@@ -1,0 +1,17 @@
+# week-import
+# Строка 311 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "PAEEK — Enosis Paralimni"
+status: published
+type: talk
+priority: 4
+date: "2026-12-20"
+time: "14:30"
+city: "Палеометохо"
+venue: "стадион Doxa"
+summary: "Встреча второго дивизиона по футболу."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/paeek-keryneias-vs-enosis-paralimni-second-division-doxa-paliometochou/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/paeek-keryneias-vs-enosis-paralimni-second-division-doxa-paliometochou/"

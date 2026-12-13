@@ -1,0 +1,17 @@
+# week-import
+# Строка 153 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Break the Ice"
+status: published
+type: standup
+priority: 3
+date: "2026-12-18"
+time: "20:30"
+city: "Никосия"
+venue: "BLACK BRICK"
+summary: "Вечер стендапа на сцене Black Brick."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/el/events/break-the-ice-stand-up-comedy-in-lefkosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/el/events/break-the-ice-stand-up-comedy-in-lefkosia/"

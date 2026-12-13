@@ -1,0 +1,21 @@
+# week-import
+# Строка 285 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruspassion.com
+title: "Φεστιβάλ Αφήγησης και Παραμυθιού"
+status: published
+type: festival
+priority: 4
+date: "2026-12-19"
+time: "10:00"
+city: "Лимассол"
+venue: "Andrea Kalvou 1"
+summary: "Фестиваль устных историй и сказок."
+price: "Не указана"
+language: "греческий"
+ticket_url: "https://cypruspassion.com/el/events-in-cyprus/cyprus-storytelling-fairy-tale-festival-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruspassion.com/el/events-in-cyprus/cyprus-storytelling-fairy-tale-festival-2026/"
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/stakhtopouta-returns-as-a-musical-comedy-and-travels-to-5-xenion-high-school/"
+tags: [christmas, christmas-other]

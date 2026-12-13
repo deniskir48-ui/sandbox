@@ -1,0 +1,18 @@
+# week-import
+# Строка 14 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Билеты · Fever
+# Замечание редактора: На 18 декабря при проверке были доступны зоны C, B и A за €26,50, €28 и €40.
+title: "Candlelight: Queen vs. ABBA"
+status: published
+type: concert
+priority: 1
+date: "2026-12-18"
+time: "18:00"
+city: "Лимассол"
+venue: "The GrandResort"
+summary: "Инструментальные версии хитов Queen и ABBA в зале при свечах."
+price: "от €26,50"
+ticket_url: "https://feverup.com/m/765339/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/765339/en"

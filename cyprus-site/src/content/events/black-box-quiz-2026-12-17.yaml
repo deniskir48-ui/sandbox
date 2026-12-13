@@ -1,0 +1,17 @@
+# week-import
+# Строка 144 листа «Все события» таблицы «АФИША КИПРА · 14–20 ДЕКАБРЯ 2026».
+# Проверка в таблице: 12.12 · Вторичный · cypruseventsmap.com
+title: "Black Box Quiz"
+status: published
+type: talk
+priority: 3
+date: "2026-12-17"
+time: "19:30"
+city: "Лимассол"
+venue: "Shakespeare Gastropub"
+summary: "Командная викторина на русском языке в гастропабе."
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/black-box-quiz/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/black-box-quiz/"
