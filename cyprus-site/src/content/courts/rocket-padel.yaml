@@ -1,0 +1,18 @@
+name: The Rocket Padel Club Larnaka
+status: published
+city: larnaca
+district: Арадиппу
+address: Andrea Zakou, Aradippou 7101
+phone: +357 97 743592
+types:
+- padel
+indoor: true
+courts: 6 крытых панорамных падел-кортов с освещением
+hours: Пн–Пт 07:00–23:00; Сб, Вс 09:00–23:00
+playtomic: https://playtomic.com/clubs/the-rocket-padel-club
+google:
+  rating: 5.0
+  reviews: 5
+  place_id: ChIJXYeiBlGd4BQRcYE_GtOKyjo
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

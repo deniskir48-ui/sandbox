@@ -1,0 +1,17 @@
+name: Aphrodite Hills Tennis Academy
+status: published
+city: paphos
+district: Куклия
+address: Kouklia 8500
+phone: +357 26 828122
+types:
+- tennis
+- padel
+courts: 9 открытых теннисных кортов (хард и грунт) и 2 открытых падел-корта, с освещением
+hours: Пн–Пт 08:00–21:00; Сб, Вс 08:00–20:00
+google:
+  rating: 4.2
+  reviews: 73
+  place_id: ChIJ9fZNWPUb5xQRXA6ZYwcG1MY
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

@@ -1,0 +1,20 @@
+name: Green Padel Club
+status: published
+city: limassol
+district: Гермасойя
+address: Potamias 157, Germasogeia 4045
+phone: +357 99 790444
+types:
+- padel
+indoor: true
+courts: 6 падел-кортов (5 парных и 1 одиночный), все крытые, с освещением
+hours: Пн–Вс 07:00–23:30
+price: €48–56 за корт в час
+price_source: padel-limassol.com
+playtomic: https://playtomic.com/clubs/green-padel-club-cyprus2
+google:
+  rating: 4.9
+  reviews: 118
+  place_id: ChIJJ4I9eT_L4BQRWtikIV196YU
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

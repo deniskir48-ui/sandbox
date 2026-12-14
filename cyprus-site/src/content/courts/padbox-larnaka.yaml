@@ -1,0 +1,18 @@
+name: PadBox Club Larnaka
+status: published
+city: larnaca
+district: Келлия, Ливадия
+address: Factory Area Kellia, Livadia 7060
+phone: +357 96 181919
+types:
+- padel
+indoor: true
+courts: '7 панорамных падел-кортов: 4 крытых и 3 открытых, с освещением'
+hours: Пн–Вс 06:30–23:00
+playtomic: https://playtomic.com/clubs/padbox-club-larnaka
+google:
+  rating: 4.7
+  reviews: 16
+  place_id: ChIJb9pISlYp3hQRaSCuiW3FveI
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

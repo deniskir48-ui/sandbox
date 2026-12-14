@@ -1,0 +1,20 @@
+name: Marcos Baghdatis Tennis Academy
+status: published
+city: limassol
+district: Лимассол
+address: Nikou Kavvadia, Limassol 3150
+phone: +357 25 086980
+types:
+- tennis
+- padel
+courts: Теннисные корты и 3 открытых падел-корта, с освещением
+hours: Пн–Вс 07:00–21:00
+price: Падел €36 за корт в час
+price_source: padel-limassol.com
+playtomic: https://playtomic.com/clubs/marcos-bahgdatis-academy
+google:
+  rating: 4.5
+  reviews: 32
+  place_id: ChIJRabTGGMz5xQR7Ah-84T0d3g
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

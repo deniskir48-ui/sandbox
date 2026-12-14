@@ -1,0 +1,20 @@
+name: SMASH Padel and Tennis Academy
+status: published
+city: limassol
+district: Като Полемидия
+address: 113th Street 20, Kato Polemidia 4130
+phone: +357 99 315125
+types:
+- padel
+- tennis
+indoor: true
+courts: 3 крытых падел-корта и теннисные корты, с освещением
+hours: Пн–Вс 07:00–23:30
+price: Падел €30–40 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.5
+  reviews: 36
+  place_id: ChIJVVVVVYUz5xQR2oSxbucHuMQ
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

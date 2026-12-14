@@ -1,0 +1,19 @@
+name: goALL Padel Centers Limassol
+status: published
+city: limassol
+district: Лимассол
+address: Dominitsas Lanitou Kavoudinou, Limassol 3080
+phone: +357 97 443000
+types:
+- padel
+indoor: true
+courts: 5 падел-кортов, крытые и открытые, с освещением
+hours: Часы уточняйте в клубе
+price: €35 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.6
+  reviews: 84
+  place_id: ChIJp3-rU3Mz5xQRszWXyTwHs9o
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

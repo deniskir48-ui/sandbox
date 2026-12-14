@@ -1,0 +1,16 @@
+name: Padel Park
+status: published
+city: nicosia
+district: Лация
+address: Roumelis Street, Latsia 2235
+phone: +357 99 496930
+types:
+- padel
+courts: Падел-корты с освещением
+hours: Пн–Вс 07:00–23:30
+google:
+  rating: 5.0
+  reviews: 55
+  place_id: ChIJ39SUdAAZ3hQR0nmI1MQ2QBA
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

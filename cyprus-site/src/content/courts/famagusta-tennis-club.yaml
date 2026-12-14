@@ -1,0 +1,16 @@
+name: Famagusta Tennis Club
+status: published
+city: limassol
+district: Лимассол
+address: Gialousas, Limassol 3071
+phone: +357 25 335952
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Пт 08:00–21:00; Сб 08:00–13:00; Вс выходной
+google:
+  rating: 4.7
+  reviews: 100
+  place_id: ChIJ20oojK4z5xQROd9eVAKrbq0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

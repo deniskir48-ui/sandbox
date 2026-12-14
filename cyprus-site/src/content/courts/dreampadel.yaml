@@ -1,0 +1,17 @@
+name: Dreampadel
+status: published
+city: limassol
+district: Лимассол
+address: Agias Sofias 50, Limassol 3065
+phone: +357 94 339595
+types:
+- padel
+courts: 4 открытых панорамных падел-корта (3 парных и 1 одиночный), с освещением
+hours: Пн–Вс 06:00–00:00
+playtomic: https://playtomic.com/clubs/dreampadel
+google:
+  rating: 5.0
+  reviews: 20
+  place_id: ChIJc7cMp3Uz5xQRwFm68U-dSZ8
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

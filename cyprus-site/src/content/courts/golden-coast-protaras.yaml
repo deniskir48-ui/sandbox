@@ -1,0 +1,18 @@
+name: Golden Coast Protaras Padel & Tennis Courts
+status: published
+city: famagusta
+district: Протарас
+address: Pinias 64, Paralimni 5295
+phone: +357 23 814000
+types:
+- padel
+- tennis
+courts: 2 открытых панорамных падел-корта и 1 открытый теннисный, с освещением
+hours: Пн–Вс 07:30–23:00
+playtomic: https://playtomic.com/clubs/golden-coast-protaras
+google:
+  rating: 4.0
+  reviews: 1
+  place_id: ChIJuSy2e3XH3xQRO2pnIOru3Ik
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

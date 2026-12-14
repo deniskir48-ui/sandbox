@@ -1,0 +1,18 @@
+name: Padel Tennis By Spazio
+status: published
+city: nicosia
+district: Айи Тримифиас
+address: Archiepiskopou Makariou III (дорога на Анфуполис), Ayioi Trimithias 2671
+phone: +357 99 729978
+types:
+- padel
+indoor: true
+courts: '6 падел-кортов: 3 открытых и 3 под навесом, с освещением'
+hours: Пн–Пт 08:00–23:00; Сб, Вс 09:00–20:00
+playtomic: https://playtomic.com/clubs/spazio-padel
+google:
+  rating: 4.4
+  reviews: 18
+  place_id: ChIJ5_SeMQsD3hQRZkSGyKcGW9k
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

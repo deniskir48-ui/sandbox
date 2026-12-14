@@ -1,0 +1,17 @@
+name: Padel by the Sea
+status: published
+city: famagusta
+district: Протарас
+address: Dafnis 11-13, Paralimni 5296
+phone: +357 99 745001
+types:
+- padel
+courts: 1 открытый панорамный падел-корт с освещением
+hours: Пн–Вс 08:00–22:30
+playtomic: https://playtomic.com/clubs/padel-by-the-sea-protaras
+google:
+  rating: 5.0
+  reviews: 10
+  place_id: ChIJr9MaGgDF3xQRQ2m4ZLpTe3U
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

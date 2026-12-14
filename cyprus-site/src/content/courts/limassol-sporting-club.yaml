@@ -1,0 +1,17 @@
+name: Limassol Sporting Club Tennis Academy
+status: published
+city: limassol
+district: Лимассол
+address: Thirotou Georgiou 15, Limassol 3012
+phone: +357 96 446723, +357 25 563900
+types:
+- tennis
+- padel
+courts: 6 открытых грунтовых теннисных кортов, 2 корта для мини-тенниса и 2 падел-корта, с освещением
+hours: Пн–Пт 08:00–21:00; Сб 08:00–19:00; Вс выходной
+google:
+  rating: 4.5
+  reviews: 23
+  place_id: ChIJq3rcVlAy5xQRHdvDidagRbg
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

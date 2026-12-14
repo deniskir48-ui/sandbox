@@ -1,0 +1,17 @@
+name: Hellenic Bank Masters Tennis Academy
+status: published
+city: nicosia
+district: Строволос
+address: Stadiou 44, Strovolos 2062
+phone: +357 22 105929
+types:
+- tennis
+- padel
+courts: Теннисные корты и 1 падел-корт, с освещением
+hours: Пн–Пт 14:00–21:00; Сб 09:00–13:00; Вс выходной
+google:
+  rating: 4.9
+  reviews: 14
+  place_id: ChIJv0G3-xga3hQR2RbCPiDsEBA
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

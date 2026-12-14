@@ -1,0 +1,19 @@
+name: My Q Padel Club
+status: published
+city: limassol
+district: Мони
+address: Amathountos 8, Moni 4525
+phone: +357 99 312231
+types:
+- padel
+indoor: true
+courts: 4 крытых падел-корта с освещением
+hours: Круглосуточно
+price: €38–40 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.4
+  reviews: 58
+  place_id: ChIJ_bWyeE_J4BQRXuwPRC7uAho
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

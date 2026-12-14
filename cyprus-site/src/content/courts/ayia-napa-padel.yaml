@@ -1,0 +1,17 @@
+name: Ayia Napa Padel Club
+status: published
+city: famagusta
+district: Айя-Напа
+address: Chavares 9, Ayia Napa 5330
+phone: +357 95 995155
+types:
+- padel
+courts: 4 открытых панорамных падел-корта с освещением
+hours: Пн–Вс 08:00–22:00
+playtomic: https://playtomic.com/clubs/ayia-napa-padel-club
+google:
+  rating: 4.9
+  reviews: 57
+  place_id: ChIJ3ZXeZ1PF3xQRUH9ycglIUO0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

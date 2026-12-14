@@ -1,0 +1,16 @@
+name: My Q Padel Club VIP
+status: published
+city: limassol
+district: Мони
+address: Amathountos 12, Moni 4525
+phone: +357 70 007181
+types:
+- padel
+courts: Падел-корты с освещением
+hours: Пн–Вс 06:00–00:00
+google:
+  rating: 4.0
+  reviews: 6
+  place_id: ChIJD9vqfwDJ4BQRNTr58CNai54
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

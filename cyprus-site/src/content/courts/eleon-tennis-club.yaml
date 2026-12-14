@@ -1,0 +1,16 @@
+name: Eleon Tennis Club
+status: published
+city: nicosia
+district: Энгоми
+address: Vasili Michaelide 8, Engomi 2406
+phone: +357 22 679923
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Вс 07:00–22:00
+google:
+  rating: 4.3
+  reviews: 77
+  place_id: ChIJ8ea5FQEa3hQRChbk_SYQjdI
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

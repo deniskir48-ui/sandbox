@@ -1,0 +1,16 @@
+name: Padel Bay @Capo Bay Hotel
+status: published
+city: famagusta
+district: Протарас
+address: Protara 59, Paralimni 5296
+phone: +357 95 112810
+types:
+- padel
+courts: Открытые падел-корты с освещением
+hours: Пн–Вс 08:00–23:00
+google:
+  rating: 5.0
+  reviews: 38
+  place_id: ChIJ1w8NDxLF3xQRnjG8nk6uBVE
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

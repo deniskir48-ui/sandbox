@@ -1,0 +1,16 @@
+name: G.K Tennis Academy
+status: published
+city: larnaca
+district: Ларнака
+address: Larnaca 7100
+phone: +357 99 315718
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Вс 07:00–23:00
+google:
+  rating: 4.9
+  reviews: 69
+  place_id: ChIJVSANAaid4BQRRDu6mKAFhPU
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

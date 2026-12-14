@@ -1,0 +1,16 @@
+name: Padeland by Etheras
+status: published
+city: larnaca
+district: Ларнака
+address: Agion Sergiou kai Vakchou 117, Larnaca 7100
+phone: +357 97 427000
+types:
+- padel
+courts: 5 падел-кортов с освещением
+hours: Пн–Пт 08:00–13:00, 15:30–23:00; Сб, Вс 07:30–23:30
+google:
+  rating: 4.9
+  reviews: 43
+  place_id: ChIJPUWhuced4BQRBPaHEt4zZ2k
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

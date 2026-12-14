@@ -1,0 +1,17 @@
+name: block25 Padel Center
+status: published
+city: paphos
+district: Пафос
+address: Rigainis 101, Paphos 8011
+phone: +357 94 001110
+types:
+- padel
+courts: Падел-корты с освещением
+hours: Пн–Вс 06:30–00:30
+playtomic: https://playtomic.com/clubs/block25-by-kuutiohomes
+google:
+  rating: 4.8
+  reviews: 37
+  place_id: ChIJlYUnQwAH5xQR3rex_D9pl2I
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

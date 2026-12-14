@@ -1,0 +1,16 @@
+name: Padel Bar 44
+status: published
+city: larnaca
+district: Ларнака
+address: Agion Sergiou kai Vakchou, Larnaca 7103
+phone: +357 97 477525
+types:
+- padel
+courts: Падел-корты с освещением
+hours: Пн–Вс 07:00–23:30
+google:
+  rating: 5.0
+  reviews: 3
+  place_id: ChIJq3pFzdKd4BQRd879dfW-iyU
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

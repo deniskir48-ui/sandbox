@@ -1,0 +1,20 @@
+name: Vyma Padel Arena
+status: published
+city: limassol
+district: Като Полемидия
+address: Evagorou 6, Kato Polemidia 4170
+phone: +357 99 759299
+types:
+- padel
+indoor: true
+courts: '3 панорамных падел-корта: 2 крытых и 1 открытый, с освещением'
+hours: Круглосуточно
+price: €28–34 за корт в час
+price_source: padel-limassol.com
+playtomic: https://playtomic.com/clubs/vyma-padel-arena
+google:
+  rating: 5.0
+  reviews: 4
+  place_id: ChIJ8fkpnCMx5xQRWOTaajS0SZM
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

@@ -1,0 +1,15 @@
+name: Ioannides Tennis Academy Limassol
+status: published
+city: limassol
+district: Ипсонас
+address: Ypsonas 4186
+types:
+- tennis
+courts: 5 открытых теннисных кортов с освещением
+hours: Пн–Вс 06:00–23:30
+google:
+  rating: 4.6
+  reviews: 50
+  place_id: ChIJB7TV0Y0x5xQR326VDH9BUvM
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

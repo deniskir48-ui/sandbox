@@ -1,0 +1,20 @@
+name: Padel Syndicate
+status: published
+city: limassol
+district: Лимассол
+address: April 1st Street 280, Limassol 3117
+phone: +357 96 070777
+types:
+- padel
+indoor: true
+courts: '6 падел-кортов: 4 открытых панорамных и 2 крытых панорамных, с освещением'
+hours: Пн–Пт, Вс 07:00–23:30; Сб 07:30–23:30
+price: €36–40 за корт в час
+price_source: padel-limassol.com
+playtomic: https://playtomic.com/clubs/padel-syndicate
+google:
+  rating: 4.9
+  reviews: 97
+  place_id: ChIJod_y2YUz5xQRGHEmTuqduu0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

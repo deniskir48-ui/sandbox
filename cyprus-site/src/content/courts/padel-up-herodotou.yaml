@@ -1,0 +1,16 @@
+name: Padel Up @ Herodotou Tennis Academy
+status: published
+city: larnaca
+district: Ларнака
+address: Agias Marinas, Larnaca 7000
+phone: +357 99 518815
+types:
+- padel
+courts: 2 падел-корта с освещением
+hours: Пн 08:00–22:00; Вт–Пт 08:00–23:00; Сб, Вс 08:00–18:00
+google:
+  rating: 5.0
+  reviews: 20
+  place_id: ChIJoTzxwvid4BQRYEBJqMtT5IM
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

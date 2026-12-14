@@ -1,0 +1,15 @@
+name: Aradippou Tennis Club
+status: published
+city: larnaca
+district: Арадиппу
+address: Aradippou 7101 (WHRH+P4)
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Вс 05:00–23:00
+google:
+  rating: 5.0
+  reviews: 2
+  place_id: ChIJH8iK-kkn3hQRdsYD3WBytos
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

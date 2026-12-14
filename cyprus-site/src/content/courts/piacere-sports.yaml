@@ -1,0 +1,16 @@
+name: Piacere Sports Club
+status: published
+city: larnaca
+district: Арадиппу
+address: Rizoelias 16, Aradippou 7101
+phone: +357 70 075555
+types:
+- padel
+courts: 4 падел-корта с освещением
+hours: Пн–Вс 09:00–23:00
+google:
+  rating: 4.9
+  reviews: 37
+  place_id: ChIJlSxk-IIn3hQRzLe6vBPoyO4
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

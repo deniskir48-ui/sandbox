@@ -1,0 +1,16 @@
+name: Paphos Tennis Club
+status: published
+city: paphos
+district: Пафос
+address: Tennis Club, Paphos 8201
+phone: +357 99 620913
+types:
+- tennis
+courts: Открытые теннисные корты
+hours: Пн–Пт 08:00–10:00, 16:00–19:00; Сб, Вс выходной
+google:
+  rating: 4.6
+  reviews: 19
+  place_id: ChIJM_cqfKwG5xQR7Yc4o15CZWs
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

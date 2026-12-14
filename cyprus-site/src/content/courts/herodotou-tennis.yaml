@@ -1,0 +1,16 @@
+name: Herodotou Tennis Academy
+status: published
+city: larnaca
+district: Менеу, Перволия
+address: Agias Marinas 37, Meneou–Pervolia, Larnaca
+phone: +357 70 008817
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Вс 08:00–23:00
+google:
+  rating: 4.8
+  reviews: 77
+  place_id: ChIJU8od_6ac4BQR14QgJsL5On0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

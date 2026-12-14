@@ -1,0 +1,16 @@
+name: Bautheac Padel Arena
+status: published
+city: larnaca
+district: Ливадия
+address: Stadiou, Livadia 7060
+phone: +357 97 791677
+types:
+- padel
+courts: 6 падел-кортов с освещением
+hours: Пн–Вс 07:00–23:00
+google:
+  rating: 5.0
+  reviews: 44
+  place_id: ChIJ05iYeMYp3hQR57YqbuTIgsg
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

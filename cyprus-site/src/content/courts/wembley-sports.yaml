@@ -1,0 +1,16 @@
+name: Wembley Sports Center
+status: published
+city: paphos
+district: Эмба
+address: Georgiou Christoforou 25, Emba 8250
+phone: +357 99 886009
+types:
+- padel
+courts: Корты с освещением; какие и сколько, уточняйте
+hours: Пн–Вс 07:00–23:00
+google:
+  rating: 4.0
+  reviews: 64
+  place_id: ChIJnWDb15MH5xQRcCO6OZLPPY0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

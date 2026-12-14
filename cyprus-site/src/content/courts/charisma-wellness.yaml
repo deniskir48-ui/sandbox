@@ -1,0 +1,16 @@
+name: Charisma Private Members Wellness Club
+status: published
+city: nicosia
+district: Като Лакатамия
+address: Strovolou 104, Kato Lakatamia 2325
+phone: +357 94 004345
+types:
+- padel
+courts: 2 падел-корта с освещением
+hours: Пн–Пт 06:00–22:00; Сб 08:00–16:00; Вс 09:00–15:00
+google:
+  rating: 4.9
+  reviews: 13
+  place_id: ChIJ6xgo-3gb3hQRWs8KHe3u56M
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

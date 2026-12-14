@@ -1,0 +1,19 @@
+name: Palm Padel
+status: published
+city: limassol
+district: Мони
+address: Riga Feraiou, Moni 4525
+phone: +357 99 608509
+types:
+- padel
+indoor: true
+courts: 4 падел-корта, крытые и открытые, с освещением
+hours: Пн–Сб 07:00–23:30; Вс 08:00–23:30
+price: €34 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.8
+  reviews: 28
+  place_id: ChIJU5Ky7R7J4BQRo5WuIERi6kg
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

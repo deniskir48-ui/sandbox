@@ -1,0 +1,20 @@
+name: Padel Temple
+status: published
+city: limassol
+district: Като Полемидия
+address: Neas Genias 19, Kato Polemidia 4150
+phone: +357 97 888787
+types:
+- padel
+indoor: true
+courts: '3 падел-корта: 2 крытых и 1 открытый, с освещением'
+hours: Пн–Вс 06:00–01:00
+price: €36–40 за корт в час
+price_source: padel-limassol.com
+playtomic: https://playtomic.com/clubs/padel-temple
+google:
+  rating: 4.4
+  reviews: 43
+  place_id: ChIJA6yjkHYz5xQR4iO4l9AdM5k
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

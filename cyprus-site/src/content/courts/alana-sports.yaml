@@ -1,0 +1,16 @@
+name: Kentro Athlisis Alana
+status: published
+city: paphos
+district: Героскипу
+address: Spyrou Kyprianou Avenue, Yeroskipou 8204
+phone: +357 99 212212
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн, Вт, Пт 14:00–00:00; Ср, Чт 14:00–00:00; Сб, Вс 08:00–23:00
+google:
+  rating: 4.8
+  reviews: 69
+  place_id: ChIJvQLI4qcG5xQRn69uX87aePQ
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

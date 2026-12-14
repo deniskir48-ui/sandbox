@@ -1,0 +1,16 @@
+name: Photos Kallias Tennis Academy
+status: published
+city: larnaca
+district: Ларнака
+address: Adonidos 21, Larnaca 6020
+phone: +357 99 551774
+types:
+- tennis
+courts: 8 открытых теннисных кортов (3 хард и 5 грунт) с освещением
+hours: Пн–Сб 09:00–21:00; Вс выходной
+google:
+  rating: 4.6
+  reviews: 8
+  place_id: ChIJI_ZPQaeC4BQRnXaBB-eXOf4
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

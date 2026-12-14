@@ -1,0 +1,16 @@
+name: Lime Padel Park by INEX
+status: published
+city: paphos
+district: Героскипу
+address: Neofytou Chatzilampri, Yeroskipou 8310 (PFXC+X68)
+types:
+- padel
+courts: 6 панорамных падел-кортов с освещением
+hours: Пн–Вс 06:30–23:30
+playtomic: https://playtomic.com/clubs/lime-padel
+google:
+  rating: 4.9
+  reviews: 89
+  place_id: ChIJ6Sr2FgAF5xQRrIIYsYllQlI
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

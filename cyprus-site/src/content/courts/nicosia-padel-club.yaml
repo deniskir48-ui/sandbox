@@ -1,0 +1,19 @@
+name: Nicosia Padel Club
+status: published
+city: nicosia
+district: Агландзия
+address: Kyrenias 200, Aglantzia 2112
+phone: +357 97 960525
+types:
+- padel
+courts: 3 открытых панорамных падел-корта с освещением
+hours: Пн–Вс 07:00–00:00
+price: €30 за 60 минут, €40 за 90, €50 за 120; ракетки и мячи включены
+price_source: nicosiapadelclub.com
+playtomic: https://playtomic.com/clubs/nicosia-padel-club
+google:
+  rating: 4.4
+  reviews: 65
+  place_id: ChIJn2kwQOYZ3hQRm600LpZujX0
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

@@ -1,0 +1,19 @@
+name: The Padel K
+status: published
+city: limassol
+district: Лимассол
+address: Thespion, Limassol 3116 (P24F+FF5)
+phone: +357 97 888858
+types:
+- padel
+indoor: true
+courts: 6 падел-кортов, крытые и открытые, с освещением
+hours: Пн–Вс 07:00–22:00
+price: €38–42 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.7
+  reviews: 48
+  place_id: ChIJuzr6AQAz5xQRGcrmhBmSTDk
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

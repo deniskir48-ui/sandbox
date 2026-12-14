@@ -1,0 +1,16 @@
+name: goALL Padel Center Nicosia
+status: published
+city: nicosia
+district: Лакатамия
+address: Avraam Antoniou, Lakatamia 2048
+phone: +357 99 252251
+types:
+- padel
+courts: Падел-корты
+hours: Часы уточняйте в клубе
+google:
+  rating: 4.9
+  reviews: 16
+  place_id: ChIJ_fSMNAAb3hQRHL5Z7kE_Swo
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

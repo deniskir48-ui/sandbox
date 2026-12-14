@@ -1,0 +1,16 @@
+name: Valkov Tennis Academy
+status: published
+city: limassol
+district: Меса Гитония
+address: Georgiou Neofytou, Mesa Geitonia 4006
+phone: +357 96 550747
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Пт 06:00–22:00; Сб, Вс 06:00–19:00
+google:
+  rating: 4.0
+  reviews: 20
+  place_id: ChIJKen3IJ8z5xQRUbpPfmNoHYs
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

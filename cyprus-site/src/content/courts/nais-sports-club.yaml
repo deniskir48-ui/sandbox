@@ -1,0 +1,18 @@
+name: NAIS Sports Club
+status: published
+city: limassol
+district: Гермасойя
+address: Agias Paraskevis 12, Germasogeia 4045
+phone: +357 97 749750
+types:
+- padel
+courts: 9 открытых падел-кортов с освещением
+hours: Пн–Вс 06:00–00:00
+price: €24–36 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.5
+  reviews: 97
+  place_id: ChIJs14-0vjL4BQRXjGkc5HddLs
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

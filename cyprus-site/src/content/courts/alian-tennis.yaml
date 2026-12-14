@@ -1,0 +1,16 @@
+name: Alian Tennis Club Paphos
+status: published
+city: paphos
+district: Героскипу
+address: Parko Charalambos Zoppos, Yeroskipou 8200
+phone: +357 96 444333
+types:
+- tennis
+courts: Открытые теннисные корты с освещением
+hours: Пн–Сб 08:00–22:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 4
+  place_id: ChIJ5xG8SwYF5xQR8f2RGjtqQ10
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

@@ -1,0 +1,18 @@
+name: Padel Magic Cyprus
+status: published
+city: limassol
+district: Ипсонас
+address: Veroias, Ypsonas 4186
+phone: +357 96 906080
+types:
+- padel
+courts: 3 открытых панорамных падел-корта с освещением
+hours: Пн–Вс 06:00–23:30
+price: €34 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.1
+  reviews: 23
+  place_id: ChIJCdQyV4wx5xQRtJd8yhxFHgI
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

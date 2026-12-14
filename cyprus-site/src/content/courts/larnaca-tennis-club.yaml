@@ -1,0 +1,17 @@
+name: Larnaca Tennis Club
+status: published
+city: larnaca
+district: Ларнака
+address: Adonidos 21, Larnaca 6020
+phone: +357 24 656999
+types:
+- tennis
+- padel
+courts: Открытые теннисные корты и 1 падел-корт, с освещением
+hours: Пн–Вс 09:00–22:00
+google:
+  rating: 4.7
+  reviews: 102
+  place_id: ChIJPThgQ6eC4BQRJCVqigCANtE
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

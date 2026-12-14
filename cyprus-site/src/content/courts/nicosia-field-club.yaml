@@ -1,0 +1,18 @@
+name: Nicosia Field Club
+status: published
+city: nicosia
+district: Никосия
+address: Egypt Avenue, Nicosia 1010
+phone: +357 22 668041
+types:
+- tennis
+courts: 10 открытых теннисных кортов (8 грунтовых и 2 с искусственной травой), все с освещением
+hours: Пн–Вс 07:00–21:00
+price: €20 в час
+price_source: maphotel.com/tennis
+google:
+  rating: 4.5
+  reviews: 55
+  place_id: ChIJw7AGy1EX3hQRgkXvqfdju1U
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

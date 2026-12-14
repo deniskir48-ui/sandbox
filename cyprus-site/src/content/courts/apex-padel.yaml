@@ -1,0 +1,17 @@
+name: APEX Padel Academy
+status: published
+city: nicosia
+district: Строволос
+address: Violettas 5, Strovolos 2032
+phone: +357 96 356639
+types:
+- padel
+courts: 6 падел-кортов с освещением
+hours: Пн–Вс 07:30–23:30
+playtomic: https://playtomic.com/clubs/apex-padel-academy
+google:
+  rating: 4.8
+  reviews: 14
+  place_id: ChIJD95vKscZ3hQRcTxTThAsrH4
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

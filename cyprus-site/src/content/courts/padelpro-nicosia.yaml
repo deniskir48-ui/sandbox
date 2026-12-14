@@ -1,0 +1,17 @@
+name: PadelPro Club, Academy & Store
+status: published
+city: nicosia
+district: Никосия
+address: Agiou Dimitriou 1, Nicosia 1035
+phone: +357 22 254010
+types:
+- padel
+indoor: true
+courts: '6 падел-кортов: 3 под навесом и 3 открытых, с освещением'
+hours: Пн–Вс 08:00–23:00
+google:
+  rating: 4.7
+  reviews: 54
+  place_id: ChIJa7JFGvIX3hQRRENJ22JeUVw
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

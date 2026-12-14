@@ -1,0 +1,18 @@
+name: Padel Paradise Cyprus
+status: published
+city: famagusta
+district: Айя-Напа
+address: Makronisos 19, Ayia Napa 5330 (Dome Beach Hotel)
+types:
+- padel
+- tennis
+indoor: true
+courts: 5 панорамных падел-кортов (3 открытых и 2 крытых) и теннис, с освещением
+hours: Пн–Пт 05:00–23:30; Сб, Вс 00:00–23:30
+playtomic: https://playtomic.com/clubs/padel-paradise-cyprus
+google:
+  rating: 4.6
+  reviews: 21
+  place_id: ChIJOU2EVwDP3xQRhiJFyrpqr74
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

@@ -47,7 +47,7 @@ const LANGS_EN = { en: 'English', el: 'Greek', ru: 'Russian', fr: 'French', uk: 
 // Разделы и категории Гида на английском (WEB-130), ключи — slug из src/data/taxonomy.ts.
 const SECTIONS_EN = { cars: 'Cars', education: 'Education', 'property-home': 'Property and home', 'hotels-spa': 'Hotels and spa', 'health-beauty': 'Health and beauty',
   food: 'Cafes and restaurants', entertainment: 'Leisure and entertainment', other: 'Other services' };
-const CATS_EN = { vets: 'Vet clinics', 'japan-import': 'Import from Japan', 'car-selection': 'Car buying help', 'new-cars': 'New cars', 'car-rental': 'Car rental', 'private-schools': 'Private schools',
+const CATS_EN = { vets: 'Vet clinics', courts: 'Padel and tennis', 'japan-import': 'Import from Japan', 'car-selection': 'Car buying help', 'new-cars': 'New cars', 'car-rental': 'Car rental', 'private-schools': 'Private schools',
   greek: 'Greek language', 'real-estate': 'Developers and agencies', mortgage: 'Mortgages and finance', legal: 'Legal services', 'home-repair': 'Home and repairs',
   hotels: 'Hotels and accommodation', spa: 'Saunas and spa', glamping: 'Glamping and yurts', medical: 'Medicine and dentistry', tattoo: 'Tattoo and tattoo removal', cafes: 'Cafes and restaurants',
   boats: 'Boat and yacht hire', cinema: 'Cinema and entertainment', organizers: 'Organisers and venues', tickets: 'Ticket services', sport: 'Sport and fitness', shops: 'Shops', flowers: 'Flowers and gifts' };

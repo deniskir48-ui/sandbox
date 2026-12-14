@@ -1,0 +1,16 @@
+name: Tennis Club Paralimni
+status: published
+city: famagusta
+district: Паралимни
+address: Stadiou, Paralimni 5312
+phone: +357 97 653356
+types:
+- tennis
+courts: Открытые теннисные корты
+hours: Пн–Сб 09:00–20:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 19
+  place_id: ChIJK4vlBevF3xQRYrttmIAE8wA
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

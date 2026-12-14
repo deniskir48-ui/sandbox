@@ -1,0 +1,16 @@
+name: On Court Tennis Academy
+status: published
+city: nicosia
+district: Лация
+address: Nefelis 1, Latsia 2237
+phone: +357 99 511487
+types:
+- tennis
+courts: 5 открытых полноразмерных теннисных кортов, 4 мини-корта и 2 тренировочные стенки, с освещением
+hours: Пн–Пт 09:00–21:00; Сб 08:00–14:00; Вс выходной
+google:
+  rating: 5.0
+  reviews: 21
+  place_id: ChIJsyluEOwZ3hQRugEu707MjTE
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

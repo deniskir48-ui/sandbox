@@ -1,0 +1,17 @@
+name: Kapparis Padel Club
+status: published
+city: famagusta
+district: Каппарис
+address: Leoforos Kappari 71, Paralimni 5290
+phone: +357 70 072700
+types:
+- padel
+courts: 3 открытых падел-корта с освещением
+hours: Пн–Вс 07:00–00:00
+playtomic: https://playtomic.com/clubs/kapparis-padel-club
+google:
+  rating: 4.9
+  reviews: 8
+  place_id: ChIJMzvK--PH3xQRW9K8dbK-VYk
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

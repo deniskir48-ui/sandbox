@@ -1,0 +1,19 @@
+name: The Tennis Academy Limassol
+status: published
+city: limassol
+district: Палодия
+address: Eleftherias Avenue, Palodia 3119
+phone: +357 70 000396
+types:
+- tennis
+- padel
+courts: Теннисные корты и 2 открытых падел-корта, с освещением
+hours: Пн–Вс 06:30–23:30
+price: Падел €30 за корт в час
+price_source: padel-limassol.com
+google:
+  rating: 4.7
+  reviews: 78
+  place_id: ChIJxxX4gD405xQRl6BjLda5RGY
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

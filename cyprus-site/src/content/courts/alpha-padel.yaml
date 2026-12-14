@@ -1,0 +1,17 @@
+name: Alpha Padel Club
+status: published
+city: larnaca
+district: Дромолаксия
+address: Konstantinoupoleos 9, Dromolaxia 7020
+phone: +357 70 000699
+types:
+- padel
+courts: 2 открытых падел-корта с освещением
+hours: Пн–Вс 08:00–23:00
+playtomic: https://playtomic.com/clubs/alpha-padel-clubalpha-sports-centre
+google:
+  rating: 4.7
+  reviews: 23
+  place_id: ChIJ52jFTVOd4BQRWJ2zmyBulKg
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'

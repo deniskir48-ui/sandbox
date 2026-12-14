@@ -1,0 +1,16 @@
+name: La Casa de Padel
+status: published
+city: nicosia
+district: Цери
+address: Eleftheriou Venizelou, Tseri 2480
+phone: +357 96 774074
+types:
+- padel
+courts: Падел-корты с освещением
+hours: Пн–Сб 07:00–00:00; Вс 08:00–00:00
+google:
+  rating: 4.8
+  reviews: 37
+  place_id: ChIJK_C9JwAf3hQRstJLs_fnbds
+data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
+verified_at: '2026-12-14'
