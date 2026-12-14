@@ -1,8 +1,9 @@
 /**
- * Гид → Другие сервисы → Ветклиники (DEC-W118): /cyprus/guide/vets/ — ветклиники Лимассола и Пафоса: город, район, «Открыто сейчас»,
- * /cyprus/guide/vets/<slug>/ — карточка. Источник — src/content/vets/*.yaml: список владельца (сводка Gemini по Google Картам
- * 13.12.2026), адрес, часы и услуги сверены с сайтами клиник, где сайт открывается (site_checked: true).
- * Рейтинг и сводка отзывов — по Google Картам; показываются, пока google.hidden не true.
+ * Гид → Другие сервисы → Ветклиники (DEC-W118): /cyprus/guide/vets/ — ветклиники Кипра: город, район, «Открыто сейчас»,
+ * экстренные номера; /cyprus/guide/vets/<slug>/ — карточка. Английская версия — /en/cyprus/guide/vets/ (WEB-130):
+ * переводы текстовых полей — src/content/vets-en/<slug>.yaml, «Открыто сейчас» считается по русским часам.
+ * Источник — src/content/vets/*.yaml: списки владельца (сводки Gemini по Google Картам 13.12.2026), адрес, часы и услуги
+ * сверены с сайтами клиник, где сайт открывается (site_checked: true). Рейтинг и сводка отзывов — по Google Картам.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,27 +12,33 @@ import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
 
 const DIR = path.resolve('src/content/vets');
-const HUB = '/cyprus/guide/';
-const IDX = '/cyprus/guide/vets/';
-const CITIES = [['limassol', 'Лимассол', 'Limassol'], ['nicosia', 'Никосия', 'Nicosia'], ['larnaca', 'Ларнака', 'Larnaca'], ['paphos', 'Пафос', 'Paphos'], ['famagusta', 'Айя-Напа и Протарас', 'Paralimni']];
-const CITY = Object.fromEntries(CITIES.map(([c, t]) => [c, t]));
-// Районы внутри города короткими кнопками (видны после выбора города); какие места входят — в подписи на плитке.
-const ZONES = [['center', 'Центр', 'в центре Лимассола и Меса Гитонии', 'limassol'], ['east', 'Восток', 'на востоке Лимассола', 'limassol'],
-  ['west', 'Запад', 'на западе Лимассола', 'limassol'], ['mobile', 'Выездной врач', 'с выездом на дом в Лимассоле', 'limassol'],
-  ['paphos', 'Пафос и пригороды', 'в Пафосе и пригородах', 'paphos'], ['north', 'Пейя, Эмба, Полис', 'на севере округа Пафоса', 'paphos'],
-  ['mobile_paphos', 'Выездной врач', 'с выездом на дом в округе Пафоса', 'paphos'],
-  ['n_center', 'Центр', 'в центре Никосии', 'nicosia'], ['n_strovolos', 'Строволос', 'в Строволосе', 'nicosia'], ['n_lakatamia', 'Лакатамия', 'в Лакатамии', 'nicosia'],
-  ['n_engomi', 'Энгоми', 'в Энгоми и Македонитиссе', 'nicosia'], ['n_east', 'Агландзия, Каймакли, Агиос Дометиос', 'в Агландзии, Каймакли и Агиос Дометиосе', 'nicosia'],
-  ['n_suburbs', 'Цери, Дали, Лация, Палеометохо', 'в южных и западных пригородах Никосии', 'nicosia'],
-  ['f_paralimni', 'Паралимни и Протарас', 'в Паралимни и Протарасе', 'famagusta'], ['f_napa', 'Сотира и Айя-Напа', 'рядом с Айя-Напой', 'famagusta'],
-  ['f_villages', 'Дериния и Френарос', 'в Деринии и Френаросе', 'famagusta'],
-  ['l_city', 'Ларнака', 'в Ларнаке', 'larnaca'], ['l_suburbs', 'Арадиппу, Ливадия, Ороклини', 'в пригородах Ларнаки', 'larnaca'], ['l_south', 'Кити и Менеу', 'в Кити и Менеу', 'larnaca'], ['l_rural', 'Скарину и Кофину', 'в Скарину и Кофину', 'larnaca']];
-const ZONE = Object.fromEntries(ZONES.map(([z, t]) => [z, t]));
-const FLAGS = [['h24', 'Экстренно 24/7'], ['cats', 'Только кошки'], ['sunday', 'Открыто в воскресенье'], ['home', 'Выезд на дом'], ['russian', 'Говорят по-русски'], ['exotic', 'Кролики и экзотика']];
+const DIR_EN = path.resolve('src/content/vets-en');
+const HUB_RU = '/cyprus/guide/';
+const IDX_RU = '/cyprus/guide/vets/';
+// [код, по-русски, город для адреса и карт, по-английски]
+const CITIES = [['limassol', 'Лимассол', 'Limassol', 'Limassol'], ['nicosia', 'Никосия', 'Nicosia', 'Nicosia'], ['larnaca', 'Ларнака', 'Larnaca', 'Larnaca'],
+  ['paphos', 'Пафос', 'Paphos', 'Paphos'], ['famagusta', 'Айя-Напа и Протарас', 'Paralimni', 'Ayia Napa & Protaras']];
+// Районы внутри города (выпадающий список после выбора города): [код, по-русски, «ещё ветклиники …», город, по-английски, «more vet clinics …»]
+const ZONES = [['center', 'Центр', 'в центре Лимассола и Меса Гитонии', 'limassol', 'City centre', 'in central Limassol and Mesa Geitonia'],
+  ['east', 'Восток', 'на востоке Лимассола', 'limassol', 'East', 'in east Limassol'], ['west', 'Запад', 'на западе Лимассола', 'limassol', 'West', 'in west Limassol'],
+  ['mobile', 'Выездной врач', 'с выездом на дом в Лимассоле', 'limassol', 'Mobile vet', 'with home visits in Limassol'],
+  ['paphos', 'Пафос и пригороды', 'в Пафосе и пригородах', 'paphos', 'Paphos and suburbs', 'in Paphos and suburbs'],
+  ['north', 'Пейя, Эмба, Полис', 'на севере округа Пафоса', 'paphos', 'Peyia, Empa, Polis', 'in the north of Paphos district'],
+  ['mobile_paphos', 'Выездной врач', 'с выездом на дом в округе Пафоса', 'paphos', 'Mobile vet', 'with home visits in Paphos district'],
+  ['n_center', 'Центр', 'в центре Никосии', 'nicosia', 'City centre', 'in central Nicosia'], ['n_strovolos', 'Строволос', 'в Строволосе', 'nicosia', 'Strovolos', 'in Strovolos'],
+  ['n_lakatamia', 'Лакатамия', 'в Лакатамии', 'nicosia', 'Lakatamia', 'in Lakatamia'], ['n_engomi', 'Энгоми', 'в Энгоми и Македонитиссе', 'nicosia', 'Engomi', 'in Engomi and Makedonitissa'],
+  ['n_east', 'Агландзия, Каймакли, Агиос Дометиос', 'в Агландзии, Каймакли и Агиос Дометиосе', 'nicosia', 'Aglantzia, Kaimakli, Agios Dometios', 'in Aglantzia, Kaimakli and Agios Dometios'],
+  ['n_suburbs', 'Цери, Дали, Лация, Палеометохо', 'в южных и западных пригородах Никосии', 'nicosia', 'Tseri, Dali, Latsia, Palaiometocho', 'in the southern and western suburbs of Nicosia'],
+  ['f_paralimni', 'Паралимни и Протарас', 'в Паралимни и Протарасе', 'famagusta', 'Paralimni and Protaras', 'in Paralimni and Protaras'],
+  ['f_napa', 'Сотира и Айя-Напа', 'рядом с Айя-Напой', 'famagusta', 'Sotira and Ayia Napa', 'near Ayia Napa'],
+  ['f_villages', 'Дериния и Френарос', 'в Деринии и Френаросе', 'famagusta', 'Deryneia and Frenaros', 'in Deryneia and Frenaros'],
+  ['l_city', 'Ларнака', 'в Ларнаке', 'larnaca', 'Larnaca town', 'in Larnaca'], ['l_suburbs', 'Арадиппу, Ливадия, Ороклини', 'в пригородах Ларнаки', 'larnaca', 'Aradippou, Livadia, Oroklini', 'in the suburbs of Larnaca'],
+  ['l_south', 'Кити и Менеу', 'в Кити и Менеу', 'larnaca', 'Kiti and Meneou', 'in Kiti and Meneou'], ['l_rural', 'Скарину и Кофину', 'в Скарину и Кофину', 'larnaca', 'Skarinou and Kofinou', 'in Skarinou and Kofinou']];
+const FLAGS = [['h24', 'Экстренно 24/7', 'Emergency 24/7'], ['cats', 'Только кошки', 'Cats only'], ['sunday', 'Открыто в воскресенье', 'Open on Sundays'], ['home', 'Выезд на дом', 'Home visits'],
+  ['russian', 'Говорят по-русски', 'Russian spoken'], ['exotic', 'Кролики и экзотика', 'Rabbits and exotics']];
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
-const dateRu = (d) => { const x = new Date(d); return `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()} года`; };
+const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
-const word = (n) => plural(n, 'клиника', 'клиники', 'клиник');
 const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 
@@ -51,18 +58,29 @@ function parseHours(t) {
   return Object.keys(out).length ? out : null;
 }
 
-export function loadVets() {
+export function loadVets(lang = 'ru') {
   if (!fs.existsSync(DIR)) return [];
   const score = (v) => (v.google?.rating ?? 0) * Math.log10(10 + (v.google?.reviews ?? 0));
-  return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => ({ slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }))
+  return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => {
+    const v = { slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }, fe = path.join(DIR_EN, f);
+    v.hoursRu = v.hours; // «Открыто сейчас» считается по русским часам и в английской версии
+    return lang === 'en' && fs.existsSync(fe) ? { ...v, ...yaml.load(fs.readFileSync(fe, 'utf8')) } : v;
+  })
     .filter((v) => v.status === 'published')
     .sort((a, b) => CITIES.findIndex(([c]) => c === a.city) - CITIES.findIndex(([c]) => c === b.city) || ZONES.findIndex(([z]) => z === a.zone) - ZONES.findIndex(([z]) => z === b.zone) || score(b) - score(a));
 }
 
-export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }) {
-  const list = loadVets();
+export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang = 'ru' }) {
+  const EN = lang === 'en', t = (ru, en) => (EN ? en : ru), HUB = `${EN ? '/en' : ''}${HUB_RU}`, IDX = `${EN ? '/en' : ''}${IDX_RU}`;
+  const list = loadVets(lang);
   if (!list.length) return {};
-  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: SCH_CSS + `
+  const CITY = Object.fromEntries(CITIES.map(([c, ru, , en]) => [c, EN ? en : ru]));
+  const zoneName = (z) => { const x = ZONES.find(([k]) => k === z); return EN ? x[4] : x[1]; };
+  const zonePhrase = (z) => { const x = ZONES.find(([k]) => k === z); return EN ? x[5] : x[2]; };
+  const flagName = (f) => { const x = FLAGS.find(([k]) => k === f); return EN ? x[2] : x[1]; };
+  const word = (n) => (EN ? (n === 1 ? 'clinic' : 'clinics') : plural(n, 'клиника', 'клиники', 'клиник'));
+  const dateL = (d) => { const x = new Date(d); return EN ? `${x.getUTCDate()} ${MON_EN[x.getUTCMonth()]} ${x.getUTCFullYear()}` : `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()} года`; };
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
     .slist .rt { color: var(--text); font-size: .9rem; font-weight: 700; white-space: nowrap; } .slist .rt small { color: var(--muted); font-weight: 500; }
     .flg { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; } .flg span { font-size: .76rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
     .flg span.h24 { color: #fff; background: #B3261E; }
@@ -92,10 +110,11 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
   const g = (v) => (v.google && !v.google.hidden ? v.google : null);
   const stars = (v) => (g(v) ? `★ ${g(v).rating.toFixed(1)} <small>· ${g(v).reviews}</small>` : '');
   const flags = (v) => (v.flags || []).filter((f) => FLAGS.some(([k]) => k === f));
-  const badges = (v) => (flags(v).length ? `<span class="flg">${flags(v).map((f) => `<span class="${f}">${esc(FLAGS.find(([k]) => k === f)[1])}</span>`).join('')}</span>` : '');
+  const badges = (v) => (flags(v).length ? `<span class="flg">${flags(v).map((f) => `<span class="${f}">${esc(flagName(f))}</span>`).join('')}</span>` : '');
+  const where = (v) => `${v.district}${v.district.includes(CITY[v.city]) ? '' : `, ${CITY[v.city]}`}`;
 
   const tile = (v) => `
-      <li data-city="${v.city}" data-zone="${v.zone}" data-h="${esc(JSON.stringify(parseHours(v.hours) || {}))}"><a href="${IDX}${v.slug}/">
+      <li data-city="${v.city}" data-zone="${v.zone}" data-h="${esc(JSON.stringify(parseHours(v.hoursRu) || {}))}"><a href="${IDX}${v.slug}/">
         <span class="top"><b>${esc(v.name)}</b><span class="rt">${stars(v)}</span></span>
         <span class="where">${esc(v.district)}<span class="oh"></span></span>${badges(v)}
       </a></li>`;
@@ -105,53 +124,56 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     const others = list.filter((x) => x.zone === v.zone && x.slug !== v.slug);
     const gg = g(v);
     return `
-    <p class="crumb"><a href="${HUB}">Гид</a> · <a href="${IDX}">Ветклиники</a> · <a href="${IDX}?city=${v.city}">${esc(CITY[v.city])}</a></p>
+    <p class="crumb"><a href="${HUB}">${t('Гид', 'Guide')}</a> · <a href="${IDX}">${t('Ветклиники', 'Vet clinics')}</a> · <a href="${IDX}?city=${v.city}">${esc(CITY[v.city])}</a></p>
     <h1>${esc(v.name)}</h1>
-    <p class="kicker">Ветклиника · ${esc(v.district)}${v.district.includes(CITY[v.city]) ? '' : `, ${esc(CITY[v.city])}`}</p>
-    ${gg ? `<p class="stars"><b>★ ${gg.rating.toFixed(1)}</b> из 5 <small>· ${gg.reviews} ${plural(gg.reviews, 'отзыв', 'отзыва', 'отзывов')} в Google</small></p>` : ''}
+    <p class="kicker">${t('Ветклиника', 'Vet clinic')} · ${esc(where(v))}</p>
+    ${gg ? `<p class="stars"><b>★ ${gg.rating.toFixed(1)}</b> ${t('из 5', 'out of 5')} <small>· ${gg.reviews} ${EN ? (gg.reviews === 1 ? 'review' : 'reviews') : plural(gg.reviews, 'отзыв', 'отзыва', 'отзывов')} ${t('в Google', 'on Google')}</small></p>` : ''}
     ${badges(v)}
-    ${gg && v.reviews_summary ? `<section class="revs"><h2>Что пишут в отзывах</h2><p>${esc(v.reviews_summary)}</p><small>Сводка отзывов в Google Картах на ${dateRu(v.verified_at)}. Мнения посетителей, а не оценка City Compas.</small></section>` : ''}
+    ${gg && v.reviews_summary ? `<section class="revs"><h2>${t('Что пишут в отзывах', 'What reviews say')}</h2><p>${esc(v.reviews_summary)}</p><small>${t(`Сводка отзывов в Google Картах на ${dateL(v.verified_at)}. Мнения посетителей, а не оценка City Compas.`, `Summary of Google Maps reviews as of ${dateL(v.verified_at)}. Visitors’ opinions, not a City Compas rating.`)}</small></section>` : ''}
     <dl class="facts">
-      <dt>Где</dt><dd>${esc(v.district)}${v.address ? `<br>${esc(v.address)}` : ''}</dd>
-      ${row('Телефон', v.phone, tel)}${row('Экстренная линия', v.emergency_phone, tel)}${row('Часы', v.hours)}${row('Языки', v.languages)}
-      ${row('Услуги', v.services)}${row('Email', v.email, mail)}${row('Сайт', v.website, link)}${row('Соцсети', v.social, link)}
+      <dt>${t('Где', 'Where')}</dt><dd>${esc(v.district)}${v.address ? `<br>${esc(v.address)}` : ''}</dd>
+      ${row(t('Телефон', 'Phone'), v.phone, tel)}${row(t('Экстренная линия', 'Emergency line'), v.emergency_phone, tel)}${row(t('Часы', 'Hours'), v.hours)}${row(t('Языки', 'Languages'), v.languages)}
+      ${row(t('Услуги', 'Services'), v.services)}${row('Email', v.email, mail)}${row(t('Сайт', 'Website'), v.website, link)}${row(t('Соцсети', 'Social media'), v.social, link)}
     </dl>
-    <div class="acts">${v.phone ? `<a class="btn" href="tel:${th(v.phone.split(',')[0])}">Позвонить</a>` : ''}${!mobile(v) ? `<a class="btn" href="${mapUrl(v)}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}</div>
-    ${v.sources?.length ? `<h2 class="grp">Источники</h2><ul class="src">${v.sources.map((u) => `<li>${link(u)}</li>`).join('')}<li>Google Карты</li></ul>` : ''}
-    <p class="meta">Проверено ${dateRu(v.verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.</p>
-    ${others.length ? `<nav class="more" aria-label="Другие клиники"><h2>Ещё ветклиники ${ZONES.find(([z]) => z === v.zone)[2]}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
+    <div class="acts">${v.phone ? `<a class="btn" href="tel:${th(v.phone.split(',')[0])}">${t('Позвонить', 'Call')}</a>` : ''}${!mobile(v) ? `<a class="btn" href="${mapUrl(v)}" target="_blank" rel="noopener">${t('Открыть на карте', 'Open in Maps')} ↗</a>` : ''}</div>
+    ${v.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${v.sources.map((u) => `<li>${link(u)}</li>`).join('')}<li>${t('Google Карты', 'Google Maps')}</li></ul>` : ''}
+    <p class="meta">${t(`Проверено ${dateL(v.verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.`, `Checked ${dateL(v.verified_at)}. Hours change, especially on holidays: call before you go.`)}</p>
+    ${others.length ? `<nav class="more" aria-label="${t('Другие клиники', 'Other clinics')}"><h2>${t('Ещё ветклиники', 'More vet clinics')} ${esc(zonePhrase(v.zone))}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
+  const L = EN ? { till: 'open until ', all: 'All areas', first: 'Choose a city first', one: 'clinic', many: 'clinics' } : { till: 'открыто до ', all: 'Все районы', first: 'Сначала выберите город', f: ['клиника', 'клиники', 'клиник'] };
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
-  const page = `${head({ title: 'Ветклиники Кипра: Лимассол, Никосия, Ларнака, Пафос, Айя-Напа — адреса, часы, экстренная помощь и отзывы', description: `${list.length} ${word(list.length)} Лимассола, Никосии, Ларнаки, Пафоса, Айя-Напы и Протараса по районам: круглосуточные и экстренные линии, выезд на дом, где говорят по-русски, часы работы и что пишут в отзывах Google.`,
+  const page = `${head({ title: t('Ветклиники Кипра: Лимассол, Никосия, Ларнака, Пафос, Айя-Напа — адреса, часы, экстренная помощь и отзывы', 'Vet clinics in Cyprus: Limassol, Nicosia, Larnaca, Paphos, Ayia Napa — addresses, hours, emergencies and reviews'),
+    description: t(`${list.length} ${word(list.length)} Лимассола, Никосии, Ларнаки, Пафоса, Айя-Напы и Протараса по районам: круглосуточные и экстренные линии, выезд на дом, где говорят по-русски, часы работы и что пишут в отзывах Google.`,
+      `${list.length} vet clinics in Limassol, Nicosia, Larnaca, Paphos, Ayia Napa and Protaras by area: emergency lines, home visits, opening hours, which are open now and what Google reviews say.`),
     url: idxUrl, image: `${SITE_URL}${HUB}og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Ветклиники Кипра', numberOfItems: list.length, itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: `${idxUrl}${v.slug}/` })) },
-      crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Ветклиники', idxUrl]])] })}
+    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Ветклиники Кипра', 'Vet clinics in Cyprus'), numberOfItems: list.length, itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: `${idxUrl}${v.slug}/` })) },
+      crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Ветклиники', 'Vet clinics'), idxUrl]])] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">
-    <p class="crumb"><a href="${HUB}">Гид</a> · Другие сервисы</p>
-    <h1>Ветклиники Кипра</h1>
-    <p class="lead">${list.length} ${word(list.length)} по районам: часы, экстренные линии, выезд на дом и что пишут владельцы животных в отзывах Google.</p>
-    <div class="chips" role="group" aria-label="Город">
-      <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>${list.length}</small></button>${CITIES.filter(([c]) => ccounts[c]).map(([c, t]) => `
-      <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${ccounts[c]}</small></button>`).join('')}
+    <p class="crumb"><a href="${HUB}">${t('Гид', 'Guide')}</a> · ${t('Другие сервисы', 'Other services')}</p>
+    <h1>${t('Ветклиники Кипра', 'Vet clinics in Cyprus')}</h1>
+    <p class="lead">${t(`${list.length} ${word(list.length)} по районам: часы, экстренные линии, выезд на дом и что пишут владельцы животных в отзывах Google.`, `${list.length} clinics by area: opening hours, emergency lines, home visits and what pet owners say in Google reviews.`)}</p>
+    <div class="chips" role="group" aria-label="${t('Город', 'City')}">
+      <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${list.length}</small></button>${CITIES.filter(([c]) => ccounts[c]).map(([c]) => `
+      <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(CITY[c])} <small>${ccounts[c]}</small></button>`).join('')}
     </div>
     <div class="vrow">
-      <label class="sel"><span>Район</span><select id="f-zone" disabled><option value="">Сначала выберите город</option></select></label>
-      <button class="chip" id="f-open" type="button" aria-pressed="false">Открыто сейчас <small id="n-open"></small></button>
+      <label class="sel"><span>${t('Район', 'Area')}</span><select id="f-zone" disabled><option value="">${L.first}</option></select></label>
+      <button class="chip" id="f-open" type="button" aria-pressed="false">${t('Открыто сейчас', 'Open now')} <small id="n-open"></small></button>
     </div>
-    <script>var VZ = ${JSON.stringify(ZONES.filter(([z]) => counts[z]).map(([z, t, , c]) => [z, t, c, counts[z]]))};</script>
-    <details class="sos"><summary>Срочно? Экстренные номера</summary><ul>${CITIES.filter(([c]) => sosList.some((v) => v.city === c)).map(([c, ct]) => `<li class="sc" data-city="${c}">${esc(ct)}</li>${sosList.filter((v) => v.city === c).map((v) => `<li data-city="${c}"><a href="tel:${th(v.emergency_phone)}">${esc(v.emergency_phone.replace(/\s*\(.*\)/, ''))}</a> · <a href="${IDX}${v.slug}/" style="color:inherit;font-weight:600;white-space:normal">${esc(v.name.replace(/\s*\(.*\)$/, ''))}</a>${/\(.*\)/.test(v.emergency_phone) ? ` <small style="color:var(--muted)">${esc(v.emergency_phone.match(/\((.*)\)/)[1])}</small>` : ''}</li>`).join('')}`).join('')}</ul></details>
-    <p class="found"><span id="found" aria-live="polite">${list.length} ${word(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>Сбросить фильтры</button></p>
+    <script>var VZ = ${JSON.stringify(ZONES.filter(([z]) => counts[z]).map(([z, , , c]) => [z, zoneName(z), c, counts[z]]))}, VL = ${JSON.stringify(L)};</script>
+    <details class="sos"><summary>${t('Срочно? Экстренные номера', 'Emergency? Out-of-hours numbers')}</summary><ul>${CITIES.filter(([c]) => sosList.some((v) => v.city === c)).map(([c]) => `<li class="sc" data-city="${c}">${esc(CITY[c])}</li>${sosList.filter((v) => v.city === c).map((v) => `<li data-city="${c}"><a href="tel:${th(v.emergency_phone)}">${esc(v.emergency_phone.replace(/\s*\(.*\)/, ''))}</a> · <a href="${IDX}${v.slug}/" style="color:inherit;font-weight:600;white-space:normal">${esc(v.name.replace(/\s*\(.*\)$/, ''))}</a>${/\(.*\)/.test(v.emergency_phone) ? ` <small style="color:var(--muted)">${esc(v.emergency_phone.match(/\((.*)\)/)[1])}</small>` : ''}</li>`).join('')}`).join('')}</ul></details>
+    <p class="found"><span id="found" aria-live="polite">${list.length} ${word(list.length)}</span><button class="reset" id="f-reset" type="button" hidden>${t('Сбросить фильтры', 'Reset filters')}</button></p>
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
-    <p class="empty" id="empty" hidden>Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.</p>
-    <p class="empty" id="empty-open" hidden>Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.</p>
+    <p class="empty" id="empty" hidden>${t('Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.', 'No clinics match. Try removing a filter.')}</p>
+    <p class="empty" id="empty-open" hidden>${t('Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.', 'All clinics here are closed right now. If it is urgent, call one of the emergency numbers above or look for an open clinic in a nearby town.')}</p>
     <section class="howto" aria-labelledby="howto">
-      <h2 id="howto">Как читать список</h2>
-      <p><b>Рейтинг и отзывы</b> из Google Карт на ${dateRu(list[0].verified_at)}: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.</p>
-      <p><b>Перед визитом</b> лучше позвонить: многие клиники принимают только по записи.</p>
+      <h2 id="howto">${t('Как читать список', 'How to read the list')}</h2>
+      <p>${t(`<b>Рейтинг и отзывы</b> из Google Карт на ${dateL(list[0].verified_at)}: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.`, `<b>Ratings and reviews</b> come from Google Maps as of ${dateL(list[0].verified_at)}: stars and the number of reviews, and on each clinic’s page a summary of what owners mention most. These are visitors’ opinions, not a City Compas rating.`)}</p>
+      <p>${t('<b>Перед визитом</b> лучше позвонить: многие клиники принимают только по записи.', '<b>Before you go</b>, call ahead: many clinics see patients by appointment only.')}</p>
     </section>
   </main>
   ${si.foot}
@@ -161,16 +183,16 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     reset = document.getElementById('f-reset'), eo = document.getElementById('empty-open'), empty = document.getElementById('empty'), st = { city: '', zone: '', open: false };
   var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()), P = {};
   p.forEach(function (x) { P[x.type] = x.value; });
-  var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute, nOpen = 0;
+  var wd = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(P.weekday), hm = P.hour + ':' + P.minute;
   items.forEach(function (li) { var h = JSON.parse(li.dataset.h || '{}')[wd] || [], till = ''; h.forEach(function (r) { if (hm >= r[0] && hm < r[1]) till = r[1]; });
-    li.dataset.open = till ? '1' : ''; if (till) { nOpen++; li.querySelector('.oh').textContent = 'открыто до ' + till; } });
-  function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'клиника' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'клиники' : 'клиник'; }
+    li.dataset.open = till ? '1' : ''; if (till) li.querySelector('.oh').textContent = VL.till + till; });
+  function w(n) { if (VL.one) return n === 1 ? VL.one : VL.many; var a = n % 10, b = n % 100; return VL.f[a === 1 && b !== 11 ? 0 : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 1 : 2]; }
   function apply(push) {
     var n = 0;
     items.forEach(function (li) { var v = (!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && (!st.open || li.dataset.open === '1'); li.hidden = !v; if (v) n++; });
     cc.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.city === st.city)); });
     document.querySelectorAll('.sos li').forEach(function (li) { li.hidden = !!st.city && li.dataset.city !== st.city; });
-    if (zcity !== st.city) { zcity = st.city; zs.innerHTML = st.city ? '<option value="">Все районы</option>' + VZ.filter(function (z) { return z[2] === st.city; }).map(function (z) { return '<option value="' + z[0] + '">' + z[1] + ' (' + z[3] + ')</option>'; }).join('') : '<option value="">Сначала выберите город</option>'; zs.disabled = !st.city; }
+    if (zcity !== st.city) { zcity = st.city; zs.innerHTML = st.city ? '<option value="">' + VL.all + '</option>' + VZ.filter(function (z) { return z[2] === st.city; }).map(function (z) { return '<option value="' + z[0] + '">' + z[1] + ' (' + z[3] + ')</option>'; }).join('') : '<option value="">' + VL.first + '</option>'; zs.disabled = !st.city; }
     zs.value = st.zone; zs.classList.toggle('on', !!st.zone);
     var no2 = 0; items.forEach(function (li) { if ((!st.city || li.dataset.city === st.city) && (!st.zone || li.dataset.zone === st.zone) && li.dataset.open === '1') no2++; }); no.textContent = no2;
     found.textContent = n + ' ' + w(n); empty.hidden = n > 0 || st.open; eo.hidden = n > 0 || !st.open; reset.hidden = !(st.city || st.zone || st.open); ob.setAttribute('aria-pressed', String(st.open));
@@ -191,9 +213,11 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
     const url = `${idxUrl}${v.slug}/`, sp = shell(HUB, false), gg = g(v);
     const ld = { '@context': 'https://schema.org', '@type': 'VeterinaryCare', name: v.name, url: v.website || url, ...(v.phone ? { telephone: v.phone.split(',')[0].trim() } : {}),
       address: { '@type': 'PostalAddress', streetAddress: mobile(v) ? undefined : v.address, addressLocality: CITIES.find(([c]) => c === v.city)[2], addressCountry: 'CY' } };
-    const description = `${v.name}, ${v.district}, ${CITY[v.city]}: ${gg ? `★ ${gg.rating.toFixed(1)} (${gg.reviews} отзывов в Google), ` : ''}адрес, часы${v.emergency_phone ? ', экстренная линия' : ''} и что пишут в отзывах.`.slice(0, 200);
+    const description = (EN
+      ? `${v.name}, ${where(v)}: ${gg ? `★ ${gg.rating.toFixed(1)} (${gg.reviews} Google reviews), ` : ''}address, opening hours${v.emergency_phone ? ', emergency line' : ''} and what reviews say.`
+      : `${v.name}, ${where(v)}: ${gg ? `★ ${gg.rating.toFixed(1)} (${gg.reviews} отзывов в Google), ` : ''}адрес, часы${v.emergency_phone ? ', экстренная линия' : ''} и что пишут в отзывах.`).slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, v.slug), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, IDX, v.slug, 'index.html'), `${head({ title: `${v.name}: ветклиника, ${v.district}${v.district.includes(CITY[v.city]) ? '' : `, ${CITY[v.city]}`}`, description, url, image: `${SITE_URL}${HUB}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Ветклиники', idxUrl], [v.name, url]])] })}
+    fs.writeFileSync(path.join(SITE_DIR, IDX, v.slug, 'index.html'), `${head({ title: `${v.name}: ${t('ветклиника', 'vet clinic')}, ${where(v)}`, description, url, image: `${SITE_URL}${HUB}og.png`, type: 'website', ld: [ld, crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Ветклиники', 'Vet clinics'), idxUrl], [v.name, url]])] })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(v)}
@@ -204,6 +228,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav }
 </html>
 `);
   }
-  console.log(`site${IDX}: ${list.length} ${word(list.length)} (${CITIES.map(([c, t]) => `${t} ${ccounts[c]}`).join(', ')})`);
-  return { vets: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`, text: 'Ветклиники Лимассола, Никосии, Ларнаки, Пафоса и Протараса: часы, экстренные линии и отзывы' } };
+  console.log(`site${IDX}: ${list.length} ${word(list.length)} (${CITIES.map(([c]) => `${CITY[c]} ${ccounts[c]}`).join(', ')})`);
+  return { vets: { n: list.length, label: `${list.length} ${word(list.length)}`, href: IDX, art: `${SITE_URL}${IDX}`,
+    text: t('Ветклиники Лимассола, Никосии, Ларнаки, Пафоса и Протараса: часы, экстренные линии и отзывы', 'Vet clinics in Limassol, Nicosia, Larnaca, Paphos and Protaras: hours, emergency lines and reviews') } };
 }

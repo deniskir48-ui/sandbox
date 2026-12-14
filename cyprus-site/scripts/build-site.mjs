@@ -1284,10 +1284,11 @@ const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enVets = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  ...enRentals, ...enJapan, ...enSpa, ...enGlamp } });
+  ...enRentals, ...enJapan, ...enSpa, ...enGlamp, ...enVets } });
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
 // Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
 {
