@@ -1275,7 +1275,9 @@ const EV_TYPE_EN = { concert: 'Concert', festival: 'Festival', party: 'Party', s
 const evCityEn = (e) => e.en?.city ?? EV_CITY_EN[e.city] ?? e.city;
 const evDateEn = (iso, wd = true) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', { ...(wd ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const evWhenEn = (e) => (isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : `${evDateEn(e.date)}${e.time ? `, ${e.time}${e.end_time ? `–${e.end_time}` : ''}` : ''}`);
-if (enEvents.length) EN_NAV.unshift({ path: '/en/cyprus/afisha/', tab: "What's on", nav: "What's on", icon: 'calendar', art: null });
+if (enEvents.length) EN_NAV.unshift({ path: '/en/cyprus/afisha/', tab: "What's on", nav: "What's on", icon: 'calendar', art: null },
+  // Вкладка «Christmas» — как «Рождество» в русской шапке (страница /en/cyprus/christmas/ собирается ниже).
+  { path: '/en/cyprus/christmas/', tab: 'Christmas', nav: 'Christmas in Cyprus', icon: 'tree', art: null });
 // Статьи на английском (WEB-130): вкладка появляется, когда есть хотя бы один перевод.
 const { buildArticlesEn } = await import('./build-articles.mjs');
 const enArts = buildArticlesEn({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: [...EN_NAV, { path: '/en/cyprus/articles/', tab: 'Articles', nav: 'Articles', icon: 'book', art: null }] });
