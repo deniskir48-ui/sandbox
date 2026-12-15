@@ -95,7 +95,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   const nDay = list.filter((c) => c.type === 'day').length, nNight = list.length - nDay;
   const url = `${SITE_URL}${P}`, s = shell(AF, false);
   const page = `${head({ title: t('Детские лагеря на Кипре на зимних каникулах 2026/27', 'Kids’ winter camps in Cyprus 2026/27'), description: EN ? `${list.length} programmes over Christmas and New Year: ${nDay} day camps in Limassol, Nicosia, Larnaca and Paphos and ${nNight} overnight camps in Troodos. Dates, prices, ages and contacts.` : `${list.length} ${plural(list.length, 'программа', 'программы', 'программ')} на Рождество и Новый год: ${nDay} дневных лагерей в Лимассоле, Никосии, Ларнаке и Пафосе и ${nNight} смен с проживанием в Троодосе. Даты, цены, возраст и контакты.`,
-    url, image: `${SITE_URL}/cyprus/afisha/og.png`, type: 'website',
+    url, image: `${SITE_URL}/cyprus/kids-camps/og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Детские лагеря на Кипре на зимних каникулах 2026/27', 'Kids’ winter camps in Cyprus 2026/27'), numberOfItems: list.length, itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${url}${c.slug}/` })) }] })}
 <div class="wrap">
   ${s.top}
@@ -158,7 +158,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     const u = `${url}${c.slug}/`, sp = shell(AF, false);
     const desc = `${c.name}: ${[TYPE[c.type].toLowerCase(), CITY[c.city], c.ages, datesOf(c)].filter(Boolean).join(', ')}. ${priceShort(c)}`.slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, P, c.slug), { recursive: true });
-    fs.writeFileSync(path.join(SITE_DIR, P, c.slug, 'index.html'), `${head({ title: `${c.name}: ${t('детский лагерь', 'kids’ camp')}, ${CITY[c.city]}, ${t('зимние каникулы 2026/27', 'winter holidays 2026/27')}`, description: desc, url: u, image: `${SITE_URL}/cyprus/afisha/og.png`, type: 'website' })}
+    fs.writeFileSync(path.join(SITE_DIR, P, c.slug, 'index.html'), `${head({ title: `${c.name}: ${t('детский лагерь', 'kids’ camp')}, ${CITY[c.city]}, ${t('зимние каникулы 2026/27', 'winter holidays 2026/27')}`, description: desc, url: u, image: `${SITE_URL}/cyprus/kids-camps/og.png`, type: 'website' })}
 <div class="wrap">
   ${sp.top}
   <main class="art">${detail(c)}

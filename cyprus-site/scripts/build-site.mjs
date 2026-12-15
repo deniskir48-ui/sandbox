@@ -1709,7 +1709,7 @@ if (BIG.length) {
     .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }` });
   const url = `${SITE_URL}${BIG_PATH}`, s0 = shell(AFISHA.path, false);
   const low = (e) => { const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)/g)].map((m) => m[1]).sort((a, b) => parseFloat(a.replace(',', '.')) - parseFloat(b.replace(',', '.'))); return n[0] ? `Билеты от €${n[0]}` : ''; };
-  const page = `${head({ title: 'Большие концерты на Кипре в 2027 году: даты, площадки, билеты', description: `Звёзды, которые уже объявили концерты на Кипре в 2027 году: ${BIG.map((e) => `${e.display_title ?? e.title} (${full(e.date)}, ${e.city})`).join(', ')}. Даты, площадки, цены и где покупать билеты.`.slice(0, 200), url, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website',
+  const page = `${head({ title: 'Большие концерты на Кипре в 2027 году: даты, площадки, билеты', description: `Звёзды, которые уже объявили концерты на Кипре в 2027 году: ${BIG.map((e) => `${e.display_title ?? e.title} (${full(e.date)}, ${e.city})`).join(', ')}. Даты, площадки, цены и где покупать билеты.`.slice(0, 200), url, image: `${SITE_URL}${BIG_PATH}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Большие концерты на Кипре в 2027 году', itemListElement: BIG.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${AFISHA.path}${e.id.slice(2)}/` })) }] })}
 <div class="wrap">
   ${s0.top}
