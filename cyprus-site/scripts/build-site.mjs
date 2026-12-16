@@ -1893,10 +1893,27 @@ const pages = [];
   const f = path.join(dir, e.name);
   if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(`/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`.replace(/\/+$/, '/'));
 } })(SITE_DIR);
-const today = new Date().toISOString().slice(0, 10);
+// lastmod (16.12): дата последнего настоящего изменения страницы, а не дата сборки. Хеш содержимого и дата хранятся
+// в src/data/page-dates.json; у новой для журнала страницы дата берётся из git (последний коммит этого файла), иначе сегодня.
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+const DATES_FILE = path.resolve('src/data/page-dates.json');
+const oldDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {};
+const { createHash } = await import('node:crypto');
+const { execSync } = await import('node:child_process');
+// На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
+const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
+const newDates = {};
+for (const p of pages) {
+  const f = path.join(SITE_DIR, p, 'index.html'), h = createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 16);
+  const o = oldDates[p];
+  let d = o && o.h === h ? o.d : null;
+  if (!d && !o && !SHALLOW) { try { d = execSync(`git log -1 --format=%cs -- "${path.relative(process.cwd(), f)}"`, { encoding: 'utf8' }).trim() || null; } catch { d = null; } }
+  newDates[p] = { h, d: d ?? today };
+}
+fs.writeFileSync(DATES_FILE, JSON.stringify(Object.fromEntries(Object.keys(newDates).sort().map((k) => [k, newDates[k]])), null, 0).replace(/},"/g, '},\n"') + '\n');
 fs.writeFileSync(path.join(SITE_DIR, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.sort().map((p) => `  <url><loc>${SITE_URL}${p}</loc><lastmod>${today}</lastmod></url>`).join('\n')}
+${pages.sort().map((p) => `  <url><loc>${SITE_URL}${p}</loc><lastmod>${newDates[p].d}</lastmod></url>`).join('\n')}
 </urlset>
 `);
 fs.writeFileSync(path.join(SITE_DIR, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);

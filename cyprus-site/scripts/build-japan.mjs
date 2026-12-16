@@ -8,7 +8,7 @@ import path from 'node:path';
 import { pageKit, render } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
 import yaml from 'js-yaml';
-import { execSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 
 // «Проверено лично» — компании, которыми автор пользовался сам (слова владельца, 04.12).
 const CHECKED = new Set(['freshcar']); // 09.12.2026: Car From Japan (Mizuho Medtrade) убран из «Проверено лично» (владелец)
@@ -20,7 +20,14 @@ const rental = (slug, lang = 'ru') => { const f = path.join(RENT, `${slug}.yaml`
 
 const SRC = path.resolve('src/content/guide/japan-import.md');
 // Дата последней правки текста владельца (16.12): из git, иначе дата файла. Это дата обновления текста, не «проверено».
-const UPDATED = (() => { try { const d = execSync(`git log -1 --format=%cs -- "${SRC}"`, { encoding: 'utf8' }).trim(); if (d) return d; } catch {} return fs.statSync(SRC).mtime.toISOString().slice(0, 10); })();
+// Хранится в src/data/text-dates.json (хеш текста и дата): сервер выкладки пересобирает сайт с короткой историей git, поэтому из git дату не берём.
+const UPDATED = (() => {
+  const F = path.resolve('src/data/text-dates.json'), all = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
+  const h = createHash('sha1').update(fs.readFileSync(SRC)).digest('hex').slice(0, 16), k = 'guide/japan-import.md', o = all[k];
+  if (o && o.h === h) return o.d;
+  const d = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+  all[k] = { h, d }; fs.writeFileSync(F, JSON.stringify(all, null, 2) + '\n'); return d;
+})();
 const MON_RU = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const updRu = () => { const [y, m, d] = UPDATED.split('-').map(Number); return `${d} ${MON_RU[m - 1]} ${y} года`; };
