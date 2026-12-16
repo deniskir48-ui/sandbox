@@ -8,6 +8,7 @@ import path from 'node:path';
 import { pageKit, render } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
 import yaml from 'js-yaml';
+import { execSync } from 'node:child_process';
 
 // «Проверено лично» — компании, которыми автор пользовался сам (слова владельца, 04.12).
 const CHECKED = new Set(['freshcar']); // 09.12.2026: Car From Japan (Mizuho Medtrade) убран из «Проверено лично» (владелец)
@@ -18,6 +19,12 @@ const rental = (slug, lang = 'ru') => { const f = path.join(RENT, `${slug}.yaml`
   return lang === 'en' && fs.existsSync(fe) ? { ...r, ...yaml.load(fs.readFileSync(fe, 'utf8')) } : r; };
 
 const SRC = path.resolve('src/content/guide/japan-import.md');
+// Дата последней правки текста владельца (16.12): из git, иначе дата файла. Это дата обновления текста, не «проверено».
+const UPDATED = (() => { try { const d = execSync(`git log -1 --format=%cs -- "${SRC}"`, { encoding: 'utf8' }).trim(); if (d) return d; } catch {} return fs.statSync(SRC).mtime.toISOString().slice(0, 10); })();
+const MON_RU = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const updRu = () => { const [y, m, d] = UPDATED.split('-').map(Number); return `${d} ${MON_RU[m - 1]} ${y} года`; };
+const updEn = () => { const [y, m, d] = UPDATED.split('-').map(Number); return `${d} ${MON_EN[m - 1]} ${y}`; };
 // Английская версия (WEB-130, шаг 3): japan-import.en.md — тот же текст по-английски, те же «## Компания» в том же порядке.
 // Город, тип компании, депозит и срок считаются по русскому тексту, из английского берутся только тексты.
 const SRC_EN = path.resolve('src/content/guide/japan-import.en.md');
@@ -163,7 +170,7 @@ export function buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
 ${i.checked ? `<p class="note">${t('<b>Проверено лично.</b> Автор City Compas пользовался этой компанией сам.', '<b>Personally checked.</b> The City Compas author has used this company himself.')}</p>` : ''}
 ${render(i.text.join('\n\n'))}${contacts(i)}
       <p class="links">${i.links.filter(([, h]) => !(i.rent && contacts(i).includes(h.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')))).map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ↗</a>`).join('')}</p>
-      <p class="meta">${t('Перед заказом уточняйте условия у компании.', 'Confirm the terms with the company before ordering.')}</p>
+      <p class="meta">${EN ? `Text updated on ${updEn()}. Confirm the terms with the company before ordering.` : `Текст обновлён ${updRu()}. Перед заказом уточняйте условия у компании.`}</p>
     </div>
     ${near.length ? `<section class="more-co"><h2>${EN ? `More in ${CITY_EN[c0[0]]}` : `Ещё в ${c0[0] === 'limassol' ? 'Лимассоле' : c0[0] === 'larnaca' ? 'Ларнаке' : c0[0] === 'nicosia' ? 'Никосии' : 'Пафосе'}`}</h2><ul class="slist">${near.map(tile).join('')}</ul></section>` : ''}
   </main>
