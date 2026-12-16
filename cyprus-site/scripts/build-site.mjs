@@ -1512,6 +1512,12 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       for (const x of pool) if (out.length < 5 && !out.includes(x) && f(x)) out.push(x);
     return out; };
   const cfgOf = (e) => (tags(e).includes('dating') ? DATING : tags(e).includes('christmas') ? XMAS : AFISHA);
+  // Связанные события (16.12): что ещё в этот день в том же городе и что ещё на той же площадке — только из данных афиши.
+  const related = (e, pool) => {
+    const day1 = isLong(e) ? [] : pool.filter((x) => x.id !== e.id && !isLong(x) && x.date === e.date && x.city === e.city).slice(0, 5);
+    const venue = e.venue ? pool.filter((x) => x.id !== e.id && x.venue === e.venue && !day1.includes(x)).slice(0, 4) : [];
+    return { day1, venue };
+  };
   const jobs = [...[DATING, XMAS, AFISHA].flatMap((cfg) => cfg.events.map((e) => [cfg, e, false])), ...PAST.map((e) => [cfgOf(e), e, true])];
   let nPast = 0;
   for (const [cfg, e, past] of jobs) {
@@ -1543,6 +1549,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       ${e.description ?? e.summary ? `<p>${esc(e.description ?? e.summary)}</p>` : ''}
       <ul class="facts">${facts(e).map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}<a href="${cfg.path}${past ? '' : `#${e.id}`}">Все события: ${esc(cfg.nav)}</a></p>
+      ${past ? '' : (({ day1, venue }) => `${day1.length ? `<h2 class="evg">Ещё ${esc(full(e.date))} · ${esc(e.city)}</h2><ul class="evl">${day1.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(x.time ?? 'весь день')} · ${esc(cfgOf(x).typeOf(x, true))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}${venue.length ? `<h2 class="evg">Ещё на площадке ${esc(e.venue)}</h2><ul class="evl">${venue.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}`)(related(e, upcoming))}
       ${past ? `<h2 class="evg">Ближайшие события</h2><ul class="evl">${similar(e, upcoming).map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))} · ${esc(x.city)}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}
     </div>
   </main>
@@ -1597,6 +1604,11 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       ${x.text ? `<p>${esc(x.text)}</p>` : ''}
       <ul class="facts">${rows.map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Open in Google Maps ↗</a>` : ''}<a href="${EP}">All main events</a></p>
+      ${past ? '' : (() => { const d1 = isLong(e) ? [] : enUpcoming.filter((y) => y.id !== e.id && !isLong(y) && y.date === e.date && y.city === e.city).slice(0, 5);
+        const vname = x.venue ?? (/[А-Яа-яЁё]/.test(e.venue ?? '') ? null : e.venue);
+        const vn = vname ? enUpcoming.filter((y) => y.id !== e.id && y.venue === e.venue && !d1.includes(y)).slice(0, 4) : [];
+        const li = (y, sm) => `<li><a href="${EP}${y.id.slice(2)}/"><small>${esc(sm)}</small><b>${esc(y.en.title)}</b></a></li>`;
+        return `${d1.length ? `<h2 class="evg">Also on ${esc(evDateEn(e.date, false))} · ${esc(evCityEn(e))}</h2><ul class="evl nx">${d1.map((y) => li(y, `${y.time ?? 'all day'} · ${EV_TYPE_EN[y.type] ?? 'Event'}`)).join('')}</ul>` : ''}${vn.length ? `<h2 class="evg">More at ${esc(vname)}</h2><ul class="evl nx">${vn.map((y) => li(y, isLong(y) ? (y.date <= TODAY_CY ? `until ${evDateEn(y.end_date, false)}` : `${evDateEn(y.date, false)} – ${evDateEn(y.end_date, false)}`) : evDateEn(y.date, false))).join('')}</ul>` : ''}`; })()}
       ${past ? `<h2 class="evg">Coming up</h2><ul class="evl nx">${enSimilar(e).map((y) => `<li><a href="${EP}${y.id.slice(2)}/"><small>${esc(isLong(y) ? (y.date <= TODAY_CY ? `until ${evDateEn(y.end_date, false)}` : `${evDateEn(y.date, false)} – ${evDateEn(y.end_date, false)}`) : evDateEn(y.date, false))} · ${esc(evCityEn(y))}</small><b>${esc(y.en.title)}</b></a></li>`).join('')}</ul>` : ''}
     </div>
   </main>
