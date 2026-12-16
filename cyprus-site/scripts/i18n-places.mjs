@@ -11,7 +11,7 @@ const DICT = [
   ['Таких мест в Гиде нет. Попробуйте убрать один из фильтров.', 'No places match. Try removing one of the filters.'],
   ['Сбросить фильтры', 'Reset filters'], ['aria-label="Город"', 'aria-label="City"'], ['aria-label="Другие места"', 'aria-label="Other places"'],
   ['>Все <small>', '>All <small>'], ['<span>Тип</span>', '<span>Type</span>'], ['<option value="">Любой</option>', '<option value="">Any</option>'],
-  ['Открыть на карте', 'Open in Google Maps'], ['>Источники<', '>Sources<'], ['Отели и SPA', 'Hotels and spa'], ['>Гид<', '>Guide<'], ['"Гид"', '"Guide"'],
+  ['Открыть на карте', 'Open in Google Maps'], ['Записаться онлайн', 'Book online'], ['>Источники<', '>Sources<'], ['Отели и SPA', 'Hotels and spa'], ['>Гид<', '>Guide<'], ['"Гид"', '"Guide"'],
   ['Айя-Напа и Протарас', 'Ayia Napa and Protaras'], ['в Айя-Напе и Протарасе', 'in Ayia Napa and Protaras'],
   ['в Лимассоле', 'in Limassol'], ['в Ларнаке', 'in Larnaca'], ['в Пафосе', 'in Paphos'], ['в Никосии', 'in Nicosia'],
   ['Лимассол', 'Limassol'], ['Ларнака', 'Larnaca'], ['Пафос', 'Paphos'], ['Никосия', 'Nicosia'],

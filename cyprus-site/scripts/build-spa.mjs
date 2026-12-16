@@ -75,7 +75,7 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
       ${row('Телефон', s.phone, tel)}${row('Часы', s.hours)}${row('Что есть', s.facilities)}${row('Как попасть', s.access)}${row('Цена', s.price)}
       ${row('Сайт', s.website, site)}${row('Instagram', s.instagram, ig)}
     </dl>
-    <div class="acts"><a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts">${s.booking ? `<a class="btn" href="${esc(s.booking)}" target="_blank" rel="noopener">Записаться онлайн ↗</a>` : ''}<a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
     ${s.sources?.length ? `<h2 class="grp">Источники</h2><ul class="src">${s.sources.map((u) => `<li>${src(u)}</li>`).join('')}</ul>` : ''}
     <p class="meta">Проверено ${dateRu(s.verified_at)}. Часы, цены и правила записи меняются: перед визитом уточняйте у заведения.</p>
     ${others.length ? `<nav class="more" aria-label="Другие места"><h2>Ещё бани и SPA ${CITIES.find(([c]) => c === s.city)[2]}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
