@@ -777,7 +777,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
       <span>${esc(SITE_NAME)}: гид по Кипру. Всё о Кипре в одном месте.</span>${artifact ? '' : `
       <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>
-      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}</nav>`}
+      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}<a href="/about/">О проекте</a></nav>`}
     </footer>
   </div>
   
@@ -1257,6 +1257,9 @@ const { buildVets } = await import('./build-vets.mjs');
 const vetsLive = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const { buildCourts } = await import('./build-courts.mjs');
 const courtsLive = buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+// О проекте (DEC-W121).
+const { buildAbout } = await import('./build-about.mjs');
+buildAbout({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 // Глэмпинги и юрты (DEC-W114).
 const { buildGlamping } = await import('./build-glamping.mjs');
 const glampLive = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
@@ -1295,6 +1298,7 @@ const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enVets = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCourts = buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+buildAbout({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
