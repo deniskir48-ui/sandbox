@@ -96,6 +96,10 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     .sos a { color: #B3261E; font-weight: 700; white-space: nowrap; text-underline-offset: 3px; }
     .stars { margin: 6px 0 0; font-size: 1.05rem; } .stars b { font-size: 1.25rem; } .stars small { color: var(--muted); }
     .revs { margin: 14px 0 0; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+    .faq { margin: 30px 0 0; } .faq h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
+    .faq details { border-top: 1px solid var(--line); padding: 12px 0; } .faq details:last-of-type { border-bottom: 1px solid var(--line); }
+    .faq summary { cursor: pointer; font-weight: 700; } .faq details p { margin: 8px 0 0; } .faq details a { color: var(--patina); text-underline-offset: 3px; }
+    .faq .meta { margin-top: 10px; }
     .revs h2 { font: 700 1.15rem/1.1 var(--display); margin: 0 0 6px; } .revs p { margin: 0; } .revs small { display: block; margin-top: 8px; color: var(--muted); font-size: .82rem; }` });
   const counts = Object.fromEntries(ZONES.map(([z]) => [z, list.filter((v) => v.zone === z).length]));
   const ccounts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((v) => v.city === c).length]));
@@ -141,6 +145,30 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     ${others.length ? `<nav class="more" aria-label="${t('Другие клиники', 'Other clinics')}"><h2>${t('Ещё ветклиники', 'More vet clinics')} ${esc(zonePhrase(v.zone))}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
+  // Частые вопросы (WEB-134, 17.12): ответы собираются из данных клиник при каждой сборке; на странице — раскрывающиеся вопросы, в коде — FAQPage.
+  const byCity = (vs) => CITIES.filter(([c]) => vs.some((v) => v.city === c)).map(([c]) => [CITY[c], vs.filter((v) => v.city === c)]);
+  const names = (vs, html) => vs.map((v) => (html ? `<a href="${IDX}${v.slug}/">${esc(v.name)}</a>` : v.name)).join(', ');
+  const cityLines = (vs, html) => byCity(vs).map(([c, xs]) => (html ? `<b>${esc(c)}:</b> ${names(xs, true)}` : `${c}: ${names(xs, false)}`)).join(html ? '<br>' : '; ');
+  const withFlag = (f) => list.filter((v) => flags(v).includes(f));
+  const noH24 = CITIES.filter(([c]) => ccounts[c] && !withFlag('h24').some((v) => v.city === c)).map(([c]) => CITY[c]);
+  const FAQ = [
+    { q: t('Где получить ветпомощь ночью или в выходной?', 'Where can I get vet help at night or on a day off?'), vs: withFlag('h24'),
+      pre: (n) => t(`Круглосуточная экстренная помощь есть в ${n} ${plural(n, 'клинике', 'клиниках', 'клиниках')}:`, `${n} clinics offer 24/7 emergency care:`),
+      post: noH24.length ? t(`Где таких клиник в списке нет (${noH24.join(', ')}), смотрите экстренные номера в блоке «Срочно?» вверху страницы или езжайте в соседний город.`, `In ${noH24.join(', ')} there are no such clinics in the list: see the emergency numbers in the “Emergency?” block at the top or go to a nearby town.`) : '' },
+    { q: t('Какие ветклиники открыты в воскресенье?', 'Which vet clinics are open on Sundays?'), vs: withFlag('sunday'),
+      pre: (n) => t(`По воскресеньям принимают ${n} ${plural(n, 'клиника', 'клиники', 'клиник')}:`, `${n} clinics see patients on Sundays:`),
+      post: t('Клиники с круглосуточной экстренной помощью тоже принимают в выходные.', 'Clinics with 24/7 emergency care also see patients at weekends.') },
+    { q: t('В каких ветклиниках говорят по-русски?', 'Which vet clinics speak Russian?'), vs: withFlag('russian'),
+      pre: (n) => t(`По-русски говорят в ${n} ${plural(n, 'клинике', 'клиниках', 'клиниках')}:`, `Russian is spoken at ${n} clinics:`), post: '' },
+    { q: t('Кто лечит кроликов, птиц и экзотических животных?', 'Who treats rabbits, birds and exotic pets?'), vs: withFlag('exotic'),
+      pre: (n) => t(`Кроликов и экзотических животных принимают ${n} ${plural(n, 'клиника', 'клиники', 'клиник')}:`, `${n} clinics treat rabbits and exotic pets:`), post: t('Перед визитом уточните, работают ли с вашим видом.', 'Check before you go that they treat your species.') },
+    { q: t('Есть ли ветеринар с выездом на дом?', 'Is there a vet who makes home visits?'), vs: withFlag('home'),
+      pre: () => t('На дом выезжают:', 'These vets make home visits:'), post: '' },
+  ].filter((x) => x.vs.length);
+  const faqNote = t(`По данным клиник и Google Карт на ${dateL(list[0].verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.`, `Based on clinic websites and Google Maps as of ${dateL(list[0].verified_at)}. Hours change, especially on holidays: call before you go.`);
+  const faqHtml = `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">${t('Частые вопросы', 'Frequently asked questions')}</h2>${FAQ.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.pre(x.vs.length))}</p><p>${cityLines(x.vs, true)}</p>${x.post ? `<p>${esc(x.post)}</p>` : ''}</details>`).join('')}<p class="meta">${esc(faqNote)}</p></section>`;
+  const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: [x.pre(x.vs.length), cityLines(x.vs, false) + '.', x.post].filter(Boolean).join(' ') } })) };
+
   const L = EN ? { till: 'open until ', all: 'All areas', first: 'Choose a city first', one: 'clinic', many: 'clinics' } : { till: 'открыто до ', all: 'Все районы', first: 'Сначала выберите город', f: ['клиника', 'клиники', 'клиник'] };
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   const page = `${head({ title: t('Ветклиники Кипра: Лимассол, Никосия, Ларнака, Пафос, Айя-Напа — адреса, часы, экстренная помощь и отзывы', 'Vet clinics in Cyprus: Limassol, Nicosia, Larnaca, Paphos, Ayia Napa — addresses, hours, emergencies and reviews'),
@@ -148,7 +176,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
       `${list.length} vet clinics in Limassol, Nicosia, Larnaca, Paphos, Ayia Napa and Protaras by area: emergency lines, home visits, opening hours, which are open now and what Google reviews say.`),
     url: idxUrl, image: `${SITE_URL}${HUB}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Ветклиники Кипра', 'Vet clinics in Cyprus'), numberOfItems: list.length, itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: `${idxUrl}${v.slug}/` })) },
-      crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Ветклиники', 'Vet clinics'), idxUrl]])] })}
+      crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Ветклиники', 'Vet clinics'), idxUrl]]), faqLd] })}
 <div class="wrap">
   ${si.top}
   <main class="sch">
@@ -170,6 +198,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.', 'No clinics match. Try removing a filter.')}</p>
     <p class="empty" id="empty-open" hidden>${t('Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.', 'All clinics here are closed right now. If it is urgent, call one of the emergency numbers above or look for an open clinic in a nearby town.')}</p>
+    ${faqHtml}
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">${t('Как читать список', 'How to read the list')}</h2>
       <p>${t(`<b>Рейтинг и отзывы</b> из Google Карт на ${dateL(list[0].verified_at)}: звёзды и число отзывов, под ними в карточке клиники сводка того, что чаще пишут владельцы. Это мнения посетителей, а не оценка City Compas.`, `<b>Ratings and reviews</b> come from Google Maps as of ${dateL(list[0].verified_at)}: stars and the number of reviews, and on each clinic’s page a summary of what owners mention most. These are visitors’ opinions, not a City Compas rating.`)}</p>
