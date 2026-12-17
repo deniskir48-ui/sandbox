@@ -1,0 +1,36 @@
+# City Compas
+
+> City Compas (citycompas.com) is a guide to Cyprus in Russian and English: what's on around the island this week and verified companies and places (vet clinics, car rental, private schools, saunas and spa, glamping, padel and tennis clubs, cars from Japan). Company listings are checked against the company’s official website, social media or Google Maps listing; most show their sources and the date they were checked.
+
+Russian pages are at the root (/cyprus/...), English pages under /en/ (/en/cyprus/...). Opening hours, prices and event details change: listings show the date they were checked, and readers should confirm with the venue.
+
+## What's on
+
+- [Афиша Кипра (What's on, Russian)](https://citycompas.com/cyprus/afisha/): concerts, shows, exhibitions, festivals and events for kids, updated weekly
+- [What's on in Cyprus (English)](https://citycompas.com/en/cyprus/afisha/): main events of the week
+- [Christmas in Cyprus](https://citycompas.com/en/cyprus/christmas/): Christmas parks, villages, fairs and tree lighting
+- [Big concerts in Cyprus 2027](https://citycompas.com/en/cyprus/concerts-2027/): announced concerts with dates, venues and ticket links
+
+## Guide: verified companies and places
+
+- [Vet clinics in Cyprus](https://citycompas.com/en/cyprus/guide/vets/): clinics in Limassol, Nicosia, Larnaca, Paphos, Ayia Napa and Protaras, with hours, "open now", 24/7 and emergency lines
+- [Car rental in Cyprus](https://citycompas.com/en/cyprus/guide/car-rental/): rental companies, car sharing and aggregators with deposit, credit card, age, licence and driving to the north
+- [Private schools in Cyprus](https://citycompas.com/en/cyprus/guide/private-schools/): private and international schools and Greek language courses
+- [Saunas and spa](https://citycompas.com/en/cyprus/guide/spa/): Russian banyas, saunas, hammams and spa
+- [Glamping and yurts](https://citycompas.com/en/cyprus/guide/glamping/)
+- [Padel and tennis](https://citycompas.com/en/cyprus/guide/courts/): clubs with court types, hours and Playtomic booking
+- [Cars from Japan](https://citycompas.com/en/cyprus/guide/japan-import/): companies that import cars from Japan to Cyprus
+- [Kids' winter camps](https://citycompas.com/en/cyprus/kids-camps/): day and overnight camps over the winter holidays
+
+## Articles
+
+- [How and where to rent a car in Cyprus](https://citycompas.com/en/cyprus/articles/arenda-avto-kipr/): from car sharing to leasing, deposits, licences and what to check
+- [How to give blood in Cyprus](https://citycompas.com/en/cyprus/articles/donor-krovi-kipr/): donation stations, dates and how to prepare
+- [How to buy a used car in Cyprus](https://citycompas.com/en/cyprus/articles/buy-used-car/)
+- [How to order a car from Japan to Cyprus](https://citycompas.com/en/cyprus/articles/car-from-japan/)
+- [Green Points in Cyprus](https://citycompas.com/en/cyprus/articles/green-points/): where to drop off furniture, appliances, branches and batteries for free
+
+## About
+
+- [About City Compas](https://citycompas.com/en/about/): who makes the site, where the data comes from and how it is checked
+- [Sitemap](https://citycompas.com/sitemap.xml)
