@@ -145,7 +145,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     ${others.length ? `<nav class="more" aria-label="${t('Другие клиники', 'Other clinics')}"><h2>${t('Ещё ветклиники', 'More vet clinics')} ${esc(zonePhrase(v.zone))}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
-  // Частые вопросы (WEB-134, 17.12): ответы собираются из данных клиник при каждой сборке; на странице — раскрывающиеся вопросы, в коде — FAQPage.
+  // «Коротко о ветклиниках Кипра» (WEB-134, 17.12; не «частые вопросы» — вопросы составлены по данным, а не по статистике запросов): ответы собираются из данных клиник при каждой сборке; на странице — раскрывающиеся вопросы, в коде — FAQPage.
   const byCity = (vs) => CITIES.filter(([c]) => vs.some((v) => v.city === c)).map(([c]) => [CITY[c], vs.filter((v) => v.city === c)]);
   const names = (vs, html) => vs.map((v) => (html ? `<a href="${IDX}${v.slug}/">${esc(v.name)}</a>` : v.name)).join(', ');
   const cityLines = (vs, html) => byCity(vs).map(([c, xs]) => (html ? `<b>${esc(c)}:</b> ${names(xs, true)}` : `${c}: ${names(xs, false)}`)).join(html ? '<br>' : '; ');
@@ -166,7 +166,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
       pre: () => t('На дом выезжают:', 'These vets make home visits:'), post: '' },
   ].filter((x) => x.vs.length);
   const faqNote = t(`По данным клиник и Google Карт на ${dateL(list[0].verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.`, `Based on clinic websites and Google Maps as of ${dateL(list[0].verified_at)}. Hours change, especially on holidays: call before you go.`);
-  const faqHtml = `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">${t('Частые вопросы', 'Frequently asked questions')}</h2>${FAQ.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.pre(x.vs.length))}</p><p>${cityLines(x.vs, true)}</p>${x.post ? `<p>${esc(x.post)}</p>` : ''}</details>`).join('')}<p class="meta">${esc(faqNote)}</p></section>`;
+  const faqHtml = `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">${t('Коротко о ветклиниках Кипра', 'Vet clinics in Cyprus: quick answers')}</h2>${FAQ.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.pre(x.vs.length))}</p><p>${cityLines(x.vs, true)}</p>${x.post ? `<p>${esc(x.post)}</p>` : ''}</details>`).join('')}<p class="meta">${esc(faqNote)}</p></section>`;
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: [x.pre(x.vs.length), cityLines(x.vs, false) + '.', x.post].filter(Boolean).join(' ') } })) };
 
   const L = EN ? { till: 'open until ', all: 'All areas', first: 'Choose a city first', one: 'clinic', many: 'clinics' } : { till: 'открыто до ', all: 'Все районы', first: 'Сначала выберите город', f: ['клиника', 'клиники', 'клиник'] };
