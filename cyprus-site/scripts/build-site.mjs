@@ -799,7 +799,7 @@ ${proto ? PROTO_CSS : ''}  </style>
     </div>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>${artifact ? '' : `
-  <script type="application/ld+json">${jsonLd(list, cfg)}</script>`}
+  <script type="application/ld+json">${jsonLd(list.filter((e) => hasPage(e) && (e.end_date ?? e.date) >= TODAY_CY), cfg)}</script>`}
   
   <script>
     (function () {
