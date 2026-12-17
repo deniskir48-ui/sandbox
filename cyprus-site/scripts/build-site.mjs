@@ -100,6 +100,9 @@ const ALL = PUBLISHED.filter((e) => (e.end_date ?? e.date) >= YESTERDAY);
 // Прошедшие события (16.12): страница события остаётся с пометкой «Событие прошло» и ближайшими похожими событиями,
 // чтобы адреса, которые уже нашёл Google, не превращались в 404. В списки, календарь и на главную они не попадают.
 const PAST = PUBLISHED.filter((e) => (e.end_date ?? e.date) < YESTERDAY);
+// Закрыто от индексации (DEC-W125): прошедшие события и все английские страницы событий. Страницы открываются, в sitemap и hreflang их нет.
+const NOINDEX = new Set();
+const NOINDEX_META = '<meta name="robots" content="noindex, follow">';
 const key = (e) => `${e.date}T${e.time ?? '00:00'}`;
 const tags = (e) => e.tags ?? [];
 
@@ -1560,6 +1563,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
 `;
     fs.mkdirSync(path.join(SITE_DIR, AFISHA.path, slug), { recursive: true });
     fs.writeFileSync(path.join(SITE_DIR, AFISHA.path, slug, 'index.html'), page);
+    if (past) NOINDEX.add(`${AFISHA.path}${slug}/`);
   }
   console.log(`site${AFISHA.path}<событие>/: ${n} страниц событий, из них ${nPast} прошедших`);
   if (enEvents.length) {
@@ -1591,7 +1595,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       const row = ([kk, v, h]) => `<li><b>${esc(kk)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
       const ld = JSON.parse(jsonLd([e], AFISHA))[0]; ld.url = url; ld.name = x.title; ld.description = (x.text ?? '').slice(0, 160); ld.location.address.addressLocality = evCityEn(e); ld.location.name = x.venue ?? (/[А-Яа-яЁё]/.test(ld.location.name ?? '') ? evCityEn(e) : ld.location.name); if (/[А-Яа-яЁё]/.test(ld.location.address.streetAddress ?? '')) ld.location.address.streetAddress = x.address;
       const desc = `${(x.text ?? '').replace(/\s+\S*$/, '').slice(0, 110)}… ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${place}.`;
-      fs.mkdirSync(path.join(SITE_DIR, EP, slug), { recursive: true });
+      fs.mkdirSync(path.join(SITE_DIR, EP, slug), { recursive: true }); NOINDEX.add(`${EP}${slug}/`);
       fs.writeFileSync(path.join(SITE_DIR, EP, slug, 'index.html'), `${k.head({ title: `${x.title}, ${isLong(e) ? `${evDateEn(e.date, false)} – ${evDateEn(e.end_date, false)}` : evDateEn(e.date, false)}, ${evCityEn(e)}`, description: desc.slice(0, 200), url, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website', ld: past ? [] : [ld] })}
 <div class="wrap">
   ${s.top}
@@ -1818,6 +1822,9 @@ if (BIG.length) {
   fs.mkdirSync(path.join(SITE_DIR, 'en', BIG_PATH), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, 'en', BIG_PATH, 'index.html'), enPage);
 }
+// noindex (DEC-W125): метка в <head> у страниц из NOINDEX.
+for (const p of NOINDEX) { const f = path.join(SITE_DIR, p, 'index.html'); if (fs.existsSync(f)) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${NOINDEX_META}`)); }
+console.log(`noindex: ${NOINDEX.size} страниц (прошедшие события и английские страницы событий)`);
 // Языковые пары (WEB-130): у страницы /en/X/ и её русской пары /X/ — ссылки hreflang (ru, en, x-default = ru) и переключатель RU / EN в верхней полосе.
 {
   const add = (file, links, sw) => {
@@ -1836,7 +1843,8 @@ if (BIG.length) {
     if (e.name !== 'index.html') continue;
     const en = `/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`, ru = en.replace(/^\/en\//, '/'), ruFile = path.join(SITE_DIR, ru, 'index.html');
     if (!fs.existsSync(ruFile)) continue;
-    const links = `<link rel="alternate" hreflang="ru" href="${SITE_URL}${ru}"><link rel="alternate" hreflang="en" href="${SITE_URL}${en}"><link rel="alternate" hreflang="x-default" href="${SITE_URL}${ru}">`;
+    // Если одна из пары закрыта от индексации, hreflang не ставим (только переключатель RU / EN).
+    const links = NOINDEX.has(en) || NOINDEX.has(ru) ? '' : `<link rel="alternate" hreflang="ru" href="${SITE_URL}${ru}"><link rel="alternate" hreflang="en" href="${SITE_URL}${en}"><link rel="alternate" hreflang="x-default" href="${SITE_URL}${ru}">`;
     add(f, links, `<a class="lang" href="${ru}" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a>`);
     add(ruFile, links, `<a class="lang" href="${en}" hreflang="en" lang="en" aria-label="English version">EN</a>`);
     n++;
@@ -1891,7 +1899,7 @@ if (BIG.length) {
 const pages = [];
 (function walk(dir) { for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
   const f = path.join(dir, e.name);
-  if (e.isDirectory()) walk(f); else if (e.name === 'index.html') pages.push(`/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`.replace(/\/+$/, '/'));
+  if (e.isDirectory()) walk(f); else if (e.name === 'index.html') { const p = `/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`.replace(/\/+$/, '/'); if (!NOINDEX.has(p)) pages.push(p); }
 } })(SITE_DIR);
 // lastmod (16.12): дата последнего настоящего изменения страницы, а не дата сборки. Хеш содержимого и дата хранятся
 // в src/data/page-dates.json; у новой для журнала страницы дата берётся из git (последний коммит этого файла), иначе сегодня.
