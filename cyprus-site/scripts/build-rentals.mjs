@@ -167,7 +167,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = [...near.filter((x) => x.type === r.type), ...near.filter((x) => x.type !== r.type)].slice(0, 12);
     const link = (x) => (artifact ? `#r-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Аренда авто', 'Car rental')}</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${esc(city[1])}</a>` : ''}</p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Аренда авто', 'Car rental')}</a>${city ? ` · <a href="${artifact ? `#city-${city[0]}` : (CITY_PATH[city[0]] ? `${IDX}${CITY_PATH[city[0]]}/` : `${IDX}?city=${city[0]}`)}">${esc(city[1])}</a>` : ''}</p>
     <h1>${esc(r.name)}</h1>
     <p class="kicker">${esc([r.type === 'Агрегатор' ? t('Агрегатор', 'Aggregator') : kindOf(r), termLabel(r) && `${t('минимальный срок', 'minimum period')}: ${termLabel(r).toLowerCase()}`].filter(Boolean).join(' · '))}</p>
     ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
@@ -186,7 +186,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${r.features && !r.author_review ? `<h2 class="grp">${t('Особенности', 'Notes')}</h2><p class="ftext">${esc(r.features)}</p>` : ''}
     ${r.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${r.sources.map((s) => `<li>${srcLink(s)}</li>`).join('')}</ul>` : ''}
     <p class="meta">${EN ? `Checked on ${esc(verified(r.verified))}. “Not stated” means the company does not publish this on its website or in its terms; it does not mean there is no restriction or fee. Conditions, deposits and licence requirements change, so confirm with the company before booking.` : `Проверено ${esc(verifiedRu(r.verified))}. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.`}</p>
-    ${others.length ? `<nav class="more" aria-label="${t('Другие прокаты', 'Other rental companies')}"><h2>${t('Ещё прокаты', 'More rental companies')} ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : `${IDX}?city=${city[0]}`}">${t('Все', 'All')} ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
+    ${others.length ? `<nav class="more" aria-label="${t('Другие прокаты', 'Other rental companies')}"><h2>${t('Ещё прокаты', 'More rental companies')} ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : (CITY_PATH[city[0]] ? `${IDX}${CITY_PATH[city[0]]}/` : `${IDX}?city=${city[0]}`)}">${t('Все', 'All')} ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
   };
 
   const intro = (artifact, h1 = t('Аренда авто на Кипре', 'Car rental in Cyprus')) => `<p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · ${t('Автомобили', 'Cars')}</p>

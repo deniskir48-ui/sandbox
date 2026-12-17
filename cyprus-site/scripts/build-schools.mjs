@@ -242,7 +242,7 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     const others = list.filter((x) => x.city === s.city && x.slug !== s.slug);
     const link = (x) => (artifact ? `#s-${x.slug}` : `${IDX}${x.slug}/`);
     return `
-    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Частные школы', 'Private schools')}</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : `${IDX}?city=${CITY_SLUG[s.city]}`}">${esc(cityL(s.city))}</a></p>
+    <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Частные школы', 'Private schools')}</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : (counts[s.city] >= 3 ? `${IDX}${CITY_SLUG[s.city]}/` : `${IDX}?city=${CITY_SLUG[s.city]}`)}">${esc(cityL(s.city))}</a></p>
     <div class="h1w">${logo(s, artifact, 56)}<h1>${esc(s.name)}</h1></div>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || t('Нет в реестре частных школ Минобразования', 'Not in the Ministry of Education register of private schools'))}. ${t('Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.', 'Before enrolling your child, check which education certificate this organisation issues.')}</p>` : ''}
     ${facts(s)}
