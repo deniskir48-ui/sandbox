@@ -269,6 +269,10 @@ const campsBanner = () => (CAMPS.length ? `  <a class="xbanner camps" href="${CA
 const { loadTruck, TRUCK_PATH } = await import('./build-truck.mjs');
 const TRUCK = loadTruck();
 const truckBanner = (en) => (TRUCK ? `  <a class="xbanner truck" href="${en ? '/en' : ''}${TRUCK_PATH}" data-until="${TRUCK.days[TRUCK.days.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'Coca-Cola Christmas truck: route' : 'Грузовик Coca-Cola: маршрут'}</b><small>${en ? 'Where and when Santa’s truck stops, 17–30 December' : 'Где и когда останавливается грузовик с Сантой, 17–30 декабря'}</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
+// Куда пойти 24–26 декабря (DEC-W126): плашка на «Рождестве» и афише до 26 декабря.
+const { loadXmasDays, XDAYS_PATH } = await import('./build-xmas-days.mjs');
+const XDAYS = loadXmasDays();
+const xdaysBanner = () => (XDAYS?.length ? `  <a class="xbanner xdays" href="${XDAYS_PATH}" data-until="2026-12-26">${TREE_SVG}<span><b>Куда пойти 24–26 декабря</b><small>${XDAYS.length} ${((n) => (n % 10 === 1 && n % 100 !== 11 ? 'вариант' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'варианта' : 'вариантов'))(XDAYS.length)}: одному, с друзьями, вдвоём и с детьми</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
 const BIG_PATH = '/cyprus/concerts-2027/';
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
 const bigBanner = (artifact) => {
@@ -277,7 +281,7 @@ const bigBanner = (artifact) => {
   return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Большие концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 };
 const XMAS = {
-  top: (artifact) => (artifact ? '' : truckBanner(false)) + datingBanner(artifact),
+  top: (artifact) => (artifact ? '' : xdaysBanner() + truckBanner(false)) + datingBanner(artifact),
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
   title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
@@ -310,7 +314,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : truckBanner(false) + campsBanner()) + bigBanner(artifact);
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : xdaysBanner() + truckBanner(false) + campsBanner()) + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -418,7 +422,7 @@ const PROTO_CSS = `
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
-    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.camps .ic { color: #A8432A; }
+    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.xdays .ic { color: #28744A; } .xbanner.camps .ic { color: #A8432A; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -1271,6 +1275,8 @@ const { buildCamps } = await import('./build-camps.mjs');
 const campsLive = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const { buildTruck } = await import('./build-truck.mjs');
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+const { buildXmasDays } = await import('./build-xmas-days.mjs');
+buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...glampLive, ...vetsLive, ...courtsLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
