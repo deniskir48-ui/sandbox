@@ -9,6 +9,7 @@ Russian pages are at the root (/cyprus/...), English pages under /en/ (/en/cypru
 - [Афиша Кипра (What's on, Russian)](https://citycompas.com/cyprus/afisha/): concerts, shows, exhibitions, festivals and events for kids, updated weekly
 - [What's on in Cyprus (English)](https://citycompas.com/en/cyprus/afisha/): main events of the week
 - [Christmas in Cyprus](https://citycompas.com/en/cyprus/christmas/): Christmas parks, villages, fairs and tree lighting
+- [Куда пойти на Рождество 24–26 декабря 2026 (Russian)](https://citycompas.com/cyprus/christmas/24-26-dekabrya/): Christmas Eve, Christmas Day and 26 December in Cyprus: dinners and lunches, parties, concerts, Christmas villages and events for kids, with time, place, price and source link
 - [Big concerts in Cyprus 2027](https://citycompas.com/en/cyprus/concerts-2027/): announced concerts with dates, venues and ticket links
 
 ## Guide: verified companies and places

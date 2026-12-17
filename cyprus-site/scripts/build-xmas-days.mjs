@@ -40,7 +40,7 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     .xd-top { display: inline-block; margin-left: 6px; vertical-align: 2px; font: 700 .72rem var(--body); color: #fff; background: var(--copper); border-radius: 999px; padding: 2px 8px; }
     .xd-l a { color: var(--patina); font-weight: 600; text-underline-offset: 3px; } .xd-a { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .92rem; }
     .xd-w { display: flex; flex-wrap: wrap; gap: 4px; } .xd-w span { font-size: .74rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
-    .xd-empty { margin: 18px 0 0; color: var(--muted); }` });
+    .xd-empty { margin: 18px 0 0; color: var(--muted); } .xd-sum { margin: 34px 0 0; } .xd-sum h2 { font: 700 1.4rem/1.15 var(--display); margin: 0 0 10px; }` });
   const s = shell('/cyprus/christmas/', false);
   const whoName = Object.fromEntries(WHO);
   const li = (x, d) => `<li data-type="${typeOf(x)}" data-first="${x.days[0] === d ? 1 : 0}" data-days="${x.days.join(' ')}" data-who="${x.who.join(' ')}" data-city="${esc(x.city)}" data-p="${x.prio}">
@@ -54,10 +54,19 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
       </li>`;
   const plural = (n) => (n % 10 === 1 && n % 100 !== 11 ? 'вариант' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'варианта' : 'вариантов');
   const n = items.length;
+  // Сводка для поиска и нейросетей (17.12): цифры и главное по дням, собрано из тех же данных; видна внизу страницы.
+  const cnt = (k) => items.filter((x) => typeOf(x) === k).length, kidsN = items.filter((x) => x.who.includes('kids')).length;
+  const freeN = items.filter((x) => /^бесплатно/i.test(x.price)).length;
+  const tops = (d) => items.filter((x) => x.prio === 1 && x.days[0] === d);
+  const sumDays = DAYS.map(([d, t, sub]) => { const all = items.filter((x) => x.days.includes(d)), tp = tops(d);
+    return { d, t, sub, n: all.length, text: `${t} (${sub}): ${all.length} ${plural(all.length)}.${tp.length ? ` Главное: ${tp.map((x) => `${x.title} (${x.city})`).join(', ')}.` : ''}` }; });
+  const sumIntro = `На 24–26 декабря 2026 года на Кипре ${n} ${plural(n)}: обеды и ужины (${cnt('food')}), вечеринки и танцы (${cnt('party')}), концерты, спектакли и кино (${cnt('show')}), рождественские деревни и ярмарки (${cnt('village')}), мастерские, прогулки и походы (${cnt('active')}). Для детей подходят ${kidsN}, бесплатно ${freeN}.`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Рождество на Кипре', item: `${SITE_URL}/cyprus/christmas/` }, { '@type': 'ListItem', position: 2, name: 'Куда пойти 24–26 декабря', item: url }] }];
-  const page = `${head({ title: 'Рождество на Кипре 24–26 декабря 2026: куда пойти одному, с друзьями, вдвоём и с детьми',
-    description: `${n} ${plural(n)} на Сочельник, Рождество и 26 декабря: ужины и обеды, вечеринки, концерты, рождественские деревни и события для детей. Время, место, цена и ссылка на анонс.`,
+    { '@type': 'ListItem', position: 1, name: 'Рождество на Кипре', item: `${SITE_URL}/cyprus/christmas/` }, { '@type': 'ListItem', position: 2, name: 'Куда пойти 24–26 декабря', item: url }] },
+    { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Куда пойти на Рождество на Кипре, 24–26 декабря 2026', description: sumIntro, numberOfItems: n,
+      itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: `${x.title}, ${x.date}${x.time ? ` ${x.time}` : ''}, ${x.city}`, url: x.url })) }];
+  const page = `${head({ title: 'Куда пойти на Рождество на Кипре 24–26 декабря 2026: ужины, вечеринки, деревни, с детьми',
+    description: `${n} ${plural(n)} на Сочельник, Рождество и 26 декабря на Кипре: обеды и ужины (${cnt('food')}), вечеринки (${cnt('party')}), концерты (${cnt('show')}), рождественские деревни (${cnt('village')}), для детей (${kidsN}). Время, место и цена.`,
     url, image: `${SITE_URL}${XDAYS_PATH}og.png`, type: 'website', ld })}
 <div class="wrap">
   ${s.top}
@@ -76,6 +85,7 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
       ${DAYS.map(([d, t, sub]) => `<h2 class="xd-day" data-day="${d}">${esc(t)}<small>${esc(sub)}</small></h2>
       <ul class="xd-l" data-day="${d}">${items.filter((x) => x.days.includes(d)).map((x) => li(x, d)).join('')}</ul>`).join('\n      ')}
       <p class="xd-empty" id="xd-empty" hidden>Под такие фильтры ничего нет. Попробуйте другой день или город.</p>
+      <section class="xd-sum" aria-labelledby="xd-sum-h"><h2 id="xd-sum-h">Коротко: Рождество на Кипре 24–26 декабря</h2><p>${esc(sumIntro)}</p>${sumDays.map((s) => `<p>${esc(s.text)}</p>`).join('')}</section>
       <p class="meta">Подборка City Compas по анонсам организаторов, visitcyprus.com и афиш. Наличие мест не проверялось: перед походом бронируйте или звоните. Ещё: <a href="/cyprus/christmas/">Рождество на Кипре</a> (парки и деревни на весь сезон) и <a href="/cyprus/afisha/">афиша на неделю</a>.</p>
     </div>
   </main>
