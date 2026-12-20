@@ -1,0 +1,19 @@
+# week-import
+# Строка 418 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Пернатое Рождество Санты"
+status: published
+type: kids
+priority: 4
+date: "2026-12-26"
+time: "18:30"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "Современный детский театр теней Элены Папахристофору."
+end_time: "19:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=21"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=21"
+tags: [christmas, christmas-other]

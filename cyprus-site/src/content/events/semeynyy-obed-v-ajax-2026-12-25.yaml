@@ -1,0 +1,19 @@
+# week-import
+# Строка 213 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · ajaxhotel.com
+# Замечание редактора: Напитки оплачиваются отдельно.
+title: "Семейный обед в Ajax"
+status: published
+type: kids
+priority: 3
+date: "2026-12-25"
+time: "13:00"
+city: "Лимассол"
+venue: "Ajax Hotel"
+summary: "Праздничный шведский стол с индейкой, шоколадным поленом и рождественским пудингом."
+price: "€62, дети €35, до 2 лет бесплатно"
+ticket_url: "https://www.ajaxhotel.com/Resources/files/Ajax_Festivities_Gold.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.ajaxhotel.com/Resources/files/Ajax_Festivities_Gold.pdf"
+tags: [christmas, christmas-other]

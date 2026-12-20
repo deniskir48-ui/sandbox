@@ -1,0 +1,21 @@
+# week-import
+# Строка 296 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · cvar.severis.org
+# Замечание редактора: Бронь 22 300991.
+title: "«Потерялись в музее»"
+status: published
+type: other
+priority: 4
+date: "2026-12-23"
+time: "11:00"
+city: "Никосия"
+venue: "музей CVAR"
+summary: "Дети разгадывают загадки и ищут среди экспонатов игрушечных солдатиков, сбежавших из витрины."
+end_time: "12:30"
+price: "€10 за ребёнка"
+language: "греческий"
+ticket_url: "https://cvar.severis.org/en/education/families/family-workshops/festive-moments-2026-lost-in-the-museum/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cvar.severis.org/en/education/families/family-workshops/festive-moments-2026-lost-in-the-museum/"
+tags: [christmas, christmas-other]

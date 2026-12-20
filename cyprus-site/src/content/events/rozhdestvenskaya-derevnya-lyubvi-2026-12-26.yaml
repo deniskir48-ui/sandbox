@@ -1,0 +1,19 @@
+# week-import
+# Строка 152 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Рождественская деревня любви"
+status: published
+type: festival
+priority: 3
+date: "2026-12-26"
+time: "16:00"
+city: "Псематисменос"
+venue: "культурный центр, район Ларнаки"
+summary: "Местный культурный клуб устраивает семейный вечер у здания культурного центра."
+end_time: "21:00"
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%BF-%CF%87%CF%89%CF%81%CE%B9%CF%8C-%CE%B1%CE%B3%CE%AC%CF%80%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CF%88%CE%B5%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-2026-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%BF-%CF%87%CF%89%CF%81%CE%B9%CF%8C-%CE%B1%CE%B3%CE%AC%CF%80%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CF%88%CE%B5%CE%BC%CE%B1%CF%84%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF-2026-2026-12-26"
+tags: [christmas, christmas-villages]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 23 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · feverup.com
+# Замечание редактора: На Fever доступны зоны от €28,50. В том же зале на это время также указан Вивальди. Время Coldplay совпадает с The Pear.
+title: "Candlelight. Coldplay и Эд Ширан"
+status: published
+type: concert
+priority: 2
+date: "2026-12-27"
+time: "20:30"
+city: "Никосия"
+venue: "театр Pallas"
+summary: "Струнный квартет Nesonia Strings исполнит при свечах Fix You, Viva La Vida, Perfect, Shape of You и другие песни."
+price: "от €28,50"
+ticket_url: "https://feverup.com/m/669429"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/669429"

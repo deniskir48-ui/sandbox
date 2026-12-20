@@ -1,0 +1,18 @@
+# week-import
+# Строка 470 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Двери в 19:00. Бронь 99 484010.
+title: "Захариас Заннетту. Best Of"
+status: published
+type: standup
+priority: 4
+date: "2026-12-27"
+time: "20:00"
+city: "Арадиппу"
+venue: "Riza All Day, район Ларнаки"
+summary: "Стендап-комик собрал в одну программу лучшие номера разных лет."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/%CE%B6%CE%B1%CF%87%CE%B1%CF%81%CE%AF%CE%B1%CF%82-%CE%B6%CE%B1%CE%BD%CE%BD%CE%AD%CF%84%CF%84%CE%BF%CF%85-best-of-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B6%CE%B1%CF%87%CE%B1%CF%81%CE%AF%CE%B1%CF%82-%CE%B6%CE%B1%CE%BD%CE%BD%CE%AD%CF%84%CF%84%CE%BF%CF%85-best-of-2026-12-27"

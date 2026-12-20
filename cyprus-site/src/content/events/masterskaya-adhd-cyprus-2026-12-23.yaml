@@ -1,0 +1,19 @@
+# week-import
+# Строка 305 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · mymall.com.cy
+title: "Мастерская ADHD Cyprus"
+status: published
+type: festival
+priority: 4
+date: "2026-12-23"
+time: "12:30"
+city: "Лимассол"
+venue: "MyMall, первый этаж"
+summary: "Рождественские поделки вместе с командой ADHD Cyprus."
+end_time: "18:30"
+price: "Не указана"
+ticket_url: "https://www.mymall.com.cy/christmas-activities/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.mymall.com.cy/christmas-activities/"
+tags: [christmas, christmas-lights]

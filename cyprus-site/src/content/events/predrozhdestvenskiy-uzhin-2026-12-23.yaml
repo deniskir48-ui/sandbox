@@ -1,0 +1,19 @@
+# week-import
+# Строка 319 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Бронь через ресторан.
+title: "Предрождественский ужин"
+status: published
+type: other
+priority: 4
+date: "2026-12-23"
+time: "19:00"
+city: "Лимассол"
+venue: "POLY"
+summary: "В ресторане на проспекте Макариу подготовили специальное сет-меню на один вечер."
+price: "€75"
+ticket_url: "https://thepearcyprus.com/events/2026-12-23-poly-christmas-dinner/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-23-poly-christmas-dinner/"
+tags: [christmas, christmas-other]

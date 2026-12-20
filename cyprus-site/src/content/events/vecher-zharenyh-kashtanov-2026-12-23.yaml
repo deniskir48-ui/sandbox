@@ -1,0 +1,19 @@
+# week-import
+# Строка 45 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · aradippou.org.cy
+title: "Вечер жареных каштанов"
+status: published
+type: festival
+priority: 2
+date: "2026-12-23"
+time: "19:00"
+city: "Трулли"
+venue: "площадь Соматион, район Ларнаки"
+summary: "На деревенской площади гостей угостят каштанами, глинтвейном и горячими напитками."
+end_time: "22:00"
+price: "Бесплатно"
+ticket_url: "https://aradippou.org.cy/event/roasted-chestnuts-troulloi-municipal-district/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://aradippou.org.cy/event/roasted-chestnuts-troulloi-municipal-district/"
+tags: [christmas, christmas-other]

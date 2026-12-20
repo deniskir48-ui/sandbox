@@ -1,0 +1,19 @@
+# week-import
+# Строка 441 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · mymall.com.cy
+title: "Праздничная фоторамка"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-27"
+time: "12:00"
+city: "Лимассол"
+venue: "MyMall, фуд-корт"
+summary: "Дети украсят рамку для снимка и смогут сделать аквагрим."
+end_time: "16:00"
+price: "Не указана"
+ticket_url: "https://www.mymall.com.cy/christmas-activities/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.mymall.com.cy/christmas-activities/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 416 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · soldout.com.cy
+title: "«Рождественские сказки»"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-26"
+time: "17:00"
+city: "Никосия"
+venue: "Theatro Maskarini"
+summary: "Актёры Team Art разыграют три праздничные истории за один час."
+price: "€10"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4744/lang/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4744/lang/en"
+tags: [christmas, christmas-other]

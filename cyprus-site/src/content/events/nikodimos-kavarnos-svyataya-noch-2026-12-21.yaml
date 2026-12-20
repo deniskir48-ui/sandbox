@@ -1,0 +1,18 @@
+# week-import
+# Строка 95 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Билеты · soldout.com.cy
+title: "Никодимос Каварнос. «Святая ночь»"
+status: published
+type: concert
+priority: 3
+date: "2026-12-21"
+time: "20:30"
+city: "Никосия"
+venue: "Муниципальный театр"
+summary: "Архимандрит Никодимос Каварнос исполнит византийские песнопения вместе с хором Sinfonia Magistrale из 45 человек. Концерт длится два часа."
+price: "€20–40, до 18 лет на балконе €15"
+ticket_url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4674/lang/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4674/lang/en"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 80 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Адрес и вход по Cyprus Now.
+title: "Barking Cats Radio"
+status: published
+type: party
+priority: 2
+date: "2026-12-26"
+time: "17:00"
+city: "Никосия"
+venue: "Периклеус, 10"
+summary: "Уличная вечеринка с резидентами местного радио, в том числе Penny K и Motif."
+end_time: "23:30"
+price: "Бесплатно"
+ticket_url: "https://cyprusnow.app/event/barking-cats-street-party-xmas-edition-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/barking-cats-street-party-xmas-edition-2026-12-26"
+tags: [christmas, christmas-other]

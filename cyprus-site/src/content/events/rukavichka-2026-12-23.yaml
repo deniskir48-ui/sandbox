@@ -1,0 +1,20 @@
+# week-import
+# Строка 43 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · soldout.com.cy
+# Замечание редактора: Нужны билеты ребёнку и сопровождающему.
+title: "«Рукавичка»"
+status: published
+type: kids
+priority: 2
+date: "2026-12-23"
+end_date: "2026-12-27"
+city: "Лимассол"
+venue: "«Станиславский в отпуске»"
+summary: "Камерный спектакль для самых маленьких. Длится 40 минут, в финале детям вручат подарок."
+price: "€20 за человека"
+language: "русский"
+ticket_url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4717/lang/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4717/lang/en"
+tags: [christmas, christmas-other]

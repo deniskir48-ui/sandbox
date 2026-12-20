@@ -1,0 +1,19 @@
+# week-import
+# Строка 134 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Как делают зиванию"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-25"
+time: "16:00"
+city: "Киперунда"
+venue: "рождественская деревня, район Лимассола"
+summary: "Йоргос Панайоту покажет, как производят традиционный кипрский напиток."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=36"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=36"
+tags: [christmas, christmas-other]

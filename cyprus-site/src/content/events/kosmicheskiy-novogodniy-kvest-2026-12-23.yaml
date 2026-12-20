@@ -1,0 +1,19 @@
+# week-import
+# Строка 109 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · events.letsgo.cy
+title: "Космический новогодний квест"
+status: published
+type: concert
+priority: 3
+date: "2026-12-23"
+time: "17:00"
+city: "Лимассол"
+venue: "COSMOPORT"
+summary: "Трёхчасовая игра с виртуальной реальностью. В стоимость входят сертификат и подарок от Санты."
+end_time: "20:00"
+price: "€50"
+ticket_url: "https://events.letsgo.cy/ru/event/new-year-space-quest-at-cosmoport-2026-12-23-1906"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/new-year-space-quest-at-cosmoport-2026-12-23-1906"
+tags: [christmas, christmas-other]

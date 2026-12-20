@@ -1,0 +1,20 @@
+# week-import
+# Строка 12 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprus-mail.com
+# Замечание редактора: 25 и 26 декабря рейсов нет.
+title: "Love Bus"
+status: published
+type: tour
+priority: 2
+date: "2026-12-27"
+time: "17:00"
+city: "Пафос"
+venue: "площадь 28 Октября"
+summary: "Красный автобус каждые полчаса отправляется на прогулку по украшенным улицам Пафоса."
+end_time: "21:00"
+price: "Бесплатно"
+ticket_url: "https://www.cyprus-mail.com/2026/12/12/festive-events-in-paphos"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cyprus-mail.com/2026/12/12/festive-events-in-paphos"
+tags: [christmas, christmas-other]

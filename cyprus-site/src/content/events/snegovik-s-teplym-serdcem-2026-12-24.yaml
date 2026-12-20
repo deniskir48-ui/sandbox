@@ -1,0 +1,19 @@
+# week-import
+# Строка 336 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "«Снеговик с тёплым сердцем»"
+status: published
+type: kids
+priority: 4
+date: "2026-12-24"
+time: "11:30"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Театральная мастерская о взаимопомощи для детей."
+end_time: "12:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=18"
+tags: [christmas, christmas-other]

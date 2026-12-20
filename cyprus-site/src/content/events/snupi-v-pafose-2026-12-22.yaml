@@ -1,0 +1,19 @@
+# week-import
+# Строка 98 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · kids.cy
+title: "Снупи в Пафосе"
+status: published
+type: talk
+priority: 3
+date: "2026-12-22"
+time: "15:00"
+city: "Пафос"
+venue: "Kings Avenue Mall"
+summary: "Встреча, фотографии и танцы с персонажем в торговом центре."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://kids.cy/ru/events/snoopy-is-coming-to-kings-avenue-mall-2026-12-19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://kids.cy/ru/events/snoopy-is-coming-to-kings-avenue-mall-2026-12-19"
+tags: [christmas, christmas-other]

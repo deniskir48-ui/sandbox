@@ -1,0 +1,17 @@
+# week-import
+# Строка 260 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · soldout.com.cy
+title: "«Ложь разума» Сэма Шепарда"
+status: published
+type: kids
+priority: 4
+date: "2026-12-21"
+time: "20:30"
+city: "Лимассол"
+venue: "Rialto"
+summary: "Театр «Дионисос» ставит американскую семейную драму о насилии и его последствиях. Продолжительность 110 минут."
+price: "€15, льготный €12"
+ticket_url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4701/lang/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4701/lang/en"

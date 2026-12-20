@@ -1,0 +1,19 @@
+# week-import
+# Строка 42 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · starlitscreens.com
+# Замечание редактора: Стандартная цена в FAQ, итоговую стоимость сеанса уточнить при покупке.
+title: "«Гринч» под открытым небом"
+status: published
+type: cinema
+priority: 2
+date: "2026-12-27"
+time: "17:00"
+city: "Айя-Напа"
+venue: "марина"
+summary: "Вечернее кино у моря. Гринч решает сорвать Рождество в соседнем городке."
+price: "Обычный тариф €12, до 12 лет €8"
+ticket_url: "https://starlitscreens.com/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://starlitscreens.com/"
+tags: [christmas, christmas-other]

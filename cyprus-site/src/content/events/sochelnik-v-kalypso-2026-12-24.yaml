@@ -1,0 +1,20 @@
+# week-import
+# Строка 360 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Сочельник в Kalypso"
+status: published
+type: concert
+priority: 4
+date: "2026-12-24"
+time: "18:30"
+city: "Агиос-Тихонас"
+venue: "Amathus Beach, район Лимассола"
+summary: "Праздничный шведский стол и выступление музыкального дуэта."
+end_time: "22:00"
+price: "€90, дети €45"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-amathus-kalypso-christmas-eve/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-amathus-kalypso-christmas-eve/"
+tags: [christmas, christmas-other]

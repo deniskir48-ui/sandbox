@@ -1,0 +1,19 @@
+# week-import
+# Строка 127 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Бронь по телефону 96 315622. Первая из трёх дат тура.
+title: "Margaris and the Band"
+status: published
+type: concert
+priority: 3
+date: "2026-12-24"
+time: "20:00"
+city: "Лимассол"
+venue: "Ravens Music Hall"
+summary: "Рождественский концерт Янниса Маргариса с группой. Специальная гостья тура — Катерина Лазариду."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/margaris-and-the-band-live-concert-tour-in-cyprus-2026-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/margaris-and-the-band-live-concert-tour-in-cyprus-2026-2026-12-24"
+tags: [christmas, christmas-other]

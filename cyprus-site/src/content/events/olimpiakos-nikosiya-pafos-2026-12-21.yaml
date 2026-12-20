@@ -1,0 +1,17 @@
+# week-import
+# Строка 92 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · cfa.com.cy
+title: "«Олимпиакос» Никосия — «Пафос»"
+status: published
+type: other
+priority: 3
+date: "2026-12-21"
+time: "19:00"
+city: "Никосия"
+venue: "стадион GSP"
+summary: "Домашний матч никосийского клуба в чемпионате Кипра по футболу."
+price: "Не указана"
+ticket_url: "https://www.cfa.com.cy/Gr/fixtures/%2068153713"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cfa.com.cy/Gr/fixtures/%2068153713"

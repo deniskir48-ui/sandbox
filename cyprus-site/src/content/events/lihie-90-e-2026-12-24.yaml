@@ -1,0 +1,18 @@
+# week-import
+# Строка 20 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Двери в 19:00.
+title: "«Лихие 90-е»"
+status: published
+type: concert
+priority: 2
+date: "2026-12-24"
+time: "20:00"
+city: "Гермасойя"
+venue: "Music Hall, район Лимассола"
+summary: "Танцевальное шоу с живыми версиями песен «Миража», «Комбинации» и «Ласкового мая»."
+price: "от €10"
+ticket_url: "https://cyprusnow.app/event/%D0%BB%D0%B8%D1%85%D0%B8%D0%B5-90-%D0%B5-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%D0%BB%D0%B8%D1%85%D0%B8%D0%B5-90-%D0%B5-2026-12-24"

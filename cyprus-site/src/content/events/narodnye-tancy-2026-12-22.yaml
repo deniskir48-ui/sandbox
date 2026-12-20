@@ -1,0 +1,19 @@
+# week-import
+# Строка 184 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Народные танцы"
+status: published
+type: kids
+priority: 3
+date: "2026-12-22"
+time: "17:00"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Детская группа фольклорного общества Лимассола покажет кипрские и греческие танцы."
+end_time: "18:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 395 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Christmas After Dark"
+status: published
+type: party
+priority: 4
+date: "2026-12-25"
+time: "22:00"
+city: "Лимассол"
+venue: "7seas"
+summary: "Ночная рождественская вечеринка в 7seas. В 22:00 открываются двери."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/christmas-after-dark-christmas-edition-party-in-limassol-2026-12-25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-after-dark-christmas-edition-party-in-limassol-2026-12-25"
+tags: [christmas, christmas-other]

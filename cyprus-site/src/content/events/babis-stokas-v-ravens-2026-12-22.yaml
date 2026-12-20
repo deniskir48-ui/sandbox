@@ -1,0 +1,18 @@
+# week-import
+# Строка 105 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Время открытия дверей. Столы для компаний от 5 человек.
+title: "Бабис Стокас в Ravens"
+status: published
+type: concert
+priority: 3
+date: "2026-12-22"
+time: "21:30"
+city: "Лимассол"
+venue: "Ravens Music Hall"
+summary: "Вокалист Pyx Lax исполнит песни группы и сольные композиции."
+price: "€25 заранее, €30 на входе, плюс минимум €10 на бар"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CF%80%CE%AC%CE%BC%CF%80%CE%B7%CF%82-%CF%83%CF%84%CF%8C%CE%BA%CE%B1%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CF%80%CE%AC%CE%BC%CF%80%CE%B7%CF%82-%CF%83%CF%84%CF%8C%CE%BA%CE%B1%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-22"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Организатор · etkocyprus.com
+# Замечание редактора: На входе нужен оригинал удостоверения личности. Стартовая цена по WGO Limassol.
+title: "Xmas Festival в ETKO"
+status: published
+type: party
+priority: 1
+date: "2026-12-26"
+time: "19:00"
+city: "Лимассол"
+venue: "ETKO, Hangar и Garden"
+summary: "На сцене Hangar — рождественское шоу Love Generation, в Garden — DISKOTEK от Mix FM; DEVV и MARYME сыграют хиты 2000-х и 2010-х. Один билет на обе сцены."
+price: "от €15"
+ticket_url: "https://etkocyprus.com/events/xmasfestival/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://etkocyprus.com/events/xmasfestival/"
+tags: [christmas, christmas-other]

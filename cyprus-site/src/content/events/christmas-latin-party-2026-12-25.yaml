@@ -1,0 +1,18 @@
+# week-import
+# Строка 61 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · danz.ly
+title: "Christmas Latin Party"
+status: published
+type: party
+priority: 2
+date: "2026-12-25"
+time: "21:30"
+city: "Никосия"
+venue: "Bailemos Dance School"
+summary: "Танцевальный вечер с DJ LP. В программе поровну сальсы и бачаты."
+price: "€20, два напитка включены"
+ticket_url: "https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios"
+tags: [christmas, christmas-other]

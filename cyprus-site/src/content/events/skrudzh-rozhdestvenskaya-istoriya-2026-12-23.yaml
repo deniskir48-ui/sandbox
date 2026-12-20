@@ -1,0 +1,19 @@
+# week-import
+# Строка 315 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · larnaka.org.cy
+title: "«Скрудж. Рождественская история»"
+status: published
+type: kids
+priority: 4
+date: "2026-12-23"
+time: "17:00"
+city: "Ороклини"
+venue: "Муниципальный театр, район Ларнаки"
+summary: "Детский спектакль театра Piccolo по повести Диккенса."
+price: "Не указана"
+language: "греческий"
+ticket_url: "https://www.larnaka.org.cy/en/events/paidiki-theatriki-parastasi-skroutz-mia-christougenniatiki-istoria/?occurrence=2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.larnaka.org.cy/en/events/paidiki-theatriki-parastasi-skroutz-mia-christougenniatiki-istoria/?occurrence=2026-12-23"
+tags: [christmas, christmas-other]

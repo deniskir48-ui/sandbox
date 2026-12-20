@@ -1,0 +1,17 @@
+# week-import
+# Строка 425 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "«Четыре голоса, одна эпоха»"
+status: published
+type: concert
+priority: 4
+date: "2026-12-26"
+time: "21:00"
+city: "Никосия"
+venue: "Antonakis Music Hall"
+summary: "Программа классических греческих песен в духе вокальных ансамблей прошлого века."
+price: "€15"
+ticket_url: "https://cyprusnow.app/event/%CF%84%CE%AD%CF%83%CF%83%CE%B5%CF%81%CE%B9%CF%82-%CF%86%CF%89%CE%BD%CE%AD%CF%82-%CE%BC%CE%B9%CE%B1-%CE%B5%CF%80%CE%BF%CF%87%CE%AE-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%84%CE%AD%CF%83%CF%83%CE%B5%CF%81%CE%B9%CF%82-%CF%86%CF%89%CE%BD%CE%AD%CF%82-%CE%BC%CE%B9%CE%B1-%CE%B5%CF%80%CE%BF%CF%87%CE%AE-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2026-12-26"

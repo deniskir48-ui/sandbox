@@ -1,0 +1,19 @@
+# week-import
+# Строка 368 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Letloose Xmas Eve"
+status: published
+type: concert
+priority: 4
+date: "2026-12-24"
+time: "21:00"
+city: "Лимассол"
+venue: "Sousami"
+summary: "Хип-хоп с MP3 Mario, Rillflyninja и DJ Tei."
+end_time: "02:00"
+price: "€10"
+ticket_url: "https://cyprusnow.app/event/letloose-xmas-eve-hip-hop-party-in-limassol-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/letloose-xmas-eve-hip-hop-party-in-limassol-2026-12-24"
+tags: [christmas, christmas-other]

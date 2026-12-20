@@ -1,0 +1,19 @@
+# week-import
+# Строка 218 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Фотосессия с Сантой"
+status: published
+type: kids
+priority: 3
+date: "2026-12-25"
+time: "16:00"
+city: "Какопетрия"
+venue: "рождественская деревня, район Никосии"
+summary: "Два часа для семейных фотографий с Санта-Клаусом."
+end_time: "18:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+tags: [christmas, christmas-other]

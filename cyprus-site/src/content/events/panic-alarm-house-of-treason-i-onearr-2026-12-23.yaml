@@ -1,0 +1,18 @@
+# week-import
+# Строка 325 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Двери в 20:30.
+title: "Panic Alarm, House of Treason и Onearr"
+status: published
+type: concert
+priority: 4
+date: "2026-12-23"
+time: "21:00"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Первый кипрский концерт греческой группы Panic Alarm. Вечер откроет Onearr."
+price: "€9"
+ticket_url: "https://thepearcyprus.com/events/2026-12-23-panic-alarm-savino-live/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-23-panic-alarm-savino-live/"

@@ -1,0 +1,20 @@
+# week-import
+# Строка 220 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Музыкальный ужин в Лефкаре"
+status: published
+type: concert
+priority: 3
+date: "2026-12-25"
+time: "19:30"
+city: "Пано-Лефкара"
+venue: "The Agora Hotel, Novél"
+summary: "Рождественский вечер в ресторане отеля в сопровождении фортепиано."
+end_time: "22:30"
+price: "€10 за вход, ужин отдельно"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-christmas-day-dinner-with-live-pia-larn/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-christmas-day-dinner-with-live-pia-larn/"
+tags: [christmas, christmas-other]

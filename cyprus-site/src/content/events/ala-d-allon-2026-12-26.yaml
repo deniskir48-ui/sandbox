@@ -1,0 +1,18 @@
+# week-import
+# Строка 426 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Ala D’allon"
+status: published
+type: concert
+priority: 4
+date: "2026-12-26"
+time: "21:00"
+city: "Пафос"
+venue: "Roof Bar"
+summary: "Вечер греческой музыки с диджеем Василисом Кутониасом."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/ala-d-allon-greek-nights-christmas-edition-in-paphos-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/ala-d-allon-greek-nights-christmas-edition-in-paphos-2026-12-26"
+tags: [christmas, christmas-other]

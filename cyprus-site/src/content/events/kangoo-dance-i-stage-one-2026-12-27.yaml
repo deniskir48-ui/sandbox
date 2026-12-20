@@ -1,0 +1,19 @@
+# week-import
+# Строка 459 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · nicosia.org.cy
+title: "Kangoo Dance и Stage One"
+status: published
+type: other
+priority: 4
+date: "2026-12-27"
+time: "17:00"
+city: "Никосия"
+venue: "площадь Элефтерия"
+summary: "В 17:00 начнутся танцы на пружинящих ботинках, в 18:00 выступит студия Stage One."
+end_time: "18:30"
+price: "Не указана"
+ticket_url: "https://www.nicosia.org.cy/CMSPages/GetFile.aspx?guid=27473518-6c85-407d-8be9-837c269c7b04#page=7"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.nicosia.org.cy/CMSPages/GetFile.aspx?guid=27473518-6c85-407d-8be9-837c269c7b04#page=7"
+tags: [christmas, christmas-other]

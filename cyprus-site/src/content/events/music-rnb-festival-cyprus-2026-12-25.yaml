@@ -1,0 +1,20 @@
+# week-import
+# Строка 143 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Билеты · eventbrite.com
+# Замечание редактора: Цены по данным WGO Limassol. Окончание в 04:00 26 декабря.
+title: "Music RNB Festival Cyprus"
+status: published
+type: festival
+priority: 3
+date: "2026-12-25"
+time: "22:00"
+city: "Лимассол"
+venue: "TZAR Night Club"
+summary: "Рождественская ночь R&B от EMS Events и True Match Events."
+end_time: "04:00"
+price: "€10 онлайн, €15 на входе"
+ticket_url: "https://www.eventbrite.com/e/music-rnb-festival-cyprus-tickets-2004605390686"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.eventbrite.com/e/music-rnb-festival-cyprus-tickets-2004605390686"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 328 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Маврикиос Маврикиу и Йоргос Хрисос"
+status: published
+type: concert
+priority: 4
+date: "2026-12-23"
+time: "21:00"
+city: "Лимассол"
+venue: "Kanella Bar"
+summary: "Праздничная программа греческих хитов в живом исполнении."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%B1%CF%85%CF%81%CE%AF%CE%BA%CE%B9%CE%BF%CF%82-%CE%BC%CE%B1%CF%85%CF%81%CE%B9%CE%BA%CE%AF%CE%BF%CF%85-%CE%B3%CE%B9%CF%8E%CF%81%CE%B3%CE%BF%CF%82-%CF%87%CF%81%CF%85%CF%83%CF%8C%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%B1%CF%85%CF%81%CE%AF%CE%BA%CE%B9%CE%BF%CF%82-%CE%BC%CE%B1%CF%85%CF%81%CE%B9%CE%BA%CE%AF%CE%BF%CF%85-%CE%B3%CE%B9%CF%8E%CF%81%CE%B3%CE%BF%CF%82-%CF%87%CF%81%CF%85%CF%83%CF%8C%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-23"
+tags: [christmas, christmas-other]

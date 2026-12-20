@@ -1,0 +1,19 @@
+# week-import
+# Строка 420 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Для каждой даты нужен отдельный билет.
+title: "Egklimata"
+status: published
+type: party
+priority: 4
+date: "2026-12-26"
+end_date: "2026-12-27"
+city: "Ларнака"
+venue: "Radisson Blu"
+summary: "Две вечеринки с греческой музыкой. В субботу играет DJ A. Chris, в воскресенье DJ Grout."
+price: "Не указана"
+ticket_url: "https://thepearcyprus.com/events/2026-12-26-egklimata-christmas-parties-radisson-larnaca/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-26-egklimata-christmas-parties-radisson-larnaca/"
+tags: [christmas, christmas-other]

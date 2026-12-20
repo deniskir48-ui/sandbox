@@ -1,0 +1,19 @@
+# week-import
+# Строка 284 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Концерт в Агросе"
+status: published
+type: concert
+priority: 4
+date: "2026-12-22"
+time: "17:00"
+city: "Агрос"
+venue: "площадь Каурас"
+summary: "На сцене Михалис Эвгениу и Константинос Константину."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=2"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=2"
+tags: [christmas, christmas-other]

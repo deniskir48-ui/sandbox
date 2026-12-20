@@ -1,0 +1,19 @@
+# week-import
+# Строка 155 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Промоутер · ra.co
+# Замечание редактора: Цена по The Pear.
+title: "Future Night из Тбилиси"
+status: published
+type: party
+priority: 3
+date: "2026-12-26"
+time: "20:00"
+city: "Лимассол"
+venue: "Dusty Munky Bar"
+summary: "Выступят Endorphins, Antony K, Kosta Kritikos и Rokoshka."
+end_time: "03:00"
+price: "€25"
+ticket_url: "https://ra.co/events/2575496"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2575496"

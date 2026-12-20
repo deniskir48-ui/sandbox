@@ -1,0 +1,18 @@
+# week-import
+# Строка 196 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Christmas Special Stand-up"
+status: published
+type: standup
+priority: 3
+date: "2026-12-23"
+time: "20:00"
+city: "Никосия"
+venue: "True Heart Cafe"
+summary: "Рождественский выпуск стендапа в True Heart Cafe."
+price: "€5"
+ticket_url: "https://cyprusnow.app/event/christmas-special-standup-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-special-standup-2026-12-23"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 47 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Оф. программа · visitpafos.org.cy
+# Замечание редактора: 21–23 декабря закрыта. Указаны часы мероприятий. По ссылке программа 24-го, на сайте Visit Pafos есть отдельная страница на каждый день. До 28 декабря.
+title: "Рождественская деревня в Полисе"
+status: published
+type: festival
+priority: 2
+date: "2026-12-24"
+time: "11:00"
+city: "Полис Хрисохус"
+venue: "центральная площадь, район Пафоса"
+summary: "Рождественский праздник на центральной площади Полиса."
+end_time: "23:00"
+ticket_url: "https://www.visitpafos.org.cy/events/24-december-2026-christmas-eve-at-polis-chrysochous-christmas-village/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitpafos.org.cy/events/24-december-2026-christmas-eve-at-polis-chrysochous-christmas-village/"
+tags: [christmas, christmas-villages]

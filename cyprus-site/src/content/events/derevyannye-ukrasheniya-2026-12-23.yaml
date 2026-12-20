@@ -1,0 +1,19 @@
+# week-import
+# Строка 306 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Деревянные украшения"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-23"
+time: "14:30"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Попи Михаэль покажет, как сделать и оформить праздничные игрушки."
+end_time: "16:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
+tags: [christmas, christmas-other]

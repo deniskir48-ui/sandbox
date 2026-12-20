@@ -1,0 +1,19 @@
+# week-import
+# Строка 118 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: В 21:00 открываются двери.
+title: "Йоргос Цаликис и Дора Цикку"
+status: published
+type: concert
+priority: 3
+date: "2026-12-23"
+time: "21:00"
+city: "Лимассол"
+venue: "Monfik"
+summary: "Благотворительный рождественский вечер с двумя греческими исполнителями."
+price: "€20"
+ticket_url: "https://cyprusnow.app/event/%CE%B3%CE%B9%CE%B1-%CF%83%CE%AD%CE%BD%CE%B1-%CF%84%CE%B1-%CF%83%CF%80%CE%AC%CF%89-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B7-%CE%B2%CF%81%CE%B1%CE%B4%CE%B9%CE%AC-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B3%CE%B9%CE%B1-%CF%83%CE%AD%CE%BD%CE%B1-%CF%84%CE%B1-%CF%83%CF%80%CE%AC%CF%89-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%B7-%CE%B2%CF%81%CE%B1%CE%B4%CE%B9%CE%AC-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-23"
+tags: [christmas, christmas-other]

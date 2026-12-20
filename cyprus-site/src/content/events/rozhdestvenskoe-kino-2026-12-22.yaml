@@ -1,0 +1,19 @@
+# week-import
+# Строка 185 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · strovolos.org.cy
+# Замечание редактора: Фильм и язык в программе не названы.
+title: "Рождественское кино"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-22"
+time: "19:30"
+city: "Строволос"
+venue: "Муниципальный театр, район Никосии"
+summary: "Молодёжный совет города устраивает бесплатный кинопоказ."
+price: "Бесплатно"
+ticket_url: "https://www.strovolos.org.cy/programma-ekdiloseon-dimotikou-theatrou-dekemvrios-8/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.strovolos.org.cy/programma-ekdiloseon-dimotikou-theatrou-dekemvrios-8/"
+tags: [christmas, christmas-other]

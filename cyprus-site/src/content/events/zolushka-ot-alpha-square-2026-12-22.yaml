@@ -1,0 +1,20 @@
+# week-import
+# Строка 99 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · outcy.com
+# Замечание редактора: Шесть сеансов. Возраст по Kids.cy.
+title: "«Золушка» от Alpha Square"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-22"
+end_date: "2026-12-23"
+city: "Агландзия"
+venue: "Satiriko Theatro, район Никосии"
+summary: "Музыкальная комедия о Золушке в современной постановке Alpha Square и Humart."
+price: "от €13"
+language: "греческий"
+ticket_url: "https://outcy.com/cinderella-2?show=Bk4p7_18REqJmfv5Jgdtzg"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://outcy.com/cinderella-2?show=Bk4p7_18REqJmfv5Jgdtzg"
+tags: [christmas, christmas-other]

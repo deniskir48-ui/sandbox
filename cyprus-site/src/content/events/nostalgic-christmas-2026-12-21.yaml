@@ -1,0 +1,19 @@
+# week-import
+# Строка 180 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Nostalgic Christmas"
+status: published
+type: concert
+priority: 3
+date: "2026-12-21"
+time: "17:00"
+city: "Статос – Агиос Фотиос"
+venue: "рождественская деревня, район Пафоса"
+summary: "Джаз и свинг в исполнении Христоса Телевандоса."
+end_time: "18:30"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=11"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=11"
+tags: [christmas, christmas-other]

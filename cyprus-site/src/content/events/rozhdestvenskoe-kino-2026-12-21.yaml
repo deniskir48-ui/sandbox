@@ -1,0 +1,19 @@
+# week-import
+# Строка 176 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · adams.com.cy
+# Замечание редактора: В программе указан свободный вход. Доступ для гостей извне лучше подтвердить в отеле.
+title: "Рождественское кино"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-21"
+end_date: "2026-12-27"
+city: "Айя-Напа"
+venue: "Adams Beach Hotel, Victory Hall"
+summary: "Ежедневные показы в отеле. В 15:00 детский фильм, в 19:00 семейный."
+price: "Бесплатно"
+ticket_url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+tags: [christmas, christmas-other]

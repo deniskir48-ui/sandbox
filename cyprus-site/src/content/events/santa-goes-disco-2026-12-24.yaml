@@ -1,0 +1,18 @@
+# week-import
+# Строка 364 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Santa Goes Disco"
+status: published
+type: concert
+priority: 4
+date: "2026-12-24"
+time: "19:30"
+city: "Ларнака"
+venue: "The Brewing Hand"
+summary: "В 19:30 начнут подавать японские сэндвичи от An-Jo-Ku, с 21:00 DJ Eagle сыграет диско и греческое ретро."
+price: "Не указана"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-tbh-christmas-eve-santa-goes-disco/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-tbh-christmas-eve-santa-goes-disco/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 77 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Без записи, минимум 5 участников. Тел. 24 644303.
+title: "Пешком по старой Ларнаке"
+status: published
+type: tour
+priority: 2
+date: "2026-12-23"
+time: "10:00"
+city: "Ларнака"
+venue: "туристический офис в центре"
+summary: "Прогулка от туристического офиса к новому муниципальному рынку через кварталы ремесленников."
+end_time: "12:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/discover-cyprus/routes/guided-tours/larnaka-walking-tour/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/discover-cyprus/routes/guided-tours/larnaka-walking-tour/"

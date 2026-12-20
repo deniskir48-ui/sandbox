@@ -1,0 +1,21 @@
+# week-import
+# Строка 301 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · technopolis20.com
+# Замечание редактора: Регистрация через RSVP.
+title: "Детский музыкальный театр по «Щелкунчику»"
+status: published
+type: festival
+priority: 4
+date: "2026-12-23"
+time: "11:30"
+city: "Пафос"
+venue: "Technopolis 20"
+summary: "Полина Капона проведёт занятие по актёрской игре, вокалу, движению и импровизации."
+end_time: "13:00"
+price: "€20 за ребёнка"
+language: "греческий"
+ticket_url: "https://www.technopolis20.com/event-details/christougenniatiko-ergasteri-mousikou-theatrou"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.technopolis20.com/event-details/christougenniatiko-ergasteri-mousikou-theatrou"
+tags: [christmas, christmas-lights]

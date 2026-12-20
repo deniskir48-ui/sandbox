@@ -1,0 +1,20 @@
+# week-import
+# Строка 202 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · marriott.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Рождество в Lanes"
+status: published
+type: other
+priority: 3
+date: "2026-12-24"
+time: "18:30"
+city: "Пиргос"
+venue: "Parklane, район Лимассола"
+summary: "В ресторане курорта пройдут ужин в сочельник и обед на Рождество с живыми выступлениями."
+end_time: "22:00"
+price: "По запросу"
+ticket_url: "https://www.marriott.com/en-us/hotels/pfomd-parklane-a-luxury-collection-resort-and-spa-limassol/experiences/holidays"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.marriott.com/en-us/hotels/pfomd-parklane-a-luxury-collection-resort-and-spa-limassol/experiences/holidays"
+tags: [christmas, christmas-other]

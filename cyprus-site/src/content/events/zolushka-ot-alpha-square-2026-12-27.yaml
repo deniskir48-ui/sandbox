@@ -1,0 +1,20 @@
+# week-import
+# Строка 171 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · paidotopia.com
+# Замечание редактора: Другая постановка, чем «Золушка III» 23 декабря.
+title: "«Золушка» от Alpha Square"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-27"
+time: "16:00"
+city: "Ларнака"
+venue: "Муниципальный театр им. Г. Ликургоса"
+summary: "Гастрольный показ музыкальной комедии о Золушке с песнями и танцами."
+price: "€13"
+language: "греческий"
+ticket_url: "https://www.paidotopia.com/en/events/stachtopouta-cinderella-musical-larnaca"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.paidotopia.com/en/events/stachtopouta-cinderella-musical-larnaca"
+tags: [christmas, christmas-other]

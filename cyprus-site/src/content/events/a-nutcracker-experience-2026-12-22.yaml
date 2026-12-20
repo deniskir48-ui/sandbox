@@ -1,0 +1,19 @@
+# week-import
+# Строка 58 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · larnaka.org.cy
+# Замечание редактора: Предпродажа по тел. 96 311761.
+title: "A Nutcracker Experience"
+status: published
+type: theatre
+priority: 2
+date: "2026-12-22"
+time: "19:00"
+city: "Ларнака"
+venue: "Муниципальный театр им. Г. Ликургоса"
+summary: "Ученики Evi Suri School of Russian Ballet покажут танцевальную программу по мотивам «Щелкунчика»."
+price: "€20, дети старше 6 лет €15"
+ticket_url: "https://www.larnaka.org.cy/en/events/christmas-gala-a-nutcracker-experience/?occurrence=2026-12-22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.larnaka.org.cy/en/events/christmas-gala-a-nutcracker-experience/?occurrence=2026-12-22"
+tags: [christmas, christmas-lights]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 398 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Afro Grooves"
+status: published
+type: party
+priority: 4
+date: "2026-12-25"
+time: "23:00"
+city: "Никосия"
+venue: "Club Teez"
+summary: "Ночь афробита, хип-хопа и R&B с диджейскими сетами."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/afro-grooves-xmas-special-in-nicosia-2026-12-25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/afro-grooves-xmas-special-in-nicosia-2026-12-25"
+tags: [christmas, christmas-other]

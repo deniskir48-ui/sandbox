@@ -1,0 +1,20 @@
+# week-import
+# Строка 29 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: 24 и 25 декабря перерыв.
+title: "Larnaca Christmas Market"
+status: published
+type: market
+priority: 2
+date: "2026-12-26"
+end_date: "2026-12-27"
+city: "Ларнака"
+venue: "площадь Зухури"
+summary: "Рынок с уличной едой и подарками ручной работы. В программе хоры, живые выступления, танцы и занятия для детей."
+hours: "17:00–23:00"
+price: "Бесплатно"
+ticket_url: "https://thepearcyprus.com/events/2026-12-11-larnaca-christmas-market/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-11-larnaca-christmas-market/"
+tags: [christmas, christmas-markets]

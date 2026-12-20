@@ -1,0 +1,19 @@
+# week-import
+# Строка 115 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · sarahsjazzclub.com
+# Замечание редактора: Дата по клубу, время и стоимость по Cyprus Now.
+title: "Marios Toumbas Trio"
+status: published
+type: concert
+priority: 3
+date: "2026-12-23"
+time: "21:00"
+city: "Никосия"
+venue: "Sarah’s Jazz Club"
+summary: "Пианист Мариос Тумбас выступит с трио. В программе современная интерпретация традиционного джаза."
+end_time: "23:30"
+price: "€13–15"
+ticket_url: "https://sarahsjazzclub.com/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://sarahsjazzclub.com/"

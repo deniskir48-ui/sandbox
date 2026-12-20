@@ -1,0 +1,19 @@
+# week-import
+# Строка 201 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "«На санях Санты»"
+status: published
+type: concert
+priority: 3
+date: "2026-12-24"
+time: "18:00"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "Вечер вокала, саксофона и фортепиано в монастырском дворе."
+end_time: "20:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=19"
+tags: [christmas, christmas-other]

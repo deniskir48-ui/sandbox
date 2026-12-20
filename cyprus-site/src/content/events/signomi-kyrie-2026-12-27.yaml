@@ -1,0 +1,18 @@
+# week-import
+# Строка 448 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Signomi Kyrie"
+status: published
+type: party
+priority: 4
+date: "2026-12-27"
+time: "13:00"
+city: "Ларнака"
+venue: "Nima Social House"
+summary: "В 13:00 начнётся обед, с 15:00 — танцы под сет Майкла Уиллингема."
+end_time: "20:00"
+price: "€40 с обедом"
+ticket_url: "https://thepearcyprus.com/events/2026-12-27-signomi-kyrie-nima/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-27-signomi-kyrie-nima/"

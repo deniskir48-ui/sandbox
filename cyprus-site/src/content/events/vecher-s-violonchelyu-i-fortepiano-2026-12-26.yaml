@@ -1,0 +1,19 @@
+# week-import
+# Строка 226 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Вечер с виолончелью и фортепиано"
+status: published
+type: concert
+priority: 3
+date: "2026-12-26"
+time: "18:00"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Камерная программа в здании школы."
+end_time: "20:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=20"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=20"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 72 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · checkincyprus.com
+title: "Akylas. Xmas Live Party"
+status: published
+type: concert
+priority: 2
+date: "2026-12-27"
+time: "17:00"
+city: "Никосия"
+venue: "Public, Nicosia Mall"
+summary: "Греческий певец Акилас выступит на Xmas Live Party в магазине Public в Nicosia Mall."
+price: "Не указана"
+ticket_url: "https://www.checkincyprus.com/article/90879/o-akulas-erkhetai-gia-ena-khristougenniatiko-live-party-ste-leukosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.checkincyprus.com/article/90879/o-akulas-erkhetai-gia-ena-khristougenniatiko-live-party-ste-leukosia/"
+tags: [christmas, christmas-other]

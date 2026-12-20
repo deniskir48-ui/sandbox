@@ -1,0 +1,20 @@
+# week-import
+# Строка 210 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · minthisresort.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Рождественский обед в Minthis"
+status: published
+type: sport
+priority: 3
+date: "2026-12-25"
+time: "12:30"
+city: "Цада"
+venue: "Minthis Clubhouse, район Пафоса"
+summary: "Праздничный обед с выбором блюд по меню на территории гольф-курорта."
+end_time: "15:00"
+price: "По меню"
+ticket_url: "https://www.minthisresort.com/events/christmas-day-lunch-at-the-clubhouse/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.minthisresort.com/events/christmas-day-lunch-at-the-clubhouse/"
+tags: [christmas, christmas-other]

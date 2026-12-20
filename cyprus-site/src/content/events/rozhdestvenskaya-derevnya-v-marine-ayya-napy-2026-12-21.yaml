@@ -1,0 +1,20 @@
+# week-import
+# Строка 34 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: 24–26 декабря закрыта. Сезон до 6 января. Кино и занятия для взрослых платные.
+title: "Рождественская деревня в марине Айя-Напы"
+status: published
+type: festival
+priority: 2
+date: "2026-12-21"
+end_date: "2026-12-23"
+city: "Айя-Напа"
+venue: "Ayia Napa Marina, Ayia Thekla 52"
+summary: "Рождественская деревня с кино и мастерскими. На бесплатные детские мастерские нужно записаться заранее."
+hours: "16:00–20:00"
+price: "Вход свободный"
+ticket_url: "https://events.visitfamagusta.com.cy/events/christmas-village-in-ayia-napa-marina/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/events/christmas-village-in-ayia-napa-marina/"
+tags: [christmas, christmas-villages]

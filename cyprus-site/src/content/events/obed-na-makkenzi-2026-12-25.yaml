@@ -1,0 +1,19 @@
+# week-import
+# Строка 212 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Обед на Маккензи"
+status: published
+type: other
+priority: 3
+date: "2026-12-25"
+time: "12:30"
+city: "Ларнака"
+venue: "Ciao Stelio Boutique Hotel, Маккензи"
+summary: "Рождественский шведский стол в бутик-отеле у пляжа."
+price: "€65"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-ciao-stelio-christmas-lunch/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-ciao-stelio-christmas-lunch/"
+tags: [christmas, christmas-other]

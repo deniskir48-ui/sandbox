@@ -1,0 +1,19 @@
+# week-import
+# Строка 460 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · pafos.org.cy
+title: "Праздничный магнит из мозаики"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-27"
+time: "17:00"
+city: "Пафос"
+venue: "Хани-ту-Ибраим"
+summary: "Занятие в мастерской Sharen Taylor в старом караван-сарае."
+end_time: "18:30"
+price: "Не указана"
+ticket_url: "https://pafos.org.cy/wp-content/uploads/2026/12/%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%9B%CE%B5%CF%89%CF%86%CE%BF%CF%81%CE%BF%CF%82-%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CF%89%CE%BD.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://pafos.org.cy/wp-content/uploads/2026/12/%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1-%CE%9B%CE%B5%CF%89%CF%86%CE%BF%CF%81%CE%BF%CF%82-%CE%A7%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CF%89%CE%BD.pdf"
+tags: [christmas, christmas-other]

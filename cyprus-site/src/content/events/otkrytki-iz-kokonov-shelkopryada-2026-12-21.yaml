@@ -1,0 +1,19 @@
+# week-import
+# Строка 174 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Открытки из коконов шелкопряда"
+status: published
+type: festival
+priority: 3
+date: "2026-12-21"
+time: "11:00"
+city: "Пано-Лефкара"
+venue: "Парк желаний"
+summary: "Симони Василиу Христофору покажет, как превратить коконы в украшения для открыток."
+end_time: "13:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
+tags: [christmas, christmas-lights]

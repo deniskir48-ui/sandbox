@@ -1,0 +1,19 @@
+# week-import
+# Строка 138 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Промоутер · ra.co
+# Замечание редактора: Начало в 21:00 по данным промоутера Psyprus на RA. В каменном зале отдельная программа.
+title: "Woo-Dog Label Night"
+status: published
+type: festival
+priority: 3
+date: "2026-12-25"
+time: "21:00"
+city: "Агиос-Иоаннис"
+venue: "Ktima Camelot, деревянный зал, район Никосии"
+summary: "Псайтранс-вечеринка с живыми сетами, видеопроекциями, огненным и световым шоу."
+price: "€30"
+ticket_url: "https://ra.co/events/2520674"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2520674"
+tags: [christmas, christmas-lights]

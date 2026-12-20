@@ -1,0 +1,17 @@
+# week-import
+# Строка 323 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "A Pain in the Ass!"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-23"
+time: "20:30"
+city: "Никосия"
+venue: "Theatro Ena"
+summary: "Премьера комедии положений Франсиса Вебера в театре Ena."
+price: "€12–15"
+ticket_url: "https://cyprusnow.app/event/a-pain-in-the-ass-%CE%BC%CE%B7-%CF%83%CE%BF%CF%85-%CF%84%CF%8D%CF%87%CE%B5%CE%B9-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/a-pain-in-the-ass-%CE%BC%CE%B7-%CF%83%CE%BF%CF%85-%CF%84%CF%8D%CF%87%CE%B5%CE%B9-2026-12-23"

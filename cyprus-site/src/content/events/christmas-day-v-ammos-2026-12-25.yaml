@@ -1,0 +1,18 @@
+# week-import
+# Строка 139 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · lima.events
+title: "Christmas Day в Ammos"
+status: published
+type: party
+priority: 3
+date: "2026-12-25"
+time: "21:00"
+city: "Ларнака"
+venue: "Ammos, пляж Маккензи"
+summary: "Праздничная вечеринка Blurry Nights на пляже с DJ Alex Soleas."
+price: "Не указана"
+ticket_url: "https://lima.events/en/events/5191"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lima.events/en/events/5191"
+tags: [christmas, christmas-other]

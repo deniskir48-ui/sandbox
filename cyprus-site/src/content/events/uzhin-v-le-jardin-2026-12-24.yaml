@@ -1,0 +1,19 @@
+# week-import
+# Строка 365 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · adams.com.cy
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Ужин в Le Jardin"
+status: published
+type: concert
+priority: 4
+date: "2026-12-24"
+time: "20:00"
+city: "Айя-Напа"
+venue: "Adams Beach, Le Jardin"
+summary: "Шведский стол с каштановым супом, индейкой, свининой в коммандарии и живой музыкой."
+price: "€55, дети €27,50"
+ticket_url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+tags: [christmas, christmas-other]

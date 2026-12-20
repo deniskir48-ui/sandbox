@@ -1,0 +1,20 @@
+# week-import
+# Строка 142 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Промоутер · ra.co
+# Замечание редактора: Начало в 22:00 подтверждают Resident Advisor и RSRVIN.
+title: "AZUL XMAS с Tom Zeta"
+status: published
+type: party
+priority: 3
+date: "2026-12-25"
+time: "22:00"
+city: "Лимассол"
+venue: "Mason Bar"
+summary: "Праздничный ночной сет нидерландского диджея и продюсера Tom Zeta."
+end_time: "04:00"
+price: "Не указана"
+ticket_url: "https://ra.co/events/2602304"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2602304"
+tags: [christmas, christmas-other]

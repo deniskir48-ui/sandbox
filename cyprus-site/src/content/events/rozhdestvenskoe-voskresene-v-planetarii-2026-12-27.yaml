@@ -1,0 +1,17 @@
+# week-import
+# Строка 27 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · thecyprusplanetarium.com
+# Замечание редактора: Мастерские оплачиваются отдельно.
+title: "Рождественское воскресенье в планетарии"
+status: published
+type: kids
+priority: 2
+date: "2026-12-27"
+city: "Эпископио"
+venue: "Кипрский планетарий, район Никосии"
+summary: "Рождественский день в Кипрском планетарии (Christmas Day Pass)."
+ticket_url: "https://thecyprusplanetarium.com/day-pass-christmas"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thecyprusplanetarium.com/day-pass-christmas"
+tags: [christmas, christmas-other]

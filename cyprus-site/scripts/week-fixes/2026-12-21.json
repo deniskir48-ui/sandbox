@@ -1,0 +1,176 @@
+{
+ "_comment": "Неделя 21–27 декабря 2026. Главное (priority 1) — строки с галочкой «В пост?» (владелец, 20.12); строки 7, 12, 15, 16, 17 без галочки → 2. Приоритеты 1–2 (78 строк) сверены со страницами-источниками 20.12, PDF программ деревень прочитаны целиком. Не открылись проверке: soldout.com.cy (7, 43, 44), pafos.org.cy (9) — отказ автоматическим запросам, оставлены по проверке составителя таблицы; 15 — ссылка вела на главную муниципалитета, заменена на официальную программу Никосии. 27 — подтверждена только дата (детали сняты), 47 — подтверждено только 24.12. Деревни, Limassol Christmas Land, Paramythoupoli и грузовик уже на сайте на весь сезон. set.type — вид события у приоритетов 1–2 проверен вручную 20.12; у остальных рождественских — по названию и описанию (import-digest, 21.12).",
+ "skip": {
+  "5": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
+  "6": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
+  "33": "уже на сайте на весь сезон (limassol-christmas-land-2026-11-20)",
+  "36": "уже на сайте на весь сезон (nicosia-christmas-fairyland-paramythoupoli-2026-11-13)",
+  "46": "деревня уже на сайте на весь сезон (christmas-village-deriniya-2026-11-21)",
+  "48": "деревня уже на сайте на весь сезон (christmas-village-agros-2026-11-21)",
+  "49": "деревня уже на сайте на весь сезон (christmas-village-kiperunda-2026-11-21)",
+  "50": "деревня уже на сайте на весь сезон (christmas-village-lofu-2026-11-21)",
+  "51": "деревня уже на сайте на весь сезон (christmas-village-lefkara-2026-11-21)",
+  "52": "деревня уже на сайте на весь сезон (christmas-village-fikardu-2026-11-21)",
+  "53": "деревня уже на сайте на весь сезон (christmas-village-kakopetriya-2026-11-21)",
+  "54": "деревня уже на сайте на весь сезон (christmas-village-kalopanayotis-2026-11-21)",
+  "55": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)"
+ },
+ "merge": {},
+ "set": {
+  "4": {
+   "priority": 1,
+   "type": "festival"
+  },
+  "7": {
+   "priority": 2,
+   "type": "standup"
+  },
+  "8": {
+   "priority": 1
+  },
+  "9": {
+   "priority": 1,
+   "type": "concert"
+  },
+  "10": {
+   "priority": 1,
+   "summary": "На сцене Hangar — рождественское шоу Love Generation, в Garden — DISKOTEK от Mix FM; DEVV и MARYME сыграют хиты 2000-х и 2010-х. Один билет на обе сцены.",
+   "type": "party"
+  },
+  "11": {
+   "priority": 1,
+   "type": "party"
+  },
+  "12": {
+   "priority": 2
+  },
+  "13": {
+   "priority": 1,
+   "end_time": null
+  },
+  "14": {
+   "priority": 1,
+   "ticket_url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf",
+   "type": "exhibition"
+  },
+  "15": {
+   "priority": 2,
+   "ticket_url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf",
+   "type": "concert"
+  },
+  "16": {
+   "priority": 2,
+   "type": "concert"
+  },
+  "17": {
+   "priority": 2
+  },
+  "23": {
+   "summary": "Струнный квартет Nesonia Strings исполнит при свечах Fix You, Viva La Vida, Perfect, Shape of You и другие песни."
+  },
+  "24": {
+   "priority": 1
+  },
+  "26": {
+   "priority": 1
+  },
+  "30": {
+   "summary": "Рождественский рынок: более 45 мастеров каждый день, изделия ручной работы, праздничная еда, мастерская Санты, творческие мастерские и игры.",
+   "ticket_url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf",
+   "type": "market"
+  },
+  "34": {
+   "summary": "Рождественская деревня с кино и мастерскими. На бесплатные детские мастерские нужно записаться заранее."
+  },
+  "35": {
+   "summary": "Деревянные домики на пешеходных улицах старого города: изделия ручной работы, подарки, сезонные угощения и еда.",
+   "type": "market"
+  },
+  "37": {
+   "summary": "Звёзды Absolute Cyprus Wrestling выйдут на ринг в театре: второй выпуск шоу Absolution, главного шоу ACW в году.",
+   "type": "sport"
+  },
+  "39": {
+   "price": "От €6, до 2 лет бесплатно"
+  },
+  "57": {
+   "price": "От €17"
+  },
+  "68": {
+   "summary": "Общинный совет Омодоса устраивает три дня музыки, танцев и детских занятий с визитом Санты.",
+   "type": "festival"
+  },
+  "72": {
+   "summary": "Греческий певец Акилас выступит на Xmas Live Party в магазине Public в Nicosia Mall.",
+   "type": "concert"
+  },
+  "74": {
+   "summary": "Рождественская программа It’s Christmas от Swing it Back во дворе начальной школы; в 18:00 в деревне также шоу дронов.",
+   "type": "concert"
+  },
+  "79": {
+   "summary": "Диджей Liva K выступит в клубе на улице Лука Лука, 20–22; в лайнапе также The Gang и Coxy."
+  },
+  "28": {
+   "ticket_url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
+  },
+  "27": {
+   "summary": "Рождественский день в Кипрском планетарии (Christmas Day Pass).",
+   "price": null,
+   "time": null,
+   "end_time": null,
+   "type": "kids"
+  },
+  "47": {
+   "date": "2026-12-24",
+   "end_date": null,
+   "time": "11:00",
+   "end_time": "23:00",
+   "hours": null,
+   "price": null,
+   "summary": "Рождественский праздник на центральной площади Полиса."
+  },
+  "20": {
+   "type": "concert"
+  },
+  "25": {
+   "type": "festival"
+  },
+  "29": {
+   "type": "market"
+  },
+  "31": {
+   "type": "kids"
+  },
+  "40": {
+   "type": "kids"
+  },
+  "43": {
+   "type": "kids"
+  },
+  "44": {
+   "type": "theatre"
+  },
+  "56": {
+   "type": "market"
+  },
+  "58": {
+   "type": "theatre"
+  },
+  "70": {
+   "type": "kids"
+  },
+  "71": {
+   "type": "kids"
+  },
+  "73": {
+   "type": "market"
+  },
+  "76": {
+   "type": "food"
+  },
+  "78": {
+   "type": "food"
+  }
+ }
+}

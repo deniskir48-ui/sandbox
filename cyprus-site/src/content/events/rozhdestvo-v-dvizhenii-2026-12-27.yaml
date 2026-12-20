@@ -1,0 +1,19 @@
+# week-import
+# Строка 447 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Рождество в движении"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-27"
+time: "12:00"
+city: "Киперунда"
+venue: "рождественская деревня, район Лимассола"
+summary: "Занятие по ритму и движению с Терезой Элефтериу."
+end_time: "14:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=40"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=40"
+tags: [christmas, christmas-other]

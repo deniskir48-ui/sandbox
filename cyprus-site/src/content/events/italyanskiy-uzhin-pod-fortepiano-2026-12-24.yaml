@@ -1,0 +1,19 @@
+# week-import
+# Строка 361 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · limassol.crowneplaza.com
+# Замечание редактора: Время и музыка по The Pear. Цены в меню ресторана.
+title: "Итальянский ужин под фортепиано"
+status: published
+type: other
+priority: 4
+date: "2026-12-24"
+time: "19:00"
+city: "Лимассол"
+venue: "Crowne Plaza, La Brezza"
+summary: "К основному меню добавят грибной суп, индейку с каштанами и праздничный пудинг."
+price: "спецблюда €9–30"
+ticket_url: "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/La-Brezza-Christmas-Eve-2026-1.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://limassol.crowneplaza.com/wp-content/uploads/2026/11/La-Brezza-Christmas-Eve-2026-1.pdf"
+tags: [christmas, christmas-other]

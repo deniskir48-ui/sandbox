@@ -1,0 +1,19 @@
+# week-import
+# Строка 222 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Luna Morada"
+status: published
+type: party
+priority: 3
+date: "2026-12-25"
+time: "21:00"
+city: "Лимассол"
+venue: "The One Tower"
+summary: "Рождественский хаус-вечер в башне The One с Karbi Cruz, Repitt и Rokoshka."
+end_time: "02:00"
+price: "от €30"
+ticket_url: "https://cyprusnow.app/event/luna-morada-exclusive-sessions-2026-12-25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/luna-morada-exclusive-sessions-2026-12-25"
+tags: [christmas, christmas-other]

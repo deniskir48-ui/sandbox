@@ -1,0 +1,20 @@
+# week-import
+# Строка 177 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: Запись 23 821945.
+title: "Василопита на старой мельнице"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-21"
+time: "15:00"
+city: "Деринья"
+venue: "Музей мукомольного дела Hadjigiorkis"
+summary: "Участники приготовят традиционный новогодний пирог. Дети приходят со взрослым."
+end_time: "16:30"
+price: "Не указана"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+tags: [christmas, christmas-other]

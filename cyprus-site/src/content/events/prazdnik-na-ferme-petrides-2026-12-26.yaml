@@ -1,0 +1,19 @@
+# week-import
+# Строка 39 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Праздник на ферме Petrides"
+status: published
+type: kids
+priority: 2
+date: "2026-12-26"
+time: "10:00"
+city: "Марки"
+venue: "Petrides Farm Park, район Никосии"
+summary: "С полудня шоу клоунов, с 14:00 музыка и фигуры из шаров. После 15:00 театральные игры и встреча с Сантой."
+end_time: "20:00"
+price: "От €6, до 2 лет бесплатно"
+ticket_url: "https://cyprusnow.app/event/feel-the-christmas-magic-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/feel-the-christmas-magic-2026-12-26"
+tags: [christmas, christmas-other]

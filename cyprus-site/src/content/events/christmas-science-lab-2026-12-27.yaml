@@ -1,0 +1,19 @@
+# week-import
+# Строка 433 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · thecyprusplanetarium.com
+title: "Christmas Science Lab"
+status: published
+type: talk
+priority: 4
+date: "2026-12-27"
+time: "11:00"
+city: "Эпископио"
+venue: "Кипрский планетарий, район Никосии"
+summary: "Полчаса научных опытов в конференц-зале. В группе до 20 участников."
+price: "€2 к Day Pass"
+language: "греческий"
+ticket_url: "https://thecyprusplanetarium.com/christmas-sundays-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thecyprusplanetarium.com/christmas-sundays-2026"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 191 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · agianapa.org.cy
+title: "Санта приезжает в Лиопетри"
+status: published
+type: festival
+priority: 3
+date: "2026-12-23"
+time: "16:00"
+city: "Лиопетри"
+venue: "центральная площадь, район Фамагусты"
+summary: "Деревенский праздник для семей на центральной площади с участием школы «Фарос Зоис»."
+price: "Не указана"
+ticket_url: "https://www.agianapa.org.cy/images/easycms/events/documents/1322/MonthlyEventsDec2026GR.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.agianapa.org.cy/images/easycms/events/documents/1322/MonthlyEventsDec2026GR.pdf"
+tags: [christmas, christmas-other]

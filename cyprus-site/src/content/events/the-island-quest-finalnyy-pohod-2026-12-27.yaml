@@ -1,0 +1,18 @@
+# week-import
+# Строка 62 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Запись до 12:00 23 декабря или до заполнения мест.
+title: "The Island Quest. Финальный поход"
+status: published
+type: tour
+priority: 2
+date: "2026-12-27"
+time: "14:30"
+city: "Мыс Греко"
+venue: "Konnos Beach Bar, район Фамагусты"
+summary: "Заключительная прогулка серии из восьми маршрутов. На финише запланировано барбекю."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/the-island-quest-chapter-viii-chasing-the-horizon-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/the-island-quest-chapter-viii-chasing-the-horizon-2026-12-27"

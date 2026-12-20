@@ -1,0 +1,19 @@
+# week-import
+# Строка 21 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Касса Rialto 77 77 77 45.
+title: "Музыка Вены. Кипрский симфонический оркестр"
+status: published
+type: concert
+priority: 2
+date: "2026-12-22"
+time: "20:30"
+city: "Лимассол"
+venue: "Rialto"
+summary: "Мирон Михаилидис дирижирует вальсами, польками и маршами семьи Штраус. Песни Роберта Штольца исполнят Маритса Анастасиадис и Дарио Ди Вьетри."
+price: "€25 / 30, льготные €20 / 23"
+ticket_url: "https://www.visitcyprus.com/fr/event/cyprus-symphony-orchestra-christmas-concert-an-evening-with-the-magic-of-vienna-22-12-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/fr/event/cyprus-symphony-orchestra-christmas-concert-an-evening-with-the-magic-of-vienna-22-12-2026/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 168 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Кипрское барбекю"
+status: published
+type: other
+priority: 3
+date: "2026-12-27"
+time: "14:00"
+city: "Ларнака"
+venue: "The Brewing Hand"
+summary: "Петрос Элефтериадис готовит на открытом огне. В баре наливают крафтовое пиво и устраивают бесплатный бирпонг."
+price: "По меню"
+ticket_url: "https://thepearcyprus.com/events/2026-12-27-tbh-cypriot-bbq-beer/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-27-tbh-cypriot-bbq-beer/"

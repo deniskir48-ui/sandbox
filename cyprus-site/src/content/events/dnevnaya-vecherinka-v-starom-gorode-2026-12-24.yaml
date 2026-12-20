@@ -1,0 +1,20 @@
+# week-import
+# Строка 344 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Нужна предоплата.
+title: "Дневная вечеринка в Старом городе"
+status: published
+type: party
+priority: 4
+date: "2026-12-24"
+time: "13:00"
+city: "Никосия"
+venue: "Amyth Kouzina"
+summary: "Праздничный обед с фиксированным меню и диджеем за венецианскими стенами."
+end_time: "18:00"
+price: "€120"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-amyth-kouzina-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-amyth-kouzina-christmas/"
+tags: [christmas, christmas-other]

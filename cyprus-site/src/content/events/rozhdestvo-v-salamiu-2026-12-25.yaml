@@ -1,0 +1,20 @@
+# week-import
+# Строка 132 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cypruspassion.com
+# Замечание редактора: Подробное расписание выступлений не приведено.
+title: "Рождество в Саламиу"
+status: published
+type: talk
+priority: 3
+date: "2026-12-25"
+end_date: "2026-12-27"
+city: "Саламиу"
+venue: "площадь, район Пафоса"
+summary: "Три дня праздничных встреч на центральной площади горной деревни."
+hours: "12:00–19:00"
+price: "Не указана"
+ticket_url: "https://cypruspassion.com/events-in-cyprus/christmas-in-salamiou-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruspassion.com/events-in-cyprus/christmas-in-salamiou-2026/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 94 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Бабис Стокас"
+status: published
+type: concert
+priority: 3
+date: "2026-12-21"
+time: "20:00"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Один из основателей Pyx Lax исполнит песни группы и сольный материал."
+price: "€25 заранее, €30 на месте"
+ticket_url: "https://thepearcyprus.com/events/2026-12-21-babis-stokas-christmas-savino/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-21-babis-stokas-christmas-savino/"
+tags: [christmas, christmas-other]

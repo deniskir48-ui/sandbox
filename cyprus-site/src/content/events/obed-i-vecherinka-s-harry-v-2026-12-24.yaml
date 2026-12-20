@@ -1,0 +1,18 @@
+# week-import
+# Строка 343 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Обед и вечеринка с Harry V"
+status: published
+type: party
+priority: 4
+date: "2026-12-24"
+time: "13:00"
+city: "Никосия"
+venue: "Sannae"
+summary: "Дневная вечеринка с латиноамериканской кухней на улице Михалакопулу."
+price: "Не указана"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-sannae-christmas-eve-lunch-party/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-sannae-christmas-eve-lunch-party/"
+tags: [christmas, christmas-other]

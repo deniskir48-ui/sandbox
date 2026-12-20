@@ -1,0 +1,19 @@
+# week-import
+# Строка 153 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Оф. программа · visitpafos.org.cy
+# Замечание редактора: 26 декабря спектакль идёт в Пафосе. Показ в Ларнаке прошёл 5 декабря.
+title: "Grinchmas"
+status: published
+type: kids
+priority: 3
+date: "2026-12-26"
+time: "16:00"
+city: "Пафос"
+venue: "театр Маркидио"
+summary: "Семейный спектакль о Гринче на сцене муниципального театра Пафоса."
+price: "от €12"
+ticket_url: "https://www.visitpafos.org.cy/events/grinchmas/?lang=de"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitpafos.org.cy/events/grinchmas/?lang=de"
+tags: [christmas, christmas-other]

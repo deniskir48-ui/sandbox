@@ -1,0 +1,19 @@
+# week-import
+# Строка 128 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · sarahsjazzclub.com
+# Замечание редактора: Дата по клубу, время и стоимость по Cyprus Now.
+title: "NWAINA"
+status: published
+type: concert
+priority: 3
+date: "2026-12-24"
+time: "21:00"
+city: "Никосия"
+venue: "Sarah’s Jazz Club"
+summary: "Финалистка греческого X Factor исполнит поп, фанк, диско и соул в камерном джазовом клубе."
+price: "€15–20"
+ticket_url: "https://sarahsjazzclub.com/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://sarahsjazzclub.com/"
+tags: [christmas, christmas-other]

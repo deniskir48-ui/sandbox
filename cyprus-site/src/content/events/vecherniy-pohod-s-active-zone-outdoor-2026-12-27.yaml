@@ -1,0 +1,18 @@
+# week-import
+# Строка 13 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Обязательны регистрация и налобный фонарь. Точку сбора пришлют после записи.
+title: "Вечерний поход с Active Zone Outdoor"
+status: published
+type: tour
+priority: 1
+date: "2026-12-27"
+time: "15:30"
+city: "Ставровуни"
+venue: "район Ларнаки"
+summary: "Маршрут на 6,5 км по тропе E4. По дороге будут суп, чай, вино и живая музыка. Финиш после заката."
+price: "Бесплатно"
+ticket_url: "https://thepearcyprus.com/events/2026-12-27-hiking-into-the-new-year/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-27-hiking-into-the-new-year/"

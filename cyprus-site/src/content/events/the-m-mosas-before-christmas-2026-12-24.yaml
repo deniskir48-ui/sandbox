@@ -1,0 +1,19 @@
+# week-import
+# Строка 76 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Добровольный взнос за музыку отдадут на благотворительность. Рекомендуют €5.
+title: "The M’mosas Before Christmas"
+status: published
+type: food
+priority: 2
+date: "2026-12-24"
+time: "11:00"
+city: "Никосия"
+venue: "YALLA Collective Space & Café"
+summary: "Вегетарианский и веганский шведский стол. С 12:00 до 14:00 играет Windcraft Band."
+price: "€10 за буфет"
+ticket_url: "https://cyprusnow.app/event/the-m-mosas-before-christmas-in-nicosia-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/the-m-mosas-before-christmas-in-nicosia-2026-12-24"
+tags: [christmas, christmas-other]

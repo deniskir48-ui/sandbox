@@ -1,0 +1,20 @@
+# week-import
+# Строка 205 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Сочельник с джазом в Лефкаре"
+status: published
+type: concert
+priority: 3
+date: "2026-12-24"
+time: "19:00"
+city: "Пано-Лефкара"
+venue: "The Agora Hotel, Novél"
+summary: "Сет-меню и выступление джазовой группы отеля, затем коктейли у камина."
+end_time: "22:30"
+price: "€125"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-agora-lefkara-xmas-eve/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-agora-lefkara-xmas-eve/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 378 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Обязательная запись 99 197313.
+title: "Шахматный урок"
+status: published
+type: concert
+priority: 4
+date: "2026-12-25"
+time: "15:00"
+city: "Калопанайотис"
+venue: "музей в доме Лаврентиоса"
+summary: "Практическое занятие для начинающих. Группа до 16 человек."
+end_time: "21:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=20"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=20"
+tags: [christmas, christmas-other]

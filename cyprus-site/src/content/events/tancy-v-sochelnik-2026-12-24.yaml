@@ -1,0 +1,19 @@
+# week-import
+# Строка 356 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Танцы в сочельник"
+status: published
+type: other
+priority: 4
+date: "2026-12-24"
+time: "16:00"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "Народные танцы покажет группа Кипрского университета."
+end_time: "16:45"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=19"
+tags: [christmas, christmas-other]

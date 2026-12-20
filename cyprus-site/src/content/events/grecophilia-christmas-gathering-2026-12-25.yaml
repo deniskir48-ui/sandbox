@@ -1,0 +1,20 @@
+# week-import
+# Строка 392 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Бронь через Grecophilia. Возможен лист ожидания.
+title: "Grecophilia Christmas Gathering"
+status: published
+type: concert
+priority: 4
+date: "2026-12-25"
+time: "20:00"
+city: "Энгоми"
+venue: "Residence by Occhio, район Никосии"
+summary: "Вторая годовщина Grecophilia. Греческую музыку ставят Andreas Tasoulis и Geo Papadakis."
+end_time: "02:00"
+price: "Не указана"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-grecophilia-christmas-gathering/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-grecophilia-christmas-gathering/"
+tags: [christmas, christmas-other]

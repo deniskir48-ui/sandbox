@@ -1,0 +1,17 @@
+# week-import
+# Строка 327 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Песни Таноса Микруцикоса"
+status: published
+type: concert
+priority: 4
+date: "2026-12-23"
+time: "21:00"
+city: "Строволос"
+venue: "DownTown Live, район Никосии"
+summary: "Концерт памяти греческого композитора «Пока длится чашка кофе»."
+price: "€15"
+ticket_url: "https://cyprusnow.app/event/%CF%8C%CF%83%CE%BF-%CE%BA%CF%81%CE%B1%CF%84%CE%AC%CE%B5%CE%B9-%CE%AD%CE%BD%CE%B1%CF%82-%CE%BA%CE%B1%CF%86%CE%AD%CF%82-%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B8%CE%AC%CE%BD%CE%BF-%CE%BC%CE%B9%CE%BA%CF%81%CE%BF%CF%8D%CF%84%CF%83%CE%B9%CE%BA%CE%BF-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%8C%CF%83%CE%BF-%CE%BA%CF%81%CE%B1%CF%84%CE%AC%CE%B5%CE%B9-%CE%AD%CE%BD%CE%B1%CF%82-%CE%BA%CE%B1%CF%86%CE%AD%CF%82-%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B8%CE%AC%CE%BD%CE%BF-%CE%BC%CE%B9%CE%BA%CF%81%CE%BF%CF%8D%CF%84%CF%83%CE%B9%CE%BA%CE%BF-2026-12-23"

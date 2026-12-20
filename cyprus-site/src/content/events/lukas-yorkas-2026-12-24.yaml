@@ -1,0 +1,19 @@
+# week-import
+# Строка 121 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Лукас Йоркас"
+status: published
+type: party
+priority: 3
+date: "2026-12-24"
+time: "12:00"
+city: "Никосия"
+venue: "Patio Cocktail Bar"
+summary: "Дневная вечеринка с выступлением кипрского певца."
+end_time: "18:00"
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/loukas-yorkas-christmas-eve-live-in-nicosia-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/loukas-yorkas-christmas-eve-live-in-nicosia-2026-12-24"
+tags: [christmas, christmas-other]

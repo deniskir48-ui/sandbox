@@ -1,0 +1,17 @@
+# week-import
+# Строка 38 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Пешком из Като-Дрис в Лефкару"
+status: published
+type: tour
+priority: 2
+date: "2026-12-27"
+time: "10:00"
+city: "Като-Дрис → Пано-Лефкара, район Ларнаки"
+summary: "Поход Cyprus Hike Club на 8 км с набором высоты 347 метров и посещением рождественской деревни."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/kato-drys-pano-lefkara-christmas-edition-hike-11-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/kato-drys-pano-lefkara-christmas-edition-hike-11-2026-12-27"
+tags: [christmas, christmas-other]

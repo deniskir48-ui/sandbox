@@ -1,0 +1,19 @@
+# week-import
+# Строка 333 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Свечи и рождественские огни"
+status: published
+type: festival
+priority: 4
+date: "2026-12-24"
+time: "11:00"
+city: "Фикарду"
+venue: "средневековая деревня, район Никосии"
+summary: "В программе мастерских свечи, светильники и глиняные украшения. Также пройдут экскурсии по деревне."
+end_time: "12:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=16"
+tags: [christmas, christmas-lights]

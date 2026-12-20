@@ -1,0 +1,18 @@
+# week-import
+# Строка 428 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Йоргос Василиу с группой"
+status: published
+type: concert
+priority: 4
+date: "2026-12-26"
+time: "21:30"
+city: "Ларнака"
+venue: "Ammos Beach Bar"
+summary: "Живой концерт греческой музыки в баре на пляже Маккензи."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/boxing-day-giorgos-vasiliou-live-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/boxing-day-giorgos-vasiliou-live-2026-12-26"
+tags: [christmas, christmas-other]

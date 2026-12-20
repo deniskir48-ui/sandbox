@@ -1,0 +1,19 @@
+# week-import
+# Строка 385 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "«Эльфы и сапожник»"
+status: published
+type: other
+priority: 4
+date: "2026-12-25"
+time: "16:00"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Чтение сказки о маленьких помощниках мастера."
+end_time: "17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=19"
+tags: [christmas, christmas-other]

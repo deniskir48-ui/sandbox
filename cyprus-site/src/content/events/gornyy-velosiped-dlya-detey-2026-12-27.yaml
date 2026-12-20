@@ -1,0 +1,18 @@
+# week-import
+# Строка 438 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Горный велосипед для детей"
+status: published
+type: kids
+priority: 4
+date: "2026-12-27"
+time: "11:00"
+city: "Фикарду"
+venue: "средневековая деревня, район Никосии"
+summary: "Встреча для родителей о том, как познакомить ребёнка с горным велосипедом. Выезда на трассу нет."
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=19"
+tags: [christmas, christmas-other]

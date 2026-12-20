@@ -1,0 +1,17 @@
+# week-import
+# Строка 236 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Пилатес, йога и подведение итогов года"
+status: published
+type: sport
+priority: 3
+date: "2026-12-27"
+time: "17:00"
+city: "Лину"
+venue: "Oi Myloi, район Никосии"
+summary: "Групповое занятие с упражнениями и практикой ведения дневника."
+price: "€20"
+ticket_url: "https://cyprusnow.app/event/end-of-year-reset-pilates-yoga-journaling-in-linou-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/end-of-year-reset-pilates-yoga-journaling-in-linou-2026-12-27"

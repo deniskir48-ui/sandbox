@@ -1,0 +1,19 @@
+# week-import
+# Строка 225 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Путешествие в традицию"
+status: published
+type: concert
+priority: 3
+date: "2026-12-26"
+time: "15:00"
+city: "Какопетрия"
+venue: "рождественская деревня, район Никосии"
+summary: "Музыка и танцы культурного коллектива EAC с ансамблем Pelagitika."
+end_time: "17:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+tags: [christmas, christmas-other]

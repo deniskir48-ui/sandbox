@@ -1,0 +1,19 @@
+# week-import
+# Строка 321 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · kids.cy
+title: "«Кракатук»"
+status: published
+type: festival
+priority: 4
+date: "2026-12-23"
+time: "19:30"
+city: "Никосия"
+venue: "театр «Аигайя», Агион Омологитон, 81"
+summary: "Три сестры получают в подарок загадочный механизм и Щелкунчика в скафандре. На сцене детская и подростковая труппа."
+price: "€5"
+language: "греческий"
+ticket_url: "https://kids.cy/ru/events/krakatouk-a-christmas-play-by-the-children-s-and-teen-theatr-2026-12-19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://kids.cy/ru/events/krakatouk-a-christmas-play-by-the-children-s-and-teen-theatr-2026-12-19"
+tags: [christmas, christmas-lights]

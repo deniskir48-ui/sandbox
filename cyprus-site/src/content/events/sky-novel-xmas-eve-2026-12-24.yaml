@@ -1,0 +1,19 @@
+# week-import
+# Строка 41 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Sky Novel Xmas Eve"
+status: published
+type: party
+priority: 2
+date: "2026-12-24"
+time: "18:00"
+city: "Никосия"
+venue: "360 Building Rooftop Bar"
+summary: "Танцы на 33-м этаже башни 360 с видом на Никосию."
+end_time: "00:00"
+price: "от €15"
+ticket_url: "https://cyprusnow.app/event/sky-novel-xmas-eve-at-360-nicosia-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/sky-novel-xmas-eve-at-360-nicosia-2026-12-24"
+tags: [christmas, christmas-other]

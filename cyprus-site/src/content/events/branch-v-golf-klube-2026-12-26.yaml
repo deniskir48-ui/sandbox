@@ -1,0 +1,20 @@
+# week-import
+# Строка 223 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · minthisresort.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Бранч в гольф-клубе"
+status: published
+type: sport
+priority: 3
+date: "2026-12-26"
+time: "10:30"
+city: "Цада"
+venue: "Minthis Clubhouse, район Пафоса"
+summary: "Утренний бранч на следующий день после Рождества в ресторане Clubhouse."
+end_time: "12:00"
+price: "По меню"
+ticket_url: "https://www.minthisresort.com/events/brunch-at-the-clubhouse/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.minthisresort.com/events/brunch-at-the-clubhouse/"
+tags: [christmas, christmas-other]

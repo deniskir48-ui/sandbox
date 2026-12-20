@@ -1,0 +1,19 @@
+# week-import
+# Строка 189 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "В гостях у Санты"
+status: published
+type: festival
+priority: 3
+date: "2026-12-26"
+end_date: "2026-12-27"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "В деревянном домике у школы можно встретиться и сфотографироваться с Сантой."
+hours: "15:00–17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
+tags: [christmas, christmas-other]

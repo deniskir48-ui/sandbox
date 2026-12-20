@@ -1,0 +1,20 @@
+# week-import
+# Строка 162 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · pattihio.com.cy
+# Замечание редактора: До 16 лет со взрослым. Цена по Cyprus Events Map.
+title: "«Волшебное Рождество Рудольфа»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-27"
+time: "10:30"
+city: "Лимассол"
+venue: "Паттихио"
+summary: "Спектакль с песнями и танцами о приключениях маленького оленя. Продолжительность один час."
+price: "€12, билет с 2 лет"
+language: "греческий"
+ticket_url: "https://www.pattihio.com.cy/class/ta-magika-christougenna-tou-rountolf/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.pattihio.com.cy/class/ta-magika-christougenna-tou-rountolf/"
+tags: [christmas, christmas-other]

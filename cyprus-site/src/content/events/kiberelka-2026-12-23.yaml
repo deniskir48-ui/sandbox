@@ -1,0 +1,20 @@
+# week-import
+# Строка 106 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · events.letsgo.cy
+# Замечание редактора: По записи. В афише дан общий период, наличие группы в конкретный день уточнить при записи.
+title: "Киберёлка"
+status: published
+type: festival
+priority: 3
+date: "2026-12-23"
+end_date: "2026-12-27"
+city: "Лимассол"
+venue: "RoboLab"
+summary: "Квест, конструирование роботов и творческие задания. Группы для 5–9 и 10–12 лет."
+hours: "10:00–13:00"
+price: "€60"
+ticket_url: "https://events.letsgo.cy/ru/event/cyber-christmas-tree-at-robolab-2026-12-23-1412"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/ru/event/cyber-christmas-tree-at-robolab-2026-12-23-1412"
+tags: [christmas, christmas-lights]

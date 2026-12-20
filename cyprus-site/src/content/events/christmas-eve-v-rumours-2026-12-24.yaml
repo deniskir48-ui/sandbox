@@ -1,0 +1,19 @@
+# week-import
+# Строка 370 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · cypruseventsmap.com
+# Замечание редактора: Бронь по телефону 99 457541.
+title: "Christmas Eve в Rumours"
+status: published
+type: party
+priority: 4
+date: "2026-12-24"
+time: "23:00"
+city: "Гермасойя"
+venue: "Rumours Bar, Georgiou A 58, район Лимассола"
+summary: "Вечеринка в сочельник с диджеем Alex Montana."
+price: "Не указана"
+ticket_url: "https://cypruseventsmap.com/events/christmas-eve-party-at-rumours-bar-limassol/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-eve-party-at-rumours-bar-limassol/"
+tags: [christmas, christmas-other]

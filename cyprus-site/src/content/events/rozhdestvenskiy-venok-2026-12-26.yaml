@@ -1,0 +1,19 @@
+# week-import
+# Строка 413 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · adams.com.cy
+# Замечание редактора: Уточнить доступ для гостей извне.
+title: "Рождественский венок"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-26"
+time: "15:30"
+city: "Айя-Напа"
+venue: "Adams Beach Hotel, Victory Hall"
+summary: "Дети соберут и украсят собственный венок."
+price: "Бесплатно"
+ticket_url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 130 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Ливанская ночь с Maroun Deeb"
+status: published
+type: concert
+priority: 3
+date: "2026-12-24"
+time: "22:00"
+city: "Лимассол"
+venue: "Tzar Nightclub"
+summary: "Живой концерт с арабской музыкой и танцами."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/christmas-eve-arabic-lebanese-night-with-maroun-deeb-in-limassol-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-eve-arabic-lebanese-night-with-maroun-deeb-in-limassol-2026-12-24"
+tags: [christmas, christmas-other]

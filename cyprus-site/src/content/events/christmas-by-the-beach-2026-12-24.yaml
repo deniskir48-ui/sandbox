@@ -1,0 +1,20 @@
+# week-import
+# Строка 73 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Даты из опубликованного расписания внутри анонса.
+title: "Christmas by the Beach"
+status: published
+type: market
+priority: 2
+date: "2026-12-24"
+end_date: "2026-12-27"
+city: "Лимассол"
+venue: "Columbia Beach"
+summary: "Уличная ярмарка с рождественскими домиками на берегу моря."
+hours: "17:00–20:00"
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/christmas-by-the-beach-2026-at-columbia-beach-2026-12-18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-by-the-beach-2026-at-columbia-beach-2026-12-18"
+tags: [christmas, christmas-other]

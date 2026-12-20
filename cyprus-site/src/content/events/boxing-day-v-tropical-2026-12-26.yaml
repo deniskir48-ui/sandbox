@@ -1,0 +1,19 @@
+# week-import
+# Строка 407 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · fourseasons.com.cy
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Boxing Day в Tropical"
+status: published
+type: other
+priority: 4
+date: "2026-12-26"
+time: "12:30"
+city: "Агиос-Тихонас"
+venue: "Four Seasons, район Лимассола"
+summary: "Дневной праздничный шведский стол в ресторане Tropical."
+price: "€130, дети €95"
+ticket_url: "https://www.fourseasons.com.cy/Resources/Files/menus/festivities.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.fourseasons.com.cy/Resources/Files/menus/festivities.pdf"
+tags: [christmas, christmas-other]

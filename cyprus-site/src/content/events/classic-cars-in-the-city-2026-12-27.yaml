@@ -1,0 +1,19 @@
+# week-import
+# Строка 14 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · nicosia.org.cy
+title: "Classic Cars in the City"
+status: published
+type: exhibition
+priority: 1
+date: "2026-12-27"
+time: "11:00"
+city: "Никосия"
+venue: "проспект Макариу"
+summary: "Выставка классических и старинных автомобилей на центральном проспекте."
+end_time: "17:00"
+price: "Не указана"
+ticket_url: "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 40 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Встреча с Сантой из Лапландии"
+status: published
+type: kids
+priority: 2
+date: "2026-12-27"
+time: "15:00"
+city: "Строволос"
+venue: "Mall of Cyprus, район Никосии"
+summary: "Дети смогут пообщаться и сфотографироваться с Сантой в торговом центре."
+end_time: "18:30"
+price: "Бесплатно"
+ticket_url: "https://cyprusnow.app/event/the-real-santa-is-coming-from-lapland-at-mall-of-cyprus-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/the-real-santa-is-coming-from-lapland-at-mall-of-cyprus-2026-12-27"
+tags: [christmas, christmas-other]

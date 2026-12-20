@@ -1,0 +1,17 @@
+# week-import
+# Строка 264 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "«Автоответчик»"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-21"
+time: "20:30"
+city: "Никосия"
+venue: "Pantheon Cinema"
+summary: "Комедия Фабьен Годе о миме, который отвечает на звонки за знаменитого писателя. 102 минуты."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/%CE%B1%CF%85%CF%84%CF%8C%CE%BC%CE%B1%CF%84%CE%BF%CF%82-%CF%84%CE%B7%CE%BB%CE%B5%CF%86%CF%89%CE%BD%CE%B7%CF%84%CE%AE%CF%82-2026-12-21"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B1%CF%85%CF%84%CF%8C%CE%BC%CE%B1%CF%84%CE%BF%CF%82-%CF%84%CE%B7%CE%BB%CE%B5%CF%86%CF%89%CE%BD%CE%B7%CF%84%CE%AE%CF%82-2026-12-21"

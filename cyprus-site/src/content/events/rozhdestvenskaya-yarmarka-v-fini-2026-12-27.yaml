@@ -1,0 +1,18 @@
+# week-import
+# Строка 164 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · eventshub.cy
+title: "Рождественская ярмарка в Фини"
+status: published
+type: festival
+priority: 3
+date: "2026-12-27"
+time: "11:00"
+city: "Фини"
+venue: "культурный центр, район Лимассола"
+summary: "Праздничная ярмарка местного молодёжного центра в горной деревне."
+price: "Бесплатно"
+ticket_url: "https://eventshub.cy/en/event/christougenniatiko-panigyri-sto-foini-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/en/event/christougenniatiko-panigyri-sto-foini-2026-12-27"
+tags: [christmas, christmas-markets]

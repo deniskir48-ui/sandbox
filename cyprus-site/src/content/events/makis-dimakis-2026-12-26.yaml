@@ -1,0 +1,17 @@
+# week-import
+# Строка 157 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Макис Димакис"
+status: published
+type: concert
+priority: 3
+date: "2026-12-26"
+time: "21:30"
+city: "Протарас"
+venue: "Velissima Lounge Bar & Club"
+summary: "Греческий певец выступит в Протарасе с программой своих хитов."
+price: "€20–25, на входе €25"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%AC%CE%BA%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%AC%CE%BA%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CF%80%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%AC%CE%BA%CE%B7%CF%82-%CE%B4%CE%B7%CE%BC%CE%AC%CE%BA%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CF%80%CF%81%CF%89%CF%84%CE%B1%CF%81%CE%AC-2026-12-26"

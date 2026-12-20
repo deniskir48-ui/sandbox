@@ -1,0 +1,20 @@
+# week-import
+# Строка 35 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: 25–26 декабря закрыта. Сезон до 3 января. График отдельных занятий отличается.
+title: "Paphos Christmas Avenue"
+status: published
+type: market
+priority: 2
+date: "2026-12-21"
+end_date: "2026-12-24"
+city: "Пафос"
+venue: "пешеходные улицы Makariou III и Pavlou Chrysanthou"
+summary: "Деревянные домики на пешеходных улицах старого города: изделия ручной работы, подарки, сезонные угощения и еда."
+hours: "16:00–22:00"
+price: "Вход свободный"
+ticket_url: "https://thepearcyprus.com/events/2026-12-13-paphos-christmas-avenue/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-13-paphos-christmas-avenue/"
+tags: [christmas, christmas-other]

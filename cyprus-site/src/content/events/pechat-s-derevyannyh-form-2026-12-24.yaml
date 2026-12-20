@@ -1,0 +1,19 @@
+# week-import
+# Строка 331 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Печать с деревянных форм"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-24"
+time: "11:00"
+city: "Пано-Лефкара"
+venue: "церковная площадь"
+summary: "Николас Брайан покажет, как делать оттиски с резных форм."
+end_time: "13:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 104 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · more.com
+# Замечание редактора: Открытие дверей в 21:00.
+title: "Марина Спану"
+status: published
+type: concert
+priority: 3
+date: "2026-12-22"
+time: "21:00"
+city: "Строволос"
+venue: "DownTown Live, район Никосии"
+summary: "Греческая певица и автор песен выступит с группой в клубе DownTown Live."
+price: "€25"
+ticket_url: "https://www.more.com/cy-en/music/marina-spanou-downtown-live/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.more.com/cy-en/music/marina-spanou-downtown-live/"

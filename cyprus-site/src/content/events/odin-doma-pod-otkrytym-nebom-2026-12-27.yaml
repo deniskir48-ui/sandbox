@@ -1,0 +1,19 @@
+# week-import
+# Строка 8 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · starlitscreens.com
+# Замечание редактора: У организатора 19:15, у Cyprus Now 19:45. Стандартная цена в FAQ, для отдельных сеансов возможны отличия.
+title: "«Один дома» под открытым небом"
+status: published
+type: cinema
+priority: 1
+date: "2026-12-27"
+time: "19:15"
+city: "Айя-Напа"
+venue: "марина"
+summary: "Кевин остаётся дома один на Рождество и защищает свой дом от грабителей. Вечерний показ Starlit Screens."
+price: "Обычный тариф €12, до 12 лет €8"
+ticket_url: "https://starlitscreens.com/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://starlitscreens.com/"
+tags: [christmas, christmas-other]

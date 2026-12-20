@@ -1,0 +1,19 @@
+# week-import
+# Строка 25 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · checkincyprus.com
+title: "Lexeko Winter Fest"
+status: published
+type: festival
+priority: 2
+date: "2026-12-27"
+time: "12:00"
+city: "Литродонтас"
+venue: "Lexeko Estate, район Никосии"
+summary: "Зимний винтажный маркет, рисование за бокалом вина, мастерская эльфов и грот Санты. У костра можно поджарить маршмеллоу."
+end_time: "20:00"
+price: "€12 заранее, €15 на месте, дети €5"
+ticket_url: "https://www.checkincyprus.com/article/90726/lexeko-winter-fest-mia-khristougenniatike-giorte-me-agora-likhoudies-kai-drasteriotetes-gia-ole-ten-oikogeneia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.checkincyprus.com/article/90726/lexeko-winter-fest-mia-khristougenniatike-giorte-me-agora-likhoudies-kai-drasteriotetes-gia-ole-ten-oikogeneia/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 90 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "Дом Пиноккио"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-26"
+time: "15:00"
+city: "Деринья"
+venue: "традиционный дом Shogas"
+summary: "Тематическая выставка и парк по мотивам сказки о деревянном мальчике."
+end_time: "20:00"
+price: "Не указана"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+tags: [christmas, christmas-other]

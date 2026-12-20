@@ -1,0 +1,18 @@
+# week-import
+# Строка 372 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Традиционные колядки"
+status: published
+type: concert
+priority: 4
+date: "2026-12-25"
+time: "09:00"
+city: "Киперунда"
+venue: "храм Святого Арсения"
+summary: "Местный хор исполнит рождественские песни из разных регионов греческого мира."
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=36"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=36"
+tags: [christmas, christmas-other]

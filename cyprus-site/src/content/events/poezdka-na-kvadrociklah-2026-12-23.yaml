@@ -1,0 +1,19 @@
+# week-import
+# Строка 63 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 99 823009. Уточнить требования к участникам.
+title: "Поездка на квадроциклах"
+status: published
+type: tour
+priority: 2
+date: "2026-12-23"
+time: "12:00"
+city: "Калопанайотис"
+venue: "Safari Kalopanayiotis"
+summary: "Групповой выезд в горы максимум для пяти участников."
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=18"
+tags: [christmas, christmas-other]

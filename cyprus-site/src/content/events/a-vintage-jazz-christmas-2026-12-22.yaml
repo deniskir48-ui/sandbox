@@ -1,0 +1,19 @@
+# week-import
+# Строка 103 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Цена и телефон по Cyprus Mail. Тел. 99 744082.
+title: "A Vintage Jazz Christmas"
+status: published
+type: concert
+priority: 3
+date: "2026-12-22"
+time: "20:00"
+city: "Ларнака"
+venue: "The Tudor Inn"
+summary: "Хара Миллер и гитарист Эмилиос Пацалидис сыграют джаз и свинг 1920–1940-х годов."
+price: "€7"
+ticket_url: "https://cyprusnow.app/event/a-vintage-jazz-christmas-2026-12-22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/a-vintage-jazz-christmas-2026-12-22"
+tags: [christmas, christmas-other]

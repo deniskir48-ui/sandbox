@@ -1,0 +1,17 @@
+# week-import
+# Строка 263 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Билеты · more.com
+title: "Honey, I’m Home!"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-21"
+time: "20:30"
+city: "Никосия"
+venue: "Flea Theatre"
+summary: "Вечерний показ спектакля на сцене Flea Theatre на улице Gianni Koromia."
+price: "€12"
+ticket_url: "https://www.more.com/cy-en/theater/honey-im-home/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.more.com/cy-en/theater/honey-im-home/"

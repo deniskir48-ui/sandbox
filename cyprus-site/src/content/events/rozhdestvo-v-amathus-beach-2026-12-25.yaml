@@ -1,0 +1,20 @@
+# week-import
+# Строка 214 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Рождество в Amathus Beach"
+status: published
+type: other
+priority: 3
+date: "2026-12-25"
+time: "13:00"
+city: "Агиос-Тихонас"
+venue: "Amathus Beach, район Лимассола"
+summary: "На обед в Demetra Ballroom придёт Санта. Вечером в отеле будет отдельный ужин."
+end_time: "16:00"
+price: "Обед €135 / дети €67,50. Ужин €75 / дети €37,50"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-amathus-christmas-day/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-amathus-christmas-day/"
+tags: [christmas, christmas-other]

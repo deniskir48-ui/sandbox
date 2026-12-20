@@ -1,0 +1,19 @@
+# week-import
+# Строка 233 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Поющие принцессы"
+status: published
+type: kids
+priority: 3
+date: "2026-12-27"
+time: "12:45"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "Детская программа с песнями и танцами вместе с артистками."
+end_time: "14:15"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=22"
+tags: [christmas, christmas-other]

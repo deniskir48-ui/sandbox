@@ -1,0 +1,20 @@
+# week-import
+# Строка 31 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Запись через соцсети ранчо.
+title: "X-Mas Horse Spirit Day"
+status: published
+type: kids
+priority: 2
+date: "2026-12-26"
+time: "12:00"
+city: "Пиргос"
+venue: "Meadow Paradise Ranch, район Лимассола"
+summary: "Конное шоу, общение с лошадьми, творческие мастерские, ярмарка и маршмеллоу у костра."
+end_time: "16:00"
+price: "€35, трое €80"
+ticket_url: "https://cyprusnow.app/event/x-mas-horse-spirit-day-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/x-mas-horse-spirit-day-2026-12-26"
+tags: [christmas, christmas-other]

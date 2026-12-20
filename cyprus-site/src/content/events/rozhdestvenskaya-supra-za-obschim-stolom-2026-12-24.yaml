@@ -1,0 +1,19 @@
+# week-import
+# Строка 78 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Запись в Instagram ресторана.
+title: "Рождественская супра за общим столом"
+status: published
+type: food
+priority: 2
+date: "2026-12-24"
+time: "19:00"
+city: "Лимассол"
+venue: "LEILA"
+summary: "Грузинское застолье за одним длинным столом. К каждому блюду подберут вино, гостям приготовят подарки."
+price: "€180"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-leila-christmas-supra/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-leila-christmas-supra/"
+tags: [christmas, christmas-other]

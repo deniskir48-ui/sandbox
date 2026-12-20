@@ -1,0 +1,21 @@
+# week-import
+# Строка 330 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · cvar.severis.org
+# Замечание редактора: В тексте указан неверный день недели. Календарь CVAR и Cyprus Now дают 24 декабря.
+title: "Тайный замок Мелюзины"
+status: published
+type: other
+priority: 4
+date: "2026-12-24"
+time: "11:00"
+city: "Никосия"
+venue: "музей CVAR"
+summary: "Музейная игра о средневековом Кипре и легенде о Мелюзине."
+end_time: "12:30"
+price: "€10 за ребёнка"
+language: "греческий"
+ticket_url: "https://cvar.severis.org/el/education/families/family-workshops/festive-moments-2026-melusine-and-the-secret-castle/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cvar.severis.org/el/education/families/family-workshops/festive-moments-2026-melusine-and-the-secret-castle/"
+tags: [christmas, christmas-other]

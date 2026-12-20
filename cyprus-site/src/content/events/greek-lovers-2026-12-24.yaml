@@ -1,0 +1,18 @@
+# week-import
+# Строка 369 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Greek Lovers"
+status: published
+type: party
+priority: 4
+date: "2026-12-24"
+time: "22:00"
+city: "Пафос"
+venue: "Faces Night Club"
+summary: "Диджей Танос Мораитис из Афин поставит греческие хиты."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/dj-%CE%B8%CE%AC%CE%BD%CE%BF%CF%82-%CE%BC%CF%89%CF%81%CE%B1%CE%90%CF%84%CE%B7%CF%82-%CF%83%CF%84%CE%B7%CE%BD-%CF%80%CE%AC%CF%86%CE%BF-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/dj-%CE%B8%CE%AC%CE%BD%CE%BF%CF%82-%CE%BC%CF%89%CF%81%CE%B1%CE%90%CF%84%CE%B7%CF%82-%CF%83%CF%84%CE%B7%CE%BD-%CF%80%CE%AC%CF%86%CE%BF-2026-12-24"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 140 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · eventshub.cy
+# Замечание редактора: Указано время открытия дверей.
+title: "AMNESIA Christmas Edition"
+status: published
+type: concert
+priority: 3
+date: "2026-12-25"
+time: "21:30"
+city: "Айя-Напа"
+venue: "Kavo, Kryou Nerou 42"
+summary: "Сет DJ BRAVE с живой перкуссией от Syrgkanis."
+price: "Не указана"
+ticket_url: "https://eventshub.cy/en/event/amnesia-christmas-edition-2026-12-25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/en/event/amnesia-christmas-edition-2026-12-25"
+tags: [christmas, christmas-other]

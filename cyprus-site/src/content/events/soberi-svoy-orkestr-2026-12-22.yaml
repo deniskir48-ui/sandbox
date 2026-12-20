@@ -1,0 +1,19 @@
+# week-import
+# Строка 277 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Собери свой оркестр"
+status: published
+type: concert
+priority: 4
+date: "2026-12-22"
+time: "14:00"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "Дети попробуют разные инструменты и сыграют вместе. Инструменты выдадут на месте."
+end_time: "16:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
+tags: [christmas, christmas-other]

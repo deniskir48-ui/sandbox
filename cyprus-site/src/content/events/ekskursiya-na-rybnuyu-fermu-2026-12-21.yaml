@@ -1,0 +1,20 @@
+# week-import
+# Строка 87 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 99 823009.
+title: "Экскурсия на рыбную ферму"
+status: published
+type: tour
+priority: 3
+date: "2026-12-21"
+end_date: "2026-12-22"
+city: "Калопанайотис"
+venue: "ресторан Markos"
+summary: "Знакомство с устройством местного рыбного хозяйства."
+hours: "12:00–13:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=17"
+tags: [christmas, christmas-other]

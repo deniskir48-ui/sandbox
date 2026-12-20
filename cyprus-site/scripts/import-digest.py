@@ -158,6 +158,10 @@ def main():
         slug_type = e["type"] or etype  # адрес файла — по прежнему правилу, чтобы не плодить дубли при повторном импорте
         if not christmas and etype != "kids":
             etype = best_type(e["title"], what, v.get("ttype"))
+        # Рождественская неделя (21.12): у рождественских событий без своего вида (не парк, деревня, огни, ярмарка) вид — по названию
+        # и описанию, как у остальных; иначе почти вся афиша недели становится «фестивалем». Метка christmas остаётся.
+        if christmas and etype == "festival" and kind == "christmas-other" and not re.search(r"фестивал|festival", e["title"], re.I):
+            etype = best_type(e["title"], what, v.get("ttype"))
         etype = e["type"] or etype
         slug = f"{slugify(e['title']) or slug_type}-{e['date']}"
         path = os.path.join(OUT, f"{slug}.yaml")

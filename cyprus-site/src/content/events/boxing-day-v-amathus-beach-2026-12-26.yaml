@@ -1,0 +1,20 @@
+# week-import
+# Строка 408 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Boxing Day в Amathus Beach"
+status: published
+type: kids
+priority: 4
+date: "2026-12-26"
+time: "12:30"
+city: "Агиос-Тихонас"
+venue: "Amathus Beach, район Лимассола"
+summary: "Семейный обед в отеле на побережье в субботу после Рождества."
+end_time: "15:00"
+price: "€90, дети €45"
+ticket_url: "https://thepearcyprus.com/events/2026-12-26-amathus-boxing-day-lunch/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-26-amathus-boxing-day-lunch/"
+tags: [christmas, christmas-other]

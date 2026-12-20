@@ -1,0 +1,19 @@
+# week-import
+# Строка 67 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · limassolmarina.com
+# Замечание редактора: Нужна предварительная бронь. 26-го показов нет.
+title: "Кинопоказы о Паддингтоне"
+status: published
+type: cinema
+priority: 2
+date: "2026-12-27"
+time: "13:30"
+city: "Лимассол"
+venue: "Paradox Museum, марина"
+summary: "Два сеанса в зале Event Venue по 100 зрителей каждый."
+price: "€6 только кино, с билетом в музей доплата €4"
+ticket_url: "https://www.limassolmarina.com/event/paddington-brings-christmas-magic-paradox-museum-limassol"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassolmarina.com/event/paddington-brings-christmas-magic-paradox-museum-limassol"
+tags: [christmas, christmas-other]

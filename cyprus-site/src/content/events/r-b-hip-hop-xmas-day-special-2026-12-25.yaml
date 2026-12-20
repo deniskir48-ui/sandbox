@@ -1,0 +1,19 @@
+# week-import
+# Строка 144 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Билеты · thecastleclub.com
+# Замечание редактора: Бронь по телефону 97 775550.
+title: "R&B & Hip-Hop Xmas Day Special"
+status: published
+type: party
+priority: 3
+date: "2026-12-25"
+time: "23:00"
+city: "Айя-Напа"
+venue: "The Castle Club, Louka Louka 20–22"
+summary: "Рождественская ночь хип-хопа и R&B с Pettis N и Delor."
+price: "€10"
+ticket_url: "https://thecastleclub.com/event/rb-hip-hop-xmas-day-special/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thecastleclub.com/event/rb-hip-hop-xmas-day-special/"
+tags: [christmas, christmas-other]

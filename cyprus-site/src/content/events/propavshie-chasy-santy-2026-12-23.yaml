@@ -1,0 +1,19 @@
+# week-import
+# Строка 308 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "Пропавшие часы Санты"
+status: published
+type: other
+priority: 4
+date: "2026-12-23"
+time: "15:00"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Интерактивная сказка о потерянных часах и похитителе звёзд."
+end_time: "16:30"
+price: "Не указана"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+tags: [christmas, christmas-other]

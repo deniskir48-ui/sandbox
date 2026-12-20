@@ -1,0 +1,18 @@
+# week-import
+# Строка 228 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · kids.cy
+title: "«Красная Шапочка»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-27"
+time: "10:30"
+city: "Никосия"
+venue: "THOC, зал Эви Гаврилидиса"
+summary: "Сцена 018 рассказывает историю о путешествии девочки через лес и её взрослении."
+price: "€6"
+language: "греческий"
+ticket_url: "https://kids.cy/ru/events/little-red-riding-hood-thoc-stage-018-2026-10-18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://kids.cy/ru/events/little-red-riding-hood-thoc-stage-018-2026-10-18"

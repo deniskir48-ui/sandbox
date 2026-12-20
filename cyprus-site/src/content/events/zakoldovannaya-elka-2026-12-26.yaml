@@ -1,0 +1,19 @@
+# week-import
+# Строка 417 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "«Заколдованная ёлка»"
+status: published
+type: festival
+priority: 4
+date: "2026-12-26"
+time: "17:15"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Хараламбос Хараламбус покажет спектакль в технике театра теней."
+end_time: "18:15"
+price: "Не указана"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
+tags: [christmas, christmas-lights]

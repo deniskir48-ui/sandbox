@@ -1,0 +1,19 @@
+# week-import
+# Строка 209 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Рождественский обед на берегу"
+status: published
+type: kids
+priority: 3
+date: "2026-12-25"
+time: "12:00"
+city: "Лимассол"
+venue: "NOA"
+summary: "Праздничное меню у моря и отдельные развлечения для детей."
+price: "€57"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-noa-christmas-day/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-noa-christmas-day/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 219 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Xmas Balagan"
+status: published
+type: concert
+priority: 3
+date: "2026-12-25"
+time: "18:00"
+city: "Лимассол"
+venue: "Aya"
+summary: "Ужин с общими блюдами на стол и живой музыкой в исполнении фанк-трио."
+price: "€85"
+ticket_url: "https://thepearcyprus.com/events/2026-12-25-aya-xmas-balagan/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-25-aya-xmas-balagan/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 423 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Leggo × Catrinas"
+status: published
+type: party
+priority: 4
+date: "2026-12-26"
+time: "20:00"
+city: "Лимассол"
+venue: "Catrinas"
+summary: "Рождественская вечеринка в старом городе Лимассола."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/leggo-x-catrinas-christmas-fiesta-in-limassol-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/leggo-x-catrinas-christmas-fiesta-in-limassol-2026-12-26"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 81 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Цены предварительной продажи.
+title: "Unwrapped"
+status: published
+type: party
+priority: 2
+date: "2026-12-26"
+time: "16:00"
+city: "Никосия"
+venue: "Deadline Studio и S//IP"
+summary: "Семь артистов и 14 часов электронной музыки. До 23:00 сеты записывают в студии, затем вечеринка переезжает в клуб."
+end_time: "06:00"
+price: "€10 студия, €15 клуб, €20 оба"
+ticket_url: "https://cyprusnow.app/event/santa-nosha-x-rhythmic-pulse-x-deadline-pres-unwrapped-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/santa-nosha-x-rhythmic-pulse-x-deadline-pres-unwrapped-2026-12-26"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 215 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Наличие свободных мест не подтверждено.
+title: "Обед под арфу и вечер с живой музыкой"
+status: published
+type: concert
+priority: 3
+date: "2026-12-25"
+end_date: "2026-12-26"
+city: "Никосия"
+venue: "Amyth Kouzina"
+summary: "25-го играет арфистка, 26-го днём выступает Trio Nomad, вечером ресторан продолжит музыкальную программу."
+hours: "13:30–16:30"
+price: "По меню"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-amyth-kouzina-christmas/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-amyth-kouzina-christmas/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 424 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 20.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Бронь по телефону 94 319131.
+title: "Kinky Sessions Boxing Day"
+status: published
+type: party
+priority: 4
+date: "2026-12-26"
+time: "20:00"
+city: "Лимассол"
+venue: "Kerasi Bar"
+summary: "Вечеринка Kinky Sessions с диджейским сетом на второй день Рождества."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/kinky-sessions-boxing-day-in-limassol-2026-12-26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/kinky-sessions-boxing-day-in-limassol-2026-12-26"
+tags: [christmas, christmas-other]

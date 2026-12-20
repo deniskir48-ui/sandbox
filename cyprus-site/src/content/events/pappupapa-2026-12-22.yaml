@@ -1,0 +1,18 @@
+# week-import
+# Строка 294 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprus-mail.com
+# Замечание редактора: Тел. 7008 7575.
+title: "Pappupapa"
+status: published
+type: concert
+priority: 4
+date: "2026-12-22"
+time: "22:00"
+city: "Никосия"
+venue: "Neverland Rock Bar"
+summary: "Трёхчасовой сет из собственных песен и каверов на стыке стоунер-рока, гранжа и панка."
+price: "Бесплатно"
+ticket_url: "https://www.cyprus-mail.com/2026/12/18/live-music-events-not-to-miss"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cyprus-mail.com/2026/12/18/live-music-events-not-to-miss"

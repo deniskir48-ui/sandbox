@@ -1,0 +1,19 @@
+# week-import
+# Строка 56 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: Старт 24-го в 16:00, закрытие 27-го в 23:30. 25-го перерыв. Почасовой программы нет.
+title: "Kapparis Christmas Fair"
+status: published
+type: market
+priority: 2
+date: "2026-12-24"
+time: "16:00"
+city: "Паралимни"
+venue: "проспект Каппарис, у Just Italian"
+summary: "Уличная ярмарка с живой музыкой, диджеями, едой и занятиями для детей."
+price: "Не указана"
+ticket_url: "https://events.visitfamagusta.com.cy/events/kapparis-christmas-fair-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/events/kapparis-christmas-fair-2026/"
+tags: [christmas, christmas-other]

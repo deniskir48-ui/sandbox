@@ -1,0 +1,19 @@
+# week-import
+# Строка 435 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Организатор · thecyprusplanetarium.com
+title: "Christmas Arts & Crafts"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-27"
+time: "11:00"
+city: "Эпископио"
+venue: "Кипрский планетарий, район Никосии"
+summary: "Творческое занятие в здании 3, кабинет 13. Каждый сеанс длится 45 минут."
+price: "€2 к Day Pass"
+language: "греческий"
+ticket_url: "https://thecyprusplanetarium.com/christmas-sundays-2026"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thecyprusplanetarium.com/christmas-sundays-2026"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 22 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Музыка Вены. Кипрский симфонический оркестр"
+status: published
+type: concert
+priority: 2
+date: "2026-12-23"
+time: "20:30"
+city: "Строволос"
+venue: "Муниципальный театр, район Никосии"
+summary: "Мирон Михаилидис дирижирует праздничной программой с вальсами Штраусов и песнями Штольца для сопрано и тенора."
+price: "€25 / 30, льготные €20 / 23"
+ticket_url: "https://www.visitcyprus.com/de/event/cyprus-symphony-orchestra-christmas-concert-an-evening-with-the-magic-of-vienna-23-12-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/de/event/cyprus-symphony-orchestra-christmas-concert-an-evening-with-the-magic-of-vienna-23-12-2026/"
+tags: [christmas, christmas-other]

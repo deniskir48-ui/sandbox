@@ -1,0 +1,17 @@
+# week-import
+# Строка 326 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Жак Превер. Стихи для танца"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-23"
+time: "21:00"
+city: "Лимассол"
+venue: "театр Xydadiko"
+summary: "Поэзия Превера, два диджея, звуковые петли и танец на сцене театра."
+price: "€10"
+ticket_url: "https://cyprusnow.app/event/jacques-prevert-poems-for-dancing-2026-12-23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/jacques-prevert-poems-for-dancing-2026-12-23"

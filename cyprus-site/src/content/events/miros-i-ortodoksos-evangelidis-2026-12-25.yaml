@@ -1,0 +1,18 @@
+# week-import
+# Строка 397 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "Мирос и Ортодоксос Эвангелидис"
+status: published
+type: concert
+priority: 4
+date: "2026-12-25"
+time: "22:00"
+city: "Ларнака"
+venue: "En Techno Kafeneio"
+summary: "Живая музыка под гитару и бузуки."
+price: "Не указана"
+ticket_url: "https://cyprusnow.app/event/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D%CE%B3%CE%B5%CE%BD%CE%BD%CE%B1-live-%CF%83%CF%84%CE%BF-%CE%B5%CE%BD-%CF%84%CE%AD%CF%87%CE%BD%CE%BF-%CE%BC%CF%8D%CF%81%CE%BF%CF%82-%CE%BF%CF%81%CE%B8%CF%8C%CE%B4%CE%BF%CE%BE%CE%BF%CF%82-%CE%B5%CF%85%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B7%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%AC%CF%81%CE%BD%CE%B1%CE%BA%CE%B1-2026-12-25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%8D%CE%B3%CE%B5%CE%BD%CE%BD%CE%B1-live-%CF%83%CF%84%CE%BF-%CE%B5%CE%BD-%CF%84%CE%AD%CF%87%CE%BD%CE%BF-%CE%BC%CF%8D%CF%81%CE%BF%CF%82-%CE%BF%CF%81%CE%B8%CF%8C%CE%B4%CE%BF%CE%BE%CE%BF%CF%82-%CE%B5%CF%85%CE%B1%CE%B3%CE%B3%CE%B5%CE%BB%CE%AF%CE%B4%CE%B7%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%AC%CF%81%CE%BD%CE%B1%CE%BA%CE%B1-2026-12-25"
+tags: [christmas, christmas-other]

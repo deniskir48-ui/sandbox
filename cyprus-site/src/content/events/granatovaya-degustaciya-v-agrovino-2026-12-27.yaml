@@ -1,0 +1,19 @@
+# week-import
+# Строка 169 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Гранатовая дегустация в Agrovino"
+status: published
+type: festival
+priority: 3
+date: "2026-12-27"
+time: "15:30"
+city: "Лофу"
+venue: "Agrovino Wine Bar, Ставру, 3"
+summary: "Хозяин бара познакомит с местными продуктами из граната, включая джем, зиванию, вино и ликёр."
+end_time: "16:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=21"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=21"
+tags: [christmas, christmas-other]

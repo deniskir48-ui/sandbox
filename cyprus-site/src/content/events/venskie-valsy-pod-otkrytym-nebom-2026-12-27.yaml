@@ -1,0 +1,19 @@
+# week-import
+# Строка 15 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · nicosia.org.cy
+title: "Венские вальсы под открытым небом"
+status: published
+type: concert
+priority: 2
+date: "2026-12-27"
+time: "18:00"
+city: "Никосия"
+venue: "проспект Макариу"
+summary: "Прохожих приглашают танцевать вальс прямо на проспекте после выставки ретроавтомобилей."
+end_time: "19:00"
+price: "Не указана"
+ticket_url: "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 401 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Снимаем Рождество на телефон"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-26"
+time: "11:00"
+city: "Фикарду"
+venue: "средневековая деревня, район Никосии"
+summary: "Практическое занятие по фотографии и видео на смартфон."
+end_time: "12:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=18"
+tags: [christmas, christmas-other]

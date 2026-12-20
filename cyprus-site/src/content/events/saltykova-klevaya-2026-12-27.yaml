@@ -1,0 +1,17 @@
+# week-import
+# Строка 16 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · cyprusnow.app
+title: "«Салтыкова Клёвая»"
+status: published
+type: concert
+priority: 2
+date: "2026-12-27"
+time: "20:00"
+city: "Гермасойя"
+venue: "Music Hall, район Лимассола"
+summary: "Песни из кино в день рождения Сергея Бодрова. В программе каверы на Би-2, Земфиру и «АукцЫон»."
+price: "от €10"
+ticket_url: "https://cyprusnow.app/event/%D1%81%D0%B0%D0%BB%D1%82%D1%8B%D0%BA%D0%BE%D0%B2%D0%B0-%D0%BA%D0%BB%D1%91%D0%B2%D0%B0%D1%8F-2026-12-27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%D1%81%D0%B0%D0%BB%D1%82%D1%8B%D0%BA%D0%BE%D0%B2%D0%B0-%D0%BA%D0%BB%D1%91%D0%B2%D0%B0%D1%8F-2026-12-27"

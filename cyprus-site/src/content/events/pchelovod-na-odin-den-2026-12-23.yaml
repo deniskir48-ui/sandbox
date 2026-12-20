@@ -1,0 +1,20 @@
+# week-import
+# Строка 64 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись за два дня, 99 438247. Точку встречи уточнить при записи.
+title: "Пчеловод на один день"
+status: published
+type: tour
+priority: 2
+date: "2026-12-23"
+time: "11:00"
+city: "Калопанайотис"
+venue: "сад Atsas"
+summary: "Участники наденут костюмы пчеловодов, увидят ульи и посетят ботанический сад."
+end_time: "13:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=18"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=18"
+tags: [christmas, christmas-other]

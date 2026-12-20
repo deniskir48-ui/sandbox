@@ -1,0 +1,18 @@
+# week-import
+# Строка 235 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "SEASON I от artUS"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-27"
+time: "17:00"
+city: "Никосия"
+venue: "Ktirion 53"
+summary: "Год работы с натурой в рисунках, скетчбуках, быстрых набросках и незаконченных работах."
+end_time: "22:00"
+price: "€20"
+ticket_url: "https://thepearcyprus.com/events/2026-12-27-artus-life-drawing-exhibition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-27-artus-life-drawing-exhibition/"

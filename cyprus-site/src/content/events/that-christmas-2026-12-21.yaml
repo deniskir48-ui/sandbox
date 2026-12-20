@@ -1,0 +1,19 @@
+# week-import
+# Строка 178 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "That Christmas"
+status: published
+type: cinema
+priority: 3
+date: "2026-12-21"
+time: "16:00"
+city: "Статос – Агиос Фотиос"
+venue: "рождественская деревня, район Пафоса"
+summary: "Показ рождественского мультфильма в детской программе NOIMA."
+end_time: "17:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=11"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=11"
+tags: [christmas, christmas-other]

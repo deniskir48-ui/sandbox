@@ -1,0 +1,19 @@
+# week-import
+# Строка 381 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
+title: "Византийская иконопись"
+status: published
+type: talk
+priority: 4
+date: "2026-12-27"
+time: "15:00"
+city: "Статос – Агиос Фотиос"
+venue: "рождественская деревня, район Пафоса"
+summary: "Знакомство с традициями византийской живописи."
+end_time: "17:00"
+price: "Не указана"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=14"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=14"
+tags: [christmas, christmas-other]

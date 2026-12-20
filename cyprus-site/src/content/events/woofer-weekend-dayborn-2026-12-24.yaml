@@ -1,0 +1,17 @@
+# week-import
+# Строка 366 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
+# Проверка в таблице: 19.12 · Вторичный · thepearcyprus.com
+title: "Woofer Weekend. Dayborn"
+status: published
+type: party
+priority: 4
+date: "2026-12-24"
+time: "21:00"
+city: "Пиргос"
+venue: "Sacred Garden, район Лимассола"
+summary: "AK85 сыграет техно, DAHUNPAO и PEJEDED выступят на синтезаторах и грувбоксах. Бара не будет."
+price: "€10"
+ticket_url: "https://thepearcyprus.com/events/2026-12-24-woofer-weekend-dayborn-edition/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-24-woofer-weekend-dayborn-edition/"
