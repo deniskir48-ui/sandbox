@@ -1,0 +1,13 @@
+name: Ajax Hotel
+status: published
+city: limassol
+phone: +357 25 590000
+offers:
+- kind: Бассейн
+  price: €16
+  what: Открытый бассейн, лежак и зонт.
+  note: Дети 3–12 лет €10, младше бесплатно. Летний тариф 2026 года.
+  winter: 'no'
+sources:
+- https://evepla.com
+verified_at: '2026-12-21'

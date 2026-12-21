@@ -1,0 +1,20 @@
+name: The Landmark Nicosia
+status: published
+city: nicosia
+address: Arch. Makarios III Ave 98, Nicosia 1077
+phone: +357 22 377777
+place_id: ChIJeRZmid8Z3hQRNjDGeBkkgVQ
+offers:
+- kind: Бассейн + спа
+  price: €35
+  what: 'Wellness Day Pass: крытый бассейн, зал, сауна, парная, ледяная купель и соляная комната.'
+  note: С 17 лет. Бронь за 3 дня.
+  winter: 'yes'
+- kind: Бассейн
+  price: €35 / €55
+  what: Два открытых бассейна, лежак, зонт и полотенце.
+  note: €35 в будни, €55 в выходные. Дети €20, до 5 лет бесплатно. Летний сезон.
+  winter: 'no'
+sources:
+- https://en.politis.com.cy
+verified_at: '2026-12-21'

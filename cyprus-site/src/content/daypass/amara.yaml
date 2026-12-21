@@ -1,0 +1,20 @@
+name: AMARA
+status: published
+city: limassol
+area: Агиос-Тихонас
+address: 95 Amathus Avenue, Agios Tychon 4533
+phone: +357 25 442222
+website: https://www.amarahotel.com
+place_id: ChIJd8f9ER3L4BQRnJBR5FM7LIc
+offers:
+- kind: Спа-пакет
+  price: €185
+  what: 'Cyprus Ancient Ritual: бассейны, сауна, термальная зона, зал, пилинг и массаж, доступ на весь день.'
+  winter: 'yes'
+- kind: Спа-пакет
+  price: €290
+  what: 'Detox Spa & Club Day Pass: всё спа, бассейны, зал и две процедуры общей длительностью 150 минут.'
+  winter: 'yes'
+sources:
+- https://www.amarahotel.com
+verified_at: '2026-12-21'

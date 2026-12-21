@@ -1,0 +1,15 @@
+name: M House
+status: published
+city: larnaca
+phone: +357 97 444085
+website: https://mhouse.cy
+offers:
+- kind: Бассейн
+  price: €10
+  what: Бассейн с солёной водой, полотенце, душ и раздевалка.
+  note: С 15 лет. Билет покупается на сайте.
+  winter: unknown
+  book_url: https://mhouse.cy
+sources:
+- https://mhouse.cy
+verified_at: '2026-12-21'

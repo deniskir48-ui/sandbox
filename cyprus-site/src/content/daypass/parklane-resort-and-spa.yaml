@@ -1,0 +1,16 @@
+name: Parklane Resort & Spa
+status: published
+city: limassol
+address: Giannou Kranidioti 11, Limassol 4534
+phone: +357 25 862000
+place_id: ChIJGxUYjoHJ4BQRLpqeBA3Lf3w
+offers:
+- kind: Бассейн + спа
+  price: €60
+  what: Все бассейны, пляж, зал и сауна.
+  note: Дети €40, с четырьмя часами детского клуба. Бронь за 7 дней, летом выходные исключены.
+  winter: 'yes'
+  book_url: https://parklanecyprus.skchase.com
+sources:
+- https://parklanecyprus.skchase.com
+verified_at: '2026-12-21'

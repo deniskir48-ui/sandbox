@@ -1,0 +1,13 @@
+name: Cleopatra Hotel
+status: published
+city: nicosia
+address: Florinis 8, Nicosia 1065
+phone: +357 22 844000
+place_id: ChIJbePXl1cX3hQR70VuQZRgiwY
+offers:
+- kind: Бассейн
+  price: €14
+  what: Открытый бассейн и парковка.
+  note: 10:00–18:00. Дети €6, до 3 лет бесплатно. Сезонный.
+  winter: 'no'
+verified_at: '2026-12-21'

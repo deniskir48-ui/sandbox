@@ -16,6 +16,10 @@ offers:
   what: O’Spa One Day Retreat. Йога, процедура на выбор 60 минут, спа, корт, приветственный напиток и чаепитие.
   note: Только по воскресеньям, йога в 10:00. Предварительная запись и оплата, отмена за 48 часов.
   winter: 'yes'
+- kind: Спа-пакет
+  price: €145
+  what: 'A Day Just For You: дневной доступ в O’Spa, крытый и открытый бассейны, сауна, джакузи, парная, лежак, процедура ESPA, педикюр, укладка, десерт и напиток.'
+  winter: 'yes'
 sources:
 - https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/
 - https://hotelday.co/day-passes/cyprus/paphos

@@ -1,0 +1,16 @@
+name: Hotel Napa Suites
+status: published
+city: east
+area: Айя-Напа
+address: 29–31 Dimokratias Street, Ayia Napa 5330
+phone: +357 23 819100
+place_id: ChIJrYoFRfjF3xQRLaTugtouv2Q
+offers:
+- kind: Кабана
+  price: €20 за бронь
+  what: Панорамный бассейн на крыше, джакузи, кабана на 2–8 человек, полотенца и вода.
+  note: 11:00–19:00. Только взрослые. Летний формат.
+  winter: 'no'
+sources:
+- https://napaandmore.com
+verified_at: '2026-12-21'

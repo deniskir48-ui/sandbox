@@ -10,6 +10,16 @@ offers:
   what: Крытый и открытый бассейны, пляж, лежаки, сауна, джакузи, зал и спортивные площадки.
   note: Прайс 2026 года. 3–11 лет €45, 12–15 лет €65. Детям крытый бассейн доступен с 09:00 до 14:00 зимой и до 13:00 летом.
   winter: 'yes'
+- kind: С питанием
+  price: от €98
+  what: Бассейны, Hébe Spa, обед из двух блюд и напиток.
+  note: 08:00–20:00, по будням, кроме праздников.
+  winter: 'yes'
+- kind: С питанием
+  price: от €160
+  what: Бассейны, Hébe Spa, обед из двух блюд, напиток и массаж спины 25 минут.
+  note: 08:00–20:00, предварительная бронь.
+  winter: 'yes'
 sources:
 - https://hotelcms-production.imgix.net/columbiaresort.com/wp-content/uploads/2026/10/Spa-Membership-Day-passes-2026.pdf.pdf?fm=pdf
 verified_at: '2026-12-21'
