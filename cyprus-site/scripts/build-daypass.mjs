@@ -20,7 +20,7 @@ const dateRu = (d) => { const x = new Date(d); return `${x.getUTCDate()} ${MON[x
 const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
 const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 // Самая низкая цена за взрослого: первое число в строке цены («€30–35» → 30, «€100 за двоих» не считаем).
-const minPrice = (o) => (/за (двоих|семью|бронь)/.test(o.price) ? null : (o.price.match(/€\s?(\d+)/) || [])[1] * 1 || null);
+const minPrice = (o) => (/за (двоих|семью|бронь)|на компанию/.test(o.price) ? null : (o.price.match(/€\s?(\d+)/) || [])[1] * 1 || null);
 
 export function loadDaypass() {
   if (!fs.existsSync(DIR)) return [];

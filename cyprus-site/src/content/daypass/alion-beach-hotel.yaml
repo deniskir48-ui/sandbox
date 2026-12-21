@@ -1,0 +1,14 @@
+name: Alion Beach Hotel
+status: published
+city: east
+area: Айя-Напа
+address: Kryou Nerou 38, Ayia Napa 5343
+phone: +357 23 722900
+place_id: ChIJB2m3ShrF3xQR6VTjHyxpLTQ
+offers:
+- kind: Кабана
+  price: от €250 на компанию
+  what: Кабана в саду у пляжа на компанию до 6 человек, лежаки и обслуживание ресторана Akti Pool Bar & Restaurant.
+  note: Отдельного day pass нет. €250 — минимальная сумма заказа еды и напитков в Akti Pool Bar & Restaurant. Летний формат. В отеле есть спа, условия для гостей со стороны уточняйте у отеля.
+  winter: 'no'
+verified_at: '2026-12-21'
