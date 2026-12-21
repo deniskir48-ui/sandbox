@@ -1,0 +1,18 @@
+name: Anemi Hotel & Suites
+status: draft
+city: paphos
+address: Iasonos 1, Pafos 8041
+phone: +357 26 945 666
+website: https://www.anemihotel.com/
+place_id: ChIJnw7fPsEG5xQRh5ZAvFG3Hrc
+offers:
+- kind: Спа по часам
+  price: €29 за 2 ч
+  what: Althaea Spa. Бассейн, сауна, парная и сенсорный душ.
+  note: Время на посещение ограничено двумя часами. Бронь через спа.
+  winter: 'yes'
+  book_url: https://althaea.paphosspa.com/
+sources:
+- https://althaea.paphosspa.com/
+verified_at: '2026-12-21'
+_note: 'Спа-доступ на 1–3 часа: не day pass (решение владельца 21.12), кандидат для раздела спа. Сверено с сайтом отеля 21.12.2026.'

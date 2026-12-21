@@ -6,12 +6,6 @@ phone: +357 26 945 666
 website: https://www.anemihotel.com/
 place_id: ChIJnw7fPsEG5xQRh5ZAvFG3Hrc
 offers:
-- kind: Спа по часам
-  price: €29 за 2 ч
-  what: Althaea Spa. Бассейн, сауна, парная и сенсорный душ.
-  note: Время на посещение ограничено двумя часами. Бронь через спа.
-  winter: 'yes'
-  book_url: https://althaea.paphosspa.com/
 - kind: Спа-пакет
   price: от €89
   what: Вход в спа с массажем тела за €89. Массаж спины, шеи и плеч и уход за лицом за €129.

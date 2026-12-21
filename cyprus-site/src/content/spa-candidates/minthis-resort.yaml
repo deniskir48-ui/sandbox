@@ -1,5 +1,5 @@
 name: Minthis Resort
-status: published
+status: draft
 city: paphos
 area: Цада
 phone: +357 26 842 000
@@ -15,3 +15,4 @@ sources:
 - https://www.minthisresort.com/wp-content/uploads/2026/03/SPA-DAY-PASS-2026.pdf#page=1
 - https://hotelday.co/day-passes/cyprus/paphos
 verified_at: '2026-12-21'
+_note: 'Спа-доступ на 1–3 часа: не day pass (решение владельца 21.12), кандидат для раздела спа. Сверено с сайтом отеля 21.12.2026.'

@@ -1,5 +1,5 @@
 name: Cavo Maris Beach Hotel & Suites
-status: published
+status: draft
 city: east
 area: Протарас
 phone: +357 23 832043
@@ -15,3 +15,4 @@ sources:
 - https://hotelday.co/hotels/cavo-maris-beach-hotel
 - https://cavomaris.com/wp-content/uploads/2026/03/Vitality-Spa_CavoMaris_2026_Web-compressed.pdf#page=22
 verified_at: '2026-12-21'
+_note: 'Спа-доступ на 1–3 часа: не day pass (решение владельца 21.12), кандидат для раздела спа. Сверено с сайтом отеля 21.12.2026.'
