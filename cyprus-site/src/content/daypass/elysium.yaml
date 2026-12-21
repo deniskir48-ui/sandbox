@@ -1,0 +1,23 @@
+name: Elysium
+status: published
+city: paphos
+address: Queen Verenikis Street 6, Paphos 8045
+phone: +357 26 844444
+website: https://www.elysium-hotel.com
+place_id: ChIJG1iSceMG5xQRRKq_A1sJB8M
+offers:
+- kind: Спа-пакет
+  price: €145
+  what: Afternoon Tea Spa Day. Процедура ESPA 60 минут, чаепитие, крытый бассейн, джакузи, сауна, парная, зал, уличные лежаки.
+  note: С 16 лет. Спа с 07:00 до 15:00, процедуры с 10:00 до 14:00, чай с 12:00 до 18:30.
+  winter: 'yes'
+- kind: Спа-пакет
+  price: €145
+  what: O’Spa One Day Retreat. Йога, процедура на выбор 60 минут, спа, корт, приветственный напиток и чаепитие.
+  note: Только по воскресеньям, йога в 10:00. Предварительная запись и оплата, отмена за 48 часов.
+  winter: 'yes'
+sources:
+- https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/
+- https://hotelday.co/day-passes/cyprus/paphos
+- https://www.elysium-hotel.com/spa/o-spa-one-day-retreat/
+verified_at: '2026-12-21'

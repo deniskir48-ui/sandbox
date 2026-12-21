@@ -1,0 +1,16 @@
+name: Venus Beach Hotel
+status: published
+city: paphos
+phone: +357 26 949200
+website: https://www.venusbeachhotel.com
+offers:
+- kind: Бассейн + спа
+  price: €39 / €45
+  what: Aurora Spa. За €39 пакет Thermal & Relax с доступом в спа. За €45 термальная зона и зал, крытый бассейн, сауна, душ и зона отдыха.
+  note: Вариант с массажем тела Thermal Balance стоит €79. Для пакета €39 зал отдельно не указан.
+  winter: unknown
+  book_url: https://aurora.paphosspa.com/
+sources:
+- https://aurora.paphosspa.com/thermal
+- https://aurora.paphosspa.com/
+verified_at: '2026-12-21'

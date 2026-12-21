@@ -1,0 +1,20 @@
+name: Adams Beach Hotel
+status: published
+city: east
+area: Айя-Напа
+address: Nissi Ave 87, Ayia Napa 5330
+phone: +357 23 840000
+website: https://www.adams.com.cy
+place_id: ChIJOQ0YkPHP3xQR-1tmv0jgHt4
+offers:
+- kind: Спа-пакет
+  price: €75
+  what: Coral Spa. У The One — до 3 часов в термальной зоне, час массажа, напитки, халат и полотенца.
+  note: 'Только спа-доступ до 3 часов — €25 (у The One и в меню спа отеля). Спа с 17 лет. Ежедневно 10:00–20:00. Запись в спа: +357 23 840181, spa@adams.com.cy.'
+  winter: unknown
+  book_url: https://www.adams.com.cy/coralspa/
+sources:
+- https://www.theonecy.com/experience/a-day-at-coral-spa
+- https://www.cruises-ayianapaprotaras.com/shop.html?store-page=Coral-Spa-Ayia-Napa-Day-Package-p836262504
+- https://saunologist.com/establishments/adams-beach-hotel-coral-spa-ayia-napa/
+verified_at: '2026-12-21'

@@ -1,0 +1,17 @@
+name: Cavo Maris Beach Hotel & Suites
+status: published
+city: east
+area: Протарас
+phone: +357 23 832043
+website: https://cavomaris.com/
+offers:
+- kind: Спа по часам
+  price: €40 за 1 ч
+  what: Vitality Spa. Крытый бассейн с джакузи, сухая сауна, эвкалиптовая парная, полотенце, халат и тапочки.
+  note: Только для внешних гостей, по записи. Цена указана в меню спа 2026 года. Спа работает ежедневно 10:00–19:00.
+  winter: 'yes'
+sources:
+- https://cavomaris.com/wp-content/uploads/2024/04/Vitality_CavoMaris_2024_WEB.pdf#page=23
+- https://hotelday.co/hotels/cavo-maris-beach-hotel
+- https://cavomaris.com/wp-content/uploads/2026/03/Vitality-Spa_CavoMaris_2026_Web-compressed.pdf#page=22
+verified_at: '2026-12-21'

@@ -1,0 +1,19 @@
+name: AYÃ Resort
+status: published
+city: east
+area: Айя-Напа
+address: Filinas, Ayia Napa 5330
+phone: +357 23 300990
+website: https://aya-resort.com
+place_id: ChIJ3bQn_4jP3xQRJe7IKVZa1KY
+offers:
+- kind: Бассейн
+  price: от €20
+  what: Лежак и доступ к бассейну-лагуне площадью 3 000 м² в AYÃ Summer Club.
+  note: 11:00–18:30. Только взрослые, у MySunbed указано 20+. У Hotelday также есть кабана до 8 человек от €60 за бронь.
+  winter: 'no'
+sources:
+- https://aya-resort.com/aya-summer-club/
+- https://hotelday.co/hotels/aya-resort-ayia-napa
+- https://mysunbed.com/en/cyprus/ayia-napa/ay%C3%A3-summer-club/
+verified_at: '2026-12-21'

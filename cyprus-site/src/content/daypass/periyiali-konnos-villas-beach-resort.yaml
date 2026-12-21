@@ -1,0 +1,17 @@
+name: Periyiali Konnos Villas Beach Resort
+status: published
+city: east
+area: Коннос
+phone: +357 23 831313
+website: https://www.periyialiresort.com
+offers:
+- kind: Спа по часам
+  price: €50 за 2 ч
+  what: Cave Spa. Сауна, парная, джакузи в отдельной комнате и тёплые лежаки.
+  note: 'Вт–вс 10:00–19:00, в понедельник закрыто. Couples Spa Retreat — €70 с человека: две процедуры по 30 минут, 2 часа в спа, халат и тапочки.'
+  winter: unknown
+sources:
+- https://saunologist.com/establishments/periyiali-cave-spa-protaras/
+- https://www.periyialiresort.com/spa
+- https://www.cyprusfaq.com/en/south/medicine/best-spa-centers/
+verified_at: '2026-12-21'

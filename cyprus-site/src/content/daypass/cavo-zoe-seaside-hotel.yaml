@@ -1,0 +1,21 @@
+name: Cavo Zoe Seaside Hotel
+status: published
+city: east
+area: Протарас
+phone: +357 23 730500
+website: https://www.cavozoe.com
+offers:
+- kind: Бассейн + спа
+  price: По запросу; только бассейн €10
+  what: Отель подтверждает дневной доступ ко всем объектам на территории, включая спа.
+  note: День в отеле со спа — только взрослые, по запросу и при наличии мест. Отдельно отель продаёт вход только к бассейну за €10 с человека, при наличии мест. Условия обеда и процедур уточнять отдельно.
+  winter: unknown
+- kind: Спа-пакет
+  price: €90
+  what: Vanity Spa. Процедура 45 минут, доступ в спа и обед.
+  note: Отдельная программа Lemare. Уличные бассейны в описании пакета не заявлены.
+  winter: unknown
+sources:
+- https://www.cavozoe.com/frequently-asked-questions
+- https://www.lemarespas.com/spa-day-experience/
+verified_at: '2026-12-21'

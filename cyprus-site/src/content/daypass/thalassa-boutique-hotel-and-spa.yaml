@@ -1,0 +1,16 @@
+name: Thalassa Boutique Hotel & Spa
+status: published
+city: paphos
+area: Корал-Бэй
+phone: +357 26 881 500
+website: https://thalassa.com.cy/
+offers:
+- kind: Бассейн + спа
+  price: €25
+  what: Спа Anagenisis, зал, крытый и открытый бассейны, полотенце.
+  note: 16+. В июле и августе уличная зона исключена. Уличный лежак в тариф не входит.
+  winter: 'yes'
+sources:
+- https://thalassa.com.cy/wp-content/uploads/2026/02/ANAGENISIS-SPA-MEMBERSHIP-2026.pdf#page=1
+- https://thalassa.com.cy/faq/
+verified_at: '2026-12-21'

@@ -1,0 +1,20 @@
+name: Aphrodite Hills Hotel
+status: published
+city: paphos
+area: Куклия
+address: Aphrodite Ave 3, Kouklia 8509
+phone: +357 26 828000
+website: https://www.aphroditehills.com
+place_id: ChIJ9ZvtEw0c5xQRBovJosRCAUA
+offers:
+- kind: Всё включено
+  price: €115
+  what: Бассейны общего пользования, зал, сауна, парная, лежаки, зонты, три приёма пищи в Eleonas, снеки и местные напитки.
+  note: 09:00–21:00. Детский тариф €70. Доступность на выбранный день подтвердить перед поездкой.
+  winter: 'yes'
+  book_url: https://aphroditehillshotel.reserve-online.net/?bkcode=DAYPASS26
+sources:
+- https://hotelday.co/hotels/aphrodite-hills-hotel
+- https://dom.com.cy/en/live/blogs/Waterwarks-and-pools-in-cyprus/
+- https://aphroditehillshotel.reserve-online.net/about
+verified_at: '2026-12-21'

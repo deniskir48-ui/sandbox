@@ -1,0 +1,17 @@
+name: Minthis Resort
+status: published
+city: paphos
+area: Цада
+phone: +357 26 842 000
+website: https://www.minthisresort.com/
+place_id: ChIJ7fjVenwP5xQRyjNrF4TFpcs
+offers:
+- kind: Спа по часам
+  price: €120 за 3 ч
+  what: Термальные зоны, гидромассажный и крытый бассейны, халат, тапочки, полотенца и шкафчик.
+  note: 16+. Только пн–чт, исключены праздники, день до и день после. Бронь обязательна. Обед отдельно, занятия по €20.
+  winter: 'yes'
+sources:
+- https://www.minthisresort.com/wp-content/uploads/2026/03/SPA-DAY-PASS-2026.pdf#page=1
+- https://hotelday.co/day-passes/cyprus/paphos
+verified_at: '2026-12-21'

@@ -1,0 +1,18 @@
+name: Hilton Nicosia
+status: published
+city: nicosia
+area: Энгоми
+address: Achaion 1, Egkomi 2413
+phone: +357 22 695111
+website: https://www.hilton.com/en/hotels/niclehi-hilton-nicosia/
+place_id: ChIJneinphIa3hQRT2RyCKQriuM
+offers:
+- kind: Бассейн
+  price: €30
+  what: Большой открытый бассейн, детский бассейн и лежак.
+  note: 10:00–18:00. Дети 4–12 лет €20, младше 4 лет бесплатно. Летний сезон.
+  winter: 'no'
+sources:
+- https://en.politis.com.cy/in-depth/1016137/where-to-cool-off-in-nicosia-without-heading-to-the-beach
+- https://hotelday.co/hotels/hilton-nicosia
+verified_at: '2026-12-21'

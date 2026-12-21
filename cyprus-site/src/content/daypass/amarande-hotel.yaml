@@ -1,0 +1,16 @@
+name: Amarande Hotel
+status: published
+city: east
+area: Айя-Напа
+phone: +357 23 819900
+website: https://www.amarandehotel.com/
+offers:
+- kind: Спа-пакет
+  price: €99
+  what: Amira Spa. Процедура на выбор 45 минут, спа-зона с сауной и крытым бассейном, обед в ресторане Azure.
+  note: Только взрослые. Пакет продаёт оператор спа Lemare. На странице Lemare в тексте ещё указано €90 — цену уточнять при записи по 23 819900.
+  winter: 'yes'
+sources:
+- https://www.lemarespas.com/spa-day-experience/
+- https://www.lemarespas.com/wp-content/uploads/2026/07/WELLNESS-LUNCH-OFFER.pdf
+verified_at: '2026-12-21'

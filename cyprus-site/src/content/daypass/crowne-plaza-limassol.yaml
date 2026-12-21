@@ -1,0 +1,45 @@
+name: Crowne Plaza Limassol
+status: published
+city: limassol
+address: Promachon Eleftherias 2, Agios Athanasios 4103
+phone: +357 25 851515
+website: https://limassol.crowneplaza.com/
+place_id: ChIJ34Y86U4z5xQRxTsen8cDqeo
+offers:
+- kind: Бассейн + спа
+  price: €30–35
+  what: Открытый и крытый бассейны, зал, сауна, парная, контрастный душ, лежак, полотенце, шкафчик и парковка.
+  note: Дети €20. В июне–августе в выходные и праздники €35, дети €25. После 15:00 в эти дни €30 и €20.
+  winter: 'yes'
+  book_url: https://crowne-plaza-limassol.vouchercart.com/app
+- kind: С питанием
+  price: €55
+  what: Завтрак со шведским столом, бассейны, сауна, парная, лежак, зонт и полотенце.
+  note: Завтрак включает кофе, чай и соки. Доступ к бассейнам на весь день.
+  winter: 'yes'
+  book_url: https://crowne-plaza-limassol.vouchercart.com/29907/breakfast-day-pass
+- kind: С питанием
+  price: €100 за двоих
+  what: Доступ на день к бассейнам, залу, сауне и парной. На обед в Med Restobar можно потратить до €50 на двоих.
+  note: Лимит на обед нужно использовать в день визита.
+  winter: 'yes'
+  book_url: https://crowne-plaza-limassol.vouchercart.com/32008/double-hotel-day-pass-with-lunch-for-two
+- kind: С питанием
+  price: €170 за семью
+  what: Семейный вход на день и €75 на обед в Med Restobar.
+  note: Двое взрослых и двое детей 0–16 лет. Обед нужно использовать в день визита.
+  winter: 'yes'
+  book_url: https://crowne-plaza-limassol.vouchercart.com/32870/family-hotel-day-pass-with-lunch-22
+- kind: Спа-пакет
+  price: €115–120
+  what: Бассейны, сауна, парная, зал, массаж на выбор 50 минут и €25 на еду и напитки.
+  note: €120 в выходные и праздники июня–августа. В остальные дни €115.
+  winter: 'yes'
+  book_url: https://crowne-plaza-limassol.vouchercart.com/22076/spa-day-pass-with-lunch
+sources:
+- https://limassol.crowneplaza.com/experience/spa-wellness/
+- https://crowne-plaza-limassol.vouchercart.com/29907/hen-day-pass
+- https://limassol.crowneplaza.com/offers/
+- https://crowne-plaza-limassol.vouchercart.com/32008/double-hotel-day-pass-with-lunch-for-two
+- https://crowne-plaza-limassol.vouchercart.com/32870/family-hotel-day-pass-with-lunch-22
+verified_at: '2026-12-21'

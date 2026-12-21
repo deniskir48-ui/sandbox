@@ -1,0 +1,18 @@
+name: Casale Panayiotis
+status: published
+city: troodos
+area: Калопанайотис
+address: Markou Drakou 97, Kalopanayiotis 2862
+phone: +357 22 952444
+website: https://www.casalepanayiotis.com/
+place_id: ChIJeXBfYXdF5xQRFoEO5dQohFQ
+offers:
+- kind: Спа по часам
+  price: €55 за 2 ч
+  what: Myrianthousa Spa. Гидромассажный бассейн, сауна, травяная парная, снежная кабина, зона отдыха, напитки, халат, тапочки и полотенце.
+  note: 'Для посетителей без номера (проживающим €35). Дети до 12 лет не допускаются, 12–15 лет только с платящим взрослым, термальные кабины с 16 лет. Бронь: 22 024 355, info@myrianthousaspa.com.'
+  winter: 'yes'
+sources:
+- https://www.casalepanayiotis.com/media/pdfs/new_menu_november_25_myrianthousaspa-fchprice.pdf#page=7
+- https://www.cyprusfaq.com/en/south/medicine/best-spa-centers/
+verified_at: '2026-12-21'

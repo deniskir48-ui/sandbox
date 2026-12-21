@@ -1,0 +1,18 @@
+name: The Agora Hotel
+status: published
+city: larnaca
+area: Пано-Лефкара
+phone: +357 24 726000
+website: https://www.theagorahotel.com
+offers:
+- kind: С питанием
+  price: €120 за двоих
+  what: Двойной лежак, бассейн, зал, душ, полотенца и камера хранения. Вся сумма — депозит на еду, напитки, массаж, йогу или покупки в KiP shop.
+  note: 08:00–20:00, только взрослые. Для одного те же €120. Остаток не возвращают. Компании от трёх человек бронируют по телефону.
+  winter: unknown
+  book_url: https://www.theagorahotel.com/agora-day-pass
+sources:
+- https://www.theagorahotel.com/agora-day-pass
+- https://www.theagorahotel.com/pool-day-pass
+- https://hotelday.co/hotels/the-agora-hotel-lefkara/cmus70sks0020qux6amcb2myd?adults=2&amp;date=2026-10-24
+verified_at: '2026-12-21'

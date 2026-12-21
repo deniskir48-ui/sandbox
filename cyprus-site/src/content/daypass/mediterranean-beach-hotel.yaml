@@ -1,0 +1,24 @@
+name: Mediterranean Beach Hotel
+status: published
+city: limassol
+area: Агиос-Тихонас
+phone: +357 25 559999
+website: https://www.medbeach.com/
+offers:
+- kind: Спа-пакет
+  price: €75
+  what: Aquum Spa Day. Массаж тела 55 минут, бассейны, зал, сауна, парная, джакузи, халат, тапочки, полотенца и бокал игристого.
+  note: Спа открыто с 08:00 до 17:00, при наличии мест. На странице акции одновременно указано «пн–пт» и «ежедневно в часы работы спа» — дни уточнять при записи.
+  winter: 'yes'
+  book_url: https://www.medbeach.com/contact-us/
+- kind: Спа-пакет
+  price: €149
+  what: Завтрак, массаж 55 минут, уход за лицом и стопами по 25 минут, бассейны, зал, занятия, сауна, парная, джакузи и игристое.
+  note: Ежедневно. €279 за двоих или €389 за троих.
+  winter: 'yes'
+  book_url: https://www.medbeach.com/contact-us/
+sources:
+- https://www.medbeach.com/offers/aquum-spa-day/
+- https://saunologist.com/establishments/aquum-spa-mediterranean-beach-hotel-limassol/
+- https://www.medbeach.com/offers/mediterranean-spa/
+verified_at: '2026-12-21'

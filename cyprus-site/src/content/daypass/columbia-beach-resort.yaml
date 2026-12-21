@@ -1,0 +1,15 @@
+name: Columbia Beach Resort
+status: published
+city: limassol
+area: Писсури
+phone: +357 25 833 000
+website: https://columbiaresort.com
+offers:
+- kind: Бассейн + спа
+  price: €90
+  what: Крытый и открытый бассейны, пляж, лежаки, сауна, джакузи, зал и спортивные площадки.
+  note: Прайс 2026 года. 3–11 лет €45, 12–15 лет €65. Детям крытый бассейн доступен с 09:00 до 14:00 зимой и до 13:00 летом.
+  winter: 'yes'
+sources:
+- https://hotelcms-production.imgix.net/columbiaresort.com/wp-content/uploads/2026/10/Spa-Membership-Day-passes-2026.pdf.pdf?fm=pdf
+verified_at: '2026-12-21'
