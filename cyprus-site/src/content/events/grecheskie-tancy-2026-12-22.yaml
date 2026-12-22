@@ -5,14 +5,16 @@ title: "Греческие танцы"
 status: published
 type: concert
 priority: 4
-date: "2026-12-22"
+date: "2026-12-23"
 time: "15:00"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
 summary: "Открытый урок для подростков и взрослых."
 end_time: "17:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=16"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=17"
 sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=17"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=16"
 tags: [christmas, christmas-other]

@@ -6,14 +6,16 @@ title: "Поход по тропе Каннурес"
 status: published
 type: tour
 priority: 3
-date: "2026-12-25"
+date: "2026-12-26"
 time: "10:45"
 city: "Какопетрия"
 venue: "старт в Троодосе"
 summary: "Группа пройдёт 11 км из Троодоса через Каннурес и Агиос-Николаос до Какопетрии."
 end_time: "15:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
 sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
 tags: [christmas, christmas-other]

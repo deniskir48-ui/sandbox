@@ -1,5 +1,5 @@
 {
- "_comment": "Неделя 21–27 декабря 2026. Главное (priority 1) — строки с галочкой «В пост?» (владелец, 20.12); строки 7, 12, 15, 16, 17 без галочки → 2. Приоритеты 1–2 (78 строк) сверены со страницами-источниками 20.12, PDF программ деревень прочитаны целиком. Не открылись проверке: soldout.com.cy (7, 43, 44), pafos.org.cy (9) — отказ автоматическим запросам, оставлены по проверке составителя таблицы; 15 — ссылка вела на главную муниципалитета, заменена на официальную программу Никосии. 27 — подтверждена только дата (детали сняты), 47 — подтверждено только 24.12. Деревни, Limassol Christmas Land, Paramythoupoli и грузовик уже на сайте на весь сезон. set.type — вид события у приоритетов 1–2 проверен вручную 20.12; у остальных рождественских — по названию и описанию (import-digest, 21.12).",
+ "_comment": "Неделя 21–27 декабря 2026. Главное (priority 1) — строки с галочкой «В пост?» (владелец, 20.12); строки 7, 12, 15, 16, 17 без галочки → 2. Приоритеты 1–2 (78 строк) сверены со страницами-источниками 20.12, PDF программ деревень прочитаны целиком. Не открылись проверке: soldout.com.cy (7, 43, 44), pafos.org.cy (9) — отказ автоматическим запросам, оставлены по проверке составителя таблицы; 15 — ссылка вела на главную муниципалитета, заменена на официальную программу Никосии. 27 — подтверждена только дата (детали сняты), 47 — подтверждено только 24.12. Деревни, Limassol Christmas Land, Paramythoupoli и грузовик уже на сайте на весь сезон. set.type — вид события у приоритетов 1–2 проверен вручную 20.12; у остальных рождественских — по названию и описанию (import-digest, 21.12). 22.12: у Какопетрии в таблице 25 занятий и походов стояли на день раньше программы (концерты и выступления в рамках страниц — верно); дни исправлены по PDF kakopetria-programme (set.when), остальные деревни пересверены по дням, расхождений нет.",
  "skip": {
   "5": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
   "6": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
@@ -171,6 +171,106 @@
   },
   "78": {
    "type": "food"
+  },
+  "107": {
+   "when": "24 дек · 10:45–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+  },
+  "124": {
+   "when": "25 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
+  },
+  "131": {
+   "when": "26 дек · 10:45–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+  },
+  "166": {
+   "when": "28 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
+  },
+  "237": {
+   "when": "28 дек · 17:00–19:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
+  },
+  "249": {
+   "when": "22 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=16"
+  },
+  "250": {
+   "when": "22 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=16"
+  },
+  "254": {
+   "when": "21–22 дек · 16:00–18:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=15"
+  },
+  "258": {
+   "when": "22 дек · 17:00–18:30",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=16"
+  },
+  "271": {
+   "when": "23 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=17"
+  },
+  "276": {
+   "when": "23 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=17"
+  },
+  "279": {
+   "when": "23 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=17"
+  },
+  "300": {
+   "when": "24 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+  },
+  "304": {
+   "when": "24 дек · 12:00–14:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+  },
+  "313": {
+   "when": "24 дек · 16:00–18:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+  },
+  "334": {
+   "when": "25 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
+  },
+  "345": {
+   "when": "25 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
+  },
+  "349": {
+   "when": "25 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
+  },
+  "376": {
+   "when": "26 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+  },
+  "379": {
+   "when": "26 дек · 15:00–17:00\n27 дек · 12:00–14:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+  },
+  "388": {
+   "when": "26 дек · 17:00–19:00\n27 дек · 16:00–18:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+  },
+  "402": {
+   "when": "27 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
+  },
+  "410": {
+   "when": "27 дек · 14:00–16:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
+  },
+  "439": {
+   "when": "28 дек · 11:00–13:00\n29 дек · 12:00–14:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
+  },
+  "452": {
+   "when": "28 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
   }
  }
 }

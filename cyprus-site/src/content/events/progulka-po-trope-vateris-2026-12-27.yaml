@@ -5,14 +5,16 @@ title: "Прогулка по тропе Ватерис"
 status: published
 type: tour
 priority: 3
-date: "2026-12-27"
+date: "2026-12-28"
 time: "13:00"
 city: "Какопетрия"
 venue: "тропа Ватерис"
 summary: "Двухчасовая прогулка с упражнениями для участников всех возрастов."
 end_time: "15:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
 sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
 tags: [christmas, christmas-other]

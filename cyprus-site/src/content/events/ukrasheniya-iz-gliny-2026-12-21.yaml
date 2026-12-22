@@ -6,11 +6,11 @@ status: published
 type: festival
 priority: 4
 date: "2026-12-21"
-time: "16:00"
+end_date: "2026-12-22"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
 summary: "Малыши вместе со взрослыми смогут слепить игрушки для ёлки."
-end_time: "18:00"
+hours: "16:00–18:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=15"
 sources:
   - title: "Источник из таблицы афиши"

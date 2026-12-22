@@ -5,14 +5,16 @@ title: "Хвойная гирлянда"
 status: published
 type: workshop
 priority: 4
-date: "2026-12-27"
-time: "11:00"
+date: "2026-12-28"
+end_date: "2026-12-29"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
 summary: "Украшения из цитрусовых и сосновых веток."
-end_time: "13:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
+sessions: "28 декабря, 11:00–13:00; 29 декабря, 12:00–14:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
 sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=22"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
 tags: [christmas, christmas-other]
