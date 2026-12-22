@@ -172,9 +172,10 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   const dayTitle = (iso) => `${EN ? `${WD.en[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.en[d(iso).getUTCMonth()]}` : `${WD.ru[d(iso).getUTCDay()]}, ${d(iso).getUTCDate()} ${MON.ru[d(iso).getUTCMonth()]}`}`;
   const map = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${(s.venue_en ?? s.venue).replace(/^Near /, '')}, ${s.address ?? s.area_en}, Cyprus`)}`;
   const n = T.days.reduce((k, x) => k + x.stops.length, 0), first = T.days[0].date, last = T.days[T.days.length - 1].date;
+  const nStops = n % 10 === 1 && n % 100 !== 11 ? 'остановка' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'остановки' : 'остановок';
   const url = `${SITE_URL}${P}`, s0 = shell(X, false);
   const page = `${head({ title: t('Рождественский грузовик Coca-Cola на Кипре 2026: маршрут и остановки', 'Coca-Cola Christmas truck in Cyprus 2026: route and stops'),
-    description: t(`Где и когда приезжает рождественский грузовик Coca-Cola: ${n} остановок с 17 по 30 декабря в Лимассоле, Никосии, Пафосе и Ларнаке. Время и места на карте.`, `Where and when the Coca-Cola Christmas truck stops: ${n} stops from 17 to 30 December in Limassol, Nicosia, Paphos and Larnaca. Times and places on the map.`),
+    description: t(`Где и когда приезжает рождественский грузовик Coca-Cola: ${n} ${nStops} с 17 по 30 декабря в Лимассоле, Никосии, Пафосе и Ларнаке. Время и места на карте.`, `Where and when the Coca-Cola Christmas truck stops: ${n} stops from 17 to 30 December in Limassol, Nicosia, Paphos and Larnaca. Times and places on the map.`),
     url, image: `${SITE_URL}/cyprus/christmas/og.png`, type: 'website',
     ld: T.days.flatMap((x) => x.stops.map((s) => ({ '@context': 'https://schema.org', '@type': 'Event', name: t('Рождественский грузовик Coca-Cola', 'Coca-Cola Christmas truck'),
       startDate: `${x.date}T${s.time.split('–')[0]}:00+02:00`, endDate: `${x.date}T${s.time.split('–')[1]}:00+02:00`, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -184,7 +185,7 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   <main class="art">
     <p class="crumb"><a href="${X}">${t('Рождество на Кипре', 'Christmas in Cyprus')}</a></p>
     <h1>${t('Рождественский грузовик Coca-Cola: маршрут', 'Coca-Cola Christmas truck: route')}</h1>
-    <p class="meta">${t(`${n} остановок с 17 по 30 декабря: Лимассол, Никосия, Пафос и Ларнака`, `${n} stops from 17 to 30 December: Limassol, Nicosia, Paphos and Larnaca`)}</p>
+    <p class="meta">${t(`${n} ${nStops} с 17 по 30 декабря: Лимассол, Никосия, Пафос и Ларнака`, `${n} stops from 17 to 30 December: Limassol, Nicosia, Paphos and Larnaca`)}</p>
     <div class="body">
       <p>${t('Расписание по анонсу маршрута. Время на месте может сдвигаться, поэтому лучше приходить к началу остановки. Прошедшие дни скрываются сами.', 'Schedule from the route announcement. Times on the day can shift, so it is best to arrive at the start of a stop. Past days are hidden automatically.')}</p>
       ${truckMap(T, EN, esc)}

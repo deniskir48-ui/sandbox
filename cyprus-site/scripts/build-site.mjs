@@ -1385,7 +1385,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   const s0 = shell('/', false), url = `${SITE_URL}/`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url, inLanguage: 'ru' },
     { '@context': 'https://schema.org', '@type': 'Organization', name: SITE_NAME, url, logo: `${SITE_URL}/favicon.svg` }];
-  const home = `${head({ title: `${SITE_NAME}: гид по Кипру. Всё о Кипре в одном месте`, description: 'Что происходит на Кипре на этой неделе: концерты, спектакли, праздники и события для детей. И проверенные компании: аренда авто, частные школы, заказ машин из Японии.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
+  const home = `${head({ title: `${SITE_NAME}: гид по Кипру. Всё о Кипре в одном месте`, description: 'Что происходит на Кипре на этой неделе: концерты, спектакли, праздники и события для детей. И проверенные компании: аренда авто, частные школы, ветклиники.', url, image: `${SITE_URL}/og.png`, type: 'website', ld })}
 <div class="wrap">
   ${s0.top}
   <main class="home">
@@ -1451,7 +1451,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
       ...(enGlamp.glamping ? [{ href: enGlamp.glamping.href, title: 'Glamping and yurts', text: enGlamp.glamping.text, label: enGlamp.glamping.label }] : []),
     ];
     const eu = `${SITE_URL}/en/`, e0 = K.shell('/en/', false);
-    const enHome = `${K.head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: "What's on in Cyprus this week: concerts, shows, festivals and events for kids. Plus verified companies: car rental, private schools, car import from Japan, saunas and glamping.", url: eu, image: `${SITE_URL}/og.png`, type: 'website',
+    const enHome = `${K.head({ title: `${SITE_NAME}: Cyprus guide. Everything about Cyprus in one place`, description: "What's on in Cyprus this week: concerts, shows, festivals and events for kids. Plus verified companies: car rental, private schools and vets.", url: eu, image: `${SITE_URL}/og.png`, type: 'website',
       ld: [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: eu, inLanguage: 'en' }] })}
 <div class="wrap">
   ${e0.top}
