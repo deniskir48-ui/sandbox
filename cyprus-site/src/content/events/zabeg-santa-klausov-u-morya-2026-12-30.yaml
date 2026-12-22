@@ -1,0 +1,19 @@
+# week-import
+# Строка 8 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Организатор · marinaayianapa.com
+# Замечание редактора: Регистрация онлайн до 27 декабря или на месте. Разминка в 16:00, старт в 16:15. После финиша участников ждёт суп.
+title: "Забег Санта-Клаусов у моря"
+status: published
+type: sport
+priority: 1
+date: "2026-12-30"
+time: "16:00"
+city: "Айя-Напа"
+venue: "марина"
+summary: "Последний забег года по марине: бежать или идти, участвуют все возрасты. Разминка в 16:00, старт в 16:15, красные колпаки дают бесплатно."
+price: "Бесплатно"
+ticket_url: "https://marinaayianapa.com/ayia-napa-marina-santa-run-the-last-run-of-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://marinaayianapa.com/ayia-napa-marina-santa-run-the-last-run-of-2026/"
+tags: [christmas, christmas-other]

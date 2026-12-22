@@ -1,0 +1,21 @@
+# week-import
+# Строка 154 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 99 823009.
+title: "Домашние пирожки пурекья"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-30"
+end_date: "2027-01-04"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Жители деревни покажут, как готовят местную выпечку. Ориентир — часовня Святого Георгия."
+open_days: ["2026-12-30", "2027-01-04"]
+sessions: "30 декабря и 4 января, 15:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=25"
+tags: [christmas, christmas-other]

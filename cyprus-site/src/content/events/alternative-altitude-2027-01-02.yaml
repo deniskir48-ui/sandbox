@@ -1,0 +1,16 @@
+# week-import
+# Строка 384 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Alternative Altitude"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "21:00"
+city: "Никосия"
+venue: "Rock City"
+summary: "Инди и альтернативная музыка в сете DJ Angie."
+ticket_url: "https://cyprusnow.app/event/alternative-altitude-dj-angie-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/alternative-altitude-dj-angie-2027-01-02"

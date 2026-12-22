@@ -1,0 +1,20 @@
+# week-import
+# Строка 49 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Поиск сокровищ в Лофу"
+status: published
+type: kids
+priority: 2
+date: "2026-12-29"
+end_date: "2027-01-01"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Команды по пять человек решают загадки и ищут клад. Старт на площади Акиса Теодору."
+open_days: ["2026-12-29", "2027-01-01"]
+sessions: "29 декабря и 1 января, 11:00–12:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+tags: [christmas, christmas-other]

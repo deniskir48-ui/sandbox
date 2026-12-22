@@ -1,0 +1,19 @@
+# week-import
+# Строка 60 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "По переулкам Лофу"
+status: published
+type: tour
+priority: 2
+date: "2026-12-30"
+time: "11:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Стелла Агафоклеус проведёт прогулку по деревне. Старт на площади Акиса Теодору."
+end_time: "12:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=25"
+tags: [christmas, christmas-other]

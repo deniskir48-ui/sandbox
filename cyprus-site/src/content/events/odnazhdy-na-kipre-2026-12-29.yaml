@@ -1,0 +1,19 @@
+# week-import
+# Строка 262 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "«Однажды на Кипре»"
+status: published
+type: kids
+priority: 4
+date: "2026-12-29"
+time: "12:00"
+city: "Киперунда"
+venue: "район Лимассола"
+summary: "Театральная мастерская по мотивам местных сказок."
+sessions: "12:00–14:00, 15:00–18:00"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=45"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=45"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 110 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Гранатовый джем"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-28"
+time: "10:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Костас Виоларис покажет, что можно приготовить из местных гранатов. Встреча в таверне I Lofou."
+end_time: "12:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=23"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 198 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Prospectus"
+status: published
+type: concert
+priority: 3
+date: "2027-01-01"
+time: "22:00"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Живой рок-концерт в первый вечер года."
+price: "от €15"
+ticket_url: "https://cyprusnow.app/event/prospectus-live-in-nicosia-2027-01-01"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/prospectus-live-in-nicosia-2027-01-01"
+tags: [christmas, christmas-other]

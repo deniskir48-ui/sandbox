@@ -1,0 +1,19 @@
+# week-import
+# Строка 127 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "«Карагиозис-певец»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-28"
+time: "17:15"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Спектакль театра теней Янниса Пафиоса."
+end_time: "18:15"
+language: "греческий"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=29"
+tags: [christmas, christmas-other]

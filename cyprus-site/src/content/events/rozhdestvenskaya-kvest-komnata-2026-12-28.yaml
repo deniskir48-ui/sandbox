@@ -1,0 +1,18 @@
+# week-import
+# Строка 26 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественская квест-комната"
+status: published
+type: kids
+priority: 2
+date: "2026-12-28"
+end_date: "2027-01-03"
+city: "Киперунда"
+venue: "район Лимассола"
+summary: "Командная игра с загадками от Puzzle 3041."
+sessions: "28–30 декабря, 2–3 января, 10:30–19:00; 31 декабря, 10:30–18:00; 1 января, 12:30–19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=43"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=43"
+tags: [christmas, christmas-other]

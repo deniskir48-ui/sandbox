@@ -1,0 +1,18 @@
+# week-import
+# Строка 394 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественская мастерская"
+status: published
+type: kids
+priority: 4
+date: "2027-01-03"
+time: "11:00"
+city: "Агрос"
+venue: "церковный зал, район Лимассола"
+summary: "Занятие для детей от молодёжного клуба Агроса."
+sessions: "11:00–13:00, 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+tags: [christmas, christmas-other]

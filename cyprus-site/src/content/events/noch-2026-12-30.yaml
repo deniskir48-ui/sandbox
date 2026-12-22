@@ -1,0 +1,17 @@
+# week-import
+# Строка 300 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "«Ночь»"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-30"
+time: "20:30"
+city: "Никосия"
+venue: "WhereHaus 612"
+summary: "Действие происходит в ночном клубе Афин 1965 года. Спектакль с антрактом длится 2 часа 15 минут."
+price: "от €12"
+ticket_url: "https://cyprusnow.app/event/%CE%B7-%CE%BD%CF%8D%CF%87%CF%84%CE%B1-%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%AD%CF%81%CE%B3%CE%BF-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B7-%CE%BD%CF%8D%CF%87%CF%84%CE%B1-%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CF%8C-%CE%AD%CF%81%CE%B3%CE%BF-2026-12-30"

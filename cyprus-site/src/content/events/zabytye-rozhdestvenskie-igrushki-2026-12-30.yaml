@@ -1,0 +1,20 @@
+# week-import
+# Строка 156 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "«Забытые рождественские игрушки»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-30"
+time: "15:30"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Представление театра теней в начальной школе. После спектакля можно сделать свою куклу."
+end_time: "16:30"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=25"
+tags: [christmas, christmas-other]

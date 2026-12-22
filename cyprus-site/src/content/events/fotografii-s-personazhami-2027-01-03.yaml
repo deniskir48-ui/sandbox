@@ -1,0 +1,18 @@
+# week-import
+# Строка 403 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Фотографии с персонажами"
+status: published
+type: kids
+priority: 4
+date: "2027-01-03"
+time: "16:00"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "Встреча с ростовыми куклами на празднике."
+end_time: "17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=27"
+tags: [christmas, christmas-other]

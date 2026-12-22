@@ -1,0 +1,18 @@
+# week-import
+# Строка 97 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Время по календарю площадки на Cyprus Now.
+title: "«Leningradское караоке»"
+status: published
+type: party
+priority: 2
+date: "2027-01-02"
+time: "19:00"
+city: "Гермасойя"
+venue: "Music Hall, район Лимассола"
+summary: "Вечер караоке после Нового года. В анонсе гостям обещают бесплатный рассол."
+ticket_url: "https://cyprusnow.app/event/leningrad%D1%81%D0%BA%D0%BE%D0%B5-%D0%BA%D0%B0%D1%80%D0%B0%D0%BE%D0%BA%D0%B5-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/leningrad%D1%81%D0%BA%D0%BE%D0%B5-%D0%BA%D0%B0%D1%80%D0%B0%D0%BE%D0%BA%D0%B5-2027-01-02"
+tags: [christmas, christmas-other]

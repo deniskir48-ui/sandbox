@@ -1,0 +1,18 @@
+# week-import
+# Строка 142 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Кикбоксинг под музыку"
+status: published
+type: kids
+priority: 3
+date: "2026-12-30"
+time: "13:00"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Знакомство с движениями кикбоксинга для детей от 5 лет."
+end_time: "15:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+tags: [christmas, christmas-other]

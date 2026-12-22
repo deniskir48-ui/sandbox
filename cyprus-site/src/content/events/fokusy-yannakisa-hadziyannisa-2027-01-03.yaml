@@ -1,0 +1,19 @@
+# week-import
+# Строка 104 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Фокусы Яннакиса Хадзиянниса"
+status: published
+type: kids
+priority: 2
+date: "2027-01-03"
+time: "12:00"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Дневная программа иллюзиониста для всей семьи."
+end_time: "15:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=29"
+tags: [christmas, christmas-other]

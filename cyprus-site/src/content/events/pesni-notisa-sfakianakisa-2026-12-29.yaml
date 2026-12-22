@@ -1,0 +1,16 @@
+# week-import
+# Строка 275 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Песни Нотиса Сфакианакиса"
+status: published
+type: concert
+priority: 4
+date: "2026-12-29"
+time: "20:00"
+city: "Никосия"
+venue: "Treladiko"
+summary: "Вечер посвящён репертуару греческого певца Нотиса Сфакианакиса."
+ticket_url: "https://cyprusnow.app/event/%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%BD%CF%8C%CF%84%CE%B7-%CF%83%CF%86%CE%B1%CE%BA%CE%B9%CE%B1%CE%BD%CE%AC%CE%BA%CE%B7-%CF%83%CF%84%CE%BF-treladiko-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%BD%CF%8C%CF%84%CE%B7-%CF%83%CF%86%CE%B1%CE%BA%CE%B9%CE%B1%CE%BD%CE%AC%CE%BA%CE%B7-%CF%83%CF%84%CE%BF-treladiko-2026-12-29"

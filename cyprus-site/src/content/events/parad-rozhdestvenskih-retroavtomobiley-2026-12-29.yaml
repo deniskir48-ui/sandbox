@@ -1,0 +1,17 @@
+# week-import
+# Строка 6 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprus-mail.com
+title: "Парад рождественских ретроавтомобилей"
+status: published
+type: festival
+priority: 1
+date: "2026-12-29"
+time: "18:30"
+city: "Пафос"
+venue: "площадь 28 Октября"
+summary: "Колонна украшенных машин проедет от площади мимо средневекового замка и по улицам города."
+ticket_url: "https://www.cyprus-mail.com/2026/12/05/festive-events-in-paphos-love-bus-classic-cars-and-a-santa-run"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cyprus-mail.com/2026/12/05/festive-events-in-paphos-love-bus-classic-cars-and-a-santa-run"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 134 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Двери в 20:30.
+title: "Милтос Пасхалидис"
+status: published
+type: concert
+priority: 3
+date: "2026-12-28"
+time: "21:30"
+city: "Строволос"
+venue: "DownTown Live, район Никосии"
+summary: "Дополнительное выступление греческого автора и исполнителя после распродажи билетов на предыдущий вечер."
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%AF%CE%BB%CF%84%CE%BF%CF%82-%CF%80%CE%B1%CF%83%CF%87%CE%B1%CE%BB%CE%AF%CE%B4%CE%B7%CF%82-2026-12-28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%AF%CE%BB%CF%84%CE%BF%CF%82-%CF%80%CE%B1%CF%83%CF%87%CE%B1%CE%BB%CE%AF%CE%B4%CE%B7%CF%82-2026-12-28"

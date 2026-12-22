@@ -1,0 +1,20 @@
+# week-import
+# Строка 147 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "«Золушка»"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-29"
+time: "18:00"
+city: "Пафос"
+venue: "театр Маркидио"
+summary: "Комедийный мюзикл по сказке о Золушке с оригинальными песнями."
+end_time: "19:10"
+price: "от €13"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/musical-comedy-%CF%83%CF%84%CE%B1%CF%87%CF%84%CE%BF%CF%80%CE%BF%CF%8D%CF%84%CE%B1-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/musical-comedy-%CF%83%CF%84%CE%B1%CF%87%CF%84%CE%BF%CF%80%CE%BF%CF%8D%CF%84%CE%B1-2026-12-29"
+tags: [christmas, christmas-other]

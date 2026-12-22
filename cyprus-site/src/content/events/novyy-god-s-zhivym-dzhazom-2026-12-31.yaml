@@ -1,0 +1,19 @@
+# week-import
+# Строка 78 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Первый тариф без ужина, второй с ужином.
+title: "Новый год с живым джазом"
+status: published
+type: concert
+priority: 2
+date: "2026-12-31"
+time: "21:30"
+city: "Никосия"
+venue: "Sarah’s Jazz Club"
+summary: "Иоанна Труллиду и трио Мариоса Тумбаса. Есть билеты с ужином и без него."
+price: "€60 без ужина, €90 с ужином; на входе дороже"
+ticket_url: "https://cyprusnow.app/event/new-year-s-eve-jazz-party-with-special-guests-in-nicosia-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/new-year-s-eve-jazz-party-with-special-guests-in-nicosia-2026-12-31"
+tags: [christmas, christmas-other]

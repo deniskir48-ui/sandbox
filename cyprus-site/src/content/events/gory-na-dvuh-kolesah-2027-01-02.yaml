@@ -1,0 +1,18 @@
+# week-import
+# Строка 358 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Горы на двух колёсах"
+status: published
+type: kids
+priority: 4
+date: "2027-01-02"
+end_date: "2027-01-03"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "Семейное вводное занятие о горном велосипеде. Заезда в этой части программы нет."
+hours: "11:00–12:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+tags: [christmas, christmas-other]

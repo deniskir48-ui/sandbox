@@ -1,0 +1,20 @@
+# week-import
+# Строка 400 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "«Нереас и тайна моря»"
+status: published
+type: theatre
+priority: 4
+date: "2027-01-03"
+time: "15:30"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Авторское интерактивное чтение сказки о принятии различий в начальной школе."
+end_time: "16:30"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 340 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Праздничная фоторамка"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-01"
+time: "15:00"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "На занятии «Творческого королевства» дети сделают рамку для фотографии."
+end_time: "16:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=25"
+tags: [christmas, christmas-other]

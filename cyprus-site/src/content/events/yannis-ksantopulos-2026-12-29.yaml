@@ -1,0 +1,16 @@
+# week-import
+# Строка 279 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Яннис Ксантопулос"
+status: published
+type: concert
+priority: 4
+date: "2026-12-29"
+time: "22:00"
+city: "Никосия"
+venue: "Patio Cocktail Bar"
+summary: "Первое выступление певца на сцене Patio."
+ticket_url: "https://cyprusnow.app/event/%CE%B3%CE%B9%CE%AC%CE%BD%CE%BD%CE%B7%CF%82-%CE%BE%CE%B1%CE%BD%CE%B8%CF%8C%CF%80%CE%BF%CF%85%CE%BB%CE%BF%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B3%CE%B9%CE%AC%CE%BD%CE%BD%CE%B7%CF%82-%CE%BE%CE%B1%CE%BD%CE%B8%CF%8C%CF%80%CE%BF%CF%85%CE%BB%CE%BF%CF%82-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2026-12-29"

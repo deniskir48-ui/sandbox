@@ -1,0 +1,18 @@
+# week-import
+# Строка 327 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · lima.events
+# Замечание редактора: Бронь 96 330443 или 97 949284. Проверьте стоимость и состав программы.
+title: "Вечеринка на проспекте Посейдонос"
+status: published
+type: party
+priority: 4
+date: "2026-12-31"
+time: "19:30"
+city: "Пафос"
+venue: "Poseidonos 52"
+summary: "В анонсе указаны еда, напитки и кальян."
+ticket_url: "https://lima.events/ru/events/5096"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lima.events/ru/events/5096"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 122 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Греческие танцы"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-29"
+time: "15:00"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Занятие для подростков от 12 лет и взрослых."
+end_time: "17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+tags: [christmas, christmas-other]

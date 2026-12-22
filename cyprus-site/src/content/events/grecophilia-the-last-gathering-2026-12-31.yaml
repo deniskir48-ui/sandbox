@@ -1,0 +1,18 @@
+# week-import
+# Строка 317 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Grecophilia. The Last Gathering"
+status: published
+type: party
+priority: 4
+date: "2026-12-31"
+time: "14:00"
+city: "Никосия"
+venue: "Amano"
+summary: "Дневная вечеринка под греческую музыку."
+end_time: "20:00"
+ticket_url: "https://cyprusnow.app/event/grecophilia-the-last-gathering-of-2026-in-nicosia-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/grecophilia-the-last-gathering-of-2026-in-nicosia-2026-12-31"
+tags: [christmas, christmas-other]

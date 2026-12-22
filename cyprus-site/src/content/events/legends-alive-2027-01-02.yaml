@@ -1,0 +1,17 @@
+# week-import
+# Строка 383 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Legends Alive"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "21:00"
+city: "Айя-Напа"
+venue: "Kavo"
+summary: "Рождественский вечер греческой лаико."
+ticket_url: "https://cyprusnow.app/event/legends-alive-the-christmas-night-in-ayia-napa-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/legends-alive-the-christmas-night-in-ayia-napa-2027-01-02"
+tags: [christmas, christmas-other]

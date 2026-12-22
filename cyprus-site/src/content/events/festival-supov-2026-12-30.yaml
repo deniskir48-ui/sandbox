@@ -1,0 +1,18 @@
+# week-import
+# Строка 12 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Дата подтверждена Larnaka Tourism. Время по Cyprus Now, стоимость порций не указана.
+title: "Фестиваль супов"
+status: published
+type: food
+priority: 1
+date: "2026-12-30"
+time: "18:30"
+city: "Арадиппу"
+venue: "площадь Апостолоса Лукаса, район Ларнаки"
+summary: "В центре Арадиппу пройдёт уличный гастрономический праздник Soup Fest."
+ticket_url: "https://cyprusnow.app/event/soup-fest-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/soup-fest-2026-12-30"
+tags: [christmas, christmas-other]

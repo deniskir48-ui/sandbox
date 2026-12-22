@@ -1,0 +1,17 @@
+# week-import
+# Строка 148 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Almost Zero"
+status: published
+type: theatre
+priority: 3
+date: "2026-12-29"
+time: "20:30"
+city: "Лимассол"
+venue: "Synergio Theatre"
+summary: "Сольный танцевальный спектакль Катерины Экономиду о том, что сохраняется и что постепенно исчезает."
+price: "от €5"
+ticket_url: "https://cyprusnow.app/event/almost-zero-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/almost-zero-2026-12-29"

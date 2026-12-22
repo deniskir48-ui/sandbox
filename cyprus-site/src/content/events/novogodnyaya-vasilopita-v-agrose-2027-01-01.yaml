@@ -1,0 +1,18 @@
+# week-import
+# Строка 85 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: В программе розыгрыша указан прошлый сезон, поэтому приз не подтверждён.
+title: "Новогодняя василопита в Агросе"
+status: published
+type: festival
+priority: 2
+date: "2027-01-01"
+time: "17:00"
+city: "Агрос"
+venue: "площадь Каурас, район Лимассола"
+summary: "Совет общины разрежет традиционный новогодний пирог на площади. После этого концерт до 19:30."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=5"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=5"
+tags: [christmas, christmas-other]

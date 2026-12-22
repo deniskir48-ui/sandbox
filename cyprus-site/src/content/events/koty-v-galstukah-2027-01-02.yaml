@@ -1,0 +1,19 @@
+# week-import
+# Строка 217 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "«Коты в галстуках»"
+status: published
+type: concert
+priority: 3
+date: "2027-01-02"
+time: "18:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Гитара и вокал, джаз, поп, мелодии из мюзиклов, песни Греции и Кипра."
+end_time: "20:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=28"
+tags: [christmas, christmas-other]

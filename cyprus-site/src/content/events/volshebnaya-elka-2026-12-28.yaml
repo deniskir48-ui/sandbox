@@ -1,0 +1,19 @@
+# week-import
+# Строка 43 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitpafos.org.cy
+title: "«Волшебная ёлка»"
+status: published
+type: kids
+priority: 2
+date: "2026-12-28"
+time: "16:00"
+city: "Полис Хрисохус"
+venue: "площадь города, район Пафоса"
+summary: "Театр теней Хараламбоса Хараламбуса на главной площади города."
+end_time: "17:00"
+price: "Вход свободный"
+ticket_url: "https://www.visitpafos.org.cy/events/shadow-theatre-performance-christmas-celebrations-polis-chrysochous/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitpafos.org.cy/events/shadow-theatre-performance-christmas-celebrations-polis-chrysochous/"
+tags: [christmas, christmas-lights]

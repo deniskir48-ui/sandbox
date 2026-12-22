@@ -1,0 +1,16 @@
+# week-import
+# Строка 274 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Вторник в таверне"
+status: published
+type: concert
+priority: 4
+date: "2026-12-29"
+time: "19:30"
+city: "Лимассол"
+venue: "Pente Efkaliptoi"
+summary: "Живая музыка и кипрское мезе в таверне «Пять эвкалиптов»."
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CE%B1-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%B5%CF%84%CE%B9%CE%BA%CE%AE-%CE%BC%CE%B5-%CF%80%CE%BF%CE%BB%CF%8D-%CE%B3%CE%BB%CE%AD%CE%BD%CF%84%CE%B9-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CE%B1-%CF%84%CF%81%CE%AF%CF%84%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%BF%CF%81%CE%B5%CF%84%CE%B9%CE%BA%CE%AE-%CE%BC%CE%B5-%CF%80%CE%BF%CE%BB%CF%8D-%CE%B3%CE%BB%CE%AD%CE%BD%CF%84%CE%B9-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-29"

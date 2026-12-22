@@ -1,0 +1,20 @@
+# week-import
+# Строка 76 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Несколько тарифов. Доступность ранних билетов не подтверждена.
+title: "Velvet Void. Oblivion Protocol"
+status: published
+type: party
+priority: 2
+date: "2026-12-31"
+end_date: "2027-01-01"
+city: "Агиос-Иоаннис"
+venue: "Ktima Camelot, район Никосии"
+summary: "Сутки электронной музыки за городом, с вечера 31 декабря до вечера 1 января."
+sessions: "31 декабря с 21:00; 1 января до 21:00"
+price: "от €22,60, финальный тариф €35"
+ticket_url: "https://cyprusnow.app/event/velvet-void-oblivion-protocol-at-ktima-camelot-2026-12-31-2"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/velvet-void-oblivion-protocol-at-ktima-camelot-2026-12-31-2"
+tags: [christmas, christmas-other]

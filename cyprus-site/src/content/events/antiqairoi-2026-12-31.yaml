@@ -1,0 +1,18 @@
+# week-import
+# Строка 326 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Программа · lefkara.travel
+title: "Antiqairoi"
+status: published
+type: concert
+priority: 4
+date: "2026-12-31"
+time: "17:30"
+city: "Пано Лефкара"
+venue: "район Ларнаки"
+summary: "Предновогодний концерт во дворе начальной школы."
+end_time: "19:30"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

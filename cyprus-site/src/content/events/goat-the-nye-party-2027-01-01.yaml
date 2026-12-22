@@ -1,0 +1,18 @@
+# week-import
+# Строка 333 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Ночь с 31 декабря на 1 января.
+title: "GOAT. The NYE Party"
+status: published
+type: party
+priority: 4
+date: "2027-01-01"
+time: "00:30"
+city: "Никосия"
+venue: "Lost + Found Drinkery"
+summary: "Ночная вечеринка в коктейльном баре."
+ticket_url: "https://cyprusnow.app/event/goat-the-nye-party-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/goat-the-nye-party-2026-12-30"
+tags: [christmas, christmas-other]

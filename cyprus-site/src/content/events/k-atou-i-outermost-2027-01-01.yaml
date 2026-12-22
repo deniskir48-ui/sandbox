@@ -1,0 +1,20 @@
+# week-import
+# Строка 82 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Промоутер · ra.co
+# Замечание редактора: Ночь с 31 декабря на 1 января. По билету за €15 вход до 01:30.
+title: "K.ATOU и Outermost"
+status: published
+type: party
+priority: 2
+date: "2027-01-01"
+time: "00:30"
+city: "Никосия"
+venue: "S//IP"
+summary: "В новогоднюю ночь выступят два диджея из Афин и Argy K."
+end_time: "07:30"
+price: "€25, ранний билет €15"
+ticket_url: "https://ra.co/events/2598405"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2598405"
+tags: [christmas, christmas-other]

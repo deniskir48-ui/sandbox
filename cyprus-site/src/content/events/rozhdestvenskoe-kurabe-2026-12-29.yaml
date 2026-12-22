@@ -1,0 +1,19 @@
+# week-import
+# Строка 139 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественское курабье"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-29"
+time: "11:30"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Участники приготовят и украсят печенье в гостевом зале церкви Панагия Хрисолофитисса."
+end_time: "13:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+tags: [christmas, christmas-other]

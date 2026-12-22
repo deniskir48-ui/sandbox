@@ -1,0 +1,19 @@
+# week-import
+# Строка 13 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Базовая цена Starlit Screens. Язык и тариф конкретного сеанса проверьте при покупке.
+title: "«Один дома 2» под открытым небом"
+status: published
+type: cinema
+priority: 1
+date: "2026-12-30"
+time: "19:15"
+city: "Айя-Напа"
+venue: "марина, Starlit Screens"
+summary: "На этот раз Кевин встречает праздники в Нью-Йорке. Последний сеанс года в марине."
+price: "Обычно €12, до 12 лет €8"
+ticket_url: "https://cyprusnow.app/event/dennis-the-menace-2026-12-28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/dennis-the-menace-2026-12-28"
+tags: [christmas, christmas-other]

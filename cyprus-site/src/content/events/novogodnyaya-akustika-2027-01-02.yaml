@@ -1,0 +1,19 @@
+# week-import
+# Строка 379 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Новогодняя акустика"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "18:30"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Гитара и вокал в верхнем дворе монастыря."
+end_time: "20:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=28"
+tags: [christmas, christmas-other]

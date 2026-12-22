@@ -1,0 +1,19 @@
+# week-import
+# Строка 106 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "«Гринч»"
+status: published
+type: cinema
+priority: 2
+date: "2027-01-03"
+time: "15:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Показ в западном зале начальной школы закончится за час до шоу дронов."
+end_time: "16:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+tags: [christmas, christmas-other]

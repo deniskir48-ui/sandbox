@@ -1,0 +1,16 @@
+# week-import
+# Строка 408 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "ZAZZA Live"
+status: published
+type: theatre
+priority: 4
+date: "2027-01-03"
+time: "18:00"
+city: "Строволос"
+venue: "ZAZZA Music Theatre, район Никосии"
+summary: "Воскресная программа музыкального театра."
+ticket_url: "https://cyprusnow.app/event/zazza-live-night-in-nicosia-2027-01-03"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/zazza-live-night-in-nicosia-2027-01-03"

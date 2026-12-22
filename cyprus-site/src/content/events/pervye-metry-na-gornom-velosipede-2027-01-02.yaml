@@ -1,0 +1,19 @@
+# week-import
+# Строка 95 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Уточните наличие велосипедов и шлемов.
+title: "Первые метры на горном велосипеде"
+status: published
+type: kids
+priority: 2
+date: "2027-01-02"
+end_date: "2027-01-03"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "Дети потренируют равновесие, торможение и управление велосипедом на оборудованной трассе."
+hours: "14:30–15:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+tags: [christmas, christmas-other]

@@ -1,0 +1,18 @@
+# week-import
+# Строка 180 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Новый год в Film Etc."
+status: published
+type: concert
+priority: 3
+date: "2026-12-31"
+time: "20:00"
+city: "Энгоми"
+venue: "Film Etc. Creative Space, район Никосии"
+summary: "Музыкальные сеты, перформанс Aphroditios и танцы до рассвета. Включён приветственный напиток."
+price: "€15–20"
+ticket_url: "https://cyprusnow.app/event/%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%80%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%AC%CF%82-%CF%83%CF%84%CE%BF-film-etc-creative-space-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%80%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%AC%CF%82-%CF%83%CF%84%CE%BF-film-etc-creative-space-2026-12-31"
+tags: [christmas, christmas-other]

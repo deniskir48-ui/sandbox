@@ -1,0 +1,19 @@
+# week-import
+# Строка 190 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Кипрские танцы"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-01"
+time: "15:30"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Выступление фольклорного клуба Terpsichori в монастырском дворе."
+end_time: "16:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=27"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 283 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Печенье своими руками"
+status: published
+type: kids
+priority: 4
+date: "2026-12-31"
+end_date: "2027-01-04"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Выпечка для детей с двух лет. 31 декабря верхняя граница возраста 12 лет."
+open_days: ["2026-12-31", "2027-01-04"]
+sessions: "31 декабря, 11:00–13:00; 4 января, 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25"
+tags: [christmas, christmas-other]

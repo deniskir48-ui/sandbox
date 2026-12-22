@@ -1,0 +1,18 @@
+# week-import
+# Строка 86 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Кухня древности"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-01"
+time: "17:00"
+city: "Статос – Агиос Фотиос"
+venue: "район Пафоса"
+summary: "Нотис Георгиу познакомит гостей со старинными способами приготовления пищи."
+end_time: "19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=20"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=20"
+tags: [christmas, christmas-other]

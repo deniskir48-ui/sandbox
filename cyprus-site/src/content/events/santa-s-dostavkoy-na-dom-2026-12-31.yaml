@@ -1,0 +1,18 @@
+# week-import
+# Строка 323 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Только по предварительной записи для адресов в деревне.
+title: "Санта с доставкой на дом"
+status: published
+type: festival
+priority: 4
+date: "2026-12-31"
+time: "16:00"
+city: "Киперунда"
+venue: "район Лимассола"
+summary: "Санта и эльфы развезут подарки по домам в Киперунде."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=49"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=49"
+tags: [christmas, christmas-other]

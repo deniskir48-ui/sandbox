@@ -1,0 +1,16 @@
+# week-import
+# Строка 387 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Houseband"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "23:00"
+city: "Лимассол"
+venue: "Kiklos Mousiki Stage"
+summary: "Поздний концерт группы Houseband."
+ticket_url: "https://cyprusnow.app/event/houseband-in-limassol-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/houseband-in-limassol-2027-01-02"

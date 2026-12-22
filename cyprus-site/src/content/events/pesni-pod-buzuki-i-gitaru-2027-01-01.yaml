@@ -1,0 +1,19 @@
+# week-import
+# Строка 192 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Песни под бузуки и гитару"
+status: published
+type: concert
+priority: 3
+date: "2027-01-01"
+time: "16:30"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Живой концерт в верхнем дворе монастыря после танцевального выступления."
+end_time: "18:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=27"
+tags: [christmas, christmas-other]

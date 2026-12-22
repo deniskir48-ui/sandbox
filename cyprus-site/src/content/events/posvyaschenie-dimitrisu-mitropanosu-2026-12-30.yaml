@@ -1,0 +1,17 @@
+# week-import
+# Строка 303 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Посвящение Димитрису Митропаносу"
+status: published
+type: concert
+priority: 4
+date: "2026-12-30"
+time: "21:30"
+city: "Дали"
+venue: "Karanti Bar, район Никосии"
+summary: "Михалис Левентис исполнит песни греческого певца."
+price: "€12"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CF%87%CE%AC%CE%BB%CE%B7%CF%82-%CE%BB%CE%B5%CE%B2%CE%AD%CE%BD%CF%84%CE%B7%CF%82-%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%AC%CE%BD%CE%BF-%CF%83%CF%84%CE%BF-%CE%BA%CE%B1%CF%81%CE%B1%CE%BD%CF%84%CE%AF-bar-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CF%87%CE%AC%CE%BB%CE%B7%CF%82-%CE%BB%CE%B5%CE%B2%CE%AD%CE%BD%CF%84%CE%B7%CF%82-%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7-%CE%BC%CE%B7%CF%84%CF%81%CE%BF%CF%80%CE%AC%CE%BD%CE%BF-%CF%83%CF%84%CE%BF-%CE%BA%CE%B1%CF%81%CE%B1%CE%BD%CF%84%CE%AF-bar-2026-12-30"

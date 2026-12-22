@@ -1,0 +1,19 @@
+# week-import
+# Строка 215 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "«Необычный Новый год»"
+status: published
+type: kids
+priority: 3
+date: "2027-01-02"
+time: "17:30"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Современный детский театр теней выступит в музее традиционных профессий."
+end_time: "18:30"
+language: "греческий"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=36"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=36"
+tags: [christmas, christmas-other]

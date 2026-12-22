@@ -1,0 +1,17 @@
+# week-import
+# Строка 386 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Макис Димакис"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "22:30"
+city: "Лимассол"
+venue: "Opus Events Venue"
+summary: "Ночное выступление греческого певца."
+end_time: "04:00"
+ticket_url: "https://cyprusnow.app/event/makis-dimakis-live-in-limassol-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/makis-dimakis-live-in-limassol-2027-01-02"

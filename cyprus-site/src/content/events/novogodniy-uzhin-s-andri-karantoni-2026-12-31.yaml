@@ -1,0 +1,17 @@
+# week-import
+# Строка 178 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Новогодний ужин с Андри Карантони"
+status: published
+type: concert
+priority: 3
+date: "2026-12-31"
+time: "20:00"
+city: "Ларнака"
+venue: "Radisson Blu"
+summary: "Музыкальная программа и гала-ужин в отеле."
+ticket_url: "https://cyprusnow.app/event/antri-karantoni-new-year-s-eve-gala-dinner-in-larnaca-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/antri-karantoni-new-year-s-eve-gala-dinner-in-larnaca-2026-12-31"
+tags: [christmas, christmas-other]

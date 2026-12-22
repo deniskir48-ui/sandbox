@@ -1,0 +1,19 @@
+# week-import
+# Строка 112 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: 3 января в программе поезда указано 20:00, но сама деревня работает до 19:00. Уточните последний рейс.
+title: "Рождественский поезд"
+status: published
+type: tour
+priority: 3
+date: "2026-12-28"
+end_date: "2027-01-03"
+city: "Статос – Агиос Фотиос"
+venue: "район Пафоса"
+summary: "Поездки на миниатюрном поезде по деревне. Первого января стартуют позже обычного."
+sessions: "28–31 декабря, 2 января, 11:00–20:00; 1 января, 15:00–20:00; 3 января, с 11:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=17"
+tags: [christmas, christmas-other]

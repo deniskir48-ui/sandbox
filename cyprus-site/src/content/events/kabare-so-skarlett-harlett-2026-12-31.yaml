@@ -1,0 +1,19 @@
+# week-import
+# Строка 74 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: Время открытия дверей. Столики распределяют в порядке бронирования.
+title: "Кабаре со Скарлетт Харлетт"
+status: published
+type: theatre
+priority: 2
+date: "2026-12-31"
+time: "19:00"
+city: "Протарас"
+venue: "Diamonds Show Bar"
+summary: "Новогоднее дрэг-шоу с участницей RuPaul’s Drag Race UK и обратным отсчётом до полуночи."
+price: "€35"
+ticket_url: "https://thepearcyprus.com/events/2026-12-31-nye-cabaret-and-countdown-at/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-31-nye-cabaret-and-countdown-at/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 373 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественская сказка"
+status: published
+type: theatre
+priority: 4
+date: "2027-01-02"
+time: "16:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Фемида Николау расскажет детям историю о щедрости и взаимопомощи."
+end_time: "17:00"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=28"
+tags: [christmas, christmas-other]

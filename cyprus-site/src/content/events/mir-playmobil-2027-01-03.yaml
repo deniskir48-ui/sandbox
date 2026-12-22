@@ -1,0 +1,20 @@
+# week-import
+# Строка 222 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Программа · lefkara.travel
+# Замечание редактора: Запись по телефону 99 817686.
+title: "Мир Playmobil"
+status: published
+type: kids
+priority: 3
+date: "2027-01-03"
+time: "11:00"
+city: "Пано Лефкара"
+venue: "район Ларнаки"
+summary: "Конструирование на площади церкви Святого Креста. Запись по телефону 99 817686."
+sessions: "11:00–13:00, 15:00–17:00"
+price: "€6"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

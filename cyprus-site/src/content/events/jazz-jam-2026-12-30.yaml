@@ -1,0 +1,16 @@
+# week-import
+# Строка 161 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Jazz Jam"
+status: published
+type: concert
+priority: 3
+date: "2026-12-30"
+time: "21:00"
+city: "Лимассол"
+venue: "Library Bar"
+summary: "Джазовый джем с гитаристом Андреасом Еролатситисом и контрабасистом Кириакосом Кестой."
+ticket_url: "https://cyprusnow.app/event/jazz-jam-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/jazz-jam-2026-12-30"

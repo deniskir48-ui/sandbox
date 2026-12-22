@@ -1,0 +1,17 @@
+# week-import
+# Строка 98 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Промоутер · ra.co
+title: "Mattia Saviolo в Maze"
+status: published
+type: party
+priority: 2
+date: "2027-01-02"
+time: "21:00"
+city: "Лимассол"
+venue: "Maze"
+summary: "Техно-сет артиста Drumcode. В программе также Jessica CI и совместный сет TommyTommyBerlin и DJ Jestroy."
+end_time: "03:00"
+ticket_url: "https://ra.co/events/2601951"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2601951"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 89 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Island Ritual"
+status: published
+type: party
+priority: 2
+date: "2027-01-01"
+time: "21:00"
+city: "Пафос"
+venue: "Deloubak Bar n’ Bites"
+summary: "Sunset Society устраивает новогоднюю вечеринку с мелодичным техно и афро-хаусом."
+price: "Бесплатно"
+ticket_url: "https://cyprusnow.app/event/sunset-society-cyprus-pres-island-ritual-2027-01-01"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/sunset-society-cyprus-pres-island-ritual-2027-01-01"
+tags: [christmas, christmas-other]

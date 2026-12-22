@@ -1,0 +1,18 @@
+# week-import
+# Строка 266 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Андреас Элесницалис"
+status: published
+type: concert
+priority: 4
+date: "2026-12-29"
+time: "15:30"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Дневная живая музыка в рождественской деревне."
+end_time: "18:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+tags: [christmas, christmas-other]

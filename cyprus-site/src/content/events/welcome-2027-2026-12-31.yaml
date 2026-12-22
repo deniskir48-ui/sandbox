@@ -1,0 +1,17 @@
+# week-import
+# Строка 329 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Welcome 2027"
+status: published
+type: party
+priority: 4
+date: "2026-12-31"
+time: "22:00"
+city: "Гермасойя"
+venue: "Rumours Bar, район Лимассола"
+summary: "Вечеринка в баре на побережье начинается за два часа до Нового года."
+ticket_url: "https://cyprusnow.app/event/new-year-s-eve-party-live-music-at-tis-kakomoiras-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/new-year-s-eve-party-live-music-at-tis-kakomoiras-2026-12-31"
+tags: [christmas, christmas-other]

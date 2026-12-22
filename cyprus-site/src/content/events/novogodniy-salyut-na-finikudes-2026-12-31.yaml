@@ -1,0 +1,19 @@
+# week-import
+# Строка 5 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · larnakaregion.com
+title: "Новогодний салют на Финикудес"
+status: published
+type: festival
+priority: 1
+date: "2026-12-31"
+time: "23:00"
+city: "Ларнака"
+venue: "набережная Финикудес"
+summary: "Диджей начнёт играть в 23:00. В полночь над морем запустят фейерверк, после него ещё час можно будет потанцевать."
+end_time: "01:00"
+price: "Бесплатно"
+ticket_url: "https://larnakaregion.com/en/event-detail/-nye-celebration-2026-larnaka-city"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://larnakaregion.com/en/event-detail/-nye-celebration-2026-larnaka-city"
+tags: [christmas, christmas-other]

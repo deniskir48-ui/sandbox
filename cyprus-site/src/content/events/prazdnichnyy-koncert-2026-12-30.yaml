@@ -1,0 +1,18 @@
+# week-import
+# Строка 297 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Праздничный концерт"
+status: published
+type: concert
+priority: 4
+date: "2026-12-30"
+time: "16:30"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Стелиос Месимерис и Маринос Михаил выступят в деревне."
+end_time: "19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+tags: [christmas, christmas-other]

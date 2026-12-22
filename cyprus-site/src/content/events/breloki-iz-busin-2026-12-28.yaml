@@ -1,0 +1,18 @@
+# week-import
+# Строка 240 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Брелоки из бусин"
+status: published
+type: workshop
+priority: 4
+date: "2026-12-28"
+time: "11:00"
+city: "Агрос"
+venue: "церковный зал, район Лимассола"
+summary: "Участники соберут собственный брелок."
+sessions: "11:00–13:00, 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=5"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=5"
+tags: [christmas, christmas-other]

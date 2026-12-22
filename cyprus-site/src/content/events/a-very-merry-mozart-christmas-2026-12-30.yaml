@@ -1,0 +1,18 @@
+# week-import
+# Строка 65 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · limassol.org.cy
+# Замечание редактора: Касса театра 25 377277.
+title: "A Very Merry Mozart Christmas"
+status: published
+type: concert
+priority: 2
+date: "2026-12-30"
+time: "20:30"
+city: "Лимассол"
+venue: "театр Паттихио"
+summary: "Рождественский гала-концерт муниципального оркестра Лимассола: Моцарт к 270-летию, арии и хоры из опер, фрагменты симфоний № 29 и № 40."
+ticket_url: "https://cyprusnow.app/event/a-very-merry-mozart-christmas-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/a-very-merry-mozart-christmas-2026-12-30"
+tags: [christmas, christmas-other]

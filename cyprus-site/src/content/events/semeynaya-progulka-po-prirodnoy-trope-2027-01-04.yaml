@@ -1,0 +1,19 @@
+# week-import
+# Строка 102 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Точка сбора по телефону 99 171340.
+title: "Семейная прогулка по природной тропе"
+status: published
+type: tour
+priority: 2
+date: "2027-01-04"
+time: "11:00"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Двухчасовой маршрут заявлен для участников любого возраста."
+end_time: "13:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
+tags: [christmas, christmas-other]

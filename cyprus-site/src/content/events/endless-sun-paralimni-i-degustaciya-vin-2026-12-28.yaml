@@ -1,0 +1,19 @@
+# week-import
+# Строка 24 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: Запись и место посадки по телефонам 99 558275 и 99 321185.
+title: "Endless Sun. Паралимни и дегустация вин"
+status: published
+type: tour
+priority: 2
+date: "2026-12-28"
+time: "09:30"
+city: "Паралимни"
+venue: "район Фамагусты"
+summary: "Поездка в исторический музей, прогулка по старой площади и дегустация в традиционном кипрском доме."
+end_time: "14:00"
+price: "€5, дети до 12 лет €2, до 5 лет бесплатно"
+ticket_url: "https://events.visitfamagusta.com.cy/events/endless-sun-2026-2027-winter-programme-authentic-famagusta-region-experiences/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/events/endless-sun-2026-2027-winter-programme-authentic-famagusta-region-experiences/"

@@ -1,0 +1,21 @@
+# week-import
+# Строка 35 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Организатор · wonderlandcity.com.cy
+# Замечание редактора: 31 декабря и 1 января закрыто. Бесплатная парковка.
+title: "Снежки в Wonderland City"
+status: published
+type: kids
+priority: 2
+date: "2026-12-28"
+end_date: "2027-01-03"
+city: "Нису"
+venue: "Wonderland City, район Никосии"
+summary: "В огороженном парке есть арена для игры в снежки. За детьми на площадках присматривают сотрудники."
+open_days: ["2026-12-28", "2026-12-29", "2026-12-30", "2027-01-02", "2027-01-03"]
+sessions: "28–30 декабря, 14:00–21:00; 2–3 января, 11:00–21:00"
+price: "Дети €10, взрослые €5"
+ticket_url: "https://wonderlandcity.com.cy/christmas-village/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://wonderlandcity.com.cy/christmas-village/"
+tags: [christmas, christmas-other]

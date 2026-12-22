@@ -1,0 +1,17 @@
+# week-import
+# Строка 171 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Hovig на Маккензи"
+status: published
+type: concert
+priority: 3
+date: "2026-12-31"
+time: "16:30"
+city: "Ларнака"
+venue: "Lush Beach Bar"
+summary: "Дневной концерт певца у моря до начала новогодних вечеринок."
+ticket_url: "https://cyprusnow.app/event/hovig-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/hovig-2026-12-31"
+tags: [christmas, christmas-other]

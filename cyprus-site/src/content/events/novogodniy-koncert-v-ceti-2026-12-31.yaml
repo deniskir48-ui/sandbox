@@ -1,0 +1,17 @@
+# week-import
+# Строка 181 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · lima.events
+title: "Новогодний концерт в CETI"
+status: published
+type: concert
+priority: 3
+date: "2026-12-31"
+time: "21:00"
+city: "Лимассол"
+venue: "CETI, Eleftherias 115"
+summary: "Живая музыка и танцы со Стелиосом Константасом, Кристианой Стани и другими артистами."
+ticket_url: "https://lima.events/ru/events/3305"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lima.events/ru/events/3305"
+tags: [christmas, christmas-other]

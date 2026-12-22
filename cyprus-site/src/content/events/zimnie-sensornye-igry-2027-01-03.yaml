@@ -1,0 +1,18 @@
+# week-import
+# Строка 372 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Зимние сенсорные игры"
+status: published
+type: kids
+priority: 4
+date: "2027-01-03"
+time: "15:00"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Праздничный messy play для детей 6–12 лет."
+end_time: "17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
+tags: [christmas, christmas-other]

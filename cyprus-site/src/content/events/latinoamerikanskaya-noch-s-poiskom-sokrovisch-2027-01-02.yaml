@@ -1,0 +1,16 @@
+# week-import
+# Строка 99 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Латиноамериканская ночь с поиском сокровищ"
+status: published
+type: party
+priority: 2
+date: "2027-01-02"
+time: "22:00"
+city: "Лимассол"
+venue: "Sentimiento Hall"
+summary: "Сальса, бачата, кизомба и зук. Между танцами участники будут разгадывать подсказки."
+ticket_url: "https://cyprusnow.app/event/sbkz-new-year-latin-night-thegoldentreasure-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/sbkz-new-year-latin-night-thegoldentreasure-2027-01-02"

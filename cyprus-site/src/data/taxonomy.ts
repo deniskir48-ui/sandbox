@@ -133,6 +133,8 @@ export const EVENT_TYPES = {
   tour: 'Экскурсия и прогулка',
   workshop: 'Мастер-класс',
   talk: 'Лекция и встреча',
+  market: 'Ярмарка',
+  food: 'Еда и вино',
   other: 'Другое',
 } as const;
 

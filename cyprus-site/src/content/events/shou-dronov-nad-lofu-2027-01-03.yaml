@@ -1,0 +1,19 @@
+# week-import
+# Строка 14 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Шоу дронов над Лофу"
+status: published
+type: festival
+priority: 1
+date: "2027-01-03"
+time: "17:30"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "У начальной школы пройдёт получасовое световое шоу Grizzly Entertainment с музыкой. Сразу после него начнётся концерт."
+end_time: "18:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=29"
+tags: [christmas, christmas-other]

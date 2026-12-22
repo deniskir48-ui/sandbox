@@ -1,0 +1,18 @@
+# week-import
+# Строка 309 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Открытки и украшения"
+status: published
+type: kids
+priority: 4
+date: "2027-01-01"
+time: "11:00"
+city: "Какопетрия"
+venue: "район Никосии"
+summary: "Творческое занятие для детей от 6 лет."
+end_time: "13:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26"
+tags: [christmas, christmas-other]

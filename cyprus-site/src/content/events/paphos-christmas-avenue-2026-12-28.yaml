@@ -1,0 +1,21 @@
+# week-import
+# Строка 40 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · thepearcyprus.com
+# Замечание редактора: По расписанию The Pear перерыв 31 декабря и 1 января. Последний день 3 января.
+title: "Paphos Christmas Avenue"
+status: published
+type: market
+priority: 2
+date: "2026-12-28"
+end_date: "2027-01-03"
+city: "Пафос"
+venue: "улицы Makariou III и Pavlou Chrysanthou"
+summary: "Пешеходные улицы старого города отдадут музыкантам, детским представлениям и мастерским."
+open_days: ["2026-12-28", "2026-12-29", "2026-12-30", "2027-01-02", "2027-01-03"]
+sessions: "28–30 декабря, 16:00–22:00; 2–3 января, 10:00–22:00"
+price: "Вход свободный"
+ticket_url: "https://thepearcyprus.com/events/2026-12-13-paphos-christmas-avenue/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-13-paphos-christmas-avenue/"
+tags: [christmas, christmas-other]

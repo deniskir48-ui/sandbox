@@ -1,0 +1,19 @@
+# week-import
+# Строка 16 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: Предварительная запись по телефону 23 811000.
+title: "Экскурсия на клубничную плантацию"
+status: published
+type: tour
+priority: 1
+date: "2027-01-03"
+time: "14:30"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Викторас Караяннис проведёт экскурсию по плантации в Деринье."
+end_time: "17:00"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=38"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=38"
+tags: [christmas, christmas-other]

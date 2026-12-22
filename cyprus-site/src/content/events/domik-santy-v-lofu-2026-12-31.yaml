@@ -1,0 +1,20 @@
+# week-import
+# Строка 72 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Домик Санты в Лофу"
+status: published
+type: kids
+priority: 2
+date: "2026-12-31"
+end_date: "2027-01-03"
+city: "Лофу"
+venue: "начальная школа, район Лимассола"
+summary: "В деревянном домике у школы Санта сфотографируется с детьми."
+open_days: ["2026-12-31", "2027-01-02", "2027-01-03"]
+sessions: "31 декабря, 2–3 января, 15:00–17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=3"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=3"
+tags: [christmas, christmas-other]

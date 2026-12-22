@@ -1,0 +1,20 @@
+# week-import
+# Строка 168 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Карагиозис"
+status: published
+type: kids
+priority: 3
+date: "2026-12-31"
+time: "16:00"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Кукольник Яннис Пафиос покажет традиционное представление театра теней."
+end_time: "17:00"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=26"
+tags: [christmas, christmas-other]

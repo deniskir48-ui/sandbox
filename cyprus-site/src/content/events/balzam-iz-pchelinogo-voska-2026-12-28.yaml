@@ -1,0 +1,21 @@
+# week-import
+# Строка 124 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 99 765397.
+title: "Бальзам из пчелиного воска"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-28"
+end_date: "2027-01-04"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Бальзам сделают из оливкового масла и воска в мастерской на Kykkou, 6."
+open_days: ["2026-12-28", "2027-01-04"]
+sessions: "28 декабря и 4 января, 16:00–17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=24"
+tags: [christmas, christmas-other]

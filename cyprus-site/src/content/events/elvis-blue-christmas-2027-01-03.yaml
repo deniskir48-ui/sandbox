@@ -1,0 +1,17 @@
+# week-import
+# Строка 107 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Elvis Blue Christmas"
+status: published
+type: concert
+priority: 2
+date: "2027-01-03"
+time: "19:00"
+city: "Лимассол"
+venue: "театр Паттихио"
+summary: "Дорос Демосфенус исполнит рождественские песни Элвиса Пресли в аранжировках Неоклиса Неофитидиса."
+ticket_url: "https://cyprusnow.app/event/elvis-blue-christmas-2027-01-03"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/elvis-blue-christmas-2027-01-03"
+tags: [christmas, christmas-other]

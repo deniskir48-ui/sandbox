@@ -1,0 +1,19 @@
+# week-import
+# Строка 70 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Прокат велосипедов в программе не указан.
+title: "Десять церквей на велосипеде"
+status: published
+type: sport
+priority: 2
+date: "2026-12-31"
+time: "12:00"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Велопрогулка в костюмах Санты по деревенским храмам и часовням. Старт на площади Христодулидиса."
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=26"
+tags: [christmas, christmas-other]

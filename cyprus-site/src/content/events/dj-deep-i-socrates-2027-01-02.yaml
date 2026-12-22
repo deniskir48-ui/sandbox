@@ -1,0 +1,19 @@
+# week-import
+# Строка 219 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Промоутер · ra.co
+# Замечание редактора: Цена по Cyprus Now.
+title: "DJ Deep и Socrates"
+status: published
+type: party
+priority: 3
+date: "2027-01-02"
+time: "22:30"
+city: "Никосия"
+venue: "Picnic + 1"
+summary: "Французский диджей DJ Deep и Socrates сыграют на вечеринке Rotorsports."
+end_time: "03:00"
+price: "от €20"
+ticket_url: "https://ra.co/events/2605525"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ra.co/events/2605525"

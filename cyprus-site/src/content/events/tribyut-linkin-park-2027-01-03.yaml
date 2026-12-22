@@ -1,0 +1,19 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Двери в 19:00. Выступает трибьют-группа.
+title: "Трибьют Linkin Park"
+status: published
+type: concert
+priority: 1
+date: "2027-01-03"
+time: "20:00"
+city: "Гермасойя"
+venue: "Music Hall, Georgiou A 89A, район Лимассола"
+summary: "Группа The Champions сыграет песни со всех альбомов Linkin Park, включая новые работы."
+end_time: "22:00"
+price: "от €25"
+ticket_url: "https://cyprusnow.app/event/linkin-park-tribute-show-limassol-01-03-27-2027-01-03"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/linkin-park-tribute-show-limassol-01-03-27-2027-01-03"

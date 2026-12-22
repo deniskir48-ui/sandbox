@@ -1,0 +1,19 @@
+# week-import
+# Строка 199 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Стоимость зависит от размещения.
+title: "Никос Зоидакис"
+status: published
+type: concert
+priority: 3
+date: "2027-01-01"
+time: "22:30"
+city: "Лимассол"
+venue: "Opus Events Venue"
+summary: "Критский музыкант выступит с традиционной лирой."
+price: "от €20"
+ticket_url: "https://cyprusnow.app/event/nikos-zoidakis-live-2027-01-01"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/nikos-zoidakis-live-2027-01-01"
+tags: [christmas, christmas-other]

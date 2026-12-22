@@ -1,0 +1,18 @@
+# week-import
+# Строка 223 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Деревенский хлеб"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-03"
+time: "11:30"
+city: "Статос – Агиос Фотиос"
+venue: "район Пафоса"
+summary: "Участникам покажут традиционный способ выпечки хлеба."
+end_time: "13:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=21"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=21"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 144 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Куклы для театра теней"
+status: published
+type: kids
+priority: 3
+date: "2026-12-29"
+end_date: "2026-12-31"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Дети сделают персонажей для собственного представления в восточном зале школы. 29-го занятие посвящено Гринчу."
+sessions: "29–30 декабря, 16:30–17:30; 31 декабря, 15:00–16:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=24"
+tags: [christmas, christmas-other]

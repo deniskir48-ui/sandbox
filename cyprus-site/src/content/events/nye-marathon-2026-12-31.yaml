@@ -1,0 +1,17 @@
+# week-import
+# Строка 332 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "NYE Marathon"
+status: published
+type: party
+priority: 4
+date: "2026-12-31"
+time: "23:59"
+city: "Лимассол"
+venue: "Kesh Club"
+summary: "Kosta Kritikos и Vikosh V играют хаус и тех-хаус."
+ticket_url: "https://cyprusnow.app/event/nye-marathon-at-kesh-kosta-kritikos-invites-vikosh-v-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/nye-marathon-at-kesh-kosta-kritikos-invites-vikosh-v-2026-12-31"
+tags: [christmas, christmas-other]

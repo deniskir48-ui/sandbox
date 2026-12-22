@@ -1,0 +1,18 @@
+# week-import
+# Строка 176 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · lima.events
+# Замечание редактора: Бронь 99 294030.
+title: "Новогодний ужин в Nola"
+status: published
+type: food
+priority: 3
+date: "2026-12-31"
+time: "19:00"
+city: "Пафос"
+venue: "Nola, Aphroditis 12"
+summary: "В последний вечер года ресторан подаёт специальное праздничное меню."
+ticket_url: "https://lima.events/ru/events/5410"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lima.events/ru/events/5410"
+tags: [christmas, christmas-other]

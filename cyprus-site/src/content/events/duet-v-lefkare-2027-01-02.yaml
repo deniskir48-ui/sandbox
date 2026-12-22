@@ -1,0 +1,18 @@
+# week-import
+# Строка 375 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Программа · lefkara.travel
+title: "Дуэт в Лефкаре"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "16:00"
+city: "Пано Лефкара"
+venue: "район Ларнаки"
+summary: "Живая музыка с Марией Парадисиоти и Христофоросом Эвлависом."
+end_time: "18:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

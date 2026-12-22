@@ -1,0 +1,17 @@
+# week-import
+# Строка 328 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Новый год с DJ Marios Vouniotis"
+status: published
+type: party
+priority: 4
+date: "2026-12-31"
+time: "20:30"
+city: "Каппарис"
+venue: "The Pig & Whistle, район Фамагусты"
+summary: "Танцевальная вечеринка в пабе Каппариса."
+ticket_url: "https://cyprusnow.app/event/new-year-s-eve-with-dj-marios-vouniotis-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/new-year-s-eve-with-dj-marios-vouniotis-2026-12-31"
+tags: [christmas, christmas-other]

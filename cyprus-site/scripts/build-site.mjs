@@ -144,12 +144,12 @@ const xmasType = (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_TYPE
 
 // Афиша: типы событий как на сайте (src/data/taxonomy.ts), сведённые в группы для фильтра.
 const EVENT_TYPES = { concert: 'Концерт', theatre: 'Театр и шоу', standup: 'Стендап', festival: 'Фестиваль', exhibition: 'Выставка', cinema: 'Кино',
-  kids: 'Детям', sport: 'Спорт', party: 'Вечеринка', tour: 'Экскурсия и прогулка', workshop: 'Мастер-класс', talk: 'Лекция и встреча', other: 'Другое' };
+  kids: 'Детям', sport: 'Спорт', party: 'Вечеринка', tour: 'Экскурсия и прогулка', workshop: 'Мастер-класс', talk: 'Лекция и встреча', market: 'Ярмарка', food: 'Еда и вино', other: 'Другое' };
 const GROUPS = [
   { t: 'g-kids', label: 'Детям', icon: 'kids', types: ['kids'] },
   { t: 'g-music', label: 'Музыка', icon: 'concert', types: ['concert', 'party'] },
   { t: 'g-stage', label: 'Театр и кино', icon: 'ticket', types: ['theatre', 'standup', 'cinema'] },
-  { t: 'g-fest', label: 'Фестивали', icon: 'star', types: ['festival', 'exhibition'] },
+  { t: 'g-fest', label: 'Фестивали', icon: 'star', types: ['festival', 'exhibition', 'market', 'food'] },
   { t: 'g-learn', label: 'Мастер-классы', icon: 'workshop', types: ['workshop', 'talk'] },
   { t: 'g-active', label: 'Спорт и туры', icon: 'mountain', types: ['sport', 'tour'] },
   { t: 'g-other', label: 'Другое', icon: 'pin', types: ['other'] },

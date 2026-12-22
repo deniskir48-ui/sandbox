@@ -1,0 +1,18 @@
+# week-import
+# Строка 388 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Как оживить теневую куклу"
+status: published
+type: kids
+priority: 4
+date: "2027-01-03"
+time: "10:30"
+city: "Киперунда"
+venue: "район Лимассола"
+summary: "Элени Папахристофору познакомит детей с театром теней."
+sessions: "10:30–11:30, 14:00–18:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=56"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=56"
+tags: [christmas, christmas-other]

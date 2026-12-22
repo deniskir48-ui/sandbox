@@ -1,0 +1,18 @@
+# week-import
+# Строка 183 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Ночь с 31 декабря на 1 января.
+title: "Новый год с DJ Reemotto"
+status: published
+type: concert
+priority: 3
+date: "2027-01-01"
+time: "00:30"
+city: "Лимассол"
+venue: "Zebra, марина"
+summary: "Продолжение новогодней ночи в марине Лимассола."
+ticket_url: "https://cyprusnow.app/event/new-year-eve-at-zebra-dj-night-in-limassol-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/new-year-eve-at-zebra-dj-night-in-limassol-2026-12-31"
+tags: [christmas, christmas-other]

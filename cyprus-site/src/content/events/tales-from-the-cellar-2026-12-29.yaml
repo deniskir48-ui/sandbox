@@ -1,0 +1,17 @@
+# week-import
+# Строка 59 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Tales from the Cellar"
+status: published
+type: food
+priority: 2
+date: "2026-12-29"
+time: "20:00"
+city: "Никосия"
+venue: "Yfantourgeio The Workplace"
+summary: "Пять местных вин, пять историй из кипрского фольклора, закуски на компанию и живой джаз."
+price: "€40"
+ticket_url: "https://cyprusnow.app/event/tales-from-the-cellar-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/tales-from-the-cellar-2026-12-29"

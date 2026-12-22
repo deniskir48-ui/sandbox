@@ -1,0 +1,19 @@
+# week-import
+# Строка 182 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Ночь с 31 декабря на 1 января.
+title: "Gohan NYE"
+status: published
+type: party
+priority: 3
+date: "2027-01-01"
+time: "00:00"
+city: "Никосия"
+venue: "Gohan"
+summary: "За пультом Socoshi и Socrates. Электронная музыка до пяти утра."
+end_time: "05:00"
+ticket_url: "https://cyprusnow.app/event/gohan-nye-w-socoshi-socrates-2026-12-31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/gohan-nye-w-socoshi-socrates-2026-12-31"
+tags: [christmas, christmas-other]

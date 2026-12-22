@@ -1,0 +1,20 @@
+# week-import
+# Строка 267 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+# Замечание редактора: Запись по телефону 23 811000.
+title: "Маленькие рассказчики"
+status: published
+type: kids
+priority: 4
+date: "2026-12-29"
+time: "16:00"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Театральная мастерская TheamArt в музее традиционных профессий."
+end_time: "17:00"
+language: "греческий"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=31"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 278 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Apagorevmena Christmas Edition"
+status: published
+type: party
+priority: 4
+date: "2026-12-29"
+time: "22:00"
+city: "Лимассол"
+venue: "Frankies Social"
+summary: "Праздничная клубная ночь в Frankies Social."
+ticket_url: "https://cyprusnow.app/event/%CE%B1%CF%80%CE%B1%CE%B3%CE%BF%CF%81%CE%B5%CF%85%CE%BC%CE%AD%CE%BD%CE%B1-christmas-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B1%CF%80%CE%B1%CE%B3%CE%BF%CF%81%CE%B5%CF%85%CE%BC%CE%AD%CE%BD%CE%B1-christmas-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-29"
+tags: [christmas, christmas-other]

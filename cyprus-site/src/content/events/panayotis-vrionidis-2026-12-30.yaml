@@ -1,0 +1,16 @@
+# week-import
+# Строка 302 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Панайотис Врионидис"
+status: published
+type: concert
+priority: 4
+date: "2026-12-30"
+time: "21:30"
+city: "Лимассол"
+venue: "Kiklos Mousiki Stage"
+summary: "Вечер живой греческой музыки."
+ticket_url: "https://cyprusnow.app/event/%CF%80%CE%B1%CE%BD%CE%B1%CE%B3%CE%B9%CF%8E%CF%84%CE%B7%CF%82-%CE%B2%CF%81%CF%85%CF%89%CE%BD%CE%AF%CE%B4%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CE%BA%CF%8D%CE%BA%CE%BB%CE%BF-%CE%BC%CE%BF%CF%85%CF%83%CE%B9%CE%BA%CE%AE-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C%CF%82-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%80%CE%B1%CE%BD%CE%B1%CE%B3%CE%B9%CF%8E%CF%84%CE%B7%CF%82-%CE%B2%CF%81%CF%85%CF%89%CE%BD%CE%AF%CE%B4%CE%B7%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CE%BA%CF%8D%CE%BA%CE%BB%CE%BF-%CE%BC%CE%BF%CF%85%CF%83%CE%B9%CE%BA%CE%AE-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C%CF%82-2026-12-30"

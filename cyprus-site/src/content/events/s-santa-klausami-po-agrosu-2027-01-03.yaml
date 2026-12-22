@@ -1,0 +1,18 @@
+# week-import
+# Строка 15 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись в группе бегового клуба Periklis Dimitriou.
+title: "С Санта-Клаусами по Агросу"
+status: published
+type: sport
+priority: 1
+date: "2027-01-03"
+time: "12:00"
+city: "Агрос"
+venue: "площадь Каурас, район Лимассола"
+summary: "Можно бежать, идти пешком или ехать на велосипеде. В программе медали и дипломы."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=5"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=5"
+tags: [christmas, christmas-other]

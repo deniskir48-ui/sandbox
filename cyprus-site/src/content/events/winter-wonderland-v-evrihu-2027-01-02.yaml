@@ -1,0 +1,18 @@
+# week-import
+# Строка 92 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Winter Wonderland в Эвриху"
+status: published
+type: festival
+priority: 2
+date: "2027-01-02"
+end_date: "2027-01-03"
+city: "Эвриху"
+venue: "Kthma Hadjikosta, район Никосии"
+summary: "Последние выходные рождественской деревни в загородном поместье."
+hours: "11:00–20:00"
+ticket_url: "https://cyprusnow.app/event/winter-wonderland-at-kthma-hadjikosta-2026-2027-01-02"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/winter-wonderland-at-kthma-hadjikosta-2026-2027-01-02"
+tags: [christmas, christmas-other]

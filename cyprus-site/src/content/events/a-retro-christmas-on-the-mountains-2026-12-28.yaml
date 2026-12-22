@@ -1,0 +1,18 @@
+# week-import
+# Строка 109 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "A Retro Christmas on the Mountains"
+status: published
+type: concert
+priority: 3
+date: "2026-12-28"
+end_date: "2026-12-31"
+city: "Троодос"
+venue: "отель Jubilee"
+summary: "Дневная музыкальная программа в горах у отеля Jubilee."
+hours: "10:00–20:00"
+ticket_url: "https://cyprusnow.app/event/a-retro-christmas-on-the-mountains-2026-at-jubilee-hotel-troodos-2026-12-24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/a-retro-christmas-on-the-mountains-2026-at-jubilee-hotel-troodos-2026-12-24"
+tags: [christmas, christmas-other]

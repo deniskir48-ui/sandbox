@@ -1,0 +1,18 @@
+# week-import
+# Строка 160 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "Рок после огненного шоу"
+status: published
+type: concert
+priority: 3
+date: "2026-12-30"
+time: "19:00"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Христофорос Христофи и Энкарнита исполнят рок и песни энтехно."
+end_time: "21:30"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=32"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=32"
+tags: [christmas, christmas-lights]

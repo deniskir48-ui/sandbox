@@ -1,0 +1,21 @@
+# week-import
+# Строка 129 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · theatrophile.com
+# Замечание редактора: Цена зависит от зоны, по данным Cyprus Now.
+title: "«Ленивый дракон»"
+status: published
+type: kids
+priority: 3
+date: "2026-12-28"
+end_date: "2026-12-30"
+city: "Никосия"
+venue: "Муниципальный театр"
+summary: "Музыкальное представление по песням Йоргоса Хадзипиериса. На сцене оживут герои его детских песен."
+sessions: "28 декабря, 19:00; 29–30 декабря, 16:30, 19:00"
+price: "от €20 для детей, от €25 для взрослых"
+language: "греческий"
+ticket_url: "https://www.theatrophile.com/o-tempelis-drakos-giorgos-chatzipieris-lefkosia/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.theatrophile.com/o-tempelis-drakos-giorgos-chatzipieris-lefkosia/"
+tags: [christmas, christmas-other]

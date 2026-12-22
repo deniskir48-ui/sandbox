@@ -1,0 +1,17 @@
+# week-import
+# Строка 141 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественские песнопения"
+status: published
+type: concert
+priority: 3
+date: "2026-12-29"
+time: "12:00"
+city: "Агрос"
+venue: "площадь Каурас, район Лимассола"
+summary: "Праздничный концерт хора воскресной школы."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=4"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=4"
+tags: [christmas, christmas-other]

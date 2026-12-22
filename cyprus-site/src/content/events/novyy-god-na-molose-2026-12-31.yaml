@@ -1,0 +1,19 @@
+# week-import
+# Строка 4 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · limassol.org.cy
+title: "Новый год на Молосе"
+status: published
+type: festival
+priority: 1
+date: "2026-12-31"
+time: "22:00"
+city: "Лимассол"
+venue: "Молос, скейт-парк"
+summary: "Встреча Нового года у моря с DJ Bereck и фейерверком. Музыка до часа ночи."
+end_time: "01:00"
+price: "Бесплатно"
+ticket_url: "https://www.limassol.org.cy/en/event/%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%80%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%AC%CF%82-2027-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassol.org.cy/en/event/%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%80%CF%81%CF%89%CF%84%CE%BF%CF%87%CF%81%CE%BF%CE%BD%CE%B9%CE%AC%CF%82-2027-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C"
+tags: [christmas, christmas-other]

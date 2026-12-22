@@ -1,0 +1,17 @@
+# week-import
+# Строка 96 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Огненное шоу в Фикарду"
+status: published
+type: festival
+priority: 2
+date: "2027-01-02"
+time: "17:00"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "Вечернее представление с огнём после концерта в средневековой деревне."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=26"
+tags: [christmas, christmas-lights]

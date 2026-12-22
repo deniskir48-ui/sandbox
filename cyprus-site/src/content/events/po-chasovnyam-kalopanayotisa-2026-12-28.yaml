@@ -1,0 +1,20 @@
+# week-import
+# Строка 119 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 99 823009.
+title: "По часовням Калопанайотиса"
+status: published
+type: tour
+priority: 3
+date: "2026-12-28"
+end_date: "2026-12-29"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Прогулка к часовням Архангела Михаила и святых Сергия и Вакха. Сбор в кофейне Gero Yiangos."
+hours: "14:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=24"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=24"
+tags: [christmas, christmas-other]

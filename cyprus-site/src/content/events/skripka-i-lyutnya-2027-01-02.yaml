@@ -1,0 +1,19 @@
+# week-import
+# Строка 374 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Скрипка и лютня"
+status: published
+type: concert
+priority: 4
+date: "2027-01-02"
+time: "16:00"
+city: "Калопанайотис"
+venue: "район Никосии"
+summary: "Традиционные песни в исполнении Димитриса Панайи и Ириниоса Димитриу."
+end_time: "17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=28"
+tags: [christmas, christmas-other]

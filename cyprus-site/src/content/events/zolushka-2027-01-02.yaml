@@ -1,0 +1,21 @@
+# week-import
+# Строка 209 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · limassoltourism.com
+# Замечание редактора: Цена по Cyprus Now.
+title: "«Золушка»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-02"
+end_date: "2027-01-03"
+city: "Лимассол"
+venue: "театр Rialto"
+summary: "Гастроли музыкальной комедии по сказке о Золушке. В воскресенье два сеанса."
+sessions: "2 января, 16:00; 3 января, 11:00, 16:00"
+price: "€13"
+language: "греческий"
+ticket_url: "https://www.limassoltourism.com/el/events/%CF%83%CF%84%CE%B1%CF%87%CF%84%CE%BF%CF%80%CE%BF%CF%8D%CF%84%CE%B1-%CF%83%CF%84%CE%BF-%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF-%CF%81%CE%B9%CE%AC%CE%BB%CF%84%CE%BF/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.limassoltourism.com/el/events/%CF%83%CF%84%CE%B1%CF%87%CF%84%CE%BF%CF%80%CE%BF%CF%8D%CF%84%CE%B1-%CF%83%CF%84%CE%BF-%CE%B8%CE%AD%CE%B1%CF%84%CF%81%CE%BF-%CF%81%CE%B9%CE%AC%CE%BB%CF%84%CE%BF/"
+tags: [christmas, christmas-other]

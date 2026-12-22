@@ -1,0 +1,510 @@
+{
+ "_comment": "Неделя 28 декабря – 3 января. Галочек «В пост?» в таблице нет ни у одной строки, поэтому главное (priority 1) — строки с приоритетом «1 · Главное», кроме грузовика. Приоритеты 1–2 сверены со страницами-источниками 22.12, программы деревень (Лофу, Лефкара, Деринья, Агрос, Какопетрия, Киперунда, Фикарду, Статос, Калопанайотис) сверены по дням для всех строк. Какопетрия: 24 занятия стояли на день раньше программы, исправлено (set.when); Калопанайотис: 105, 124, 154, 220, 314 — занятия 4 января стояли на 3-м; Агрос: 406 — исполнители 3 января. Не открылись проверке, оставлены по проверке составителя: soldout.com.cy (28, 46), ra.co (77, 81, 82, 98). 65 — страница муниципалитета отвечает 404, событие подтверждено на cyprusnow.app, ссылка заменена. 8 — дистанция 5 км и время окончания на странице марины не указаны, убраны.",
+ "skip": {
+  "11": "грузовик Coca-Cola уже на сайте: страница маршрута и событие coca-cola-truck-route-2026-12-17",
+  "48": "то же: маршрут грузовика",
+  "52": "то же: маршрут грузовика",
+  "41": "уже на сайте на весь сезон (nicosia-christmas-fairyland-paramythoupoli-2026-11-13)",
+  "42": "уже на сайте на весь сезон (limassol-christmas-land-2026-11-20)",
+  "29": "уже на сайте до 31.12 (mall-of-cyprus-prazdnichnyy-market-2026-11-21)",
+  "244": "та же гирлянда 28 и 29 декабря — одно событие hvoynaya-girlyanda-2026-12-27 (неделя 21–27)",
+  "19": "деревня уже на сайте на весь сезон (christmas-village-lofu-2026-11-21)",
+  "20": "деревня уже на сайте на весь сезон (christmas-village-lefkara-2026-11-21)",
+  "21": "деревня уже на сайте на весь сезон (christmas-village-deriniya-2026-11-21)",
+  "22": "деревня уже на сайте на весь сезон (christmas-village-agros-2026-11-21)",
+  "23": "деревня уже на сайте на весь сезон (christmas-village-kakopetriya-2026-11-21)",
+  "25": "деревня уже на сайте на весь сезон (christmas-village-kiperunda-2026-11-21)",
+  "30": "деревня уже на сайте на весь сезон (christmas-village-fikardu-2026-11-21)",
+  "31": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)",
+  "33": "деревня уже на сайте на весь сезон (christmas-village-kalopanayotis-2026-11-21)"
+ },
+ "merge": {},
+ "set": {
+  "18": {
+   "when": "3 янв · 10:45–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28",
+   "type": "tour",
+   "summary": "Маршрут на 11 км от Ксиловриси через «Могилы епископов» до Какопетрии. Место сбора и обратную дорогу уточните по телефону 99 412298."
+  },
+  "102": {
+   "when": "4 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29",
+   "type": "tour"
+  },
+  "122": {
+   "when": "29 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+  },
+  "142": {
+   "when": "30 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+  },
+  "173": {
+   "when": "1–2 янв · 17:00–19:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26",
+   "type": "workshop"
+  },
+  "201": {
+   "when": "3–4 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
+  },
+  "235": {
+   "when": "29 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23",
+   "type": "workshop"
+  },
+  "245": {
+   "when": "29 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=23"
+  },
+  "258": {
+   "when": "30 дек · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+  },
+  "263": {
+   "when": "30 дек · 12:00–14:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+  },
+  "268": {
+   "when": "30 дек · 16:30–18:30",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=24"
+  },
+  "283": {
+   "when": "31 дек · 11:00–13:00\n4 янв · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25",
+   "summary": "Выпечка для детей с двух лет. 31 декабря верхняя граница возраста 12 лет."
+  },
+  "291": {
+   "when": "31 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25"
+  },
+  "292": {
+   "when": "31 дек · 13:00–15:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25",
+   "type": "workshop"
+  },
+  "295": {
+   "when": "31 дек · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=25"
+  },
+  "309": {
+   "when": "1 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26"
+  },
+  "321": {
+   "when": "1 янв · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26"
+  },
+  "325": {
+   "when": "1 янв · 17:00–19:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=26"
+  },
+  "334": {
+   "when": "2 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=27"
+  },
+  "335": {
+   "when": "2 янв · 12:30–14:30",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=27",
+   "summary": "Отдельная мастерская для ребят от 4 лет."
+  },
+  "342": {
+   "when": "2 янв · 15:00–17:00\n3 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=27"
+  },
+  "372": {
+   "when": "3 янв · 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
+  },
+  "392": {
+   "when": "4 янв · 11:00–13:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
+  },
+  "105": {
+   "when": "3 янв · 12:00–13:30",
+   "summary": "Полуторачасовая прогулка по деревне. Старт от площади Христодулидиса, запись минимум за два дня по телефону 96 516517.",
+   "type": "tour"
+  },
+  "124": {
+   "when": "28 дек и 4 янв · 16:00–17:00"
+  },
+  "154": {
+   "when": "30 дек и 4 янв · 15:00"
+  },
+  "220": {
+   "when": "4 янв · 10:00–12:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=30"
+  },
+  "314": {
+   "when": "31 дек · 12:00–15:00, 16:00–19:00"
+  },
+  "406": {
+   "title": "Вечерний концерт на площади Агроса",
+   "summary": "Мессиос Стилиану и Стилиани Пицилиду исполнят живую программу."
+  },
+  "247": {
+   "summary": "Мастерская Марии Яннаку."
+  },
+  "222": {
+   "price": "€6",
+   "summary": "Конструирование на площади церкви Святого Креста. Запись по телефону 99 817686.",
+   "type": "kids"
+  },
+  "4": {
+   "type": "festival"
+  },
+  "5": {
+   "type": "festival"
+  },
+  "6": {
+   "type": "festival"
+  },
+  "7": {
+   "type": "tour"
+  },
+  "8": {
+   "type": "sport",
+   "when": "30 дек · 16:00",
+   "summary": "Последний забег года по марине: бежать или идти, участвуют все возрасты. Разминка в 16:00, старт в 16:15, красные колпаки дают бесплатно."
+  },
+  "9": {
+   "type": "party"
+  },
+  "10": {
+   "type": "concert"
+  },
+  "12": {
+   "type": "food",
+   "summary": "В центре Арадиппу пройдёт уличный гастрономический праздник Soup Fest."
+  },
+  "13": {
+   "type": "cinema",
+   "summary": "На этот раз Кевин встречает праздники в Нью-Йорке. Последний сеанс года в марине."
+  },
+  "14": {
+   "type": "festival"
+  },
+  "15": {
+   "type": "sport"
+  },
+  "16": {
+   "type": "tour"
+  },
+  "17": {
+   "type": "festival",
+   "summary": "Герои кипрских зимних поверий пройдут от ресторана Theoxenia по верхней дороге к рождественской деревне."
+  },
+  "24": {
+   "type": "tour"
+  },
+  "26": {
+   "type": "kids"
+  },
+  "27": {
+   "type": "kids"
+  },
+  "28": {
+   "type": "kids"
+  },
+  "32": {
+   "type": "tour"
+  },
+  "34": {
+   "type": "cinema"
+  },
+  "35": {
+   "type": "kids"
+  },
+  "36": {
+   "type": "market"
+  },
+  "37": {
+   "type": "tour"
+  },
+  "38": {
+   "type": "kids"
+  },
+  "39": {
+   "type": "festival"
+  },
+  "40": {
+   "type": "market"
+  },
+  "43": {
+   "type": "kids",
+   "summary": "Театр теней Хараламбоса Хараламбуса на главной площади города."
+  },
+  "44": {
+   "type": "market"
+  },
+  "45": {
+   "type": "cinema"
+  },
+  "46": {
+   "type": "theatre"
+  },
+  "47": {
+   "type": "concert"
+  },
+  "49": {
+   "type": "kids"
+  },
+  "50": {
+   "type": "workshop"
+  },
+  "51": {
+   "type": "tour"
+  },
+  "53": {
+   "type": "workshop"
+  },
+  "54": {
+   "type": "kids"
+  },
+  "55": {
+   "type": "cinema"
+  },
+  "56": {
+   "type": "kids"
+  },
+  "57": {
+   "type": "kids"
+  },
+  "58": {
+   "type": "cinema"
+  },
+  "59": {
+   "type": "food"
+  },
+  "60": {
+   "type": "tour"
+  },
+  "61": {
+   "type": "workshop"
+  },
+  "62": {
+   "type": "workshop"
+  },
+  "63": {
+   "type": "cinema"
+  },
+  "64": {
+   "type": "festival"
+  },
+  "65": {
+   "type": "concert",
+   "ticket_url": "https://cyprusnow.app/event/a-very-merry-mozart-christmas-2026-12-30",
+   "when": "30 дек · 20:30",
+   "summary": "Рождественский гала-концерт муниципального оркестра Лимассола: Моцарт к 270-летию, арии и хоры из опер, фрагменты симфоний № 29 и № 40."
+  },
+  "66": {
+   "type": "concert"
+  },
+  "67": {
+   "type": "concert"
+  },
+  "68": {
+   "type": "party"
+  },
+  "69": {
+   "type": "workshop"
+  },
+  "70": {
+   "type": "sport"
+  },
+  "71": {
+   "type": "party"
+  },
+  "72": {
+   "type": "kids"
+  },
+  "73": {
+   "type": "party"
+  },
+  "74": {
+   "type": "theatre"
+  },
+  "75": {
+   "type": "party"
+  },
+  "76": {
+   "type": "party",
+   "date": "2026-12-31",
+   "end_date": "2027-01-01",
+   "sessions": "31 декабря с 21:00; 1 января до 21:00",
+   "time": null,
+   "price": "от €22,60, финальный тариф €35"
+  },
+  "77": {
+   "type": "party"
+  },
+  "78": {
+   "type": "concert",
+   "price": "€60 без ужина, €90 с ужином; на входе дороже"
+  },
+  "79": {
+   "type": "party"
+  },
+  "80": {
+   "type": "party"
+  },
+  "81": {
+   "type": "party"
+  },
+  "82": {
+   "type": "party"
+  },
+  "83": {
+   "type": "food"
+  },
+  "84": {
+   "type": "kids"
+  },
+  "85": {
+   "type": "festival",
+   "summary": "Совет общины разрежет традиционный новогодний пирог на площади. После этого концерт до 19:30."
+  },
+  "86": {
+   "type": "workshop"
+  },
+  "87": {
+   "type": "festival",
+   "summary": "После колядок, которые начнутся в 17:00, в деревне разрежут традиционный новогодний пирог."
+  },
+  "88": {
+   "type": "festival"
+  },
+  "89": {
+   "type": "party"
+  },
+  "90": {
+   "type": "concert"
+  },
+  "91": {
+   "type": "party"
+  },
+  "92": {
+   "type": "festival"
+  },
+  "93": {
+   "type": "tour"
+  },
+  "94": {
+   "type": "workshop"
+  },
+  "95": {
+   "type": "kids"
+  },
+  "96": {
+   "type": "festival"
+  },
+  "97": {
+   "type": "party"
+  },
+  "98": {
+   "type": "party"
+  },
+  "99": {
+   "type": "party"
+  },
+  "100": {
+   "type": "kids"
+  },
+  "101": {
+   "type": "sport"
+  },
+  "103": {
+   "type": "kids"
+  },
+  "104": {
+   "type": "kids"
+  },
+  "106": {
+   "type": "cinema"
+  },
+  "107": {
+   "type": "concert"
+  },
+  "110": {
+   "type": "workshop"
+  },
+  "137": {
+   "type": "workshop"
+  },
+  "233": {
+   "type": "workshop"
+  },
+  "237": {
+   "type": "workshop"
+  },
+  "261": {
+   "type": "workshop"
+  },
+  "271": {
+   "type": "workshop"
+  },
+  "337": {
+   "type": "workshop"
+  },
+  "354": {
+   "type": "workshop"
+  },
+  "361": {
+   "type": "workshop"
+  },
+  "130": {
+   "type": "food"
+  },
+  "175": {
+   "type": "food"
+  },
+  "176": {
+   "type": "food"
+  },
+  "299": {
+   "type": "food"
+  },
+  "157": {
+   "type": "kids"
+  },
+  "169": {
+   "type": "kids"
+  },
+  "205": {
+   "type": "kids"
+  },
+  "221": {
+   "type": "kids"
+  },
+  "246": {
+   "type": "kids"
+  },
+  "356": {
+   "type": "kids"
+  },
+  "389": {
+   "type": "kids"
+  },
+  "399": {
+   "type": "kids"
+  },
+  "403": {
+   "type": "kids"
+  },
+  "160": {
+   "type": "concert"
+  },
+  "371": {
+   "type": "concert"
+  },
+  "184": {
+   "type": "party"
+  },
+  "366": {
+   "type": "party"
+  },
+  "301": {
+   "type": "theatre"
+  }
+ }
+}

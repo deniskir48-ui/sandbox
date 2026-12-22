@@ -1,0 +1,18 @@
+# week-import
+# Строка 111 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Рождественский кинотеатр"
+status: published
+type: kids
+priority: 3
+date: "2026-12-28"
+end_date: "2027-01-03"
+city: "Киперунда"
+venue: "район Лимассола"
+summary: "Часы работы кинозала в деревне. Отдельные сеансы уточняйте на месте."
+sessions: "28–30 декабря, 3 января, 10:30–19:00; 31 декабря, 10:30–18:00; 1 января, 12:00–19:00; 2 января, 13:00–19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=43"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=43"
+tags: [christmas, christmas-other]

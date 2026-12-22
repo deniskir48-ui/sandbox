@@ -1,0 +1,17 @@
+# week-import
+# Строка 200 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "«Вера и идентичность»"
+status: published
+type: exhibition
+priority: 3
+date: "2027-01-02"
+time: "09:30"
+city: "Никосия"
+venue: "Византийский музей"
+summary: "Временная выставка четырёх реликвий из Музея истории Армении в Ереване."
+end_time: "17:00"
+ticket_url: "https://cyprusnow.app/event/%CF%80%CE%AF%CF%83%CF%84%CE%B7-%CE%BA%CE%B1%CE%B9-%CF%84%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1-2026-12-29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%80%CE%AF%CF%83%CF%84%CE%B7-%CE%BA%CE%B1%CE%B9-%CF%84%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1-2026-12-29"

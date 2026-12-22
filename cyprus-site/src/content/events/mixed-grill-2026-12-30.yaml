@@ -1,0 +1,16 @@
+# week-import
+# Строка 299 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Mixed Grill"
+status: published
+type: food
+priority: 4
+date: "2026-12-30"
+time: "18:00"
+city: "Каппарис"
+venue: "The Pig & Whistle, район Фамагусты"
+summary: "Вечер с приготовлением ассорти на гриле при гостях."
+ticket_url: "https://cyprusnow.app/event/live-cooking-mixed-grill-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/live-cooking-mixed-grill-2026-12-30"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 132 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · events.visitfamagusta.com.cy
+title: "Танцы четырёх стран"
+status: published
+type: concert
+priority: 3
+date: "2026-12-28"
+time: "19:30"
+city: "Деринья"
+venue: "Christmas Strawberry Land, район Фамагусты"
+summary: "Группа из Ахны покажет танцы и музыку Греции, Польши, Венгрии и Румынии."
+end_time: "21:00"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=30"
+tags: [christmas, christmas-other]

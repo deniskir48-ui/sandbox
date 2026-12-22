@@ -1,0 +1,18 @@
+# week-import
+# Строка 108 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Рождественская ярмарка у собора"
+status: published
+type: festival
+priority: 3
+date: "2026-12-28"
+end_date: "2026-12-29"
+city: "Лимассол"
+venue: "собор Панагии Пантанассы, Католики"
+summary: "Два дня с песнями, играми, лавками и детским уголком."
+hours: "10:00–19:00"
+ticket_url: "https://cyprusnow.app/event/christmas-avenue-2026-12-28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-avenue-2026-12-28"
+tags: [christmas, christmas-markets]

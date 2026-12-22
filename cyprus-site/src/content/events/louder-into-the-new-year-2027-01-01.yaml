@@ -1,0 +1,18 @@
+# week-import
+# Строка 184 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+# Замечание редактора: Ночь с 31 декабря на 1 января.
+title: "Louder Into the New Year"
+status: published
+type: party
+priority: 3
+date: "2027-01-01"
+time: "00:30"
+city: "Никосия"
+venue: "Rock City"
+summary: "Встреча Нового года под рок-музыку."
+ticket_url: "https://cyprusnow.app/event/louder-into-the-new-year-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/louder-into-the-new-year-2026-12-30"
+tags: [christmas, christmas-other]

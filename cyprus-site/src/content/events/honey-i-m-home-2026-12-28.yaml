@@ -1,0 +1,19 @@
+# week-import
+# Строка 255 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Honey I’m Home!"
+status: published
+type: theatre
+priority: 4
+date: "2026-12-28"
+end_date: "2027-01-02"
+city: "Никосия"
+venue: "Flea Theatre"
+summary: "Сатирическая постановка по мотивам текстов Дарио Фо и Франки Раме с живой музыкой."
+open_days: ["2026-12-28", "2027-01-02"]
+sessions: "28 декабря и 2 января, 20:30"
+price: "от €12"
+ticket_url: "https://cyprusnow.app/event/honey-i-m-home-theatre-play-in-nicosia-2026-12-11-2026-12-28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/honey-i-m-home-theatre-play-in-nicosia-2026-12-11-2026-12-28"

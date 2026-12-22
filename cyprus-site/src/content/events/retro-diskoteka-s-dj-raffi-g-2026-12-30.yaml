@@ -1,0 +1,18 @@
+# week-import
+# Строка 68 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
+title: "Ретро-дискотека с DJ Raffi G"
+status: published
+type: party
+priority: 2
+date: "2026-12-30"
+time: "22:00"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Танцевальный вечер с диско и ретрохитами накануне Нового года."
+price: "€10"
+ticket_url: "https://cyprusnow.app/event/savino-live-pres-dj-raffi-g-funky-disco-70s-80s-90s-classics-throwback-christmas-edition-2026-12-30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/savino-live-pres-dj-raffi-g-funky-disco-70s-80s-90s-classics-throwback-christmas-edition-2026-12-30"
+tags: [christmas, christmas-other]

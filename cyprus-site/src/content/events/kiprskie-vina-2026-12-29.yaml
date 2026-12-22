@@ -1,0 +1,18 @@
+# week-import
+# Строка 137 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Кипрские вина"
+status: published
+type: workshop
+priority: 3
+date: "2026-12-29"
+time: "11:00"
+city: "Фикарду"
+venue: "район Никосии"
+summary: "Знакомство с местными винами и их особенностями."
+sessions: "11:00, 14:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=22"
+tags: [christmas, christmas-other]

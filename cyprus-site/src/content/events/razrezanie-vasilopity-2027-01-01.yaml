@@ -1,0 +1,19 @@
+# week-import
+# Строка 185 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
+# Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
+title: "Разрезание василопиты"
+status: published
+type: festival
+priority: 3
+date: "2027-01-01"
+time: "08:30"
+city: "Лофу"
+venue: "район Лимассола"
+summary: "Новогодняя служба и традиционный пирог в церкви Панагия Хрисолофитисса."
+end_time: "10:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=27"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=27"
+tags: [christmas, christmas-other]
