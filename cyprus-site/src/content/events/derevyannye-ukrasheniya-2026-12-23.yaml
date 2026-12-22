@@ -6,11 +6,12 @@ status: published
 type: workshop
 priority: 4
 date: "2026-12-23"
-time: "14:30"
+end_date: "2026-12-27"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Попи Михаэль покажет, как сделать и оформить праздничные игрушки."
-end_time: "16:30"
+open_days: ["2026-12-23", "2026-12-27"]
+sessions: "23 декабря, 14:30–16:30; 27 декабря, 11:30–13:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
 sources:

@@ -5,12 +5,13 @@ title: "В гостях у Санты"
 status: published
 type: festival
 priority: 3
-date: "2026-12-26"
+date: "2026-12-23"
 end_date: "2026-12-27"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "В деревянном домике у школы можно встретиться и сфотографироваться с Сантой."
-hours: "15:00–17:00"
+open_days: ["2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
+sessions: "23–24, 26–27 декабря, 15:00–17:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=17"
 sources:

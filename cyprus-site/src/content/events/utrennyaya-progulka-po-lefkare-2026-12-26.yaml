@@ -5,13 +5,13 @@ title: "Утренняя прогулка по Лефкаре"
 status: published
 type: tour
 priority: 3
-date: "2026-12-26"
-time: "10:00"
+date: "2026-12-21"
+end_date: "2026-12-26"
 city: "Пано-Лефкара"
 venue: "рождественская деревня, район Ларнаки"
 summary: "Местные гиды проведут часовую экскурсию по достопримечательностям деревни."
-end_time: "11:00"
-price: "Не указана"
+open_days: ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+sessions: "21–23, 26 декабря, 10:00–11:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
 sources:
   - title: "Источник из таблицы афиши"

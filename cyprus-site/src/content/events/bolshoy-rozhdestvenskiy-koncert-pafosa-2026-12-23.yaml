@@ -11,6 +11,7 @@ time: "18:00"
 city: "Пафос"
 venue: "театр Маркидио"
 summary: "Оркестр и хоры музыкальной школы выступят с Киросом Пацалидисом и Элени Хараламбус. Два концерта за вечер."
+sessions: "18:00 и 20:00"
 price: "Бесплатно"
 ticket_url: "https://pafos.org.cy/events/%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%B1%CF%84%CE%B9%CE%BA%CE%B7-%CF%83%CF%85%CE%BD%CE%B1%CF%85%CE%BB%CE%B9%CE%B1-%CF%84%CE%BF%CF%85-%CE%B4%CE%B7%CE%BC%CE%BF/"
 sources:

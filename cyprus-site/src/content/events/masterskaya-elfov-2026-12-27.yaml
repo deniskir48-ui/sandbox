@@ -5,13 +5,13 @@ title: "Мастерская эльфов"
 status: published
 type: workshop
 priority: 4
-date: "2026-12-27"
-time: "12:00"
+date: "2026-12-21"
+end_date: "2026-12-27"
 city: "Строволос"
 venue: "Mall of Cyprus, район Никосии"
 summary: "Дети сделают бумажные машинки для эльфов и украсят их красками и ёлочными игрушками."
-end_time: "18:00"
-price: "Не указана"
+open_days: ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+sessions: "21–24, 27 декабря, 12:00–18:00"
 ticket_url: "https://kids.cy/ru/events/elf-s-workshop-at-mall-of-cyprus-2026-11-21"
 sources:
   - title: "Источник из таблицы афиши"

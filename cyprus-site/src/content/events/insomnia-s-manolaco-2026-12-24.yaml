@@ -12,7 +12,6 @@ city: "Лимассол"
 venue: "Dusty Munky Bar"
 summary: "До 22:00 коктейли и фанк, дальше за пультом Manolaco, Moyseos и Sideras x Saza."
 end_time: "03:00"
-price: "Не указана"
 ticket_url: "https://ra.co/events/2584061"
 sources:
   - title: "Источник из таблицы афиши"

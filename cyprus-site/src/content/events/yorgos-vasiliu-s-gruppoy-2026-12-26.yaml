@@ -10,7 +10,6 @@ time: "21:30"
 city: "Ларнака"
 venue: "Ammos Beach Bar"
 summary: "Живой концерт греческой музыки в баре на пляже Маккензи."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/boxing-day-giorgos-vasiliou-live-2026-12-26"
 sources:
   - title: "Источник из таблицы афиши"

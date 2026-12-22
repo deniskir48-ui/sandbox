@@ -6,12 +6,13 @@ title: "Love Bus"
 status: published
 type: tour
 priority: 2
-date: "2026-12-27"
-time: "17:00"
+date: "2026-12-21"
+end_date: "2026-12-27"
 city: "Пафос"
 venue: "площадь 28 Октября"
 summary: "Красный автобус каждые полчаса отправляется на прогулку по украшенным улицам Пафоса."
-end_time: "21:00"
+open_days: ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-27"]
+sessions: "21–24, 27 декабря, 17:00–21:00"
 price: "Бесплатно"
 ticket_url: "https://www.cyprus-mail.com/2026/12/12/festive-events-in-paphos"
 sources:

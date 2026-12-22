@@ -207,6 +207,17 @@ const linkRow = (e) => {
   return [SELLERS.test(host) ? 'Билеты' : 'Подробнее', host, u];
 };
 const isLong = (e) => !!e.end_date && e.end_date !== e.date;
+// Когда однодневное событие закончилось и его можно убрать из «Сегодня»: время окончания, а если сеансов несколько —
+// конец последнего (у последнего сеанса без времени окончания — через 2 часа после начала) (22.12).
+const dayEnd = (e) => {
+  if (isLong(e)) return null;
+  if (e.end_time) return e.end_time;
+  const last = e.time && [...(e.sessions ?? '').matchAll(/(\d{1,2}:\d{2})(?:\s*[–-]\s*(\d{1,2}:\d{2}))?/g)].pop();
+  if (!last || last[1].padStart(5, '0') <= e.time) return null;
+  if (last[2]) return last[2].padStart(5, '0');
+  const m = +last[1].split(':')[0] * 60 + +last[1].split(':')[1] + 120;
+  return m >= 1440 ? '24:00' : `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+};
 // «Главное» — приоритет 1, но без того, что идёт дольше недели (рождественские деревни и парки, выставки на месяц):
 // иначе они сидят в главном весь сезон (решение владельца 05.12, DEC-W99). На своих страницах и в списке они остаются.
 // Отдельная страница события (DEC-W106): только у главного и интересного (приоритет 1–2), у «Знакомств»
@@ -457,7 +468,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
 
   // Атрибуты для фильтров — одни и те же у плитки списка и у карточки «Главного».
-  const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${!isLong(e) && e.end_time ? ` data-et="${e.end_time}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
+  const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${dayEnd(e) ? ` data-et="${dayEnd(e)}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
   const tagsOf = (e) => (isFree(e) || isRu(e) ? `<span class="ev-tags">${isFree(e) ? '<span class="tag free">Бесплатно</span>' : ''}${isRu(e) ? '<span class="tag ru">На русском</span>' : ''}</span>` : '');
   // Плитка ведёт на страницу события, если она есть (DEC-W108): в коде страницы прямые ссылки для поисковиков; клик скрипт перехватывает и открывает карточку, как раньше.
   const evHref = (e) => (!artifact && hasPage(e) ? `/cyprus/afisha/${e.id.slice(2)}/` : `#${e.id}`);
@@ -1287,6 +1298,15 @@ const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', 
 // Английская страница есть у события, у которого есть перевод и своя русская страница (hasPage); список — /en/cyprus/afisha/.
 const EV_EN_DIR = path.resolve('src/content/events-en');
 const EV_EN = new Map(fs.existsSync(EV_EN_DIR) ? fs.readdirSync(EV_EN_DIR).filter((f) => f.endsWith('.yaml')).map((f) => [f.slice(0, -5), parse(fs.readFileSync(path.join(EV_EN_DIR, f), 'utf8'))]) : []);
+// Сеансы и часы из таблицы недели («21–23, 26 декабря, 17:00–21:00») переводим сами, если в переводе события их нет (22.12).
+const SCHED_EN = [[/января/g, 'January'], [/февраля/g, 'February'], [/ноября/g, 'November'], [/декабря/g, 'December'], [/\(открытие\)/g, '(opening)'], [/(^|\s)и(?=\s)/g, '$1and'], [/(^|\s)или(?=\s)/g, '$1or'], [/(^|\s)с(?=\s)/g, '$1from'], [/(^|\s)до(?=\s)/g, '$1until']];
+for (const e of PUBLISHED) {
+  const x = EV_EN.get(e.id.slice(2)); if (!x) continue;
+  for (const k of ['sessions', 'hours']) if (!x[k] && typeof e[k] === 'string') {
+    const s = SCHED_EN.reduce((r, [a, b]) => r.replace(a, b), e[k]);
+    if (!/[А-Яа-яЁё]/.test(s)) x[k] = s;
+  }
+}
 const enAll = ALL.filter((e) => EV_EN.has(e.id.slice(2))).sort((a, b) => key(a).localeCompare(key(b))).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));
 const enEvents = enAll.filter(hasPage);
 const enPast = PAST.filter((e) => EV_EN.has(e.id.slice(2)) && hasPage(e)).map((e) => ({ ...e, en: EV_EN.get(e.id.slice(2)) }));

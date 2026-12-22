@@ -11,7 +11,6 @@ city: "Лимассол"
 venue: "MyMall, первый этаж"
 summary: "Рождественские поделки вместе с командой ADHD Cyprus."
 end_time: "18:30"
-price: "Не указана"
 ticket_url: "https://www.mymall.com.cy/christmas-activities/"
 sources:
   - title: "Источник из таблицы афиши"

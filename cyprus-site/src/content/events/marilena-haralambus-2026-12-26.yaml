@@ -5,13 +5,13 @@ title: "Марилена Хараламбус"
 status: published
 type: concert
 priority: 4
-date: "2026-12-26"
-time: "17:00"
+date: "2026-12-23"
+end_date: "2026-12-26"
 city: "Статос – Агиос Фотиос"
 venue: "рождественская деревня, район Пафоса"
 summary: "Две праздничные музыкальные программы в разные дни."
-end_time: "18:30"
-price: "Не указана"
+open_days: ["2026-12-23", "2026-12-26"]
+sessions: "23, 26 декабря, 17:00–18:30"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=12"
 sources:
   - title: "Источник из таблицы афиши"

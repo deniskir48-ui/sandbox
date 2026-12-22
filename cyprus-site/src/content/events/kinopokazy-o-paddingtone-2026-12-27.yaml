@@ -11,6 +11,7 @@ time: "13:30"
 city: "Лимассол"
 venue: "Paradox Museum, марина"
 summary: "Два сеанса в зале Event Venue по 100 зрителей каждый."
+sessions: "13:30 и 16:30"
 price: "€6 только кино, с билетом в музей доплата €4"
 ticket_url: "https://www.limassolmarina.com/event/paddington-brings-christmas-magic-paradox-museum-limassol"
 sources:

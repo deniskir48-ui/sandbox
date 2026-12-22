@@ -5,13 +5,12 @@ title: "Дом Пиноккио"
 status: published
 type: exhibition
 priority: 3
-date: "2026-12-26"
-time: "15:00"
+date: "2026-12-21"
+end_date: "2026-12-26"
 city: "Деринья"
 venue: "традиционный дом Shogas"
 summary: "Тематическая выставка и парк по мотивам сказки о деревянном мальчике."
-end_time: "20:00"
-price: "Не указана"
+sessions: "21–24, 26 декабря, 15:00–20:00; 25 декабря, 18:30–21:30"
 ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=16"
 sources:
   - title: "Источник из таблицы афиши"

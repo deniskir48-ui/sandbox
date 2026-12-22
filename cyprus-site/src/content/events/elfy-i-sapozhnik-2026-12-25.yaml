@@ -6,11 +6,11 @@ status: published
 type: other
 priority: 4
 date: "2026-12-25"
-time: "16:00"
+end_date: "2026-12-26"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Чтение сказки о маленьких помощниках мастера."
-end_time: "17:00"
+sessions: "25 декабря, 16:00–17:00; 26 декабря, 15:00–16:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=19"
 sources:

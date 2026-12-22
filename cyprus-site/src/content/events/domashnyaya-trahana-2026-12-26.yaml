@@ -5,12 +5,13 @@ title: "Домашняя трахана"
 status: published
 type: workshop
 priority: 4
-date: "2026-12-26"
-time: "11:30"
+date: "2026-12-24"
+end_date: "2026-12-26"
 city: "Лофу"
 venue: "Иоанни Ставриану, 4"
 summary: "Зои Пуюка покажет приготовление традиционной смеси из зерна и кисломолочного продукта во дворе своего дома."
-end_time: "13:00"
+open_days: ["2026-12-24", "2026-12-26"]
+sessions: "24, 26 декабря, 11:30–13:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=18"
 sources:

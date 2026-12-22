@@ -10,7 +10,7 @@ time: "12:00"
 city: "Киперунда"
 venue: "рождественская деревня, район Лимассола"
 summary: "В полдень поёт хор. В 16:00 придут Санта и эльфы, выступит Анна Хрисанту. В 18:00 выступит DJ Mr. Beattle."
-price: "Не указана"
+sessions: "12:00, 16:00, 18:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=34"
 sources:
   - title: "Источник из таблицы афиши"

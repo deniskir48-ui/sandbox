@@ -7,10 +7,12 @@ status: published
 type: theatre
 priority: 3
 date: "2026-12-22"
-end_date: "2026-12-23"
+end_date: "2026-12-26"
 city: "Агландзия"
 venue: "Satiriko Theatro, район Никосии"
 summary: "Музыкальная комедия о Золушке в современной постановке Alpha Square и Humart."
+open_days: ["2026-12-22", "2026-12-23", "2026-12-26"]
+sessions: "22–23 декабря, 16:00 и 18:30; 26 декабря, 11:00 и 16:00"
 price: "от €13"
 language: "греческий"
 ticket_url: "https://outcy.com/cinderella-2?show=Bk4p7_18REqJmfv5Jgdtzg"

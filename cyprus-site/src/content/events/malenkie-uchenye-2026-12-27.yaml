@@ -5,12 +5,13 @@ title: "Маленькие учёные"
 status: published
 type: workshop
 priority: 4
-date: "2026-12-27"
-time: "11:00"
+date: "2026-12-22"
+end_date: "2026-12-27"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Научные игры и опыты с простыми материалами в западном зале."
-end_time: "13:00"
+open_days: ["2026-12-22", "2026-12-27"]
+sessions: "22, 27 декабря, 11:00–13:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
 sources:

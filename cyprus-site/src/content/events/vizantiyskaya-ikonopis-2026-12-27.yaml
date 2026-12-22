@@ -5,13 +5,13 @@ title: "Византийская иконопись"
 status: published
 type: talk
 priority: 4
-date: "2026-12-27"
-time: "15:00"
+date: "2026-12-25"
+end_date: "2026-12-27"
 city: "Статос – Агиос Фотиос"
 venue: "рождественская деревня, район Пафоса"
 summary: "Знакомство с традициями византийской живописи."
-end_time: "17:00"
-price: "Не указана"
+open_days: ["2026-12-25", "2026-12-27"]
+sessions: "25, 27 декабря, 15:00–17:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=14"
 sources:
   - title: "Источник из таблицы афиши"

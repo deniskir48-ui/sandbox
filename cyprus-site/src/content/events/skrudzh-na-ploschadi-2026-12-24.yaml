@@ -10,7 +10,6 @@ time: "12:00"
 city: "Полис-Хрисохус"
 venue: "центральная площадь, район Пафоса"
 summary: "Дневной показ спектакля по «Рождественской песне» Диккенса на открытом воздухе."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/scrooge-a-christmas-story-theatrical-performance-2026-12-23"
 sources:
   - title: "Источник из таблицы афиши"

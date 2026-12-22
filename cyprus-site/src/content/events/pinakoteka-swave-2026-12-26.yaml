@@ -10,7 +10,6 @@ time: "22:00"
 city: "Никосия"
 venue: "Warehouse 49"
 summary: "Рождественская танцевальная вечеринка с художниками, которые будут работать на глазах у гостей."
-price: "Не указана"
 ticket_url: "https://thepearcyprus.com/events/2026-12-26-pinakoteka-x-swave-warehouse-49/"
 sources:
   - title: "Источник из таблицы афиши"

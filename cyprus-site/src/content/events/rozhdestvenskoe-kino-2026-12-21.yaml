@@ -11,6 +11,7 @@ end_date: "2026-12-27"
 city: "Айя-Напа"
 venue: "Adams Beach Hotel, Victory Hall"
 summary: "Ежедневные показы в отеле. В 15:00 детский фильм, в 19:00 семейный."
+hours: "15:00 и 19:00"
 price: "Бесплатно"
 ticket_url: "https://www.adams.com.cy/wp-content/uploads/2026/11/A4-Festive-Season-new-design.pdf"
 sources:

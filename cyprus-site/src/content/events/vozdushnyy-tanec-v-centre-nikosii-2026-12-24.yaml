@@ -11,7 +11,6 @@ city: "Никосия"
 venue: "Макариу и Мнасиаду"
 summary: "Стефани покажет воздушный номер на пересечении двух улиц."
 end_time: "18:30"
-price: "Не указана"
 ticket_url: "https://www.nicosia.org.cy/CMSPages/GetFile.aspx?guid=27473518-6c85-407d-8be9-837c269c7b04#page=7"
 sources:
   - title: "Источник из таблицы афиши"

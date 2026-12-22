@@ -10,7 +10,6 @@ time: "20:30"
 city: "Никосия"
 venue: "Pantheon Cinema"
 summary: "Показ фильма о филадельфийском боксёре с Сильвестром Сталлоне."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/rocky-2026-12-22"
 sources:
   - title: "Источник из таблицы афиши"

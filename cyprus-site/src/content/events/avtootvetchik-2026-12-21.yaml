@@ -10,7 +10,6 @@ time: "20:30"
 city: "Никосия"
 venue: "Pantheon Cinema"
 summary: "Комедия Фабьен Годе о миме, который отвечает на звонки за знаменитого писателя. 102 минуты."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/%CE%B1%CF%85%CF%84%CF%8C%CE%BC%CE%B1%CF%84%CE%BF%CF%82-%CF%84%CE%B7%CE%BB%CE%B5%CF%86%CF%89%CE%BD%CE%B7%CF%84%CE%AE%CF%82-2026-12-21"
 sources:
   - title: "Источник из таблицы афиши"

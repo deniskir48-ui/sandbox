@@ -10,7 +10,6 @@ time: "20:00"
 city: "Лимассол"
 venue: "Catrinas"
 summary: "Рождественская вечеринка в старом городе Лимассола."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/leggo-x-catrinas-christmas-fiesta-in-limassol-2026-12-26"
 sources:
   - title: "Источник из таблицы афиши"

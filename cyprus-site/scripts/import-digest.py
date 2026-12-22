@@ -23,7 +23,7 @@
 (описание, адрес, цена, язык…) сохраняются (import-christmas.keep_manual). Подробности со страниц событий
 дописывает scripts/enrich-apply.py; карта «строка → файл» сохраняется рядом с таблицей (*.map.json).
 """
-import importlib.util, json, os, re, sys
+import datetime, importlib.util, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "src", "content", "events")
@@ -39,7 +39,7 @@ def load(name):
 week, xmas, afisha = load("import-week"), load("import-christmas"), load("import-afisha")
 q, slugify, link, parse_when = xmas.q, xmas.slugify, xmas.link, xmas.parse_when
 MARK = week.MARK
-SHEET, XMAS_SHEETS = "Все события", ("Рождество — полный список", "Рождество")
+SHEET, XMAS_SHEETS = "Все события", ("Рождество — полный список", "Рождество", "Праздники")
 # Колонка «Тип мероприятия» (с 30.11) → вид события на сайте; «Детям» решают правила по названию.
 TABLE_TYPES = {"Концерт": "concert", "Театр / шоу": "theatre", "Мастер-класс": "workshop", "Ярмарка / рынок": "festival",
                "Вечеринка": "party", "Встреча / лекция": "talk", "Кино / встреча": "cinema", "Выставка": "exhibition",
@@ -68,7 +68,66 @@ def table_type(label):
 
 
 LANGS = [("русск", "русский"), ("греч", "греческий"), ("англ", "английский"), ("нидерл", "нидерландский")]
-NO_PRICE = re.compile(r"не опубликован|не подтвержд|распродан|уточн|по условиям|по афише|^$", re.I)
+NO_PRICE = re.compile(r"не указан|не опубликован|не подтвержд|распродан|уточн|по условиям|по афише|^$", re.I)
+
+
+MON = xmas.MONTHS
+MON_FULL = {"янв": "января", "фев": "февраля", "мар": "марта", "апр": "апреля", "мая": "мая", "май": "мая", "июн": "июня", "июл": "июля",
+            "авг": "августа", "сен": "сентября", "окт": "октября", "ноя": "ноября", "дек": "декабря"}
+
+
+def all_dates(when, monday):
+    """Все даты из «Когда»: «28–30 дек, 2–3 янв · 17:00», «21–23 дек · …\\n24, 27 дек · …», «28 дек – 3 янв · …» (22.12).
+    Год — от понедельника недели: январь в декабрьской таблице — следующий год."""
+    out = set()
+
+    def day(d, mon):
+        y = monday.year + (1 if monday.month - MON[mon] > 6 else -1 if MON[mon] - monday.month > 6 else 0)
+        return datetime.date(y, MON[mon], int(d))
+    for line in when.split("\n"):
+        head = line.split("·")[0]
+        m = re.search(r"(\d{1,2})\s+([а-я]{3})\S*\s*[–-]\s*(\d{1,2})\s+([а-я]{3})", head)
+        if m and m.group(2) in MON and m.group(4) in MON:
+            a, b = day(m.group(1), m.group(2)), day(m.group(3), m.group(4))
+            while a <= b:
+                out.add(a)
+                a += datetime.timedelta(days=1)
+            head = head[:m.start()] + head[m.end():]
+        for m in re.finditer(r"((?:\d{1,2}(?:\s*[–-]\s*\d{1,2})?(?:\s*(?:,|и)\s*)?)+)\s+([а-я]{3})", head):
+            if m.group(2) in MON:
+                for a, b in re.findall(r"(\d{1,2})(?:\s*[–-]\s*(\d{1,2}))?", m.group(1)):
+                    out |= {day(d, m.group(2)) for d in range(int(a), int(b or a) + 1)}
+    return sorted(out)
+
+
+def schedule(when, monday):
+    """«Когда» → поля события: date, end_date, open_days (если есть пропуски), time/end_time, hours или sessions (22.12)."""
+    days = all_dates(when, monday)
+    if not days:
+        return None
+    lines = [l.strip() for l in when.split("\n") if l.strip()]
+    parts = [l.partition("·") for l in lines]
+    times = [p[2].strip() for p in parts]
+    e = {"date": days[0].isoformat(), "end_date": None, "time": None}
+    first = re.search(r"\d{1,2}:\d{2}", " ".join(times))
+    if len(days) == 1:
+        e["time"] = first.group(0).zfill(5) if first else None
+        one = re.fullmatch(r"(\d{1,2}:\d{2})\s*[–-]\s*(\d{1,2}:\d{2})", times[0]) if len(times) == 1 else None
+        if one:
+            e["end_time"] = one.group(2).zfill(5)
+        elif len(re.findall(r"\d{1,2}:\d{2}", " ".join(times))) > 1:
+            e["sessions"] = "; ".join(times)
+        return e
+    e["end_date"] = days[-1].isoformat()
+    gaps = (days[-1] - days[0]).days + 1 != len(days)
+    if gaps:
+        e["open_days"] = [d.isoformat() for d in days]
+    if gaps or len(lines) > 1:
+        full = lambda s: re.sub(r"(\d)\s+([а-я]{3})\b", lambda m: f"{m.group(1)} {MON_FULL.get(m.group(2), m.group(2))}", s.strip())
+        e["sessions"] = "; ".join(full(d) + (f", {t}" if t else "") for (d, _, _), t in zip(parts, times))
+    elif first:
+        e["hours"] = times[0]
+    return e
 
 
 def language_of(who):
@@ -124,6 +183,11 @@ def main():
         if v[L["title"]]:
             rows[str(row[0].row)] = ({k: v[i] for k, i in L.items()}, link(row[L["link"]]))
 
+    # Понедельник недели — из имени файла правок; карта прошлого импорта хранит адреса: при повторном импорте они не меняются.
+    monday = datetime.date.fromisoformat(re.search(r"\d{4}-\d{2}-\d{2}", os.path.basename(args[1])).group(0))
+    map_path = os.path.splitext(args[0])[0] + ".map.json"
+    known = json.load(open(map_path, encoding="utf-8")) if os.path.exists(map_path) else {}
+
     stats = {"создано": 0, "обновлено": 0, "сведено в другую карточку": 0, "не публикуется": 0, "не тронуто (ручной файл)": 0}
     mapping = {}
     for n, (v, url) in rows.items():
@@ -135,20 +199,18 @@ def main():
             continue
         pr, when, place, title, what, check, note = (v[k] for k in ("pr", "when", "place", "title", "what", "check", "note"))
         fix = sets.get(n, {})
-        start, end, time = parse_when(when, 2026)
+        sched = schedule(when, monday)
+        if not sched:
+            sys.exit(f"строка {n}: не разобрана дата «{when}»")
+        if "date" in fix or "end_date" in fix:  # даты заданы правкой — расписание из таблицы к ним не относится
+            sched = {"date": sched["date"], "end_date": sched["end_date"], "time": sched["time"]}
         city, _, venue = place.partition(" · ")
-        e = {"title": title, "date": start, "end_date": end if end and end != start else None, "time": time,
+        e = {"title": title, **sched,
              "city": city, "venue": venue if venue and not re.search(r"уточн|^(Limassol|Nicosia|Larnaca|Paphos|Lemesos)$", venue, re.I) else None,
              "summary": week.clean(what).replace("семейский", "семейный").replace("Семейский", "Семейный"),
              "priority": int(pr[0]) if pr[:1].isdigit() else 3, "display_title": None, "type": None,
              "price": None if NO_PRICE.search(v.get("price", "")) else v.get("price"),
              "language": language_of(v.get("who", ""))}
-        # «12:00–20:00» в одном дне → время окончания, у многодневных → часы работы (если в «Когда» один отрезок).
-        m = re.search(r"(\d{1,2}:\d{2})\s*[–-]\s*(\d{1,2}:\d{2})", when)
-        if m and ";" not in when and end in (None, start):
-            e["end_time"] = m.group(2).zfill(5)
-        elif m and ";" not in when:
-            e["hours"] = f"{m.group(1).zfill(5)}–{m.group(2).zfill(5)}"
         e.update(fix)
         url = fix.get("ticket_url") or url  # ссылка из таблицы не открывается — страница, по которой событие подтверждено
         if e["end_date"]:
@@ -163,7 +225,7 @@ def main():
         if christmas and etype == "festival" and kind == "christmas-other" and not re.search(r"фестивал|festival", e["title"], re.I):
             etype = best_type(e["title"], what, v.get("ttype"))
         etype = e["type"] or etype
-        slug = f"{slugify(e['title']) or slug_type}-{e['date']}"
+        slug = known.get(n, {}).get("id") or f"{slugify(e['title']) or slug_type}-{e['date']}"
         path = os.path.join(OUT, f"{slug}.yaml")
         existing = open(path, encoding="utf-8").read() if os.path.exists(path) else None
         if existing is not None and MARK not in existing:
@@ -187,14 +249,16 @@ def main():
         if christmas:
             lines.append(f"tags: [christmas, {kind}]")
         if existing:
-            lines = xmas.keep_manual(lines, existing)
+            # Расписание и цена всегда из таблицы и правок: старые значения не возвращаем.
+            stale = r"^(open_days|sessions|hours|end_time|price):.*\n" if existing.count("week-import") and n in known else r"(?!x)x"
+            lines = xmas.keep_manual(lines, re.sub(stale, "", existing, flags=re.M))
         stats["обновлено" if existing else "создано"] += 1
         mapping[n] = {"id": slug, "time": e["time"]}
         if not dry:
             with open(path, "w", encoding="utf-8") as f:
                 f.write("\n".join(l for l in lines if l is not None) + "\n")
     if not dry:
-        json.dump(mapping, open(os.path.splitext(args[0])[0] + ".map.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        json.dump(mapping, open(map_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(("[dry-run] " if dry else "") + "; ".join(f"{k}: {v}" for k, v in stats.items()))
 
 

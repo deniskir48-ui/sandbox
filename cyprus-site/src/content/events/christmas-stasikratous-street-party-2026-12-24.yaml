@@ -12,7 +12,6 @@ city: "Никосия"
 venue: "улица Стасикратус"
 summary: "Уличная вечеринка в сочельник в центре Никосии."
 end_time: "22:00"
-price: "Не указана"
 ticket_url: "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf"
 sources:
   - title: "Источник из таблицы афиши"

@@ -10,7 +10,6 @@ time: "21:00"
 city: "Никосия"
 venue: "Rock City"
 summary: "Вечер рок- и метал-хитов в баре Rock City."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/christmas-eve-rock-night-2026-12-24"
 sources:
   - title: "Источник из таблицы афиши"

@@ -7,11 +7,12 @@ status: published
 type: market
 priority: 2
 date: "2026-12-24"
-time: "16:00"
+end_date: "2026-12-27"
 city: "Паралимни"
 venue: "проспект Каппарис, у Just Italian"
 summary: "Уличная ярмарка с живой музыкой, диджеями, едой и занятиями для детей."
-price: "Не указана"
+open_days: ["2026-12-24", "2026-12-26", "2026-12-27"]
+sessions: "24 декабря, 16:00 (открытие); 26–27 декабря"
 ticket_url: "https://events.visitfamagusta.com.cy/events/kapparis-christmas-fair-2026/"
 sources:
   - title: "Источник из таблицы афиши"

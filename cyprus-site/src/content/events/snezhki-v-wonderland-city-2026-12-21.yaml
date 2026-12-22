@@ -7,11 +7,12 @@ status: published
 type: kids
 priority: 2
 date: "2026-12-21"
-end_date: "2026-12-24"
+end_date: "2026-12-27"
 city: "Нису"
 venue: "Wonderland City, район Никосии"
 summary: "В огороженном парке есть арена для игры в снежки и детские развлечения под присмотром."
-hours: "14:00–21:00"
+open_days: ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
+sessions: "21–24 декабря, 14:00–21:00; 26–27 декабря, 11:00–21:00"
 price: "дети €10, взрослые €5"
 ticket_url: "https://wonderlandcity.com.cy/christmas-village/"
 sources:

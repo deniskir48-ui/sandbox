@@ -10,7 +10,6 @@ time: "11:00"
 city: "Агрос"
 venue: "площадь Каурас"
 summary: "Утренняя детская программа с фокусником."
-price: "Не указана"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf#page=3"
 sources:
   - title: "Источник из таблицы афиши"

@@ -6,11 +6,12 @@ status: published
 type: festival
 priority: 4
 date: "2026-12-21"
-time: "11:30"
+end_date: "2026-12-24"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Ароматные сувениры из трав и семян лаванды в восточном зале школы."
-end_time: "13:00"
+open_days: ["2026-12-21", "2026-12-24"]
+sessions: "21 декабря, 11:30–13:00; 24 декабря, 15:00–17:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=15"
 sources:

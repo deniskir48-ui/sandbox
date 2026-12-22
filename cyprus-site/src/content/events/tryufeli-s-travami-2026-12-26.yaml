@@ -5,12 +5,13 @@ title: "Трюфели с травами"
 status: published
 type: workshop
 priority: 4
-date: "2026-12-26"
-time: "15:00"
+date: "2026-12-21"
+end_date: "2026-12-26"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Приготовление трюфелей из натуральных ингредиентов с добавлением трав."
-end_time: "16:30"
+open_days: ["2026-12-21", "2026-12-26"]
+sessions: "21, 26 декабря, 15:00–16:30"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=15"
 sources:

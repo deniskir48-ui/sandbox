@@ -11,7 +11,6 @@ city: "Какопетрия"
 venue: "тропа Ватерис"
 summary: "Двухчасовая прогулка с упражнениями для участников всех возрастов."
 end_time: "15:00"
-price: "Не указана"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=21"
 sources:
   - title: "Источник из таблицы афиши"

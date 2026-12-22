@@ -10,7 +10,6 @@ time: "21:00"
 city: "Ларнака"
 venue: "Ammos, пляж Маккензи"
 summary: "Праздничная вечеринка Blurry Nights на пляже с DJ Alex Soleas."
-price: "Не указана"
 ticket_url: "https://lima.events/en/events/5191"
 sources:
   - title: "Источник из таблицы афиши"

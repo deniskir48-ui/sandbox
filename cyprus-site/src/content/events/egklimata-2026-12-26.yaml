@@ -11,7 +11,7 @@ end_date: "2026-12-27"
 city: "Ларнака"
 venue: "Radisson Blu"
 summary: "Две вечеринки с греческой музыкой. В субботу играет DJ A. Chris, в воскресенье DJ Grout."
-price: "Не указана"
+hours: "20:00"
 ticket_url: "https://thepearcyprus.com/events/2026-12-26-egklimata-christmas-parties-radisson-larnaca/"
 sources:
   - title: "Источник из таблицы афиши"

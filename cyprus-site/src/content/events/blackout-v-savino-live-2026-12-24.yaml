@@ -10,7 +10,6 @@ time: "22:00"
 city: "Ларнака"
 venue: "Savino Live"
 summary: "Живой концерт регги в сочельник."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/blackout-live-in-larnaca-2026-12-24"
 sources:
   - title: "Источник из таблицы афиши"

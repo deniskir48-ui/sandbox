@@ -6,12 +6,11 @@ status: published
 type: talk
 priority: 4
 date: "2026-12-26"
-time: "12:00"
+end_date: "2026-12-27"
 city: "Фикарду"
 venue: "средневековая деревня, район Никосии"
 summary: "Знакомство детей с горным велосипедом вместе с Savvina MTB."
-end_time: "13:00"
-price: "Не указана"
+sessions: "26 декабря, 12:00–13:00 и 15:30–16:30; 27 декабря, 14:30"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=18"
 sources:
   - title: "Источник из таблицы афиши"

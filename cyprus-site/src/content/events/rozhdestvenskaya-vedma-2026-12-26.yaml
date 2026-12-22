@@ -6,10 +6,11 @@ status: published
 type: theatre
 priority: 4
 date: "2026-12-26"
-time: "16:30"
+end_date: "2026-12-27"
 city: "Никосия"
 venue: "WhereHaus 612"
 summary: "Труппа «Праксис» разыграет сказку Марилены Ахиллеос о дружбе и втором шансе."
+sessions: "26 декабря, 16:30; 27 декабря, 11:00 и 16:30"
 price: "€10"
 language: "греческий"
 ticket_url: "https://kids.cy/ru/events/the-christmas-witch-a-children-s-fairy-tale-by-marilena-achi-2026-12-19"

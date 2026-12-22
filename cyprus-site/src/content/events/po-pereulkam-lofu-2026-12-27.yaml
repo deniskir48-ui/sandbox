@@ -5,12 +5,13 @@ title: "По переулкам Лофу"
 status: published
 type: tour
 priority: 3
-date: "2026-12-27"
-time: "11:00"
+date: "2026-12-22"
+end_date: "2026-12-27"
 city: "Лофу"
 venue: "старт на площади Акиса Теодору"
 summary: "Часовая прогулка по узким улочкам с местным проводником."
-end_time: "12:00"
+open_days: ["2026-12-22", "2026-12-27"]
+sessions: "22, 27 декабря, 11:00–12:00"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
 sources:

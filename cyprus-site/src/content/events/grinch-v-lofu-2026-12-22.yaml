@@ -6,11 +6,12 @@ status: published
 type: cinema
 priority: 3
 date: "2026-12-22"
-time: "13:30"
+end_date: "2026-12-26"
 city: "Лофу"
 venue: "начальная школа, район Лимассола"
 summary: "Показы рождественского фильма в западном зале школы."
-end_time: "15:00"
+open_days: ["2026-12-22", "2026-12-24", "2026-12-26"]
+sessions: "22 декабря, 13:30–15:00; 24, 26 декабря, 13:00–14:30"
 price: "Бесплатно"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=16"
 sources:

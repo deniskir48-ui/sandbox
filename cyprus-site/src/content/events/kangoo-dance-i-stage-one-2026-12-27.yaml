@@ -11,7 +11,6 @@ city: "Никосия"
 venue: "площадь Элефтерия"
 summary: "В 17:00 начнутся танцы на пружинящих ботинках, в 18:00 выступит студия Stage One."
 end_time: "18:30"
-price: "Не указана"
 ticket_url: "https://www.nicosia.org.cy/CMSPages/GetFile.aspx?guid=27473518-6c85-407d-8be9-837c269c7b04#page=7"
 sources:
   - title: "Источник из таблицы афиши"

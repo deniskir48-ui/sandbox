@@ -6,12 +6,11 @@ status: published
 type: kids
 priority: 3
 date: "2026-12-21"
-end_date: "2026-12-24"
+end_date: "2026-12-27"
 city: "Пейя"
 venue: "Cap St Georges Square, район Пафоса"
 summary: "На площади рядом с отелем работают рождественский рынок и детская площадка с программой выступлений и диджей-сетами."
-hours: "14:00–18:00"
-price: "Не указана"
+sessions: "21–24 декабря, 14:00–18:00; 25–26 декабря, 14:00–20:00; 27 декабря, 12:00–20:00"
 ticket_url: "https://www.capstgeorges.com/christmas-is-coming-to-cap-st-georges-hotel-amp-resort-2/"
 sources:
   - title: "Источник из таблицы афиши"

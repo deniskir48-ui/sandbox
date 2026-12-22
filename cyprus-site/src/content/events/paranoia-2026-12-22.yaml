@@ -10,7 +10,6 @@ time: "20:00"
 city: "Лимассол"
 venue: "Kerasi Bar"
 summary: "Рождественская вечеринка с DJ Dinglis."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/%CE%BA%CE%B5%CF%81%CE%AC%CF%83%CE%B9-%CF%80%CE%B1%CF%81%CE%B1%CE%BD%CE%BF%CE%B9%CE%B1-%CF%87%CF%81%CE%B9%CF%83%CF%84%CE%BF%CF%85%CE%B3%CE%B5%CE%BD%CE%BD%CE%B9%CE%AC%CF%84%CE%B9%CE%BA%CE%BF-%CF%80%CE%AC%CF%81%CF%84%CE%B9-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CF%8C-2026-12-22"
 sources:
   - title: "Источник из таблицы афиши"

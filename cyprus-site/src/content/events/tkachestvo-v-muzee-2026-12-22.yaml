@@ -6,12 +6,12 @@ status: published
 type: workshop
 priority: 4
 date: "2026-12-22"
-end_date: "2026-12-23"
+end_date: "2026-12-26"
 city: "Статос – Агиос Фотиос"
 venue: "музей деревни"
 summary: "Местные мастерицы покажут традиционные приёмы работы за ткацким станком."
-hours: "11:00–13:00"
-price: "Не указана"
+open_days: ["2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+sessions: "22–23 декабря, 11:00–13:00; 25 декабря, 16:00–18:00; 26 декабря, 13:00–15:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=12"
 sources:
   - title: "Источник из таблицы афиши"

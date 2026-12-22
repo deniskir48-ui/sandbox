@@ -10,7 +10,6 @@ time: "20:00"
 city: "Никосия"
 venue: "Treladiko"
 summary: "Вечер, посвящённый репертуару греческого певца."
-price: "Не указана"
 ticket_url: "https://cyprusnow.app/event/%CE%B1%CF%86%CE%B9%CE%AD%CF%81%CF%89%CE%BC%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%B3%CE%B9%CF%8E%CF%81%CE%B3%CE%BF-%CE%BC%CE%B1%CE%B6%CF%89%CE%BD%CE%AC%CE%BA%CE%B7-%CF%83%CF%84%CE%BF-treladiko-2026-12-22"
 sources:
   - title: "Источник из таблицы афиши"

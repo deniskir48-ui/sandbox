@@ -6,12 +6,11 @@ status: published
 type: kids
 priority: 4
 date: "2026-12-25"
-time: "15:00"
+end_date: "2026-12-26"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
 summary: "Семейная мастерская по созданию узоров из природных материалов."
-end_time: "17:00"
-price: "Не указана"
+sessions: "25 декабря, 15:00–17:00; 26 декабря, 12:00–14:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=19"
 sources:
   - title: "Источник из таблицы афиши"
