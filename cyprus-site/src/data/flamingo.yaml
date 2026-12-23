@@ -10,7 +10,7 @@ sightings:
   - { date: "2026-12-13", ru: "Солёное озеро Акротири", en: "Akrotiri Salt Lake", n: "300+", url: "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" }
   - { date: "2026-11-22", ru: "Spiros Pool у аэропорта Ларнаки", en: "Spiros Pool by Larnaca Airport", n: "1500+", url: "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" }
   - { date: "2026-11-17", ru: "Солёное озеро Ларнаки", en: "Larnaca Salt Lake", n: "92", url: "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" }
-  - { date: "2026-11-15", ru: "Закаки, рядом с Lady's Mile", en: "Zakaki, near Lady's Mile", n: "250+", url: "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" }
+  - { date: "2026-11-15", ru: "Сток Закаки, рядом с Lady's Mile", en: "Zakaki run-off, near Lady's Mile", n: "250+", url: "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" }
   - { date: "2026-11-12", ru: "Солёное озеро Акротири", en: "Akrotiri Salt Lake", n: "1000+", url: "https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri" }
 spots:
   - id: tekke
@@ -43,36 +43,52 @@ spots:
     view: [34.8812, 33.6174]
     park: [34.88023, 33.61691]
     walk: 120
-  - id: trail
+  - id: pattichio
     region: larnaca
-    ru: { name: "Тропа и укрытие на северном берегу", tag: "Для прогулки",
-      text: "По городскому берегу озера идёт ровная тропа на 4 км, до акведука Камарес. На ней укрытие для наблюдения и лавочки.",
-      park: "Бесплатная асфальтовая стоянка у начала тропы. До лавочек около 400 метров, до укрытия около 600.",
+    ru: { name: "Парк Паттихио", tag: "С детьми и на закат",
+      text: "Городской парк на северном берегу озера. После реконструкции его открыли в августе 2026 года: появились две смотровые площадки над озером, круговой мост среди деревьев, площадка для детей и кафе.",
+      park: "Бесплатная асфальтовая стоянка в парке, до площадок 3 минуты пешком.",
       light: "Озеро отсюда к югу, поэтому днём снимать придётся против света. Зато красивые закаты.",
-      tips: ["Тропа не кольцевая: обратно возвращаетесь тем же путём.", "Дорога ровная, подойдёт для детей.", "Второй вход на тропу – у акведука Камарес."] }
-    en: { name: "Trail and bird hide on the north shore", tag: "For a walk",
-      text: "A flat 4 km trail follows the city side of the lake to the Kamares Aqueduct. It has a bird hide and benches.",
-      park: "Free paved car park near the start of the trail. About 400 metres to the benches and 600 to the hide.",
+      tips: ["Самое удобное место в Ларнаке: есть туалеты, дорожки подходят для коляски.", "Ещё 500 метров по берегу – и будет укрытие для наблюдения за птицами.", "Через парк идёт тропа вдоль озера, до акведука Камарес."] }
+    en: { name: "Pattichio Park", tag: "For children and sunsets",
+      text: "A city park on the north shore of the lake. It reopened in August 2026 after an upgrade with two viewing platforms over the lake, a circular bridge among the trees, a playground and a café.",
+      park: "Free paved car park in the park, 3 minutes’ walk to the platforms.",
       light: "The lake is to the south, so daytime photos are against the light. Sunsets are beautiful.",
-      tips: ["The trail is not a loop: you return the same way.", "The path is flat and fine for children.", "The other entrance is by the Kamares Aqueduct."] }
-    view: [34.90609, 33.62026]
+      tips: ["The most comfortable spot in Larnaca: there are toilets, and the paths suit a pushchair.", "Another 500 metres along the shore brings you to a bird hide.", "The lake trail runs through the park to the Kamares Aqueduct."] }
+    view: [34.90538, 33.62554]
     park: [34.90694, 33.62655]
-    walk: 580
+    walk: 200
+  - id: artemidos
+    region: larnaca
+    ru: { name: "Тропа с проспекта Артемидос", tag: "Утренний свет",
+      text: "Восточный берег озера, начало тропы на 4 км. Берег начинается у самой стоянки, мечеть видно на другой стороне.",
+      park: "Бесплатная грунтовая стоянка у начала тропы.",
+      light: "Лучше утром: смотрите на запад и солнце за спиной. На закате мечеть видна силуэтом.",
+      tips: ["Идите по тропе на север, в сторону парка Паттихио: берег рядом всю дорогу.", "Тропа не кольцевая: обратно возвращаетесь тем же путём.", "Рядом остановка автобуса Artemidos Ave. – Salt Lake."] }
+    en: { name: "Trail from Artemidos Avenue", tag: "Morning light",
+      text: "The east shore of the lake and the start of the 4 km trail. The shore begins right by the car park, with the mosque on the far side.",
+      park: "Free unpaved car park at the start of the trail.",
+      light: "Best in the morning: you look west with the sun behind you. At sunset the mosque is a silhouette.",
+      tips: ["Walk north towards Pattichio Park: the shore is close all the way.", "The trail is not a loop: you return the same way.", "The Artemidos Ave. – Salt Lake bus stop is nearby."] }
+    view: [34.89821, 33.62979]
+    park: [34.89560, 33.63082]
+    walk: 310
   - id: spiros
     region: larnaca
     ru: { name: "Спирос и Менеу, к югу от аэропорта", tag: "Больше всего птиц в ноябре",
       text: "Цепочка мелких озёр между аэропортом и морем. 22 ноября у Spiros Pool насчитали больше 1500 фламинго, когда на главном озере было меньше ста.",
       park: "Карман у дороги со стороны озера, напротив въезда в Yialos Village. Здесь встречается группа BirdLife Cyprus.",
       light: "Озеро лежит к северу от дороги, солнце не мешает.",
-      tips: ["Проверьте это место, если у мечети никого нет: до него минут 10–15 на машине.", "Удобств нет, смотрите с обочины. На солончак не заезжайте, машина завязнет.", "Рядом пляж Спирос, можно погулять у моря."] }
+      tips: ["Проверьте это место, если у мечети никого нет: до него минут 10–15 на машине.", "Удобств нет, смотрите с обочины. На солончак не заезжайте, машина завязнет.", "Сам Spiros Pool чуть дальше, в сторону пляжа. Есть ли там разрешённая стоянка, мы не проверяли.", "Вторая точка – озеро Сорос в Менеу, в километре отсюда. В сухую погоду оно мелеет.", "27 февраля в 9:00 отсюда начинается экскурсия BirdLife Cyprus по озёрам. Условия и запись – в календаре общества, ссылка внизу."] }
     en: { name: "Spiros and Meneou, south of the airport", tag: "Most birds in November",
       text: "A chain of shallow lakes between the airport and the sea. On 22 November more than 1,500 flamingos were counted at Spiros Pool, when the main lake had fewer than a hundred.",
       park: "Roadside space on the lake side, opposite the entrance to Yialos Village. BirdLife Cyprus groups meet here.",
       light: "The lake is north of the road, so the sun is not a problem.",
-      tips: ["Try here if there is nobody by the mosque: it is about 10–15 minutes by car.", "No facilities; watch from the roadside. Do not drive onto the salt flat, cars get stuck.", "Spiros Beach is next door for a walk by the sea."] }
+      tips: ["Try here if there is nobody by the mosque: it is about 10–15 minutes by car.", "No facilities; watch from the roadside. Do not drive onto the salt flat, cars get stuck.", "Spiros Pool itself is a little further, towards the beach. We have not checked whether parking is allowed there.", "A second spot is Soros lake in Meneou, a kilometre away. It gets shallow in dry weather.", "On 27 February at 9:00 a BirdLife Cyprus lakes walk starts here. See their calendar, linked below, for terms and booking."] }
     view: [34.84913, 33.62123]
     park: [34.84913, 33.62123]
     walk: 0
+    extra: { view: [34.84489, 33.61495], park: [34.84411, 33.61485], ru: "озеро Сорос в Менеу", en: "Soros lake in Meneou" }
   - id: oroklini
     region: larnaca
     ru: { name: "Озеро Ороклини", tag: "Удобно с детьми",
@@ -106,31 +122,31 @@ spots:
     walk: 70
   - id: cats
     region: limassol
-    ru: { name: "Берег у монастыря Святого Николая Кошачьего", tag: "Тихое место",
-      text: "Юго-восточный берег озера Акротири. От монастыря дорожка ведёт к смотровой точке у воды.",
-      park: "Бесплатная стоянка у монастыря, до точки около 700 метров пешком.",
+    ru: { name: "Тропа Куртели у «кошачьего» монастыря", tag: "Короткая прогулка",
+      text: "Юго-восточный берег озера Акротири. От монастыря Святого Николая лёгкая тропа ведёт к смотровой точке у озера.",
+      park: "Бесплатная стоянка у монастыря. Тропа начинается напротив его ворот, до точки 15–20 минут.",
       light: "Лучше утром: смотрите на запад и солнце за спиной.",
-      tips: ["Сюда стоит ехать, когда экоцентр закрыт: берег открыт всегда.", "Возьмите бинокль, птицы часто держатся на середине озера.", "В монастыре живут десятки кошек, детям понравится."] }
-    en: { name: "Shore by the Monastery of St Nicholas of the Cats", tag: "Quiet spot",
-      text: "The south-east shore of Akrotiri Salt Lake. A path leads from the monastery to a viewpoint by the water.",
-      park: "Free car park by the monastery, about 700 metres’ walk to the viewpoint.",
+      tips: ["Сюда стоит ехать, когда экоцентр закрыт: тропа открыта всегда.", "После дождя на тропе большие лужи. За знак конца тропы не ходите.", "Возьмите бинокль, птицы часто держатся на середине озера.", "В монастыре живут десятки кошек, детям понравится."] }
+    en: { name: "Kourteli Trail by the cat monastery", tag: "Short walk",
+      text: "The south-east shore of Akrotiri Salt Lake. An easy trail leads from the Monastery of St Nicholas of the Cats to a viewpoint by the lake.",
+      park: "Free car park by the monastery. The trail starts opposite its gates and takes 15–20 minutes to the viewpoint.",
       light: "Best in the morning: you look west with the sun behind you.",
-      tips: ["Come here when the environmental centre is closed: the shore is always open.", "Bring binoculars, the birds often stay in the middle of the lake.", "Dozens of cats live at the monastery; children love it."] }
+      tips: ["Come here when the environmental centre is closed: the trail is always open.", "Expect big puddles after rain. Do not go past the end-of-trail sign.", "Bring binoculars, the birds often stay in the middle of the lake.", "Dozens of cats live at the monastery; children love it."] }
     view: [34.60693, 32.98561]
     park: [34.60088, 32.98644]
     walk: 680
   - id: ladys-mile
     region: limassol
     ru: { name: "Lady's Mile и укрытие в Закаки", tag: "Ближе всего к Лимассолу",
-      text: "За пляжем Lady's Mile мелкие лагуны, фламинго кормятся прямо у дороги. 15 ноября в Закаки видели больше 250.",
+      text: "За пляжем Lady's Mile мелкие лагуны, фламинго кормятся прямо у дороги. 15 ноября у стока Закаки видели больше 250.",
       park: "У пляжа несколько бесплатных стоянок. У укрытия в Закаки своя асфальтовая, на пару машин.",
       light: "Лучше утром: лагуны к западу от дороги.",
-      tips: ["Медленно проедьте вдоль пляжа и смотрите в сторону от моря.", "Дорога грунтовая, после дождя бывают ямы и лужи.", "Из укрытия в Закаки часть вида закрывает тростник."] }
+      tips: ["Медленно проедьте вдоль пляжа и смотрите в сторону от моря.", "Дорога грунтовая, после дождя бывают ямы и лужи.", "Из укрытия в Закаки часть вида закрывает тростник, фламинго оттуда видны не всегда.", "Можно и пешком: тропа Lady's Mile, 4,3 км, начинается за футбольным стадионом."] }
     en: { name: "Lady’s Mile and the Zakaki hide", tag: "Closest to Limassol",
-      text: "Behind Lady’s Mile beach there are shallow lagoons where flamingos feed right by the road. On 15 November more than 250 were seen at Zakaki.",
+      text: "Behind Lady’s Mile beach there are shallow lagoons where flamingos feed right by the road. On 15 November more than 250 were seen at the Zakaki run-off.",
       park: "Several free parking areas by the beach. The Zakaki hide has its own small paved one.",
       light: "Best in the morning: the lagoons are west of the road.",
-      tips: ["Drive slowly along the beach and look away from the sea.", "The road is unpaved, with potholes and puddles after rain.", "Reeds block part of the view from the Zakaki hide."] }
+      tips: ["Drive slowly along the beach and look away from the sea.", "The road is unpaved, with potholes and puddles after rain.", "Reeds block part of the view from the Zakaki hide, and flamingos are not always visible from it.", "You can also walk: the 4.3 km Lady’s Mile trail starts behind the football stadium."] }
     view: [34.6215, 33.0040]
     park: [34.62100, 33.00566]
     walk: 160
@@ -139,12 +155,12 @@ spots:
     region: east
     ru: { name: "Озеро Паралимни", tag: "Только после дождей",
       text: "Мелкое озеро на краю города, ближайшее к Айя-Напе и Протарасу. Когда воды много, фламинго подходят близко к берегу. В сухую зиму озеро пустое.",
-      park: "Стоянка за супермаркетом Lidl на въезде в город. Оттуда вдоль озера идёт грунтовка.",
+      park: "Наблюдатели оставляют машину за магазином Super Action, рядом с Lidl, и идут вдоль озера. Разрешена ли там стоянка для гостей озера, мы не проверяли.",
       light: "Лучше утром: вы на восточном берегу и солнце за спиной.",
       tips: ["Сначала узнайте, есть ли вода: этой зимой сообщений о фламинго здесь мы не нашли.", "Укрытий и лавочек нет, смотрите с берега.", "Около 1 февраля BirdLife Cyprus обычно проводит здесь день наблюдения за птицами."] }
     en: { name: "Paralimni Lake", tag: "Only after rain",
       text: "A shallow lake on the edge of town, the closest to Ayia Napa and Protaras. When there is plenty of water the flamingos come near the shore. In a dry winter the lake is empty.",
-      park: "Car park behind the Lidl supermarket at the entrance to town. A dirt track runs along the lake from there.",
+      park: "Birdwatchers leave the car behind the Super Action store, next to Lidl, and walk along the lake. We have not checked whether lake visitors may park there.",
       light: "Best in the morning: you are on the east shore with the sun behind you.",
       tips: ["Check first whether there is water: we found no flamingo reports from here this winter.", "No hides or benches; watch from the shore.", "Around 1 February BirdLife Cyprus usually runs a birdwatching day here."] }
     view: [35.04292, 33.97067]
@@ -154,7 +170,10 @@ sources:
   - ["BirdLife Cyprus: фламинго", "BirdLife Cyprus: greater flamingo", "https://birdlifecyprus.org/greater-flamingo/"]
   - ["BirdLife Cyprus: свежие наблюдения", "BirdLife Cyprus: recent sightings", "https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/"]
   - ["Larnaka Region: фламинго и Солёное озеро", "Larnaka Region: flamingos and the Salt Lake", "https://larnakaregion.com/flamingos-salt-lake"]
+  - ["Cyprus Mail: парк Паттихио открыт", "Cyprus Mail: Pattichio Park opens", "https://cyprus-mail.com/2026/08/18/larnacas-upgraded-pattichio-park-opens-to-the-public"]
+  - ["Visit Akrotiri: тропы", "Visit Akrotiri: trails", "https://visitakrotiri.cy/plan-your-visit/walking/"]
   - ["Visit Akrotiri: экоцентр", "Visit Akrotiri: environmental centre", "https://visitakrotiri.cy/plan-your-visit/akrotiri-environmental-education-centre-aeec/"]
   - ["Cyprus Mail, 12.11.2026", "Cyprus Mail, 12 November 2026", "https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri"]
+  - ["BirdLife Cyprus: календарь экскурсий", "BirdLife Cyprus: events calendar", "https://birdlifecyprus.org/events/"]
   - ["Birdingplaces: Паралимни", "Birdingplaces: Paralimni Lake", "https://www.birdingplaces.eu/en/birdingplaces/cyprus/paralimni-lake"]
   - ["Birdingplaces: Ороклини", "Birdingplaces: Voroklini Lake", "https://www.birdingplaces.eu/en/birdingplaces/cyprus/voroklini-lake"]
