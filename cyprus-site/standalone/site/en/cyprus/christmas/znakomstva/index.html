@@ -599,7 +599,7 @@
       setTb(); window.addEventListener('resize', setTb);
       if (bar) { var onScroll = function () { bar.classList.toggle('stuck', window.scrollY > 4); if (fbar) fbar.classList.toggle('stuck', fbar.getBoundingClientRect().top <= bar.offsetHeight + 1 && window.scrollY > 4); }; window.addEventListener('scroll', onScroll, { passive: true }); onScroll(); }
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
-      all('.xbanner').forEach(function (b) { if (b.dataset.until < today) b.hidden = true; });
+      all('.xbanner').forEach(function (b) { b.hidden = b.dataset.until < today || (b.dataset.from || '') > today; });
       all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
       var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
       var nowHM = function () {

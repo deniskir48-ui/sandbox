@@ -608,7 +608,7 @@
       if (bar) { var onScroll = function () { bar.classList.toggle('stuck', window.scrollY > 4); if (fbar) fbar.classList.toggle('stuck', fbar.getBoundingClientRect().top <= bar.offsetHeight + 1 && window.scrollY > 4); }; window.addEventListener('scroll', onScroll, { passive: true }); onScroll(); }
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
       // Прошедшее убираем; баннер Рождества – до конца сезона.
-      all('.xbanner').forEach(function (b) { if (b.dataset.until < today) b.hidden = true; });
+      all('.xbanner').forEach(function (b) { b.hidden = b.dataset.until < today || (b.dataset.from || '') > today; });
       all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
       // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет – через 2 часа после начала.
       // Через полночь (23:00–02:00) не убираем до конца дня.

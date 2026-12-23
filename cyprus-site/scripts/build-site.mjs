@@ -225,7 +225,9 @@ const dayEnd = (e) => {
 // и без карты сайта: Google не индексирует сотни коротких страниц на пару дней, а они тянут вниз остальной сайт.
 // Концерт в нескольких городах (DEC-W145): запись на каждый день, а страница одна, у последней даты; остальные ведут на неё через page_of.
 const pageOf = (e) => e.page_of ?? (hasPage(e) ? e.id.slice(2) : null);
-const hasPage = (e) => !e.page_of && ((e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7));
+// Событие, у которого уже есть своя страница на сайте (Крещение, DEC-W146): page – её адрес, отдельная страница события не нужна.
+const pathOf = (e, en) => (e.page ? `${en ? '/en' : ''}${e.page}` : pageOf(e) ? `${en ? '/en' : ''}/cyprus/afisha/${pageOf(e)}/` : null);
+const hasPage = (e) => !e.page_of && !e.page && ((e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7));
 const isPick = (e) => (e.priority ?? 3) === 1 && !(isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 // Метки на плитке (как «бесплатно» и «сегодня» на больших афишах): только когда это прямо сказано в данных события.
 const isFree = (e) => (e._ru ? isFree(e._ru) : e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
@@ -251,7 +253,7 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
-    description: (e.summary ?? e.description ?? '').slice(0, 160), url: pageOf(e) ? `${SITE_URL}/cyprus/afisha/${pageOf(e)}/` : `${SITE_URL}${cfg.path}#${e.id}`,
+    description: (e.summary ?? e.description ?? '').slice(0, 160), url: pathOf(e) ? `${SITE_URL}${pathOf(e)}` : `${SITE_URL}${cfg.path}#${e.id}`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
     image: [`${SITE_URL}${cfg.path}og.png`],
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
@@ -290,6 +292,9 @@ const xdaysBanner = () => (XDAYS?.length ? `  <a class="xbanner xdays" href="${X
 // Новый год 2027 (DEC-W138): страница и плашки до 1 января.
 const { buildNewYear, NY_PATH, NY_UNTIL, NY_N } = await import('./build-newyear.mjs');
 const nyBanner = (en, cls = 'xbanner ') => `<a class="${cls}ny" href="${en ? '/en' : ''}${NY_PATH}" data-until="${NY_UNTIL}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'New Year’s Eve: where to go' : 'Новый год: куда пойти'}</b><small>${en ? `Free fireworks, dinners with children’s prices and parties: ${NY_N} options` : `Бесплатные салюты, ужины с детскими ценами, вечеринки: ${NY_N} ${NY_N % 10 === 1 && NY_N % 100 !== 11 ? 'вариант' : NY_N % 10 >= 2 && NY_N % 10 <= 4 && (NY_N % 100 < 12 || NY_N % 100 > 14) ? 'варианта' : 'вариантов'}`}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+// «Крещение 6 января» (DEC-W146): в «Рождестве» плашка видна сразу, на главной и афише – с 30 декабря (data-from), до праздника.
+const { buildEpiphany, EPI_PATH, EPI_UNTIL, EPI_N } = await import('./build-epiphany.mjs');
+const epiBanner = (en, cls = 'xbanner ', from = '') => `<a class="${cls}epi" href="${en ? '/en' : ''}${EPI_PATH}"${from ? ` data-from="${from}" hidden` : ''} data-until="${EPI_UNTIL}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'Epiphany, 6 January: cross diving' : 'Крещение, 6 января: крест в море'}</b><small>${en ? `Where to watch: ${EPI_N} places, times and parking` : `Где посмотреть: ${EPI_N} мест, время и парковка`}</small></span><span class="go" aria-hidden="true">→</span></a>\n`, EPI_FROM = '2026-12-30';
 const { buildConcerts, loadConcerts, CONCERTS_PATH: BIG_PATH } = await import('./build-concerts.mjs');
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
 const BIG_N = BIG.length ? loadConcerts(BIG).list.length : 0; // все концерты страницы, не только со своей страницей в афише
@@ -299,7 +304,7 @@ const bigBanner = (artifact) => {
   return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 };
 const XMAS = {
-  top: (artifact) => (artifact ? '' : xdaysBanner() + nyBanner(false) + truckBanner(false)) + datingBanner(artifact),
+  top: (artifact) => (artifact ? '' : xdaysBanner() + nyBanner(false) + epiBanner(false) + truckBanner(false)) + datingBanner(artifact),
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
   title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
@@ -333,7 +338,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : xdaysBanner() + nyBanner(false) + truckBanner(false) + campsBanner()) + bigBanner(artifact);
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : xdaysBanner() + nyBanner(false) + epiBanner(false, 'xbanner ', EPI_FROM) + truckBanner(false) + campsBanner()) + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -483,7 +488,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${dayEnd(e) ? ` data-et="${dayEnd(e)}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
   const tagsOf = (e) => (isFree(e) || isRu(e) ? `<span class="ev-tags">${isFree(e) ? '<span class="tag free">Бесплатно</span>' : ''}${isRu(e) ? '<span class="tag ru">На русском</span>' : ''}</span>` : '');
   // Плитка ведёт на страницу события, если она есть (DEC-W108): в коде страницы прямые ссылки для поисковиков; клик скрипт перехватывает и открывает карточку, как раньше.
-  const evHref = (e) => (!artifact && pageOf(e) ? `/cyprus/afisha/${pageOf(e)}/` : `#${e.id}`);
+  const evHref = (e) => (!artifact && pathOf(e) ? pathOf(e) : `#${e.id}`);
   const card = (e) => `
         <li ${attrs(e)}>
           <a class="ev" href="${evHref(e)}" data-id="${e.id}">
@@ -509,7 +514,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
   // Данные для карточки события — только публичные поля.
   const detail = Object.fromEntries(list.map((e) => [e.id, {
-    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ...(pageOf(e) ? [['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${pageOf(e)}/`]] : [])],
+    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ...(pathOf(e) ? [['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}${pathOf(e)}`]] : [])],
     // Подробное описание из источников (description), если есть; иначе — строка из таблицы.
     summary: e.description ?? e.summary ?? '', map: mapUrl(e),
     start: e.date, end: e.end_date ?? e.date, park: (e.tags ?? []).includes('christmas-parks'),
@@ -867,7 +872,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       if (bar) { var onScroll = function () { bar.classList.toggle('stuck', window.scrollY > 4); if (fbar) fbar.classList.toggle('stuck', fbar.getBoundingClientRect().top <= bar.offsetHeight + 1 && window.scrollY > 4); }; window.addEventListener('scroll', onScroll, { passive: true }); onScroll(); }
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
       // Прошедшее убираем; баннер Рождества — до конца сезона.
-      all('.xbanner').forEach(function (b) { if (b.dataset.until < today) b.hidden = true; });
+      all('.xbanner').forEach(function (b) { b.hidden = b.dataset.until < today || (b.dataset.from || '') > today; });
       all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
       // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет — через 2 часа после начала.
       // Через полночь (23:00–02:00) не убираем до конца дня.
@@ -1424,7 +1429,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     </section>
 
     <section class="hsec hban" aria-label="Сезон">
-      ${nyBanner(false, '')}      <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${nyBanner(false, '')}      ${epiBanner(false, '', EPI_FROM)}      <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
       ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG_N > 3 ? ` и ещё ${BIG_N - 3} ${plural(BIG_N - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${campsLive ? `<a class="camps" href="${campsLive.path}" data-until="${campsLive.until}">${svg('kids')}<span><b>Детские лагеря на каникулах</b><small>${campsLive.nDay} дневных программ и ${campsLive.nNight} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
@@ -1447,7 +1452,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
   var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
   document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
-  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today; });
+  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today || (a.dataset.from || '') > today; });
 })();</script>
 </body>
 </html>
@@ -1481,7 +1486,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">This week’s highlights</h2><a href="/en/cyprus/afisha/">All events →</a></div>
       <ul class="hpicks" id="hp">${enPicks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pageOf(e) ? `/en/cyprus/afisha/${pageOf(e)}/` : '/en/cyprus/afisha/'}">
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e, true) ? pathOf(e, true) : '/en/cyprus/afisha/'}">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(EV_TYPE_EN[e.type] ?? 'Event')}</span>
           <b>${esc(e.en.title)}</b>
           <span class="w">${esc(dShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(evCityEn(e))}</span>
@@ -1491,7 +1496,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     </section>
 
     <section class="hsec hban" aria-label="Season">
-      ${nyBanner(true, '')}      <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${nyBanner(true, '')}      ${epiBanner(true, '', EPI_FROM)}      <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
       ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG_N > 3 ? ` and ${BIG_N - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${enCamps ? `<a class="camps" href="${enCamps.path}" data-until="${enCamps.until}">${svg('kids')}<span><b>Kids’ camps over the holidays</b><small>${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="/en${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Meet people this Christmas</b><small>Dates, singles parties and meetups you can go to on your own</small></span><span class="go" aria-hidden="true">→</span></a>
@@ -1513,7 +1518,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
   var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
   document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
-  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today; });
+  document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today || (a.dataset.from || '') > today; });
 })();</script>
 </body>
 </html>
@@ -1699,7 +1704,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     // по умолчанию главное и интересное (приоритет 1–2), остальное по кнопке «Show all».
     const REG_EN = { 'Никосия': 'Nicosia', 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Пафос': 'Paphos', 'Айя-Напа и Протарас': 'Ayia Napa and Protaras', 'Троодос': 'Troodos', 'Северный Кипр': 'Northern Cyprus', 'Онлайн': 'Online' };
     const COL_EN = { deti: 'For kids', music: 'Concerts and music', stage: 'Theatre, cinema and stand-up', expo: 'Exhibitions', party: 'Parties and clubs', learn: 'Workshops', active: 'Sport and outdoors', tours: 'Tours and walks', food: 'Food and wine', markets: 'Fairs and markets', talks: 'Talks and meetups' };
-    const hrefOf = (e) => (pageOf(e) ? `${EP}${pageOf(e)}/` : (linkRow(e)?.[2] ?? null));
+    const hrefOf = (e) => (pathOf(e, true) ?? linkRow(e)?.[2] ?? null);
     const item = (e) => { const h = hrefOf(e), ext = h && /^https?:/.test(h), regs = regionsOfEvent(e).map((r) => REG.regions.indexOf(r)).filter((x) => x >= 0);
       return `<li data-end="${e.end_date ?? e.date}" data-p="${e.priority ?? 3}" data-r="${regs.join(' ')}" data-c="${collectionsOf(e).join(' ')}"${(e.priority ?? 3) > 2 ? ' hidden' : ''}>${h ? `<a href="${esc(h)}"${ext ? ' target="_blank" rel="noopener"' : ''}>` : '<div class="na">'}<small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}${ext ? ' ↗' : ''}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span>${e.en.text ? `<em>${esc(e.en.text.length > 140 ? `${e.en.text.slice(0, 140).replace(/\s+\S*$/, '')}…` : e.en.text)}</em>` : ''}${h ? '</a>' : '</div>'}</li>`; };
     const listPage = ({ path: lp, title, description, h1, lead, events, layers = true }) => {
@@ -1765,7 +1770,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Where to go in Cyprus: concerts, shows, exhibitions, events for kids and festivals in the coming days. Dates, prices, venues and a map.',
       kicker: "What's happening", h1: "What's on <em>in&nbsp;Cyprus</em>", events: pick(AFISHA.events), kinds: GROUPS.map((g) => ({ ...g, label: GROUPS_EN[g.t] })),
       typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
-      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + nyBanner(true) + truckBanner(true) : '')
+      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + nyBanner(true) + epiBanner(true, 'xbanner ', EPI_FROM) + truckBanner(true) : '')
         + (enCamps ? xban('camps', enCamps.path, svg('kids'), 'Kids’ camps over the holidays', `${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January`, enCamps.until) : '')
         + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG_N - 3} more concerts`, lastDay(BIG)) : ''); } };
     const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
@@ -1773,7 +1778,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
       kicker: '2026–2027 season', h1: 'Christmas <em>in&nbsp;Cyprus</em>', events: pick(XMAS.events), kinds: XMAS.kinds.map((k) => ({ ...k, label: XK_EN[k.t][0] })),
       typeOf: (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_EN[e.type] ?? 'Festive event' : XK_EN[xmasKind(e)[0]][full ? 2 : 1]),
-      extra: () => xmasExtra(true, esc), jump: XMAS_JUMP(true), top: () => nyBanner(true) + truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
+      extra: () => xmasExtra(true, esc), jump: XMAS_JUMP(true), top: () => nyBanner(true) + epiBanner(true) + truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
     const EN_DT = { ...DATING, path: `/en${DATING.path}`, nav: 'Meet people this Christmas', tab: 'Christmas', navAs: EN_XM, artifactUrl: null,
       title: 'Meet people this Christmas in Cyprus 2026: dates, parties and new friends', ogTitle: 'Meet people this Christmas in Cyprus 2026',
       description: 'Where to go on your own in Cyprus at Christmas and in early January: singles parties, an expat table, dance nights and hikes. Dates, prices and booking.',
@@ -1832,6 +1837,10 @@ if (BIG.length) {
   const n = buildNewYear({ ...kit, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })) });
   buildNewYear({ ...kit, nav: EN_NAV, lang: 'en' });
   console.log(`site${NY_PATH}: ${n} вариантов (RU и EN)`);
+  const ek = { ...kit, hasEv: (id) => ALL.concat(PAST).some((e) => e.id.slice(2) === id && hasPage(e)) && EV_EN.has(id) };
+  buildEpiphany({ ...ek, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })) });
+  buildEpiphany({ ...ek, nav: EN_NAV, lang: 'en' });
+  console.log(`site${EPI_PATH}: ${EPI_N} мест (RU и EN)`);
 }
 // noindex (DEC-W125): метка в <head> у страниц из NOINDEX.
 for (const p of NOINDEX) { const f = path.join(SITE_DIR, p, 'index.html'); if (fs.existsSync(f)) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${NOINDEX_META}`)); }

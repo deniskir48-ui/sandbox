@@ -1,0 +1,16 @@
+# Крещение (DEC-W146): в афише одна запись, подробности на странице /cyprus/christmas/kreshchenie/ (page). Время по городам – src/data/epiphany.yaml.
+title: "Крещение: крест бросают в море"
+status: published
+type: festival
+priority: 2
+page: /cyprus/christmas/kreshchenie/
+date: "2027-01-06"
+city: "Лимассол, Ларнака, Пафос, Айя-Напа, Никосия"
+venue: "гавани, пляжи и озёра"
+price: "бесплатно"
+summary: "Священники бросают крест в воду, а пловцы ныряют за ним. Обычно всё начинается между 10:00 и 11:00, время по городам на странице праздника."
+info_url: "https://citycompas.com/cyprus/christmas/kreshchenie/"
+sources:
+  - title: "Check In Cyprus: 21 церемония в 2026 году"
+    url: "https://www.checkincyprus.com/article/84461/theophaneia-sten-kupro-oi-21-teletes-agiasmou-ton-udaton/"
+tags: [christmas, christmas-other]
