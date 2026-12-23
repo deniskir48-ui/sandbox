@@ -18,7 +18,7 @@ age: обычно 23–70 лет
 licence: не указано
 no_credit_card: да
 payment: кредитная карта или наличные при получении
-deposit: не опубликован
+deposit: без депозита
 north: не указано
 features: Один дополнительный водитель и первое кресло бесплатно.
 verified: 30.11–01.12.2026
@@ -31,5 +31,6 @@ city_codes:
 - paphos
 term: day
 term_label: От дня
-deposit_flag: ''
+deposit_flag: 'no'
 checked: false
+keep_manual: true

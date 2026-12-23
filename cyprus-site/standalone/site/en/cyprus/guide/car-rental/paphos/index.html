@@ -177,6 +177,12 @@
     .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
     .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 
+    .sec p, .sec ul { margin: 10px 0 0; } .sec ul { padding-left: 20px; } .sec li { margin: 6px 0; } .sec a { color: var(--patina); text-underline-offset: 3px; }
+    .ptab { width: 100%; border-collapse: collapse; margin: 12px 0 0; font-variant-numeric: tabular-nums; } .ptab th, .ptab td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .ptab th { color: var(--muted); font-size: .85rem; font-weight: 600; } .ptab .pr { font-weight: 600; } .jump { margin: 12px 0 0; } .jump a { color: var(--patina); text-underline-offset: 3px; font-weight: 600; }
+    .slist .prc { display: block; font-weight: 600; margin-top: 4px; }
+    .sec[id] { scroll-margin-top: 80px; } .fees td:first-child { width: 40%; color: var(--muted); } .tw { overflow-x: auto; }
+    @media (max-width: 640px) { .ptab { font-size: .92rem; } .ptab th, .ptab td { padding-right: 8px; } }
     /* Аренда авто: тип справа в строке названия, группы фактов в карточке. */
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; }
@@ -218,6 +224,7 @@
     <p class="crumb"><a href="/en/cyprus/guide/">Guide</a> · Cars</p>
     <h1>Car rental in Paphos</h1>
     <p class="lead">Rental companies, car sharing and aggregators across Cyprus. Each card shows where to pick up the car, the minimum age, whether you need a credit card, the deposit and whether you can drive to the north. With links to the companies’ own websites and terms.</p>
+    
     <div class="chips" role="group" aria-label="City">
       <button class="chip" type="button" data-city="" aria-pressed="true">All <small>68</small></button>
       <button class="chip" type="button" data-city="limassol" aria-pressed="false">Limassol <small>35</small></button>
@@ -252,7 +259,7 @@
         <span class="tm"><span class="pill" title="Minimum rental period">From one day</span></span>
         <span class="kd">Local company</span>
       </a></li>
-      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="/en/cyprus/guide/car-rental/a-and-g-neophytou/">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="no"><a href="/en/cyprus/guide/car-rental/a-and-g-neophytou/">
         <span class="nm"><b>A&amp;G Neophytou</b></span>
         <span class="ct" title="Paphos, delivery across Cyprus">Paphos · delivery</span>
         <span class="tm"><span class="pill" title="Minimum rental period">From one day</span></span>
@@ -264,7 +271,7 @@
         <span class="tm"><span class="pill" title="Minimum rental period">From one day</span></span>
         <span class="kd">Local company</span>
       </a></li>
-      <li data-city="limassol" data-kind="local" data-term="day" data-dep=""><a href="/en/cyprus/guide/car-rental/aida-rent-a-car/">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="/en/cyprus/guide/car-rental/aida-rent-a-car/">
         <span class="nm"><b>AIDA Rent-a-Car</b></span>
         <span class="ct" title="Limassol">Limassol</span>
         <span class="tm"><span class="pill" title="Minimum rental period">From one day</span></span>
@@ -366,7 +373,7 @@
         <span class="tm"><span class="pill" title="Minimum rental period">From one day</span></span>
         <span class="kd">Local company</span>
       </a></li>
-      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="/en/cyprus/guide/car-rental/houlos-car-rental/">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="no"><a href="/en/cyprus/guide/car-rental/houlos-car-rental/">
         <span class="nm"><b>Houlos Car Rental</b></span>
         <span class="ct" title="Paphos, Coral Bay, delivery across Cyprus">Paphos, Coral Bay · delivery</span>
         <span class="tm"><span class="pill" title="Minimum rental period">From 3 days</span></span>
@@ -644,6 +651,7 @@
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>No rental companies match. Try removing one of the filters.</p>
+    
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">What to check before booking</h2>
       <p><b>Card and deposit.</b> In the cards, the deposit means a security deposit, not the insurance excess; where an excess is given, it is marked. Many chains block the deposit only on the main driver’s credit card. Some local companies accept a debit card or cash.</p>

@@ -5,7 +5,7 @@ type: Местный прокат
 cities: Пафос, Корал-Бэй, доставка по Кипру
 office: Nikolaou Ellina 43, Emba 8250, Paphos; второй офис в Корал-Бэй
 airports: Пафос (бесплатно), Ларнака (платно)
-delivery: бесплатно Пафос, Корал-Бэй, Пейя, Полис, Лачи; Лимассол 30 евро, Ларнака и Никосия 50 евро, восток 70 евро
+delivery: бесплатно в районе Пафоса; Полис и Лачи 20 евро, Лимассол 25, аэропорт Ларнаки 30, Ларнака 35, Никосия и Айя-Напа 70 евро
 phone: +357 99 359 213
 messengers: WhatsApp +357 99 359 213
 email: contact@carrentalcyprus.co.uk
@@ -18,7 +18,7 @@ age: обычно от 25 лет; младше при стаже от 3 лет
 licence: не указано
 no_credit_card: да
 payment: 'при доставке: Visa, Mastercard, наличные (евро, фунты, доллары), Revolut'
-deposit: не указан
+deposit: без депозита
 north: не указано
 features: Второй водитель и кресла включены.
 verified: 30.11–01.12.2026
@@ -32,5 +32,6 @@ city_codes:
 - paphos
 term: day
 term_label: От 3 дней
-deposit_flag: ''
+deposit_flag: 'no'
 checked: false
+keep_manual: true

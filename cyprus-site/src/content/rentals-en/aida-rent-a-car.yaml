@@ -5,15 +5,17 @@ delivery: not stated
 phone: +357 25 321 115
 messengers: not stated
 email: not stated
-day: yes
-week: yes
-month: not stated
+day: 'yes'
+week: 'yes'
+month: up to 28 days
 long_term: not stated
 age: 25–70 years (per the booking form)
 licence: not stated
-no_credit_card: not stated
-payment: not stated
-deposit: not stated
+no_credit_card: no, a credit card in the main driver’s name is required
+payment: card
+deposit: equals the excess; €0 with the Chillax Pack
 north: not stated
 sources:
 - https://aida.rentals/
+- https://aida.rentals/faq
+- https://aida.rentals/terms

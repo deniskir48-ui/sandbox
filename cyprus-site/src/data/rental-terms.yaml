@@ -1,0 +1,1922 @@
+# Аренда авто: доплаты, франшиза, цены и «Полезно знать» по сайтам прокатов (DEC-W132). Отдельно от src/content/rentals, чтобы импорт таблицы их не стирал.
+checked: "2026-12-23"
+items:
+  7777-rent-a-car:
+    summary:
+      ru: Прокат с офисами в Ларнаке и Пафосе. Можно без кредитки, но водителям до 25 и после 70 лет придётся доплатить.
+      en: A company with offices in Larnaca and Paphos. No credit card needed, but drivers under 26 and over 70 pay extra.
+    km:
+      ru: без лимита при аренде до 30 дней
+      en: unlimited for rentals up to 30 days
+    cancel:
+      ru: за 3 дня и раньше вернут всё, позже половину, меньше чем за сутки ничего
+      en: full refund up to 3 days before, then half, nothing within 24 hours
+    fees:
+      driver2:
+        ru: €5 в день
+        en: €5 per day
+      seat:
+        ru: €5 в день
+        en: €5 per day
+      young:
+        ru: '21–25 лет: €10 в день, минимум €30'
+        en: 'ages 21–25: €10 per day, minimum €30'
+      senior:
+        ru: '71–75 лет: €10 в день, минимум €30'
+        en: 'ages 71–75: €10 per day, minimum €30'
+      night:
+        ru: €20
+        en: €20
+    notes:
+      ru:
+      - За выезд на бездорожье или на север штраф €500, за курение в машине €150.
+      - 'Депозит могут возвращать до 30 дней: зависит от банка.'
+      en:
+      - The penalty for driving off-road or to the north is €500; for smoking in the car, €150.
+      - The deposit can take up to 30 days to come back, depending on your bank.
+  a-and-g-neophytou:
+    summary:
+      ru: Прокат в Като Пафосе без депозита и кредитной карты. Платите при получении машины.
+      en: A Kato Paphos company with no deposit and no credit card. You pay when you collect the car.
+    excess:
+      ru: €0, но до €500 при нарушении условий
+      en: €0, but up to €500 if you break the terms
+    fuel:
+      ru: берёте с половиной бака, возвращаете пустым
+      en: half a tank at pick-up, return it empty
+    cancel:
+      ru: бесплатно за 14 дней
+      en: free up to 14 days before
+    fees:
+      driver2:
+        ru: первый бесплатно, следующие €3 в день
+        en: first free, then €3 per day
+      seat:
+        ru: первое бесплатно, следующие €3 в день
+        en: first free, then €3 per day
+      young:
+        ru: 'моложе 23 лет со стажем от 2 лет: €10'
+        en: 'under 23 with 2+ years of driving: €10'
+      airport:
+        ru: Пафос и Ларнака бесплатно
+        en: Paphos and Larnaca free
+    notes:
+      ru:
+      - 'На главной обещают нулевую франшизу, но в условиях есть исключения: за бездорожье или нарушение договора платите до €500.'
+      en:
+      - 'The home page promises zero excess, but the terms have exceptions: up to €500 for off-road driving or breaking the rental agreement.'
+  aida-rent-a-car:
+    summary:
+      ru: 'Прокат в Лимассоле для аренды до 28 дней. Нужна кредитная карта: на ней блокируют сумму франшизы.'
+      en: 'A Limassol company for rentals of up to 28 days. You need a credit card: the excess is blocked on it.'
+    cancel:
+      ru: бесплатно раньше чем за 24 часа
+      en: free more than 24 hours before
+    notes:
+      ru:
+      - Пакет Chillax Pack снижает франшизу до нуля, и тогда депозит не нужен.
+      - Размер франшизы видно при бронировании, до оплаты.
+      en:
+      - The Chillax Pack brings the excess down to zero, and then no deposit is needed.
+      - The excess is shown during booking, before you pay.
+  andros-car-rental:
+    summary:
+      ru: Прокат в Айя-Напе и Протарасе с машинами на автомате. Удобно, если живёте на востоке острова.
+      en: An Ayia Napa and Protaras company with automatic cars. Handy if you stay in the east of the island.
+    excess:
+      ru: зависит от класса машины
+      en: depends on the car class
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: платно, цена при бронировании
+        en: for a fee, shown when booking
+      fine:
+        ru: €25 + НДС
+        en: €25 + VAT
+    notes:
+      ru:
+      - Страховка не покрывает шины, колёса и днище.
+      en:
+      - The insurance does not cover tyres, wheels and the underside.
+  anemayia:
+    summary:
+      ru: Прокат в Ларнаке, где можно взять и машину, и мотоцикл. Детское кресло бесплатно, если заказать заранее.
+      en: A Larnaca company that rents both cars and motorbikes. Child seats are free if ordered in advance.
+    excess:
+      ru: €300–900 по классу машины
+      en: €300–900 depending on the class
+    cancel:
+      ru: деньги не возвращают
+      en: no refund
+    fees:
+      driver2:
+        ru: €3 в день
+        en: €3 per day
+      seat:
+        ru: бесплатно по предзаказу
+        en: free if pre-ordered
+      glass:
+        ru: €2 в день (шины и лобовое стекло)
+        en: €2 per day (tyres and windscreen)
+    notes:
+      ru:
+      - Обычно сдают от двух дней, один день стоит дороже.
+      en:
+      - The usual minimum is two days; one day costs more.
+  arenda-cyprus:
+    summary:
+      ru: Прокат в центре Пафоса с сайтом на русском. С полной страховкой депозит не нужен.
+      en: A central Paphos company with a Russian-language website. With full insurance there is no deposit.
+    cancel:
+      ru: за 30 дней вернут всё, позже половину, меньше чем за 7 дней ничего
+      en: full refund up to 30 days before, then half, nothing within 7 days
+    fees:
+      young:
+        ru: '21–24 года при стаже от 3 лет: €6 в день, максимум 10 дней'
+        en: 'ages 21–24 with 3+ years of driving: €6 per day, capped at 10 days'
+      senior:
+        ru: '71–75 лет: €6 в день, максимум 10 дней'
+        en: 'ages 71–75: €6 per day, capped at 10 days'
+      airport:
+        ru: 'Пафос: €10 за выдачу и €10 за возврат'
+        en: 'Paphos: €10 for pick-up and €10 for return'
+      delivery:
+        ru: по округу Пафоса €0,70 за км
+        en: €0.70 per km within Paphos district
+      night:
+        ru: в офисе €30, в аэропорту €20 за каждую поездку
+        en: €30 at the office, €20 per trip at the airport
+      zero:
+        ru: 'Premium: франшиза €0, от 3 дней, водителю 25–70 лет'
+        en: 'Premium: €0 excess, from 3 days, drivers aged 25–70'
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Nissan March, автомат
+          - €14
+        - - Mazda CX-30, автомат
+          - €30
+        note: Минимальные цены на главной странице сайта, зависят от сезона и срока.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Nissan March, automatic
+          - €14
+        - - Mazda CX-30, automatic
+          - €30
+        note: Lowest prices on the home page; they depend on season and rental length.
+    notes:
+      ru:
+      - При онлайн-брони платите 30%, остальное при получении.
+      - В условиях безлимитный пробег указан только для аренды до 3 дней. Если берёте на дольше, спросите про лимит.
+      - За еду или курение в машине штраф €150.
+      en:
+      - You pay 30% when booking online and the rest at pick-up.
+      - The terms promise unlimited mileage only for rentals of up to 3 days. For longer rentals, ask about the limit.
+      - Eating or smoking in the car costs €150.
+  astra:
+    summary:
+      ru: Прокат работает с 1946 года, стойки есть в обоих аэропортах.
+      en: In business since 1946, with desks at both airports.
+    excess:
+      ru: €700 на небольшие машины, до €3 500 на большие
+      en: €700 on small cars, up to €3,500 on large ones
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      senior:
+        ru: '75–79 лет: €100 за аренду до 14 дней'
+        en: 'ages 75–79: €100 for rentals up to 14 days'
+      zero:
+        ru: €10–25 в день, водителю от 25 лет
+        en: €10–25 per day, drivers from 25
+      glass:
+        ru: €7–15 в день
+        en: €7–15 per day
+    notes:
+      ru:
+      - Аренда от трёх дней.
+      - На карте блокируют стоимость полного бака. Вернёте машину с полным баком, деньги не спишут.
+      en:
+      - The minimum rental is three days.
+      - The cost of a full tank is blocked on your card. Return the car full and nothing is charged.
+  autotrust:
+    summary:
+      ru: 'Прокат с понятной таблицей франшиз: от €300. Депозит можно оставить картой или наличными.'
+      en: A company with a clear excess table, from €300. The deposit can be left by card or in cash.
+    excess:
+      ru: €300–900 по классу машины
+      en: €300–900 depending on the class
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно за 48 часов, позже 10%
+      en: free up to 48 hours before, then 10%
+    fees:
+      driver2:
+        ru: платно, до двух дополнительных
+        en: for a fee, up to two extra drivers
+      seat:
+        ru: бесплатно
+        en: free
+      zero:
+        ru: 'S.D.W.: франшиза и депозит €0'
+        en: 'S.D.W.: excess and deposit €0'
+  avis:
+    summary:
+      ru: Сеть с круглосуточной стойкой в аэропорту Ларнаки. Машину можно вернуть в другом городе за доплату.
+      en: A chain with a 24-hour desk at Larnaca Airport. You can return the car in another city for a fee.
+    fees:
+      driver2:
+        ru: €7 в день
+        en: €7 per day
+      young:
+        ru: '23–24 года: €10 в день, максимум 10 дней'
+        en: 'ages 23–24: €10 per day, capped at 10 days'
+      delivery:
+        ru: по городу €20–25
+        en: within the city €20–25
+      oneway:
+        ru: €20–70
+        en: €20–70
+    notes:
+      ru:
+      - Если не приехать за машиной, спишут €49,50.
+      - При повреждении к ремонту добавят €45 за оформление.
+      en:
+      - The no-show fee is €49.50.
+      - A €45 processing fee is added to any damage bill.
+  camel-car-hire:
+    summary:
+      ru: Семейный прокат в Пафосе без депозита на короткий срок. На сайте открытый прайс на день и на месяц.
+      en: A family-run Paphos company with no deposit for short rentals. Daily and monthly prices are published online.
+    excess:
+      ru: с базовой страховкой €700–2 000, с CDW €200–600
+      en: €700–2,000 with basic cover, with CDW €200–600
+    km:
+      ru: без лимита на короткий срок, 2 000 км в месяц на длинный
+      en: unlimited for short rentals, 2,000 km a month for long ones
+    cancel:
+      ru: бесплатно за 24 часа
+      en: free up to 24 hours before
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      seat:
+        ru: бесплатно
+        en: free
+      airport:
+        ru: Пафос бесплатно, Ларнака €85, вне рабочих часов €110
+        en: Paphos free, Larnaca €85, out of hours €110
+      delivery:
+        ru: по Пафосу бесплатно, Лимассол €45
+        en: free in Paphos, Limassol €45
+      night:
+        ru: €25
+        en: €25
+      zero:
+        ru: 'малый класс: €30 за 1–3 дня, дальше €7,50–9 в день; с шинами и стёклами €42 и €11–13'
+        en: 'small cars: €30 for 1–3 days, then €7.50–9 per day; with tyres and glass €42 and €11–13'
+      km:
+        ru: €0,20 при аренде на месяц
+        en: €0.20 for monthly rentals
+    prices:
+      ru:
+        head:
+        - Машина
+        - 3–6 дней, в день
+        - Неделя
+        - Месяц
+        rows:
+        - - Suzuki Swift, автомат
+          - €35
+          - €224
+          - €450
+        - - Volkswagen Polo, автомат
+          - €40
+          - €252
+          - €550
+        - - Toyota Passo, автомат
+          - –
+          - –
+          - €400
+        - - Nissan Qashqai, автомат
+          - –
+          - –
+          - €700
+        note: Дневные цены зимние, с ноября по март. Месячные на декабрь 2026 года.
+      en:
+        head:
+        - Car
+        - 3–6 days, per day
+        - Week
+        - Month
+        rows:
+        - - Suzuki Swift, automatic
+          - €35
+          - €224
+          - €450
+        - - Volkswagen Polo, automatic
+          - €40
+          - €252
+          - €550
+        - - Toyota Passo, automatic
+          - –
+          - –
+          - €400
+        - - Nissan Qashqai, automatic
+          - –
+          - –
+          - €700
+        note: Daily prices are for winter, November to March. Monthly prices are as of December 2026.
+    notes:
+      ru:
+      - При брони платите €20, их вычтут из суммы. Вернут, если отменить за сутки.
+      - На месяц в цену входит 2 000 км. Если вернуть машину раньше, оплаченный месяц не возвращают.
+      en:
+      - You pay €20 when booking and it comes off the total. It is refunded if you cancel 24 hours ahead.
+      - Monthly rental includes 2,000 km. If you return the car early, the paid month is not refunded.
+  carrentalcyprus:
+    summary:
+      ru: 'Прокат в Ларнаке с открытым прайсом: чем дольше срок, тем дешевле день.'
+      en: 'A Larnaca company with open prices: the longer you rent, the less you pay per day.'
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    km:
+      ru: без лимита на большинство машин
+      en: unlimited on most cars
+    cancel:
+      ru: бесплатно
+      en: free
+    fees:
+      driver2:
+        ru: платно, цена при получении
+        en: for a fee, confirmed at pick-up
+      seat:
+        ru: платно
+        en: for a fee
+    prices:
+      ru:
+        head:
+        - Машина
+        - 3–5 дней
+        - 6–15 дней
+        - 16–29 дней
+        - 30+ дней
+        rows:
+        - - Renault Twingo, механика
+          - €20
+          - €18
+          - €15
+          - €13
+        - - Nissan Note E12, автомат
+          - €25
+          - €20
+          - €15
+          - €12
+        - - Volkswagen Golf, автомат
+          - €35
+          - €30
+          - €25
+          - €20
+        - - Volkswagen Sharan, 7 мест
+          - €60
+          - €55
+          - €50
+          - €40
+        note: Цена за день на сайте проката.
+      en:
+        head:
+        - Car
+        - 3–5 days
+        - 6–15 days
+        - 16–29 days
+        - 30+ days
+        rows:
+        - - Renault Twingo, manual
+          - €20
+          - €18
+          - €15
+          - €13
+        - - Nissan Note E12, automatic
+          - €25
+          - €20
+          - €15
+          - €12
+        - - Volkswagen Golf, automatic
+          - €35
+          - €30
+          - €25
+          - €20
+        - - Volkswagen Sharan, 7 seats
+          - €60
+          - €55
+          - €50
+          - €40
+        note: Price per day on the company’s website.
+    notes:
+      ru:
+      - 'Про депозит на сайте написано по-разному: в вопросах и ответах «часто не нужен», в условиях €300–1 200. Спросите до брони.'
+      en:
+      - 'The website is inconsistent about the deposit: the FAQ says it is often not needed, the terms say €300–1,200. Ask before booking.'
+  carwiz:
+    summary:
+      ru: Сеть с понятной сеткой франшиз. Нужна кредитная карта с запасом на депозит.
+      en: A chain with a clear excess scale. You need a credit card with room for the deposit.
+    excess:
+      ru: малые €800, средние €1 200, большие €2 000, люкс €3 500
+      en: small €800 medium €1,200 large €2,000 luxury €3,500
+    fees:
+      young:
+        ru: 'до 25 лет: €10 в день, максимум €70'
+        en: 'under 25: €10 per day, capped at €70'
+      senior:
+        ru: 'старше 70 лет: €10 в день, максимум €70'
+        en: 'over 70: €10 per day, capped at €70'
+  champion-rental:
+    summary:
+      ru: Прокат у аэропорта Ларнаки, встречают круглосуточно. Два водителя уже в цене.
+      en: A company by Larnaca Airport that meets you around the clock. Two drivers are included.
+    excess:
+      ru: €500 и €700 на малые и средние, до €3 000 на большие
+      en: €500 and €700 on small and medium cars, up to €3,000 on large ones
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно за 24 часа
+      en: free up to 24 hours before
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      young:
+        ru: 'моложе 23 лет: €20 за аренду'
+        en: 'under 23: €20 per rental'
+      zero:
+        ru: 'SCDW: €0 на малые и средние, €400–1 500 остаётся на больших'
+        en: 'SCDW: €0 on small and medium cars, €400–1,500 remains on large ones'
+    notes:
+      ru:
+      - Даже с нулевой франшизой оставляют депозит от €300. Возвращают сразу после сдачи машины.
+      en:
+      - Even with zero excess there is a deposit of at least €300. It is returned right after the rental.
+  chris-car-hire:
+    summary:
+      ru: Прокат в Лимассоле, привозит машину в оба аэропорта без доплаты. Залог только на кредитной карте.
+      en: A Limassol company that delivers to both airports at no extra charge. The deposit goes on a credit card only.
+    excess:
+      ru: €1 000–2 000 по классу машины
+      en: €1,000–2,000 depending on the class
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: €3 в день, максимум двое
+        en: €3 per day, two at most
+      seat:
+        ru: €3 в день
+        en: €3 per day
+      young:
+        ru: '21–24 года: €5 в день'
+        en: 'ages 21–24: €5 per day'
+      senior:
+        ru: '70–74 года: €5 в день'
+        en: 'ages 70–74: €5 per day'
+      airport:
+        ru: бесплатно
+        en: free
+      night:
+        ru: €20
+        en: €20
+      oneway:
+        ru: €25
+        en: €25
+    notes:
+      ru:
+      - Деньги на карте разблокируют примерно через 15 дней после возврата.
+      en:
+      - The amount on your card is released about 15 days after you return the car.
+  cosmos-car-rental:
+    summary:
+      ru: Прокат с пунктами в пяти городах. Депозит можно оставить наличными и сразу получить назад.
+      en: A company in five cities. You can leave the deposit in cash and get it back on the spot.
+    excess:
+      ru: равна депозиту, по классу машины
+      en: equals the deposit, depends on the class
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: до получения машины вернут всё
+      en: full refund before pick-up
+    fees:
+      zero:
+        ru: SCDW снижает франшизу на 60%
+        en: SCDW cuts the excess by 60%
+    notes:
+      ru:
+      - Водителям старше 75 лет депозит на машины побольше удваивают.
+      - Депозит на карту возвращается до 7 рабочих дней.
+      - Если попали в аварию, депозит держат до конца разбора, даже когда виноваты не вы.
+      en:
+      - For drivers over 75 the deposit doubles on larger cars.
+      - A card deposit takes up to 7 working days to come back.
+      - After an accident the deposit is held until the case is closed, even if it was not your fault.
+  cyprus-voyage-vip:
+    summary:
+      ru: 'Прокат дорогих машин: Porsche, Range Rover, Maserati, BMW i8. Главное здесь не цена за день, а франшиза.'
+      en: 'Luxury cars: Porsche, Range Rover, Maserati, BMW i8. The figure to watch here is the excess, not the daily rate.'
+    excess:
+      ru: от €30 000 (Hyundai Tucson, Mercedes C250) до €100 000 (BMW i8)
+      en: from €30,000 (Hyundai Tucson, Mercedes C250) to €100,000 (BMW i8)
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: один бесплатно
+        en: one free
+      seat:
+        ru: одно бесплатно
+        en: one free
+      zero:
+        ru: L.C.D.W. снижает франшизу вдвое
+        en: L.C.D.W. halves the excess
+    notes:
+      ru:
+      - Без доплаты за CDW вы отвечаете за всю стоимость ремонта.
+      - На бездорожье и в Акамас ехать нельзя.
+      en:
+      - Without the optional CDW you are liable for the full repair cost.
+      - Driving off-road and in Akamas is not allowed.
+  davisky:
+    summary:
+      ru: 'Прокат в Ларнаке с жёсткими правилами: опоздание больше 30 минут стоит €50 и ещё один день аренды.'
+      en: 'A Larnaca company with strict rules: being more than 30 minutes late costs €50 plus an extra day.'
+    km:
+      ru: 2 000 км на 30 дней
+      en: 2,000 km per 30 days
+    cancel:
+      ru: бесплатно за сутки, позже €50, меньше чем за 3 часа ничего не вернут
+      en: free up to 24 hours before, then €50; no refund within 3 hours
+    fees:
+      driver2:
+        ru: €6 в день
+        en: €6 per day
+      km:
+        ru: €0,20
+        en: €0.20
+      late:
+        ru: €50 и ещё сутки, если больше 30 минут
+        en: €50 plus an extra day if over 30 minutes
+    notes:
+      ru:
+      - Депозит разблокируют в течение суток после возврата, но ночью машину не принимают.
+      - При аренде дольше трёх недель депозит берут наличными.
+      en:
+      - The deposit is released within 24 hours of return, but cars are not inspected at night.
+      - For rentals over three weeks the deposit is taken in cash.
+  elephant-rent-a-car:
+    summary:
+      ru: 'Прокат в Пафосе, где депозит зависит от того, по какой стороне вы привыкли ездить: €450 для левостороннего движения, €900 для правостороннего.'
+      en: 'A Paphos company where the deposit depends on which side you usually drive on: €450 for left-hand traffic, €900 for right-hand.'
+    excess:
+      ru: €900
+      en: €900
+    cancel:
+      ru: бесплатно за 15 дней, за 14–10 дней спишут 30%, за 9–5 дней 50%, позже всё
+      en: free up to 15 days before; 30% is charged 14–10 days before, 50% 9–5 days before, then 100%
+    fees:
+      driver2:
+        ru: €5 в день
+        en: €5 per day
+      senior:
+        ru: '75–90 лет: €8 в день, по согласованию'
+        en: 'ages 75–90: €8 per day, by agreement'
+    notes:
+      ru:
+      - Если вернуть машину с меньшим баком, к бензину добавят €20.
+      en:
+      - If you return less fuel, €20 is added to the fuel cost.
+  enterprise-alamo-national:
+    summary:
+      ru: Три сетевых бренда на одной станции у аэропорта Ларнаки. Молодым водителям дают только малые классы.
+      en: Three chain brands at one station by Larnaca Airport. Young drivers can rent small cars only.
+    excess:
+      ru: €950 на малые и компакт, €1 250 на стандарт и кроссоверы, €3 000 на люкс
+      en: €950 on small and compact cars, €1,250 on standard cars and SUVs, €3,000 on luxury
+    fees:
+      driver2:
+        ru: €5 в день
+        en: €5 per day
+      young:
+        ru: '18–24 года: €12 в день'
+        en: 'ages 18–24: €12 per day'
+      senior:
+        ru: '76–79 лет: €10 в день'
+        en: 'ages 76–79: €10 per day'
+  europcar:
+    summary:
+      ru: Сеть с офисами по всему югу острова. Дополнения здесь дорогие, посчитайте их до брони.
+      en: A chain with offices across the south. Extras are expensive here, so add them up before booking.
+    excess:
+      ru: €1 100–2 500 по классу машины
+      en: €1,100–2,500 depending on the class
+    fees:
+      driver2:
+        ru: €7 в день
+        en: €7 per day
+      seat:
+        ru: €9 в день, максимум €63
+        en: €9 per day, capped at €63
+      young:
+        ru: '21–25 лет: €10 в день'
+        en: 'ages 21–25: €10 per day'
+      senior:
+        ru: '70–78 лет: €10 в день'
+        en: 'ages 70–78: €10 per day'
+      airport:
+        ru: €20
+        en: €20
+      delivery:
+        ru: в отель в черте города €20
+        en: to a hotel within city limits €20
+      night:
+        ru: €20
+        en: €20
+      oneway:
+        ru: €45
+        en: €45
+      zero:
+        ru: от €14 в день до нуля, от €10 до €400–500
+        en: from €14 per day to zero, from €10 to €400–500
+      glass:
+        ru: от €8 в день
+        en: from €8 per day
+    notes:
+      ru:
+      - Кресла для детей младше 6 месяцев нет.
+      en:
+      - There are no seats for babies under 6 months.
+  flexcar:
+    summary:
+      ru: Подписка на новую машину вместо покупки. Подходит, если остаётесь на Кипре больше года.
+      en: A subscription for a new car instead of buying one. Suits people staying in Cyprus for more than a year.
+    km:
+      ru: 2 000 км в месяц
+      en: 2,000 km a month
+    notes:
+      ru:
+      - Машину можно бесплатно сменить через 14 месяцев.
+      - FlexDeposit засчитают как скидку, если решите выкупить машину.
+      - Выдают примерно через 10 рабочих дней после оплаты.
+      en:
+      - You can swap the car for free after 14 months.
+      - The FlexDeposit counts as a discount if you decide to buy the car.
+      - The car is ready about 10 working days after payment.
+  fontana-auto-rentals:
+    summary:
+      ru: 'Прокат в Полисе и Пафосе с небольшой франшизой: от €256.'
+      en: A Polis and Paphos company with a low excess, from €256.
+    excess:
+      ru: €256, €341 или €512 по классу машины
+      en: €256, €341 or €512 depending on the class
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: €5 в день
+        en: €5 per day
+      seat:
+        ru: первое бесплатно, следующие €2 в день
+        en: first free, then €2 per day
+      airport:
+        ru: бесплатно
+        en: free
+      glass:
+        ru: €3 в день
+        en: €3 per day
+    notes:
+      ru:
+      - Франшизу платите, только если виноваты в аварии вы.
+      en:
+      - You pay the excess only if the accident was your fault.
+  gc-car-rentals:
+    summary:
+      ru: Прокат в Лимассоле, привозит машину в аэропорт Ларнаки бесплатно. Детские кресла включены.
+      en: A Limassol company with free delivery to Larnaca Airport. Child seats are included.
+    excess:
+      ru: €500–700 по классу машины
+      en: €500–700 depending on the class
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      seat:
+        ru: бесплатно
+        en: free
+      airport:
+        ru: Ларнака бесплатно
+        en: Larnaca free
+      zero:
+        ru: S.D.W. снижает франшизу вдвое
+        en: S.D.W. halves the excess
+  geodrive:
+    summary:
+      ru: 'Прокат с самой подробной таблицей депозитов: чем полнее страховка, тем меньше блокируют на карте.'
+      en: 'The most detailed deposit table on the list: the fuller the insurance, the less is blocked on your card.'
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: за 72 часа минус €35, за 72–48 часов половина, позже ничего
+      en: minus €35 up to 72 hours before, half 72–48 hours before, then nothing
+    fees:
+      young:
+        ru: '21–24 года: €5 в день'
+        en: 'ages 21–24: €5 per day'
+      senior:
+        ru: '70–75 лет: €4 в день'
+        en: 'ages 70–75: €4 per day'
+    prices:
+      ru:
+        head:
+        - Класс машины
+        - CDW
+        - SCDW
+        - FCDW
+        - Platinum
+        rows:
+        - - A, B (малые)
+          - €800
+          - €400
+          - €200
+          - €0
+        - - C, D (средние)
+          - €900
+          - €450
+          - €225
+          - €0
+        - - G, XE1
+          - €1 400
+          - €700
+          - €350
+          - €0
+        - - E, V (большие)
+          - €1 800
+          - €900
+          - €450
+          - €0
+        note: Это депозит и франшиза, а не цена аренды.
+        title: Депозит по видам страховки
+      en:
+        head:
+        - Car class
+        - CDW
+        - SCDW
+        - FCDW
+        - Platinum
+        rows:
+        - - A, B (small)
+          - €800
+          - €400
+          - €200
+          - €0
+        - - C, D (medium)
+          - €900
+          - €450
+          - €225
+          - €0
+        - - G, XE1
+          - €1,400
+          - €700
+          - €350
+          - €0
+        - - E, V (large)
+          - €1,800
+          - €900
+          - €450
+          - €0
+        note: These are the deposit and excess, not the rental price.
+        title: Deposit by type of cover
+    notes:
+      ru:
+      - Опоздать можно на 59 минут.
+      - Изменить бронь стоит €15, не позже чем за сутки.
+      en:
+      - There is a 59-minute grace period on return.
+      - Changing a booking costs €15, up to 24 hours ahead.
+  getmancar:
+    summary:
+      ru: Помесячная аренда с обслуживанием в цене. Летом та же машина стоит больше чем вдвое дороже, чем зимой.
+      en: Monthly rental with servicing included. In summer the same car costs more than twice the winter price.
+    prices:
+      ru:
+        head:
+        - Toyota Yaris, 1 000 км в месяц
+        - Цена с НДС
+        rows:
+        - - Ноябрь – февраль
+          - €479
+        - - Март
+          - €533
+        - - Апрель
+          - €677
+        - - Май
+          - €890
+        - - Июнь
+          - €1 050
+        - - Июль и август
+          - €1 187
+        - - Сентябрь
+          - €1 042
+        - - Октябрь
+          - €814
+        note: 'Пакет 500 км дешевле: от €379 зимой до €850 летом. 3 000 км: €499–1 050.'
+      en:
+        head:
+        - Toyota Yaris, 1,000 km a month
+        - Price incl. VAT
+        rows:
+        - - November – February
+          - €479
+        - - March
+          - €533
+        - - April
+          - €677
+        - - May
+          - €890
+        - - June
+          - €1,050
+        - - July and August
+          - €1,187
+        - - September
+          - €1,042
+        - - October
+          - €814
+        note: 'The 500 km package is cheaper: from €379 in winter to €850 in summer. 3,000 km: €499–1,050.'
+    notes:
+      ru:
+      - Лизинг на 12–36 месяцев стоит от €465 в месяц. Первый взнос от €500 не возвращают.
+      - Аренда с выкупом от €266 в месяц при взносе 40%.
+      en:
+      - Leasing for 12–36 months costs from €465 a month. The upfront payment from €500 is not refunded.
+      - Rent to own costs from €266 a month with a 40% down payment.
+  hertz-flex-drive:
+    summary:
+      ru: 'Подписка без долгого договора: 2 000 км в месяц и второй водитель уже в цене.'
+      en: 'A subscription with no long contract: 2,000 km a month and a second driver are included.'
+    km:
+      ru: 2 000 км в месяц
+      en: 2,000 km a month
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+    notes:
+      ru:
+      - Захотите машину дороже, доплатите разницу вступительного платежа.
+      en:
+      - If you switch to a more expensive car, you pay the difference in the subscription fee.
+  hertz:
+    summary:
+      ru: Сеть со стойками в зоне прилёта обоих аэропортов. Аэропортовый сбор уже в цене.
+      en: A chain with desks in the arrivals halls of both airports. The airport charge is included.
+    excess:
+      ru: с CDW €800–2 000 по классу машины
+      en: with CDW €800–2,000 depending on the class
+    fees:
+      young:
+        ru: '21–24 года: €12 в день, максимум 15 дней'
+        en: 'ages 21–24: €12 per day, capped at 15 days'
+      senior:
+        ru: '71–79 лет: €12 в день, максимум 15 дней'
+        en: 'ages 71–79: €12 per day, capped at 15 days'
+      airport:
+        ru: включён в цену
+        en: included
+      fine:
+        ru: €30
+        en: €30
+      zero:
+        ru: за €12–30 в день снижают до €250–600, ещё за €8–25 в день до нуля
+        en: €12–30 per day reduces it to €250–600, another €8–25 per day to zero
+    notes:
+      ru:
+      - 'Депозит зависит от класса: €300, €500, €750 или €950.'
+      - Если аренда от трёх дней, бак оплачиваете заранее. Остаток бензина могут вернуть деньгами за вычетом сбора.
+      en:
+      - 'The deposit depends on the class: €300, €500, €750 or €950.'
+      - For rentals of three days or more you prepay the fuel. The unused part can be refunded, minus a service charge.
+  houlos-car-rental:
+    summary:
+      ru: 'Семейный прокат под Пафосом: без депозита и кредитки, платите при получении машины.'
+      en: 'A family company near Paphos: no deposit, no credit card, and you pay when the car arrives.'
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      seat:
+        ru: бесплатно
+        en: free
+      airport:
+        ru: Пафос бесплатно, Ларнака €30
+        en: Paphos free, Larnaca €30
+      delivery:
+        ru: Лимассол €25, Ларнака €35, Полис €20, Никосия и Айя-Напа €70
+        en: Limassol €25, Larnaca €35, Polis €20, Nicosia and Ayia Napa €70
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Toyota Yaris, автомат
+          - €28
+        - - Ford Focus, механика
+          - €30
+        - - Toyota Sienta, 7 мест
+          - €40
+        - - Ford Kuga, автомат
+          - €55
+        - - Nissan Serena, 8 мест
+          - €55
+        note: Самая низкая цена года при аренде от 7 дней.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Toyota Yaris, automatic
+          - €28
+        - - Ford Focus, manual
+          - €30
+        - - Toyota Sienta, 7 seats
+          - €40
+        - - Ford Kuga, automatic
+          - €55
+        - - Nissan Serena, 8 seats
+          - €55
+        note: The lowest price of the year for rentals of 7 days or more.
+    notes:
+      ru:
+      - Доставку считают отдельно за выдачу и за возврат, цена одинаковая днём и ночью.
+      en:
+      - Delivery is charged separately for drop-off and pick-up; the price is the same day and night.
+  kalina:
+    summary:
+      ru: Прокат в Лимассоле с ценами на сайте. В парке в основном японские машины 2013–2016 годов.
+      en: A Limassol company with prices on its website. Mostly Japanese cars from 2013–2016.
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Suzuki Alto, автомат
+          - €30
+        - - Toyota Vitz или Nissan March, автомат
+          - €40
+        - - Honda Fit, гибрид
+          - €50
+        - - Nissan Serena, 7 мест
+          - €90
+        - - Mazda CX-5, дизель
+          - €130
+        - - BMW 520
+          - €200
+        note: К цене добавляется депозит, его размер на сайте не указан.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Suzuki Alto, automatic
+          - €30
+        - - Toyota Vitz or Nissan March, automatic
+          - €40
+        - - Honda Fit, hybrid
+          - €50
+        - - Nissan Serena, 7 seats
+          - €90
+        - - Mazda CX-5, diesel
+          - €130
+        - - BMW 520
+          - €200
+        note: A deposit is added; its size is not stated on the website.
+  kipra-rent-a-car:
+    summary:
+      ru: Прокат на севере острова без депозита и карты. Машину с севера нельзя перегнать на юг.
+      en: A company in the north with no deposit and no card. Its cars cannot be driven to the south.
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно до получения, если не было предоплаты
+      en: free before pick-up if nothing was prepaid
+    fees:
+      airport:
+        ru: Эрджан €56, Ларнака с трансфером €85, в одну сторону
+        en: Ercan €56, Larnaca with a transfer €85, each way
+    prices:
+      ru:
+        head:
+        - Класс, автомат
+        - 1 день
+        - 2 дня
+        - 3–29 дней
+        - 30+ дней
+        rows:
+        - - Эконом
+          - €76
+          - €40
+          - €29
+          - €23
+        - - Комфорт
+          - €85
+          - €63
+          - €46
+          - €37
+        - - Семейный, 7 мест
+          - €95
+          - €80
+          - €55
+          - €49
+        note: Цена за день, меняется по сезону.
+      en:
+        head:
+        - Class, automatic
+        - 1 day
+        - 2 days
+        - 3–29 days
+        - 30+ days
+        rows:
+        - - Economy
+          - €76
+          - €40
+          - €29
+          - €23
+        - - Comfort
+          - €85
+          - €63
+          - €46
+          - €37
+        - - Family, 7 seats
+          - €95
+          - €80
+          - €55
+          - €49
+        note: Price per day; it changes with the season.
+    notes:
+      ru:
+      - Полную страховку CASCO добавляют при брони за доплату.
+      en:
+      - Full CASCO cover can be added when booking for a fee.
+  lanarent:
+    summary:
+      ru: Прокат у аэропорта Ларнаки с открытым прайсом. На малый класс депозит не берут.
+      en: A company by Larnaca Airport with open prices. No deposit on the smallest cars.
+    cancel:
+      ru: бесплатно по условиям брони
+      en: free under the booking terms
+    fees:
+      night:
+        ru: €20–25
+        en: €20–25
+      late:
+        ru: первый час €5, следующие три по €7, дальше ещё сутки
+        en: €5 for the first hour, €7 for each of the next three, then a full day
+    prices:
+      ru:
+        head:
+        - Машина
+        - 3–5 дней
+        - 6–15 дней
+        - 16–29 дней
+        - 30+ дней
+        rows:
+        - - Kia Picanto, механика
+          - €17
+          - €16
+          - €15
+          - €13
+        - - Volkswagen Polo, автомат
+          - €22
+          - €20
+          - €18
+          - €13
+        - - Toyota Yaris, автомат
+          - €28
+          - €26
+          - €25
+          - €20
+        - - Volkswagen Tiguan, автомат
+          - €70
+          - €65
+          - €60
+          - €50
+        - - Mercedes E250 AMG
+          - €110
+          - €90
+          - €80
+          - €75
+        note: Цена за день на сайте проката.
+      en:
+        head:
+        - Car
+        - 3–5 days
+        - 6–15 days
+        - 16–29 days
+        - 30+ days
+        rows:
+        - - Kia Picanto, manual
+          - €17
+          - €16
+          - €15
+          - €13
+        - - Volkswagen Polo, automatic
+          - €22
+          - €20
+          - €18
+          - €13
+        - - Toyota Yaris, automatic
+          - €28
+          - €26
+          - €25
+          - €20
+        - - Volkswagen Tiguan, automatic
+          - €70
+          - €65
+          - €60
+          - €50
+        - - Mercedes E250 AMG
+          - €110
+          - €90
+          - €80
+          - €75
+        note: Price per day on the company’s website.
+    notes:
+      ru:
+      - 'Опаздываете больше чем на 4 часа, обязательно предупредите: иначе машину объявят в угон.'
+      en:
+      - 'If you will be more than 4 hours late, let them know: otherwise the car is reported to the police as stolen.'
+  layth-rent-a-car:
+    summary:
+      ru: Прокат в Ларнаке без депозита и карты, все машины на автомате. Один из немногих, кто разрешает ехать на север.
+      en: A Larnaca company with no deposit and no card; all cars are automatic. One of the few that allow driving to the north.
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно за 48 часов
+      en: free up to 48 hours before
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      seat:
+        ru: первое бесплатно, второе платно
+        en: first free, second for a fee
+      young:
+        ru: 'моложе 27 лет со стажем меньше 3 лет: платно, цена в WhatsApp'
+        en: 'under 27 with less than 3 years of driving: for a fee, price on WhatsApp'
+      airport:
+        ru: Ларнака бесплатно круглосуточно, Пафос €70
+        en: Larnaca free 24/7, Paphos €70
+      delivery:
+        ru: Лимассол, Никосия, Айя-Напа, Пафос €50 за аренду
+        en: Limassol, Nicosia, Ayia Napa, Paphos €50 per rental
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Эконом, автомат
+          - €25
+        - - Гибрид (Nissan Note e-Power, Honda Fit)
+          - €35
+        - - Nissan Serena, 7 мест
+          - €75
+        note: Аренда от трёх дней. Цену на месяц называют в WhatsApp.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Economy, automatic
+          - €25
+        - - Hybrid (Nissan Note e-Power, Honda Fit)
+          - €35
+        - - Nissan Serena, 7 seats
+          - €75
+        note: The minimum is three days. Monthly prices are given on WhatsApp.
+    notes:
+      ru:
+      - Платить можно только наличными или через Revolut.
+      - После поездки на север машину надо вернуть на юге.
+      en:
+      - You can pay only in cash or by Revolut.
+      - After a trip to the north, the car must be returned in the south.
+  leos-car-rentals:
+    summary:
+      ru: Прокат в Лимассоле, где при брони берут аванс 40% и не возвращают его.
+      en: A Limassol company that takes a 40% prepayment, which is not refundable.
+    excess:
+      ru: по классу машины, можно снизить до нуля
+      en: depends on the class, can be reduced to zero
+    cancel:
+      ru: аванс 40% не возвращают
+      en: the 40% advance is not refunded
+    notes:
+      ru:
+      - Если вернуть машину раньше, удержат два дня аренды. При сроке больше недели удержат половину за оставшиеся дни.
+      - Для залога нужна кредитная карта.
+      en:
+      - If you return the car early, two days’ rent is kept. For rentals over a week, half of the remaining days is kept.
+      - You need a credit card for the deposit.
+  mas-cars:
+    summary:
+      ru: Прокат под Лимассолом с помесячной арендой и лизингом. Без кредитной карты.
+      en: A company near Limassol with monthly rental and leasing. No credit card needed.
+    notes:
+      ru:
+      - Нулевой депозит с Full Coverage Plus доступен не на все машины. Попросите подтвердить его до оплаты.
+      en:
+      - The zero deposit with Full Coverage Plus is not available for every car. Ask for confirmation before paying.
+  pacific-rent-a-car:
+    summary:
+      ru: Прокат в Кирении с 1982 года. Можно оформить выезд на юг, но это отдельные бумаги и страховка.
+      en: A Kyrenia company since 1982. You can drive to the south, but it needs separate papers and insurance.
+    excess:
+      ru: £1 000
+      en: £1,000
+    fuel:
+      ru: £20 за бензин вперёд, вернуть можно пустой
+      en: £20 of fuel prepaid, can be returned empty
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно за 48 часов, позже 10%
+      en: free up to 48 hours before, then 10%
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      seat:
+        ru: £2 в день
+        en: £2 per day
+    notes:
+      ru:
+      - 'Выезд на юг: разрешение £50 у проката и около €25 за страховку на границе.'
+      - Если в аварии виноваты вы, замену машины и деньги не дают.
+      en:
+      - 'Driving to the south: a £50 permit from the company and about €25 for insurance at the crossing.'
+      - If you caused the accident, there is no replacement car and no refund.
+  paforentals:
+    summary:
+      ru: Прокат в Пафосе с 1985 года. Аванс €49 при отмене не возвращают.
+      en: A Paphos company since 1985. The €49 advance is not refunded if you cancel.
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: аванс €49 не возвращают
+      en: the €49 advance is not refunded
+    fees:
+      seat:
+        ru: бесплатно
+        en: free
+    notes:
+      ru:
+      - Если в аварии виноваты не вы, франшизу платить не нужно.
+      en:
+      - If the accident was not your fault, you do not pay the excess.
+  petsas:
+    summary:
+      ru: Крупный кипрский прокат. Если берёте машину на неделю и дольше, полная страховка без франшизы уже в цене.
+      en: A large Cypriot company. For a week or longer, full insurance with no excess is included.
+    excess:
+      ru: €700 на малые, до €5 000 на люкс (до 7 дней)
+      en: €700 on small cars, up to €5,000 on luxury ones (under 7 days)
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      airport:
+        ru: €20
+        en: €20
+      zero:
+        ru: €10–30 в день на срок до недели, от 7 дней бесплатно
+        en: €10–30 per day for less than a week, free from 7 days
+      glass:
+        ru: €5–10 в день
+        en: €5–10 per day
+    notes:
+      ru:
+      - Привозят бесплатно в пределах 5 км от центра города или курорта.
+      en:
+      - Delivery is free within 5 km of a town or resort centre.
+  phelena-rent-a-car:
+    summary:
+      ru: Прокат в Протарасе без депозита. Второй водитель бесплатно.
+      en: A Protaras company with no deposit. The second driver is free.
+    fuel:
+      ru: оплатить вперёд или вернуть столько же
+      en: prepay or return the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      airport:
+        ru: Ларнака бесплатно от 5 дней, Пафос от 10 дней
+        en: Larnaca free from 5 days, Paphos from 10 days
+      night:
+        ru: с 00:00 до 06:00 возможна доплата
+        en: a charge may apply between 00:00 and 06:00
+    notes:
+      ru:
+      - Аренда от четырёх дней. Короче можно договориться, если есть машины.
+      en:
+      - The minimum is four days. Shorter rentals are possible if cars are available.
+  privilege-rent-a-car:
+    summary:
+      ru: 'Прокат в Лимассоле с 1992 года: без депозита, на карте ничего не блокируют.'
+      en: 'A Limassol company since 1992: no deposit and nothing blocked on your card.'
+    excess:
+      ru: €300–1 000 по классу машины
+      en: €300–1,000 depending on the class
+    fuel:
+      ru: оплатить вперёд, вернуть можно пустой
+      en: prepaid, can be returned empty
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: первый бесплатно, второй €3 в день
+        en: first free, second €3 per day
+      seat:
+        ru: бесплатно
+        en: free
+      zero:
+        ru: €11 в день от 7 дней, €9 от 15 дней
+        en: €11 per day from 7 days, €9 from 15 days
+      glass:
+        ru: €3 в день
+        en: €3 per day
+    notes:
+      ru:
+      - 'Срок бесплатной отмены на сайте указан по-разному: 48 часов и 7 дней. Уточните при брони.'
+      en:
+      - The website gives two free-cancellation periods, 48 hours and 7 days. Check when booking.
+  rent-and-drive:
+    summary:
+      ru: 'Прокат в Пафосе с ценами на сайте. Чем дольше срок, тем дешевле: от €70 за один день до €20 при аренде от месяца.'
+      en: 'A Paphos company with prices online. The longer you rent, the cheaper: from €70 for one day to €20 a day for a month or more.'
+    excess:
+      ru: €600, с CDW за €7 в день €200
+      en: €600, or with CDW at €7 per day €200
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно
+      en: free
+    fees:
+      driver2:
+        ru: один бесплатно
+        en: one free
+      seat:
+        ru: бесплатно
+        en: free
+      young:
+        ru: 'до 25 лет: €5 в день'
+        en: 'under 25: €5 per day'
+      night:
+        ru: €35
+        en: €35
+      zero:
+        ru: €10 в день на эконом, €15 на люкс
+        en: €10 per day for economy cars, €15 for luxury ones
+    prices:
+      ru:
+        head:
+        - Машина
+        - 1 день
+        - 3–6 дней
+        - 7–14 дней
+        - 15–30 дней
+        - 31+ дней
+        rows:
+        - - Nissan Note, Honda Fit, Toyota Vitz
+          - €70
+          - €40
+          - €30
+          - €25
+          - €20
+        - - Toyota Raize
+          - €80
+          - €50
+          - €40
+          - €35
+          - €23
+        - - Nissan Serena, 7 мест
+          - €120
+          - €60
+          - €50
+          - €45
+          - €35
+        note: Цена за день. Депозит €300, на Raize и Serena €500.
+      en:
+        head:
+        - Car
+        - 1 day
+        - 3–6 days
+        - 7–14 days
+        - 15–30 days
+        - 31+ days
+        rows:
+        - - Nissan Note, Honda Fit, Toyota Vitz
+          - €70
+          - €40
+          - €30
+          - €25
+          - €20
+        - - Toyota Raize
+          - €80
+          - €50
+          - €40
+          - €35
+          - €23
+        - - Nissan Serena, 7 seats
+          - €120
+          - €60
+          - €50
+          - €45
+          - €35
+        note: Price per day. The deposit is €300, or €500 for the Raize and Serena.
+  rents-in-cyprus:
+    summary:
+      ru: Прокат в Пафосе с подробными правилами на сайте. Говорят по-русски, сдают водителям до 90 лет.
+      en: A Paphos company with detailed rules online. Russian spoken; drivers up to 90 are accepted.
+    excess:
+      ru: с CDW €300, без неё весь ущерб
+      en: €300 with CDW, the full damage without it
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    km:
+      ru: без лимита от 5 дней
+      en: unlimited from 5 days
+    fees:
+      driver2:
+        ru: бесплатно от 5 дней
+        en: free from 5 days
+      senior:
+        ru: '74–75 лет: +15%, 76–90 лет: +30%'
+        en: 'ages 74–75: +15%, ages 76–90: +30%'
+      zero:
+        ru: 'CDW €15 в день: отвечаете только за €300'
+        en: 'CDW €15 per day: you are liable for €300 only'
+      late:
+        ru: €100 и €20 за каждый начатый час
+        en: €100 plus €20 per started hour
+      oneway:
+        ru: от €300, возврат только в том же городе
+        en: from €300; return in the same city only
+    prices:
+      ru:
+        head:
+        - Машина, автомат
+        - 1 день
+        - На 30 дней, в день
+        rows:
+        - - Nissan March
+          - €65
+          - €20,30
+        - - Nissan Note
+          - €70
+          - €43,30
+        - - Nissan Note e-Power
+          - €85
+          - €53,30
+        - - Toyota Sienta, 7 мест
+          - €110
+          - €68,30
+        - - Nissan X-Trail, 4WD
+          - €160
+          - €78,30
+        note: Цены на сайте от 19 сентября 2026 года.
+      en:
+        head:
+        - Car, automatic
+        - 1 day
+        - For 30 days, per day
+        rows:
+        - - Nissan March
+          - €65
+          - €20.30
+        - - Nissan Note
+          - €70
+          - €43.30
+        - - Nissan Note e-Power
+          - €85
+          - €53.30
+        - - Toyota Sienta, 7 seats
+          - €110
+          - €68.30
+        - - Nissan X-Trail, 4WD
+          - €160
+          - €78.30
+        note: Prices on the website as of 19 September 2026.
+    notes:
+      ru:
+      - Без CDW вы платите за весь ущерб сами.
+      - На север можно только с разрешения и с отдельной страховкой.
+      - За выезд на грунтовку, например в Акамас, штраф €450–600 и €20–30 за километр.
+      en:
+      - Without CDW you pay for all the damage yourself.
+      - Driving to the north needs permission and separate insurance.
+      - Driving on dirt tracks, for example in Akamas, costs €450–600 plus €20–30 per kilometre.
+  ridenow:
+    summary:
+      ru: 'Каршеринг: удобно на пару часов без офиса и депозита. Минуты и километры считают отдельно, бензин включён.'
+      en: 'Car sharing: handy for a couple of hours, with no office and usually no deposit. Minutes and kilometres are charged separately; fuel is included.'
+    excess:
+      ru: €2 500, с CDW+ €199
+      en: €2,500, with CDW+ €199
+    fuel:
+      ru: включено
+      en: included
+    fees:
+      young:
+        ru: до 25 лет цена выше, начать поездку можно только с 6:00 до 21:00
+        en: under 25 prices are higher and trips can start only between 6:00 and 21:00
+      airport:
+        ru: оставить машину в Ларнаке или Пафосе €25
+        en: leaving the car in Larnaca or Paphos €25
+      oneway:
+        ru: Айя-Напа €25, Корал-Бэй, Пейя, Платрес, Пила €10
+        en: Ayia Napa €25, Coral Bay, Peyia, Platres, Pyla €10
+      zero:
+        ru: CDW+ снижает ответственность с €2 500 до €199
+        en: CDW+ cuts your liability from €2,500 to €199
+      fine:
+        ru: €10
+        en: €10
+    notes:
+      ru:
+      - За курение и вейп €100, за песок и пятна в салоне €25, за оставленный мусор €10.
+      - Бронь бесплатна первые 20 минут.
+      - 'Не оставляйте машину в подземном или крытом паркинге: завершить поездку там нельзя.'
+      en:
+      - Smoking or vaping costs €100, sand and stains €25, rubbish left behind €10.
+      - Booking is free for the first 20 minutes.
+      - 'Do not finish the trip in an underground or covered car park: it is not allowed.'
+  simply-rental-cars:
+    summary:
+      ru: Прокат в Лимассоле с большим выбором BMW и других дорогих марок. Франшиза здесь высокая.
+      en: A Limassol company with many BMWs and other premium cars. The excess is high.
+    excess:
+      ru: €1 000–2 500 на обычные машины, €5 000–18 000 на BMW
+      en: €1,000–2,500 on ordinary cars, €5,000–18,000 on BMWs
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      young:
+        ru: 'до 25 лет: €7 в день'
+        en: 'under 25: €7 per day'
+      senior:
+        ru: 'старше 70 лет: €7 в день'
+        en: 'over 70: €7 per day'
+      zero:
+        ru: полный пакет €20–30 в день
+        en: full package €20–30 per day
+      glass:
+        ru: €10–15 в день
+        en: €10–15 per day
+      fine:
+        ru: €40
+        en: €40
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        - Депозит
+        - Франшиза
+        rows:
+        - - Hyundai i20, автомат
+          - €40
+          - €300
+          - €2 000
+        - - Honda Fit, автомат
+          - €45
+          - €300
+          - €1 800
+        - - Citroën C3, механика
+          - €45
+          - €300
+          - €1 800
+        note: Цены со страницы парка машин.
+      en:
+        head:
+        - Car
+        - From, per day
+        - Deposit
+        - Excess
+        rows:
+        - - Hyundai i20, automatic
+          - €40
+          - €300
+          - €2,000
+        - - Honda Fit, automatic
+          - €45
+          - €300
+          - €1,800
+        - - Citroën C3, manual
+          - €45
+          - €300
+          - €1,800
+        note: Prices from the fleet page.
+  smoothride:
+    summary:
+      ru: 'Прокат в Никосии: машину забираете только в офисе в Агландзии, доставки нет.'
+      en: 'A Nicosia company: you collect the car at the Aglantzia office only; there is no delivery.'
+    excess:
+      ru: €1 071
+      en: €1,071
+    fuel:
+      ru: полный бак, вернуть полным, иначе плюс €15
+      en: full to full, otherwise an extra €15
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: бесплатно за 48 часов, позже 30% не возвращают
+      en: free up to 48 hours before, after that 30% is kept
+    fees:
+      driver2:
+        ru: €10 один раз, максимум двое
+        en: €10 one-off, two at most
+      young:
+        ru: 'до 25 лет: €5 в день, максимум €45'
+        en: 'under 25: €5 per day, capped at €45'
+      night:
+        ru: €35 за каждую поездку
+        en: €35 per trip
+      zero:
+        ru: '€13 в день: франшиза и депозит €0'
+        en: '€13 per day: excess and deposit €0'
+    notes:
+      ru:
+      - На месяц и дольше цены от €489 в месяц, программа рассчитана на срок от двух месяцев.
+      - При брони платите 30%.
+      en:
+      - Monthly prices start from €489; the programme is for two months or more.
+      - You pay 30% when booking.
+  sofronis-car-rentals:
+    summary:
+      ru: 'Прокат с одной франшизой на все машины: €600. Второй водитель и детское кресло включены.'
+      en: 'One excess for every car: €600. A second driver and a child seat are included.'
+    excess:
+      ru: €600
+      en: €600
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: один бесплатно
+        en: one free
+      seat:
+        ru: одно бесплатно по заказу
+        en: one free on request
+  sun-rent-a-car:
+    summary:
+      ru: Прокат на севере острова. До трёх водителей в договоре без доплаты.
+      en: A company in the north. Up to three drivers on the contract at no extra charge.
+    excess:
+      ru: €500
+      en: €500
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: бесплатно, до двух дополнительных
+        en: free, up to two extra drivers
+      seat:
+        ru: бесплатно
+        en: free
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Hyundai Grand i10
+          - £32
+        - - Toyota Corolla
+          - £51
+        - - BMW X1
+          - £92
+        note: Аренда от трёх дней.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Hyundai Grand i10
+          - £32
+        - - Toyota Corolla
+          - £51
+        - - BMW X1
+          - £92
+        note: The minimum rental is three days.
+  suncars:
+    summary:
+      ru: Аренда на срок от месяца до года с открытыми ценами. В парке 170 машин, много гибридов.
+      en: Rental for one month to one year with open prices. A fleet of 170 cars, many of them hybrids.
+    fees:
+      airport:
+        ru: €50
+        en: €50
+      delivery:
+        ru: по Лимассолу бесплатно, Никосия €60, Айя-Напа €70
+        en: free in Limassol, Nicosia €60, Ayia Napa €70
+    prices:
+      ru:
+        head:
+        - Машина
+        - В месяц, при аренде на 3 месяца
+        rows:
+        - - Suzuki Alto
+          - €330
+        - - Nissan Note
+          - €460
+        - - Toyota Aqua, гибрид
+          - €525
+        - - Toyota Yaris, гибрид
+          - €600
+        - - Toyota Raize
+          - €710
+        - - Nissan Serena, 8 мест
+          - €760
+        note: Suzuki Alto на один месяц стоит €350, на год €300 в месяц.
+      en:
+        head:
+        - Car
+        - Per month, for a 3-month rental
+        rows:
+        - - Suzuki Alto
+          - €330
+        - - Nissan Note
+          - €460
+        - - Toyota Aqua, hybrid
+          - €525
+        - - Toyota Yaris, hybrid
+          - €600
+        - - Toyota Raize
+          - €710
+        - - Nissan Serena, 8 seats
+          - €760
+        note: A Suzuki Alto costs €350 for one month, or €300 a month for a year.
+    notes:
+      ru:
+      - Депозит €200–1 500 платите вместе с первым месяцем.
+      - За неполный бак возьмут €100, за грязную машину €30, за курение €500.
+      en:
+      - The deposit of €200–1,500 is paid with the first month.
+      - Returning the car without a full tank costs €100, dirty €30, smoking €500.
+  thrifty:
+    summary:
+      ru: 'Сеть с простой сеткой: депозит €500 или €800 по классу машины.'
+      en: 'A chain with a simple scale: the deposit is €500 or €800 depending on the class.'
+    excess:
+      ru: с CDW €900 или €1 100
+      en: with CDW €900 or €1,100
+    fees:
+      young:
+        ru: '21–24 года: €15 в день, максимум 15 дней'
+        en: 'ages 21–24: €15 per day, capped at 15 days'
+      senior:
+        ru: '71–79 лет: €15 в день, максимум 15 дней'
+        en: 'ages 71–79: €15 per day, capped at 15 days'
+      fine:
+        ru: €35
+        en: €35
+      zero:
+        ru: за €15–20 в день снижают до €350–500, ещё за €12–20 в день до нуля
+        en: €15–20 per day reduces it to €350–500, another €12–20 per day to zero
+  windmills-car-hire:
+    summary:
+      ru: Прокат в Ларнаке, где доплаты берут за всю аренду, а не за день. Это выгодно, если машина нужна надолго.
+      en: A Larnaca company that charges for extras per rental, not per day. Good value if you need the car for longer.
+    excess:
+      ru: €600–1 500 по классу машины
+      en: €600–1,500 depending on the class
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    km:
+      ru: без лимита
+      en: unlimited
+    fees:
+      driver2:
+        ru: €20 за аренду
+        en: €20 per rental
+      seat:
+        ru: €20 за аренду, бустер €15
+        en: €20 per rental, booster €15
+      delivery:
+        ru: за пределы города €35, Никосия €35
+        en: outside town €35, Nicosia €35
+    prices:
+      ru:
+        head:
+        - Машина
+        - От, в день
+        rows:
+        - - Nissan March
+          - €17
+        - - Nissan Note, автомат
+          - €19
+        - - Honda Civic, автомат
+          - €25
+        - - Toyota Sienta, 7 мест
+          - €40
+        - - Nissan Serena, 8 мест
+          - €50
+        note: Минимальные цены на сайте, зависят от сезона.
+      en:
+        head:
+        - Car
+        - From, per day
+        rows:
+        - - Nissan March
+          - €17
+        - - Nissan Note, automatic
+          - €19
+        - - Honda Civic, automatic
+          - €25
+        - - Toyota Sienta, 7 seats
+          - €40
+        - - Nissan Serena, 8 seats
+          - €50
+        note: Lowest prices on the website; they depend on the season.
+    notes:
+      ru:
+      - 'С правами из страны с правосторонним движением снять франшизу полностью нельзя: останется €150–750.'
+      - Водителям до 25 и старше 70 лет франшизу удваивают.
+      en:
+      - 'With a licence from a country that drives on the right, the excess cannot be removed completely: €150–750 remains.'
+      - For drivers under 25 and over 70 the excess doubles.

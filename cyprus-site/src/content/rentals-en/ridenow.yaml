@@ -7,15 +7,15 @@ messengers: WhatsApp +357 99 132 851 (24/7)
 email: info@ridenow.tech
 day: yes, per minute, per hour and per day
 week: by tariff
-month: no
-long_term: no
+month: 'no'
+long_term: 'no'
 age: 'under 21 years or driving experience under a year: deposit €100'
 licence: non-Cypriot licences are accepted if you have been in Cyprus for less than 180 days (Russian ones too)
-no_credit_card: yes
+no_credit_card: 'yes'
 payment: named Visa or Mastercard, credit or debit, in the app
 deposit: usually none; under 21 years or driving experience under a year €100
 north: not allowed
-features: Fuel, VAT and basic insurance are included. Liability is €1,500, CDW+ reduces it to €99. Second drivers are not allowed. You may leave the car only in a permitted zone.
+features: Fuel, VAT and basic insurance are included. Liability for damage is €2,500, CDW+ reduces it to €199. Second drivers are not allowed. You may leave the car only in a permitted zone.
 sources:
 - https://ridenow.tech/terms_en
 - https://ridenow.tech/prices_en

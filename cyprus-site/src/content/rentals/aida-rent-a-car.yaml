@@ -12,22 +12,25 @@ email: не указано
 website: https://aida.rentals/
 day: да
 week: да
-month: не указано
+month: до 28 дней
 long_term: не указано
 age: 25–70 лет (по форме брони)
 licence: не указано
-no_credit_card: не указано
-payment: не указано
-deposit: не указано
+no_credit_card: нет, нужна кредитная карта основного водителя
+payment: карта
+deposit: равен франшизе; 0 с пакетом Chillax Pack
 north: не указано
 verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://aida.rentals/
+- https://aida.rentals/faq
+- https://aida.rentals/terms
 kind: local
 city_codes:
 - limassol
 term: day
 term_label: От дня
-deposit_flag: ''
+deposit_flag: 'yes'
 checked: false
+keep_manual: true

@@ -12,13 +12,13 @@ email: info@cameldrive.com
 website: https://www.cameldrive.com/
 day: да
 week: да
-month: от 2 месяцев
+month: от 1 месяца
 long_term: да
 age: 25–70 лет, стаж от 3 лет
 licence: не указано
 no_credit_card: да
 payment: дебетовая или кредитная карта, наличные при получении
-deposit: без депозита на сутки и неделю; от 2 месяцев 100 евро
+deposit: без депозита на сутки и неделю; от месяца 100 евро
 north: не указано
 features: Работают с гостями острова. Второй водитель и детские кресла включены. Аванс 20 евро входит в стоимость.
 verified: 30.11–01.12.2026
@@ -34,3 +34,4 @@ term: day
 term_label: От дня
 deposit_flag: 'no'
 checked: false
+keep_manual: true

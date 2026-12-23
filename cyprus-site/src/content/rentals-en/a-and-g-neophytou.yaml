@@ -5,15 +5,15 @@ delivery: Paphos, Polis and Latchi, Limassol, Protaras and Ayia Napa, Larnaca, N
 phone: +357 26 220 193, +357 99 427 584; urgent booking +357 99 866 060
 messengers: WhatsApp +357 99 313 477
 email: rentals@agrentacar.com
-day: yes
-week: yes
+day: 'yes'
+week: 'yes'
 month: not stated
 long_term: not stated
 age: usually 23–70 years
 licence: not stated
-no_credit_card: yes
+no_credit_card: 'yes'
 payment: credit card or cash on pick-up
-deposit: not published
+deposit: no deposit
 north: not stated
 features: One additional driver and the first child seat are free.
 sources:

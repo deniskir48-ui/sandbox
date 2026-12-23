@@ -177,6 +177,12 @@
     .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
     .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
 
+    .sec p, .sec ul { margin: 10px 0 0; } .sec ul { padding-left: 20px; } .sec li { margin: 6px 0; } .sec a { color: var(--patina); text-underline-offset: 3px; }
+    .ptab { width: 100%; border-collapse: collapse; margin: 12px 0 0; font-variant-numeric: tabular-nums; } .ptab th, .ptab td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .ptab th { color: var(--muted); font-size: .85rem; font-weight: 600; } .ptab .pr { font-weight: 600; } .jump { margin: 12px 0 0; } .jump a { color: var(--patina); text-underline-offset: 3px; font-weight: 600; }
+    .slist .prc { display: block; font-weight: 600; margin-top: 4px; }
+    .sec[id] { scroll-margin-top: 80px; } .fees td:first-child { width: 40%; color: var(--muted); } .tw { overflow-x: auto; }
+    @media (max-width: 640px) { .ptab { font-size: .92rem; } .ptab th, .ptab td { padding-right: 8px; } }
     /* Аренда авто: тип справа в строке названия, группы фактов в карточке. */
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; }
@@ -218,6 +224,7 @@
     <p class="crumb"><a href="/cyprus/guide/">Гид</a> · Автомобили</p>
     <h1>Аренда авто на севере Кипра</h1>
     <p class="lead">Прокаты, каршеринг и агрегаторы по всему Кипру. В карточке каждого: где забрать машину, с какого возраста дают, нужна ли кредитная карта, какой депозит и можно ли ехать на север. Со ссылками на сайты и условия самих прокатов.</p>
+    
     <div class="chips" role="group" aria-label="Город">
       <button class="chip" type="button" data-city="" aria-pressed="true">Все <small>68</small></button>
       <button class="chip" type="button" data-city="limassol" aria-pressed="false">Лимассол <small>35</small></button>
@@ -252,7 +259,7 @@
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
-      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="/cyprus/guide/car-rental/a-and-g-neophytou/">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="no"><a href="/cyprus/guide/car-rental/a-and-g-neophytou/">
         <span class="nm"><b>A&amp;G Neophytou</b></span>
         <span class="ct" title="Пафос, доставка по Кипру">Пафос · доставка</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
@@ -264,7 +271,7 @@
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
-      <li data-city="limassol" data-kind="local" data-term="day" data-dep=""><a href="/cyprus/guide/car-rental/aida-rent-a-car/">
+      <li data-city="limassol" data-kind="local" data-term="day" data-dep="yes"><a href="/cyprus/guide/car-rental/aida-rent-a-car/">
         <span class="nm"><b>AIDA Rent-a-Car</b></span>
         <span class="ct" title="Лимассол">Лимассол</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
@@ -366,7 +373,7 @@
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От дня</span></span>
         <span class="kd">Местный прокат</span>
       </a></li>
-      <li data-city="paphos" data-kind="local" data-term="day" data-dep=""><a href="/cyprus/guide/car-rental/houlos-car-rental/">
+      <li data-city="paphos" data-kind="local" data-term="day" data-dep="no"><a href="/cyprus/guide/car-rental/houlos-car-rental/">
         <span class="nm"><b>Houlos Car Rental</b></span>
         <span class="ct" title="Пафос, Корал-Бэй, доставка по Кипру">Пафос, Корал-Бэй · доставка</span>
         <span class="tm"><span class="pill" title="Минимальный срок аренды">От 3 дней</span></span>
@@ -644,6 +651,7 @@
       </a></li>
     </ul>
     <p class="empty" id="empty" hidden>Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.</p>
+    
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">Что проверить перед бронью</h2>
       <p><b>Карта и депозит.</b> Депозит в карточках означает залог, а не франшизу; где указана франшиза, это отмечено. Многие сети блокируют залог только на кредитной карте основного водителя. У части местных прокатов подходит дебетовая карта или наличные.</p>

@@ -2,6 +2,7 @@
  * Гид → Автомобили → Аренда авто (DEC-W74): /cyprus/guide/car-rental/ — прокаты с фильтрами, /cyprus/guide/car-rental/<slug>/ — карточка проката.
  * Источник — src/content/rentals/*.yaml (импорт таблицы владельца: scripts/import-rentals.py). Цен нет: в таблице их нет намеренно.
  * Тексты ячеек показываются как есть; коды для фильтров (город, аэропорт, срок, карта) импорт выводит из этих текстов.
+ * Доплаты, франшиза, опубликованные цены и «Полезно знать» — src/data/rental-terms.yaml (DEC-W132): отдельно от таблицы, чтобы импорт их не стирал.
  * Агрегаторы — отдельный тип в общем списке (DEC-W76): срок и депозит у них зависят от выбранного проката.
  * Для превью в Claude всё собирается в один файл: карточки открываются внутри страницы (#r-<slug>).
  */
@@ -10,6 +11,7 @@ import path from 'node:path';
 import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS, NEWTAB } from './build-schools.mjs';
+import { SEC_CSS, sectionKit } from './sections.mjs';
 
 const DIR = path.resolve('src/content/rentals');
 const HUB_RU = '/cyprus/guide/';
@@ -75,7 +77,15 @@ export function loadRentals(lang = 'ru') {
   }).filter((r) => r && r.status === 'published').sort((a, b) => a.order - b.order);
 }
 
-export const CSS = `${SCH_CSS}
+const TERMS_FILE = path.resolve('src/data/rental-terms.yaml');
+// Подписи доплат: [ключ, по-русски, по-английски]
+const FEES = [['driver2', 'Второй водитель', 'Second driver'], ['seat', 'Детское кресло', 'Child seat'], ['young', 'Молодой водитель', 'Young driver'], ['senior', 'Пожилой водитель', 'Senior driver'],
+  ['airport', 'Аэропорт', 'Airport'], ['delivery', 'Доставка', 'Delivery'], ['night', 'Вне рабочих часов', 'Out of hours'], ['oneway', 'Вернуть в другом месте', 'Return elsewhere'],
+  ['zero', 'Уменьшить франшизу', 'Reduce the excess'], ['glass', 'Страховка шин и стёкол', 'Tyre and glass cover'], ['km', 'Лишний километр', 'Extra kilometre'], ['late', 'Опоздание', 'Late return'], ['fine', 'Обработка штрафа', 'Fine admin fee']];
+
+export const CSS = `${SCH_CSS}${SEC_CSS}
+    .sec[id] { scroll-margin-top: 80px; } .fees td:first-child { width: 40%; color: var(--muted); } .tw { overflow-x: auto; }
+    @media (max-width: 640px) { .ptab { font-size: .92rem; } .ptab th, .ptab td { padding-right: 8px; } }
     /* Аренда авто: тип справа в строке названия, группы фактов в карточке. */
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; }
@@ -123,6 +133,11 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const list = all;
   const aggs = all.filter((r) => r.kind === 'aggregator');
   const firms = all.length - aggs.length;
+  const kit = sectionKit(esc), { metaDesc } = kit;
+  const section = (x) => kit.section(x).replace(/(€\d+) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(>от) (?=€)/g, '$1\u00a0'); // «€1 100» и «от €196» не рвутся на строки
+  const terms = yaml.load(fs.readFileSync(TERMS_FILE, 'utf8')), T = terms.items, lg = EN ? 'en' : 'ru';
+  for (const k of Object.keys(T)) if (!all.some((r) => r.slug === k)) throw new Error(`rental-terms.yaml: нет проката ${k}`);
+  const more = (r, k) => T[r.slug]?.[k]?.[lg], termsDate = (() => { const [y, m, d] = terms.checked.split('-'); return `${d}.${m}.${y}`; })();
   const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS, lang });
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((r) => r.city_codes.includes(c)).length]));
 
@@ -172,20 +187,24 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     <p class="kicker">${esc([r.type === 'Агрегатор' ? t('Агрегатор', 'Aggregator') : kindOf(r), termLabel(r) && `${t('минимальный срок', 'minimum period')}: ${termLabel(r).toLowerCase()}`].filter(Boolean).join(' · '))}</p>
     ${r.note ? `<p class="note">${esc(r.note)}</p>` : ''}
     ${r.checked ? `<section class="op"><h2>${t('Проверено лично', 'Personally checked')}</h2><p class="who">${EN ? `The City Compas author has used this ${r.kind === 'carsharing' ? 'service' : 'company'} himself.` : `Автор City Compas пользовался ${r.kind === 'carsharing' ? 'этим сервисом' : 'этим прокатом'} сам.`}</p>${r.author_review && r.features ? `<p>${esc(r.features)}</p>` : ''}</section>` : ''}
+    ${more(r, 'summary') ? `<p class="lead">${esc(more(r, 'summary'))}</p>` : ''}
     <h2 class="grp">${t('Где и как связаться', 'Where and how to contact')}</h2>
     <dl class="facts">
       ${row(t('Города', 'Cities'), r.cities)}${row(t('Офис', 'Office'), r.office, (x) => x.split('; ').map(esc).join('<br>'))}${row(t('Аэропорты', 'Airports'), r.airports)}${row(t('Доставка', 'Delivery'), r.delivery)}
       ${agg ? '' : row(t('Телефон', 'Phone'), r.phone || NA, phones, true)}${row(t('Мессенджеры', 'Messengers'), r.messengers, messengers)}${row('Email', r.email, mail)}${row(t('Сайт', 'Website'), r.website, site)}
     </dl>
     ${maps(r)}
+    ${T[r.slug]?.prices ? section({ title: T[r.slug].prices[lg].title || t('Цены', 'Prices'), table: T[r.slug].prices[lg], after: T[r.slug].prices[lg].note }) : ''}
+    ${T[r.slug]?.fees ? section({ title: t('Что добавится к цене', 'What is added to the price'), table: { rows: FEES.filter(([k]) => T[r.slug].fees[k]).map(([k, ru, en]) => [EN ? en : ru, T[r.slug].fees[k][lg]]) } }).replace('class="ptab"', 'class="ptab fees"') : ''}
+    ${more(r, 'notes') ? section({ title: t('Полезно знать', 'Good to know'), list: more(r, 'notes') }) : ''}
     ${agg ? `<p class="note">${t('Площадка собирает предложения разных прокатов. Срок, возраст, права, оплата, депозит и выезд на север зависят от проката и тарифа, которые вы выберете.', 'The platform collects offers from different rental companies. Rental period, age, licence, payment, deposit and driving to the north depend on the company and rate you choose.')}</p>` : `
     <h2 class="grp">${t('Сроки', 'Rental periods')}</h2>
     <dl class="facts">${row(t('На день', 'One day'), r.day, esc, true)}${row(t('На неделю', 'One week'), r.week, esc, true)}${row(t('На месяц', 'One month'), r.month, esc, true)}${row(t('Долгий срок', 'Long term'), r.long_term, esc, true)}</dl>
     <h2 class="grp">${t('Условия', 'Conditions')}</h2>
-    <dl class="facts">${row(t('Возраст и стаж', 'Age and experience'), r.age, esc, true)}${row(t('Права не из ЕС и МВУ', 'Non-EU licence and IDP'), r.licence, esc, true)}${row(t('Без кредитной карты', 'Without a credit card'), r.no_credit_card, esc, true)}${row(t('Оплата', 'Payment'), r.payment, esc, true)}${row(t('Депозит', 'Deposit'), r.deposit, esc, true)}${row(t('Выезд на север', 'Driving to the north'), r.north, esc, true)}${row(t('Русский язык', 'Russian language'), r.russian || NA, esc, true)}</dl>`}
+    <dl class="facts">${row(t('Возраст и стаж', 'Age and experience'), r.age, esc, true)}${row(t('Права не из ЕС и МВУ', 'Non-EU licence and IDP'), r.licence, esc, true)}${row(t('Без кредитной карты', 'Without a credit card'), r.no_credit_card, esc, true)}${row(t('Оплата', 'Payment'), r.payment, esc, true)}${row(t('Депозит', 'Deposit'), r.deposit, esc, true)}${row(t('Франшиза', 'Excess'), more(r, 'excess'))}${row(t('Топливо', 'Fuel'), more(r, 'fuel'))}${row(t('Пробег', 'Mileage'), more(r, 'km'))}${row(t('Отмена', 'Cancellation'), more(r, 'cancel'))}${row(t('Выезд на север', 'Driving to the north'), r.north, esc, true)}${row(t('Русский язык', 'Russian language'), r.russian || NA, esc, true)}</dl>`}
     ${r.features && !r.author_review ? `<h2 class="grp">${t('Особенности', 'Notes')}</h2><p class="ftext">${esc(r.features)}</p>` : ''}
     ${r.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${r.sources.map((s) => `<li>${srcLink(s)}</li>`).join('')}</ul>` : ''}
-    <p class="meta">${EN ? `Checked on ${esc(verified(r.verified))}. “Not stated” means the company does not publish this on its website or in its terms; it does not mean there is no restriction or fee. Conditions, deposits and licence requirements change, so confirm with the company before booking.` : `Проверено ${esc(verifiedRu(r.verified))}. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.`}</p>
+    <p class="meta">${EN ? `Checked on ${esc(verified(r.verified))}${T[r.slug] ? `, prices and fees on ${esc(verified(termsDate))}` : ''}. “Not stated” means the company does not publish this on its website or in its terms; it does not mean there is no restriction or fee. Conditions, deposits and licence requirements change, so confirm with the company before booking.` : `Проверено ${esc(verifiedRu(r.verified))}${T[r.slug] ? `, цены и доплаты ${esc(verifiedRu(termsDate))}` : ''}. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.`}</p>
     ${others.length ? `<nav class="more" aria-label="${t('Другие прокаты', 'Other rental companies')}"><h2>${t('Ещё прокаты', 'More rental companies')} ${esc(city[2])}</h2><ul>${others.map((x) => `<li><a href="${link(x)}">${esc(x.name)}</a></li>`).join('')}${near.length > others.length ? `<li><a href="${artifact ? `#city-${city[0]}` : (CITY_PATH[city[0]] ? `${IDX}${CITY_PATH[city[0]]}/` : `${IDX}?city=${city[0]}`)}">${t('Все', 'All')} ${near.length + 1} ${rentWord(near.length + 1)} ${esc(city[2])} →</a></li>` : ''}</ul></nav>` : ''}`;
   };
 
@@ -247,13 +266,58 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   ${artifact ? '' : "var q = new URLSearchParams(location.search); st.city = '" + pre + "'; Object.keys(st).forEach(function (k) { if (q.get(k)) st[k] = q.get(k); }); apply(false);"}
   window.__setCity = function (c) { st.city = c; apply(false); };
 })();</script>`;
-  const listMain = (artifact, h1) => `
+  // Сравнение прокатов — только на общей странице: на страницах городов тот же список без повтора текста.
+  const A = (slug, tx) => { const x = all.find((q) => q.slug === slug); if (!x) throw new Error(`rentals: нет проката ${slug}`); return `[${tx || plainName(x.name)}](${IDX}${slug}/)`; };
+  const names = (xs) => xs.map((x) => A(x)).join(', ');
+  const compare = [
+    ['price', { title: t('Сколько стоит неделя и месяц', 'What a week and a month cost'),
+      text: t(`Небольшая машина по ценам на сайтах прокатов ${verifiedRu(termsDate)}. Это зима: летом почти везде дороже. Дневные цены мы умножили на 7 и 30.`, `A small car at prices on company websites on ${verifiedEn(termsDate)}. This is winter: summer costs more almost everywhere. Daily prices are multiplied by 7 and 30.`),
+      table: { head: EN ? ['Company and car', 'Week', 'Month'] : ['Прокат и машина', 'Неделя', 'Месяц'], rows: EN ? [
+        [`${A('carrentalcyprus')}, Nissan Note, automatic`, '€140', '€360'], [`${A('lanarent')}, VW Polo, automatic`, '€140', '€390'], [`${A('camel-car-hire')}, Suzuki Swift, automatic`, '€224', '€450'],
+        [`${A('rent-and-drive')}, Nissan Note`, '€210', '€620 for 31 days'], [`${A('rents-in-cyprus')}, Nissan March, automatic`, '–', '€609'], [`${A('houlos-car-rental')}, Toyota Yaris, automatic`, 'from €196', '–'],
+        [`${A('layth-rent-a-car')}, economy, automatic`, 'from €175', '–'], [`${A('suncars')}, Suzuki Alto`, '–', '€350'], [`${A('getmancar')}, 500 km a month`, '–', '€379 in winter, €850 in summer'], [`${A('kipra-rent-a-car')} (north), economy, automatic`, '€203', '€690']] : [
+        [`${A('carrentalcyprus')}, Nissan Note, автомат`, '€140', '€360'], [`${A('lanarent')}, VW Polo, автомат`, '€140', '€390'], [`${A('camel-car-hire')}, Suzuki Swift, автомат`, '€224', '€450'],
+        [`${A('rent-and-drive')}, Nissan Note`, '€210', '€620 за 31 день'], [`${A('rents-in-cyprus')}, Nissan March, автомат`, '–', '€609'], [`${A('houlos-car-rental')}, Toyota Yaris, автомат`, 'от €196', '–'],
+        [`${A('layth-rent-a-car')}, эконом, автомат`, 'от €175', '–'], [`${A('suncars')}, Suzuki Alto`, '–', '€350'], [`${A('getmancar')}, 500 км в месяц`, '–', '€379 зимой, €850 летом'], [`${A('kipra-rent-a-car')} (север), эконом, автомат`, '€203', '€690']] },
+      after: t('У большинства прокатов цены видны только после выбора дат.', 'Most companies show prices only after you choose dates.') }],
+    ['excess', { title: t('Франшиза: сколько заплатите при аварии', 'Excess: what you pay after an accident'),
+      text: t('Франшиза – ваша доля ремонта. Депозит – деньги, которые блокируют заранее. Часто эти суммы равны, но не всегда. Шины, стёкла и днище обычная страховка чаще всего не покрывает.', 'The excess is your share of the repair bill. The deposit is money blocked in advance. The two are often equal, but not always. Standard cover usually leaves out tyres, glass and the underside.'),
+      table: { head: EN ? ['Company', 'Small car', 'Cost to reduce it to zero'] : ['Прокат', 'Малая машина', 'Сколько стоит снять'], rows: EN ? [
+        [A('petsas'), '€700', '€10 per day, free from 7 days'], [A('camel-car-hire'), '€700', '€7.50–9 per day'], [A('astra'), '€700', '€10 per day'], [A('rent-and-drive'), '€600', '€10 per day'], [A('privilege-rent-a-car'), '€300–500', '€11 per day, from 7 days'],
+        [A('smoothride'), '€1,071', '€13 per day'], [A('europcar'), 'from €1,100', 'from €14 per day'], [A('hertz'), '€800', '€12 per day to €250, another €8 to zero'], [A('thrifty'), '€900', '€15 per day to €350, another €12 to zero'],
+        [A('rents-in-cyprus'), 'full damage', '€15 per day, down to €300 only'], [A('ridenow'), '€2,500', 'CDW+ in the app, down to €199 only']] : [
+        [A('petsas'), '€700', '€10 в день, от 7 дней бесплатно'], [A('camel-car-hire'), '€700', '€7,50–9 в день'], [A('astra'), '€700', '€10 в день'], [A('rent-and-drive'), '€600', '€10 в день'], [A('privilege-rent-a-car'), '€300–500', '€11 в день, от 7 дней'],
+        [A('smoothride'), '€1 071', '€13 в день'], [A('europcar'), 'от €1 100', 'от €14 в день'], [A('hertz'), '€800', '€12 в день до €250, ещё €8 до нуля'], [A('thrifty'), '€900', '€15 в день до €350, ещё €12 до нуля'],
+        [A('rents-in-cyprus'), 'весь ущерб', '€15 в день, только до €300'], [A('ridenow'), '€2 500', 'CDW+ в приложении, только до €199']] } }],
+    ['extras', { title: t('Что добавляют к цене', 'What gets added to the price'), list: EN ? [
+      `Second driver: free at ${names(['petsas', 'camel-car-hire', 'houlos-car-rental', 'layth-rent-a-car', 'phelena-rent-a-car', 'champion-rental'])}. Elsewhere usually €3–7 per day.`,
+      'Drivers under 25: €5–15 per day. After 70 many companies charge the same.', 'Pick-up or return out of hours: €20–35.', 'Child seat: free at many local companies, up to €9 per day at the chains.',
+      `Airport: free at some, a €20 charge at others (${names(['petsas', 'europcar'])}).`, 'Traffic fine: on top of the fine itself, the company takes €10–40 for processing it.'] : [
+      `Второй водитель: бесплатно у ${names(['petsas', 'camel-car-hire', 'houlos-car-rental', 'layth-rent-a-car', 'phelena-rent-a-car', 'champion-rental'])}. У других обычно €3–7 в день.`,
+      'Водитель до 25 лет: €5–15 в день. После 70 лет многие берут столько же.', 'Выдача или возврат вне рабочих часов: €20–35.', 'Детское кресло: у многих местных прокатов бесплатно, у сетей до €9 в день.',
+      `Аэропорт: у одних бесплатно, у других сбор €20 (${names(['petsas', 'europcar'])}).`, 'Штраф за нарушение: кроме самого штрафа прокат возьмёт €10–40 за оформление.'] }],
+    ['choose', { title: t('Как выбрать', 'How to choose'), list: EN ? [
+      `No deposit and no credit card: ${names(['a-and-g-neophytou', 'houlos-car-rental', 'layth-rent-a-car', 'phelena-rent-a-car', 'privilege-rent-a-car'])}.`,
+      `A week with full insurance: at ${A('petsas')} zero excess is included from 7 days.`, `A month or longer: ${names(['suncars', 'getmancar', 'smoothride', 'hertz-flex-drive', 'camel-car-hire'])}. ${`[Rental, subscription or leasing](/en/cyprus/articles/arenda-avto-kipr/)`}: which is cheaper.`,
+      `A couple of hours: ${A('ridenow')}.`, `Drivers over 75: ${names(['rents-in-cyprus', 'elephant-rent-a-car'])} accept drivers up to 90.`,
+      `Driving to the north: ${A('layth-rent-a-car')} allows it, ${A('rents-in-cyprus')} needs permission. Arrange insurance for the north separately.`] : [
+      `Без депозита и кредитки: ${names(['a-and-g-neophytou', 'houlos-car-rental', 'layth-rent-a-car', 'phelena-rent-a-car', 'privilege-rent-a-car'])}.`,
+      `Неделя с полной страховкой: у ${A('petsas')} от 7 дней нулевая франшиза уже в цене.`, `Месяц и дольше: ${names(['suncars', 'getmancar', 'smoothride', 'hertz-flex-drive', 'camel-car-hire'])}. ${`[Аренда, подписка или лизинг](/cyprus/articles/arenda-avto-kipr/)`}: что выгоднее.`,
+      `Пара часов: ${A('ridenow')}.`, `Водителю больше 75 лет: ${names(['rents-in-cyprus', 'elephant-rent-a-car'])} сдают до 90 лет.`,
+      `Поездка на север: ${A('layth-rent-a-car')} разрешает, ${A('rents-in-cyprus')} по согласованию. Страховку для севера оформляют отдельно.`] }],
+  ];
+  const compareHtml = compare.map(([id, x]) => section(x).replace('<section class="sec">', `<section class="sec" id="${id}">`)).join('');
+  const jump = `<p class="jump">${compare.map(([id, x]) => `<a href="#${id}">${esc(x.title.split(':')[0])}</a>`).join(' · ')}</p>`;
+
+  const listMain = (artifact, h1, pre) => `
     ${intro(artifact, h1)}
+    ${artifact || pre ? '' : jump}
     ${chips}
     ${sels}
     <ul class="slist rl" id="rl">${list.map((r) => tile(r, artifact ? `#r-${r.slug}` : `${IDX}${r.slug}/`)).join('')}
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких прокатов в Гиде нет. Попробуйте убрать один из фильтров.', 'No rental companies match. Try removing one of the filters.')}</p>
+    ${artifact || pre ? '' : compareHtml}
     ${howto}${artifact ? '' : `
     <p class="cities">${t('Прокаты по городам', 'Rental companies by city')}: ${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `<a href="${IDX}${CITY_PATH[c]}/">${esc(t)}</a>`).join(' · ')}</p>`}`;
 
@@ -266,7 +330,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Аренда авто', 'Car rental'), idxUrl], ...(pre ? [[h1, url]] : [])])] })}
 <div class="wrap">
   ${si.top}
-  <main class="sch">${listMain(false, h1)}
+  <main class="sch">${listMain(false, h1, pre)}
   </main>
   ${si.foot}
 </div>
@@ -293,7 +357,7 @@ ${filterJs(false, pre)}
     const url = `${SITE_URL}${IDX}${r.slug}/`, sp = shell(HUB, false);
     const tel = r.phone?.match(/\+\d{2,3}(?: ?\d)+/);
     const ld = { '@context': 'https://schema.org', '@type': 'AutoRental', name: plainName(r.name), url: /^https?:/.test(r.website || '') ? r.website : url, ...(tel ? { telephone: tel[0] } : {}) };
-    const description = (EN ? `${plainName(r.name)}: ${[kindOf(r).toLowerCase(), r.cities].filter(Boolean).join(', ')}. Rental periods, age, licence, payment, deposit and sources.`
+    const description = more(r, 'summary') ? metaDesc(plainName(r.name), more(r, 'summary')) : (EN ? `${plainName(r.name)}: ${[kindOf(r).toLowerCase(), r.cities].filter(Boolean).join(', ')}. Rental periods, age, licence, payment, deposit and sources.`
       : `${plainName(r.name)}: ${[r.type === 'Агрегатор' ? 'агрегатор' : kindOf(r), r.cities].filter(Boolean).join(', ')}. Сроки, возраст, права, оплата, депозит и источники.`).slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, r.slug), { recursive: true });
     fs.writeFileSync(path.join(SITE_DIR, IDX, r.slug, 'index.html'), `${head({ title: `${plainName(r.name)}: ${r.kind === 'carsharing' ? t('каршеринг', 'car sharing') : t('аренда авто', 'car rental')} ${whereIn(r)}`, description, url, image: `${SITE_URL}${IDX_RU}og.png`, type: 'website', ld: [ld, crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Аренда авто', 'Car rental'), idxUrl], [plainName(r.name), url]])] })}

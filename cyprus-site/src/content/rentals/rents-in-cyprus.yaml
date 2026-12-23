@@ -19,7 +19,7 @@ licence: не указано
 no_credit_card: да
 payment: наличные или карта при получении
 deposit: 300 евро, наличными или картой
-north: не указано
+north: только с разрешения проката и с отдельной страховкой
 russian: говорят по-русски
 features: Сдают ещё багги и скутеры.
 verified: 30.11–01.12.2026
@@ -38,3 +38,4 @@ term: day
 term_label: От дня
 deposit_flag: 'yes'
 checked: false
+keep_manual: true
