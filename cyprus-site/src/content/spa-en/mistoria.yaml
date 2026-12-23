@@ -1,6 +1,54 @@
-area: mountains of Paphos district (Amazing Cyprus Glamping Domes)
+area: mountains of Paphos district, next to Amazing Cyprus Glamping Domes
 hours: daily 10:00–23:00
-facilities: wood-fired banya, steam room, plunge pool, veniks, birch and oak bath brooms (oak, birch, eucalyptus, linden and others), Uzbek cuisine
-access: the whole banya for your group of up to 6 guests, minimum 2 hours; book online, by phone or on WhatsApp
-price: €60 per hour, minimum 2 hours; veniks €25; VIP package €450 (banya for 2 hours for up to 6 guests, plov, drinks); 5% weekday discount (per the website)
-summary: A wood-fired banya in the mountains of Paphos district, at the Amazing Cyprus Glamping Domes. The banya is booked as a whole for your group, and the price includes the plunge pool, towels, robes, tea and snacks.
+facilities: wood-fired banya, plunge pool, veniks (bath brooms), scrubs, Uzbek food, free parking
+access: the whole banya for your group, minimum 2 hours; book online, by phone or on WhatsApp
+price: €60 per hour for the whole banya, up to 6 guests, minimum 2 hours (per the website)
+tile_price: €120 for 2 hours, up to 6 guests
+summary: A wood-fired banya in the mountains of Paphos district. You rent it for your group, and towels, bathrobes, the plunge pool, tea and snacks are already included.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Banya for 2 hours, up to 6 guests
+      - €120
+    - - Each additional hour
+      - €60
+    - - Each guest above six
+      - €20
+  after: 'For six people that is €20 each. The website promises 5% off weekday bookings.
+
+
+    The price includes the plunge pool, towels, bathrobes, slippers, banya hats, essential oils, herbal tea and snacks.'
+- title: What costs extra
+  table:
+    rows:
+    - - 'Venik: oak, birch, eucalyptus, linden, bird cherry'
+      - €25
+    - - Honey or salt scrub
+      - €25
+    - - Ice plunge pool
+      - €120
+    - - Plunge pool with oranges or lemons
+      - €100
+    - - Wood-fired plov (pilaf) with salad
+      - €300
+    - - Homemade lemonade, 4 litres
+      - €25
+  after: The special plunge pools and plov must be ordered in advance.
+- title: Is the VIP package worth it
+  text: 'The €450 VIP package is 2 hours in the banya, plov for six, 4 litres of beer, fruit, tea, snacks and the plunge pool.
+
+
+    The banya and plov cost €420 separately, so the beer and fruit add €30. It makes sense if you wanted plov anyway.'
+- title: Who it suits
+  list:
+  - 'Groups of up to 6: there is nothing to bring, and the price is the same at any time of day.'
+  - Anyone who wants plov, manti or lagman after the banya.
+  - For two it is €60 per person for 2 hours.
+- title: What to ask when booking
+  list:
+  - Whether VAT is included. The website does not say.
+  - The exact map pin and the condition of the road.
+  - Whether a steam master is available. The price list has no such service.
+- title: Staying overnight
+  text: There are domes for rent next door. See [Amazing Cyprus Glamping Domes](/en/cyprus/guide/glamping/amazing-cyprus-glamping-domes/).

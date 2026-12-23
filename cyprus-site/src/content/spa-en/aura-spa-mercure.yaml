@@ -1,4 +1,41 @@
 area: Oroklini
 hours: daily 9:00–20:00
-facilities: sauna, steam room, jacuzzi, massage
-summary: A spa at the Mercure Larnaca Beach Resort in Oroklini. Conditions for non-hotel guests are not described on the website, so check by phone.
+facilities: jacuzzi, sauna, eucalyptus steam bath, gym, relaxation room, massage
+access: access for 3 hours, a day or by membership; book by phone
+price: 3 hours €30, day €50, day for two €90 (per the website)
+tile_price: €30 for 3 hours
+summary: A spa at the Mercure Larnaca Beach Resort in Oroklini. You can buy access for 3 hours or a whole day, with a towel and robe included.
+sections:
+- title: Entry prices
+  table:
+    rows:
+    - - 3 hours
+      - €30
+    - - Day, 1 person
+      - €50
+    - - Day, 2 people
+      - €90
+    - - 1 month
+      - €400
+    - - 3 months
+      - €1,150
+  after: Includes the jacuzzi, sauna, steam bath, gym, relaxation room, showers, a towel, robe and slippers.
+- title: Massage prices
+  table:
+    rows:
+    - - Head or foot massage, 30 minutes
+      - €60
+    - - AURA signature massage, 1 hour
+      - €90
+    - - Deep tissue massage, 1 hour
+      - €100
+    - - Couples massage, 1 hour
+      - €180
+- title: Who it suits
+  list:
+  - 'Anyone who only needs a few hours: 3 hours are €20 cheaper than a day.'
+  - Anyone who wants to travel light, as a towel and robe are included.
+- title: What to ask when booking
+  list:
+  - Whether the pool is included. The website lists it among the facilities but not in what the packages include.
+  - Whether there is space on your day.

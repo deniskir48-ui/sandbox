@@ -1,5 +1,39 @@
 area: Germasogeia
 hours: daily 9:00–21:00
-facilities: hammam, bath, massage, manicure and pedicure
+facilities: hammam, massage, face and body care, manicure and pedicure, hairdresser
 access: by appointment online, by phone or on WhatsApp
-summary: A small spa in Germasogeia with a hammam and massage. Only a few guests are received at a time.
+price: traditional hammam €50, Moroccan from €100, massage from €45 (per the website)
+tile_price: hammam from €50
+summary: A small spa in Germasogeia that opened in 2026. It has a hammam with a therapist and 17 types of massage, and no prepayment is needed.
+sections:
+- title: Hammam prices
+  table:
+    rows:
+    - - 'Traditional: exfoliation and soap massage, 30 minutes'
+      - €50
+    - - 'Moroccan: black soap, exfoliation, clay, 60 minutes'
+      - €100
+    - - Moroccan with Cinq Mondes products
+      - €120
+    - - Lemon, honey and salt scrub, 30 minutes
+      - €35
+- title: Massage prices
+  table:
+    rows:
+    - - Foot massage
+      - from €45
+    - - Sports, Thai oil massage
+      - from €85
+    - - Four-hand massage
+      - from €160
+    - - Couples ritual
+      - from €360
+- title: How to save
+  list:
+  - A discount is promised on the first visit. The website does not say how much, so ask when you book.
+  - On weekdays there is a “Spa day”, a hammam and a massage in one visit at a special price.
+- title: Good to know
+  list:
+  - This is a hammam treatment with a therapist, not a steam room where you can sit as long as you like.
+  - They answer fastest on WhatsApp.
+  - You can cancel or move a visit up to 24 hours ahead.

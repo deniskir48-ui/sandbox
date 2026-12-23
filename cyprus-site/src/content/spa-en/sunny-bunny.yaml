@@ -1,5 +1,52 @@
 area: Germasogeia
-facilities: steam room, venik (birch/oak bath brooms), banya master, plunge pool or shower, relaxation room, massage
-access: the whole banya for your group of up to 8 people, slots by appointment with prepayment
-price: €120 for two (morning, 2 hours), €190 for two (day or evening, 3 hours), each additional guest +€20 per hour (per the website)
-summary: 'A private banya in Germasogeia: the session is booked as a whole for your group. You can invite a banya master and order a massage.'
+facilities: steam room at 60–90 °C, veniks (bath brooms), steam master, plunge pool or shower, relaxation room, massage
+access: the whole banya for your group of up to 8 people, by appointment with a small prepayment
+price: €120 for two in the morning (2 hours), €190 for two in the afternoon or evening (3 hours), each additional guest €20 per hour (per the website)
+tile_price: from €120 for two
+summary: A Russian banya in Germasogeia. The session is for your group only, up to 8 people. You can steam on your own or with a master.
+sections:
+- title: How much it costs
+  text: The base price is for two. Each additional guest pays €20 for every hour.
+  table:
+    head:
+    - Guests
+    - Morning, 2 hours
+    - Afternoon or evening, 3 hours
+    rows:
+    - - '2'
+      - €120
+      - €190
+    - - '4'
+      - €200
+      - €310
+    - - '6'
+      - €280
+      - €430
+    - - '8'
+      - €360
+      - €550
+  after: The prices for two are from the website, the rest we worked out from their rule of “+€20 per guest per hour”. Confirm the total when you book.
+- title: What costs extra
+  table:
+    rows:
+    - - Steaming by a master
+      - €80 per guest
+    - - Venik (bath broom)
+      - €15
+    - - Massage
+      - €80 per hour
+    - - Couples massage
+      - €160 per hour
+    - - Extra hour, 22:00–23:00
+      - €100
+- title: Who it suits
+  list:
+  - 'Couples: no need to leave town, and a morning session is €60 per person.'
+  - 'Beginners: a master can set the right heat and pace.'
+  - A large group will pay more than at banyas with one price for everyone.
+- title: Good to know
+  list:
+  - Children are allowed, but arrange it in advance.
+  - You are asked not to drink alcohol before the banya.
+  - With high blood pressure, heart disease or pregnancy, ask your doctor first and tell the staff.
+  - Pay on site by card or in cash.

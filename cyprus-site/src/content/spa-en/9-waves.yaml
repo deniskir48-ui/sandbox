@@ -1,6 +1,39 @@
 area: Softades and Oroklini
-hours: 'Kahuna sessions: Tue and Thu 17:30, Sun 11:00'
+hours: see the booking page; from 7 January on Thursdays at 17:30 and 18:30
 facilities: wood-fired Swedish sauna tents, sea dips between rounds, ice baths
-access: 'shared 55-minute session or the whole sauna for your group of up to 8; book online. Locations: Kahuna Surfhouse on Softades Beach and Regatta All Day Beach Lounge in Oroklini'
-price: 'session €17, 5 sessions €63.50, whole sauna for your group €87 for 1.5 hours'
+access: shared 55-minute session or the whole sauna for your group of up to 8; book online. Sessions currently run at Kahuna Surfhouse on Softades Beach, the second location is Regatta in Oroklini
+price: session €17, 5 sessions €63.50, whole sauna for your group from €87 for 1.5 hours
+tile_price: €17 per person
 summary: Pop-up wood-fired Swedish saunas on the beach, with rounds of heat between dips in the sea. The main spot is at Kahuna Surfhouse on Softades Beach near Larnaca.
+sections:
+- title: How much it costs
+  table:
+    head:
+    - What
+    - Price
+    rows:
+    - - Shared session, 55 minutes
+      - €17
+    - - 5 sessions at once, €12.70 each
+      - €63.50
+    - - 'Membership: 4 sessions a month and a guest pass'
+      - €42 a month
+    - - Whole sauna off-peak, 1.5 hours, up to 8 people
+      - €87
+    - - Whole sauna during shared-session hours, 55 minutes, up to 8 people
+      - €117
+  after: For a group it is better to ask for an off-peak time. For eight that is about €11 each, and the session is longer.
+- title: Schedule
+  text: As of 23 December the calendar shows Sunday 27 December at 11:00 and 12:00, Tuesday 29 December at 17:30 and 18:30, and from 7 January Thursdays at 17:30 and 18:30. Check the booking page before you go.
+- title: What to bring
+  list:
+  - Swimwear, two towels and warm clothes to change into.
+  - 'Water shoes: you go into the sea straight from the sauna.'
+  - Drinking water. The Kahuna bar sells drinks and snacks.
+- title: How to book the whole sauna
+  list:
+  - Ask at least 24 hours ahead for a weekday and 48 hours for a weekend.
+  - You can suggest three dates, and they will agree the exact time with you.
+  - Firewood and essential oils are included.
+- title: Cancellation
+  text: You can cancel or move a session up to 24 hours before it starts and get your money back. If the organisers cancel, you are refunded in full.

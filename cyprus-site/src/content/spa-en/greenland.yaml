@@ -1,4 +1,33 @@
 area: Eptagonia
-facilities: three wood-fired banyas (Eucalyptus, Thunder, Cedar), plunge pools with artesian water, hayloft, massage rooms, steaming with a banya master
-access: by appointment
-summary: 'A countryside leisure complex in the mountains of Limassol district. Russian banya: three wood-fired banyas, plunge pools with artesian water, a hayloft and massage.'
+hours: Tue–Sun, closed Mondays; times by appointment
+facilities: three wood-fired banyas, plunge pools at 15–18 °C, hammam, salt room, wood-fired hot tub, massage, restaurant
+access: by appointment by phone
+tile_price: price on request
+summary: A leisure park in the mountains above Limassol with three wood-fired Russian banyas. There is also a hammam, a salt room, a restaurant, fishing and glamping, so you can come for the whole day.
+sections:
+- title: How the banyas differ
+  text: The temperature is the same everywhere, 60–85 °C, with 30–60% humidity and plunge pools at 15–18 °C. The difference is the wood and the stove.
+  list:
+  - '“Eucalyptus”: eucalyptus cladding and a large window with a view.'
+  - '“Grom” (Thunder): thermo-aspen cladding, a large window with a view, and a stove that rumbles when water is added.'
+  - '“Cedar”: Canadian cedar and a stove clad in soapstone.'
+  after: The complex has masters who steam guests with veniks (bath brooms).
+- title: What else is there
+  list:
+  - A hammam, a salt room, a wood-fired hot tub and massage at the spa centre.
+  - 'Restaurant: Wed–Fri 12:00–20:00, Sat and Sun 11:00–21:00.'
+  - Fishing and a barbecue area during the same hours.
+  - 'Kids’ zone: Sat and Sun only, 11:00–20:00.'
+- title: Who it suits
+  list:
+  - 'Families where not everyone wants the banya: at weekends the others have plenty to do.'
+  - Anyone who wants to spend a whole day out of town.
+  - On Tuesdays the banya is open but the restaurant is not, so plan your food.
+- title: What to ask when booking
+  text: There are no prices on the website, so ask about everything at once.
+  list:
+  - How much the banya costs, for how many hours and how many people.
+  - Whether a venik, towels and a master are included.
+  - Whether you will have the banya to yourselves.
+- title: Staying overnight
+  text: The park has its own [Greenland glamping](/en/cyprus/guide/glamping/greenland/), open Wednesday to Sunday.

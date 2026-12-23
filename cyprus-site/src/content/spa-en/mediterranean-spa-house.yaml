@@ -2,4 +2,19 @@ area: Larnaca
 hours: Tue–Sun 10:00–19:00, closed Mondays
 facilities: infrared sauna, massage and treatments
 access: by appointment
-summary: A city spa centre in Larnaca with an infrared sauna.
+price: infrared sauna €15 for 60 minutes (per the website)
+tile_price: sauna €15 per hour
+summary: A spa in Larnaca with massage, face and body care and an infrared sauna. An hour in the sauna costs €15.
+sections:
+- title: Infrared sauna
+  text: A session lasts 60 minutes and costs €15. A towel, slippers and a robe are provided.
+  after: An infrared sauna heats the body rather than the air. There is no steam and no bath brooms here, so it does not replace a Russian banya.
+- title: Good to know
+  list:
+  - Swimwear is mandatory, bring your own.
+  - The sauna is not suitable if you are pregnant, have a heart condition, blood pressure problems or a fever. Ask your doctor first.
+  - A gift voucher is valid for 6 months and is not refundable. One extension costs €30.
+- title: Who it suits
+  list:
+  - Anyone in central Larnaca who wants to warm up alone without spending much.
+  - Anyone who wants to combine a sauna and a massage in one visit.

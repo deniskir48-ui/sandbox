@@ -1,5 +1,32 @@
 area: Limassol
-hours: until 23:30 (per Google Maps)
-facilities: sauna and cold plunge pool (judging by photos on Google Maps)
-access: by appointment by phone
-summary: A sauna with a cold plunge pool in Limassol. 5.0 from 11 reviews on Google Maps (December 2026).
+hours: daily 6:30–23:00
+facilities: sauna, filtered cold plunge, shower, changing area, parking
+access: adults only, online booking
+price: one hour is €25 for one, €35 for two, €50 for a group of up to 6 (per Fresha)
+tile_price: from €25 per hour
+summary: A sauna and cold plunge in Limassol booked by the hour. It opens early in the morning, and you can come alone or in a group of up to 6.
+sections:
+- title: How much it costs
+  table:
+    head:
+    - Session
+    - Price
+    rows:
+    - - Sauna and cold plunge, 1 person, 1 hour
+      - €25
+    - - Sauna and cold plunge, up to 2 people, 1 hour
+      - €35
+    - - Sauna and cold plunge, up to 6 people, 1 hour
+      - €50
+    - - Cold plunge only, 15 minutes
+      - €10
+  after: For three or more, take the €50 session. For six that is just over €8 each. On 23 December online booking showed discounts of up to 10%.
+- title: Good to know
+  list:
+  - 'Towels are not provided: you must bring your own.'
+  - Children are not admitted.
+  - There is a shower, a place to change and parking.
+- title: Who it suits
+  list:
+  - 'Before work or after training: it opens at 6:30.'
+  - 'Anyone who wants just heat and cold: the description mentions no bath brooms or tea.'

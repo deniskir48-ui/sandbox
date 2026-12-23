@@ -1,5 +1,33 @@
 area: Limassol
-facilities: 'two Russian banya suites: sauna, plunge pool, venik (birch/oak bath brooms) massage, salt peeling; massage'
-access: by appointment by phone only
-price: traditional Russian banya for 2–3 hours €200–250 (2025 spa brochure)
-summary: A spa at the Parklane resort hotel in Limassol. There are two private Russian banya suites with a plunge pool.
+hours: daily 9:30–19:00 (per the 2025 brochure)
+facilities: private Russian banya suites with a sauna and plunge pool; venik (bath broom) massage, salt exfoliation, thalassotherapy, massage
+access: book by phone or WhatsApp +357 99 471689, ages 16 and over
+price: Russian banya €200 for 2 hours or €250 for 3 hours, €650 for two with massages (2025 brochure)
+tile_price: Russian banya from €200
+summary: A spa at the Parklane hotel in Limassol. The Russian banya here is a private suite with a sauna, a plunge pool and a venik (bath broom) massage.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Russian banya, 2 hours
+      - €200
+    - - Russian banya, 3 hours
+      - €250
+    - - 'Banya for two, 3 hours: two scrubs and two 55-minute massages'
+      - €650
+    - - Kalloni Experience massage, 60 / 90 minutes
+      - €140 / €175
+    - - Deep tissue massage, 60 / 70 minutes
+      - €135 / €145
+  after: These prices are from the June 2025 brochure, the latest we could find. Confirm them by phone before booking.
+- title: What the Russian banya includes
+  text: A sauna, a cold plunge pool, a venik massage and salt exfoliation.
+- title: Good to know
+  list:
+  - Arrive 30 minutes early, as you fill in a questionnaire on your first visit.
+  - Cancel at least 12 hours ahead. Later than that costs 50%, and a no-show costs the full price.
+  - Guests must be 16 or older.
+- title: Who it suits
+  list:
+  - A gift or a special occasion, if hotel service and privacy matter.
+  - For a group it is cheaper to rent a wood-fired banya out of town.

@@ -1,4 +1,13 @@
 area: Dierona
 hours: until 23:00 (per Google Maps)
-summary: A sauna in the mountain village of Dierona, Limassol district. 5.0 from 11 reviews on Google Maps (December 2026).
 access: by appointment by phone
+tile_price: price on request
+summary: A sauna in the mountain village of Dierona, Limassol district. 5.0 from 11 reviews on Google Maps (December 2026).
+sections:
+- title: What to ask when booking
+  text: We found no website or published prices for this place. Call before driving up to the mountains and ask the basics.
+  list:
+  - How much the sauna costs and for how many hours.
+  - Whether there is a plunge pool or a swimming pool.
+  - Whether you will be alone or with other guests.
+  - What to bring.

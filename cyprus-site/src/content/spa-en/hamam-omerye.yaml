@@ -1,5 +1,39 @@
 area: Old Town
 hours: Tue–Sun 10:00–20:30, closed Mondays; women only on Thursdays (per the hammam website)
-facilities: hammam, steam room area, rituals with peeling, massage
-access: by appointment, separate sessions for men and women
-summary: A working historic hammam in the Old Town of Nicosia. Rituals with peeling and massage by appointment.
+facilities: steam bath with a warm marble slab, exfoliation rituals, massage, an inner courtyard
+access: by appointment, ages 18 and over; women only on Thursdays
+price: bath entry €38, €65 for two, rituals from €68 (per the website)
+tile_price: from €38
+summary: A 16th-century hammam in the Old Town of Nicosia that still works today. Its restoration won a Europa Nostra award.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Bath entry, 1 person
+      - €38
+    - - Bath entry, 2 people
+      - €65
+    - - Bath entry, 3 people
+      - €88
+    - - 'Kara Sabun: black soap and exfoliation, 55 minutes'
+      - €68, €125 for two
+    - - 'Kesse Borek: exfoliation and foam massage, 85 minutes'
+      - €89
+    - - 'Merhaba: bath, scrub and massage, 85 minutes'
+      - €109
+    - - 'Yavas Yavas: bath, facial, exfoliation and massage, 2 h 25 min'
+      - €165
+  after: Entry includes an exfoliating glove and soap, with tea and Turkish delight at the end.
+- title: What to choose the first time
+  list:
+  - If you just want to warm up, take the €38 entry. You do the scrub yourself.
+  - If you want a ritual where the therapist does everything, look at Kesse Borek.
+  - 'For three, entry works out cheaper: about €29 each.'
+- title: Good to know
+  list:
+  - The bath is for guests aged 18 and over.
+  - It is not recommended for pregnant women or people with heart conditions.
+  - Bring swimwear and flip-flops.
+  - For a simple visit allow 30–60 minutes plus time for tea.
+- title: A little history
+  text: The baths were built around 1570–1571 under Lala Mustafa Pasha. After a long closure they were restored, and in 2005 they received the European heritage award Europa Nostra.

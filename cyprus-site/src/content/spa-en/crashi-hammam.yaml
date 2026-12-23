@@ -1,4 +1,36 @@
 area: Old Town
-facilities: hammam, sauna, steam room, scrub room, relaxation areas, massage (including for couples)
-price: hammam entry €35, 40-minute foam scrub €75, 60-minute massage from €80 (per the website)
-summary: 'A hammam in the Old Town of Limassol. Besides hammam entry: foam scrub and massages.'
+hours: Tue–Sun 14:00–22:00, closed Mondays; women only on Thursdays
+facilities: hammam, sauna, steam room, scrub room, relaxation areas, massage, including for couples
+access: book ahead and arrive 15 minutes early
+price: entry €35, foam scrub €75, 60-minute massage €85 (per the website)
+tile_price: entry €35
+summary: A 16th-century hammam in the Old Town of Limassol, near the Old Port and the marina. You can come just for the heat or add a scrub and a massage.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - 'Entry: hammam, sauna, steam room, relaxation areas'
+      - €35
+    - - Foam scrub, 40 minutes
+      - €75
+    - - Full body massage, 60 minutes
+      - €85
+    - - Face and head massage, 30 minutes
+      - €49
+    - - Foot massage, 25 minutes
+      - €45
+  after: The website does not say whether the €35 entry is included in the price of a scrub or massage. Ask when you book.
+- title: Which day to go
+  list:
+  - 'Thursday: women only.'
+  - 'Tuesday, Wednesday, Friday, Saturday and Sunday: men and women.'
+  - 'Monday: closed.'
+- title: Good to know
+  list:
+  - Swimwear is a must. Bring flip-flops, as the marble floors are wet.
+  - You fill in a short health form before any treatment.
+  - Cancel at least 24 hours ahead, otherwise the payment is lost.
+- title: Who it suits
+  list:
+  - Anyone walking around old Limassol who wants to warm up without a long programme.
+  - 'Couples: there is a room where two people are massaged at the same time.'

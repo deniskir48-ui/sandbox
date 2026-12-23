@@ -1,5 +1,62 @@
 area: Paphos
-hours: Mon, Tue, Thu 10:00–18:00; Wed, Sat, Sun 9:30–18:00; Fri 10:00–19:00
-facilities: sauna, steam room, indoor pool, massage, face and body care
-access: by appointment online, hotel guests and outside visitors both welcome
-summary: A spa at the Theo Sunset Bay hotel in Paphos. Sauna, steam room and indoor pool, online booking.
+booking: https://oasiscy.spa/book
+hours: Mon, Tue, Thu, Sun 10:00–18:00; Wed, Fri 10:00–20:00; Sat 10:00–19:00
+facilities: sauna at 80–85 °C, steam bath at 40–45 °C, indoor pool, massage, face and body care
+access: online booking, no prepayment; hotel guests and outside visitors both welcome
+price: sauna or steam bath €10 per person, both €15, pool included (per the website)
+tile_price: from €10 per person
+summary: A spa at the Theo Sunset Bay hotel in Paphos. The sauna or steam bath costs €10 per person, and the pool is already included.
+sections:
+- title: How much it costs
+  table:
+    head:
+    - Guests
+    - Sauna or steam bath
+    - Both
+    rows:
+    - - '1'
+      - €10
+      - €15
+    - - '2'
+      - €18
+      - €28
+    - - '3'
+      - €26
+      - €39
+    - - '4'
+      - €30
+      - €48
+    - - '5'
+      - €35
+      - €55
+    - - '6'
+      - €40
+      - €60
+    - - Private
+      - €50
+      - €65
+    - - Private, Wed, Fri, Sat from 18:00
+      - €75
+      - €90
+  after: The indoor pool is included. For six it makes sense to go private, which adds €10, or €5 if you book both. The price page does not say how long a session lasts, but you will see it when booking.
+- title: Massage prices
+  table:
+    rows:
+    - - Relaxation, 45 / 60 / 80 minutes
+      - €50 / €65 / €85
+    - - Sports, 60 minutes
+      - €70
+    - - Head or foot massage, 30 minutes
+      - €40
+    - - Salt scrub, 45 minutes
+      - €55
+- title: Good to know
+  list:
+  - Arrive 5–10 minutes early. If you are late, the treatment is shortened.
+  - Cancel 24 hours ahead, otherwise you pay 50% of the price.
+  - Children under 14 must be with an adult at the pool.
+  - You need to put a towel on the sauna bench.
+- title: Who it suits
+  list:
+  - 'Anyone who wants to try a spa without spending much: €10 per person is one of the lowest prices in our guide.'
+  - Groups who want a sauna and pool to themselves.

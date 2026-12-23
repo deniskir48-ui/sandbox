@@ -1,4 +1,29 @@
 area: Kato Paphos
-facilities: sauna, steam room, indoor pool, sensory shower, massage
-access: day pass and thermal zone packages, ages 16 and over
-summary: A spa at the Anemi Hotel & Suites in Kato Paphos. The thermal zone is available with a day pass.
+facilities: sauna, steam bath, indoor pool, sensory shower, massage
+access: by appointment, ages 16 and over
+price: thermal area €29 for 2 hours, with a massage from €89 (per the website)
+tile_price: €29 for 2 hours
+summary: A spa at the Anemi hotel in Kato Paphos. Two hours in the sauna, steam bath and indoor pool cost €29.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - 'Thermal area, 2 hours: sauna, steam bath, shower, pool'
+      - €29
+    - - 'Essential: thermal area and a full body massage'
+      - €89
+    - - 'Signature: thermal area, back massage and a facial'
+      - €129
+    - - 'Together in Serenity: a programme for two'
+      - €199
+  after: The website sometimes calls it Day Access but states 2 hours. If you want to stay longer, ask when you book.
+- title: What is better value
+  text: 'If you want both a massage and the thermal area, take the Essential package for €89.
+
+
+    Bought separately, the same costs €118, or €98 if the massage is on promotion.'
+- title: Good to know
+  list:
+  - Guests must be 16 or older.
+  - Arrive 15 minutes early.
+  - Cancel at least 24 hours ahead.
