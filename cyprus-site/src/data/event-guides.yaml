@@ -2384,3 +2384,852 @@ items:
       - Билеты от €25.
       en:
       - Tickets from €25.
+  nicosia-christmas-fairyland-paramythoupoli-2026-11-13:
+    lead:
+      ru: 'Парк аттракционов во рву у площади Элефтерия: каток, карусель, колесо обозрения, поезд и праздничная еда.'
+      en: 'A funfair in the moat by Eleftheria Square: an ice rink, a carousel, an observation wheel, a little train and festive food.'
+    days: {}
+    notes:
+      ru:
+      - Работает каждый день до 10 января, даже 25 декабря и 1 января.
+      - 24 и 27 декабря рядом, на площади Элефтерия, ещё и [рынок мастеров](/cyprus/afisha/handmade-in-cyprus-2026-12-21/) с 11:00 до 20:00.
+      - 30 декабря с 19:00 до 21:00 сюда приедет [грузовик Coca-Cola](/cyprus/afisha/coca-cola-truck-route-2026-12-17/).
+      en:
+      - Open every day until 10 January, including 25 December and 1 January.
+      - On 24 and 27 December there is also a [makers’ market](/en/cyprus/afisha/handmade-in-cyprus-2026-12-21/) nearby on Eleftheria Square, 11:00–20:00.
+      - The [Coca-Cola truck](/en/cyprus/afisha/coca-cola-truck-route-2026-12-17/) stops here on 30 December, 19:00–21:00.
+  mall-of-cyprus-prazdnichnyy-market-2026-11-21:
+    lead:
+      ru: 'Рынок на парковке первого этажа: подарки ручной работы, сладости, горячие напитки. Для детей четыре игровых домика, батуты и надувные горки.'
+      en: 'A market on the first-floor car park: handmade gifts, sweets and hot drinks. For children there are four activity houses, trampolines and inflatables.'
+    days: {}
+    notes:
+      ru:
+      - 25 и 26 декабря рынок закрыт, последний день – 31 декабря.
+      - Вход свободный, за аттракционы и часть занятий платят отдельно.
+      - 27–30 декабря с 15:00 до 18:30 в молле [Санта из Лапландии](/cyprus/afisha/vstrecha-s-santoy-iz-laplandii-2026-12-27/).
+      en:
+      - The market is closed on 25 and 26 December. The last day is 31 December.
+      - Entry is free; some rides and activities are paid.
+      - '[Santa from Lapland](/en/cyprus/afisha/vstrecha-s-santoy-iz-laplandii-2026-12-27/) is at the mall on 27–30 December, 15:00–18:30.'
+  handmade-in-cyprus-2026-12-21:
+    lead:
+      ru: Больше 45 кипрских мастеров на нижнем ярусе площади Элефтерия, мастерская Санты и концерты.
+      en: More than 45 local makers on the lower level of Eleftheria Square, Santa’s workshop and concerts.
+    days:
+      '2026-12-24':
+      - t: 11:00–20:00
+        ru: Рынок
+        en: Market
+      - t: 15:00–16:00
+        ru: Латиноамериканские и греческие танцы
+        en: Latin and Greek dances
+      - t: 16:00–18:00
+        ru: 'Рождественские песни мира: Gore Melian'
+        en: 'Christmas songs from around the world: Gore Melian'
+      '2026-12-27':
+      - t: 11:00–20:00
+        ru: Рынок
+        en: Market
+      - t: 11:00–12:00
+        ru: Интерактивная сказка о потерянном письме
+        en: Interactive tale about a lost letter
+      - t: 11:00–12:30
+        ru: Санта на ходулях, ещё с 16:00 до 19:00
+        en: Santa on stilts, also 16:00–19:00
+      - t: 12:00–12:30
+        ru: Греческие и кипрские танцы
+        en: Greek and Cypriot dances
+      - t: 16:00–17:00
+        ru: Танцы Эпира, Малой Азии и островов
+        en: Dances from Epirus, Asia Minor and the islands
+      - t: 17:00–18:30
+        ru: Современные танцы
+        en: Modern dance shows
+      - t: 18:30–20:00
+        ru: Концерт
+        en: Concert
+    notes:
+      ru:
+      - 25 и 26 декабря рынка нет, 27-го последний день.
+      - 24 декабря после рынка в двух шагах начинается [уличная вечеринка на Стасикратус](/cyprus/afisha/christmas-stasikratous-street-party-2026-12-24/).
+      en:
+      - There is no market on 25 and 26 December. The 27th is the last day.
+      - On 24 December the [Stasikratous street party](/en/cyprus/afisha/christmas-stasikratous-street-party-2026-12-24/) is just around the corner.
+  larnaca-christmas-market-2026-12-26:
+    lead:
+      ru: 'Рынок в центре Ларнаки: уличная еда, глинтвейн, коктейли и подарки ручной работы. Играют диджеи, поют хоры.'
+      en: A market in central Larnaca with street food, mulled wine, cocktails and handmade gifts, plus DJs and choirs.
+    days: {}
+    notes:
+      ru:
+      - 24 и 25 декабря рынок не работает, снова откроется 26-го.
+      - После 27-го он открыт 28–30 декабря, 2, 3 и 6 января, тоже с 17:00 до 23:00.
+      en:
+      - The market is closed on 24 and 25 December and reopens on the 26th.
+      - After the 27th it is open on 28–30 December and 2, 3 and 6 January, also 17:00–23:00.
+  love-bus-2026-12-27:
+    lead:
+      ru: Красный автобус бесплатно катает по украшенным улицам Пафоса.
+      en: A free ride on a red bus through the brightly lit streets of Paphos.
+    days: {}
+    notes:
+      ru:
+      - Отходит каждые полчаса с 17:00 до 21:00 от площади 28 Октября.
+      - 25 и 26 декабря не ходит.
+      - Поездки продолжатся [28–30 декабря, 2 и 3 января](/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/).
+      en:
+      - It leaves every half hour between 17:00 and 21:00 from 28th October Square.
+      - It does not run on 25 and 26 December.
+      - Rides continue on [28–30 December, 2 and 3 January](/en/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/).
+  paphos-christmas-avenue-2026-12-21:
+    lead:
+      ru: 'Деревянные домики на пешеходных улицах старого города: ремёсла, подарки, сладости и горячая еда.'
+      en: Wooden huts along the pedestrian streets of the old town with crafts, gifts, sweets and hot food.
+    days: {}
+    notes:
+      ru:
+      - 25 и 26 декабря рынка нет. Потом он открыт 27–30 декабря, 2 и 3 января.
+      - По выходным и праздникам, судя по афише, работает с 10:00. В объявлении для продавцов указано 11:00, поэтому рано утром лучше не ехать.
+      - Вечером совместите с бесплатным [Love Bus](/cyprus/afisha/love-bus-2026-12-27/).
+      en:
+      - There is no market on 25 and 26 December. It is open again on 27–30 December and 2–3 January.
+      - The poster says it opens at 10:00 at weekends and on holidays, but the call for vendors says 11:00, so avoid going too early.
+      - In the evening, combine it with the free [Love Bus](/en/cyprus/afisha/love-bus-2026-12-27/).
+  rozhdestvenskaya-derevnya-v-marine-ayya-napy-2026-12-21:
+    lead:
+      ru: Домики у причала, детские мастерские и кино под открытым небом.
+      en: Festive huts by the water, children’s workshops and open-air cinema.
+    days:
+      '2026-12-27':
+      - t: 10:00–21:00
+        ru: Деревня открыта
+        en: Village open
+      - t: '17:00'
+        ru: Кино «Гринч»
+        en: 'Film: The Grinch'
+      - t: '19:15'
+        ru: Кино «Один дома»
+        en: 'Film: Home Alone'
+    notes:
+      ru:
+      - 24, 25 и 26 декабря деревня закрыта, как и 1 января.
+      - 'Потом она работает до 6 января: в будни 16:00–20:00, в выходные 10:00–21:00.'
+      - Детские мастерские бесплатные, но с записью. Мастерские для взрослых и кино платные.
+      en:
+      - The village is closed on 24, 25 and 26 December and on 1 January.
+      - 'It then runs until 6 January: weekdays 16:00–20:00, weekends 10:00–21:00.'
+      - Children’s workshops are free but need booking. Adult workshops and the cinema are paid.
+  snezhki-v-wonderland-city-2026-12-21:
+    lead:
+      ru: Парк со снежной ареной, искусственным снегом, мастерскими и большими надувными горками. Территория закрытая, за детьми присматривают.
+      en: A park with a snowball arena, artificial snow, workshops and giant inflatables. It is an enclosed, supervised space.
+    days:
+      '2026-12-24':
+      - t: 14:00–21:00
+        ru: Парк открыт
+        en: Park open
+      - t: 14:00–19:00
+        ru: Снежки и рождественские поделки
+        en: Snowball arena and crafts
+      - t: 16:00–20:00
+        ru: Санта
+        en: Santa
+      '2026-12-26':
+      - t: 11:00–21:00
+        ru: Парк открыт
+        en: Park open
+      - t: 11:00–19:00
+        ru: Снежки, поделки, аквагрим
+        en: Snowball arena, crafts, face painting
+      - t: 16:00–20:00
+        ru: Санта
+        en: Santa
+      - t: 18:00–19:00
+        ru: Цирк
+        en: Circus show
+      '2026-12-27':
+      - t: 11:00–21:00
+        ru: Парк открыт
+        en: Park open
+      - t: 11:00–19:00
+        ru: Снежки, поделки, аквагрим
+        en: Snowball arena, crafts, face painting
+      - t: 16:00–20:00
+        ru: Санта
+        en: Santa
+    notes:
+      ru:
+      - 25 и 31 декабря и 1 января закрыто.
+      - До 3 лет бесплатно. Запись не нужна.
+      - 'Парковка бесплатная. Телефон: 70 088003.'
+      en:
+      - Closed on 25 and 31 December and 1 January.
+      - Free for under-3s. No booking needed.
+      - 'Free parking. Phone: 70 088003.'
+  rukavichka-2026-12-23:
+    lead:
+      ru: 'Музыкальная сказка на русском для самых маленьких: мышка нашла в лесу красную варежку и ищет хозяина.'
+      en: 'A musical tale in Russian for little ones: a mouse finds a red mitten in the forest and looks for its owner.'
+    days: {}
+    notes:
+      ru:
+      - Для детей до 5 лет, длится 40 минут.
+      - Билет €20 нужен и ребёнку, и взрослому.
+      - 'Театр: Agiou Andreou 211, Лимассол. Телефон и WhatsApp: 97 621303.'
+      - Для детей постарше в 18:00 идёт [«Последняя овца»](/cyprus/afisha/poslednyaya-ovca-2026-12-23/).
+      en:
+      - For children up to 5, 40 minutes long.
+      - Both the child and the adult need a €20 ticket.
+      - 'Theatre: Agiou Andreou 211, Limassol. Phone and WhatsApp: 97 621303.'
+      - For older children, [“The Last Sheep”](/en/cyprus/afisha/poslednyaya-ovca-2026-12-23/) is on at 18:00.
+  poslednyaya-ovca-2026-12-23:
+    lead:
+      ru: 'Рождественское приключение на русском: овец разбудил яркий свет, пастухи пропали, и стадо отправляется за новой звездой.'
+      en: 'A Christmas adventure in Russian: a dazzling light wakes the sheep, the shepherds are gone, and the flock follows a new star.'
+    days: {}
+    notes:
+      ru:
+      - Для детей от 5 лет, подростков и взрослых. Длится час.
+      - Билет €30 нужен и ребёнку, и взрослому.
+      - 'Театр: Agiou Andreou 211, Лимассол. Телефон и WhatsApp: 97 621303.'
+      - С малышами до 5 лет идите на [«Рукавичку»](/cyprus/afisha/rukavichka-2026-12-23/) в 11:00.
+      en:
+      - For children from 5, teenagers and adults. One hour long.
+      - Both the child and the adult need a €30 ticket.
+      - 'Theatre: Agiou Andreou 211, Limassol. Phone and WhatsApp: 97 621303.'
+      - With under-5s, choose [“The Mitten”](/en/cyprus/afisha/rukavichka-2026-12-23/) at 11:00.
+  christmas-stasikratous-street-party-2026-12-24:
+    lead:
+      ru: 'Сочельник прямо на улице с магазинами: музыка и гуляния в центре Никосии.'
+      en: Christmas Eve out on Nicosia’s shopping street, with music in the city centre.
+    days:
+      '2026-12-24':
+      - t: 11:00–20:00
+        ru: Рынок мастеров, площадь Элефтерия
+        en: Makers’ market, Eleftheria Square
+      - t: 16:00–18:00
+        ru: 'Песни мира: Gore Melian, площадь Элефтерия'
+        en: 'World songs: Gore Melian, Eleftheria Square'
+      - t: 17:00–22:00
+        ru: Вечеринка на Стасикратус
+        en: Stasikratous street party
+      - t: 17:30–18:30
+        ru: Акробатика на полотнах, угол Макариу и Мнасиаду
+        en: Aerial silks, corner of Makariou and Mnasiadou
+    notes:
+      ru:
+      - Всё в нескольких минутах ходьбы друг от друга.
+      en:
+      - Everything is within a few minutes’ walk.
+  lihie-90-e-2026-12-24:
+    lead:
+      ru: 'Танцевальное шоу на русском с живым звуком: «Музыка нас связала», «Бухгалтер», «Вишнёвая девятка».'
+      en: A Russian-language dance show with live versions of 90s hits by Mirage, Kombinatsiya and Laskovy May.
+    days: {}
+    notes:
+      ru:
+      - Вход с 19:00. Билеты от €10 на [LiveMusicZone](https://LiveMusicZone.fun).
+      - 'Адрес: Georgiou A’ 89A, Гермасойя.'
+      - Не успеваете? Повторят 8 января.
+      en:
+      - Doors open at 19:00. Tickets from €10 on [LiveMusicZone](https://LiveMusicZone.fun).
+      - 'Address: Georgiou A’ 89A, Germasogeia.'
+      - Can’t make it? It is on again on 8 January.
+  liotatis-magic-show-2026-12-24:
+    lead:
+      ru: 'Три часа фокусов на площади: жонглёр, ходулист и рождественский герой ростом три метра.'
+      en: Three hours of magic on the square, with a juggler, a stilt walker and a three-metre Christmas character.
+    days: {}
+    notes:
+      ru:
+      - В тот же день на площади с 11:00 до 13:00 и с 15:00 до 17:00 фотографируются с Сантой.
+      - Группа вернётся 3 января в 11:30.
+      - Вся программа по дням – на странице [Агроса](/cyprus/afisha/christmas-village-agros-2026-11-21/).
+      en:
+      - Photos with Santa are also on the square from 11:00 to 13:00 and 15:00 to 17:00.
+      - The group returns on 3 January at 11:30.
+      - The full programme is on the [Agros village](/en/cyprus/afisha/christmas-village-agros-2026-11-21/) page.
+  rozhdestvenskaya-derevnya-v-polise-2026-12-24:
+    lead:
+      ru: 'Праздник на весь день: спектакль, футбольный фристайл и живая музыка до ночи.'
+      en: A full day out with a play, freestyle football and live music until late.
+    days:
+      '2026-12-24':
+      - t: 11:00–12:00
+        ru: Музыка для малышей
+        en: Early music for children
+      - t: 12:00–13:00
+        ru: Спектакль «Скрудж», сенсорные игры
+        en: Play “Scrooge”, messy play
+      - t: 14:30–15:00
+        ru: Футбольный фристайл
+        en: Freestyle football show
+      - t: 15:00–15:15
+        ru: Рождественские и классические мелодии
+        en: Christmas and classical melodies
+      - t: 15:30–17:30
+        ru: 'Греческие песни: Melios и Revekka'
+        en: 'Greek songs: Melios & Revekka'
+      - t: 18:00–20:00
+        ru: 'Концерт: Стелиос и Элена Пасиарди'
+        en: 'Concert: Stelios & Elena Pasiardi'
+      - t: 20:00–23:00
+        ru: DJ Mr. Cause
+        en: DJ Mr. Cause
+    notes:
+      ru:
+      - 'С детьми приезжайте к 11:00: всё детское заканчивается к 15:00.'
+      en:
+      - 'With children, come at 11:00: the kids’ part ends by 15:00.'
+  rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24:
+    lead:
+      ru: Ужин в сочельник за одним длинным столом. Меню составили только на этот вечер из рождественских блюд Грузии.
+      en: A Christmas Eve dinner at one long table. The menu is made for this night only, from Georgian Christmas dishes.
+    days: {}
+    notes:
+      ru:
+      - Стоит €180 с человека, вино к блюдам подбирает ресторан.
+      - 'Бронь только в личных сообщениях Instagram: @leila__cy.'
+      - 'Адрес: проспект Макариу III, 242, Лимассол.'
+      en:
+      - €180 per person, with wines matched to each course.
+      - 'Book by direct message on Instagram: @leila__cy.'
+      - 'Address: 242 Arch. Makarios III Avenue, Limassol.'
+  sky-novel-xmas-eve-2026-12-24:
+    lead:
+      ru: Вечеринка на 33-м этаже с видом на огни Никосии.
+      en: A party on the 33rd floor above the lights of Nicosia.
+    days: {}
+    notes:
+      ru:
+      - Играют Pissi, Junior Mi, Paradise X и Konn.
+      - Билеты продают на go-out.co, столики по телефону 99 768515.
+      - 'Адрес: угол улиц Макариу и Афродитис.'
+      en:
+      - 'Line-up: Pissi, Junior Mi, Paradise X and Konn.'
+      - Tickets on go-out.co, reservations on 99 768515.
+      - 'Address: corner of Makariou and Afroditis streets.'
+  the-m-mosas-before-christmas-2026-12-24:
+    lead:
+      ru: 'Поздний завтрак перед Рождеством: мимозы, коктейли и растительный буфет под живую музыку.'
+      en: A late breakfast before Christmas with mimosas, cocktails and a plant-based buffet to live music.
+    days: {}
+    notes:
+      ru:
+      - Буфет €10, музыкантам предлагают оставить €5. Эти деньги передадут на благотворительность.
+      - Windcraft Band играет с 12:00 до 14:00.
+      - Кафе в старом городе, на улице Периклеус у площади Фанеромени.
+      en:
+      - The buffet is €10, with a suggested €5 for the musicians, which goes to charity.
+      - The Windcraft Band plays from 12:00 to 14:00.
+      - The café is in the old town, on Perikleous Street near Faneromeni.
+  christmas-by-the-beach-2026-12-24:
+    lead:
+      ru: 'Небольшая ярмарка у моря: вафли, блинчики, горячий шоколад и глинтвейн.'
+      en: A small seaside fair with waffles, crepes, hot chocolate and mulled wine.
+    days: {}
+    notes:
+      ru:
+      - Санта с подарками приходит только 24 и 31 декабря.
+      - Открыто три часа, с 17:00 до 20:00. Дальше ярмарка работает 31 декабря – 3 января и 6 января.
+      - В одном из домиков продают подарки, деньги от них идут детям, которым нужна помощь.
+      en:
+      - Santa brings gifts only on 24 and 31 December.
+      - It is open for three hours, 17:00–20:00. After that it runs on 31 December – 3 January and 6 January.
+      - One of the huts sells gifts in aid of children in need.
+  kapparis-christmas-fair-2026-12-24:
+    lead:
+      ru: Три вечера с глинтвейном, горячим шоколадом, диджеями и занятиями для детей.
+      en: Three evenings of mulled wine, hot chocolate, DJs and children’s activities.
+    days:
+      '2026-12-24':
+      - t: '13:00'
+        ru: Открытие
+        en: Opening
+      - t: 14:00–19:00
+        ru: Санта, имбирное печенье, аквагрим, поделки
+        en: Santa, gingerbread, face painting, crafts
+      - t: 15:00–20:00
+        ru: DJ Alex Soleas, затем Siou G
+        en: DJ Alex Soleas, then Siou G
+      '2026-12-26':
+      - t: 16:00–20:00
+        ru: Санта, имбирное печенье, аквагрим, поделки
+        en: Santa, gingerbread, face painting, crafts
+      - t: 16:30–17:00
+        ru: Zumba для детей
+        en: Zumba Kids
+      - t: 17:00–18:00
+        ru: Шоу фокусника
+        en: Magic show
+      - t: 18:00–20:00
+        ru: 'Живая музыка: Пантелина Пасхали'
+        en: 'Live music: Pantelina Paschali'
+      - t: 20:00–23:00
+        ru: DJ Zack
+        en: DJ Zack
+      '2026-12-27':
+      - t: 16:00–20:00
+        ru: Санта, имбирное печенье, аквагрим, поделки
+        en: Santa, gingerbread, face painting, crafts
+      - t: 16:00–18:00
+        ru: DJ Zack
+        en: DJ Zack
+      - t: 18:00–21:00
+        ru: 'Живая музыка: Эмили Хараламбус'
+        en: 'Live music: Aimilie Charalambous'
+    notes:
+      ru:
+      - 25 декабря ярмарки нет.
+      - Место – парковка рядом с рестораном Just Italian.
+      en:
+      - There is no fair on 25 December.
+      - It is in the car park next to Just Italian.
+  christmas-latin-party-2026-12-25:
+    lead:
+      ru: 'Танцевальный вечер для тех, кому в Рождество хочется двигаться: поровну сальсы и бачаты.'
+      en: 'A dance night for those who want to move on Christmas Day: half salsa, half bachata.'
+    days: {}
+    notes:
+      ru:
+      - Начало в 21:30, танцуют допоздна.
+      - В билет за €20 входят два напитка.
+      en:
+      - It starts at 21:30 and runs late.
+      - The €20 ticket includes two drinks.
+  rozhdestvo-v-omodose-2026-12-25:
+    lead:
+      ru: Три дня музыки и танцев на мощёной площади у монастыря. Для детей занятия и Санта с подарками.
+      en: Three days of music and dance on the cobbled monastery square, with children’s activities and Santa with gifts.
+    days: {}
+    notes:
+      ru:
+      - 'Часы община не опубликовала. Перед дорогой позвоните: 25 422453.'
+      en:
+      - 'The community has not published the hours. Call before you go: 25 422453.'
+  barking-cats-radio-2026-12-26:
+    lead:
+      ru: 'Вечеринка на улице старого города от местного радио: электронная музыка и горячие напитки.'
+      en: A street party in the old town by the local radio station, with electronic music and warm drinks.
+    days: {}
+    notes:
+      ru:
+      - Играют Penny K, Sorryteller, Alley Cats, Alekkos, Billy D и Motif.
+      - Вход свободный.
+      en:
+      - 'Line-up: Penny K, Sorryteller, Alley Cats, Alekkos, Billy D and Motif.'
+      - Free entry.
+  liva-k-2026-12-26:
+    lead:
+      ru: 'Один зимний вечер в большом клубе Айя-Напы: гипнотичная электроника.'
+      en: One winter night of hypnotic electronic music at Ayia Napa’s big club.
+    days: {}
+    notes:
+      ru:
+      - В программе также The Gang и Coxy.
+      - 'Билеты по €25 на [сайте клуба](https://www.thecastleclub.com/event/liva-k). Телефон: 97 775550.'
+      en:
+      - 'Also playing: The Gang and Coxy.'
+      - 'Tickets are €25 on the [club’s website](https://www.thecastleclub.com/event/liva-k). Phone: 97 775550.'
+  na-retroavtobuse-po-derevnyam-2026-12-26:
+    lead:
+      ru: Полтора часа по соседним деревням на старинном автобусе.
+      en: An hour and a half around the villages near Kalopanayiotis on a vintage bus.
+    days: {}
+    notes:
+      ru:
+      - Отправление в 12:30 от здания совета общины.
+      - Вопросы по телефону 99 823009.
+      - Оставьте машину на парковке Zaroupas, от неё в деревню ходит бесплатный автобус.
+      - Вся программа по дням – на странице [Калопанайотиса](/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/).
+      en:
+      - It leaves at 12:30 from the community council building.
+      - 'Questions: 99 823009.'
+      - Park at the Zaroupas car park, where a free shuttle runs to the village.
+      - The full programme is on the [Kalopanayiotis village](/en/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/) page.
+  ognennoe-shou-2026-12-27:
+    lead:
+      ru: Полчаса с огнём и ритмом завершают воскресенье в деревне.
+      en: Half an hour of fire and rhythm to end Sunday in the village.
+    days:
+      '2026-12-27':
+      - t: 15:00–17:00
+        ru: Песни под бузуки
+        en: Bouzouki songs
+      - t: 17:30–19:30
+        ru: 'Акустический вечер: Луис Георгиу'
+        en: 'Acoustic evening: Louis Georgiou'
+      - t: 19:30–20:00
+        ru: Огненное шоу
+        en: Fire show
+    notes:
+      ru:
+      - Оставьте машину на парковке Zaroupas, от неё в деревню ходит бесплатный автобус.
+      - Вся программа по дням – на странице [Калопанайотиса](/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/).
+      en:
+      - Park at the Zaroupas car park, where a free shuttle runs to the village.
+      - The full programme is on the [Kalopanayiotis village](/en/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/) page.
+  pohod-po-trope-elidzis-2026-12-26:
+    lead:
+      ru: Часовая прогулка по тропе Элидзис, посильная почти всем.
+      en: An easy one-hour walk on the Elitzis trail.
+    days: {}
+    notes:
+      ru:
+      - Участие бесплатное.
+      - Не успеваете? Прогулку повторят 2 января в 11:00.
+      - Вся программа по дням – на странице [Лофу](/cyprus/afisha/christmas-village-lofu-2026-11-21/).
+      en:
+      - Free of charge.
+      - Can’t make it? The walk is repeated on 2 January at 11:00.
+      - The full programme is on the [Lofou village](/en/cyprus/afisha/christmas-village-lofu-2026-11-21/) page.
+  kvest-festivarte-2026-12-26:
+    lead:
+      ru: Команда решает загадки и расшифровывает послания, чтобы выбраться из комнаты. Подходит для любого возраста.
+      en: Teams solve riddles and decode messages to escape from the room. Suitable for all ages.
+    days: {}
+    notes:
+      ru:
+      - Квест идёт 26 и 27 декабря с 14:00 до 16:00 в восточном зале школы.
+      - Вся программа по дням – на странице [Лофу](/cyprus/afisha/christmas-village-lofu-2026-11-21/).
+      en:
+      - It runs on 26 and 27 December, 14:00–16:00, in the school’s east room.
+      - The full programme is on the [Lofou village](/en/cyprus/afisha/christmas-village-lofu-2026-11-21/) page.
+  swing-it-back-2026-12-26:
+    lead:
+      ru: Рождественские песни в стиле свинг во дворе школы. В 18:00 в деревне запускают дронов, поэтому приходите раньше.
+      en: Christmas swing in the school courtyard. The drone show starts at 18:00 too, so come early.
+    days: {}
+    notes:
+      ru:
+      - До концерта, в 16:00 и 17:00, здесь же выступают [акробаты](/cyprus/afisha/vozdushnaya-akrobatika-on-silks-2026-12-26/).
+      - Вся программа по дням – на странице [Лефкары](/cyprus/afisha/christmas-village-lefkara-2026-11-21/).
+      en:
+      - Before the concert, at 16:00 and 17:00, there are [aerial acrobats](/en/cyprus/afisha/vozdushnaya-akrobatika-on-silks-2026-12-26/) in the same place.
+      - The full programme is on the [Lefkara village](/en/cyprus/afisha/christmas-village-lefkara-2026-11-21/) page.
+  vozdushnaya-akrobatika-on-silks-2026-12-26:
+    lead:
+      ru: Гимнасты выступают на полотнах прямо под открытым небом.
+      en: Gymnasts perform on aerial silks in the open air.
+    days:
+      '2026-12-26':
+      - t: 16:00–16:30
+        ru: Первое выступление, двор школы
+        en: First show, school courtyard
+      - t: 16:30–17:00
+        ru: Хор Synerjoy
+        en: Synerjoy choir
+      - t: 17:00–18:00
+        ru: Второе выступление
+        en: Second show
+      - t: 18:00–18:15
+        ru: Шоу дронов
+        en: Drone show
+      '2026-12-27':
+      - t: 12:00–12:30
+        ru: Первое выступление
+        en: First show
+      - t: 14:00–15:00
+        ru: Второе выступление
+        en: Second show
+    notes:
+      ru:
+      - Вся программа по дням – на странице [Лефкары](/cyprus/afisha/christmas-village-lefkara-2026-11-21/).
+      en:
+      - The full programme is on the [Lefkara village](/en/cyprus/afisha/christmas-village-lefkara-2026-11-21/) page.
+  prazdnik-na-ferme-petrides-2026-12-26:
+    lead:
+      ru: День на ферме с клоунами, театром, батутами и Сантой, который раздаёт подарки.
+      en: A day at the farm with clowns, theatre, bouncy castles and Santa handing out gifts.
+    days:
+      '2026-12-26':
+      - t: 11:00–14:00
+        ru: Аквагрим
+        en: Face painting
+      - t: 11:30–12:15
+        ru: Спектакль «Забастовка оленей»
+        en: Play “Reindeer on Strike”
+      - t: 12:00–14:00
+        ru: Клоун
+        en: Clown show
+      - t: 12:30–12:45
+        ru: Сказка для детей
+        en: Storytelling
+      - t: 13:00–14:00
+        ru: Микки и Минни
+        en: Mickey and Minnie
+      - t: 14:00–15:00
+        ru: Песни, фигуры из шаров, Снеговик и Кунг-фу Панда
+        en: Songs, balloons, Snowman and Kung Fu Panda
+      - t: 15:00–15:45
+        ru: Театральные игры
+        en: Theatre games
+      - t: 15:00–17:00
+        ru: Санта с подарками
+        en: Santa with gifts
+    notes:
+      ru:
+      - Билеты от €6, до 2 лет бесплатно. За мини-велосипеды и часть развлечений платят отдельно.
+      en:
+      - Tickets from €6, free under 2. Mini-bikes and some activities cost extra.
+  unwrapped-2026-12-26:
+    lead:
+      ru: 'Две вечеринки подряд: днём сеты в студии, ночью клуб до утра.'
+      en: 'Two parties back to back: afternoon sets in a studio, then a club until morning.'
+    days:
+      '2026-12-26':
+      - t: 16:00–23:00
+        ru: Deadline Studio
+        en: Deadline Studio
+      - t: 23:00–06:00
+        ru: 'Клуб S//IP: TSIAN, African Stevenson, Waverunner'
+        en: 'S//IP club: TSIAN, African Stevenson, Waverunner'
+    notes:
+      ru:
+      - Студия €10, клуб €15, билет на обе €20. Продают только онлайн.
+      - Напитки в билет не входят.
+      - 'Клуб: Theofanous Theodotou 18, Никосия.'
+      en:
+      - Studio €10, club €15, combo €20. Online sales only.
+      - Drinks are not included.
+      - 'Club: 18 Theofanous Theodotou, Nicosia.'
+  x-mas-horse-spirit-day-2026-12-26:
+    lead:
+      ru: 'Семейный день на ранчо: конное шоу, лошади, которых можно погладить, глинтвейн и маршмеллоу у костра.'
+      en: A family day at a ranch with a horse show, time with the horses, mulled wine and marshmallows by the fire.
+    days: {}
+    notes:
+      ru:
+      - Один билет €35, семейный на троих €80.
+      - 'Билеты заказывают в личных сообщениях Instagram: @meadow.paradise.'
+      - 'Адрес: Agiou Georgiou 42, Пиргос.'
+      en:
+      - Single ticket €35, family ticket for three €80.
+      - 'Order tickets by direct message on Instagram: @meadow.paradise.'
+      - 'Address: 42 Agiou Georgiou, Pyrgos.'
+  akylas-xmas-live-party-2026-12-27:
+    lead:
+      ru: Греческий певец Акилас выступит прямо в магазине Public.
+      en: Greek singer Akylas performs live inside the Public store.
+    days: {}
+    notes:
+      ru:
+      - 'Приходите заранее: это магазин, а не концертный зал.'
+      en:
+      - 'Come early: this is a shop, not a concert hall.'
+  candlelight-coldplay-i-ed-shiran-2026-12-27:
+    lead:
+      ru: 'Час при свечах: струнный квартет играет Clocks, Fix You, Perfect и другие хиты.'
+      en: 'An hour by candlelight: a string quartet plays Clocks, Fix You, Perfect and other hits.'
+    days: {}
+    notes:
+      ru:
+      - На 23 декабря билеты были от €28,50 до €54,50, зону C уже раскупили.
+      - Дети – с 8 лет.
+      - 'Театр Pallas: Rigenis 24. Своей парковки у него нет.'
+      - Концерт повторят 23 января и 13 февраля.
+      en:
+      - On 23 December tickets were €28.50–54.50, with zone C already sold out.
+      - Ages 8 and over.
+      - 'Pallas Theatre: 24 Rigenis. It has no parking of its own.'
+      - The concert is repeated on 23 January and 13 February.
+  gennadiy-hazanov-ya-zarastayu-pamyatyu-2026-12-27:
+    lead:
+      ru: Геннадий Хазанов читает любимые монологи и вспоминает истории со сцены. На русском.
+      en: Gennady Khazanov performs favourite monologues and tells stories from the stage. In Russian.
+    days: {}
+    notes:
+      ru:
+      - Билеты от €45, вечер идёт два часа с антрактом.
+      - 'Театр Паттихио: Agias Zonis 4. Опоздавших могут не пустить.'
+      en:
+      - Tickets from €45; two hours with an interval.
+      - 'Pattihio Theatre: 4 Agias Zonis. Latecomers may not be admitted.'
+  grinch-pod-otkrytym-nebom-2026-12-27:
+    lead:
+      ru: «Гринч» на греческом с английскими субтитрами, на большом экране у моря.
+      en: The Grinch in Greek with English subtitles, on a big screen by the sea.
+    days: {}
+    notes:
+      ru:
+      - По воскресеньям на семейное кино есть билет на двоих взрослых и двоих детей со скидкой.
+      - Свою еду приносить можно. Приходите минут за 15, места не нумерованы.
+      - В 19:15 там же [«Один дома»](/cyprus/afisha/odin-doma-pod-otkrytym-nebom-2026-12-27/).
+      en:
+      - On Sundays there is a discounted ticket for two adults and two children.
+      - You can bring your own food. Come 15 minutes early, as seats are not numbered.
+      - '[Home Alone](/en/cyprus/afisha/odin-doma-pod-otkrytym-nebom-2026-12-27/) follows at 19:15.'
+  kinopokazy-o-paddingtone-2026-12-27:
+    lead:
+      ru: Фильмы о Паддингтоне в марине. Пока ждёте сеанса, дети могут бесплатно порисовать и помастерить.
+      en: Paddington films at the marina. While you wait, children can enjoy free arts and crafts.
+    days: {}
+    notes:
+      ru:
+      - 'Места надо бронировать, в зале 100 человек: 25 051758.'
+      - 'Выгоднее вместе с музеем: доплата €4 вместо €6.'
+      - До или после кино можно встретить [самого Паддингтона](/cyprus/afisha/rozhdestvo-s-paddingtonom-2026-12-26/).
+      en:
+      - 'Booking is required, with 100 seats per screening: 25 051758.'
+      - 'It is cheaper with a museum ticket: €4 instead of €6.'
+      - Before or after the film you can [meet Paddington himself](/en/cyprus/afisha/rozhdestvo-s-paddingtonom-2026-12-26/).
+  lexeko-winter-fest-2026-12-27:
+    lead:
+      ru: 'Праздник за городом: винтажный рынок, уличная еда, рисование с бокалом вина и маршмеллоу у костра.'
+      en: A country festival with a vintage market, street food, sip-and-paint and s’mores by the fire.
+    days: {}
+    notes:
+      ru:
+      - Взрослым €12 онлайн или €15 на входе, детям €5.
+      - Для детей клуб эльфов, мастерская и грот Санты.
+      en:
+      - Adults €12 online or €15 at the door, children €5.
+      - For children there is an elves’ club, a craft workshop and Santa’s grotto.
+  peshkom-iz-kato-dris-v-lefkaru-2026-12-27:
+    lead:
+      ru: Поход на 8 км, после которого группа гуляет по рождественской ярмарке в Лефкаре.
+      en: An 8 km hike that ends with a visit to the Lefkara Christmas market.
+    days: {}
+    notes:
+      ru:
+      - Сбор в 9:45 рядом с площадью Лефкары, выход в 10:00. Идти 2–3 часа, набор высоты 347 метров.
+      - Днём в деревне много машин, поэтому клуб советует ехать вместе.
+      - 'Записывает Cyprus Hike Club в Instagram: @cyprushikeclub.'
+      en:
+      - Meet at 9:45 next to Lefkara square, start at 10:00. It takes 2–3 hours with 347 m of ascent.
+      - The village gets busy during the day, so the club recommends sharing cars.
+      - 'Register with Cyprus Hike Club on Instagram: @cyprushikeclub.'
+  restling-acw-absolution-ii-2026-12-27:
+    lead:
+      ru: 'Главное шоу кипрского рестлинга за год: бои за титулы и возвращение известных бойцов.'
+      en: The biggest Cypriot wrestling show of the year, with title matches and big returns.
+    days: {}
+    notes:
+      ru:
+      - С 6 лет, дети только со взрослыми.
+      - Билеты €12–25, студентам €8–15, продают на ACW.cy/tickets.
+      - 'Адрес: Vladimirou Kafkaridi 11–15, Агландзия.'
+      en:
+      - Ages 6 and over; minors must come with an adult.
+      - Tickets €12–25, students €8–15, at ACW.cy/tickets.
+      - 'Address: 11–15 Vladimirou Kafkaridi, Aglantzia.'
+  rozhdestvenskoe-voskresene-v-planetarii-2026-12-27:
+    lead:
+      ru: 'Билет на весь день: показы под куполом без ограничений, виртуальная реальность, поиск сокровищ и Санта.'
+      en: 'An all-day pass: unlimited dome shows, virtual reality, a treasure hunt and Santa.'
+    days:
+      '2026-12-27':
+      - t: '11:00'
+        ru: Поделки или светящаяся лаборатория, повторы в 12:00, 15:00, 16:00 и 17:00
+        en: Crafts or the Glow Lab, repeated at 12:00, 15:00, 16:00 and 17:00
+      - t: '14:00'
+        ru: Санта
+        en: Santa
+    notes:
+      ru:
+      - Поделки и лаборатория стоят по €2 сверх билета, с 5 лет, в группе 15 мест.
+      - 24 декабря планетарий открыт до 13:00, 25 и 26 декабря закрыт.
+      - 'Телефон: 22 278700.'
+      en:
+      - Crafts and the Glow Lab cost €2 each on top of the pass, ages 5+, 15 places per session.
+      - The planetarium closes at 13:00 on 24 December and is shut on 25 and 26 December.
+      - 'Phone: 22 278700.'
+  saltykova-klevaya-2026-12-27:
+    lead:
+      ru: 'Русский рок из фильмов Алексея Балабанова вживую, в день рождения Сергея Бодрова: «Наутилус», Би-2, Земфира, «Аукцыон».'
+      en: 'Live Russian rock from Aleksei Balabanov’s films on Sergei Bodrov’s birthday: Nautilus, Bi-2, Zemfira, Auktyon.'
+    days: {}
+    notes:
+      ru:
+      - Вход с 19:00. Билеты от €10 на [LiveMusicZone](https://LiveMusicZone.fun).
+      - 'Адрес: Georgiou A’ 89A, Гермасойя.'
+      en:
+      - Doors open at 19:00. Tickets from €10 on [LiveMusicZone](https://LiveMusicZone.fun).
+      - 'Address: Georgiou A’ 89A, Germasogeia.'
+  the-island-quest-finalnyy-pohod-2026-12-27:
+    lead:
+      ru: 'Запись закрылась 23 декабря в 12:00. Это последний из восьми маршрутов серии: 10 км вдоль моря с закатом.'
+      en: 'Registration closed at 12:00 on 23 December. This is the last of eight routes: 10 km along the sea at sunset.'
+    days: {}
+    notes:
+      ru:
+      - 'Тем, кто записан: сбор ровно в 14:30 у Konnos Beach Bar.'
+      - Набор высоты 200 метров, барбекю и напитки входят в участие.
+      en:
+      - 'If you have a place: meet at 14:30 sharp at Konnos Beach Bar.'
+      - 200 m of ascent; barbecue and drinks are included.
+  venskie-valsy-pod-otkrytym-nebom-2026-12-27:
+    lead:
+      ru: Проспект Макариу на час становится бальным залом. Танцевать приглашают всех прохожих.
+      en: Makariou Avenue becomes a ballroom for an hour, and everyone passing by is invited to dance.
+    days: {}
+    notes:
+      ru:
+      - До вальсов, с 11:00 до 17:00, здесь стоят [старинные автомобили](/cyprus/afisha/classic-cars-in-the-city-2026-12-27/).
+      en:
+      - Before the waltzes, from 11:00 to 17:00, there is a [classic car display](/en/cyprus/afisha/classic-cars-in-the-city-2026-12-27/).
+  vstrecha-s-santoy-iz-laplandii-2026-12-27:
+    lead:
+      ru: Санта из Лапландии обнимает детей и фотографируется с ними.
+      en: Santa from Lapland meets children and poses for photos.
+    days: {}
+    notes:
+      ru:
+      - Он будет в молле и 28, 29, 30 декабря, в те же часы.
+      - Рядом, на парковке первого этажа, до 18:00 работает [рождественский рынок](/cyprus/afisha/mall-of-cyprus-prazdnichnyy-market-2026-11-21/).
+      en:
+      - He is also there on 28, 29 and 30 December at the same time.
+      - The [Christmas market](/en/cyprus/afisha/mall-of-cyprus-prazdnichnyy-market-2026-11-21/) on the first-floor car park is open until 18:00.
+  rozhdestvenskaya-derevnya-v-prastio-kellakiu-2026-12-26:
+    lead:
+      ru: 'Горная деревня за Лимассолом: мастерская эльфов, надувные горки, картинг, ярмарка, горячие супы и глинтвейн.'
+      en: A hill village outside Limassol with an elves’ workshop, inflatables, go-karts, a market, hot soups and mulled wine.
+    days:
+      '2026-12-26':
+      - t: '11:00'
+        ru: Открытие
+        en: Opening
+      - t: '19:00'
+        ru: Оркестр морских скаутов
+        en: Sea scouts’ band
+      - t: '19:30'
+        ru: 'Огненное шоу: группа «Дистопия»'
+        en: Fire show by Dystopia
+      '2026-12-27':
+      - t: '10:30'
+        ru: Открытие
+        en: Opening
+      - t: 15:30–17:30
+        ru: Фокусник Папьеро
+        en: Magician Papiero
+      - t: '17:00'
+        ru: Колядки разных краёв Греции
+        en: Carols from different parts of Greece
+      '2027-01-02':
+      - t: '11:00'
+        ru: Открытие, работает до позднего вечера
+        en: Opening, runs until late
+      '2027-01-03':
+      - t: '10:30'
+        ru: Открытие, работает до позднего вечера
+        en: Opening, runs until late
+    notes:
+      ru:
+      - Мастерская эльфов, аквагрим, горки и картинг работают все четыре дня.
+      en:
+      - The elves’ workshop, face painting, inflatables and go-karts run on all four days.
+  sochelnik-v-pelendri-2026-12-24:
+    lead:
+      ru: Деревня в горах встречает сочельник с живой музыкой, глинтвейном и жареными каштанами.
+      en: A mountain village marks Christmas Eve with live music, mulled wine and chestnuts.
+    days: {}
+    notes:
+      ru:
+      - Санта раздаст детям подарки, а по деревне поездит праздничный автобус.
+      - Место – парковка напротив Café Phelandrio.
+      - В горах холоднее, чем в городе, на 5–10 градусов. Возьмите куртку, особенно на вечер.
+      en:
+      - Santa hands out gifts to children, and a festive bus gives rides.
+      - It is in the car park opposite Café Phelandrio.
+      - It is 5–10°C colder in the mountains than in the cities. Bring a jacket, especially for the evening.
