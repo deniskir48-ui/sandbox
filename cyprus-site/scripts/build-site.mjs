@@ -284,12 +284,13 @@ const truckBanner = (en) => (TRUCK ? `  <a class="xbanner truck" href="${en ? '/
 const { loadXmasDays, XDAYS_PATH } = await import('./build-xmas-days.mjs');
 const XDAYS = loadXmasDays();
 const xdaysBanner = () => (XDAYS?.length ? `  <a class="xbanner xdays" href="${XDAYS_PATH}" data-until="2026-12-26">${TREE_SVG}<span><b>Куда пойти 24–26 декабря</b><small>${XDAYS.length} ${((n) => (n % 10 === 1 && n % 100 !== 11 ? 'вариант' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'варианта' : 'вариантов'))(XDAYS.length)}: одному, с друзьями, вдвоём и с детьми</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
-const BIG_PATH = '/cyprus/concerts-2027/';
+const { buildConcerts, loadConcerts, CONCERTS_PATH: BIG_PATH } = await import('./build-concerts.mjs');
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
+const BIG_N = BIG.length ? loadConcerts(BIG).list.length : 0; // все концерты страницы, не только со своей страницей в афише
 const bigBanner = (artifact) => {
   if (!BIG.length) return '';
-  const e = BIG[0], more = BIG.length > 1 ? ` и ещё ${BIG.length - 1}` : '';
-  return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Большие концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+  const e = BIG[0], more = BIG_N > 1 ? ` и ещё ${BIG_N - 1}` : '';
+  return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 };
 const XMAS = {
   top: (artifact) => (artifact ? '' : xdaysBanner() + truckBanner(false)) + datingBanner(artifact),
@@ -1407,7 +1408,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 
     <section class="hsec hban" aria-label="Сезон">
       <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
-      ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Большие концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG.length > 3 ? ` и ещё ${BIG.length - 3} ${plural(BIG.length - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG_N > 3 ? ` и ещё ${BIG_N - 3} ${plural(BIG_N - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${campsLive ? `<a class="camps" href="${campsLive.path}" data-until="${campsLive.until}">${svg('kids')}<span><b>Детские лагеря на каникулах</b><small>${campsLive.nDay} дневных программ и ${campsLive.nNight} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
@@ -1474,7 +1475,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 
     <section class="hsec hban" aria-label="Season">
       <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
-      ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Big concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG.length > 3 ? ` and ${BIG.length - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
+      ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG_N > 3 ? ` and ${BIG_N - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${enCamps ? `<a class="camps" href="${enCamps.path}" data-until="${enCamps.until}">${svg('kids')}<span><b>Kids’ camps over the holidays</b><small>${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="/en${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Meet people this Christmas</b><small>Dates, singles parties and meetups you can go to on your own</small></span><span class="go" aria-hidden="true">→</span></a>
     </section>
@@ -1726,7 +1727,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
       banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + truckBanner(true) : '')
         + (enCamps ? xban('camps', enCamps.path, svg('kids'), 'Kids’ camps over the holidays', `${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January`, enCamps.until) : '')
-        + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Big concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG.length - 3} more concerts`, lastDay(BIG)) : ''); } };
+        + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG_N - 3} more concerts`, lastDay(BIG)) : ''); } };
     const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
       title: 'Christmas in Cyprus 2026: parks, villages, fairs and lights', ogTitle: 'Christmas in Cyprus, 2026–2027 season',
       description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
@@ -1779,80 +1780,12 @@ ${html.slice(cutAt)}</body>
     console.log(`site${EP}: ${enAll.length} EN events, ${enEvents.length} pages`);
   }
 }
-// Страница «Большие концерты на Кипре в 2027 году» (DEC-W110): карточки событий с меткой big-concert — дата, место, цены, ссылки.
+// Страница «Концерты на Кипре 2027» (DEC-W110, DEC-W128): события с меткой big-concert и остальные концерты из src/data/concerts-2027.yaml.
 if (BIG.length) {
-  const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
-  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })), css: ART_CSS + `
-    .body .bigs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
-    .bigs li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 18px; display: grid; gap: 8px; }
-    .bigs h2 { font: 700 1.7rem/1.05 var(--display); margin: 0; } .bigs h2 a { color: inherit; text-decoration: none; } .bigs h2 a:hover { text-decoration: underline; text-underline-offset: 4px; }
-    .bigs .o { color: var(--muted); font-size: .92rem; } .bigs .w { font-weight: 600; } .bigs .acts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; font-weight: 600; }
-    .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }` });
-  const url = `${SITE_URL}${BIG_PATH}`, s0 = shell(AFISHA.path, false);
-  const low = (e) => { const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)/g)].map((m) => m[1]).sort((a, b) => parseFloat(a.replace(',', '.')) - parseFloat(b.replace(',', '.'))); return n[0] ? `Билеты от €${n[0]}` : ''; };
-  const page = `${head({ title: 'Большие концерты на Кипре в 2027 году: даты, площадки, билеты', description: `Звёзды, которые уже объявили концерты на Кипре в 2027 году: ${BIG.map((e) => `${e.display_title ?? e.title} (${full(e.date)}, ${e.city})`).join(', ')}. Даты, площадки, цены и где покупать билеты.`.slice(0, 200), url, image: `${SITE_URL}${BIG_PATH}og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Большие концерты на Кипре в 2027 году', itemListElement: BIG.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE_URL}${AFISHA.path}${e.id.slice(2)}/` })) }] })}
-<div class="wrap">
-  ${s0.top}
-  <main class="art">
-    <p class="crumb"><a href="${AFISHA.path}">Афиша</a></p>
-    <h1>Большие концерты на Кипре в 2027 году</h1>
-    <div class="body">
-      <p>Звёзды, которые уже объявили концерты на Кипре в 2027 году: даты, площадки, цены и где покупать билеты. Список пополняется по мере новых анонсов.</p>
-      <ul class="bigs">${BIG.map((e) => { const lr = linkRow(e); return `
-        <li><h2><a href="${AFISHA.path}${e.id.slice(2)}/">${esc(e.display_title ?? e.title)}</a></h2>
-          ${e.display_title && !e.display_title.includes(e.title) ? `<span class="o">${esc(e.title)}</span>` : ''}
-          <span class="w">${esc(whenFull(e))} · ${esc([e.city, e.venue].filter(Boolean).join(', '))}</span>
-          ${low(e) ? `<span>${esc(low(e))}</span>` : ''}
-          <span class="acts"><a href="${AFISHA.path}${e.id.slice(2)}/">Страница концерта</a>${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${esc(lr[0])}: ${esc(lr[1])} ↗</a>` : ''}</span>
-        </li>`; }).join('')}
-      </ul>
-    </div>
-  </main>
-  ${s0.foot}
-</div>
-</body>
-</html>
-`;
-  fs.mkdirSync(path.join(SITE_DIR, BIG_PATH), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, BIG_PATH, 'index.html'), page);
-  console.log(`site${BIG_PATH}: ${BIG.length} концертов`);
-  // Английская версия (WEB-130, шаг 3): /en/cyprus/concerts-2027/ — те же концерты, оригинальные названия, ссылки на продавцов билетов.
-  // Страницы отдельных концертов пока только на русском: ссылка с пометкой.
-  const enKit = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', css: ART_CSS + `
-    .body .bigs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
-    .bigs li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 18px; display: grid; gap: 8px; }
-    .bigs h2 { font: 700 1.7rem/1.05 var(--display); margin: 0; } .bigs .w { font-weight: 600; } .bigs .acts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; font-weight: 600; }
-    .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }` });
-  const CITY_EN = { 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Никосия': 'Nicosia', 'Пафос': 'Paphos', 'Айя-Напа': 'Ayia Napa' };
-  const NAME_EN = { 'АлоэВера': 'AloeVera (АлоэВера)', SKRYPTONITE: 'Skryptonite' };
-  const whenEn = (e) => `${new Date(`${e.date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}${e.time ? `, ${e.time}` : ''}`;
-  const lowEn = (e) => { const m = low(e); return m ? m.replace('Билеты от', 'Tickets from') : ''; };
-  const enUrl = `${SITE_URL}/en${BIG_PATH}`;
-  const enPage = `${enKit.head({ title: 'Big concerts in Cyprus in 2027: dates, venues, tickets', description: `Stars who have announced concerts in Cyprus in 2027: ${BIG.map((e) => `${NAME_EN[e.title] ?? e.title.split(':')[0]} (${CITY_EN[e.city] ?? e.city})`).join(', ')}. Dates, venues, prices and where to buy tickets.`.slice(0, 200), url: enUrl, image: `${SITE_URL}${AFISHA.path}og.png`, type: 'website',
-    ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Big concerts in Cyprus in 2027', itemListElement: BIG.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: NAME_EN[e.title] ?? e.title })) }] })}
-<div class="wrap">
-  ${enKit.shell('/en/', false).top}
-  <main class="art">
-    <h1>Big concerts in Cyprus in 2027</h1>
-    <div class="body">
-      <p>Stars who have already announced concerts in Cyprus in 2027: dates, venues, prices and where to buy tickets. The list grows as new shows are announced.</p>
-      <ul class="bigs">${BIG.map((e) => { const lr = linkRow(e); return `
-        <li><h2>${esc(NAME_EN[e.title] ?? e.title)}</h2>
-          <span class="w">${esc(whenEn(e))} · ${esc([CITY_EN[e.city] ?? e.city, e.venue].filter(Boolean).join(', '))}</span>
-          ${lowEn(e) ? `<span>${esc(lowEn(e))}</span>` : ''}
-          <span class="acts">${lr ? `<a href="${esc(lr[2])}" target="_blank" rel="noopener">${lr[0] === 'Билеты' ? 'Tickets' : 'Details'}: ${esc(lr[1])} ↗</a>` : ''}${EV_EN.has(e.id.slice(2)) ? `<a href="/en${AFISHA.path}${e.id.slice(2)}/">Concert page</a>` : `<a href="${AFISHA.path}${e.id.slice(2)}/" hreflang="ru">Concert page (in Russian)</a>`}</span>
-        </li>`; }).join('')}
-      </ul>
-    </div>
-  </main>
-  ${enKit.shell('/en/', false).foot}
-</div>
-</body>
-</html>
-`;
-  fs.mkdirSync(path.join(SITE_DIR, 'en', BIG_PATH), { recursive: true });
-  fs.writeFileSync(path.join(SITE_DIR, 'en', BIG_PATH, 'index.html'), enPage);
+  const kit = { SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, events: BIG, afisha: AFISHA.path, hasEn: (id) => EV_EN.has(id) };
+  const n = buildConcerts({ ...kit, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })) });
+  buildConcerts({ ...kit, nav: EN_NAV, lang: 'en' });
+  console.log(`site${BIG_PATH}: ${n} концертов (RU и EN)`);
 }
 // noindex (DEC-W125): метка в <head> у страниц из NOINDEX.
 for (const p of NOINDEX) { const f = path.join(SITE_DIR, p, 'index.html'); if (fs.existsSync(f)) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${NOINDEX_META}`)); }

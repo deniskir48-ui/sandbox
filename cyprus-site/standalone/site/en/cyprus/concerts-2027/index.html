@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F3F5F4">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<title>Big concerts in Cyprus in 2027: dates, venues, tickets</title>
-<meta name="description" content="Stars who have announced concerts in Cyprus in 2027: Big Baby Tape (Limassol), The Exploited (Limassol), Skryptonite (Limassol), AloeVera (АлоэВера) (Limassol), Stigmata (Limassol), Thirty Seconds to ">
+<title>Cyprus concerts 2027: dates by month, prices, tickets</title>
+<meta name="description" content="31 concerts in Cyprus in 2027: Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and more. Dates, ticket prices, venues and where to buy.">
 <link rel="canonical" href="https://citycompas.com/en/cyprus/concerts-2027/">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="City Compas">
-<meta property="og:title" content="Big concerts in Cyprus in 2027: dates, venues, tickets"><meta property="og:description" content="Stars who have announced concerts in Cyprus in 2027: Big Baby Tape (Limassol), The Exploited (Limassol), Skryptonite (Limassol), AloeVera (АлоэВера) (Limassol), Stigmata (Limassol), Thirty Seconds to "><meta property="og:url" content="https://citycompas.com/en/cyprus/concerts-2027/">
+<meta property="og:title" content="Cyprus concerts 2027: dates by month, prices, tickets"><meta property="og:description" content="31 concerts in Cyprus in 2027: Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and more. Dates, ticket prices, venues and where to buy."><meta property="og:url" content="https://citycompas.com/en/cyprus/concerts-2027/">
 <meta property="og:image" content="https://citycompas.com/en/cyprus/concerts-2027/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
 <style>
@@ -97,11 +97,101 @@
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
     .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
-    .body .bigs { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 12px; }
-    .bigs li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--copper); border-radius: 6px; padding: 18px; display: grid; gap: 8px; }
-    .bigs h2 { font: 700 1.7rem/1.05 var(--display); margin: 0; } .bigs .w { font-weight: 600; } .bigs .acts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 4px; font-weight: 600; }
-    .bigs .acts a { color: var(--patina); text-underline-offset: 3px; }</style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"ItemList","name":"Big concerts in Cyprus in 2027","itemListElement":[{"@type":"ListItem","position":1,"name":"Big Baby Tape"},{"@type":"ListItem","position":2,"name":"The Exploited"},{"@type":"ListItem","position":3,"name":"Skryptonite"},{"@type":"ListItem","position":4,"name":"AloeVera (АлоэВера)"},{"@type":"ListItem","position":5,"name":"Stigmata"},{"@type":"ListItem","position":6,"name":"Thirty Seconds to Mars: A Beautiful Lie vs This Is War"},{"@type":"ListItem","position":7,"name":"Jennifer Lopez: Space Angel Summer Tour 2027"},{"@type":"ListItem","position":8,"name":"Robbie Williams"}]}]</script>
+    /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
+    .sch { max-width: 860px; margin: 0 auto; padding-top: 14px; }
+    .lead { margin: 14px 0 0; color: var(--muted); max-width: 680px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 0; }
+    .sels { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 12px 0 0; }
+    @media (max-width: 640px) { .sels { grid-template-columns: 1fr 1fr; } }
+    .sel { display: grid; gap: 3px; font-size: .8rem; color: var(--muted); font-weight: 600; }
+    .sel select { appearance: none; -webkit-appearance: none; min-height: 40px; box-sizing: border-box; width: 100%; padding: 8px 30px 8px 12px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23566675' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+      color: var(--text); font: 500 .95rem var(--body); }
+    .sel select.on { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+    .sel select:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .found { display: flex; align-items: center; gap: 12px; margin: 14px 0 6px; color: var(--muted); font-size: .92rem; }
+    .reset { border: 0; background: none; color: var(--copper); font: 600 .92rem var(--body); cursor: pointer; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; }
+    .reset[hidden] { display: none; }
+    .empty { padding: 24px 0; color: var(--muted); } .empty[hidden] { display: none; }
+    .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; box-sizing: border-box; padding: 6px 12px; border-radius: 999px;
+      border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .92rem var(--body); cursor: pointer; }
+    .chip small { color: var(--muted); font-weight: 500; }
+    .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; } .chip[aria-pressed="true"] small { color: #c9d3dc; }
+    .chip:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .slist { list-style: none; padding: 0; margin: 8px 0 0; border-top: 1px solid var(--line); }
+    .slist li { border-bottom: 1px solid var(--line); }
+    .slist li[hidden] { display: none; }
+    .slist a { display: grid; gap: 6px; padding: 16px 0; color: inherit; text-decoration: none; }
+    .slist a:hover b { text-decoration: underline; text-underline-offset: 4px; }
+    .slist .top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; }
+    .slist b { font: 700 1.4rem/1.1 var(--display); text-wrap: balance; }
+    .slist .fee { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 1.02rem; white-space: nowrap; }
+    .slist .fee.long { white-space: normal; } /* длинная цена (St Mary's: по ступеням за четверть) переносится, а не обрезается */
+    .slist .fee small { color: var(--muted); font-weight: 500; font-size: .82rem; }
+    .slist .where { color: var(--muted); font-size: .92rem; }
+    .nmw { display: flex; align-items: center; gap: 12px; min-width: 0; } .h1w { display: flex; align-items: center; gap: 14px; margin-top: 8px; } .h1w h1 { margin: 0; }
+    .lg { flex: none; border-radius: 10px; object-fit: contain; background: #fff; border: 1px solid var(--line); box-sizing: border-box; padding: 3px; }
+    .lg.mono { display: inline-grid; place-items: center; padding: 0; border: 0; color: #fff; font: 700 .95rem/1 var(--body); letter-spacing: .02em; }
+    .h1w .lg.mono { font-size: 1.2rem; }
+    .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+    .pill { font-size: .8rem; font-weight: 600; padding: 2px 9px; border-radius: 999px; border: 1px solid #B9D3CD; color: var(--patina); background: #EEF5F3; }
+    .lng { font-size: .9rem; color: var(--text); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .tag { font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: #F6E9E0; color: var(--copper); }
+    .tag.warn { background: #EEF0F2; color: var(--muted); }
+    .howto { margin-top: 38px; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+    .howto h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 10px; }
+    .howto p { margin: 0 0 10px; } .howto a { color: var(--patina); text-underline-offset: 3px; }
+    .cities { margin: 18px 0 0; color: var(--muted); line-height: 1.7; } .cities a { color: var(--patina); text-underline-offset: 3px; }
+    /* Карточка школы. */
+    .facts { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 16px; margin: 20px 0 0; padding: 16px 0; border-block: 1px solid var(--line); }
+    .facts dt { color: var(--muted); font-size: .92rem; } .facts dd { margin: 0; }
+    .facts a { color: var(--patina); text-underline-offset: 3px; } .facts a[href^="tel"] { white-space: nowrap; }
+    @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 10px; } }
+    .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff;
+      font: 600 .95rem var(--body); text-decoration: none; }
+    .note { margin-top: 16px; padding: 12px 14px; border-left: 3px solid var(--muted); background: #EEF0F2; font-size: .95rem; }
+    .op { margin-top: 22px; padding: 16px 18px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); border-radius: 6px; }
+    .op h2 { font: 700 1.35rem/1.1 var(--display); margin: 0; }
+    .op .who { margin: 4px 0 10px; color: var(--muted); font-size: .88rem; }
+    .op p { margin: 0 0 10px; } .op p:last-child { margin-bottom: 0; }
+    .op.parents { border-left-color: var(--patina); }
+    .more { margin-top: 34px; } .more h2 { font: 700 1.5rem/1.1 var(--display); margin: 0 0 8px; }
+    /* «Ещё школы / прокаты»: строки высотой ~40px, чтобы пальцем попадать в нужную (WEB-129). */
+    .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; } .more a { display: block; padding: 9px 0; color: var(--patina); text-underline-offset: 3px; }
+    .detail[hidden] { display: none; }
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории – ссылками с числом, остальные – серым «скоро». */
+    .guide { max-width: 860px; }
+    .guide ~ footer, .sch ~ footer { max-width: 860px; }
+    .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
+    @media (max-width: 640px) { .gcards { grid-template-columns: 1fr; } }
+    .gcard { padding: 16px 18px 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+    .gcard.on { border-color: #D9B49C; box-shadow: inset 3px 0 0 var(--copper); }
+    .gcard h2 { font: 700 1.4rem/1.1 var(--display); margin: 0 0 8px; }
+    .gcard ul { list-style: none; padding: 0; margin: 0; }
+    .gcard li { border-top: 1px solid var(--line); }
+    .gcard li > a, .gcard li > span { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 0; }
+    .gcard li > a { color: var(--text); text-decoration: none; font-weight: 650; }
+    .gcard li > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .gcard li > a b { font-weight: 650; } .gcard li > a small { color: var(--copper); font-weight: 600; font-size: .88rem; white-space: nowrap; }
+    .gcard li > span { color: var(--muted); } .gcard li > span small { font-size: .8rem; white-space: nowrap; }
+
+    .sec p, .sec ul { margin: 10px 0 0; } .sec ul { padding-left: 20px; } .sec li { margin: 6px 0; } .sec a { color: var(--patina); text-underline-offset: 3px; }
+    .ptab { width: 100%; border-collapse: collapse; margin: 12px 0 0; font-variant-numeric: tabular-nums; } .ptab th, .ptab td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .ptab th { color: var(--muted); font-size: .85rem; font-weight: 600; } .ptab .pr { font-weight: 600; } .jump { margin: 12px 0 0; } .jump a { color: var(--patina); text-underline-offset: 3px; font-weight: 600; }
+    .slist .prc { display: block; font-weight: 600; margin-top: 4px; }
+    .grp { font: 700 1.35rem/1.1 var(--display); margin: 32px 0 0; }
+    .mon { margin: 26px 0 0; } .mon h3 { font: 700 1.2rem/1.1 var(--display); margin: 0; padding: 0 0 8px; border-bottom: 2px solid var(--text); }
+    .cl { list-style: none; margin: 0; padding: 0; } .cl > li { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) auto; gap: 4px 18px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .cl[hidden], .cl > li[hidden], .mon[hidden] { display: none; }
+    .cl .d { font-weight: 600; font-variant-numeric: tabular-nums; } .cl h4 { font-size: 1.15rem; font-weight: 700; line-height: 1.25; margin: 0; } #stars { scroll-margin-top: 72px; } .cl h4 a { color: inherit; text-underline-offset: 4px; }
+    .cl .o { color: var(--muted); font-weight: 500; font-size: .92rem; } .cl .v { margin: 3px 0 0; font-weight: 600; font-size: .95rem; } .cl .x { margin: 5px 0 0; max-width: 62ch; }
+    .cl .p { text-align: right; font-weight: 700; white-space: nowrap; } .cl .p a { display: block; margin-top: 6px; font-weight: 600; color: var(--patina); text-underline-offset: 3px; }
+    @media (max-width: 640px) { .cl > li { grid-template-columns: minmax(0, 1fr) auto; } .cl .d { grid-column: 1; } .cl .p { grid-column: 2; grid-row: 1; } .cl .p a { display: none; } .cl .b { grid-column: 1 / -1; } .cl .m { display: inline-block !important; } }
+    .cl .m { display: none; margin: 8px 0 0; font-weight: 600; color: var(--patina); text-underline-offset: 3px; }
+    .stars { overflow-x: auto; } .stars .ptab th, .stars .ptab td { padding-right: 16px; } @media (max-width: 640px) { .stars .ptab { font-size: .9rem; } .stars .ptab th, .stars .ptab td { padding-right: 8px; } }</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"ItemList","name":"Concerts in Cyprus in 2027","numberOfItems":31,"itemListElement":[{"@type":"ListItem","position":1,"name":"Zero People, 6 January, Limassol"},{"@type":"ListItem","position":2,"name":"Neschastny Sluchai, 9 January, Limassol"},{"@type":"ListItem","position":3,"name":"Big Baby Tape, 10 January, Limassol"},{"@type":"ListItem","position":4,"name":"Luca Minnelli, 10 January, Nicosia"},{"@type":"ListItem","position":5,"name":"K-Pop Fever, 17 January, Nicosia"},{"@type":"ListItem","position":6,"name":"Lords of the Sound: The Music of Hans Zimmer, 19 January, Paphos"},{"@type":"ListItem","position":7,"name":"The Exploited, 20 January, Limassol"},{"@type":"ListItem","position":8,"name":"Lords of the Sound: The Music of Ennio Morricone, 20 January, Paphos"},{"@type":"ListItem","position":9,"name":"Anime Sympho-Show, 22 January, Limassol"},{"@type":"ListItem","position":10,"name":"Leonid Nesterov Quartet, 24 January, Limassol"},{"@type":"ListItem","position":11,"name":"Alexia, 25 January, Nicosia"},{"@type":"ListItem","position":12,"name":"Engelbert Humperdinck, 28 January, Limassol"},{"@type":"ListItem","position":13,"name":"Piaf! The Show, 29 January, Paphos"},{"@type":"ListItem","position":14,"name":"Yulia Kogan, 5 February, Limassol"},{"@type":"ListItem","position":15,"name":"1984, a rock opera, 9 February, Limassol"},{"@type":"ListItem","position":16,"name":"Mashina Vremeni, 11 February, Limassol"},{"@type":"ListItem","position":17,"name":"Skryptonite, 12 February, Limassol"},{"@type":"ListItem","position":18,"name":"AloeVera, 13 February, Limassol"},{"@type":"ListItem","position":19,"name":"Vasya Oblomov, 19 February, Limassol"},{"@type":"ListItem","position":20,"name":"Malevo: Argentina Show, 20 February, Nicosia"},{"@type":"ListItem","position":21,"name":"Nuki, 25 February, Limassol"},{"@type":"ListItem","position":22,"name":"JONY, 11 March, Limassol"},{"@type":"ListItem","position":23,"name":"Loqiemean, 12 March, Limassol"},{"@type":"ListItem","position":24,"name":"Stigmata, 9 April, Limassol"},{"@type":"ListItem","position":25,"name":"Kasta, 2 May, Paphos"},{"@type":"ListItem","position":26,"name":"Guy Manoukian, 14 May, Limassol"},{"@type":"ListItem","position":27,"name":"Cockney Rejects, 27 May, Limassol"},{"@type":"ListItem","position":28,"name":"Thirty Seconds to Mars, 4 June, Limassol"},{"@type":"ListItem","position":29,"name":"Jennifer Lopez, 10 July, Larnaca"},{"@type":"ListItem","position":30,"name":"Robbie Williams, 24 July, Larnaca"},{"@type":"ListItem","position":31,"name":"Kovacs, 24 September, Limassol"}]}]</script>
 <link rel="alternate" hreflang="ru" href="https://citycompas.com/cyprus/concerts-2027/"><link rel="alternate" hreflang="en" href="https://citycompas.com/en/cyprus/concerts-2027/"><link rel="alternate" hreflang="x-default" href="https://citycompas.com/cyprus/concerts-2027/">
 <style>@media (max-width:400px){.topbar .tabs{gap:1px}.topbar .tabs a{padding-left:6px!important;padding-right:6px!important;font-size:.78rem!important}.topbar .lang{min-width:32px!important;padding-left:5px!important;padding-right:5px!important}}@media (max-width:340px){.topbar .tabs a{padding-left:3px!important;padding-right:3px!important;font-size:.7rem!important}}</style>
 </head>
@@ -111,53 +201,202 @@
     <a class="tb-brand" aria-label="City Compas" href="/en/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg><span>City Compas</span></a>
     <div class="tabs"><a href="/en/cyprus/afisha/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2"/></svg>What&#39;s on</a><a href="/en/cyprus/christmas/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 7.5 9H10l-4 5.5h3.5L5 20h14l-4.5-5.5H18L14 9h2.5zM12 20v2"/></svg>Christmas</a><a href="/en/cyprus/guide/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Guide</a><a href="/en/cyprus/articles/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>Articles</a></div>
   <a class="lang" href="/cyprus/concerts-2027/" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a></nav>
-  <main class="art">
-    <h1>Big concerts in Cyprus in 2027</h1>
-    <div class="body">
-      <p>Stars who have already announced concerts in Cyprus in 2027: dates, venues, prices and where to buy tickets. The list grows as new shows are announced.</p>
-      <ul class="bigs">
-        <li><h2>Big Baby Tape</h2>
-          <span class="w">Sunday, 10 January 2027, 20:00 · Limassol, Monte Caputo</span>
-          <span>Tickets from €79</span>
-          <span class="acts"><a href="https://eventhero.cy/ru/bbt" target="_blank" rel="noopener">Tickets: eventhero.cy ↗</a><a href="/en/cyprus/afisha/big-baby-tape-limassol-2027-01-10/">Concert page</a></span>
-        </li>
-        <li><h2>The Exploited</h2>
-          <span class="w">Wednesday, 20 January 2027, 20:00 · Limassol, Music Hall</span>
-          <span>Tickets from €45</span>
-          <span class="acts"><a href="https://livemusiczone.fun/#rec1485235671" target="_blank" rel="noopener">Tickets: livemusiczone.fun ↗</a><a href="/en/cyprus/afisha/the-exploited-limassol-2027-01-20/">Concert page</a></span>
-        </li>
-        <li><h2>Skryptonite</h2>
-          <span class="w">Friday, 12 February 2027, 20:00 · Limassol, Monte Caputo</span>
-          <span>Tickets from €79</span>
-          <span class="acts"><a href="https://www.soldoutticketbox.com/ru/event/skryptonite-2027" target="_blank" rel="noopener">Tickets: soldoutticketbox.com ↗</a><a href="/en/cyprus/afisha/skryptonite-limassol-2027-02-12/">Concert page</a></span>
-        </li>
-        <li><h2>AloeVera (АлоэВера)</h2>
-          <span class="w">Saturday, 13 February 2027, 20:00 · Limassol, Music Hall</span>
-          <span>Tickets from €40</span>
-          <span class="acts"><a href="https://lims.radario.ru/events/2925107/tickets#event/2925107" target="_blank" rel="noopener">Tickets: lims.radario.ru ↗</a><a href="/en/cyprus/afisha/aloevera-limassol-2027-02-14/">Concert page</a></span>
-        </li>
-        <li><h2>Stigmata</h2>
-          <span class="w">Friday, 9 April 2027, 20:00 · Limassol, Music Hall</span>
-          <span>Tickets from €40</span>
-          <span class="acts"><a href="https://lims.radario.ru/events/2901707/tickets#event/2901707" target="_blank" rel="noopener">Tickets: lims.radario.ru ↗</a><a href="/en/cyprus/afisha/stigmata-limassol-2027-04-09/">Concert page</a></span>
-        </li>
-        <li><h2>Thirty Seconds to Mars: A Beautiful Lie vs This Is War</h2>
-          <span class="w">Friday, 4 June 2027, 20:00 · Limassol, Spyros Kyprianou Arena</span>
-          <span>Tickets from €69</span>
-          <span class="acts"><a href="https://www.soldoutticketbox.com/event/thirty-seconds-to-mars-2027?lang=en" target="_blank" rel="noopener">Tickets: soldoutticketbox.com ↗</a><a href="/en/cyprus/afisha/thirty-seconds-to-mars-limassol-2027-06-04/">Concert page</a></span>
-        </li>
-        <li><h2>Jennifer Lopez: Space Angel Summer Tour 2027</h2>
-          <span class="w">Saturday, 10 July 2027 · Larnaca, Land of Tomorrow</span>
-          <span>Tickets from €89,16</span>
-          <span class="acts"><a href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8832" target="_blank" rel="noopener">Tickets: ticketmaster.cy ↗</a><a href="/en/cyprus/afisha/jennifer-lopez-space-angel-tour-larnaka-2027-07-10/">Concert page</a></span>
-        </li>
-        <li><h2>Robbie Williams</h2>
-          <span class="w">Saturday, 24 July 2027 · Larnaca, Land of Tomorrow</span>
-          <span>Tickets from €84,50</span>
-          <span class="acts"><a href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8826" target="_blank" rel="noopener">Tickets: ticketmaster.cy ↗</a><a href="/en/cyprus/afisha/robbie-williams-larnaka-2027-07-24/">Concert page</a></span>
-        </li>
-      </ul>
+  <main class="sch">
+    <p class="crumb"><a href="/en/cyprus/afisha/">Events</a></p>
+    <h1>Concerts in Cyprus in 2027</h1>
+    <p class="lead">Who is coming, when, how much tickets cost and where to buy them. Jennifer Lopez and Robbie Williams play Larnaca in summer, 30 Seconds to Mars play Limassol, and winter brings film music, tributes and rock. New shows are added once the dates appear at ticket sellers.</p>
+    <p class="jump"><a href="#stars">Compare tickets: Lopez, Williams, 30 Seconds to Mars ↓</a></p>
+    <div class="chips" id="kinds" role="group" aria-label="Type">
+      <button class="chip" type="button" data-v="" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-v="world" aria-pressed="false">International <small>12</small></button>
+      <button class="chip" type="button" data-v="ru" aria-pressed="false">In Russian <small>14</small></button>
+      <button class="chip" type="button" data-v="rock" aria-pressed="false">Rock and punk <small>7</small></button>
+      <button class="chip" type="button" data-v="show" aria-pressed="false">Orchestras and shows <small>9</small></button>
     </div>
+    <div class="chips" id="cities" role="group" aria-label="City">
+      <button class="chip" type="button" data-v="" aria-pressed="true">All Cyprus</button>
+      <button class="chip" type="button" data-v="limassol" aria-pressed="false">Limassol <small>25</small></button>
+      <button class="chip" type="button" data-v="nicosia" aria-pressed="false">Nicosia <small>7</small></button>
+      <button class="chip" type="button" data-v="paphos" aria-pressed="false">Paphos <small>4</small></button>
+      <button class="chip" type="button" data-v="larnaca" aria-pressed="false">Larnaca <small>2</small></button>
+    </div>
+    <p class="found"><span id="found" aria-live="polite">31 concerts</span></p>
+    <div id="cal">
+      <section class="mon"><h3>January</h3><ul class="cl">
+        <li data-u="2027-01-06" data-k="ru rock" data-c="limassol"><div class="d"><div>6 January, Wed</div></div>
+          <div class="b"><h4>Zero People</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">Piano rock duo of Alexander Krasovitsky and Alexander Zarankin. A festive programme with songs from the new album and the main hits. In Russian, age 6+.</p><a class="m" href="https://lims.radario.ru/events/2903971/tickets" target="_blank" rel="noopener" aria-label="Tickets: Zero People">Tickets ↗</a></div>
+          <div class="p">€45–90<a href="https://lims.radario.ru/events/2903971/tickets" target="_blank" rel="noopener" aria-label="Tickets: Zero People">Tickets ↗</a></div></li>
+        <li data-u="2027-01-10" data-k="ru" data-c="limassol"><div class="d"><div>9 January, Sat</div><div>10 January, Sun</div></div>
+          <div class="b"><h4>Neschastny Sluchai</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">Alexey Kortnev&#39;s band plays two different programmes. 9 January is an intimate “dressing gown” concert with seats close to the musicians, €90–100. 10 January is the big New Year concert, €60–90. In Russian, age 6+.</p><a class="m" href="https://lims.radario.ru/events/2903263/tickets" target="_blank" rel="noopener" aria-label="Tickets: Neschastny Sluchai">Tickets ↗</a></div>
+          <div class="p">€60–100<a href="https://lims.radario.ru/events/2903263/tickets" target="_blank" rel="noopener" aria-label="Tickets: Neschastny Sluchai">Tickets ↗</a></div></li>
+        <li data-u="2027-01-10" data-k="ru" data-c="limassol"><div class="d"><div>10 January, Sun</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/big-baby-tape-limassol-2027-01-10/">Big Baby Tape</a></h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">The Russian rapper&#39;s first big concert in Limassol. Standing Fan Zone €79, Golden Zone €119, table seats from €199. Age 16+.</p><a class="m" href="https://eventhero.cy/ru/bbt" target="_blank" rel="noopener" aria-label="Tickets: Big Baby Tape">Tickets ↗</a></div>
+          <div class="p">€79–349<a href="https://eventhero.cy/ru/bbt" target="_blank" rel="noopener" aria-label="Tickets: Big Baby Tape">Tickets ↗</a></div></li>
+        <li data-u="2027-01-12" data-k="world show" data-c="nicosia limassol"><div class="d"><div>10 January, Sun</div><div>12 January, Tue</div></div>
+          <div class="b"><h4>Luca Minnelli</h4>
+            <p class="v">10 January, 20:00 · Nicosia, Nicosia Municipal Theatre</p><p class="v">12 January, 20:00 · Limassol, Pattihio Theatre</p>
+            <p class="x">Italian tenor with a symphony orchestra: classics and pop opera. 1 hour 40 minutes, all ages.</p><a class="m" href="https://www.soldoutticketbox.com/event/luca-minnelli-live-2027" target="_blank" rel="noopener" aria-label="Tickets: Luca Minnelli">Tickets ↗</a></div>
+          <div class="p">from €30<a href="https://www.soldoutticketbox.com/event/luca-minnelli-live-2027" target="_blank" rel="noopener" aria-label="Tickets: Luca Minnelli">Tickets ↗</a></div></li>
+        <li data-u="2027-01-17" data-k="show" data-c="nicosia"><div class="d"><div>17 January, Sun</div></div>
+          <div class="b"><h4>K-Pop Fever</h4>
+            <p class="v">19:00 · Nicosia, Nicosia Municipal Theatre</p>
+            <p class="x">A tribute show from London: 12 singers and dancers with hits by BTS, Blackpink, Twice and Stray Kids. The original groups do not perform.</p><a class="m" href="https://www.more.com/cy-en/tickets/music/k-pop-fever-cyprus/" target="_blank" rel="noopener" aria-label="Tickets: K-Pop Fever">Tickets ↗</a></div>
+          <div class="p">from €25<a href="https://www.more.com/cy-en/tickets/music/k-pop-fever-cyprus/" target="_blank" rel="noopener" aria-label="Tickets: K-Pop Fever">Tickets ↗</a></div></li>
+        <li data-u="2027-01-23" data-k="show" data-c="paphos limassol nicosia"><div class="d"><div>19 January, Tue</div><div>21 January, Thu</div><div>23 January, Sat</div></div>
+          <div class="b"><h4>Lords of the Sound: The Music of Hans Zimmer</h4>
+            <p class="v">19 January, 19:00 · Paphos, Markideio Theatre</p><p class="v">21 January, 19:30 · Limassol, Monte Caputo</p><p class="v">23 January, 19:30 · Nicosia, Nicosia Municipal Theatre</p>
+            <p class="x">Symphony orchestra, rock band and choir with music from Interstellar, Gladiator, Inception, Pirates of the Caribbean and Dune.</p><a class="m" href="https://www.atriamusic.com/hans-zimmer-2027" target="_blank" rel="noopener" aria-label="Tickets: Lords of the Sound: The Music of Hans Zimmer">Tickets ↗</a></div>
+          <div class="p">from €49<a href="https://www.atriamusic.com/hans-zimmer-2027" target="_blank" rel="noopener" aria-label="Tickets: Lords of the Sound: The Music of Hans Zimmer">Tickets ↗</a></div></li>
+        <li data-u="2027-01-20" data-k="world rock" data-c="limassol"><div class="d"><div>20 January, Wed</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/the-exploited-limassol-2027-01-20/">The Exploited</a></h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">British punk legends, on stage since 1979. Tickets bought for the earlier date remain valid. Age 6+.</p><a class="m" href="https://livemusiczone.fun/#rec1485235671" target="_blank" rel="noopener" aria-label="Tickets: The Exploited">Tickets ↗</a></div>
+          <div class="p">€45–55<a href="https://livemusiczone.fun/#rec1485235671" target="_blank" rel="noopener" aria-label="Tickets: The Exploited">Tickets ↗</a></div></li>
+        <li data-u="2027-01-24" data-k="show" data-c="paphos nicosia"><div class="d"><div>20 January, Wed</div><div>24 January, Sun</div></div>
+          <div class="b"><h4>Lords of the Sound: The Music of Ennio Morricone</h4>
+            <p class="v">20 January, 19:00 · Paphos, Markideio Theatre</p><p class="v">24 January, 19:00 · Nicosia, Nicosia Municipal Theatre</p>
+            <p class="x">The same orchestra with another programme: The Good, the Bad and the Ugly, Once Upon a Time in America, The Mission, Cinema Paradiso. No Limassol date.</p><a class="m" href="https://www.atriamusic.com/ennio-2027" target="_blank" rel="noopener" aria-label="Tickets: Lords of the Sound: The Music of Ennio Morricone">Tickets ↗</a></div>
+          <div class="p">from €49<a href="https://www.atriamusic.com/ennio-2027" target="_blank" rel="noopener" aria-label="Tickets: Lords of the Sound: The Music of Ennio Morricone">Tickets ↗</a></div></li>
+        <li data-u="2027-01-22" data-k="show" data-c="limassol"><div class="d"><div>22 January, Fri</div></div>
+          <div class="b"><h4>Anime Sympho-Show</h4>
+            <p class="v">19:30 · Limassol, Monte Caputo</p>
+            <p class="x">The 38 Samurai orchestra, a rock band and a choir: more than 20 anime soundtracks, from Naruto and Attack on Titan to Howl&#39;s Moving Castle.</p><a class="m" href="https://www.atriamusic.com/anime" target="_blank" rel="noopener" aria-label="Tickets: Anime Sympho-Show">Tickets ↗</a></div>
+          <div class="p">from €49<a href="https://www.atriamusic.com/anime" target="_blank" rel="noopener" aria-label="Tickets: Anime Sympho-Show">Tickets ↗</a></div></li>
+        <li data-u="2027-01-24" data-k="show" data-c="limassol"><div class="d"><div>24 January, Sun</div></div>
+          <div class="b"><h4>Leonid Nesterov Quartet</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">Music from films and cartoons played as jazz. The cheapest concert on this list. Age 18+.</p><a class="m" href="https://eventhero.cy/ru/nesterov-quartet" target="_blank" rel="noopener" aria-label="Tickets: Leonid Nesterov Quartet">Tickets ↗</a></div>
+          <div class="p">€15–30<a href="https://eventhero.cy/ru/nesterov-quartet" target="_blank" rel="noopener" aria-label="Tickets: Leonid Nesterov Quartet">Tickets ↗</a></div></li>
+        <li data-u="2027-01-25" data-k="world" data-c="nicosia"><div class="d"><div>25 January, Mon</div></div>
+          <div class="b"><h4>Alexia</h4>
+            <p class="v">20:30 · Nicosia, Strovolos Municipal Theatre</p>
+            <p class="x">The Cypriot singer with her programme The Singer and her Voice: from pop and jazz to Theodorakis. Tickets on Ticketmaster Cyprus, enquiries: 99 059257.</p><a class="m" href="https://www.checkincyprus.com/article/90825/e-alexia-epistrephei-sten-kupro-me-mia-sunaulia-pou-khora-tesseris-dekaeties-mousikes/" target="_blank" rel="noopener" aria-label="Details: Alexia">Details ↗</a></div>
+          <div class="p"><span class="o">price at the seller</span><a href="https://www.checkincyprus.com/article/90825/e-alexia-epistrephei-sten-kupro-me-mia-sunaulia-pou-khora-tesseris-dekaeties-mousikes/" target="_blank" rel="noopener" aria-label="Details: Alexia">Details ↗</a></div></li>
+        <li data-u="2027-01-28" data-k="world" data-c="limassol"><div class="d"><div>28 January, Thu</div></div>
+          <div class="b"><h4>Engelbert Humperdinck</h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">The singer who became famous with Release Me in 1967. The Last Waltz farewell tour, one night in Cyprus.</p><a class="m" href="https://www.soldoutticketbox.com/event/engelbert-hamperdinck-cy-2027" target="_blank" rel="noopener" aria-label="Tickets: Engelbert Humperdinck">Tickets ↗</a></div>
+          <div class="p">from €69<a href="https://www.soldoutticketbox.com/event/engelbert-hamperdinck-cy-2027" target="_blank" rel="noopener" aria-label="Tickets: Engelbert Humperdinck">Tickets ↗</a></div></li>
+        <li data-u="2027-01-31" data-k="world show" data-c="paphos nicosia limassol"><div class="d"><div>29 January, Fri</div><div>30 January, Sat</div><div>31 January, Sun</div></div>
+          <div class="b"><h4>Piaf! The Show</h4>
+            <p class="v">29 January, 20:00 · Paphos, Markideio Theatre</p><p class="v">30 January, 20:00 · Nicosia, Pallas Theatre</p><p class="v">31 January, 19:00 · Limassol, Pattihio Theatre</p>
+            <p class="x">Nathalie Lermitte sings Édith Piaf. The Nicosia venue has changed since summer: the organiser now lists Pallas Theatre.</p><a class="m" href="https://www.atriamusic.com/piaf" target="_blank" rel="noopener" aria-label="Tickets: Piaf! The Show">Tickets ↗</a></div>
+          <div class="p">from €49<a href="https://www.atriamusic.com/piaf" target="_blank" rel="noopener" aria-label="Tickets: Piaf! The Show">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>February</h3><ul class="cl">
+        <li data-u="2027-02-05" data-k="ru" data-c="limassol"><div class="d"><div>5 February, Fri</div></div>
+          <div class="b"><h4>Yulia Kogan</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">Former vocalist of the band Leningrad with its hits and her own songs. In Russian, age 12+.</p><a class="m" href="https://lims.radario.ru/events/2727283/tickets" target="_blank" rel="noopener" aria-label="Tickets: Yulia Kogan">Tickets ↗</a></div>
+          <div class="p">€30–60<a href="https://lims.radario.ru/events/2727283/tickets" target="_blank" rel="noopener" aria-label="Tickets: Yulia Kogan">Tickets ↗</a></div></li>
+        <li data-u="2027-02-10" data-k="ru show" data-c="limassol"><div class="d"><div>9 February, Tue</div><div>10 February, Wed</div></div>
+          <div class="b"><h4>1984, a rock opera</h4>
+            <p class="v">19:30 · Limassol, Pattihio Theatre</p>
+            <p class="x">Based on Orwell&#39;s novel, lyrics by Vera Polozkova. With Alexander Krasovitsky and Teona Dolnikova. Three hours with an interval, in Russian, age 12+.</p><a class="m" href="https://www.atriamusic.com/1984" target="_blank" rel="noopener" aria-label="Tickets: 1984, a rock opera">Tickets ↗</a></div>
+          <div class="p"><span class="o">price at the seller</span><a href="https://www.atriamusic.com/1984" target="_blank" rel="noopener" aria-label="Tickets: 1984, a rock opera">Tickets ↗</a></div></li>
+        <li data-u="2027-02-11" data-k="ru rock" data-c="limassol"><div class="d"><div>11 February, Thu</div></div>
+          <div class="b"><h4>Mashina Vremeni</h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">The date is from the band&#39;s website and BiletKartina. Some listings still show 5 February. The Cyprus concert fell through twice in 2026, so check the date again closer to the day. In Russian.</p><a class="m" href="https://biletkartina.tv/ru/event/Masina_vremeni_Evropejskij_tur_2026/limassol-2027-02-11" target="_blank" rel="noopener" aria-label="Tickets: Mashina Vremeni">Tickets ↗</a></div>
+          <div class="p">€40–200<a href="https://biletkartina.tv/ru/event/Masina_vremeni_Evropejskij_tur_2026/limassol-2027-02-11" target="_blank" rel="noopener" aria-label="Tickets: Mashina Vremeni">Tickets ↗</a></div></li>
+        <li data-u="2027-02-12" data-k="ru" data-c="limassol"><div class="d"><div>12 February, Fri</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/skryptonite-limassol-2027-02-12/">Skryptonite</a></h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">European tour, about 90 minutes. Standing €79, table seats from €199. Doors open at 19:00. In Russian.</p><a class="m" href="https://www.soldoutticketbox.com/ru/event/skryptonite-2027" target="_blank" rel="noopener" aria-label="Tickets: Skryptonite">Tickets ↗</a></div>
+          <div class="p">€79–359<a href="https://www.soldoutticketbox.com/ru/event/skryptonite-2027" target="_blank" rel="noopener" aria-label="Tickets: Skryptonite">Tickets ↗</a></div></li>
+        <li data-u="2027-02-13" data-k="ru" data-c="limassol"><div class="d"><div>13 February, Sat</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/aloevera-limassol-2027-02-14/">AloeVera</a></h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">The night before Valentine&#39;s Day. The concert used to be listed for the 14th; both sellers now show the 13th. The age limit differs: 6+ on Radario, 18+ on EventHero. Ask the organiser if you bring a child. In Russian.</p><a class="m" href="https://lims.radario.ru/events/2925107/tickets#event/2925107" target="_blank" rel="noopener" aria-label="Tickets: AloeVera">Tickets ↗</a></div>
+          <div class="p">€40–70<a href="https://lims.radario.ru/events/2925107/tickets#event/2925107" target="_blank" rel="noopener" aria-label="Tickets: AloeVera">Tickets ↗</a></div></li>
+        <li data-u="2027-02-19" data-k="ru" data-c="limassol"><div class="d"><div>19 February, Fri</div></div>
+          <div class="b"><h4>Vasya Oblomov</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">The latest album and best songs. Doors open at 19:00. In Russian, age 18+.</p><a class="m" href="https://eventhero.cy/ru/vasya-oblomov" target="_blank" rel="noopener" aria-label="Tickets: Vasya Oblomov">Tickets ↗</a></div>
+          <div class="p">€40–80<a href="https://eventhero.cy/ru/vasya-oblomov" target="_blank" rel="noopener" aria-label="Tickets: Vasya Oblomov">Tickets ↗</a></div></li>
+        <li data-u="2027-02-21" data-k="world show" data-c="nicosia limassol"><div class="d"><div>20 February, Sat</div><div>21 February, Sun</div></div>
+          <div class="b"><h4>Malevo: Argentina Show</h4>
+            <p class="v">20 February, 19:00 · Nicosia, Nicosia Municipal Theatre</p><p class="v">21 February, 19:00 · Limassol, Monte Caputo</p>
+            <p class="x">An all-male dance company from Argentina: malambo, drums and boleadoras. Some listings say 20:00, the organiser says 19:00.</p><a class="m" href="https://www.atriamusic.com/malevo" target="_blank" rel="noopener" aria-label="Tickets: Malevo: Argentina Show">Tickets ↗</a></div>
+          <div class="p">from €49<a href="https://www.atriamusic.com/malevo" target="_blank" rel="noopener" aria-label="Tickets: Malevo: Argentina Show">Tickets ↗</a></div></li>
+        <li data-u="2027-02-25" data-k="ru rock" data-c="limassol"><div class="d"><div>25 February, Thu</div></div>
+          <div class="b"><h4>Nuki</h4>
+            <p class="v">21:00 · Limassol, Music Hall</p>
+            <p class="x">A tour with the new album. Doors open at 20:00. There is a ticket for two at €100. In Russian.</p><a class="m" href="https://fienta.com/nuki-limassol" target="_blank" rel="noopener" aria-label="Tickets: Nuki">Tickets ↗</a></div>
+          <div class="p">€60–100<a href="https://fienta.com/nuki-limassol" target="_blank" rel="noopener" aria-label="Tickets: Nuki">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>March</h3><ul class="cl">
+        <li data-u="2027-03-11" data-k="ru" data-c="limassol"><div class="d"><div>11 March, Thu</div></div>
+          <div class="b"><h4>JONY</h4>
+            <p class="v">Limassol, Monte Caputo</p>
+            <p class="x">Listings give different times, 19:00 and 20:00: check when you buy. In Russian, age 12+.</p><a class="m" href="https://www.soldoutticketbox.com/en/event/jony-mar-2027" target="_blank" rel="noopener" aria-label="Tickets: JONY">Tickets ↗</a></div>
+          <div class="p">from €69<a href="https://www.soldoutticketbox.com/en/event/jony-mar-2027" target="_blank" rel="noopener" aria-label="Tickets: JONY">Tickets ↗</a></div></li>
+        <li data-u="2027-03-12" data-k="ru" data-c="limassol"><div class="d"><div>12 March, Fri</div></div>
+          <div class="b"><h4>Loqiemean</h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">Rap mixed with alternative rock and electronics. Doors open at 19:00. In Russian, age 18+.</p><a class="m" href="https://eventhero.cy/ru/loqiemean" target="_blank" rel="noopener" aria-label="Tickets: Loqiemean">Tickets ↗</a></div>
+          <div class="p">€45–75<a href="https://eventhero.cy/ru/loqiemean" target="_blank" rel="noopener" aria-label="Tickets: Loqiemean">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>April</h3><ul class="cl">
+        <li data-u="2027-04-09" data-k="ru rock" data-c="limassol"><div class="d"><div>9 April, Fri</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/stigmata-limassol-2027-04-09/">Stigmata</a></h4>
+            <p class="v">20:00 · Limassol, Music Hall</p>
+            <p class="x">A tour for the 20th anniversary of the album Stigmata. Age limit: 6+ on Radario, 18+ on EventHero, so check if you bring a teenager. In Russian.</p><a class="m" href="https://lims.radario.ru/events/2901707/tickets#event/2901707" target="_blank" rel="noopener" aria-label="Tickets: Stigmata">Tickets ↗</a></div>
+          <div class="p">€40–60<a href="https://lims.radario.ru/events/2901707/tickets#event/2901707" target="_blank" rel="noopener" aria-label="Tickets: Stigmata">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>May</h3><ul class="cl">
+        <li data-u="2027-05-02" data-k="ru" data-c="paphos"><div class="d"><div>2 May, Sun</div></div>
+          <div class="b"><h4>Kasta</h4>
+            <p class="v">19:30 · Paphos, Lime Park by INEX</p>
+            <p class="x">An open-air rap concert and the only Russian-language one on this list in Paphos. Age 18+.</p><a class="m" href="https://kasta.world/concert/" target="_blank" rel="noopener" aria-label="Tickets: Kasta">Tickets ↗</a></div>
+          <div class="p">€69–255<a href="https://kasta.world/concert/" target="_blank" rel="noopener" aria-label="Tickets: Kasta">Tickets ↗</a></div></li>
+        <li data-u="2027-05-14" data-k="world" data-c="limassol"><div class="d"><div>14 May, Fri</div></div>
+          <div class="b"><h4>Guy Manoukian</h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">Lebanese-Armenian pianist: oriental melodies in modern arrangements. €70 is the early-bird price and may go up.</p><a class="m" href="https://www.soldoutticketbox.com/en/event/guy-manoukian-2027" target="_blank" rel="noopener" aria-label="Tickets: Guy Manoukian">Tickets ↗</a></div>
+          <div class="p">from €70<a href="https://www.soldoutticketbox.com/en/event/guy-manoukian-2027" target="_blank" rel="noopener" aria-label="Tickets: Guy Manoukian">Tickets ↗</a></div></li>
+        <li data-u="2027-05-27" data-k="world rock" data-c="limassol"><div class="d"><div>27 May, Thu</div></div>
+          <div class="b"><h4>Cockney Rejects</h4>
+            <p class="v">21:00 · Limassol, Music Hall</p>
+            <p class="x">London punk since 1978; their song gave the Oi! genre its name. Doors open at 20:00, age 18+.</p><a class="m" href="https://eventhero.cy/ru/cockney-rejects" target="_blank" rel="noopener" aria-label="Tickets: Cockney Rejects">Tickets ↗</a></div>
+          <div class="p">€25–50<a href="https://eventhero.cy/ru/cockney-rejects" target="_blank" rel="noopener" aria-label="Tickets: Cockney Rejects">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>June</h3><ul class="cl">
+        <li data-u="2027-06-04" data-k="world rock" data-c="limassol"><div class="d"><div>4 June, Fri</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/thirty-seconds-to-mars-limassol-2027-06-04/">Thirty Seconds to Mars</a></h4>
+            <p class="v">20:00 · Limassol, Spyros Kyprianou Arena</p>
+            <p class="x">Hits from the band&#39;s two best-known albums, 2 to 2.5 hours. Stands from €69, fan zone €99. Some categories are already sold out. Age 7+.</p><a class="m" href="https://www.soldoutticketbox.com/event/thirty-seconds-to-mars-2027?lang=en" target="_blank" rel="noopener" aria-label="Tickets: Thirty Seconds to Mars">Tickets ↗</a></div>
+          <div class="p">€69–955<a href="https://www.soldoutticketbox.com/event/thirty-seconds-to-mars-2027?lang=en" target="_blank" rel="noopener" aria-label="Tickets: Thirty Seconds to Mars">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>July</h3><ul class="cl">
+        <li data-u="2027-07-10" data-k="world" data-c="larnaca"><div class="d"><div>10 July, Sat</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/jennifer-lopez-space-angel-tour-larnaka-2027-07-10/">Jennifer Lopez</a></h4>
+            <p class="v">Larnaca, Land of Tomorrow</p>
+            <p class="x">One night on the island, the day after Athens. Tickets only on Ticketmaster.cy, the start time has not been announced.</p><a class="m" href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8832" target="_blank" rel="noopener" aria-label="Tickets: Jennifer Lopez">Tickets ↗</a></div>
+          <div class="p">€89–602<a href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8832" target="_blank" rel="noopener" aria-label="Tickets: Jennifer Lopez">Tickets ↗</a></div></li>
+        <li data-u="2027-07-24" data-k="world" data-c="larnaca"><div class="d"><div>24 July, Sat</div></div>
+          <div class="b"><h4><a href="/en/cyprus/afisha/robbie-williams-larnaka-2027-07-24/">Robbie Williams</a></h4>
+            <p class="v">Larnaca, Land of Tomorrow</p>
+            <p class="x">The same venue as Jennifer Lopez, two weeks later. The organiser expects up to 28,000 people. The start time has not been announced.</p><a class="m" href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8826" target="_blank" rel="noopener" aria-label="Tickets: Robbie Williams">Tickets ↗</a></div>
+          <div class="p">€84–501<a href="https://www.ticketmaster.cy/showEventInformation.html?idEvent=8826" target="_blank" rel="noopener" aria-label="Tickets: Robbie Williams">Tickets ↗</a></div></li>
+      </ul></section>
+      <section class="mon"><h3>September</h3><ul class="cl">
+        <li data-u="2027-09-24" data-k="world" data-c="limassol"><div class="d"><div>24 September, Fri</div></div>
+          <div class="b"><h4>Kovacs</h4>
+            <p class="v">20:00 · Limassol, Monte Caputo</p>
+            <p class="x">The Dutch singer of My Love. Moved from 4 December 2026, old tickets are valid. From €39 on SoldOut, from €49 on EventHero. Age 16+.</p><a class="m" href="https://eventhero.cy/ru/kovacs" target="_blank" rel="noopener" aria-label="Tickets: Kovacs">Tickets ↗</a></div>
+          <div class="p">from €39<a href="https://eventhero.cy/ru/kovacs" target="_blank" rel="noopener" aria-label="Tickets: Kovacs">Tickets ↗</a></div></li>
+      </ul></section>
+    </div>
+    <p class="empty" id="empty" hidden>No such concerts announced yet. Try another city or type.</p>
+    <div id="stars"><div class="stars"><section class="sec"><h2 class="grp">Three biggest shows: compare tickets</h2><p>Prices from the official sellers, all fees and VAT included for Jennifer Lopez and Robbie Williams.</p><table class="ptab"><thead><tr><th scope="col"></th><th scope="col">30 Seconds to Mars</th><th scope="col">Jennifer Lopez</th><th scope="col">Robbie Williams</th></tr></thead><tbody><tr><td>Date</td><td>4 June, 20:00</td><td>10 July</td><td>24 July</td></tr><tr><td>Venue</td><td>Spyros Kyprianou Arena, Limassol</td><td>Land of Tomorrow, Larnaca</td><td>Land of Tomorrow, Larnaca</td></tr><tr><td>Standing</td><td class="pr">€99</td><td class="pr">€89.16</td><td class="pr">€84.50</td></tr><tr><td>Standing by the stage</td><td>–</td><td class="pr">€189.74</td><td class="pr">€176.03</td></tr><tr><td>Seats</td><td class="pr">€69–259</td><td class="pr">€280–360</td><td class="pr">€321–361</td></tr><tr><td>VIP</td><td class="pr">€499–599</td><td class="pr">€602.37</td><td class="pr">€501.23</td></tr></tbody></table><p>VIP at Jennifer Lopez and Robbie Williams includes a seat in the premium stand, parking, a separate entrance and hospitality before the show. For 30 Seconds to Mars there are also packages at €290–955 with a meet-and-greet and photos; some categories are already sold out.</p><p>More about each show: <a href="/en/cyprus/afisha/thirty-seconds-to-mars-limassol-2027-06-04/">30 Seconds to Mars</a>, <a href="/en/cyprus/afisha/jennifer-lopez-space-angel-tour-larnaka-2027-07-10/">Jennifer Lopez</a>, <a href="/en/cyprus/afisha/robbie-williams-larnaka-2027-07-24/">Robbie Williams</a>.</p></section></div></div>
+    <section class="sec"><h2 class="grp">How to choose</h2><ul><li><b>Under €50.</b> Leonid Nesterov Quartet from €15, K-Pop Fever and Cockney Rejects from €25, Luca Minnelli and Yulia Kogan from €30.</li><li><b>With children.</b> Luca Minnelli takes all ages; The Exploited, Zero People and Neschastny Sluchai are 6+, 30 Seconds to Mars 7+. A Hans Zimmer or anime soundtrack concert is an easy first one, but check the age limit with the seller.</li><li><b>No Russian needed.</b> Choose “International” or “Orchestras and shows” in the filter above.</li><li><b>Outside Limassol.</b> Paphos: Hans Zimmer, Ennio Morricone, Piaf and Kasta. Nicosia: the same orchestra, Luca Minnelli, Piaf, Malevo and Alexia. Larnaca has the two biggest shows of the summer.</li><li><b>Seated or standing.</b> At Monte Caputo and Music Hall the cheapest rap and rock tickets are often standing or at the side. At Monte Caputo a table starts at €199 against €79 for standing; at Music Hall the gap is smaller.</li></ul></section><section class="sec"><h2 class="grp">Venues and how to get there</h2><ul><li><b>Land of Tomorrow, Larnaca.</b> An open site on Dhekelia Road, about ten minutes by car from Finikoudes. At Ed Sheeran’s concerts here in 2024 the gates opened at about 16:00, the main act came on at about 21:00, the road outside was narrowed and ID was checked at the entrance. Arrive early and arrange the way back in advance. Times for 2027 have not been announced.</li><li><b>Spyros Kyprianou Arena, Limassol.</b> An indoor arena in Kato Polemidia. During EuroBasket 2025 the organisers warned that there are only about 450 parking spaces, so come early or take a taxi.</li><li><b>Monte Caputo.</b> In Pyrgos, on the old Limassol–Nicosia road, outside the city: you need a car or a taxi.</li><li><b>Music Hall.</b> In Germasogeia, Georgiou A’ 89A. There are several public car parks within 150 metres.</li><li><b>Theatres.</b> Pattihio in Limassol, Markideio in Paphos, Nicosia Municipal Theatre, Pallas and Strovolos Theatre in Nicosia.</li></ul></section><section class="sec"><h2 class="grp">Before you buy</h2><ul><li><b>Buy from the official seller.</b> The “Tickets” link on each concert leads to the seller or organiser. Resale sites ask more for the same evening, sometimes several times more.</li><li><b>Dates move.</b> The Exploited, Kovacs and Mashina Vremeni have all been postponed, AloeVera moved by a day. Look at the seller’s page again a few days before the show.</li><li><b>Refunds.</b> On EventHero tickets are not refunded if you change your mind; if a concert is moved, the ticket is valid for the new date. For Jennifer Lopez and Robbie Williams the service fees are not returned even if the show is cancelled.</li><li><b>“Doors” and “start” are different.</b> Doors usually open an hour before the start.</li></ul><p>Dates and prices checked on 23 December 2026. Missing a concert? <a href="/en/about/">Write to us</a>.</p></section>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
@@ -166,5 +405,23 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script>(function () {
+  var items = [].slice.call(document.querySelectorAll('.cl > li')), found = document.getElementById('found'), empty = document.getElementById('empty'), st = { kinds: '', cities: '' },
+    today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Nicosia' }).format(new Date());
+  function w(n) { return n === 1 ? 'concert' : 'concerts'; }
+  function has(s, v) { return !v || (' ' + s + ' ').indexOf(' ' + v + ' ') >= 0; }
+  function live(li) { return li.dataset.u >= today; }
+  function apply() {
+    var n = 0;
+    items.forEach(function (li) { var v = live(li) && has(li.dataset.k, st.kinds) && has(li.dataset.c, st.cities); li.hidden = !v; if (v) n++; });
+    document.querySelectorAll('.mon').forEach(function (m) { m.hidden = !m.querySelector('.cl > li:not([hidden])'); });
+    found.textContent = n + ' ' + w(n); empty.hidden = n > 0;
+    ['kinds', 'cities'].forEach(function (g) { document.querySelectorAll('#' + g + ' .chip').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.v === st[g])); var s = b.querySelector('small'); if (!s) return;
+      s.textContent = items.filter(function (li) { return live(li) && has(g === 'kinds' ? li.dataset.k : li.dataset.c, b.dataset.v) && (g === 'kinds' ? has(li.dataset.c, st.cities) : has(li.dataset.k, st.kinds)); }).length; }); });
+  }
+  ['kinds', 'cities'].forEach(function (g) { document.getElementById(g).addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; st[g] = st[g] === b.dataset.v ? '' : b.dataset.v; apply(); }); });
+  apply();
+})();</script>
 </body>
 </html>
