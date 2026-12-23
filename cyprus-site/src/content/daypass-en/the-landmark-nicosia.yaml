@@ -1,0 +1,16 @@
+offers:
+- price: €35
+  what: 'Wellness Day Pass: indoor pool, gym, sauna, steam room, ice plunge pool and salt room.'
+  note: Ages 17 and over. Book 3 days ahead.
+- price: €35 / €55
+  what: Two outdoor pools, a sunbed, an umbrella and a towel.
+  note: €35 on weekdays, €55 at weekends. Children €20, under 5 free. Summer season.
+sections:
+- title: Who it suits
+  list:
+  - 'Winter in Nicosia: it is the only hotel in the capital in our list with an indoor pool, sauna and steam room.'
+  - 'Families should come on weekdays in summer: two adults and two children pay €110, but €150 at weekends.'
+- title: Good to know
+  list:
+  - The indoor area is for guests aged 17 and over, and you need to book 3 days ahead.
+  - The summer ticket for the outdoor pools and the Wellness Day Pass are different passes.

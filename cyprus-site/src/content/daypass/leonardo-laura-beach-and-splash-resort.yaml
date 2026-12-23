@@ -1,7 +1,7 @@
 name: Leonardo Laura Beach & Splash Resort
 status: published
 city: paphos
-area: Хлорака
+area: Хлоракас
 phone: +357 26 000 119
 website: https://www.leonardo-hotels-cyprus.com/hotels-in-paphos/leonardo-laura-beach-splash-resort
 offers:
@@ -15,7 +15,20 @@ offers:
   what: Splash & Snacks. Аквапарк на целый день, безлимитные снеки, напитки и мороженое на территории аквапарка.
   note: Дети младше 12 лет €20. Обычно май–октябрь. На горках есть ограничения по росту и весу.
   winter: 'no'
+sections:
+- title: Что выгоднее
+  list:
+  - 'Если приезжаете после обеда, берите вход с 14:30: он вдвое дешевле. Семья 2+2 заплатит €32 вместо €64.'
+  - Splash & Snacks дороже на €12 за взрослого и на €8 за ребёнка. Он выгоден, если вы на весь день и дети постоянно просят есть.
+- title: Кому подойдёт
+  list:
+  - 'Семье с детьми в Пафосе: горки для старших и отдельные зоны для малышей.'
+  - Если вам нужны тишина и спа, это не то место.
+- title: Что важно знать
+  list:
+  - На многие взрослые горки пускают с роста 120 см, на некоторые с 12 или 16 лет.
+  - Работает летом, обычно с мая по октябрь.
 sources:
 - https://www.leonardo-hotels-cyprus.com/hotels-in-paphos/leonardo-laura-beach-splash-resort/waterpark
 - https://hotelday.co/day-passes/cyprus/paphos
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'

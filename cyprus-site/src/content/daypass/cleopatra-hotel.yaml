@@ -10,4 +10,14 @@ offers:
   what: Открытый бассейн и парковка.
   note: 10:00–18:00. Дети €6, до 3 лет бесплатно. Сезонный.
   winter: 'no'
-verified_at: '2026-12-21'
+sections:
+- title: Кому подойдёт
+  list:
+  - 'Семье в Никосии: это самый дешёвый бассейн при отеле в столице. Двое взрослых и двое детей платят €40.'
+  - 'Тем, кто приедет на машине в центр: парковка входит.'
+- title: Что важно знать
+  list:
+  - Бассейн открытый, работает летом. Зимой в Никосии смотрите [The Landmark](/cyprus/guide/day-pass/the-landmark-nicosia/).
+sources:
+- https://en.politis.com.cy/in-depth/1016137/where-to-cool-off-in-nicosia-without-heading-to-the-beach
+verified_at: '2026-12-23'

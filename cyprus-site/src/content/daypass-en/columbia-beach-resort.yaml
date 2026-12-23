@@ -1,0 +1,24 @@
+area: Pissouri
+offers:
+- price: €90
+  what: Indoor and outdoor pools, beach, sunbeds, sauna, jacuzzi, gym and sports courts.
+  note: 2026 price list. Ages 3–11 €45, ages 12–15 €65. Children can use the indoor pool from 09:00 to 14:00 in winter and until 13:00 in summer.
+- price: from €98
+  what: Pools, Hébe Spa, a two-course lunch and a drink.
+  note: 08:00–20:00, on weekdays except public holidays.
+- price: from €160
+  what: Pools, Hébe Spa, a two-course lunch, a drink and a 25-minute back massage.
+  note: 08:00–20:00, advance booking.
+sections:
+- title: What is better value
+  list:
+  - 'On weekdays take the pass with lunch: it starts from €98, so a two-course lunch with a drink costs only €8 more.'
+  - At weekends and on holidays there is the regular €90 day pass.
+  - If your friends are staying at the hotel or have a membership, a guest pass costs €70.
+- title: Who it suits
+  list:
+  - 'Anyone who wants the beach, the spa and sport in one day: courts, the gym and the sauna are included.'
+  - 'It is expensive for a family: two adults and two children under 12 pay €270.'
+- title: Good to know
+  list:
+  - 'Come in the morning with children: the indoor pool is open to them from 9:00 to 14:00 in winter and until 13:00 in summer.'

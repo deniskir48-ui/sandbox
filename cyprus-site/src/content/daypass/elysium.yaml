@@ -20,6 +20,16 @@ offers:
   price: €145
   what: 'A Day Just For You: дневной доступ в O’Spa, крытый и открытый бассейны, сауна, джакузи, парная, лежак, процедура ESPA, педикюр, укладка, десерт и напиток.'
   winter: 'yes'
+sections:
+- title: Какой пакет выбрать
+  list:
+  - 'Хочется массаж и спокойный чай: Afternoon Tea Spa Day.'
+  - 'Любите йогу: One Day Retreat, но он только по воскресеньям.'
+  - 'Нужен уход с головы до ног, с педикюром и укладкой: A Day Just For You.'
+- title: Кому подойдёт
+  list:
+  - 'Для подарка или дня без детей: все три пакета стоят одинаково, €145.'
+  - Просто поплавать здесь не получится, отдельного билета в бассейн в нашем списке нет.
 sources:
 - https://www.elysium-hotel.com/spa/afternoon-tea-spa-day-package/
 - https://hotelday.co/day-passes/cyprus/paphos

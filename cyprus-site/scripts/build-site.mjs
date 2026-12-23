@@ -1327,6 +1327,7 @@ if (enArts.length) EN_NAV.push({ path: '/en/cyprus/articles/', tab: 'Articles', 
 const enRentals = buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enJapan = buildJapan({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSpa = buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enDaypass = buildDaypass({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enVets = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCourts = buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
@@ -1334,7 +1335,7 @@ buildAbout({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: '
 const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  ...enRentals, ...enJapan, ...enSpa, ...enGlamp, ...enVets, ...enCourts } });
+  ...enRentals, ...enJapan, ...enSpa, ...enDaypass, ...enGlamp, ...enVets, ...enCourts } });
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
 // Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
 {

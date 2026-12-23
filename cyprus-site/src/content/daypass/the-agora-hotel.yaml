@@ -9,10 +9,21 @@ offers:
   price: €120 за двоих
   what: Двойной лежак, бассейн, зал, душ, полотенца и камера хранения. Вся сумма — депозит на еду, напитки, массаж, йогу или покупки в KiP shop.
   note: 08:00–20:00, только взрослые. Для одного те же €120. Остаток не возвращают. Компании от трёх человек бронируют по телефону.
-  winter: unknown
+  winter: 'no'
   book_url: https://www.theagorahotel.com/agora-day-pass
+sections:
+- title: Кому подойдёт
+  list:
+  - 'Паре: €120 – это не плата за вход, а депозит, который вы тратите на обед, напитки или массаж.'
+  - Тем, кто хочет совместить бассейн и прогулку по Лефкаре.
+  - 'Одному невыгодно: цена та же.'
+- title: Что важно знать
+  list:
+  - Отель только для взрослых, бассейн тоже.
+  - 'Лучше приезжать в будни: в выходные лежаки занимают гости отеля.'
+  - Бассейн открыт с мая по октябрь (по Hotelday).
 sources:
 - https://www.theagorahotel.com/agora-day-pass
 - https://www.theagorahotel.com/pool-day-pass
 - https://hotelday.co/hotels/the-agora-hotel-lefkara/cmus70sks0020qux6amcb2myd?adults=2&amp;date=2026-10-24
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'

@@ -1,0 +1,30 @@
+offers:
+- price: €30–35
+  what: Outdoor and indoor pools, gym, sauna, steam room, contrast shower, sunbed, towel, locker and parking.
+  note: Children €20. In June–August at weekends and on holidays €35, children €25. After 15:00 on those days €30 and €20.
+- price: €55
+  what: Buffet breakfast, pools, sauna, steam room, sunbed, umbrella and towel.
+  note: Breakfast includes coffee, tea and juices. Pool access is for the whole day.
+- price: €100 for two
+  what: Day access to the pools, gym, sauna and steam room. Lunch at Med Restobar for up to €50 for two.
+  note: The lunch credit must be used on the day of your visit.
+- price: €170 per family
+  what: Family entry for the day and €75 for lunch at Med Restobar.
+  note: Two adults and two children aged 0–16. Lunch must be used on the day of your visit.
+- price: €115–120
+  what: Pools, sauna, steam room, gym, a 50-minute massage of your choice and €25 for food and drinks.
+  note: €120 at weekends and on holidays in June–August. €115 on other days.
+sections:
+- title: What is better value
+  list:
+  - 'Two people with lunch: the €100 package. Separately, two passes and a €50 lunch cost €110, or €120 on summer weekends.'
+  - 'A family of 2+2 with lunch: the €170 package instead of €175, or instead of €195 on summer weekends.'
+  - Without lunch the family pays €100.
+- title: Who it suits
+  list:
+  - 'Winter: the indoor pool is heated to 29–30 °C, and the sauna and steam room are included.'
+  - 'Families: children are welcome, and the hotel beach is sandy with a shallow entry.'
+- title: Good to know
+  list:
+  - From 18:00 to 21:00 the indoor pool is for guests aged 16 and over.
+  - The sauna and steam room are open from 8:00 to 20:00, the pool from 6:30 to 21:00.

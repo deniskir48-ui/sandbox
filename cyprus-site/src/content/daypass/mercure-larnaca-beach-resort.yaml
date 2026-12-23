@@ -1,0 +1,32 @@
+name: Mercure Larnaca Beach Resort
+status: published
+city: larnaca
+area: Ороклини
+address: Aphrodite 5, Oroklini 7041
+phone: +357 24 333463
+website: https://auraspa-cy.com/
+offers:
+- kind: Спа
+  price: €50
+  what: 'День в Aura Spa: джакузи, сауна, паровая баня с эвкалиптом, тренажёрный зал, комната отдыха, полотенце, халат и тапочки.'
+  note: €90 за двоих. Спа открыто ежедневно с 09:00 до 20:00.
+  winter: unknown
+sections:
+- title: Что выгоднее
+  list:
+  - Вдвоём берите общий билет за €90, он на €10 дешевле двух отдельных.
+  - Если хватит трёх часов, есть вход за €30.
+- title: Кому подойдёт
+  list:
+  - 'Тем, кто хочет прийти налегке: полотенце, халат и тапочки входят.'
+  - 'Это день в спа, а не у бассейна: джакузи, сауна, паровая баня и зал.'
+- title: Что спросить при брони
+  list:
+  - Можно ли пользоваться открытым бассейном отеля. В списке того, что входит, его нет.
+- title: Где подробнее
+  list:
+  - Цены на массаж в карточке [Aura Spa](/cyprus/guide/spa/aura-spa-mercure/).
+sources:
+- https://www.auraspa-cy.com/services-7
+- https://auraspa-cy.com/
+verified_at: '2026-12-23'

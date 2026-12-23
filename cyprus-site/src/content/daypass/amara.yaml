@@ -15,6 +15,15 @@ offers:
   price: €290
   what: 'Detox Spa & Club Day Pass: всё спа, бассейны, зал и две процедуры общей длительностью 150 минут.'
   winter: 'yes'
+sections:
+- title: Кому подойдёт
+  list:
+  - 'Для подарка или особого дня: здесь самые дорогие спа-пакеты в нашем списке.'
+  - Если нужен просто бассейн, рядом есть варианты дешевле, например [St Raphael](/cyprus/guide/day-pass/st-raphael-resort/).
+- title: Какой пакет выбрать
+  list:
+  - 'Cyprus Ancient Ritual за €185: пилинг, массаж и доступ на весь день.'
+  - 'Detox Spa & Club за €290: две процедуры, всего 150 минут, плюс бассейны и зал.'
 sources:
 - https://www.amarahotel.com
 verified_at: '2026-12-21'

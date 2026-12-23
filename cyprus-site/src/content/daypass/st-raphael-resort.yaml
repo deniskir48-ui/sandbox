@@ -13,14 +13,16 @@ offers:
   note: Ноябрь–март €35, дети €20. Апрель–октябрь €40, дети €25. До 2 лет включительно бесплатно. Дети только со взрослыми.
   winter: 'yes'
   book_url: https://shop.straphael.com/hotel-services/p/day-pass
-- kind: С питанием
-  price: €55–65
-  what: Бассейны, пляжные лежаки, спа-зона, зал, полотенца, детский клуб и обед в Octagon.
-  note: Ноябрь–март €55, детям 3–12 лет €30. Апрель–октябрь €65 и €40. До 2 лет включительно бесплатно. Обед в Octagon 12:30–15:00, напитки отдельно.
-  winter: 'yes'
-  book_url: https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch
+sections:
+- title: Кому подойдёт
+  list:
+  - 'Для зимы: €35 за бассейны, сауну и парную, ребёнок €20. Семья 2+2 заплатит €110.'
+  - 'Тем, кто решает в последний момент: билет покупают прямо на сайте.'
+- title: Что важно знать
+  list:
+  - 'Тарифа с обедом больше нет: 23 декабря его страница не открывалась. Обед в ресторане Octagon продают отдельно, от €20.'
+  - Дети только вместе со взрослыми, до 2 лет включительно бесплатно.
 sources:
 - https://shop.straphael.com/hotel-services/p/day-pass
 - https://www.straphael.com/ru/concierge-services/day-pass
-- https://shop.straphael.com/hotel-services/p/day-pass-with-buffet-lunch
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'

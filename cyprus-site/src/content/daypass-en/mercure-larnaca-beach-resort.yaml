@@ -1,0 +1,20 @@
+area: Oroklini
+offers:
+- price: €50
+  what: 'A day at Aura Spa: jacuzzi, sauna, eucalyptus steam bath, gym, relaxation room, towel, robe and slippers.'
+  note: €90 for two. The spa is open daily from 09:00 to 20:00.
+sections:
+- title: What is better value
+  list:
+  - For two take the joint €90 pass, it is €10 cheaper than two separate ones.
+  - If three hours are enough, there is a €30 entry.
+- title: Who it suits
+  list:
+  - 'Anyone who wants to travel light: a towel, robe and slippers are included.'
+  - 'It is a spa day rather than a pool day: a jacuzzi, sauna, steam bath and gym.'
+- title: What to ask when booking
+  list:
+  - Whether you can use the hotel’s outdoor pool. It is not in the list of what is included.
+- title: More details
+  list:
+  - Massage prices are on the [Aura Spa page](/en/cyprus/guide/spa/aura-spa-mercure/).

@@ -36,10 +36,24 @@ offers:
   note: €120 в выходные и праздники июня–августа. В остальные дни €115.
   winter: 'yes'
   book_url: https://crowne-plaza-limassol.vouchercart.com/22076/spa-day-pass-with-lunch
+sections:
+- title: Что выгоднее
+  list:
+  - 'Вдвоём с обедом: пакет за €100. По отдельности два билета и обед на €50 стоят €110, а летом в выходные €120.'
+  - 'Семьёй 2+2 с обедом: пакет за €170 вместо €175, а летом в выходные вместо €195.'
+  - Без обеда семья платит €100.
+- title: Кому подойдёт
+  list:
+  - 'Для зимы: крытый бассейн греют до 29–30 °C, сауна и парная входят.'
+  - 'Семье: детям рады, пляж у отеля песчаный, вход в воду пологий.'
+- title: Что важно знать
+  list:
+  - С 18:00 до 21:00 в крытый бассейн пускают только с 16 лет.
+  - Сауна и парная работают с 8:00 до 20:00, бассейн с 6:30 до 21:00.
 sources:
 - https://limassol.crowneplaza.com/experience/spa-wellness/
 - https://crowne-plaza-limassol.vouchercart.com/29907/hen-day-pass
 - https://limassol.crowneplaza.com/offers/
 - https://crowne-plaza-limassol.vouchercart.com/32008/double-hotel-day-pass-with-lunch-for-two
 - https://crowne-plaza-limassol.vouchercart.com/32870/family-hotel-day-pass-with-lunch-22
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'

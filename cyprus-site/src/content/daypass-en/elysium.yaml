@@ -1,0 +1,19 @@
+offers:
+- price: €145
+  what: Afternoon Tea Spa Day. A 60-minute ESPA treatment, afternoon tea, indoor pool, jacuzzi, sauna, steam room, gym and outdoor sunbeds.
+  note: Ages 16 and over. Spa from 07:00 to 15:00, treatments from 10:00 to 14:00, tea from 12:00 to 18:30.
+- price: €145
+  what: O’Spa One Day Retreat. Yoga, a 60-minute treatment of your choice, the spa, a court, a welcome drink and afternoon tea.
+  note: Sundays only, yoga at 10:00. Advance booking and payment, cancel 48 hours ahead.
+- price: €145
+  what: 'A Day Just For You: day access to O’Spa, indoor and outdoor pools, sauna, jacuzzi, steam room, a sunbed, an ESPA treatment, a pedicure, hair styling, a dessert and a drink.'
+sections:
+- title: Which package to choose
+  list:
+  - 'For a massage and a quiet tea: Afternoon Tea Spa Day.'
+  - 'If you like yoga: One Day Retreat, but only on Sundays.'
+  - 'For care from head to toe, with a pedicure and hair styling: A Day Just For You.'
+- title: Who it suits
+  list:
+  - 'A gift or a day without children: all three packages cost the same, €145.'
+  - It is not for just a swim, as we found no pool-only ticket.

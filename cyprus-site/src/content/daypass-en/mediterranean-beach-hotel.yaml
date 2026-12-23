@@ -1,0 +1,20 @@
+area: Agios Tychonas
+offers:
+- price: €75
+  what: Aquum Spa Day. A 55-minute body massage, pools, gym, sauna, steam room, jacuzzi, robe, slippers, towels and a glass of sparkling wine.
+  note: The spa is open from 08:00 to 17:00, subject to availability. The offer page says both “Mon–Fri” and “daily during spa hours”, so ask about the days when booking.
+- price: €149
+  what: Breakfast, a 55-minute massage, a 25-minute facial and a 25-minute foot treatment, pools, gym, classes, sauna, steam room, jacuzzi and sparkling wine.
+  note: Daily. €279 for two or €389 for three.
+sections:
+- title: What is better value
+  list:
+  - Aquum for €75 is the cheapest package in our list that adds a 55-minute massage to the pool and sauna.
+  - 'The €149 package is better for a group: it costs €279 for two and €389 for three, or about €130 each.'
+- title: Who it suits
+  list:
+  - 'A first spa day: a robe, slippers, towels and a glass of sparkling wine are included.'
+  - 'Winter: the sauna, steam room and jacuzzi are included.'
+- title: What to ask when booking
+  list:
+  - Whether the rate applies at weekends, as the hotel website is inconsistent about it.

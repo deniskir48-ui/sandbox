@@ -10,7 +10,16 @@ offers:
   note: Вариант с массажем тела Thermal Balance стоит €79. Для пакета €39 зал отдельно не указан.
   winter: unknown
   book_url: https://aurora.paphosspa.com/
+sections:
+- title: Что выгоднее
+  list:
+  - Если зал не нужен, хватит пакета Thermal & Relax за €39. Дневной доступ с залом стоит €45.
+  - С массажем – €79, это на €10 дешевле похожего пакета в [Anemi](/cyprus/guide/day-pass/anemi-hotel-and-suites/).
+- title: Что спросить при брони
+  list:
+  - 'Сколько часов длится доступ: на сайте он назван дневным, но часы не указаны.'
+  - Пускают ли детей.
 sources:
 - https://aurora.paphosspa.com/thermal
 - https://aurora.paphosspa.com/
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'

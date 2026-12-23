@@ -13,8 +13,19 @@ offers:
   note: 09:00–21:00. Детский тариф €70. Доступность на выбранный день подтвердить перед поездкой.
   winter: 'yes'
   book_url: https://aphroditehillshotel.reserve-online.net/?bkcode=DAYPASS26
+sections:
+- title: Кому подойдёт
+  list:
+  - Тем, кто хочет провести в отеле целый день, с 9 утра до 9 вечера, и не думать о еде.
+  - 'Семье: есть детский тариф €70. На двоих взрослых и двоих детей выйдет €370.'
+  - Если вы не съедите завтрак, обед и ужин, дешевле взять обычный day pass в другом отеле и пообедать отдельно.
+- title: Что важно знать
+  list:
+  - За полотенца у бассейна берут залог, его возвращают.
+  - На сайте Hotelday бронь можно бесплатно отменить до 20:00 накануне.
+  - День действует только в выбранную дату.
 sources:
 - https://hotelday.co/hotels/aphrodite-hills-hotel
 - https://dom.com.cy/en/live/blogs/Waterwarks-and-pools-in-cyprus/
 - https://aphroditehillshotel.reserve-online.net/about
-verified_at: '2026-12-21'
+verified_at: '2026-12-23'
