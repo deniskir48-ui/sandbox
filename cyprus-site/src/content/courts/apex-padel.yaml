@@ -6,7 +6,7 @@ address: Violettas 5, Strovolos 2032
 phone: +357 96 356639
 types:
 - padel
-courts: 6 падел-кортов с освещением
+courts: '6 крытых падел-кортов с освещением: 3 у APEX и 3 у соседнего Mywelpad по тому же адресу'
 hours: Пн–Вс 07:30–23:30
 playtomic: https://playtomic.com/clubs/apex-padel-academy
 google:
@@ -14,4 +14,8 @@ google:
   reviews: 14
   place_id: ChIJD95vKscZ3hQRcTxTThAsrH4
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+summary: Крытые корты в Строволосе. По тому же адресу работает центр Mywelpad.
+notes:
+- В Playtomic это два разных клуба. Если в одном нет времени, посмотрите второй.

@@ -14,4 +14,13 @@ google:
   reviews: 10
   place_id: ChIJr9MaGgDF3xQRQ2m4ZLpTe3U
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Один открытый корт с видом на море в Протарасе. Рядом бассейн.
+amenities:
+- changing
+- pool
+- parking
+notes:
+- Корт один, поэтому бронируйте заранее, особенно на вечер.
+sources:
+- https://padelmesh.com/en/cy/paralimni/clubs/padel-by-the-sea

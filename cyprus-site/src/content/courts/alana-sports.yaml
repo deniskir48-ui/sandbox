@@ -5,12 +5,27 @@ district: Героскипу
 address: Spyrou Kyprianou Avenue, Yeroskipou 8204
 phone: +357 99 212212
 types:
-- tennis
-courts: Открытые теннисные корты с освещением
+- padel
+courts: Открытые падел-корты с освещением (в каталогах от 2 до 3) и мини-футбол
 hours: Пн, Вт, Пт 14:00–00:00; Ср, Чт 14:00–00:00; Сб, Вс 08:00–23:00
 google:
   rating: 4.8
   reviews: 69
   place_id: ChIJvQLI4qcG5xQRn69uX87aePQ
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/alana-sports-center
+summary: Спорткомплекс в Героскипу с падел-кортами и мини-футболом. Местные и приезжие играют здесь вместе.
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- kids
+- parking
+notes:
+- В будни открывается только после обеда.
+- 'Ракетки дают напрокат: подойдёт для первой игры.'
+sources:
+- https://padel-limassol.com/blog/padel-paphos
+- https://padelmesh.com/en/cy/geroskipou/clubs/alana-sports-center

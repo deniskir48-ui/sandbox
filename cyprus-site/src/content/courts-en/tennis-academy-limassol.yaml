@@ -1,4 +1,10 @@
-district: "Palodia"
-courts: "Tennis courts and 2 outdoor padel courts, floodlit"
-hours: "Mon–Sun 06:30–23:30"
-price: "Padel: €30 per court per hour"
+district: Palodia
+courts: 3 tennis courts and 2 outdoor padel courts, floodlit
+hours: Mon–Sun 06:30–23:30
+summary: 'An academy in Palodia, in the hills above Limassol: three tennis courts and two padel courts.'
+notes:
+- Tennis is booked and paid for on the academy’s website, padel on Playtomic. No membership needed.
+- The website shows the tennis price after you pick a date.
+- Free cancellation up to 24 hours before.
+- 'Every paid hour earns credits: 1 credit = €1 towards another game.'
+- Trial lessons and children’s programmes from age 4.

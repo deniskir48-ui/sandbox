@@ -13,4 +13,16 @@ google:
   reviews: 77
   place_id: ChIJU8od_6ac4BQR14QgJsL5On0
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://www.tennisacademy.com.cy
+summary: Теннисная академия в Менеу под Ларнакой, работает с 2004 года. Есть грунтовые корты и хард.
+notes:
+- Гости могут играть без членства, но бронировать только на сегодня или завтра. Заявку оставляют на сайте.
+- Отменяйте минимум за 24 часа, иначе возьмут плату.
+- Членство для взрослого €230 или €385 в год, для детей до 19 лет – €60 или €100.
+- Ракетки можно взять напрокат, мячи дают на ресепшен.
+- 'На сайте часы короче, чем в Google: будни 07:00–12:00 и 14:00–21:00, суббота 07:00–15:00.'
+sources:
+- https://www.tennisacademy.com.cy/book-a-court/
+- https://www.tennisacademy.com.cy/memberships/
+- https://www.tennisacademy.com.cy/visitor-guidelines/

@@ -9,11 +9,31 @@ types:
 indoor: true
 courts: 5 падел-кортов, крытые и открытые, с освещением
 hours: Часы уточняйте в клубе
-price: €35 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.6
   reviews: 84
   place_id: ChIJp3-rU3Mz5xQRszWXyTwHs9o
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/goall-padel-centers-limassol
+website: https://goallpadel.com
+summary: Пять кортов недалеко от центра Лимассола, крытые и открытые. Рядом поле для мини-футбола.
+prices:
+- when: Любое время
+  when_en: Any time
+  h1: 35
+price_source: padel-limassol.com
+amenities:
+- changing
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- 'Одна цена в любое время: вечером выходит дешевле, чем у соседей.'
+- Открыто до поздней ночи.
+- Есть турниры «американо» и «король корта».
+sources:
+- https://goallpadel.com
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/limassol/clubs/goall-padel-centers-limassol

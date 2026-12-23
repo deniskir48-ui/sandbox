@@ -6,11 +6,29 @@ address: Georgiou Christoforou 25, Emba 8250
 phone: +357 99 886009
 types:
 - padel
-courts: Корты с освещением; какие и сколько, уточняйте
+- tennis
+courts: 5 падел-кортов, крытые и открытые, и 3 теннисных, с освещением
 hours: Пн–Вс 07:00–23:00
 google:
   rating: 4.0
   reviews: 64
   place_id: ChIJnWDb15MH5xQRcCO6OZLPPY0
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+playtomic: https://playtomic.com/clubs/wembley-sports-center
+summary: 'Спорткомплекс в Эмбе под Пафосом: падел, теннис, мини-футбол и детская площадка.'
+amenities:
+- rent
+- changing
+- cafe
+- restaurant
+- kids
+- shop
+- parking
+notes:
+- 'Удобно с детьми: пока одни играют, другие на площадке.'
+- 'И падел, и теннис бронируют в Playtomic: выберите нужный спорт.'
+sources:
+- https://padel-limassol.com/blog/padel-paphos
+- https://padelmesh.com/en/cy/emba/clubs/wembley-sports-center-paphos

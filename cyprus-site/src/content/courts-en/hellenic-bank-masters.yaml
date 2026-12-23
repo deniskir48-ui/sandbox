@@ -1,3 +1,6 @@
-district: "Strovolos"
-courts: "Tennis courts and 1 padel court, floodlit"
-hours: "Mon–Fri 14:00–21:00; Sat 09:00–13:00; Sun closed"
+district: Strovolos
+courts: Tennis courts and 1 padel court, floodlit
+hours: Mon–Fri 14:00–21:00; Sat 09:00–13:00; Sun closed
+summary: A tennis academy on Stadiou in Strovolos with one padel court. It hosts Tennis Europe junior tournaments.
+notes:
+- On weekdays it opens at 14:00; closed on Sundays.

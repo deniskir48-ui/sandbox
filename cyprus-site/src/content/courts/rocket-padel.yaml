@@ -15,4 +15,9 @@ google:
   reviews: 5
   place_id: ChIJXYeiBlGd4BQRcYE_GtOKyjo
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: 'Первый полностью крытый падел-клуб Ларнаки: шесть панорамных кортов в Арадиппу.'
+amenities:
+- parking
+notes:
+- 'Подойдёт для дождя и жары: все корты в помещении.'

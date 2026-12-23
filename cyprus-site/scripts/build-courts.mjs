@@ -2,13 +2,15 @@
  * Гид → Другие сервисы → Падел и теннис (DEC-W119): /cyprus/guide/courts/ — падел- и теннисные корты Кипра: город, вид спорта,
  * «Открыто сейчас», бронь в Playtomic; /cyprus/guide/courts/<slug>/ — карточка клуба. Источник — src/content/courts/*.yaml:
  * список владельца (Gemini по Google Картам и Playtomic, 14.12.2026) с карточками мест (place_id). Цены — только с указанным
- * источником (сайт клуба или каталог padel-limassol.com). Устроено как ветклиники (build-vets.mjs).
+ * источником: prices – [{ when, when_en, h1, h15, h2 }] за корт (число или [от, до]), цену с человека считает сборка. amenities, notes и
+ * summary – подробности карточки (DEC-W129). Устроено как ветклиники (build-vets.mjs).
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
+import { SEC_CSS, sectionKit } from './sections.mjs';
 
 const DIR = path.resolve('src/content/courts');
 const DIR_EN = path.resolve('src/content/courts-en');
@@ -19,6 +21,7 @@ const CITIES = [['limassol', 'Лимассол', 'Limassol', 'Limassol'], ['nico
 const SPORTS = [['padel', 'Падел', 'Padel'], ['tennis', 'Теннис', 'Tennis']];
 const MON = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const RATED = '2026-12-14'; // дата рейтингов Google (список владельца)
 const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
 const crumbsLd = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList',
   itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
@@ -61,7 +64,7 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
   const word = (n) => (EN ? (n === 1 ? 'club' : 'clubs') : plural(n, 'клуб', 'клуба', 'клубов'));
   const dateL = (d) => { const x = new Date(d); return EN ? `${x.getUTCDate()} ${MON_EN[x.getUTCMonth()]} ${x.getUTCFullYear()}` : `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()} года`; };
   const kind = (v) => (v.types.length > 1 ? t('Падел и теннис', 'Padel and tennis') : v.types[0] === 'padel' ? t('Падел-клуб', 'Padel club') : t('Теннисный клуб', 'Tennis club'));
-  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + SEC_CSS + `
     .slist .rt { color: var(--text); font-size: .9rem; font-weight: 700; white-space: nowrap; } .slist .rt small { color: var(--muted); font-weight: 500; }
     .flg { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; } .flg span { font-size: .76rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
     .flg span.padel { color: #fff; background: #2F7D4F; } .flg span.tennis { color: #13263B; background: #E9DFC8; }
@@ -70,7 +73,28 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; }
     .vrow { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-top: 10px; } .vrow .sel { flex: 1 1 0; min-width: 0; max-width: 320px; } .vrow .chip { flex: none; min-height: 40px; }
     .stars { margin: 6px 0 0; font-size: 1.05rem; } .stars b { font-size: 1.25rem; } .stars small { color: var(--muted); }
-    .psrc { display: block; color: var(--muted); font-size: .82rem; }` });
+    .ptab .pr { white-space: nowrap; } #ceny { scroll-margin-top: 60px; } .ftext { margin: 14px 0 0; } .flg.amen { gap: 8px; } .flg.amen span { font-size: .88rem; padding: 5px 12px; } .acts { flex-wrap: wrap; }` });
+  const { section, metaDesc } = sectionKit(esc);
+  // Цены за корт: число или [от, до]. На человека – делим на четверых в паделе; полтора часа без своей цены считаем как 1,5 часа.
+  const num = (x) => (EN ? x.toFixed(2).replace(/\.00$/, '') : x.toFixed(2).replace(/\.00$/, '').replace('.', ','));
+  const eur = (v, k = 1) => { const a = [v].flat().map((x) => x * k), o = [...new Set(a.map(num))]; return `€${o.join('–')}`; };
+  const isPadel = (v, p) => v.types.includes('padel') && !/Теннис|Пиклбол/.test(p.when);
+  const per15 = (p) => (p.h15 ? eur(p.h15, 1 / 4) : eur([p.h1].flat().map((x) => Math.round((x * 1.5) / 4 * 2) / 2)));
+  const low = (v) => (v.prices ? Math.min(...v.prices.map((p) => [p.h1].flat()[0])) : null);
+  const top = (v) => (v.prices ? Math.max(...v.prices.map((p) => [p.h1].flat().at(-1))) : null);
+  const when = (p) => (EN ? p.when_en : p.when);
+  const AMEN = { rent: ['Прокат ракеток', 'Racket rental'], racketfree: ['Ракетки бесплатно', 'Free rackets'], changing: ['Раздевалка', 'Changing rooms'], showers: ['Душ', 'Showers'], lockers: ['Шкафчики', 'Lockers'],
+    ac: ['Корты с охлаждением воздуха', 'Air-cooled courts'], gym: ['Тренажёрный зал', 'Gym'], sauna: ['Сауна', 'Sauna'], pool: ['Бассейн', 'Pool'], cafe: ['Кафе или бар', 'Café or bar'], restaurant: ['Ресторан', 'Restaurant'],
+    kids: ['Детский уголок', 'Kids’ corner'], shop: ['Магазин ракеток', 'Racket shop'], video: ['Запись игры на камеру', 'Match recording'], parking: ['Бесплатная парковка', 'Free parking'] };
+  const priceSec = (v) => {
+    if (!v.prices) return '';
+    const has = (k) => v.prices.some((p) => p[k]), pad = v.prices.some((p) => isPadel(v, p));
+    const head = [t('Когда', 'When'), t('1 час, корт', '1 hour, court'), ...(has('h15') ? [t('1,5 часа, корт', '1.5 hours, court')] : []), ...(has('h2') ? [t('2 часа, корт', '2 hours, court')] : []), ...(pad ? [t('1,5 часа с человека', '1.5 hours, each')] : [])];
+    if (!v.prices.every((p) => /час|врем|дн|Днём|Вечер|:/i.test(p.when))) head[0] = t('Корт', 'Court');
+    const src = t(`Цена за корт, не за человека. Источник: ${v.price_source}, проверено ${dateL(v.verified_at)}.`, `The price is per court, not per person. Source: ${v.price_source}, checked ${dateL(v.verified_at)}.`);
+    return section({ title: t('Сколько стоит', 'Prices'), table: { head, rows: v.prices.map((p) => [when(p), eur(p.h1), ...(has('h15') ? [p.h15 ? eur(p.h15) : '–'] : []), ...(has('h2') ? [p.h2 ? eur(p.h2) : '–'] : []), ...(pad ? [isPadel(v, p) ? per15(p) : '–'] : [])]) },
+      after: pad ? `${t('С человека – если играете вчетвером.', 'Per person assumes four players.')} ${src}` : src });
+  };
   const ccounts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((v) => v.city === c).length]));
   const th = (x) => x.replace(/\(.*?\)/g, '').replace(/[^\d+]/g, '');
   const tel = (p) => p.split(/,\s*/).map((x) => `<a href="tel:${th(x)}">${esc(x)}</a>`).join(', ');
@@ -84,7 +108,7 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
   const tile = (v) => `
       <li data-city="${v.city}" data-sport="${v.types.join(' ')}" data-h="${esc(JSON.stringify(parseHours(v.hoursRu) || {}))}"><a href="${IDX}${v.slug}/">
         <span class="top"><b>${esc(v.name)}</b><span class="rt">${stars(v)}</span></span>
-        <span class="where">${esc(v.district)}<span class="oh"></span></span>${badges(v)}
+        <span class="where">${esc(v.district)}<span class="oh"></span></span>${v.prices ? `<span class="prc">${low(v) === top(v) ? '' : t('от ', 'from ')}€${low(v)} ${t('за корт в час', 'per court per hour')}${v.types.length > 1 && v.prices.every((p) => isPadel(v, p)) ? t(', падел', ', padel') : ''}</span>` : ''}${badges(v)}
       </a></li>`;
 
   const detail = (v) => {
@@ -96,24 +120,56 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
     <p class="kicker">${kind(v)} · ${esc(v.district)}${v.district.includes(CITY[v.city]) ? '' : `, ${esc(CITY[v.city])}`}</p>
     ${gg ? `<p class="stars"><b>★ ${gg.rating.toFixed(1)}</b> ${t('из 5', 'out of 5')} <small>· ${gg.reviews} ${EN ? (gg.reviews === 1 ? 'review' : 'reviews') : plural(gg.reviews, 'отзыв', 'отзыва', 'отзывов')} ${t('в Google', 'on Google')}</small></p>` : ''}
     ${badges(v)}
+    ${v.summary ? `<p class="ftext">${esc(v.summary)}</p>` : ''}
     <dl class="facts">
       <dt>${t('Где', 'Where')}</dt><dd>${esc(v.district)}<br>${esc(v.address)}</dd>
       ${row(t('Корты', 'Courts'), v.courts)}${row(t('Часы', 'Hours'), v.hours)}
-      ${v.price ? `<dt>${t('Цена', 'Price')}</dt><dd>${esc(v.price)}<span class="psrc">${t('по данным', 'source:')} ${esc(v.price_source)}</span></dd>` : ''}
-      ${row(t('Телефон', 'Phone'), v.phone, tel)}${row(t('Бронь', 'Booking'), v.playtomic, (u) => link(u, 'Playtomic'))}
+      ${v.prices ? '' : `<dt>${t('Цена', 'Price')}</dt><dd>${v.playtomic ? t('клуб не публикует, цену слота показывает Playtomic', 'not published by the club; Playtomic shows the slot price') : t('клуб не публикует, спросите по телефону', 'not published by the club; ask by phone')}</dd>`}
+      ${row(t('Телефон', 'Phone'), v.phone, tel)}${row(t('Бронь', 'Booking'), v.playtomic, (u) => link(u, 'Playtomic'))}${row(t('Сайт', 'Website'), v.website, (u) => link(u))}
     </dl>
     <div class="acts">${v.playtomic ? `<a class="btn" href="${esc(v.playtomic)}" target="_blank" rel="noopener">${t('Забронировать в Playtomic', 'Book on Playtomic')} ↗</a>` : ''}${v.phone ? `<a class="btn" href="tel:${th(v.phone.split(',')[0])}">${t('Позвонить', 'Call')}</a>` : ''}<a class="btn" href="${mapUrl(v)}" target="_blank" rel="noopener">${t('Открыть на карте', 'Open in Maps')} ↗</a></div>
-    <h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src"><li>${t('Google Карты', 'Google Maps')}</li>${v.playtomic ? `<li>${link(v.playtomic)}</li>` : ''}${v.price_source ? `<li>${esc(v.price_source)}</li>` : ''}</ul>
+    ${priceSec(v)}
+    ${v.amenities?.length ? `<section class="sec"><h2 class="grp">${t('Что есть в клубе', 'At the club')}</h2><p class="flg amen">${v.amenities.map((a) => `<span>${AMEN[a][EN ? 1 : 0]}</span>`).join('')}</p></section>` : ''}
+    ${v.notes?.length ? section({ title: t('Полезно знать', 'Good to know'), list: v.notes }) : ''}
+    <h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src"><li>${t('Google Карты', 'Google Maps')}</li>${v.playtomic ? `<li>${link(v.playtomic)}</li>` : ''}${(v.sources ?? []).map((u) => `<li>${link(u)}</li>`).join('')}</ul>
     <p class="meta">${t(`Проверено ${dateL(v.verified_at)}. Часы и цены меняются: перед игрой проверьте в Playtomic или позвоните.`, `Checked ${dateL(v.verified_at)}. Hours and prices change: check Playtomic or call before you play.`)}</p>
     ${others.length ? `<nav class="more" aria-label="${t('Другие клубы', 'Other clubs')}"><h2>${t('Ещё', 'More')} ${v.types.length > 1 ? t('корты', 'courts') : v.types[0] === 'padel' ? t('падел', 'padel') : t('теннис', 'tennis')}: ${esc(CITY[v.city])}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
   const L = EN ? { till: 'open until ', one: 'club', many: 'clubs' } : { till: 'открыто до ', f: ['клуб', 'клуба', 'клубов'] };
   const nP = list.filter((v) => v.types.includes('padel')).length, nT = list.filter((v) => v.types.includes('tennis')).length;
+  // Сравнение цен: падел по городам (от дешёвых к дорогим), теннис отдельной таблицей.
+  const cl = (v) => `[${v.name.replace(/[[\]]/g, '')}](${IDX}${v.slug}/)`, roof = (v) => (v.indoor || /под крышей|covered/.test(v.courts) ? t('есть', 'yes') : t('нет', 'no'));
+  const padel = list.filter((v) => v.prices?.some((p) => isPadel(v, p))).sort((a, b) => low(a) - low(b) || top(a) - top(b));
+  const pOnly = (v) => v.prices.filter((p) => isPadel(v, p)), rng = (v, k) => { const a = pOnly(v).flatMap((p) => [p.h1].flat()); return k ? eur([...new Set([Math.min(...a), Math.max(...a)])]) : null; };
+  const rng15 = (v) => { const a = pOnly(v).flatMap((p) => (p.h15 ? [p.h15 / 4] : [p.h1].flat().map((x) => (x * 1.5) / 4))).map(Math.round); return eur([...new Set([Math.min(...a), Math.max(...a)])]); };
+  const compare = () => [
+    ...CITIES.filter(([c]) => padel.some((v) => v.city === c)).map(([c], i) => ({ title: `${t('Цены на падел', 'Padel prices')}: ${CITY[c]}`,
+      ...(i ? {} : { text: t('Цена за корт в час. Последний столбец – сколько выйдет с человека, если вчетвером играть полтора часа.', 'Price per court per hour. The last column is what each of four players pays for an hour and a half.') }),
+      table: { head: [t('Клуб', 'Club'), t('Корт, 1 час', 'Court, 1 hour'), t('Крыша', 'Roof'), t('С человека', 'Each')], rows: padel.filter((v) => v.city === c).map((v) => [cl(v), rng(v, 1), roof(v), rng15(v)]) } })),
+    { title: t('Цены на теннис', 'Tennis prices'), text: t('Большинство теннисных клубов цену для гостей не публикуют. Вот те, у кого она есть.', 'Most tennis clubs do not publish a guest price. These do.'),
+      table: { head: [t('Клуб', 'Club'), t('Корт, 1 час', 'Court, 1 hour'), t('Что учесть', 'Note')], rows: [
+        [t('[G.K Tennis Academy](/cyprus/guide/courts/gk-tennis/), Ларнака', '[G.K Tennis Academy](/en/cyprus/guide/courts/gk-tennis/), Larnaca'), '€15', t('свет €3 в час, монетами', 'lights €3 an hour, in coins')],
+        [t('[Nicosia Field Club](/cyprus/guide/courts/nicosia-field-club/), Никосия', '[Nicosia Field Club](/en/cyprus/guide/courts/nicosia-field-club/), Nicosia'), '€20', t('грунт, можно без членства', 'clay, no membership needed')],
+        [t('[Aphrodite Hills](/cyprus/guide/courts/aphrodite-hills-tennis/), Куклия', '[Aphrodite Hills](/en/cyprus/guide/courts/aphrodite-hills-tennis/), Kouklia'), '€35–40', t('хард дешевле, грунт дороже; ракетки бесплатно', 'hard court is cheaper than clay; free rackets')]] } },
+    { title: t('Как выбрать', 'How to choose'), list: EN ? [
+      'First time and no racket: Green Padel Club, Nicosia Padel Club and Padel Magic lend rackets for free.',
+      'Rain or heat: look for a roof. My Q Padel has air-conditioned courts; every court is indoors or covered at Green Padel, Rocket Padel, La Casa de Padel, PadelPro and Piacere.',
+      'Only two of you: NAIS, Green Padel and Dreampadel have courts for one-on-one play.',
+      'Cheaper: play before 16:00. At La Casa de Padel and Padeland an hour is €10 less.',
+      'Nobody to play with: Padel Syndicate, Ayia Napa Padel Club and Vyma run games and tournaments you can join alone.',
+      'With children: Smash takes children from 3.5 years, The Tennis Academy Limassol and Baghdatis Academy from 4.'] : [
+      'Первый раз и нет ракетки: в Green Padel Club, Nicosia Padel Club и Padel Magic её дают бесплатно.',
+      'Дождь или жара: ищите крышу. В My Q Padel корты с кондиционером, а в Green Padel, Rocket Padel, La Casa de Padel, PadelPro и Piacere все корты крытые или под навесом.',
+      'Вас только двое: корты для игры один на один есть в NAIS, Green Padel и Dreampadel.',
+      'Дешевле: играйте до 16:00. В La Casa de Padel и Padeland час стоит на €10 меньше.',
+      'Не с кем играть: Padel Syndicate, Ayia Napa Padel Club и Vyma проводят игры и турниры, куда можно прийти одному.',
+      'С детьми: в Smash берут с 3,5 лет, в The Tennis Academy Limassol и академию Багдатиса с 4.'] },
+  ];
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   const page = `${head({ title: t('Падел и теннис на Кипре: корты в Лимассоле, Никосии, Ларнаке, Пафосе и Айя-Напе', 'Padel and tennis in Cyprus: courts in Limassol, Nicosia, Larnaca, Paphos and Ayia Napa'),
-    description: t(`${list.length} ${word(list.length)}: ${nP} с паделом и ${nT} с теннисом. Адреса, часы, какие корты, цены с источником, бронь в Playtomic и что открыто сейчас.`,
-      `${list.length} clubs: ${nP} with padel and ${nT} with tennis. Addresses, hours, court types, sourced prices, Playtomic booking and what is open now.`),
+    description: t(`${list.length} ${word(list.length)}: ${nP} с паделом и ${nT} с теннисом. Цены за корт и с человека, корты под крышей, прокат ракеток, бронь и что открыто сейчас.`,
+      `${list.length} clubs: ${nP} with padel and ${nT} with tennis. Prices per court and per person, indoor courts, racket rental, booking and what is open now.`),
     url: idxUrl, image: `${SITE_URL}${HUB}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: t('Падел и теннис на Кипре', 'Padel and tennis in Cyprus'), numberOfItems: list.length, itemListElement: list.map((v, i) => ({ '@type': 'ListItem', position: i + 1, name: v.name, url: `${idxUrl}${v.slug}/` })) },
       crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Падел и теннис', 'Padel and tennis'), idxUrl]])] })}
@@ -122,7 +178,8 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
   <main class="sch">
     <p class="crumb"><a href="${HUB}">${t('Гид', 'Guide')}</a> · ${t('Другие сервисы', 'Other services')}</p>
     <h1>${t('Падел и теннис на Кипре', 'Padel and tennis in Cyprus')}</h1>
-    <p class="lead">${t(`${list.length} ${word(list.length)} с кортами: где играть, какие корты, часы, рейтинг в Google и бронь в Playtomic.`, `${list.length} clubs with courts: where to play, court types, hours, Google rating and Playtomic booking.`)}</p>
+    <p class="lead">${t(`${list.length} ${word(list.length)} с кортами: сколько стоит час, есть ли крыша, дают ли ракетки и как забронировать.`, `${list.length} clubs with courts: what an hour costs, whether there is a roof, racket rental and how to book.`)}</p>
+    <p class="jump"><a href="#ceny">${t('Сравнить цены ↓', 'Compare prices ↓')}</a></p>
     <div class="chips" role="group" aria-label="${t('Город', 'City')}">
       <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${list.length}</small></button>${CITIES.filter(([c]) => ccounts[c]).map(([c]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(CITY[c])} <small>${ccounts[c]}</small></button>`).join('')}
@@ -136,9 +193,10 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
     <ul class="slist" id="sl">${list.map(tile).join('')}
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких клубов в Гиде нет. Попробуйте убрать один из фильтров.', 'No clubs match. Try removing a filter.')}</p>
+    <div id="ceny">${compare().map(section).join('')}</div>
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">${t('Как читать список', 'How to read the list')}</h2>
-      <p>${t(`<b>Рейтинг</b> из Google Карт на ${dateL(list[0].verified_at)}. <b>Цены</b> указаны, только если их публикует клуб или каталог, и с источником; актуальную цену слота смотрите в Playtomic при бронировании.`, `<b>Ratings</b> come from Google Maps as of ${dateL(list[0].verified_at)}. <b>Prices</b> are shown only where a club or a directory publishes them, with the source; check the current slot price in Playtomic when booking.`)}</p>
+      <p>${t(`<b>Рейтинг</b> из Google Карт на ${dateL(RATED)}. <b>Цены</b> указаны, только если их публикует клуб или каталог, и с источником; актуальную цену слота смотрите в Playtomic при бронировании.`, `<b>Ratings</b> come from Google Maps as of ${dateL(RATED)}. <b>Prices</b> are shown only where a club or a directory publishes them, with the source; check the current slot price in Playtomic when booking.`)}</p>
       <p>${t('<b>Открыто сейчас</b> считается по часам клуба и времени на Кипре. Многие падел-клубы бронируются только через приложение Playtomic.', '<b>Open now</b> uses the club’s hours and the time in Cyprus. Many padel clubs can only be booked through the Playtomic app.')}</p>
     </section>
   </main>
@@ -179,9 +237,8 @@ export function buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav
       address: { '@type': 'PostalAddress', streetAddress: v.address, addressLocality: CITIES.find(([c]) => c === v.city)[2], addressCountry: 'CY' },
       ...(gg ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: gg.rating, reviewCount: gg.reviews, bestRating: 5 } } : {}) };
     const where = `${v.district}${v.district.includes(CITY[v.city]) ? '' : `, ${CITY[v.city]}`}`;
-    const description = (EN
-      ? `${v.name}, ${where}: ${v.courts}. ${gg ? `★ ${gg.rating.toFixed(1)} on Google. ` : ''}Hours, address${v.playtomic ? ' and Playtomic booking' : ''}.`
-      : `${v.name}, ${where}: ${v.courts}. ${gg ? `★ ${gg.rating.toFixed(1)} в Google. ` : ''}Часы, адрес${v.playtomic ? ' и бронь в Playtomic' : ''}.`).slice(0, 200);
+    const pr = v.prices ? `${t('Корт', 'Court')} ${low(v) === top(v) ? '' : t('от ', 'from ')}€${low(v)} ${t('в час', 'per hour')}.` : '';
+    const description = metaDesc(v.name, [pr, v.summary].filter(Boolean).join(' ')) || `${v.name}, ${where}`;
     fs.mkdirSync(path.join(SITE_DIR, IDX, v.slug), { recursive: true });
     fs.writeFileSync(path.join(SITE_DIR, IDX, v.slug, 'index.html'), `${head({ title: `${v.name}: ${kind(v).toLowerCase()}, ${where}`, description, url, image: `${SITE_URL}${HUB}og.png`, type: 'website', ld: [ld, crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Падел и теннис', 'Padel and tennis'), idxUrl], [v.name, url]])] })}
 <div class="wrap">

@@ -6,11 +6,26 @@ address: Roumelis Street, Latsia 2235
 phone: +357 99 496930
 types:
 - padel
-courts: Падел-корты с освещением
+courts: 6 падел-кортов, крытые и открытые, с освещением
 hours: Пн–Вс 07:00–23:30
 google:
   rating: 5.0
   reviews: 55
   place_id: ChIJ39SUdAAZ3hQR0nmI1MQ2QBA
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+playtomic: https://playtomic.com/clubs/padel-park-cy
+summary: Шесть кортов в Лации, крытые и открытые. В зале вентиляторы и охладители воздуха.
+amenities:
+- rent
+- changing
+- lockers
+- ac
+- cafe
+- shop
+- parking
+notes:
+- 'Подойдёт для лета: в крытом зале легче, чем на солнце.'
+sources:
+- https://padelmesh.com/en/cy/latsia/clubs/padel-park-nicosia

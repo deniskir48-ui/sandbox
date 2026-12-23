@@ -8,12 +8,32 @@ types:
 - padel
 courts: 3 открытых панорамных падел-корта с освещением
 hours: Пн–Вс 07:00–00:00
-price: €30 за 60 минут, €40 за 90, €50 за 120; ракетки и мячи включены
-price_source: nicosiapadelclub.com
 playtomic: https://playtomic.com/clubs/nicosia-padel-club
 google:
   rating: 4.4
   reviews: 65
   place_id: ChIJn2kwQOYZ3hQRm600LpZujX0
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://nicosiapadelclub.com
+summary: Три открытых корта в Агландзии с одной ценой на весь день. Чем дольше играете, тем дешевле час.
+prices:
+- when: Любое время
+  when_en: Any time
+  h1: 30
+  h15: 40
+  h2: 50
+price_source: nicosiapadelclub.com
+amenities:
+- racketfree
+- changing
+- lockers
+- parking
+notes:
+- 'Ракетки и мячи дают бесплатно: можно прийти с пустыми руками.'
+- 'Самый дешёвый час – при брони на два часа: €25 за корт.'
+- Свободное время видно на сайте клуба, бронь там же или по телефону.
+- Крыши нет, в дождь не поиграть.
+sources:
+- https://nicosiapadelclub.com
+- https://padelmesh.com/en/cy/aglantzia/clubs/nicosia-padel-club

@@ -7,11 +7,38 @@ phone: +357 22 254010
 types:
 - padel
 indoor: true
-courts: '6 падел-кортов: 3 под навесом и 3 открытых, с освещением'
+courts: 6 панорамных падел-кортов под крышей, с освещением
 hours: Пн–Вс 08:00–23:00
 google:
   rating: 4.7
   reviews: 54
   place_id: ChIJa7JFGvIX3hQRRENJ22JeUVw
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/padelpro-club
+website: https://padelpro.cy
+summary: Шесть кортов под крышей в Паллуриотиссе, почти в центре Никосии. При клубе академия и большой магазин ракеток.
+prices:
+- when: Днём
+  when_en: Daytime
+  h1: 30
+- when: Вечером
+  when_en: Evening
+  h1: 32
+price_source: padelcoachcyprus.com, цены 2025 года
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- Играть можно в любую погоду.
+- Есть группы для детей 9–14 лет и для взрослых трёх уровней.
+- В магазине можно подержать ракетки разных марок до покупки.
+- Цена 2025 года, точную смотрите в Playtomic.
+sources:
+- https://padelpro.cy
+- https://padelcoachcyprus.com/facility/padel-pro/
+- https://padelmesh.com/en/cy/nicosia/clubs/padelpro-club

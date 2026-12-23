@@ -13,4 +13,22 @@ google:
   reviews: 92
   place_id: ChIJc_O9UADF3xQR51Dczb99CkA
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/ballers-club-cyprus
+website: https://ballersclubcyprus.com
+summary: Три открытых падел-корта между Айя-Напой и Паралимни. Ещё есть футзал, падбол и баскетбол.
+amenities:
+- rent
+- changing
+- showers
+- lockers
+- cafe
+- kids
+- parking
+notes:
+- Баскетбольная площадка бесплатная, если что-то купить в кафе.
+- Клуб можно снять целиком на детский праздник.
+- Есть уроки один на один и для пары.
+sources:
+- https://ballersclubcyprus.com
+- https://padelmesh.com/en/cy/paralimni/clubs/ballers-club-cyprus

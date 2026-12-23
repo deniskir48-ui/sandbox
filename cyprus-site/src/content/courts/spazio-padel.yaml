@@ -15,4 +15,20 @@ google:
   reviews: 18
   place_id: ChIJ5_SeMQsD3hQRZkSGyKcGW9k
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: 'Шесть кортов при спортклубе Spazio к западу от Никосии: три открытых и три под навесом.'
+amenities:
+- rent
+- changing
+- lockers
+- gym
+- cafe
+- restaurant
+- kids
+- shop
+- parking
+notes:
+- 'Рядом тренажёрный зал и ресторан, есть детский уголок: можно приехать семьёй.'
+- По выходным клуб закрывается раньше, чем в будни.
+sources:
+- https://padelmesh.com/en/cy/ayioi-trimithias/clubs/spazio-padel

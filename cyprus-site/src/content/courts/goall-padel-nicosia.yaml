@@ -6,11 +6,25 @@ address: Avraam Antoniou, Lakatamia 2048
 phone: +357 99 252251
 types:
 - padel
-courts: Падел-корты
-hours: Часы уточняйте в клубе
+courts: 4 панорамных падел-корта, крытые и открытые, с освещением
+hours: Пн–Вс 06:00–01:30
 google:
   rating: 4.9
   reviews: 16
   place_id: ChIJ_fSMNAAb3hQRHL5Z7kE_Swo
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+playtomic: https://playtomic.com/clubs/goall-padel-centers-nicosia
+website: https://goallpadel.com
+summary: Четыре панорамных корта в Лакатамии и мини-футбол. Второй клуб сети goALL, первый в Лимассоле.
+amenities:
+- rent
+- changing
+- cafe
+- parking
+notes:
+- Открыто с раннего утра до глубокой ночи.
+sources:
+- https://goallpadel.com/padel-nicosia/
+- https://padelmesh.com/en/cy/lakatamia/clubs/goall-padel-centers-nicosia

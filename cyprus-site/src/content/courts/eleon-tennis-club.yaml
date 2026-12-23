@@ -6,11 +6,17 @@ address: Vasili Michaelide 8, Engomi 2406
 phone: +357 22 679923
 types:
 - tennis
-courts: Открытые теннисные корты с освещением
+courts: 6 грунтовых кортов, 2 хард и 3 мини-корта, все открытые, с освещением
 hours: Пн–Вс 07:00–22:00
 google:
   rating: 4.3
   reviews: 77
   place_id: ChIJ8ea5FQEa3hQRChbk_SYQjdI
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Большой теннисный клуб в Энгоми, в основном грунтовые корты. Рядом работает падел-клуб Social Padel Club.
+notes:
+- По одним данным, играть могут только члены клуба и ученики академии. Перед поездкой спросите про гостевую игру.
+- На грунт нужна подходящая обувь.
+sources:
+- https://www.globaltennisnetwork.com/tennis-courts/courts/tennis-court-page/court/36286-eleon-tennis

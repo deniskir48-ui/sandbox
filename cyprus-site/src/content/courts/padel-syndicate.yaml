@@ -9,12 +9,33 @@ types:
 indoor: true
 courts: '6 падел-кортов: 4 открытых панорамных и 2 крытых панорамных, с освещением'
 hours: Пн–Пт, Вс 07:00–23:30; Сб 07:30–23:30
-price: €36–40 за корт в час
-price_source: padel-limassol.com
 playtomic: https://playtomic.com/clubs/padel-syndicate
 google:
   rating: 4.9
   reviews: 97
   place_id: ChIJod_y2YUz5xQRGHEmTuqduu0
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: 'Клуб в Агиа Филе с шестью кортами: четыре открытых и два крытых. Много турниров и постоянных игроков.'
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 36
+  - 40
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- video
+- parking
+notes:
+- 'Подойдёт, если нужна компания: клуб проводит лиги и турниры «американо», где партнёров меняют по ходу игры.'
+- Камеры записывают матч и считают статистику.
+- Тренеры из Испании.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/limassol/clubs/padel-syndicate

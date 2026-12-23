@@ -9,11 +9,32 @@ types:
 indoor: true
 courts: 4 крытых падел-корта с освещением
 hours: Круглосуточно
-price: €38–40 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.4
   reviews: 58
   place_id: ChIJ_bWyeE_J4BQRXuwPRC7uAho
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/my-q-padel
+summary: Четыре крытых корта с кондиционерами в Мони, к востоку от Лимассола. Подходит для лета и дождливой зимы.
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 38
+  - 40
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- ac
+- cafe
+- shop
+- parking
+notes:
+- 'Один из немногих клубов, где корты с кондиционером: летом можно играть и днём.'
+- От центра Лимассола нужна машина.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/moni/clubs/my-q-padel

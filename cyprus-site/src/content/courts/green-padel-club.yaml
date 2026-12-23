@@ -9,12 +9,35 @@ types:
 indoor: true
 courts: 6 падел-кортов (5 парных и 1 одиночный), все крытые, с освещением
 hours: Пн–Вс 07:00–23:30
-price: €48–56 за корт в час
-price_source: padel-limassol.com
 playtomic: https://playtomic.com/clubs/green-padel-club-cyprus2
 google:
   rating: 4.9
   reviews: 118
   place_id: ChIJJ4I9eT_L4BQRWtikIV196YU
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://greenpadelclub.com
+summary: 'Шесть крытых кортов в Гермасойе: пять парных и один для игры один на один. После игры есть сауна и холодная купель.'
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 48
+  - 56
+price_source: padel-limassol.com
+amenities:
+- racketfree
+- changing
+- lockers
+- sauna
+- cafe
+- shop
+- parking
+notes:
+- Самый дорогой падел в Лимассоле, зато ракетки и мячи дают бесплатно.
+- 'Все корты под крышей: дождь и жара игре не мешают.'
+- Тренировки для любого уровня, есть занятия на русском.
+sources:
+- https://greenpadelclub.com
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/germasogeia/clubs/green-padel-club-limassol

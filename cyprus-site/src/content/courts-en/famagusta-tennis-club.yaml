@@ -1,3 +1,7 @@
-district: "Limassol"
-courts: "Outdoor tennis courts, floodlit"
-hours: "Mon–Fri 08:00–21:00; Sat 08:00–13:00; Sun closed"
+district: Limassol
+courts: Outdoor tennis courts, floodlit
+hours: Mon–Fri 08:00–21:00; Sat 08:00–13:00; Sun closed
+summary: 'One of the oldest tennis clubs in Cyprus: founded in Famagusta in 1925 and now based in Limassol. It hosts international junior tournaments.'
+notes:
+- 'Mind the name: the club is in Limassol, not in Famagusta.'
+- Ask by phone whether guests can play and what an hour costs.

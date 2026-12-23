@@ -15,4 +15,16 @@ google:
   reviews: 16
   place_id: ChIJb9pISlYp3hQRaSCuiW3FveI
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Семь кортов между Келлией и Ливадией под Ларнакой, четыре из них крытые. Покрытия разные.
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- parking
+notes:
+- Самый большой падел-клуб в районе Ларнаки из тех, что есть в Гиде.
+- 'Корты с синим, зелёным и красным покрытием: можно сравнить, на каком удобнее.'
+sources:
+- https://padelmesh.com/en/cy/kellia/clubs/padbox-club-larnaka

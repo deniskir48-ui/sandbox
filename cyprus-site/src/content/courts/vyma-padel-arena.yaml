@@ -9,12 +9,31 @@ types:
 indoor: true
 courts: '3 панорамных падел-корта: 2 крытых и 1 открытый, с освещением'
 hours: Круглосуточно
-price: €28–34 за корт в час
-price_source: padel-limassol.com
 playtomic: https://playtomic.com/clubs/vyma-padel-arena
 google:
   rating: 5.0
   reviews: 4
   place_id: ChIJ8fkpnCMx5xQRWOTaajS0SZM
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Три панорамных корта в Като Полемидии, два из них крытые. Один из самых недорогих клубов с крышей в Лимассоле.
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 28
+  - 34
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- Днём свободного времени обычно больше, чем вечером.
+- 'Есть открытые игры: можно прийти одному и найти партнёров.'
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/kato-polemidia/clubs/vyma-padel-arena

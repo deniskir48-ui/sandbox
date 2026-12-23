@@ -13,4 +13,22 @@ google:
   reviews: 89
   place_id: ChIJ6Sr2FgAF5xQRrIIYsYllQlI
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://club.lime-padel.com
+summary: Шесть открытых кортов в Героскипу, самый большой падел-клуб Пафоса. Рядом кафе и веломагазин.
+amenities:
+- rent
+- changing
+- showers
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- 'Карта Lime+ за €120 в год: скидка 10% на корты и бесплатная ракетка.'
+- 'Карта Lime Prime за €400 в год: скидка 20%, в непопулярные часы 25%.'
+- 'Без карты тоже можно: бронь в Playtomic.'
+- Есть группы для детей и взрослых, тренеры с сертификатом.
+sources:
+- https://club.lime-padel.com/memberships/
+- https://padelmesh.com/en/cy/geroskipou/clubs/lime-padel-park

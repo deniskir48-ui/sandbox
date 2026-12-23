@@ -6,13 +6,36 @@ address: Agias Paraskevis 12, Germasogeia 4045
 phone: +357 97 749750
 types:
 - padel
-courts: 9 открытых падел-кортов с освещением
+courts: '9 падел-кортов с освещением: 7 парных и 2 для игры один на один'
 hours: Пн–Вс 06:00–00:00
-price: €24–36 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.5
   reviews: 97
   place_id: ChIJs14-0vjL4BQRXjGkc5HddLs
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/nais-sports-club
+summary: Девять кортов у въезда в Гермасойю с трассы. Здесь самая низкая стартовая цена из больших клубов Лимассола.
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 24
+  - 36
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- kids
+- shop
+- video
+- parking
+notes:
+- 'Два корта сделаны для игры один на один: удобно, если вас двое.'
+- Девять кортов, поэтому найти вечернее время проще, чем в маленьких клубах.
+- Днём дешевле, чем вечером.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/germasogeia/clubs/nais-sports-club-limassol

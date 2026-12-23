@@ -6,11 +6,26 @@ address: Stadiou, Livadia 7060
 phone: +357 97 791677
 types:
 - padel
-courts: 6 падел-кортов с освещением
+courts: 6 открытых падел-кортов с освещением
 hours: Пн–Вс 07:00–23:00
 google:
   rating: 5.0
   reviews: 44
   place_id: ChIJ05iYeMYp3hQR57YqbuTIgsg
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/bautheac-padel-arena
+summary: Шесть открытых кортов в Ливадии. Есть мини-футбол, баскетбольные кольца, настольный теннис и пилатес.
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- kids
+- shop
+- parking
+notes:
+- Удобно, если в компании не все играют в падел.
+- Корты открытые, при дожде бронь лучше перенести.
+sources:
+- https://padelmesh.com/en/cy/livadia/clubs/bautheac-padel-arena

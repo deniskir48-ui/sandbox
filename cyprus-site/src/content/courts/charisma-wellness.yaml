@@ -6,11 +6,17 @@ address: Strovolou 104, Kato Lakatamia 2325
 phone: +357 94 004345
 types:
 - padel
-courts: 2 падел-корта с освещением
+courts: 2 открытых падел-корта с освещением
 hours: Пн–Пт 06:00–22:00; Сб 08:00–16:00; Вс 09:00–15:00
 google:
   rating: 4.9
   reviews: 13
   place_id: ChIJ6xgo-3gb3hQRWs8KHe3u56M
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/charisma-wellness-club
+summary: Закрытый велнес-клуб в Като Лакатамии, где падел – одна из услуг для членов клуба.
+notes:
+- Клуб для членов. Пускают ли гостей на корт, уточните до брони.
+sources:
+- https://www.cbn.com.cy/article/127219/the-most-innovative-wellness-club-in-europe-is-coming-to-nicosia

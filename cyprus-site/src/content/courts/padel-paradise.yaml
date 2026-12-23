@@ -15,4 +15,17 @@ google:
   reviews: 21
   place_id: ChIJOU2EVwDP3xQRhiJFyrpqr74
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Пять кортов у пляжа Макронисос в Айя-Напе, на территории отеля Dome Beach. Два корта крытые.
+amenities:
+- rent
+- sauna
+- cafe
+- restaurant
+- shop
+- parking
+notes:
+- Можно совместить игру с пляжем.
+- Здесь проходят международные турниры FIP, в эти дни корты заняты.
+sources:
+- https://padelmesh.com/en/cy/ayia-napa/clubs/padel-paradise-cyprus

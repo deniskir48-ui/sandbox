@@ -1,3 +1,7 @@
-district: "Latsia"
-courts: "5 outdoor full-size tennis courts, 4 mini courts and 2 practice walls, floodlit"
-hours: "Mon–Fri 09:00–21:00; Sat 08:00–14:00; Sun closed"
+district: Latsia
+courts: 5 outdoor full-size tennis courts, 4 mini courts and 2 practice walls, floodlit
+hours: Mon–Fri 09:00–21:00; Sat 08:00–14:00; Sun closed
+summary: 'A tennis academy in Latsia: five full-size courts, four mini courts and two practice walls.'
+notes:
+- The mini courts suit a child’s first lessons.
+- The practice wall helps if you have no partner.

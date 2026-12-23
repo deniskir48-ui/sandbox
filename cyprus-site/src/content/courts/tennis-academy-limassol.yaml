@@ -3,17 +3,40 @@ status: published
 city: limassol
 district: Палодия
 address: Eleftherias Avenue, Palodia 3119
-phone: +357 70 000396
+phone: +357 99 608606, +357 70 000396
 types:
 - tennis
 - padel
-courts: Теннисные корты и 2 открытых падел-корта, с освещением
+courts: 3 теннисных и 2 открытых падел-корта, с освещением
 hours: Пн–Вс 06:30–23:30
-price: Падел €30 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.7
   reviews: 78
   place_id: ChIJxxX4gD405xQRl6BjLda5RGY
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/the-tennis-padel-academy-limassol
+website: https://www.thetennisacademylimassol.com
+summary: 'Академия в Палодии, в горах над Лимассолом: три теннисных корта и два падел-корта.'
+prices:
+- when: Падел, любое время
+  when_en: Padel, any time
+  h1: 30
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- cafe
+- shop
+- parking
+notes:
+- Теннис бронируют и оплачивают на сайте академии, падел – в Playtomic. Членство не нужно.
+- Цену теннисного корта сайт показывает после выбора даты.
+- Отменить бесплатно можно за 24 часа.
+- 'За каждый оплаченный час дают кредиты: 1 кредит = €1 на следующую игру.'
+- Есть пробный урок и детские группы с 4 лет.
+sources:
+- https://www.thetennisacademylimassol.com/faq
+- https://www.thetennisacademylimassol.com/loyalty
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/palodia/clubs/the-tennis-academy-limassol

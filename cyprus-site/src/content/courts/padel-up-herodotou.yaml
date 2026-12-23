@@ -13,4 +13,30 @@ google:
   reviews: 20
   place_id: ChIJoTzxwvid4BQRYEBJqMtT5IM
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/padel-up-herodotou-tennis-academy-larnaca
+website: https://www.tennisacademy.com.cy
+summary: Два открытых падел-корта при теннисной академии Herodotou в Менеу, рядом с аэропортом Ларнаки.
+prices:
+- when: Днём
+  when_en: Daytime
+  h1: 30
+- when: Вечером
+  when_en: Evening
+  h1: 40
+price_source: padelcoachcyprus.com, цены 2025 года
+amenities:
+- changing
+- showers
+- lockers
+- cafe
+- restaurant
+- parking
+notes:
+- Играть могут все, членство в академии не нужно.
+- Цена 2025 года, точную смотрите в Playtomic.
+- 'Теннис там же: [Herodotou Tennis Academy](/cyprus/guide/courts/herodotou-tennis/).'
+sources:
+- https://www.tennisacademy.com.cy/book-a-court/
+- https://padelcoachcyprus.com/facility/padel-up-herodotou-tennis-academy/
+- https://padelmesh.com/en/cy/larnaca/clubs/padel-up-herodotou-tennis-academy

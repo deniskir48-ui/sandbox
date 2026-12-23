@@ -14,4 +14,10 @@ google:
   reviews: 102
   place_id: ChIJPThgQ6eC4BQRJCVqigCANtE
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Старый городской клуб в центре Ларнаки, есть теннис и один падел-корт. На его кортах тренирует академия Photos Kallias.
+notes:
+- Уроки ведёт [Photos Kallias Tennis Academy](/cyprus/guide/courts/photos-kallias-tennis/), адрес тот же.
+- Сколько стоит корт для гостя, спросите по телефону.
+sources:
+- https://kalliastennis.pages.dev

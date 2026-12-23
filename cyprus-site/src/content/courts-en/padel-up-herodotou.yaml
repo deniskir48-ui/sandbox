@@ -1,3 +1,9 @@
-district: "Larnaca"
-courts: "2 padel courts, floodlit"
-hours: "Mon 08:00–22:00; Tue–Fri 08:00–23:00; Sat, Sun 08:00–18:00"
+district: Larnaca
+courts: 2 padel courts, floodlit
+hours: Mon 08:00–22:00; Tue–Fri 08:00–23:00; Sat, Sun 08:00–18:00
+summary: Two outdoor padel courts at the Herodotou Tennis Academy in Meneou, near Larnaca airport.
+price_source: padelcoachcyprus.com, 2025 prices
+notes:
+- Open to everyone, no academy membership needed.
+- The price is from 2025; see Playtomic for the current one.
+- 'Tennis at the same place: [Herodotou Tennis Academy](/en/cyprus/guide/courts/herodotou-tennis/).'

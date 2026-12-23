@@ -7,13 +7,28 @@ phone: +357 99 608509
 types:
 - padel
 indoor: true
-courts: 4 падел-корта, крытые и открытые, с освещением
+courts: 5 падел-кортов, из них 2 крытых, с освещением
 hours: Пн–Сб 07:00–23:30; Вс 08:00–23:30
-price: €34 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.8
   reviews: 28
   place_id: ChIJU5Ky7R7J4BQRo5WuIERi6kg
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/palm-padel
+summary: Пять кортов в Мони, два из них крытые. Соседний клуб My Q – через дорогу по цене чуть выше.
+prices:
+- when: Любое время
+  when_en: Any time
+  h1: 34
+price_source: padel-limassol.com
+amenities:
+- changing
+- cafe
+- parking
+notes:
+- Одна цена в любое время.
+- Если живёте к востоку от Лимассола, не нужно ехать в центр.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/moni/clubs/palm-padel

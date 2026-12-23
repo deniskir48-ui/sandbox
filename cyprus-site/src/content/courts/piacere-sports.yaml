@@ -6,11 +6,27 @@ address: Rizoelias 16, Aradippou 7101
 phone: +357 70 075555
 types:
 - padel
-courts: 4 падел-корта с освещением
+courts: 4 падел-корта под навесом, с освещением
 hours: Пн–Вс 09:00–23:00
 google:
   rating: 4.9
   reviews: 37
   place_id: ChIJlSxk-IIn3hQRzLe6vBPoyO4
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+playtomic: https://playtomic.com/clubs/piacere-sports-club
+summary: Спортклуб в Арадиппу, работает с 1997 года. Все четыре корта под навесом.
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- restaurant
+- shop
+- parking
+notes:
+- Навес закрывает корты целиком, дождь не помешает.
+- 'Открывается в 6 утра: можно сыграть до работы.'
+sources:
+- https://padelmesh.com/en/cy/aradippou/clubs/piacere-sports-club

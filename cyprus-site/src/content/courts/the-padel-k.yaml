@@ -9,11 +9,31 @@ types:
 indoor: true
 courts: 6 падел-кортов, крытые и открытые, с освещением
 hours: Пн–Вс 07:00–22:00
-price: €38–42 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.7
   reviews: 48
   place_id: ChIJuzr6AQAz5xQRGcrmhBmSTDk
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/the-padel-k-by-koutrouzas
+summary: Шесть панорамных кортов в центре Лимассола, рядом с круговым движением Агиа Филы и стадионом Цирион. Часть кортов крытая.
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 38
+  - 42
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- 'Удобно, если живёте в центре: сюда не нужно ехать за город.'
+- Крытый и открытый корт могут стоить по-разному, проверьте при брони.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/limassol/clubs/the-padel-k-by-koutrouzas

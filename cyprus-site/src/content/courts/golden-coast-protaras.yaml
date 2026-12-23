@@ -15,4 +15,12 @@ google:
   reviews: 1
   place_id: ChIJuSy2e3XH3xQRO2pnIOru3Ik
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Два падел-корта и теннисный корт при отеле Golden Coast на берегу Протараса.
+amenities:
+- rent
+- parking
+notes:
+- Играть можно и тем, кто не живёт в отеле, круглый год.
+sources:
+- https://padelmesh.com/en/cy/paralimni/clubs/golden-coast-padel-and-tennis

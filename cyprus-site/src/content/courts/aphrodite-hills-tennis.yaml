@@ -14,4 +14,27 @@ google:
   reviews: 73
   place_id: ChIJ9fZNWPUb5xQRXA6ZYwcG1MY
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://www.aphroditehills.com
+summary: 'Корты гольф-курорта Aphrodite Hills в Куклии, между Пафосом и Лимассолом: хард, грунт и падел.'
+prices:
+- when: Теннис, хард
+  when_en: Tennis, hard court
+  h1: 35
+- when: Теннис, грунт
+  when_en: Tennis, clay court
+  h1: 40
+- when: Падел
+  when_en: Padel
+  h1: 40
+price_source: прайс Aphrodite Hills 2025 года
+amenities:
+- racketfree
+notes:
+- 'Пускают не только гостей отеля, но у них приоритет: с мая по октябрь бронируйте заранее.'
+- Ракетки и теннисные мячи по прайсу бесплатные.
+- На теннисном корте не больше четырёх человек.
+- Членство для взрослого €420 в год, вместе с паделом €600 (прайс 2025 года).
+sources:
+- https://www.aphroditehills.com/Aphrodite-hills/wp-content/uploads/2025/01/SPORT-CENTER-PRICE-LIST-2025_compressed.pdf
+- https://www.aphroditehills.com/Aphrodite-hills/wp-content/uploads/2025/01/MEMBERSHIP-PRICE-LIST-2025.pdf

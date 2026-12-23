@@ -8,11 +8,23 @@ types:
 - tennis
 courts: 10 открытых теннисных кортов (8 грунтовых и 2 с искусственной травой), все с освещением
 hours: Пн–Вс 07:00–21:00
-price: €20 в час
-price_source: maphotel.com/tennis
 google:
   rating: 4.5
   reviews: 55
   place_id: ChIJw7AGy1EX3hQRgkXvqfdju1U
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+website: https://www.nicosiafieldclub.com
+summary: Первый теннисный клуб острова, основан в 1913 году. Корты у венецианских стен, в центре Никосии.
+prices:
+- when: Любое время
+  when_en: Any time
+  h1: 20
+price_source: maphotel.com/tennis
+notes:
+- Гости могут играть за плату, членство не обязательно.
+- В основном корты грунтовые, нужна подходящая обувь.
+- Сайт клуба давно не обновляли, цену и часы подтвердите по телефону.
+sources:
+- https://www.nicosiafieldclub.com
+- https://cyprus-faq.com/en/south/entertainment/gde-poigrat-v-tennis-na-kipre

@@ -13,4 +13,32 @@ google:
   reviews: 43
   place_id: ChIJPUWhuced4BQRBPaHEt4zZ2k
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/padeland-by-etheras
+website: https://padeland.com.cy
+summary: Пять кортов в Ларнаке с кафе и зоной отдыха. Полтора часа здесь выгоднее, чем час.
+prices:
+- when: Будни до 16:00
+  when_en: Weekdays before 16:00
+  h1: 30
+  h15: 40
+- when: Будни с 16:00 и выходные
+  when_en: Weekdays from 16:00 and weekends
+  h1: 40
+  h15: 50
+price_source: padeland.com.cy
+amenities:
+- rent
+- changing
+- showers
+- cafe
+- restaurant
+- shop
+- parking
+notes:
+- Полтора часа вчетвером днём – по €10 с человека.
+- Урок с тренером €65, вдвоём €70 на двоих, вчетвером €100 на всех.
+- Часть кортов под навесом.
+sources:
+- https://padeland.com.cy
+- https://padelmesh.com/en/cy/larnaca/clubs/padeland-by-etheras

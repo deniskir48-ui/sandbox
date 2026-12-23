@@ -10,11 +10,31 @@ types:
 indoor: true
 courts: 3 крытых падел-корта и теннисные корты, с освещением
 hours: Пн–Вс 07:00–23:30
-price: Падел €30–40 за корт в час
-price_source: padel-limassol.com
 google:
   rating: 4.5
   reviews: 36
   place_id: ChIJVVVVVYUz5xQR2oSxbucHuMQ
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/smash-padel-academy
+summary: 'Академия в Като Полемидии: три крытых падел-корта и теннис. Упор на тренировки, берут детей с 3,5 лет.'
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 30
+  - 40
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- parking
+notes:
+- Для детей есть мини-теннис и группы до 18 лет.
+- Цена указана за падел, про теннисный корт спросите в клубе.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/kato-polemidia/clubs/smash-padel-and-tennis-academy

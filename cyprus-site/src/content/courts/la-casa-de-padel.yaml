@@ -6,11 +6,40 @@ address: Eleftheriou Venizelou, Tseri 2480
 phone: +357 96 774074
 types:
 - padel
-courts: Падел-корты с освещением
+courts: 4 крытых панорамных падел-корта с освещением
 hours: Пн–Сб 07:00–00:00; Вс 08:00–00:00
 google:
   rating: 4.8
   reviews: 37
   place_id: ChIJK_C9JwAf3hQRstJLs_fnbds
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+indoor: true
+playtomic: https://playtomic.com/clubs/la-casa-de-padel
+website: https://lacasadepadelcy.com.cy
+summary: Четыре крытых корта в Цери под Никосией. До 16:00 играть заметно дешевле.
+prices:
+- when: До 16:00
+  when_en: Before 16:00
+  h1: 30
+- when: С 16:00
+  when_en: From 16:00
+  h1: 40
+price_source: lacasadepadelcy.com.cy
+amenities:
+- rent
+- changing
+- lockers
+- cafe
+- shop
+- video
+- parking
+notes:
+- 'Урок с тренером: €55 за час до 16:00 и €65 после. Вчетвером от €20 с человека.'
+- 'Карта клуба: €100 или €200 в год, даёт скидки и раннюю бронь.'
+- 'Детская академия для 10–13 лет: €150 в месяц, два занятия в неделю.'
+- Отменить бесплатно можно за 24 часа.
+- Все корты показывают в прямом эфире на сайте.
+sources:
+- https://lacasadepadelcy.com.cy
+- https://padelmesh.com/en/cy/tseri/clubs/la-casa-de-padel-tseri

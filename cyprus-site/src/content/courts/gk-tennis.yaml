@@ -6,11 +6,28 @@ address: Larnaca 7100
 phone: +357 99 315718
 types:
 - tennis
-courts: Открытые теннисные корты с освещением
+courts: 3 открытых теннисных корта с освещением и корт для пиклбола
 hours: Пн–Вс 07:00–23:00
 google:
   rating: 4.9
   reviews: 69
   place_id: ChIJVSANAaid4BQRRDu6mKAFhPU
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Три теннисных корта в тихом месте под Ларнакой, у деревни Кало-Хорио. Один из самых недорогих теннисов в Гиде.
+prices:
+- when: Теннис
+  when_en: Tennis
+  h1: 15
+- when: Пиклбол
+  when_en: Pickleball
+  h1: 20
+price_source: pitchfinder.io
+amenities:
+- parking
+notes:
+- 'Вечером возьмите монеты: свет стоит €3 в час и включается автоматом.'
+- 'Если на месте никого нет, позвоните владельцу: он скажет код от двери.'
+- Бронь – на сайте [Pitch Finder](https://pitchfinder.io/listing/g-k-tennis-academy-court-1/).
+sources:
+- https://pitchfinder.io/listing/g-k-tennis-academy-court-1/

@@ -14,4 +14,15 @@ google:
   reviews: 8
   place_id: ChIJMzvK--PH3xQRW9K8dbK-VYk
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Три открытых корта в Каппарисе, к северу от Протараса. Есть киоск с напитками и закусками.
+amenities:
+- rent
+- changing
+- cafe
+- shop
+- parking
+notes:
+- Проходят матчи и турниры для новичков и опытных.
+sources:
+- https://padelmesh.com/en/cy/paralimni/clubs/kapparis-padel-club

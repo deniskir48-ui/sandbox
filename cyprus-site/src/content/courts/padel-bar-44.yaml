@@ -6,11 +6,21 @@ address: Agion Sergiou kai Vakchou, Larnaca 7103
 phone: +357 97 477525
 types:
 - padel
-courts: Падел-корты с освещением
+courts: 3 открытых падел-корта с освещением
 hours: Пн–Вс 07:00–23:30
 google:
   rating: 5.0
   reviews: 3
   place_id: ChIJq3pFzdKd4BQRd879dfW-iyU
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/padel-bar-44-larnaca-ex-larnaca-padel-club-new
+summary: Три открытых корта и лаунж-бар в Ларнаке. Раньше клуб назывался Larnaca Padel Club.
+amenities:
+- changing
+- cafe
+- parking
+notes:
+- Место, где после игры удобно остаться посидеть.
+sources:
+- https://padelmesh.com/en/cy/larnaca/clubs/padel-bar-44-larnaca

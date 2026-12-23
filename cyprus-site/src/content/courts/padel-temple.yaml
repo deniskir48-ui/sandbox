@@ -9,12 +9,32 @@ types:
 indoor: true
 courts: '3 падел-корта: 2 крытых и 1 открытый, с освещением'
 hours: Пн–Вс 06:00–01:00
-price: €36–40 за корт в час
-price_source: padel-limassol.com
 playtomic: https://playtomic.com/clubs/padel-temple
 google:
   rating: 4.4
   reviews: 43
   place_id: ChIJA6yjkHYz5xQR4iO4l9AdM5k
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Два крытых корта и один открытый в Като Полемидии, на западе Лимассола.
+prices:
+- when: Дешёвые и дорогие часы
+  when_en: Off-peak and peak
+  h1:
+  - 36
+  - 40
+price_source: padel-limassol.com
+amenities:
+- changing
+- lockers
+- cafe
+- shop
+- video
+- parking
+notes:
+- Кортов всего три, вечером бронируйте заранее.
+- Камеры сохраняют лучшие моменты матча.
+- Есть уроки с испанским тренером и турниры для разных уровней.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/kato-polemidia/clubs/padel-temple-limassol

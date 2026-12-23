@@ -14,4 +14,13 @@ google:
   reviews: 57
   place_id: ChIJ3ZXeZ1PF3xQRUH9ycglIUO0
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+summary: Четыре открытых панорамных корта в центре Айя-Напы, рядом с отелем Fedrania Gardens.
+amenities:
+- rent
+- parking
+notes:
+- 'Можно прийти без компании: на турниры «американо» записываются по одному.'
+- До отелей центра можно дойти пешком.
+sources:
+- https://padelmesh.com/en/cy/ayia-napa/clubs/ayia-napa-padel-club

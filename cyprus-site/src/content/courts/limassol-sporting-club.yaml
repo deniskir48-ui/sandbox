@@ -14,4 +14,23 @@ google:
   reviews: 23
   place_id: ChIJq3rcVlAy5xQRHdvDidagRbg
 data_source: Gemini по Google Картам и Playtomic, прислал владелец 14.12.2026
-verified_at: '2026-12-14'
+verified_at: '2026-12-23'
+playtomic: https://playtomic.com/clubs/sporting-club-lemesou
+summary: Спортивный клуб в центре Лимассола, работает больше 60 лет. Шесть грунтовых теннисных кортов и два падел-корта.
+prices:
+- when: Падел, любое время
+  when_en: Padel, any time
+  h1: 36
+price_source: padel-limassol.com
+amenities:
+- rent
+- changing
+- cafe
+notes:
+- Тренировки по теннису и паделу для детей с 5 лет и взрослых.
+- Для грунта нужна обувь с подходящей подошвой.
+- Цена – за падел. Про гостевую игру в теннис спросите в клубе.
+- По воскресеньям закрыто.
+sources:
+- https://padel-limassol.com/padel-prices-limassol
+- https://padelmesh.com/en/cy/limassol/clubs/limassol-sporting-club-tennis-academy
