@@ -8,7 +8,7 @@ address: "Tombs of the Kings Avenue, 8046 Paphos"
 ages: "4–18"
 language: "английский"
 programme: "британская программа, GCSE/IGCSE, A Level"
-fee: "начальная €5 850–7 155"
+fee: "€5 160–9 060"
 website: "https://aspireschool.ac.cy/"
 registered: true
 verified_at: 2026-11-29

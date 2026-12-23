@@ -18,7 +18,7 @@ The Greek primary school follows the Cypriot curriculum with English and French.
 
 Secondary school. The [2026/27 study guide](https://stmarys.ac.cy/index.php/el/eisagoge/odegos-spoudon) publishes €2,900 for Gymnasium, €3,000–3,200 for Lyceum, €110 registration, €20 for the parents' association, €10 optional insurance, with uniform and books separate. The difference is €400 per year in each year group.
 
-Greek primary school. [Kids.cy](https://kids.cy/en/organisations/agia-maria-private-primary-school) gives €2,600 per year.
+Greek primary school. [Kids.cy](https://kids.cy/en/organisations/agia-maria-private-primary-school) gives €2,600, but this is per term, not per year, as the [Ministry’s table](https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf) shows.
 
 ## Independent experience and results
 

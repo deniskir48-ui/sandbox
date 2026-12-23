@@ -3,15 +3,19 @@
  * Источник — src/content/schools/*.md: в шапке краткие данные для плитки (город, возраст, язык, программа, плата, сайт),
  * мнения (opinions: author — личное мнение автора City Compas, parents — мнение знакомых родителей), в тексте — полная карточка
  * из исследования владельца с ссылками на источники. Публикуются только status: published. Облик — как у статей (DEC-W51).
+ * Плата по классам, сборы, школьный день и даты экзаменов — src/data/school-facts.yaml (DEC-W133), по таблицам министерства.
  * Для превью в Claude весь каталог собирается в один файл: карточки школ открываются внутри страницы (#s-<slug>).
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { render, CSS as ART_CSS, pageKit } from './build-articles.mjs';
+import { SEC_CSS, sectionKit } from './sections.mjs';
 import { facets, facets as facetsRu, PROGRAMS, LANGS, PRICES } from './school-facets.mjs';
 
 const DIR = path.resolve('src/content/schools');
+const FACTS_FILE = path.resolve('src/data/school-facts.yaml');
+const MOEC = { fees: 'https://www.moec.gov.cy/idiotiki_ekpaidefsi/didaktra.html', exams: 'https://enimerosi.moec.gov.cy/archeia/1/ypp20850a' };
 // Гид — основной раздел сайта (DEC-W71, W72): /cyprus/guide/ — разделы, школы — категория «Образование → Частные школы».
 const HUB = '/cyprus/guide/', HUB_RU = HUB;
 // Превью в Claude: главная Гида и каталог школ — отдельные артефакты, ссылки между ними.
@@ -174,7 +178,61 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   const HUB = `${EN ? '/en' : ''}${HUB_RU}`, IDX = `${EN ? '/en' : ''}${IDX_RU}`;
   if (EN) { artifactOut = null; guideOut = null; }
   const list = loadSchools(lang);
-  const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS, lang });
+  const { fonts, shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css: CSS + SEC_CSS + `
+    .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .art .meta a { color: var(--patina); text-underline-offset: 3px; }
+    .sec[id] { scroll-margin-top: 80px; } .ptab.two td:first-child { width: 52%; } .ptab .ct th { padding-top: 18px; color: var(--text); font-size: 1rem; font-weight: 700; }
+    @media (max-width: 640px) { .ptab { font-size: .92rem; } .ptab th, .ptab td { padding-right: 8px; } }`, lang });
+  const kit = sectionKit(esc), section = (x) => kit.section(x).replace(/(€\d+) (?=\d{3}(?!\d))/g, '$1\u00a0');
+  const facts0 = yaml.load(fs.readFileSync(FACTS_FILE, 'utf8')), FX = facts0.items, lg = EN ? 'en' : 'ru';
+  for (const k of Object.keys(FX)) if (!list.some((s) => s.slug === k)) throw new Error(`school-facts.yaml: нет школы ${k}`);
+  const fx = (s, k) => FX[s.slug]?.[k]?.[lg];
+  const day = (iso) => { const x = new Date(iso); return EN ? x.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' }) : `${x.getUTCDate()} ${MON[x.getUTCMonth()]}`; };
+  // Блоки карточки: плата по классам, что ещё платить, полезно знать, экзамен в первый класс средней школы.
+  const extras = (s) => [
+    fx(s, 'fees') && section({ title: t('Плата по классам, 2026/27', 'Fees by year, 2026/27'), table: { rows: fx(s, 'fees') }, after: [fx(s, 'fee_note'), /month|term/.test(JSON.stringify(FX[s.slug].fees.en)) ? '' : t('За учебный год.', 'Per school year.')].filter(Boolean).join(' ') || undefined }).replace('class="ptab"', 'class="ptab two"'),
+    fx(s, 'extra') && section({ title: t('Что ещё придётся платить', 'What else you pay'), table: { rows: fx(s, 'extra') } }).replace('class="ptab"', 'class="ptab two"'),
+    (fx(s, 'good') || FX[s.slug]?.exam) && section({ title: t('Полезно знать', 'Good to know'), list: [
+      ...(FX[s.slug].exam ? [EN ? `Entrance exams for the first secondary year: ${FX[s.slug].exam.map(day).join(' and ')} 2027, for the 2027/28 school year.` : `Вступительные в первый класс средней школы: ${FX[s.slug].exam.map(day).join(' и ')} 2027 года, на 2027/28 учебный год.`] : []), ...(fx(s, 'good') || [])] }),
+    fx(s, 'fees') && `<p class="meta">${EN ? `Fees and charges are from the <a href="${MOEC.fees}" target="_blank" rel="noopener">Ministry of Education tables</a> and school websites, checked on ${dateL(facts0.checked)}.` : `Плата и сборы – по <a href="${MOEC.fees}" target="_blank" rel="noopener">таблицам Министерства образования</a> и сайтам школ, проверено ${dateL(facts0.checked)}.`}</p>`,
+  ].filter(Boolean).join('\n    ');
+  // Сравнение для страницы раздела и страниц городов (pre — город): плата, экзамены, сборы, выбор.
+  const money2 = ([a, b], m) => { const f = (n) => n.toLocaleString('en-US').replace(/,/g, EN ? ',' : '\u00a0'); return `€${f(a)}${b !== a ? `–${f(b)}` : ''}${m ? t(' в месяц', ' a month') : ''}`; };
+  const short = (s) => s.name.replace(/ \(.*\)$/, '');
+  const compare = (pre) => {
+    const inC = (s) => !pre || CITY_SLUG[s.city] === pre, link = (s, tx) => `[${tx || short(s)}](${IDX}${s.slug}/)`, by = (slug, tx) => { const s = list.find((x) => x.slug === slug); if (!s) throw new Error(`нет школы ${slug}`); return link(s, tx || `${short(s)}`); };
+    const yearly = (s) => { const c = FX[s.slug].cmp, k = c.u ? 10 : 1; return c.p ? c.p[0] * k : c.s[0] * k * 0.8; };
+    const withFee = list.filter((s) => inC(s) && FX[s.slug]?.cmp);
+    const cityRows = CITIES.map((c) => [c, withFee.filter((s) => s.city === c).sort((a, b) => yearly(a) - yearly(b))]).filter(([, x]) => x.length);
+    const rowsOf = (x) => x.map((s) => { const c = FX[s.slug].cmp; return [link(s), c.p ? money2(c.p, c.u) : '–', c.s ? money2(c.s, c.u === 'm') : '–']; });
+    const feeSec = section({ title: t('Сколько стоят школы', 'What schools cost'), text: t('Плата за 2026/27 учебный год по таблицам Министерства образования, внутри города от дешёвой начальной к дорогой. Регистрация, форма, книги и автобус обычно сверху.', 'Fees for the 2026/27 school year from Ministry of Education tables, from the lowest primary fee to the highest within each city. Registration, uniform, books and the bus usually come on top.'),
+      table: { head: [t('Школа', 'School'), t('Начальная', 'Primary'), t('Средняя', 'Secondary')], rows: cityRows.flatMap(([c, x]) => [...(cityRows.length > 1 ? [[`@@${cityL(c)}`, '', '']] : []), ...rowsOf(x)]) } })
+      .replace(/<tr><td>@@([^<]+)<\/td><td><\/td><td><\/td><\/tr>/g, '<tr class="ct"><th colspan="3" scope="colgroup">$1</th></tr>');
+    const dates = {}; for (const s of list.filter(inC)) for (const d of FX[s.slug]?.exam ?? []) (dates[d] ??= []).push(s);
+    const examSec = Object.keys(dates).length ? section({ title: t('Вступительные экзамены 2027', 'Entrance exams 2027'), text: t(`В первый класс средней школы на 2027/28 учебный год. Даты утвердило [министерство](${MOEC.exams}). Зачисление 17–19 марта, регистрация на экзамен закрывается раньше: уточните в школе.`, `For the first secondary year, 2027/28. Dates are set by the [Ministry](${MOEC.exams}). Enrolment is on 17–19 March; exam registration closes earlier, so check with the school.`),
+      table: { rows: Object.keys(dates).sort().map((d) => [day(d).replace(' ', '\u00a0'), dates[d].map((s) => link(s)).join(', ')]) } }) : '';
+    if (pre) return { feeSec, examSec, rest: '' };
+    const rest = section({ title: t('Что платят сверх обучения', 'What you pay on top of tuition'), list: EN ? [
+      'Registration or application: usually €150–750, sometimes every year.', 'A deposit or holding fee: €400–2,000. Some schools refund it, others count it towards the fee, and some keep it.', 'Books and uniform: about €400–1,000 a year.', 'Bus: €750–900 a year or €90–160 a month.', 'Lunch: about €100 a month.',
+      'Leaving early: many contracts charge the full year or the next term. Read this clause before signing.'] : [
+      'Регистрация или заявка: обычно €150–750, иногда каждый год.', 'Депозит или бронь места: €400–2 000. Одни школы его возвращают, другие засчитывают в плату, третьи оставляют себе.', 'Книги и форма: примерно €400–1 000 в год.', 'Автобус: €750–900 в год или €90–160 в месяц.', 'Обеды: около €100 в месяц.',
+      'Уход раньше срока: по многим договорам платят весь год или следующий триместр. Прочитайте этот пункт до подписи.'] })
+      + section({ title: t('Как выбрать', 'How to choose'), list: EN ? [
+      `Your child does not speak English: ${by('ican-school')} accepts any level; ${by('morfosis-limassol')} and ${by('pupils-of-pythagoras')} teach in Russian, and ${by('trinity-private-school')} has a Russian-English stream.`,
+      `IB: ${by('island-private-school')}, ${by('pascal-lemesos')}, ${by('aisc')}, ${by('the-junior-and-senior-school')}, ${by('lumio-private-school')}, ${by('trinity-private-school')}.`,
+      `A full day until 18:00: ${by('ican-school')}, ${by('island-private-school')}. After-school care until 18:00 at ${by('american-academy-limassol')} primary.`,
+      `Moving with a teenager: ${by('ims-private-school')} takes pupils from 14. ${by('grammar-school-limassol')} does not accept new pupils into secondary Classes 5 and 7, and ${by('st-marys-school-limassol')} takes them only into the first secondary year.`,
+      `Boarding: ${by('american-academy-limassol')}, ${by('island-private-school')}, ${by('pascal-lefkosia')}, ${by('isn-international-school-of-nicosia')}, ${by('xenion')}.`,
+      `French: ${by('lycee-franco-chypriote-nicosia')}. Montessori: ${by('aclm-montessori-campus-larnaca')}, ${by('morningside-montessori')}, ${by('island-private-school')}.`] : [
+      `Ребёнок не говорит по-английски: ${by('ican-school')} берёт с любым уровнем, ${by('morfosis-limassol')} и ${by('pupils-of-pythagoras')} учат на русском, у ${by('trinity-private-school')} есть русско-английский поток.`,
+      `IB: ${by('island-private-school')}, ${by('pascal-lemesos')}, ${by('aisc')}, ${by('the-junior-and-senior-school')}, ${by('lumio-private-school')}, ${by('trinity-private-school')}.`,
+      `Полный день до 18:00: ${by('ican-school')}, ${by('island-private-school')}. Продлёнка до 18:00 в начальной ${by('american-academy-limassol')}.`,
+      `Переезд с подростком: ${by('ims-private-school')} берёт с 14 лет. ${by('grammar-school-limassol')} не принимает новых в 5 и 7 классы средней, а ${by('st-marys-school-limassol')} берёт в среднюю только с первого класса.`,
+      `Пансион: ${by('american-academy-limassol')}, ${by('island-private-school')}, ${by('pascal-lefkosia')}, ${by('isn-international-school-of-nicosia')}, ${by('xenion')}.`,
+      `Французский: ${by('lycee-franco-chypriote-nicosia')}. Монтессори: ${by('aclm-montessori-campus-larnaca')}, ${by('morningside-montessori')}, ${by('island-private-school')}.`] });
+    return { feeSec, examSec, rest };
+  };
+  const compareHtml = (pre) => { const c = compare(pre), id = (h, i) => h.replace('<section class="sec">', `<section class="sec" id="${i}">`); return `${id(c.feeSec, 'fees')}${id(c.examSec, 'exams')}${id(c.rest, 'extra')}`; };
+  const jump = `<p class="jump"><a href="#fees">${t('Сколько стоят школы', 'What schools cost')}</a> · <a href="#exams">${t('Экзамены 2027', 'Entrance exams 2027')}</a> · <a href="#extra">${t('Сборы и как выбрать', 'Extra charges and how to choose')}</a></p>`;
   const facets = (x) => facetsRu(x._ru ?? x), ru = (x) => x._ru ?? x;
   const cityL = (c) => (EN ? CITY_EN[c] : c);
   const ages = (a) => (/\d$/.test(a) ? `${a} ${t('лет', 'years')}` : a);
@@ -245,9 +303,11 @@ export function buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     <p class="crumb"><a href="${artifact ? GUIDE_ART + NEWTAB : HUB}">${t('Гид', 'Guide')}</a> · <a href="${artifact ? '#' : IDX}">${t('Частные школы', 'Private schools')}</a> · <a href="${artifact ? `#city-${CITY_SLUG[s.city]}` : (counts[s.city] >= 3 ? `${IDX}${CITY_SLUG[s.city]}/` : `${IDX}?city=${CITY_SLUG[s.city]}`)}">${esc(cityL(s.city))}</a></p>
     <div class="h1w">${logo(s, artifact, 56)}<h1>${esc(s.name)}</h1></div>
     ${s.registered === false ? `<p class="note">${esc(s.status_note || t('Нет в реестре частных школ Минобразования', 'Not in the Ministry of Education register of private schools'))}. ${t('Прежде чем записывать ребёнка, уточните, какой документ об образовании выдаёт эта организация.', 'Before enrolling your child, check which education certificate this organisation issues.')}</p>` : ''}
+    ${fx(s, 'summary') ? `<p class="lead">${esc(fx(s, 'summary'))}</p>` : ''}
     ${facts(s)}
     <div class="acts">${maps(s)}</div>
     ${opinions(s)}
+    ${extras(s)}
     <div class="body">
 ${render(s.body)}
     </div>
@@ -331,11 +391,13 @@ ${render(s.body)}
   ${si.top}
   <main class="sch">
     ${intro(false, h1)}
+    ${pre ? jump.replace(/ · <a href="#extra">.*?<\/a>/, '') : jump}
     ${chips}
     ${sels}
     <ul class="slist">${list.map((s) => tile(s, `${IDX}${s.slug}/`)).join('')}
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких школ в каталоге нет — попробуйте убрать один из фильтров.', 'No schools match. Try removing one of the filters.')}</p>
+    ${compareHtml(pre)}
     ${howto}
     <p class="cities">${t('Частные школы по городам', 'Private schools by city')}: ${CITIES.filter((c) => counts[c] >= 3).map((c) => `<a href="${IDX}${CITY_SLUG[c]}/">${esc(cityL(c))}</a>`).join(' · ')}</p>
   </main>
@@ -402,7 +464,7 @@ ${filterJs(false, pre)}
       address: { '@type': 'PostalAddress', streetAddress: first(s.address) || undefined, addressLocality: s.area, addressCountry: 'CY' }, ...(s.phone?.match(/\+357[\d ]+/) ? { telephone: s.phone.match(/\+357[\d ]+/)[0].trim() } : {}) };
     // Русское написание названия (name_ru) — только в title и description для поиска («тринити школа»), на странице не показывается (DEC-W107).
     const nm = s.name_ru ? `${s.name} (${s.name_ru})` : s.name;
-    const description = (EN ? `${nm}: ${[s.ages && ages(s.ages), s.language, s.programme].filter(Boolean).join(', ')}. 2026/27 fees, admission, reviews and sources.`
+    const description = fx(s, 'summary') ? kit.metaDesc(nm, fx(s, 'summary')) : (EN ? `${nm}: ${[s.ages && ages(s.ages), s.language, s.programme].filter(Boolean).join(', ')}. 2026/27 fees, admission, reviews and sources.`
       : `${nm}: ${[s.ages && `${s.ages}${/\d$/.test(s.ages) ? ' лет' : ''}`, s.language, s.programme].filter(Boolean).join(', ')}. Плата 2026/27, поступление, отзывы и источники.`).slice(0, 200);
     const page = `${head({ title: EN ? `${nm}: private school in ${cityL(s.city)}` : `${nm}: частная школа ${CITY_IN[s.city]}`, description, url, image: `${SITE_URL}${IDX_RU}og.png`, type: 'website', ld: [ld, crumbsLd([[t('Гид', 'Guide'), `${SITE_URL}${HUB}`], [t('Частные школы', 'Private schools'), idxUrl], [s.name, url]])] })}
 <div class="wrap">

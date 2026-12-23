@@ -34,7 +34,7 @@ A secondary school in the [Ministry register](https://archeia.moec.gov.cy/mc/360
 
 ### Fees 2026/27
 
-The [published breakdown](https://privateschools.cy/schools/the-learning-centre-tlc-peyia) gives €7,318 for the first two years of the secondary stage, €7,822 for the third, €8,714 for the fourth and €9,238 for the two Sixth Form years. The fifth year of the secondary stage is missing from this table. Registration and a deposit are compulsory after an application is accepted, and the [school states the amounts](https://tlccyprus.com/admissions/admissions-and-fees/) on admission.
+The [published breakdown](https://privateschools.cy/schools/the-learning-centre-tlc-peyia) gives €7,318 for the first two years of the secondary stage, €7,822 for the third, €8,714 for the fourth and fifth, and €9,238 for the two Sixth Form years. Registration and a deposit are compulsory after an application is accepted, and the [school states the amounts](https://tlccyprus.com/admissions/admissions-and-fees/) on admission.
 
 ### Admission and support
 

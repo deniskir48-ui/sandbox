@@ -12,4 +12,4 @@ Makedonias 90, 2238. A private primary school [in the register](https://archeia.
 
 ## Fees
 
-[Doris](https://www.doris.school/schools/cyprus/morningside-montessori-elementary/parent-experience) gives a guide figure of €6,100–6,200. The [parents' association](https://www.morningsidemontessori.com.cy/en/parents) describes an annual contribution of €40 per family. Class size, finishing time, and the cost of after-school care, materials and trips should be checked for the relevant group.
+The [parents' association](https://www.morningsidemontessori.com.cy/en/parents) describes an annual contribution of €40 per family. Class size, finishing time, and the cost of after-school care, materials and trips should be checked for the relevant group.

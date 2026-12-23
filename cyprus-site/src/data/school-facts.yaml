@@ -1,0 +1,2622 @@
+# Частные школы: плата по классам, сборы, день и экзамены (DEC-W133). Плата — таблицы Министерства образования на 2026/27 (sch.cy/mc/698/…), сборы и быт — таблицы и сайты школ;
+# экзамены — календарь министерства от 18.11.2026 (enimerosi.moec.gov.cy/archeia/1/ypp20850a). cmp — диапазоны для сравнения (u: m — в месяц, mp — начальная в месяц).
+checked: "2026-12-23"
+items:
+  aclm-montessori-campus-larnaca:
+    summary:
+      ru: Монтессори на английском для детей 3–12 лет. Одна цена на все начальные классы.
+      en: Montessori in English for ages 3–12. One fee for all primary years.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 600
+      - - Начальная, 1–6 классы
+        - €6 400
+      en:
+      - - Kindergarten
+        - €4,600
+      - - Primary, Years 1–6
+        - €6,400
+    extra:
+      ru:
+      - - Регистрация
+        - €300
+      - - Поездки
+        - €200
+      en:
+      - - Registration
+        - €300
+      - - Trips
+        - €200
+    good:
+      ru:
+      - Можно выбрать до 13:00, до 14:00 с обедом или до 16:00. Детский сад до 16:00 стоит €5 800.
+      en:
+      - Choose until 13:00, until 14:00 with lunch or until 16:00. Kindergarten until 16:00 costs €5,800.
+    cmp:
+      p:
+      - 6400
+      - 6400
+  aisc:
+    summary:
+      ru: Американская программа в Никосии. В старших классах можно выбрать американский диплом или IB.
+      en: An American curriculum in Nicosia. In the final years pupils choose the US diploma or IB.
+    fees:
+      ru:
+      - - Детский сад
+        - €7 350
+      - - Начальная, 1–5 классы
+        - €10 000
+      - - Начальная, 6 класс
+        - €11 000
+      - - Средняя, 1–2 классы
+        - €12 650
+      - - Средняя, 3–4 классы
+        - €14 850
+      - - Средняя, 5–6 классы
+        - €16 650
+      en:
+      - - Kindergarten
+        - €7,350
+      - - Primary, Years 1–5
+        - €10,000
+      - - Primary, Year 6
+        - €11,000
+      - - Secondary, Years 1–2
+        - €12,650
+      - - Secondary, Years 3–4
+        - €14,850
+      - - Secondary, Years 5–6
+        - €16,650
+    fee_note:
+      ru: В суммах средней школы уже учтены ежегодные сборы €1 650. В начальной они добавляются к плате.
+      en: Secondary amounts already include annual charges of €1,650. In primary they are added to the fee.
+    extra:
+      ru:
+      - - Заявка
+        - €250
+      - - Регистрация
+        - €500
+      - - Сбор на развитие
+        - €1 500 один раз, со 2 класса; €1 400 в год
+      - - Технологический сбор
+        - €250 в год
+      en:
+      - - Application
+        - €250
+      - - Registration
+        - €500
+      - - Development fee
+        - €1,500 one-off from Grade 2; €1,400 a year
+      - - Technology fee
+        - €250 a year
+    cmp:
+      p:
+      - 10000
+      - 11000
+      s:
+      - 12650
+      - 16650
+  american-academy-larnaca:
+    summary:
+      ru: Некоммерческая школа с английским и греческим направлениями. Есть стипендии и скидки по нуждаемости.
+      en: A non-profit school with English and Greek streams. Scholarships and bursaries are available.
+    fees:
+      ru:
+      - - Дошкольные группы
+        - €4 130–5 210
+      - - Начальная, 1 класс
+        - €5 730
+      - - Начальная, 2 класс
+        - €5 970
+      - - Начальная, 3 класс
+        - €6 110
+      - - Начальная, 4 класс
+        - €6 100
+      - - Начальная, 5–6 классы
+        - €5 940
+      - - Средняя, 1 класс
+        - €7 220
+      - - Средняя, 2 класс
+        - €7 030
+      - - Средняя, 3 класс
+        - €7 330
+      - - Средняя, 4 класс
+        - €7 450
+      - - Средняя, 5 класс
+        - €7 440
+      - - Средняя, 6 класс
+        - €7 450
+      - - Средняя, 7 класс
+        - €7 470
+      en:
+      - - Pre-school groups
+        - €4,130–5,210
+      - - Primary, Year 1
+        - €5,730
+      - - Primary, Year 2
+        - €5,970
+      - - Primary, Year 3
+        - €6,110
+      - - Primary, Year 4
+        - €6,100
+      - - Primary, Years 5–6
+        - €5,940
+      - - Secondary, Year 1
+        - €7,220
+      - - Secondary, Year 2
+        - €7,030
+      - - Secondary, Year 3
+        - €7,330
+      - - Secondary, Year 4
+        - €7,450
+      - - Secondary, Year 5
+        - €7,440
+      - - Secondary, Year 6
+        - €7,450
+      - - Secondary, Year 7
+        - €7,470
+    extra:
+      ru:
+      - - Вступительный тест
+        - €75, в другие классы средней €100
+      - - Регистрация
+        - €150–200
+      - - Книги
+        - €250
+      - - Форма
+        - €250
+      - - Поездки
+        - €310
+      - - Родительский комитет
+        - €30
+      en:
+      - - Entrance test
+        - €75, for other secondary years €100
+      - - Registration
+        - €150–200
+      - - Books
+        - €250
+      - - Uniform
+        - €250
+      - - Trips
+        - €310
+      - - Parents’ association
+        - €30
+    good:
+      ru:
+      - 'Начальная школа: с 7:30 до 13:15.'
+      - В 2, 3, 4 и 6 классы средней школы экзамены 18 июня 2027 года.
+      en:
+      - 'Junior School: 7:30 to 13:15.'
+      - Placement exams for secondary Years 2, 3, 4 and 6 are on 18 June 2027.
+    cmp:
+      p:
+      - 5730
+      - 6110
+      s:
+      - 7030
+      - 7470
+    exam:
+    - '2027-03-06'
+  american-academy-limassol:
+    summary:
+      ru: 'Три школы под одним именем: начальная на английском и две средние, английская и греческая. Греческая дешевле. Есть пансион.'
+      en: 'Three schools under one name: an English primary and two secondary schools, English and Greek. The Greek one costs less. Boarding is available.'
+    fees:
+      ru:
+      - - Детский сад
+        - €5 250
+      - - Подготовительный класс
+        - €5 550
+      - - Начальная, 1–2 классы
+        - €6 570
+      - - Начальная, 3–4 классы
+        - €6 798
+      - - Начальная, 5–6 классы
+        - €6 960
+      - - Англоязычная средняя, 1 класс
+        - €7 230
+      - - Англоязычная средняя, 2 класс
+        - €7 920
+      - - Англоязычная средняя, 3 класс
+        - €8 550
+      - - Англоязычная средняя, 4–5 классы
+        - €9 150
+      - - Англоязычная средняя, 6–7 классы
+        - €9 750
+      - - Грекоязычная средняя, 1 класс
+        - €5 895
+      - - Грекоязычная средняя, 2 класс
+        - €6 060
+      - - Грекоязычная средняя, 3 класс
+        - €6 390
+      - - Грекоязычная средняя, 4 класс
+        - €6 615
+      - - Грекоязычная средняя, 5 класс
+        - €6 810
+      - - Грекоязычная средняя, 6 класс
+        - €6 990
+      en:
+      - - Kindergarten
+        - €5,250
+      - - Reception
+        - €5,550
+      - - Primary, Years 1–2
+        - €6,570
+      - - Primary, Years 3–4
+        - €6,798
+      - - Primary, Years 5–6
+        - €6,960
+      - - English secondary, Year 1
+        - €7,230
+      - - English secondary, Year 2
+        - €7,920
+      - - English secondary, Year 3
+        - €8,550
+      - - English secondary, Years 4–5
+        - €9,150
+      - - English secondary, Years 6–7
+        - €9,750
+      - - Greek secondary, Year 1
+        - €5,895
+      - - Greek secondary, Year 2
+        - €6,060
+      - - Greek secondary, Year 3
+        - €6,390
+      - - Greek secondary, Year 4
+        - €6,615
+      - - Greek secondary, Year 5
+        - €6,810
+      - - Greek secondary, Year 6
+        - €6,990
+    extra:
+      ru:
+      - - Регистрация
+        - €500 новым, €250 в год остальным
+      - - Депозит
+        - €400, зачитывается в плату
+      - - Пансион
+        - €27 500–30 000 вместе с обучением
+      en:
+      - - Registration
+        - €500 for new pupils, €250 a year for others
+      - - Deposit
+        - €400, counted towards the fee
+      - - Boarding
+        - €27,500–30,000 including tuition
+    good:
+      ru:
+      - 'Начальная: 7:40–13:45, продлёнка до 18:00. Средняя: 7:40–14:00.'
+      - Мест в автобусе мало, питание оплачивают заранее.
+      - 'Лучшие на вступительном экзамене получают стипендию: первое место даёт 25% платы.'
+      en:
+      - 'Primary: 7:40–13:45, after-school care until 18:00. Secondary: 7:40–14:00.'
+      - Bus places are limited; meals are prepaid.
+      - 'Top results in the entrance exam earn a scholarship: first place covers 25% of the fee.'
+    cmp:
+      p:
+      - 6570
+      - 6960
+      s:
+      - 5895
+      - 9750
+    exam:
+    - '2027-03-06'
+  american-academy-nicosia:
+    summary:
+      ru: Британская программа с христианскими занятиями. Начальная школа здесь одна из самых доступных среди англоязычных в Никосии.
+      en: A British curriculum with Christian content. One of the more affordable English-language primaries in Nicosia.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 400
+      - - Начальная, 1–6 классы
+        - €5 900
+      - - Средняя, 1 класс
+        - €6 500
+      - - Средняя, 2 класс
+        - €6 600
+      - - Средняя, 3 класс
+        - €7 000
+      - - Средняя, 4 класс
+        - €7 550
+      - - Средняя, 5 класс
+        - €7 800
+      - - Средняя, 6 класс
+        - €8 050
+      - - Средняя, 7 класс
+        - €8 300
+      en:
+      - - Kindergarten
+        - €4,400
+      - - Primary, Years 1–6
+        - €5,900
+      - - Secondary, Year 1
+        - €6,500
+      - - Secondary, Year 2
+        - €6,600
+      - - Secondary, Year 3
+        - €7,000
+      - - Secondary, Year 4
+        - €7,550
+      - - Secondary, Year 5
+        - €7,800
+      - - Secondary, Year 6
+        - €8,050
+      - - Secondary, Year 7
+        - €8,300
+    extra:
+      ru:
+      - - Регистрация
+        - €100 в саду
+      - - Другие сборы
+        - €150 в начальной
+      en:
+      - - Registration
+        - €100 in kindergarten
+      - - Other charges
+        - €150 in primary
+    good:
+      ru:
+      - В старшие классы возможны тесты по предметам, носителям греческого нужен ещё и греческий.
+      en:
+      - Subject tests are possible for senior classes; Greek speakers also sit a Greek test.
+    cmp:
+      p:
+      - 5900
+      - 5900
+      s:
+      - 6500
+      - 8300
+    exam:
+    - '2027-03-02'
+  aspire-private-british-school:
+    summary:
+      ru: Британская школа в Пафосе от подготовительного класса до A Level.
+      en: A British school in Paphos from reception to A Level.
+    fees:
+      ru:
+      - - Детский сад
+        - €5 160
+      - - Подготовительный класс
+        - €5 400
+      - - Начальная, 1 класс
+        - €5 850
+      - - Начальная, 2 класс
+        - €6 225
+      - - Начальная, 3 класс
+        - €6 600
+      - - Начальная, 4 класс
+        - €6 750
+      - - Начальная, 5 класс
+        - €6 960
+      - - Начальная, 6 класс
+        - €7 155
+      - - Средняя, 1 класс
+        - €7 350
+      - - Средняя, 2 класс
+        - €7 710
+      - - Средняя, 3 класс
+        - €8 055
+      - - Средняя, 4–5 классы
+        - €8 610
+      - - Средняя, 6–7 классы
+        - €9 060
+      en:
+      - - Kindergarten
+        - €5,160
+      - - Reception
+        - €5,400
+      - - Primary, Year 1
+        - €5,850
+      - - Primary, Year 2
+        - €6,225
+      - - Primary, Year 3
+        - €6,600
+      - - Primary, Year 4
+        - €6,750
+      - - Primary, Year 5
+        - €6,960
+      - - Primary, Year 6
+        - €7,155
+      - - Secondary, Year 1
+        - €7,350
+      - - Secondary, Year 2
+        - €7,710
+      - - Secondary, Year 3
+        - €8,055
+      - - Secondary, Years 4–5
+        - €8,610
+      - - Secondary, Years 6–7
+        - €9,060
+    extra:
+      ru:
+      - - Вступительный тест
+        - €50 в 1–2 классы, €100 в 3–6
+      - - Регистрация
+        - €150
+      - - Книги
+        - €100–200
+      en:
+      - - Entrance test
+        - €50 for Years 1–2, €100 for Years 3–6
+      - - Registration
+        - €150
+      - - Books
+        - €100–200
+    cmp:
+      p:
+      - 5850
+      - 7155
+      s:
+      - 7350
+      - 9060
+    exam:
+    - '2027-03-10'
+  english-school-nicosia:
+    summary:
+      ru: Только средняя школа с сильными результатами экзаменов. Основной приём один раз, в первый класс средней; мест для перевода мало.
+      en: Secondary only, with strong exam results. The main intake is once, into the first secondary year; transfer places are few.
+    fees:
+      ru:
+      - - Средняя, 1–7 классы
+        - €9 550
+      en:
+      - - Secondary, Years 1–7
+        - €9,550
+    extra:
+      ru:
+      - - Депозит
+        - €3 000 новым
+      en:
+      - - Deposit
+        - €3,000 for new pupils
+    good:
+      ru:
+      - Регистрация на экзамен с 1 по 22 февраля.
+      - Первое место на экзамене освобождает от платы за первый год, второе и третье дают 50%.
+      - Скидка 10% второму ребёнку и 50% третьему.
+      en:
+      - Exam registration runs from 1 to 22 February.
+      - First place in the exam covers 100% of the first-year fee; second and third cover 50%.
+      - A 10% discount for a second child and 50% for a third.
+    cmp:
+      s:
+      - 9550
+      - 9550
+    exam:
+    - '2027-02-27'
+  falcon-school:
+    summary:
+      ru: IB в средних классах при умеренной плате. Старшую программу IB школа ещё оформляет, уточните перед поступлением в 6–7 класс средней.
+      en: IB in the middle years at a moderate fee. The IB Diploma is still being authorised, so check before joining the last two secondary years.
+    fees:
+      ru:
+      - - Детский сад
+        - €5 350
+      - - Начальная, 1–2 классы
+        - €6 950
+      - - Начальная, 3–4 классы
+        - €7 250
+      - - Начальная, 5–6 классы
+        - €7 550
+      - - Средняя, 1–3 классы
+        - €8 400
+      - - Средняя, 4–5 классы
+        - €8 600
+      - - Средняя, 6–7 классы
+        - €8 800
+      en:
+      - - Kindergarten
+        - €5,350
+      - - Primary, Years 1–2
+        - €6,950
+      - - Primary, Years 3–4
+        - €7,250
+      - - Primary, Years 5–6
+        - €7,550
+      - - Secondary, Years 1–3
+        - €8,400
+      - - Secondary, Years 4–5
+        - €8,600
+      - - Secondary, Years 6–7
+        - €8,800
+    extra:
+      ru:
+      - - Вступительный тест
+        - €50–150
+      - - Регистрация
+        - €500
+      - - Депозит
+        - €500, возвратный
+      en:
+      - - Entrance test
+        - €50–150
+      - - Registration
+        - €500
+      - - Deposit
+        - €500, refundable
+    good:
+      ru:
+      - Скидка €1 000 второму ребёнку и €1 500 третьему.
+      en:
+      - A discount of €1,000 for a second child and €1,500 for a third.
+    cmp:
+      p:
+      - 6950
+      - 7550
+      s:
+      - 8400
+      - 8800
+    exam:
+    - '2027-03-11'
+  foleys-school:
+    summary:
+      ru: Большая британская школа в Лимассоле до A Level. Одна из самых дорогих в городе после международных.
+      en: A large British school in Limassol up to A Level. Among the pricier ones in town after the international schools.
+    fees:
+      ru:
+      - - Детский сад
+        - €7 500
+      - - Начальная, 1–2 классы
+        - €8 400
+      - - Начальная, 3–5 классы
+        - €9 300
+      - - Начальная, 6 класс
+        - €10 200
+      - - Средняя, 1–3 классы
+        - €11 700
+      - - Средняя, 4–7 классы
+        - €12 600
+      en:
+      - - Kindergarten
+        - €7,500
+      - - Primary, Years 1–2
+        - €8,400
+      - - Primary, Years 3–5
+        - €9,300
+      - - Primary, Year 6
+        - €10,200
+      - - Secondary, Years 1–3
+        - €11,700
+      - - Secondary, Years 4–7
+        - €12,600
+    extra:
+      ru:
+      - - Депозит
+        - €1 800, возвратный
+      - - Форма
+        - €300–450
+      - - Книги
+        - €250–650
+      - - Автобус
+        - €90–160 в месяц
+      - - Планшет или ноутбук
+        - €300–700
+      en:
+      - - Deposit
+        - €1,800, refundable
+      - - Uniform
+        - €300–450
+      - - Books
+        - €250–650
+      - - Bus
+        - €90–160 a month
+      - - Tablet or laptop
+        - €300–700
+    good:
+      ru:
+      - Есть столовая с горячей едой.
+      - В предпоследний год IGCSE (Year 11) новых учеников обычно не берут.
+      en:
+      - There is a canteen with hot meals.
+      - New pupils are not usually accepted into Year 11, the final IGCSE year.
+    cmp:
+      p:
+      - 8400
+      - 10200
+      s:
+      - 11700
+      - 12600
+    exam:
+    - '2027-03-02'
+  forum-private-greek-school:
+    summary:
+      ru: Греческая средняя школа под Никосией. Готовит к кипрским выпускным экзаменам, дополнительно к IGCSE и A Level.
+      en: A Greek-language secondary school near Nicosia. Prepares for the Cypriot final exams, with IGCSE and A Level as extras.
+    fees:
+      ru:
+      - - Средняя, 1 класс
+        - €8 350
+      - - Средняя, 2 класс
+        - €8 250
+      - - Средняя, 3 класс
+        - €7 850
+      - - Средняя, 4 класс
+        - €8 850
+      - - Средняя, 5–6 классы
+        - €8 400
+      en:
+      - - Secondary, Year 1
+        - €8,350
+      - - Secondary, Year 2
+        - €8,250
+      - - Secondary, Year 3
+        - €7,850
+      - - Secondary, Year 4
+        - €8,850
+      - - Secondary, Years 5–6
+        - €8,400
+    cmp:
+      s:
+      - 7850
+      - 8850
+    exam:
+    - '2027-03-03'
+  gc-school-of-careers:
+    summary:
+      ru: Школа с отдельными греческой и английской ступенями. Английская начальная только открылась и пока набирает первый класс.
+      en: A school with separate Greek and English sections. The English primary has just opened and so far takes the first year only.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 800
+      - - Подготовительный класс
+        - €7 000
+      - - Начальная, 1–6 классы
+        - €7 400
+      - - Средняя, 1–7 классы
+        - €9 150
+      en:
+      - - Kindergarten
+        - €4,800
+      - - Reception
+        - €7,000
+      - - Primary, Years 1–6
+        - €7,400
+      - - Secondary, Years 1–7
+        - €9,150
+    extra:
+      ru:
+      - - Регистрация
+        - €150
+      - - Вступительный тест
+        - €120 в среднюю
+      - - Лабораторные
+        - €100–200
+      en:
+      - - Registration
+        - €150
+      - - Entrance test
+        - €120 for secondary
+      - - Science labs
+        - €100–200
+    good:
+      ru:
+      - Регистрация на экзамен с 8 по 26 февраля. Нужно набрать минимум 50% по математике и языку.
+      en:
+      - Exam registration runs from 8 to 26 February. You need at least 50% in maths and the language.
+    cmp:
+      p:
+      - 7400
+      - 7400
+      s:
+      - 9150
+      - 9150
+    exam:
+    - '2027-03-03'
+  golden-oak-private-school:
+    summary:
+      ru: Небольшая школа с Cambridge Primary. Средних классов пока нет, их обещают с 2029 года.
+      en: A small school with Cambridge Primary. There are no secondary years yet; they are planned from 2029.
+    fees:
+      ru:
+      - - Начальная, 1 класс
+        - €7 100
+      - - Начальная, 2 класс
+        - €7 300
+      - - Начальная, 3 класс
+        - €7 500
+      - - Начальная, 4–6 классы
+        - €7 700
+      en:
+      - - Primary, Year 1
+        - €7,100
+      - - Primary, Year 2
+        - €7,300
+      - - Primary, Year 3
+        - €7,500
+      - - Primary, Years 4–6
+        - €7,700
+    extra:
+      ru:
+      - - Регистрация
+        - €600 с учебниками, €500 в следующие годы
+      - - Депозит
+        - €1 000, зачитывается в плату
+      - - Обеды
+        - €100–130 в месяц
+      - - Продлёнка
+        - До 17:30, €150–200 в месяц
+      en:
+      - - Registration
+        - €600 including textbooks, €500 in later years
+      - - Deposit
+        - €1,000, counted towards the fee
+      - - Lunch
+        - €100–130 a month
+      - - After-school care
+        - Until 17:30, €150–200 a month
+    cmp:
+      p:
+      - 7100
+      - 7700
+  grammar-school-limassol:
+    summary:
+      ru: 'Плата зависит от паспорта: с кипрскими документами дешевле.'
+      en: 'Fees depend on your passport: families with Cypriot documents pay less.'
+    fees:
+      ru:
+      - - Детский сад
+        - €5 450
+      - - Начальная, 1–6 классы
+        - €6 600
+      - - Средняя, 1–2 классы
+        - €7 800
+      - - Средняя, 3 класс
+        - €8 000
+      - - Средняя, 4 класс
+        - €8 500
+      - - Средняя, 5 класс
+        - €8 900
+      - - Средняя, 6 класс
+        - €9 600
+      - - Средняя, 7 класс
+        - €9 800
+      en:
+      - - Kindergarten
+        - €5,450
+      - - Primary, Years 1–6
+        - €6,600
+      - - Secondary, Years 1–2
+        - €7,800
+      - - Secondary, Year 3
+        - €8,000
+      - - Secondary, Year 4
+        - €8,500
+      - - Secondary, Year 5
+        - €8,900
+      - - Secondary, Year 6
+        - €9,600
+      - - Secondary, Year 7
+        - €9,800
+    fee_note:
+      ru: Это тариф для детей с кипрским паспортом или ID. Без него начальная стоит €7 900, а в 4 классе средней выходит на €1 050 дороже.
+      en: This is the rate for children with a Cypriot ID or passport. Without one, primary costs €7,900 and secondary Class 4 is €1,050 more.
+    extra:
+      ru:
+      - - Регистрация
+        - €180 в год со страховкой
+      - - Книги и форма
+        - €500–1 000 в год
+      - - Лабораторные
+        - €170–340 в 6–7 классах
+      en:
+      - - Registration
+        - €180 a year with insurance
+      - - Books and uniform
+        - €500–1,000 a year
+      - - Science labs
+        - €170–340 in Classes 6–7
+    good:
+      ru:
+      - В 5 и 7 классы средней школы новых учеников не берут.
+      en:
+      - No new pupils are accepted into secondary Classes 5 and 7.
+    cmp:
+      p:
+      - 6600
+      - 6600
+      s:
+      - 7800
+      - 9800
+    exam:
+    - '2027-02-27'
+  grammar-school-nicosia:
+    summary:
+      ru: Английская школа на западе Никосии, одна цена на всю среднюю. Лучшим ученикам дают стипендии до 100% платы.
+      en: An English school in west Nicosia with one fee for all secondary years. Top pupils get scholarships of up to 100% of the fee.
+    fees:
+      ru:
+      - - Детский сад
+        - €6 630
+      - - Подготовительный класс
+        - €6 900
+      - - Начальная, 1–2 классы
+        - €6 950
+      - - Начальная, 3–4 классы
+        - €7 100
+      - - Начальная, 5–6 классы
+        - €7 350
+      - - Средняя, 1–7 классы
+        - €8 990
+      en:
+      - - Kindergarten
+        - €6,630
+      - - Reception
+        - €6,900
+      - - Primary, Years 1–2
+        - €6,950
+      - - Primary, Years 3–4
+        - €7,100
+      - - Primary, Years 5–6
+        - €7,350
+      - - Secondary, Years 1–7
+        - €8,990
+    extra:
+      ru:
+      - - Регистрация
+        - €280 в начальной, €320 в средней, каждый год
+      - - Вступительный тест
+        - €100–130
+      - - Книги и форма
+        - €500
+      - - Автобус
+        - €890 в год
+      en:
+      - - Registration
+        - €280 in primary, €320 in secondary, every year
+      - - Entrance test
+        - €100–130
+      - - Books and uniform
+        - €500
+      - - Bus
+        - €890 a year
+    good:
+      ru:
+      - Продлёнка в начальной до 16:00.
+      - Регистрация на экзамен до 25 февраля, 13:00.
+      - За оплату года сразу скидка €400–550.
+      en:
+      - After-school care in primary until 16:00.
+      - Exam registration closes on 25 February at 13:00.
+      - Paying the year in full saves €400–550.
+    cmp:
+      p:
+      - 6950
+      - 7350
+      s:
+      - 8990
+      - 8990
+    exam:
+    - '2027-03-01'
+  heritage-private-school:
+    summary:
+      ru: 'Британская школа в Палодии для сильных учеников: в среднюю отбирают по экзаменам и собеседованию.'
+      en: 'A British school in Palodia for strong pupils: secondary entry is by exams and interview.'
+    fees:
+      ru:
+      - - Детский сад
+        - €7 020
+      - - Подготовительный класс
+        - €7 800
+      - - Начальная, 1–2 классы
+        - €8 400
+      - - Начальная, 3–4 классы
+        - €9 300
+      - - Начальная, 5–6 классы
+        - €10 200
+      - - Средняя, 1–3 классы
+        - €11 310
+      - - Средняя, 4–5 классы
+        - €12 000
+      - - Средняя, 6–7 классы
+        - €13 200
+      en:
+      - - Kindergarten
+        - €7,020
+      - - Reception
+        - €7,800
+      - - Primary, Years 1–2
+        - €8,400
+      - - Primary, Years 3–4
+        - €9,300
+      - - Primary, Years 5–6
+        - €10,200
+      - - Secondary, Years 1–3
+        - €11,310
+      - - Secondary, Years 4–5
+        - €12,000
+      - - Secondary, Years 6–7
+        - €13,200
+    extra:
+      ru:
+      - - Регистрация
+        - €320
+      - - Депозит
+        - €1 200, возвратный
+      - - Форма
+        - €350
+      - - Книги
+        - €150–350
+      - - Канцтовары
+        - €150
+      en:
+      - - Registration
+        - €320
+      - - Deposit
+        - €1,200, refundable
+      - - Uniform
+        - €350
+      - - Books
+        - €150–350
+      - - Stationery
+        - €150
+    good:
+      ru:
+      - Автобус возит детей старше шести лет.
+      - Ещё нужно купить iPad по требованиям школы.
+      en:
+      - The bus takes children over six.
+      - You also need to buy an iPad that meets the school’s requirements.
+    cmp:
+      p:
+      - 8400
+      - 10200
+      s:
+      - 11310
+      - 13200
+    exam:
+    - '2027-03-06'
+  ican-school:
+    summary:
+      ru: 'Подойдёт русскоязычным детям без английского: берут с любым уровнем, русский есть в расписании. День до 18:00 с едой.'
+      en: 'Suits children who do not speak English yet: any level is accepted, and Russian is on the timetable. The day runs until 18:00 with meals.'
+    fees:
+      ru:
+      - - Детский сад
+        - €1 000 в месяц
+      - - Начальная, 1–3 классы
+        - €1 200 в месяц
+      - - Начальная, 4–6 классы
+        - €1 395 в месяц
+      en:
+      - - Kindergarten
+        - €1,000 a month
+      - - Primary, Years 1–3
+        - €1,200 a month
+      - - Primary, Years 4–6
+        - €1,395 a month
+    extra:
+      ru:
+      - - Регистрация
+        - €320
+      - - Депозит
+        - €500, возвратный
+      - - Книги
+        - €150
+      - - Поездки
+        - €100
+      en:
+      - - Registration
+        - €320
+      - - Deposit
+        - €500, refundable
+      - - Books
+        - €150
+      - - Trips
+        - €100
+    good:
+      ru:
+      - Школа работает с 7:45 до 18:00, уроки начинаются в 8:30.
+      - Обед, полдник и часть кружков входят в плату.
+      en:
+      - The school is open from 7:45 to 18:00; lessons start at 8:30.
+      - Lunch, an afternoon snack and some clubs are included.
+    cmp:
+      p:
+      - 1200
+      - 1395
+      u: m
+  ims-private-school:
+    summary:
+      ru: Только три старших класса, с 14 лет. Удобно, если ребёнок переезжает подростком и нужны A Level.
+      en: The last three school years only, from age 14. Handy if your child moves as a teenager and needs A Levels.
+    fees:
+      ru:
+      - - Средняя, 4–6 классы
+        - €11 500
+      en:
+      - - Secondary, Years 4–6
+        - €11,500
+    good:
+      ru:
+      - В группах от 1 до 12 человек, в среднем шесть.
+      en:
+      - Groups have 1 to 12 pupils, six on average.
+    cmp:
+      s:
+      - 11500
+      - 11500
+  international-school-of-paphos:
+    summary:
+      ru: Британская школа в Пафосе с садом от 2,5 лет. С 2025 года принадлежит сети Globeducate.
+      en: A British school in Paphos with kindergarten from age 2.5. Part of the Globeducate group since 2025.
+    fees:
+      ru:
+      - - Детский сад
+        - €3 250
+      - - Подготовительные классы
+        - €4 815
+      - - Начальная, 1–2 классы
+        - €6 140
+      - - Начальная, 3–4 классы
+        - €7 340
+      - - Начальная, 5–6 классы
+        - €7 585
+      - - Средняя, 1–2 классы
+        - €8 320
+      - - Средняя, 3 класс
+        - €9 040
+      - - Средняя, 4–5 классы
+        - €9 525
+      - - Средняя, 6–7 классы
+        - €9 890
+      en:
+      - - Kindergarten
+        - €3,250
+      - - Pre-reception and Reception
+        - €4,815
+      - - Primary, Years 1–2
+        - €6,140
+      - - Primary, Years 3–4
+        - €7,340
+      - - Primary, Years 5–6
+        - €7,585
+      - - Secondary, Years 1–2
+        - €8,320
+      - - Secondary, Year 3
+        - €9,040
+      - - Secondary, Years 4–5
+        - €9,525
+      - - Secondary, Years 6–7
+        - €9,890
+    fee_note:
+      ru: В суммах средней школы уже есть ежегодный сбор €375.
+      en: Secondary amounts already include the €375 annual fee.
+    extra:
+      ru:
+      - - Вступительный тест
+        - €115
+      - - Регистрация
+        - €260, дальше €100 в год
+      - - Книги и годовой сбор
+        - €590 в начальной
+      - - Депозит
+        - €1 000, зачитывается в плату
+      en:
+      - - Entrance test
+        - €115
+      - - Registration
+        - €260, then €100 a year
+      - - Books and annual fee
+        - €590 in primary
+      - - Deposit
+        - €1,000, counted towards the fee
+    good:
+      ru:
+      - Кафетерий открыт с 7:00 до 14:30, горячие обеды с 12:00.
+      en:
+      - The cafeteria is open from 7:00 to 14:30, with hot meals from 12:00.
+    cmp:
+      p:
+      - 6140
+      - 7585
+      s:
+      - 8320
+      - 9890
+    exam:
+    - '2027-03-05'
+  island-private-school:
+    summary:
+      ru: 'Самый большой выбор программ в Лимассоле: IB, Монтессори и Вальдорф. И одна из самых высоких цен, даже со скидкой 30%.'
+      en: 'The widest choice of programmes in Limassol: IB, Montessori and Waldorf. Also one of the highest fees, even with the 30% discount.'
+    fees:
+      ru:
+      - - IB, детский сад
+        - €9 650
+      - - IB, 1–5 классы
+        - €12 500
+      - - IB, 6–8 классы
+        - €13 650
+      - - IB, 9–10 классы
+        - €16 000
+      - - IB, 11–12 классы
+        - €18 550
+      - - Монтессори, до 6 класса
+        - €9 650–13 650
+      - - Вальдорф, до 9 класса
+        - €6 990–16 000
+      en:
+      - - IB, kindergarten
+        - €9,650
+      - - IB, Grades 1–5
+        - €12,500
+      - - IB, Grades 6–8
+        - €13,650
+      - - IB, Grades 9–10
+        - €16,000
+      - - IB, Grades 11–12
+        - €18,550
+      - - Montessori, up to Grade 6
+        - €9,650–13,650
+      - - Waldorf, up to Grade 9
+        - €6,990–16,000
+    fee_note:
+      ru: Это цены со скидкой 30%, она действует до переезда в постоянный кампус. Без неё начальная IB стоит €17 860.
+      en: These prices include a 30% discount until the permanent campus opens. Without it, IB primary costs €17,860.
+    extra:
+      ru:
+      - - Заявка
+        - €100
+      - - Регистрация
+        - €750, дальше €500 в год
+      - - Депозит
+        - €1 500, возвратный
+      - - Поездки
+        - €50–200 в год
+      - - Пансион
+        - €6 600–28 600 дополнительно
+      en:
+      - - Application
+        - €100
+      - - Registration
+        - €750, then €500 a year
+      - - Deposit
+        - €1,500, refundable
+      - - Trips
+        - €50–200 a year
+      - - Boarding
+        - €6,600–28,600 on top of tuition
+    good:
+      ru:
+      - В IB и Монтессори полный день до 18:00 с кружками. Уроки с 8:20 до 14:30 в начальной и до 14:55 в средней.
+      - Обед и автобус за отдельную плату, по Лимассолу четыре маршрута.
+      - До 25 детей в классе. Формы нет.
+      - Скидка 5% второму ребёнку и 10% третьему.
+      en:
+      - IB and Montessori include the full day until 18:00 with clubs. Lessons run from 8:20 to 14:30 in primary and to 14:55 in secondary.
+      - Lunch and the bus cost extra; there are four routes in Limassol.
+      - Up to 25 children per class. No uniform.
+      - A 5% discount for a second child and 10% for a third.
+    cmp:
+      p:
+      - 12500
+      - 12500
+      s:
+      - 13650
+      - 18550
+    exam:
+    - '2027-02-27'
+    - '2027-03-06'
+  isn-international-school-of-nicosia:
+    summary:
+      ru: Британская школа с пансионом для старших классов.
+      en: A British school with boarding for the senior years.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 900
+      - - Подготовительный класс
+        - €5 150
+      - - Начальная, 1–2 классы
+        - €5 800
+      - - Начальная, 3 класс
+        - €6 200
+      - - Начальная, 4 класс
+        - €6 400
+      - - Начальная, 5 класс
+        - €6 700
+      - - Начальная, 6 класс
+        - €7 000
+      - - Средняя, 1–2 классы
+        - €9 050
+      - - Средняя, 3 класс
+        - €9 250
+      - - Средняя, 4 класс
+        - €9 550
+      - - Средняя, 5 класс
+        - €10 050
+      - - Средняя, 6 класс
+        - €10 550
+      - - Средняя, 7 класс
+        - €11 050
+      en:
+      - - Kindergarten
+        - €4,900
+      - - Reception
+        - €5,150
+      - - Primary, Years 1–2
+        - €5,800
+      - - Primary, Year 3
+        - €6,200
+      - - Primary, Year 4
+        - €6,400
+      - - Primary, Year 5
+        - €6,700
+      - - Primary, Year 6
+        - €7,000
+      - - Secondary, Years 1–2
+        - €9,050
+      - - Secondary, Year 3
+        - €9,250
+      - - Secondary, Year 4
+        - €9,550
+      - - Secondary, Year 5
+        - €10,050
+      - - Secondary, Year 6
+        - €10,550
+      - - Secondary, Year 7
+        - €11,050
+    fee_note:
+      ru: 'На сайте школы средняя дешевле: €7 900–9 900. Попросите письменный расчёт.'
+      en: 'The school’s website gives lower secondary fees: €7,900–9,900. Ask for a written quote.'
+    extra:
+      ru:
+      - - Регистрация
+        - €200 в год
+      - - Поездки
+        - До €350 в год
+      - - Бронь места
+        - €600, зачитывается в плату
+      - - Продлёнка
+        - До 16:30, €80 в месяц
+      - - Пансион
+        - €24 000–26 000 в год
+      en:
+      - - Registration
+        - €200 a year
+      - - Trips
+        - Up to €350 a year
+      - - Holding a place
+        - €600, counted towards the fee
+      - - After-school care
+        - Until 16:30, €80 a month
+      - - Boarding
+        - €24,000–26,000 a year
+    cmp:
+      p:
+      - 5800
+      - 7000
+      s:
+      - 9050
+      - 11050
+    exam:
+    - '2027-03-03'
+    - '2027-03-06'
+  kasa-high-school:
+    summary:
+      ru: Три старших класса на английском, много иностранных учеников. Выдаёт школьный аттестат.
+      en: The last three school years in English, with many international pupils. Awards a school leaving certificate.
+    fees:
+      ru:
+      - - Средняя, 4–6 классы
+        - €8 000
+      en:
+      - - Secondary, Years 4–6
+        - €8,000
+    extra:
+      ru:
+      - - Заявка
+        - €180–200
+      - - Регистрация
+        - €50
+      - - Страховка
+        - €170 в год
+      en:
+      - - Application
+        - €180–200
+      - - Registration
+        - €50
+      - - Insurance
+        - €170 a year
+    cmp:
+      s:
+      - 8000
+      - 8000
+  lighthouse-private-school:
+    summary:
+      ru: 'Маленькие классы и обучение через проекты. Формы нет, старших классов пока тоже: учат примерно до 14 лет.'
+      en: 'Small classes and project-based learning. No uniform and no senior years yet: pupils stay until about 14.'
+    fees:
+      ru:
+      - - Детский сад
+        - €600 в месяц
+      - - Начальная школа
+        - €790 в месяц
+      - - Средняя, 1–2 классы
+        - €950 в месяц
+      en:
+      - - Kindergarten
+        - €600 a month
+      - - Primary
+        - €790 a month
+      - - Secondary, Years 1–2
+        - €950 a month
+    extra:
+      ru:
+      - - Вступительный тест
+        - €95
+      - - Регистрация
+        - €395
+      - - Депозит
+        - €2 000
+      - - Материалы
+        - €425–550
+      - - Поездки
+        - €75
+      - - Родительский комитет
+        - €30
+      en:
+      - - Entrance test
+        - €95
+      - - Registration
+        - €395
+      - - Deposit
+        - €2,000
+      - - Materials
+        - €425–550
+      - - Trips
+        - €75
+      - - Parents’ association
+        - €30
+    good:
+      ru:
+      - Автобус из центра Лимассола, дорога меньше 15 минут.
+      - В классе 12–16 детей.
+      en:
+      - A bus from central Limassol takes under 15 minutes.
+      - Classes have 12–16 children.
+    cmp:
+      p:
+      - 790
+      - 790
+      s:
+      - 950
+      - 950
+      u: m
+  logos-school:
+    summary:
+      ru: Христианская школа с британской и кипрской программами. Самая доступная британская средняя в Лимассоле из тех, что доводят до A Level.
+      en: A Christian school with British and Cypriot curricula. The most affordable British secondary in Limassol that leads to A Levels.
+    fees:
+      ru:
+      - - Детский сад
+        - €3 518–4 889
+      - - Начальная, 1 класс
+        - €5 391
+      - - Начальная, 2 класс
+        - €5 712
+      - - Начальная, 3 класс
+        - €5 958
+      - - Начальная, 4 класс
+        - €6 048
+      - - Начальная, 5 класс
+        - €6 158
+      - - Начальная, 6 класс
+        - €6 242
+      - - Средняя, 1 класс
+        - €6 584
+      - - Средняя, 2 класс
+        - €6 899
+      - - Средняя, 3 класс
+        - €7 208
+      - - Средняя, 4–5 классы
+        - €7 550
+      - - Средняя, 6 класс
+        - €7 833
+      en:
+      - - Kindergarten
+        - €3,518–4,889
+      - - Primary, Year 1
+        - €5,391
+      - - Primary, Year 2
+        - €5,712
+      - - Primary, Year 3
+        - €5,958
+      - - Primary, Year 4
+        - €6,048
+      - - Primary, Year 5
+        - €6,158
+      - - Primary, Year 6
+        - €6,242
+      - - Secondary, Year 1
+        - €6,584
+      - - Secondary, Year 2
+        - €6,899
+      - - Secondary, Year 3
+        - €7,208
+      - - Secondary, Years 4–5
+        - €7,550
+      - - Secondary, Year 6
+        - €7,833
+    fee_note:
+      ru: Ежегодный сбор €450 уже в этих суммах.
+      en: The €450 annual registration is already included.
+    extra:
+      ru:
+      - - Книги
+        - €200–270
+      en:
+      - - Books
+        - €200–270
+    good:
+      ru:
+      - Места в младшие классы по листу ожидания, у братьев и сестёр учеников приоритет.
+      en:
+      - Places in the youngest classes go by waiting list; siblings of pupils have priority.
+    cmp:
+      p:
+      - 5391
+      - 6242
+      s:
+      - 6584
+      - 7833
+    exam:
+    - '2027-02-27'
+  lumio-private-school:
+    summary:
+      ru: 'Новая школа в Пафосе, работает с 2024 года: Cambridge в начальной, дальше IB.'
+      en: 'A new school in Paphos, open since 2024: Cambridge in primary, then IB.'
+    fees:
+      ru:
+      - - Начальная, 1 класс
+        - €8 600
+      - - Начальная, 2 класс
+        - €8 900
+      - - Начальная, 3 класс
+        - €9 500
+      - - Начальная, 4 класс
+        - €9 600
+      - - Начальная, 5 класс
+        - €9 900
+      - - Начальная, 6 класс
+        - €10 100
+      - - Средняя, 1 класс
+        - €10 600
+      - - Средняя, 2–4 классы
+        - €10 700
+      - - Средняя, 5–6 классы
+        - €13 850
+      en:
+      - - Primary, Year 1
+        - €8,600
+      - - Primary, Year 2
+        - €8,900
+      - - Primary, Year 3
+        - €9,500
+      - - Primary, Year 4
+        - €9,600
+      - - Primary, Year 5
+        - €9,900
+      - - Primary, Year 6
+        - €10,100
+      - - Secondary, Year 1
+        - €10,600
+      - - Secondary, Years 2–4
+        - €10,700
+      - - Secondary, Years 5–6
+        - €13,850
+    extra:
+      ru:
+      - - Вступительный тест
+        - €20–50
+      - - Бронь места
+        - €500, зачитывается в плату
+      en:
+      - - Entrance test
+        - €20–50
+      - - Holding a place
+        - €500, counted towards the fee
+    good:
+      ru:
+      - Еда, автобус и кружки оплачиваются отдельно.
+      - За оплату года до 1 августа скидка 3%.
+      en:
+      - Meals, the bus and clubs are charged separately.
+      - Paying the year by 1 August saves 3%.
+    cmp:
+      p:
+      - 8600
+      - 10100
+      s:
+      - 10600
+      - 13850
+    exam:
+    - '2027-03-10'
+  lycee-franco-chypriote-limassol:
+    summary:
+      ru: 'Французская школа: пока только сад и начальные классы. Дальше учиться можно в Никосии.'
+      en: 'A French school: kindergarten and primary only so far. Pupils can continue in Nicosia.'
+    fees:
+      ru:
+      - - Детский сад
+        - €4 305
+      - - Начальная, 1–5 классы
+        - €5 460
+      en:
+      - - Kindergarten
+        - €4,305
+      - - Primary, Years 1–5
+        - €5,460
+    extra:
+      ru:
+      - - Регистрация
+        - €850 в первый год, дальше €262,50
+      - - Продлёнка
+        - До 16:30, €540 в год
+      en:
+      - - Registration
+        - €850 in the first year, then €262.50
+      - - After-school care
+        - Until 16:30, €540 a year
+    cmp:
+      p:
+      - 5460
+      - 5460
+  lycee-franco-chypriote-nicosia:
+    summary:
+      ru: Французская программа от сада до бакалавриата, один из самых доступных международных дипломов на Кипре.
+      en: A French curriculum from kindergarten to the baccalauréat, one of the more affordable international diplomas in Cyprus.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 305
+      - - Начальная школа (élémentaire)
+        - €5 460
+      - - Средняя (collège)
+        - €5 786
+      - - Старшая (lycée)
+        - €7 298
+      en:
+      - - Kindergarten
+        - €4,305
+      - - Primary (élémentaire)
+        - €5,460
+      - - Lower secondary (collège)
+        - €5,786
+      - - Upper secondary (lycée)
+        - €7,298
+    extra:
+      ru:
+      - - Регистрация
+        - €850 в первый год, дальше €262,50
+      - - Экзамены
+        - €400 за Bac в выпускном классе
+      en:
+      - - Registration
+        - €850 in the first year, then €262.50
+      - - Exams
+        - €400 for the Bac in the final year
+    good:
+      ru:
+      - Продлёнка, столовая и автобус есть, но за отдельную плату.
+      en:
+      - After-school care, a canteen and a bus are available for an extra charge.
+    cmp:
+      p:
+      - 5460
+      - 5460
+      s:
+      - 5786
+      - 7298
+    exam:
+    - '2027-03-12'
+  med-high:
+    summary:
+      ru: Английская школа в Ларнаке от яслей до A Level. Цена понемногу растёт с каждым классом.
+      en: An English school in Larnaca from nursery to A Level. The fee goes up a little every year.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 800–5 200
+      - - Начальная, 1 класс
+        - €5 800
+      - - Начальная, 2 класс
+        - €6 000
+      - - Начальная, 3 класс
+        - €6 200
+      - - Начальная, 4 класс
+        - €6 400
+      - - Начальная, 5 класс
+        - €6 600
+      - - Начальная, 6 класс
+        - €6 800
+      - - Средняя, 1 класс
+        - €7 300
+      - - Средняя, 2 класс
+        - €7 550
+      - - Средняя, 3 класс
+        - €7 900
+      - - Средняя, 4 класс
+        - €8 150
+      - - Средняя, 5 класс
+        - €8 500
+      - - Средняя, 6 класс
+        - €8 850
+      en:
+      - - Kindergarten
+        - €4,800–5,200
+      - - Primary, Year 1
+        - €5,800
+      - - Primary, Year 2
+        - €6,000
+      - - Primary, Year 3
+        - €6,200
+      - - Primary, Year 4
+        - €6,400
+      - - Primary, Year 5
+        - €6,600
+      - - Primary, Year 6
+        - €6,800
+      - - Secondary, Year 1
+        - €7,300
+      - - Secondary, Year 2
+        - €7,550
+      - - Secondary, Year 3
+        - €7,900
+      - - Secondary, Year 4
+        - €8,150
+      - - Secondary, Year 5
+        - €8,500
+      - - Secondary, Year 6
+        - €8,850
+    extra:
+      ru:
+      - - Вступительный тест
+        - €70
+      - - Регистрация
+        - €150
+      - - Бронь места
+        - €800, зачитывается в плату
+      en:
+      - - Entrance test
+        - €70
+      - - Registration
+        - €150
+      - - Holding a place
+        - €800, counted towards the fee
+    cmp:
+      p:
+      - 5800
+      - 6800
+      s:
+      - 7300
+      - 8850
+    exam:
+    - '2027-03-10'
+  morfosis-limassol:
+    summary:
+      ru: Российская программа на русском языке, с углублёнными английским и греческим. Выдаёт кипрский аттестат, российский сдают отдельно.
+      en: The Russian curriculum taught in Russian, with extra English and Greek. Awards a Cypriot certificate; the Russian one needs separate exams.
+    fees:
+      ru:
+      - - Начальная, 1–6 классы
+        - €495–595 в месяц
+      - - Средняя, 2 класс
+        - €5 965
+      - - Средняя, 3 класс
+        - €6 145
+      - - Средняя, 4 класс
+        - €6 325
+      - - Средняя, 5 класс
+        - €6 505
+      - - Средняя, 6 класс
+        - €6 685
+      en:
+      - - Primary, Years 1–6
+        - €495–595 a month
+      - - Secondary, Year 2
+        - €5,965
+      - - Secondary, Year 3
+        - €6,145
+      - - Secondary, Year 4
+        - €6,325
+      - - Secondary, Year 5
+        - €6,505
+      - - Secondary, Year 6
+        - €6,685
+    extra:
+      ru:
+      - - Регистрация
+        - €300
+      - - Книги
+        - €170 аренда и €70 языки
+      - - Экзамены
+        - €100 в год за российский аттестат
+      en:
+      - - Registration
+        - €300
+      - - Books
+        - €170 rental and €70 for languages
+      - - Exams
+        - €100 a year for the Russian certificate
+    good:
+      ru:
+      - Уроки в начальной с 8:20 до 13:40, продлёнка до 18:20.
+      - Автобус за отдельную плату.
+      en:
+      - Primary lessons run from 8:20 to 13:40, with after-school care until 18:20.
+      - The bus costs extra.
+    cmp:
+      p:
+      - 495
+      - 595
+      s:
+      - 5965
+      - 6685
+      u: mp
+  morfosis-paphos:
+    summary:
+      ru: Обучение на русском в Пафосе. Лицензии частной школы у площадки в реестре нет.
+      en: Russian-language teaching in Paphos. The site is not in the register of private schools.
+  morningside-montessori:
+    summary:
+      ru: Монтессори для детей 6–12 лет в смешанных группах.
+      en: Montessori for ages 6–12 in mixed-age groups.
+    fees:
+      ru:
+      - - Начальная, 1–3 классы
+        - €7 050
+      - - Начальная, 4–6 классы
+        - €7 190
+      en:
+      - - Primary, Years 1–3
+        - €7,050
+      - - Primary, Years 4–6
+        - €7,190
+    extra:
+      ru:
+      - - Заявка
+        - €250 один раз
+      - - Технологический сбор
+        - €150 в 4–6 классах
+      - - Поездки
+        - €140
+      - - Книги
+        - €20
+      en:
+      - - Application
+        - €250 one-off
+      - - Technology fee
+        - €150 in Years 4–6
+      - - Trips
+        - €140
+      - - Books
+        - €20
+    good:
+      ru:
+      - Уроки начинаются в 8:30. После них есть платные кружки.
+      en:
+      - Lessons start at 8:30. Paid clubs run afterwards.
+    cmp:
+      p:
+      - 7050
+      - 7190
+  new-hope-special-school:
+    summary:
+      ru: 'Частная специальная школа: программу составляют под ребёнка.'
+      en: 'A private special school: the programme is built around the child.'
+    fees:
+      ru:
+      - - Начальная школа
+        - €7 200
+      en:
+      - - Primary
+        - €7,200
+    extra:
+      ru:
+      - - Регистрация
+        - €150
+      en:
+      - - Registration
+        - €150
+    good:
+      ru:
+      - Утренняя школа с 8:00 до 13:00, терапия и занятия днём отдельно.
+      en:
+      - Morning school runs from 8:00 to 13:00; therapy and afternoon sessions are separate.
+    cmp:
+      p:
+      - 7200
+      - 7200
+  olympion:
+    summary:
+      ru: Греческая школа по кипрской программе от 1 класса до выпуска.
+      en: A Greek-language school following the Cypriot curriculum from Year 1 to graduation.
+    fees:
+      ru:
+      - - Начальная, 1–3 классы
+        - €6 850
+      - - Начальная, 4–6 классы
+        - €7 100
+      - - Средняя, 1–3 классы
+        - €8 000
+      - - Средняя, 4–6 классы
+        - €8 400
+      en:
+      - - Primary, Years 1–3
+        - €6,850
+      - - Primary, Years 4–6
+        - €7,100
+      - - Secondary, Years 1–3
+        - €8,000
+      - - Secondary, Years 4–6
+        - €8,400
+    cmp:
+      p:
+      - 6850
+      - 7100
+      s:
+      - 8000
+      - 8400
+    exam:
+    - '2027-02-28'
+  pascal-larnaka:
+    summary:
+      ru: 'Cambridge в начальной, дальше A Level или IB. Уйти посреди года дорого: по договору платят весь год.'
+      en: 'Cambridge in primary, then A Level or IB. Leaving mid-year is costly: the contract charges the full year.'
+    fees:
+      ru:
+      - - Детский сад
+        - €7 580
+      - - Начальная, 1–3 классы
+        - €8 160
+      - - Начальная, 4–6 классы
+        - €7 290
+      - - Средняя, 1–3 классы
+        - €9 440
+      - - Средняя, 4–6 классы
+        - €8 865
+      - - IB, 5–6 классы
+        - €10 470
+      en:
+      - - Kindergarten
+        - €7,580
+      - - Primary, Years 1–3
+        - €8,160
+      - - Primary, Years 4–6
+        - €7,290
+      - - Secondary, Years 1–3
+        - €9,440
+      - - Secondary, Years 4–6
+        - €8,865
+      - - IB, Years 5–6
+        - €10,470
+    fee_note:
+      ru: В школьном прайсе для 4–6 классов есть вторая колонка, дороже. Спросите, какая относится к вашему ребёнку.
+      en: The school’s own list has a second, higher column for Years 4–6. Ask which one applies to your child.
+    extra:
+      ru:
+      - - Регистрация
+        - €400 в год
+      - - Вступительный тест
+        - €50
+      - - Родительский комитет
+        - €50
+      en:
+      - - Registration
+        - €400 a year
+      - - Entrance test
+        - €50
+      - - Parents’ association
+        - €50
+    cmp:
+      p:
+      - 7290
+      - 8160
+      s:
+      - 8865
+      - 9440
+    exam:
+    - '2027-02-27'
+  pascal-lefkosia:
+    summary:
+      ru: A Level, IB или греческий лицей на выбор. Есть пансион.
+      en: A choice of A Level, IB or a Greek lyceum. Boarding is available.
+    fees:
+      ru:
+      - - Детский сад
+        - €7 020
+      - - Начальная, 1–3 классы
+        - €8 000
+      - - Начальная, 4–6 классы
+        - €7 290
+      - - Средняя, 1–3 классы
+        - €9 300
+      - - Средняя, 4–6 классы
+        - €8 865
+      - - IB, 5–6 классы
+        - €10 470
+      - - Греческий лицей, 4–6 классы
+        - €8 865
+      en:
+      - - Kindergarten
+        - €7,020
+      - - Primary, Years 1–3
+        - €8,000
+      - - Primary, Years 4–6
+        - €7,290
+      - - Secondary, Years 1–3
+        - €9,300
+      - - Secondary, Years 4–6
+        - €8,865
+      - - IB, Years 5–6
+        - €10,470
+      - - Greek lyceum, Years 4–6
+        - €8,865
+    fee_note:
+      ru: В школьном прайсе для 4–6 классов есть вторая колонка, дороже. Спросите, какая относится к вашему ребёнку.
+      en: The school’s own list has a second, higher column for Years 4–6. Ask which one applies to your child.
+    extra:
+      ru:
+      - - Регистрация
+        - €400 в год
+      - - Родительский комитет
+        - €50
+      - - Обеды
+        - €1 080 в год
+      - - Пансион
+        - €36 000 в год
+      en:
+      - - Registration
+        - €400 a year
+      - - Parents’ association
+        - €50
+      - - Lunch
+        - €1,080 a year
+      - - Boarding
+        - €36,000 a year
+    cmp:
+      p:
+      - 7290
+      - 8000
+      s:
+      - 8865
+      - 9300
+    exam:
+    - '2027-02-27'
+  pascal-lemesos:
+    summary:
+      ru: 'Большая сеть: A Level, IB или греческий лицей. Дороже, чем PASCAL в Никосии и Ларнаке.'
+      en: 'A large network: A Level, IB or a Greek lyceum. Pricier than PASCAL in Nicosia and Larnaca.'
+    fees:
+      ru:
+      - - Детский сад
+        - €8 050
+      - - Начальная, 1–3 классы
+        - €8 335
+      - - Начальная, 4–6 классы
+        - €7 290
+      - - Средняя, 1–3 классы
+        - €11 200
+      - - Средняя, 4–6 классы
+        - €8 865
+      - - IB, 5–6 классы
+        - €12 145
+      - - Греческий лицей, 4–6 классы
+        - €8 865
+      en:
+      - - Kindergarten
+        - €8,050
+      - - Primary, Years 1–3
+        - €8,335
+      - - Primary, Years 4–6
+        - €7,290
+      - - Secondary, Years 1–3
+        - €11,200
+      - - Secondary, Years 4–6
+        - €8,865
+      - - IB, Years 5–6
+        - €12,145
+      - - Greek lyceum, Years 4–6
+        - €8,865
+    fee_note:
+      ru: В школьном прайсе для 4–6 классов есть вторая колонка, дороже. Спросите, какая относится к вашему ребёнку.
+      en: The school’s own list has a second, higher column for Years 4–6. Ask which one applies to your child.
+    extra:
+      ru:
+      - - Регистрация
+        - €750 в год
+      - - Родительский комитет
+        - €50
+      - - Обеды
+        - €950–1 080 в год
+      - - Продлёнка
+        - До €3 200 в год
+      - - Вступительный тест
+        - €50
+      en:
+      - - Registration
+        - €750 a year
+      - - Parents’ association
+        - €50
+      - - Lunch
+        - €950–1,080 a year
+      - - After-school care
+        - Up to €3,200 a year
+      - - Entrance test
+        - €50
+    cmp:
+      p:
+      - 7290
+      - 8335
+      s:
+      - 8865
+      - 11200
+    exam:
+    - '2027-02-27'
+  pupils-of-pythagoras:
+    summary:
+      ru: Русскоязычная школа с кипрским аттестатом. Самая низкая плата среди русскоязычных в Лимассоле.
+      en: A Russian-language school with a Cypriot certificate. The lowest fees among Russian-language schools in Limassol.
+    fees:
+      ru:
+      - - Детский сад
+        - €450 в месяц
+      - - Начальная, 1–2 классы
+        - €3 150
+      - - Начальная, 3–4 классы
+        - €3 690
+      - - Начальная, 5 класс
+        - €3 895
+      - - Средняя, 1 класс
+        - €5 195
+      - - Средняя, 2 класс
+        - €5 465
+      - - Средняя, 3 класс
+        - €5 555
+      - - Средняя, 4 класс
+        - €5 835
+      - - Средняя, 5 класс
+        - €5 855
+      - - Средняя, 6 класс
+        - €5 860
+      en:
+      - - Kindergarten
+        - €450 a month
+      - - Primary, Years 1–2
+        - €3,150
+      - - Primary, Years 3–4
+        - €3,690
+      - - Primary, Year 5
+        - €3,895
+      - - Secondary, Year 1
+        - €5,195
+      - - Secondary, Year 2
+        - €5,465
+      - - Secondary, Year 3
+        - €5,555
+      - - Secondary, Year 4
+        - €5,835
+      - - Secondary, Year 5
+        - €5,855
+      - - Secondary, Year 6
+        - €5,860
+    extra:
+      ru:
+      - - Материалы
+        - €675–840 со страховкой
+      en:
+      - - Materials
+        - €675–840 with insurance
+    cmp:
+      p:
+      - 3150
+      - 3895
+      s:
+      - 5195
+      - 5860
+  silverline-private-school:
+    summary:
+      ru: Британская школа в Лимассоле до A Level. Перевестись можно и посреди года, если есть место.
+      en: A British school in Limassol up to A Level. Mid-year transfers are possible if there is a place.
+    fees:
+      ru:
+      - - Детский сад
+        - €5 049
+      - - Подготовительный класс
+        - €5 342
+      - - Начальная, 1–2 классы
+        - €5 961
+      - - Начальная, 3–4 классы
+        - €6 686
+      - - Начальная, 5–6 классы
+        - €7 271
+      - - Средняя, 1 класс
+        - €8 581
+      - - Средняя, 2–3 классы
+        - €7 996
+      - - Средняя, 4–5 классы
+        - €8 739
+      - - Средняя, 6–7 классы
+        - €9 248
+      en:
+      - - Kindergarten
+        - €5,049
+      - - Reception
+        - €5,342
+      - - Primary, Years 1–2
+        - €5,961
+      - - Primary, Years 3–4
+        - €6,686
+      - - Primary, Years 5–6
+        - €7,271
+      - - Secondary, Year 1
+        - €8,581
+      - - Secondary, Years 2–3
+        - €7,996
+      - - Secondary, Years 4–5
+        - €8,739
+      - - Secondary, Years 6–7
+        - €9,248
+    extra:
+      ru:
+      - - Заявка
+        - €300
+      - - Бронь места
+        - €400, зачитывается в плату
+      - - Поездки
+        - €150
+      - - Материалы
+        - €60–180
+      en:
+      - - Application
+        - €300
+      - - Holding a place
+        - €400, counted towards the fee
+      - - Trips
+        - €150
+      - - Materials
+        - €60–180
+    good:
+      ru:
+      - Автобус по Лимассолу через Four Seasons и Марину.
+      en:
+      - The bus runs through Limassol via the Four Seasons and the Marina.
+    cmp:
+      p:
+      - 5961
+      - 7271
+      s:
+      - 7996
+      - 9248
+    exam:
+    - '2027-03-05'
+  st-marys-school-limassol:
+    summary:
+      ru: Католическая школа с самой дешёвой средней в Лимассоле. Попасть в среднюю можно только с первого класса.
+      en: A Catholic school with the cheapest secondary in Limassol. You can join secondary only in its first year.
+    fees:
+      ru:
+      - - Детский сад
+        - €2 350 за триместр
+      - - Начальная на английском
+        - €3 100 за триместр
+      - - Начальная на греческом
+        - €2 600 за триместр
+      - - Средняя, 1–3 классы
+        - €3 300
+      - - Средняя, 4–5 классы
+        - €3 400
+      - - Средняя, 6–7 классы
+        - €3 600
+      en:
+      - - Kindergarten
+        - €2,350 per term
+      - - Primary in English
+        - €3,100 per term
+      - - Primary in Greek
+        - €2,600 per term
+      - - Secondary, Years 1–3
+        - €3,300
+      - - Secondary, Years 4–5
+        - €3,400
+      - - Secondary, Years 6–7
+        - €3,600
+    fee_note:
+      ru: 'Начальная платится по триместрам: за год €9 300 на английском и €7 800 на греческом.'
+      en: 'Primary is paid per term: €9,300 a year in English and €7,800 in Greek.'
+    extra:
+      ru:
+      - - Регистрация
+        - €150
+      - - Форма
+        - €210
+      - - Книги
+        - €300–370
+      - - Экзамены
+        - €100
+      en:
+      - - Registration
+        - €150
+      - - Uniform
+        - €210
+      - - Books
+        - €300–370
+      - - Exams
+        - €100
+    cmp:
+      p:
+      - 7800
+      - 9300
+      s:
+      - 3300
+      - 3600
+    exam:
+    - '2027-02-27'
+  terra-santa-college:
+    summary:
+      ru: Самая доступная частная начальная школа Никосии. Учат на греческом по государственной программе.
+      en: The most affordable private primary in Nicosia. Teaching is in Greek under the state curriculum.
+    fees:
+      ru:
+      - - Начальная, 1–3 классы
+        - €3 150
+      - - Начальная, 4–6 классы
+        - €3 470
+      - - Средняя, 1–3 классы
+        - €5 460
+      - - Средняя, 4–6 классы
+        - €5 780
+      en:
+      - - Primary, Years 1–3
+        - €3,150
+      - - Primary, Years 4–6
+        - €3,470
+      - - Secondary, Years 1–3
+        - €5,460
+      - - Secondary, Years 4–6
+        - €5,780
+    good:
+      ru:
+      - Начальная школа работает с продлёнкой.
+      en:
+      - Primary offers after-school care.
+    cmp:
+      p:
+      - 3150
+      - 3470
+      s:
+      - 5460
+      - 5780
+    exam:
+    - '2027-03-05'
+  the-junior-and-senior-school:
+    summary:
+      ru: Некоммерческая британская школа, британская инспекция оценила обучение на excellent. В старших классах можно взять IB, но почти вдвое дороже.
+      en: A non-profit British school rated excellent by British inspectors. IB is available in the last two years at almost double the fee.
+    fees:
+      ru:
+      - - Детский сад
+        - €6 500
+      - - Подготовительный класс
+        - €7 800
+      - - Начальная, 1 класс
+        - €8 200
+      - - Начальная, 2 класс
+        - €8 370
+      - - Начальная, 3 класс
+        - €8 800
+      - - Начальная, 4 класс
+        - €8 850
+      - - Начальная, 5 класс
+        - €8 950
+      - - Начальная, 6 класс
+        - €9 100
+      - - Средняя, 1–2 классы
+        - €9 400
+      - - Средняя, 3 класс
+        - €9 500
+      - - Средняя, 4–5 классы
+        - €9 550
+      - - Средняя, 6–7 классы
+        - €9 650
+      - - IB, 6–7 классы
+        - €17 150–17 350
+      en:
+      - - Kindergarten
+        - €6,500
+      - - Reception
+        - €7,800
+      - - Primary, Year 1
+        - €8,200
+      - - Primary, Year 2
+        - €8,370
+      - - Primary, Year 3
+        - €8,800
+      - - Primary, Year 4
+        - €8,850
+      - - Primary, Year 5
+        - €8,950
+      - - Primary, Year 6
+        - €9,100
+      - - Secondary, Years 1–2
+        - €9,400
+      - - Secondary, Year 3
+        - €9,500
+      - - Secondary, Years 4–5
+        - €9,550
+      - - Secondary, Years 6–7
+        - €9,650
+      - - IB, Years 6–7
+        - €17,150–17,350
+    extra:
+      ru:
+      - - Заявка
+        - €200
+      - - Сбор на развитие
+        - €800 один раз
+      - - Форма
+        - €220–240
+      - - Планшет или ноутбук
+        - €600
+      - - Книги
+        - €150–300
+      - - Автобус
+        - €750–900 в год
+      en:
+      - - Application
+        - €200
+      - - Development fee
+        - €800 one-off
+      - - Uniform
+        - €220–240
+      - - Tablet or laptop
+        - €600
+      - - Books
+        - €150–300
+      - - Bus
+        - €750–900 a year
+    cmp:
+      p:
+      - 8200
+      - 9100
+      s:
+      - 9400
+      - 9650
+    exam:
+    - '2027-03-02'
+  tlc-private-school:
+    summary:
+      ru: 'Британская школа в Пейе с небольшими классами: до 20 учеников.'
+      en: A British school in Peyia with small classes of up to 20.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 513
+      - - Начальная, 1–2 классы
+        - €5 774
+      - - Начальная, 3–4 классы
+        - €6 499
+      - - Начальная, 5–6 классы
+        - €6 751
+      - - Средняя, 1–2 классы
+        - €7 318
+      - - Средняя, 3 класс
+        - €7 822
+      - - Средняя, 4–5 классы
+        - €8 714
+      - - Средняя, 6–7 классы
+        - €9 238
+      en:
+      - - Kindergarten
+        - €4,513
+      - - Primary, Years 1–2
+        - €5,774
+      - - Primary, Years 3–4
+        - €6,499
+      - - Primary, Years 5–6
+        - €6,751
+      - - Secondary, Years 1–2
+        - €7,318
+      - - Secondary, Year 3
+        - €7,822
+      - - Secondary, Years 4–5
+        - €8,714
+      - - Secondary, Years 6–7
+        - €9,238
+    extra:
+      ru:
+      - - Книги
+        - €70–116
+      en:
+      - - Books
+        - €70–116
+    good:
+      ru:
+      - 'Начальная: с 7:55 до 14:00, кружки до 15:00.'
+      - Детей возит частная автобусная компания.
+      en:
+      - 'Primary: 7:55 to 14:00, clubs until 15:00.'
+      - A private bus company takes children to and from school.
+    cmp:
+      p:
+      - 5774
+      - 6751
+      s:
+      - 7318
+      - 9238
+  to-kryfo-scholeio:
+    summary:
+      ru: Православная греческая школа полного дня с обедом. Одна из самых доступных начальных в Лимассоле.
+      en: An Orthodox Greek-language full-day school with lunch. One of the most affordable primaries in Limassol.
+    fees:
+      ru:
+      - - Детский сад
+        - €290 в месяц
+      - - Начальная, 1–2 классы
+        - €4 000
+      - - Начальная, 3 класс
+        - €3 550
+      - - Начальная, 4–6 классы
+        - €3 680
+      en:
+      - - Kindergarten
+        - €290 a month
+      - - Primary, Years 1–2
+        - €4,000
+      - - Primary, Year 3
+        - €3,550
+      - - Primary, Years 4–6
+        - €3,680
+    extra:
+      ru:
+      - - Регистрация
+        - €50
+      en:
+      - - Registration
+        - €50
+    good:
+      ru:
+      - Начальная работает с 7:45 до 16:00, есть обед.
+      en:
+      - Primary runs from 7:45 to 16:00, with lunch.
+    cmp:
+      p:
+      - 3550
+      - 4000
+  trinity-private-school:
+    summary:
+      ru: IB на английском и русском. Начальная доступна на русском или в русско-английском потоке.
+      en: IB in English and Russian. Primary is offered in Russian or in a Russian-English stream.
+    fees:
+      ru:
+      - - Начальная, 1–5 классы
+        - €1 600 в месяц
+      - - Средняя, 6–8 классы
+        - €1 600 в месяц
+      - - Средняя, 9–10 классы
+        - €1 650 в месяц
+      - - Старшая, 11–12 классы
+        - €1 750 в месяц
+      en:
+      - - Primary, Grades 1–5
+        - €1,600 a month
+      - - Secondary, Grades 6–8
+        - €1,600 a month
+      - - Secondary, Grades 9–10
+        - €1,650 a month
+      - - Upper secondary, Grades 11–12
+        - €1,750 a month
+    fee_note:
+      ru: 'Это прайс школы. В таблице министерства суммы выше: €2 015 в месяц в начальной и €20 150 в год в средней. Уточните, что действует сейчас.'
+      en: 'These are the school’s own prices. The Ministry’s table is higher: €2,015 a month in primary and €20,150 a year in secondary. Check which applies now.'
+    extra:
+      ru:
+      - - Регистрация
+        - €1 200
+      - - Поездки
+        - €130
+      en:
+      - - Registration
+        - €1,200
+      - - Trips
+        - €130
+    good:
+      ru:
+      - День с 8:30 до 15:30, занятия после уроков до 18:00.
+      - До 16 детей в начальных классах и до 20 в средних.
+      - Скидка 5% второму ребёнку и 10% третьему.
+      en:
+      - The day runs from 8:30 to 15:30, with activities until 18:00.
+      - Up to 16 children in primary classes and 20 in secondary.
+      - A 5% discount for a second child and 10% for a third.
+    cmp:
+      p:
+      - 1600
+      - 1600
+      s:
+      - 1600
+      - 1750
+      u: m
+  xenion:
+    summary:
+      ru: Единственная частная школа района Айя-Напы и Протараса. Есть английское и греческое отделения и пансион.
+      en: The only private school in the Ayia Napa and Protaras area. It has English and Greek sections and boarding.
+    fees:
+      ru:
+      - - Детский сад
+        - €4 300
+      - - Начальная, 1–3 классы
+        - €5 400
+      - - Начальная, 4–5 классы
+        - €5 450
+      - - Начальная, 6 класс
+        - €5 500
+      - - Средняя, 1–3 классы
+        - €7 900
+      - - Средняя, 4–5 классы
+        - €8 500
+      - - Средняя, 6–7 классы
+        - €8 600
+      en:
+      - - Kindergarten
+        - €4,300
+      - - Primary, Years 1–3
+        - €5,400
+      - - Primary, Years 4–5
+        - €5,450
+      - - Primary, Year 6
+        - €5,500
+      - - Secondary, Years 1–3
+        - €7,900
+      - - Secondary, Years 4–5
+        - €8,500
+      - - Secondary, Years 6–7
+        - €8,600
+    fee_note:
+      ru: 'На сайте школы средняя дешевле: €6 900–7 100 плюс сборы. Попросите письменный расчёт.'
+      en: 'The school’s website gives lower secondary fees: €6,900–7,100 plus charges. Ask for a written quote.'
+    extra:
+      ru:
+      - - Вступительный тест
+        - €100
+      - - Регистрация
+        - €200, дальше €60–75 в год
+      - - Родительский комитет
+        - €50–60
+      en:
+      - - Entrance test
+        - €100
+      - - Registration
+        - €200, then €60–75 a year
+      - - Parents’ association
+        - €50–60
+    good:
+      ru:
+      - Кружки и поездки по Кипру входят в плату начальной, для дошкольников ещё завтрак и обед.
+      en:
+      - Clubs and local trips are included in primary; preschool also includes breakfast and lunch.
+    cmp:
+      p:
+      - 5400
+      - 5500
+      s:
+      - 7900
+      - 8600
+    exam:
+    - '2027-03-02'
+  erudit-paphos:
+    summary:
+      ru: 'Не школа, а учебный центр: занятия по российской программе и экстернат.'
+      en: 'A tutoring centre rather than a school: classes under the Russian curriculum and external study.'
+  krila-wings:
+    summary:
+      ru: Занятия на украинском для детей 6–10 лет, есть группа выходного дня.
+      en: Classes in Ukrainian for ages 6–10, including a Saturday group.
+  neo-study:
+    summary:
+      ru: Украинская программа через экстернат и занятия на английском. В кипрском реестре школ её нет.
+      en: The Ukrainian curriculum through external study, with classes in English. It is not in the Cypriot school register.

@@ -5,7 +5,7 @@ address: "Tombs of the Kings Avenue, 8046 Paphos"
 ages: "4–18"
 language: "English"
 programme: "British curriculum, GCSE/IGCSE, A Level"
-fee: "primary €5,850–7,155"
+fee: "€5,160–9,060"
 ---
 
 Tombs of the Kings Avenue, Paphos 8046. The primary and secondary levels are [in the registers](https://www.moec.gov.cy/idiotiki_ekpaidefsi/katalogoi_scholeion_frontistirion.html). An [English-language British curriculum](https://kids.cy/en/organisations/aspire-private-british-school) from about age 4 to Sixth Form, IGCSE/GCSE and International A Levels; the directory also lists the Cypriot Apolytirion. For transfers, the school describes a check of mathematics, reading and writing, a [€50 assessment fee](https://aspireschool.ac.cy/contact-us/), and its own GCSE requirements for Sixth Form. For entry to the first year of secondary school, the Ministry publishes [10 March 2027](https://enimerosi.moec.gov.cy/archeia/1/ypp20850a).

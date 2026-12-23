@@ -27,7 +27,7 @@ verified_at: 2026-11-29
 
 Средняя школа. [Учебный гид 2026/27](https://stmarys.ac.cy/index.php/el/eisagoge/odegos-spoudon) публикует €2 900 для Gymnasium, €3 000–3 200 для Lyceum, €110 за регистрацию, €20 родительскому объединению, €10 опциональная страховка, отдельно форма и книги. Разница €400 за год в каждой параллели.
 
-Греческая начальная школа. [Kids.cy](https://kids.cy/en/organisations/agia-maria-private-primary-school) приводит €2 600/год.
+Греческая начальная школа. [Kids.cy](https://kids.cy/en/organisations/agia-maria-private-primary-school) приводит €2 600, но не за год, а за триместр: так указано в [таблице министерства](https://sch.cy/mc/698/didaktra_idiotikon_dimotikon_scholeion_2026_27.pdf).
 
 ## Независимый опыт и результаты
 
