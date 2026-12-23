@@ -127,6 +127,7 @@
   @media (min-width: 900px) { .what { grid-template-columns: 1fr 1fr; } }
   .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
   .box h2 { margin: 0 0 8px; font: 700 1.35rem/1.1 var(--display); }
+  .hol { margin: 14px 0 16px; border-left: 4px solid var(--copper); } .hol[hidden] { display: none; }
   .box ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
   .box li::marker { color: var(--copper); }
   .box.no li::marker { color: var(--muted); }
@@ -163,6 +164,15 @@
       <button type="button" class="chip geo" id="near" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/></svg>Рядом со мной</button>
     </div>
 
+    <div class="box hol" id="hol" data-until="2027-01-06">
+      <h2>Часы в праздники</h2>
+      <ul>
+        <li><b>Ларнакский район:</b> 24 и 31 декабря до 13:00. Закрыто 25 и 26 декабря, 1 и 6 января. В воскресенье 27 декабря открыто.</li>
+        <li><b>Никосийский, Лимассольский и Пафосский районы:</b> в официальные праздники закрыто, то есть точно 25 декабря, 1 и 6 января. Перед поездкой 24, 26 и 31 декабря позвоните.</li>
+        <li><b>Муниципальные площадки Никосии</b> в Каймакли и Агиос-Дометиосе: закрыты с 24 по 27 декабря и 1 января.</li>
+      </ul>
+    </div>
+
     <div class="gp">
       <div class="mapcol">
         <div id="map" role="region" aria-label="Карта Green Points"></div>
@@ -184,7 +194,7 @@
           <li>краски, клей, растительное и моторное масло, лекарства, лампы, градусники</li>
           <li>немного строительного мусора после ремонта своими руками</li>
         </ul>
-        <p>На крупные вещи и стройматериалы есть лимиты по объёму, в каждом районе свои. Если везёте много, лучше заранее позвонить.</p>
+        <p>Всё бесплатно. В Пафосском районе не пускают грузовики, фургоны и пикапы.</p>
       </div>
       <div class="box no">
         <h2>Что не примут</h2>
@@ -198,7 +208,30 @@
       </div>
     </section>
 
-    <p class="src">Адреса, часы и телефоны по данным районных организаций самоуправления (ЕОА) Лимассола и Ларнаки и операторов Green Points Никосии и Пафоса, ноябрь 2026. Часы иногда меняются, а отдельные площадки закрывают на время, поэтому перед поездкой лучше позвонить. Общая линия Green Points Никосийского района: <a href="tel:+35777111216">77 11 12 16</a>.</p>
+    <section class="what" aria-label="Лимиты">
+      <div class="box">
+        <h2>Сколько можно привезти: Лимассол</h2>
+        <ul>
+          <li>мебель, матрасы, ковры: до 2 м³ за полгода</li>
+          <li>ветки: до 3 м³ за четыре месяца</li>
+          <li>плитка, сантехника, строительный мусор: до 200 кг за полгода</li>
+          <li>одежда и ткань: до 20 кг за полгода</li>
+          <li>краска и клей: до 30 литров за полгода</li>
+          <li>техника, бумага, металл, батарейки: без лимита</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>Сколько можно привезти: Никосия</h2>
+        <ul>
+          <li>строительный мусор: до 100 кг за раз и до тонны за полгода</li>
+          <li>техника: сколько есть дома, но целая, с мотором и проводами</li>
+          <li>картонные коробки сложите, снимите скотч, пенопласт положите отдельно</li>
+        </ul>
+        <p>В Лину и Малунте есть магазины повторного использования: туда отдают вещи в хорошем состоянии. Для Ларнаки и Пафоса точных лимитов не нашли.</p>
+      </div>
+    </section>
+
+    <p class="src">Сверено 23 декабря 2026 года. Источники: <a href="https://ndlgo.org.cy/prasinasimeia/" target="_blank" rel="noopener">Никосия</a>, <a href="https://www.oeda-lemesou.com/el/prasina-simeia/orario-leitourgias-prasinon-simeion" target="_blank" rel="noopener">Лимассол</a>, <a href="https://eoap.org.cy/prasina-simeia/" target="_blank" rel="noopener">Пафос</a>. Часы Ларнакского района взяты у районной организации в ноябре, в этом году их меняли несколько раз, поэтому перед поездкой позвоните: <a href="tel:+35724501000">24 501 000</a>. В самой Никосии есть ещё две временные муниципальные площадки, в Каймакли (Yianni Koromia 2) и Агиос-Дометиосе, на карте их нет.</p>
   </main>
 
   <footer>
@@ -216,41 +249,46 @@
    hours: { w: зимнее расписание (октябрь–март), s: летнее (апрель–сентябрь) } или null, если официальных часов нет. */
 const D = { nic: "Никосийский район", lim: "Лимассольский район", lar: "Ларнакский район", paf: "Пафосский район" };
 const LIM_H = "Пн–Сб 08:00–16:00, Вс и праздники закрыто";
+/* Никосия: ndlgo.org.cy/prasinasimeia, Пафос: eoap.org.cy/prasina-simeia, Лимассол: oeda-lemesou.com – сверено 23.12.2026. */
+const NIC_H = { w: "Пн–Сб 08:00–17:00, Вс 08:00–14:00, праздники закрыто", s: "Пн–Сб 08:00–19:00, Вс 08:00–14:00, праздники закрыто" };
+const same = h => ({ all: h });
 const POINTS = [
-  { id: "kolossi", d: "lim", name: "Колосси", place: "у трассы Лимассол-Пафос", lat: 34.689347, lng: 32.935723, exact: true, tel: "99244578", hours: { w: LIM_H, s: LIM_H } },
-  { id: "avdimou", d: "lim", name: "Авдиму", place: "Авдиму, по дороге к Писсури", lat: 34.696843, lng: 32.770598, exact: true, tel: "99240678", hours: { w: LIM_H, s: LIM_H } },
-  { id: "fasoula", d: "lim", name: "Фасула", place: "Фасула", lat: 34.73285, lng: 33.03795, exact: true, tel: "99240687", hours: { w: LIM_H, s: LIM_H } },
-  { id: "parekklisia", d: "lim", name: "Парекклисья", place: "Парекклисья", lat: 34.758999, lng: 33.159638, exact: true, tel: "99245203", hours: { w: LIM_H, s: LIM_H } },
+  { id: "kolossi", d: "lim", name: "Колосси", place: "у трассы Лимассол-Пафос", lat: 34.689347, lng: 32.935723, exact: true, tel: "99244578", hours: same(LIM_H) },
+  { id: "avdimou", d: "lim", name: "Авдиму", place: "Авдиму, по дороге к Писсури", lat: 34.696843, lng: 32.770598, exact: true, tel: "99240678", hours: same(LIM_H) },
+  { id: "fasoula", d: "lim", name: "Фасула", place: "Фасула", lat: 34.73285, lng: 33.03795, exact: true, tel: "99240687", hours: same(LIM_H) },
+  { id: "parekklisia", d: "lim", name: "Парекклисья", place: "Парекклисья", lat: 34.758999, lng: 33.159638, exact: true, tel: "99245203", hours: same(LIM_H) },
 
   { id: "larnaca", d: "lar", name: "Ларнака", place: "улица Василис Михаилиди", lat: 34.89692, lng: 33.63386, exact: true, tel: "24501000",
     hours: { w: "Вт–Сб 08:00–16:00, Вс 09:00–14:00, Пн закрыто", s: "Вт–Сб 07:00–17:00, Вс 09:00–14:00, Пн закрыто" } },
   { id: "aradippou", d: "lar", name: "Арадиппу", place: "Арадиппу", lat: 34.94962, lng: 33.59268, exact: false, tel: "24501000",
     hours: { w: "Пн–Пт 08:00–16:00, Сб 07:00–17:00, Вс 09:00–14:00", s: "Пн–Пт 07:00–17:00, Сб 07:00–16:00, Вс 09:00–14:00" } },
-  { id: "dromolaxia", d: "lar", name: "Дромолаксия", place: "Дромолаксия", lat: 34.87306, lng: 33.58715, exact: false, tel: "24501000",
+  { id: "dromolaxia", d: "lar", name: "Дромолаксия", place: "Дромолаксия", lat: 34.868084, lng: 33.578773, exact: true, tel: "24501000",
     hours: { w: "Пн–Пт 08:00–16:00, Сб 07:00–16:00, Вс 09:00–14:00", s: "Пн–Сб 07:00–17:00, Вс 09:00–14:00" } },
   { id: "athienou", d: "lar", name: "Атиену", place: "Атиену", lat: 35.06186, lng: 33.5405, exact: false, tel: "24501000",
     hours: { w: "Пн–Пт 09:00–17:00, Сб 09:00–16:00, Вс 09:00–14:00", s: "Пн–Пт 09:00–17:00, Сб 09:00–16:00, Вс 09:00–14:00" } },
-  { id: "pyrga", d: "lar", name: "Пирга", place: "Пирга", lat: 34.92617, lng: 33.43211, exact: false, tel: "24501000",
+  { id: "pyrga", d: "lar", name: "Пирга", place: "Пирга", lat: 34.928561, lng: 33.445338, exact: true, tel: "24501000",
     hours: { w: "Пн–Пт 09:00–17:00, Сб 09:00–16:00, Вс 09:00–14:00", s: "Пн–Пт 09:00–17:00, Сб 09:00–16:00, Вс 09:00–14:00" } },
-  { id: "kofinou", d: "lar", name: "Кофину", place: "Кофину", lat: 34.82459, lng: 33.39202, exact: false, tel: "24501000",
+  { id: "kofinou", d: "lar", name: "Кофину", place: "Кофину", lat: 34.831659, lng: 33.389704, exact: true, tel: "24501000",
     hours: { w: "Пн и Ср 09:00–17:00, Сб 09:00–15:00", s: "Пн 09:00–17:00, Ср и Сб 09:00–16:00" } },
-  { id: "anafotia", d: "lar", name: "Анафотия", place: "Анафотия", lat: 34.82511, lng: 33.46347, exact: false, tel: "24501000",
+  { id: "anafotia", d: "lar", name: "Анафотия", place: "Анафотия", lat: 34.836302, lng: 33.469108, exact: true, tel: "24501000",
     hours: { w: "Пн, Ср и Сб 09:00–15:00", s: "Пн 09:00–15:00, Ср и Сб 09:00–16:00" } },
   { id: "troulloi", d: "lar", name: "Трулли", place: "Трулли", lat: 35.03298, lng: 33.61589, exact: false, tel: "24501000",
     hours: { w: "Вт 09:00–15:00, Пт 09:00–16:00", s: "Вт и Пт 09:00–16:00" } },
 
-  { id: "strovolos", d: "nic", name: "Строволос", place: "улица Халкидикис, 11", lat: 35.12116, lng: 33.37382, exact: true, tel: "77111216", hours: null },
-  { id: "alampra", d: "nic", name: "Алампра", place: "у Пера Хорио", lat: 35.008488, lng: 33.409672, exact: true, tel: "99950162", hours: null },
-  { id: "ergates", d: "nic", name: "Эргатес", place: "Эргатес", lat: 35.05405, lng: 33.24302, exact: false, tel: "99950290", hours: null, g: "https://maps.google.com/?cid=6039902350799622395" },
-  { id: "malounta", d: "nic", name: "Малунта", place: "Малунта", lat: 35.03546, lng: 33.18328, exact: false, tel: "99950266", hours: null },
-  { id: "kokkinotrimithia", d: "nic", name: "Коккинотримития", place: "Коккинотримития", lat: 35.15427, lng: 33.19865, exact: false, tel: "99950163", hours: null },
-  { id: "peristerona", d: "nic", name: "Перистерона", place: "Перистерона", lat: 35.12988, lng: 33.08, exact: false, tel: "99950170", hours: null },
-  { id: "astromeritis", d: "nic", name: "Астромерити", place: "Астромерити", lat: 35.13999, lng: 33.03749, exact: false, tel: "99950277", hours: null, g: "https://maps.google.com/?cid=6203254614702628955" },
-  { id: "linou", d: "nic", name: "Лину", place: "Лину, долина Солеа", lat: 35.07333, lng: 32.89291, exact: false, tel: "99950288", hours: null },
+  { id: "strovolos", d: "nic", name: "Строволос", place: "улица Халкидикис, 11", lat: 35.12116, lng: 33.37382, exact: true, tel: "22771090", hours: { w: "Пн–Сб 07:00–17:00, Вс 07:00–14:00, праздники закрыто", s: "Пн–Сб 07:00–19:00, Вс 07:00–14:00, праздники закрыто" } },
+  { id: "alampra", d: "nic", name: "Алампра", place: "у Пера Хорио", lat: 35.008488, lng: 33.409672, exact: true, tel: "22771090", hours: NIC_H },
+  { id: "ergates", d: "nic", name: "Эргатес", place: "Эргатес", lat: 35.05405, lng: 33.24302, exact: false, tel: "22771090", hours: NIC_H, g: "https://maps.google.com/?cid=6039902350799622395" },
+  { id: "malounta", d: "nic", name: "Малунта", place: "Малунта", lat: 35.03546, lng: 33.18328, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "kokkinotrimithia", d: "nic", name: "Коккинотримития", place: "Коккинотримития", lat: 35.15427, lng: 33.19865, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "peristerona", d: "nic", name: "Перистерона", place: "Перистерона", lat: 35.12988, lng: 33.08, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "astromeritis", d: "nic", name: "Астромерити", place: "Астромерити", lat: 35.13999, lng: 33.03749, exact: false, tel: "22771090", hours: NIC_H, g: "https://maps.google.com/?cid=6203254614702628955" },
+  { id: "linou", d: "nic", name: "Лину", place: "Лину, долина Солеа", lat: 35.07333, lng: 32.89291, exact: false, tel: "22771090", hours: NIC_H },
 
-  { id: "paphos", d: "paf", name: "Пафос", place: "район Муталлос", lat: 34.78611, lng: 32.41934, exact: true, tel: "99655985", hours: null },
-  { id: "geroskipou", d: "paf", name: "Героскипу", place: "проспект Макариоса III, Колони", lat: 34.748762, lng: 32.469672, exact: true, tel: "99655985", hours: null },
-  { id: "polis", d: "paf", name: "Полис-Хрисохус", place: "дорога F753 у Хрисоху", lat: 35.00205, lng: 32.42011, exact: true, tel: "99655985", hours: null }
+  { id: "paphos", d: "paf", name: "Пафос", place: "район Муталлос", lat: 34.78611, lng: 32.41934, exact: true, tel: "26912154", hours: same("Пн–Пт 08:00–17:00, Сб 08:00–13:00, Вс и праздники закрыто") },
+  { id: "geroskipou", d: "paf", name: "Героскипу", place: "проспект Макариоса III, Колони", lat: 34.748762, lng: 32.469672, exact: true, tel: "26912154", hours: same("Пн–Пт 08:00–17:00, Сб 08:00–13:00, Вс и праздники закрыто") },
+  { id: "polis", d: "paf", name: "Полис-Хрисохус", place: "дорога F753 у Хрисоху", lat: 35.00205, lng: 32.42011, exact: true, tel: "26912154", hours: same("Пн, Вт, Чт, Пт 08:00–17:00, Сб 08:00–13:00, Ср, Вс и праздники закрыто") },
+  { id: "pegeia", d: "paf", name: "Пейя", place: "у дороги на Акурсос", lat: 34.863588, lng: 32.399734, exact: true, tel: "26912154", hours: same("Пн, Вт, Чт, Пт 08:00–17:00, Сб 08:00–13:00, Ср, Вс и праздники закрыто") },
+  { id: "agia-varvara", d: "paf", name: "Агия Варвара", place: "Агия Варвара", lat: 34.749862, lng: 32.522703, exact: true, tel: "26912154", hours: same("Пн и Ср 08:00–17:00, Сб 08:00–13:00, остальные дни закрыто") }
 ];
 const QUERY = { aradippou: "Aradippou", dromolaxia: "Dromolaxia", athienou: "Athienou", pyrga: "Pyrga Larnaca", kofinou: "Kofinou", anafotia: "Anafotida", troulloi: "Troulloi",
   malounta: "Malounta", kokkinotrimithia: "Kokkinotrimithia", peristerona: "Peristerona", linou: "Linou" };
@@ -260,7 +298,7 @@ const telFmt = t => t.length === 8 ? t.slice(0, 2) + " " + t.slice(2, 5) + " " +
 const route = p => p.exact ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng
   : (p.g || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Green Point " + (QUERY[p.id] || p.name) + " Cyprus"));
 const hoursHTML = p => p.hours
-  ? '<span class="lbl">' + (summer ? "Летом: " : "Зимой: ") + '</span>' + (summer ? p.hours.s : p.hours.w)
+  ? p.hours.all || '<span class="lbl">' + (summer ? "Летом: " : "Зимой: ") + '</span>' + (summer ? p.hours.s : p.hours.w)
   : '<span class="lbl">Часы уточняйте по телефону</span>';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -358,6 +396,7 @@ near.addEventListener("click", () => {
 });
 
 /* Полоса сверху получает границу, когда страница прокручена. */
+{ const h = document.getElementById("hol"); h.hidden = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Nicosia" }) > h.dataset.until; }
 const tb = document.querySelector(".topbar");
 addEventListener("scroll", () => tb.classList.toggle("stuck", scrollY > 4), { passive: true });
 

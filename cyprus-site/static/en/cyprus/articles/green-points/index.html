@@ -127,6 +127,7 @@
   @media (min-width: 900px) { .what { grid-template-columns: 1fr 1fr; } }
   .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
   .box h2 { margin: 0 0 8px; font: 700 1.35rem/1.1 var(--display); }
+  .hol { margin: 14px 0 16px; border-left: 4px solid var(--copper); } .hol[hidden] { display: none; }
   .box ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
   .box li::marker { color: var(--copper); }
   .box.no li::marker { color: var(--muted); }
@@ -161,6 +162,15 @@
       <button type="button" class="chip geo" id="near" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/></svg>Near me</button>
     </div>
 
+    <div class="box hol" id="hol" data-until="2027-01-06">
+      <h2>Holiday hours</h2>
+      <ul>
+        <li><b>Larnaca district:</b> 24 and 31 December until 13:00. Closed on 25 and 26 December, 1 and 6 January. Open on Sunday 27 December.</li>
+        <li><b>Nicosia, Limassol and Paphos districts:</b> closed on public holidays, so certainly on 25 December, 1 and 6 January. Call before you go on 24, 26 or 31 December.</li>
+        <li><b>Nicosia Municipality’s own sites</b> in Kaimakli and Agios Dometios: closed from 24 to 27 December and on 1 January.</li>
+      </ul>
+    </div>
+
     <div class="gp">
       <div class="mapcol">
         <div id="map" role="region" aria-label="Map of Green Points"></div>
@@ -182,7 +192,7 @@
           <li>paints, glue, vegetable and motor oil, medicines, lamps, thermometers</li>
           <li>a small amount of construction waste from DIY renovation</li>
         </ul>
-        <p>There are volume limits for large items and building materials, and each district has its own. If you are bringing a lot, it is better to call ahead.</p>
+        <p>Everything is free. In the Paphos district, trucks, vans and pickups are not let in.</p>
       </div>
       <div class="box no">
         <h2>What they will not accept</h2>
@@ -196,7 +206,30 @@
       </div>
     </section>
 
-    <p class="src">Addresses, hours and phone numbers are based on data from the district self-government organisations (EOA) of Limassol and Larnaca and the Green Points operators in Nicosia and Paphos, November 2026. Hours sometimes change and some sites close temporarily, so it is best to call before you go. General line for Green Points in Nicosia district: <a href="tel:+35777111216">77 11 12 16</a>.</p>
+    <section class="what" aria-label="Limits">
+      <div class="box">
+        <h2>How much you can bring: Limassol</h2>
+        <ul>
+          <li>furniture, mattresses, carpets: up to 2 m³ per six months</li>
+          <li>branches: up to 3 m³ per four months</li>
+          <li>tiles, sanitary ware, rubble: up to 200 kg per six months</li>
+          <li>clothes and fabric: up to 20 kg per six months</li>
+          <li>paint and glue: up to 30 litres per six months</li>
+          <li>appliances, paper, metal, batteries: no limit</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h2>How much you can bring: Nicosia</h2>
+        <ul>
+          <li>rubble: up to 100 kg per visit and one tonne per six months</li>
+          <li>appliances: household amounts, but whole, with the motor and wires</li>
+          <li>fold cardboard boxes, take off the tape and keep polystyrene separate</li>
+        </ul>
+        <p>Linou and Malounta have reuse shops that take items in good condition. We found no exact limits for Larnaca and Paphos.</p>
+      </div>
+    </section>
+
+    <p class="src">Checked on 23 December 2026. Sources: <a href="https://ndlgo.org.cy/en/prasinasimeia/" target="_blank" rel="noopener">Nicosia</a>, <a href="https://www.oeda-lemesou.com/el/prasina-simeia/orario-leitourgias-prasinon-simeion" target="_blank" rel="noopener">Limassol</a>, <a href="https://eoap.org.cy/prasina-simeia/" target="_blank" rel="noopener">Paphos</a>. Larnaca district hours come from the district organisation in November. They have changed several times this year, so call before you go: <a href="tel:+35724501000">24 501 000</a>. Nicosia itself has two more temporary municipal sites, in Kaimakli (2 Yianni Koromia) and Agios Dometios; they are not on the map.</p>
   </main>
 
   <footer>
@@ -214,41 +247,46 @@
    hours: { w: winter schedule (October–March), s: summer schedule (April–September) } or null if there are no official hours. */
 const D = { nic: "Nicosia district", lim: "Limassol district", lar: "Larnaca district", paf: "Paphos district" };
 const LIM_H = "Mon–Sat 08:00–16:00, Sun and public holidays closed";
+/* Nicosia: ndlgo.org.cy/prasinasimeia, Paphos: eoap.org.cy/prasina-simeia, Limassol: oeda-lemesou.com – checked 23 Dec 2026. */
+const NIC_H = { w: "Mon–Sat 08:00–17:00, Sun 08:00–14:00, public holidays closed", s: "Mon–Sat 08:00–19:00, Sun 08:00–14:00, public holidays closed" };
+const same = h => ({ all: h });
 const POINTS = [
-  { id: "kolossi", d: "lim", name: "Kolossi", place: "by the Limassol–Paphos highway", lat: 34.689347, lng: 32.935723, exact: true, tel: "99244578", hours: { w: LIM_H, s: LIM_H } },
-  { id: "avdimou", d: "lim", name: "Avdimou", place: "Avdimou, on the road to Pissouri", lat: 34.696843, lng: 32.770598, exact: true, tel: "99240678", hours: { w: LIM_H, s: LIM_H } },
-  { id: "fasoula", d: "lim", name: "Fasoula", place: "Fasoula", lat: 34.73285, lng: 33.03795, exact: true, tel: "99240687", hours: { w: LIM_H, s: LIM_H } },
-  { id: "parekklisia", d: "lim", name: "Parekklisia", place: "Parekklisia", lat: 34.758999, lng: 33.159638, exact: true, tel: "99245203", hours: { w: LIM_H, s: LIM_H } },
+  { id: "kolossi", d: "lim", name: "Kolossi", place: "by the Limassol–Paphos highway", lat: 34.689347, lng: 32.935723, exact: true, tel: "99244578", hours: same(LIM_H) },
+  { id: "avdimou", d: "lim", name: "Avdimou", place: "Avdimou, on the road to Pissouri", lat: 34.696843, lng: 32.770598, exact: true, tel: "99240678", hours: same(LIM_H) },
+  { id: "fasoula", d: "lim", name: "Fasoula", place: "Fasoula", lat: 34.73285, lng: 33.03795, exact: true, tel: "99240687", hours: same(LIM_H) },
+  { id: "parekklisia", d: "lim", name: "Parekklisia", place: "Parekklisia", lat: 34.758999, lng: 33.159638, exact: true, tel: "99245203", hours: same(LIM_H) },
 
   { id: "larnaca", d: "lar", name: "Larnaca", place: "Vasilis Michaelides Street", lat: 34.89692, lng: 33.63386, exact: true, tel: "24501000",
     hours: { w: "Tue–Sat 08:00–16:00, Sun 09:00–14:00, Mon closed", s: "Tue–Sat 07:00–17:00, Sun 09:00–14:00, Mon closed" } },
   { id: "aradippou", d: "lar", name: "Aradippou", place: "Aradippou", lat: 34.94962, lng: 33.59268, exact: false, tel: "24501000",
     hours: { w: "Mon–Fri 08:00–16:00, Sat 07:00–17:00, Sun 09:00–14:00", s: "Mon–Fri 07:00–17:00, Sat 07:00–16:00, Sun 09:00–14:00" } },
-  { id: "dromolaxia", d: "lar", name: "Dromolaxia", place: "Dromolaxia", lat: 34.87306, lng: 33.58715, exact: false, tel: "24501000",
+  { id: "dromolaxia", d: "lar", name: "Dromolaxia", place: "Dromolaxia", lat: 34.868084, lng: 33.578773, exact: true, tel: "24501000",
     hours: { w: "Mon–Fri 08:00–16:00, Sat 07:00–16:00, Sun 09:00–14:00", s: "Mon–Sat 07:00–17:00, Sun 09:00–14:00" } },
   { id: "athienou", d: "lar", name: "Athienou", place: "Athienou", lat: 35.06186, lng: 33.5405, exact: false, tel: "24501000",
     hours: { w: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00", s: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00" } },
-  { id: "pyrga", d: "lar", name: "Pyrga", place: "Pyrga", lat: 34.92617, lng: 33.43211, exact: false, tel: "24501000",
+  { id: "pyrga", d: "lar", name: "Pyrga", place: "Pyrga", lat: 34.928561, lng: 33.445338, exact: true, tel: "24501000",
     hours: { w: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00", s: "Mon–Fri 09:00–17:00, Sat 09:00–16:00, Sun 09:00–14:00" } },
-  { id: "kofinou", d: "lar", name: "Kofinou", place: "Kofinou", lat: 34.82459, lng: 33.39202, exact: false, tel: "24501000",
+  { id: "kofinou", d: "lar", name: "Kofinou", place: "Kofinou", lat: 34.831659, lng: 33.389704, exact: true, tel: "24501000",
     hours: { w: "Mon and Wed 09:00–17:00, Sat 09:00–15:00", s: "Mon 09:00–17:00, Wed and Sat 09:00–16:00" } },
-  { id: "anafotia", d: "lar", name: "Anafotia", place: "Anafotia", lat: 34.82511, lng: 33.46347, exact: false, tel: "24501000",
+  { id: "anafotia", d: "lar", name: "Anafotia", place: "Anafotia", lat: 34.836302, lng: 33.469108, exact: true, tel: "24501000",
     hours: { w: "Mon, Wed and Sat 09:00–15:00", s: "Mon 09:00–15:00, Wed and Sat 09:00–16:00" } },
   { id: "troulloi", d: "lar", name: "Troulloi", place: "Troulloi", lat: 35.03298, lng: 33.61589, exact: false, tel: "24501000",
     hours: { w: "Tue 09:00–15:00, Fri 09:00–16:00", s: "Tue and Fri 09:00–16:00" } },
 
-  { id: "strovolos", d: "nic", name: "Strovolos", place: "11 Chalkidikis Street", lat: 35.12116, lng: 33.37382, exact: true, tel: "77111216", hours: null },
-  { id: "alampra", d: "nic", name: "Alampra", place: "near Pera Chorio", lat: 35.008488, lng: 33.409672, exact: true, tel: "99950162", hours: null },
-  { id: "ergates", d: "nic", name: "Ergates", place: "Ergates", lat: 35.05405, lng: 33.24302, exact: false, tel: "99950290", hours: null, g: "https://maps.google.com/?cid=6039902350799622395" },
-  { id: "malounta", d: "nic", name: "Malounta", place: "Malounta", lat: 35.03546, lng: 33.18328, exact: false, tel: "99950266", hours: null },
-  { id: "kokkinotrimithia", d: "nic", name: "Kokkinotrimithia", place: "Kokkinotrimithia", lat: 35.15427, lng: 33.19865, exact: false, tel: "99950163", hours: null },
-  { id: "peristerona", d: "nic", name: "Peristerona", place: "Peristerona", lat: 35.12988, lng: 33.08, exact: false, tel: "99950170", hours: null },
-  { id: "astromeritis", d: "nic", name: "Astromeritis", place: "Astromeritis", lat: 35.13999, lng: 33.03749, exact: false, tel: "99950277", hours: null, g: "https://maps.google.com/?cid=6203254614702628955" },
-  { id: "linou", d: "nic", name: "Linou", place: "Linou, Solea valley", lat: 35.07333, lng: 32.89291, exact: false, tel: "99950288", hours: null },
+  { id: "strovolos", d: "nic", name: "Strovolos", place: "11 Chalkidikis Street", lat: 35.12116, lng: 33.37382, exact: true, tel: "22771090", hours: { w: "Mon–Sat 07:00–17:00, Sun 07:00–14:00, public holidays closed", s: "Mon–Sat 07:00–19:00, Sun 07:00–14:00, public holidays closed" } },
+  { id: "alampra", d: "nic", name: "Alampra", place: "near Pera Chorio", lat: 35.008488, lng: 33.409672, exact: true, tel: "22771090", hours: NIC_H },
+  { id: "ergates", d: "nic", name: "Ergates", place: "Ergates", lat: 35.05405, lng: 33.24302, exact: false, tel: "22771090", hours: NIC_H, g: "https://maps.google.com/?cid=6039902350799622395" },
+  { id: "malounta", d: "nic", name: "Malounta", place: "Malounta", lat: 35.03546, lng: 33.18328, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "kokkinotrimithia", d: "nic", name: "Kokkinotrimithia", place: "Kokkinotrimithia", lat: 35.15427, lng: 33.19865, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "peristerona", d: "nic", name: "Peristerona", place: "Peristerona", lat: 35.12988, lng: 33.08, exact: false, tel: "22771090", hours: NIC_H },
+  { id: "astromeritis", d: "nic", name: "Astromeritis", place: "Astromeritis", lat: 35.13999, lng: 33.03749, exact: false, tel: "22771090", hours: NIC_H, g: "https://maps.google.com/?cid=6203254614702628955" },
+  { id: "linou", d: "nic", name: "Linou", place: "Linou, Solea valley", lat: 35.07333, lng: 32.89291, exact: false, tel: "22771090", hours: NIC_H },
 
-  { id: "paphos", d: "paf", name: "Paphos", place: "Mutallos area", lat: 34.78611, lng: 32.41934, exact: true, tel: "99655985", hours: null },
-  { id: "geroskipou", d: "paf", name: "Geroskipou", place: "Makarios III Avenue, Koloni", lat: 34.748762, lng: 32.469672, exact: true, tel: "99655985", hours: null },
-  { id: "polis", d: "paf", name: "Polis Chrysochous", place: "F753 road near Chrysochou", lat: 35.00205, lng: 32.42011, exact: true, tel: "99655985", hours: null }
+  { id: "paphos", d: "paf", name: "Paphos", place: "Mutallos area", lat: 34.78611, lng: 32.41934, exact: true, tel: "26912154", hours: same("Mon–Fri 08:00–17:00, Sat 08:00–13:00, Sun and public holidays closed") },
+  { id: "geroskipou", d: "paf", name: "Geroskipou", place: "Makarios III Avenue, Koloni", lat: 34.748762, lng: 32.469672, exact: true, tel: "26912154", hours: same("Mon–Fri 08:00–17:00, Sat 08:00–13:00, Sun and public holidays closed") },
+  { id: "polis", d: "paf", name: "Polis Chrysochous", place: "F753 road near Chrysochou", lat: 35.00205, lng: 32.42011, exact: true, tel: "26912154", hours: same("Mon, Tue, Thu, Fri 08:00–17:00, Sat 08:00–13:00, Wed, Sun and public holidays closed") },
+  { id: "pegeia", d: "paf", name: "Pegeia", place: "by the road to Akoursos", lat: 34.863588, lng: 32.399734, exact: true, tel: "26912154", hours: same("Mon, Tue, Thu, Fri 08:00–17:00, Sat 08:00–13:00, Wed, Sun and public holidays closed") },
+  { id: "agia-varvara", d: "paf", name: "Agia Varvara", place: "Agia Varvara", lat: 34.749862, lng: 32.522703, exact: true, tel: "26912154", hours: same("Mon and Wed 08:00–17:00, Sat 08:00–13:00, closed on other days") }
 ];
 const QUERY = { aradippou: "Aradippou", dromolaxia: "Dromolaxia", athienou: "Athienou", pyrga: "Pyrga Larnaca", kofinou: "Kofinou", anafotia: "Anafotida", troulloi: "Troulloi",
   malounta: "Malounta", kokkinotrimithia: "Kokkinotrimithia", peristerona: "Peristerona", linou: "Linou" };
@@ -258,7 +296,7 @@ const telFmt = t => t.length === 8 ? t.slice(0, 2) + " " + t.slice(2, 5) + " " +
 const route = p => p.exact ? "https://www.google.com/maps/dir/?api=1&destination=" + p.lat + "," + p.lng
   : (p.g || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Green Point " + (QUERY[p.id] || p.name) + " Cyprus"));
 const hoursHTML = p => p.hours
-  ? '<span class="lbl">' + (summer ? "Summer: " : "Winter: ") + '</span>' + (summer ? p.hours.s : p.hours.w)
+  ? p.hours.all || '<span class="lbl">' + (summer ? "Summer: " : "Winter: ") + '</span>' + (summer ? p.hours.s : p.hours.w)
   : '<span class="lbl">Please check the hours by phone</span>';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -356,6 +394,7 @@ near.addEventListener("click", () => {
 });
 
 /* The top bar gets a border when the page is scrolled. */
+{ const h = document.getElementById("hol"); h.hidden = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Nicosia" }) > h.dataset.until; }
 const tb = document.querySelector(".topbar");
 addEventListener("scroll", () => tb.classList.toggle("stuck", scrollY > 4), { passive: true });
 
