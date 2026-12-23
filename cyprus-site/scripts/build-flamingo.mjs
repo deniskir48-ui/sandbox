@@ -132,6 +132,7 @@ export function buildFlamingo({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     <div class="spots">${spots.map(card).join('')}
     </div>
     ${more.map(section).join('')}
+    <p class="jump"><a href="${pre}/cyprus/articles/flamingo-na-kipre/">${t('Статья: откуда прилетают фламинго и почему они розовые →', 'Article: where flamingos come from and why they are pink →')}</a></p>
     <h2 class="grp">${t('Источники', 'Sources')}</h2>
     <ul class="src">${D.sources.map(([ru, en, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t(ru, en))}</a></li>`).join('')}</ul>
     <p class="meta">${t(`Проверено ${dm(D.checked, true)} года. Точки и стоянки – по OpenStreetMap и местам встреч BirdLife Cyprus.`, `Checked ${dm(D.checked, true)}. Viewpoints and parking come from OpenStreetMap and BirdLife Cyprus meeting points.`)}</p>
