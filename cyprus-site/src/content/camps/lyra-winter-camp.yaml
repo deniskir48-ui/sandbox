@@ -1,0 +1,33 @@
+name: LYRA Winter Camp
+status: published
+order: 8
+city: limassol
+type: day
+ages: 2,5–7 лет
+age_min: 2.5
+age_max: 7.0
+days: 21 22 23 28 29 30 4 5 6 7 8
+language: русский, английский
+food: false
+lead: Каждый день рисование, музыка, игры и прогулки. Занятия ведут педагоги школы.
+facts:
+- k: Даты
+  v: 21–23, 28–30 декабря и 4–8 января
+- k: Время
+  v: 09:00–14:00, по запросу до 18:00
+- k: Место
+  v: LYRA Music & Arts, Marias Sygklitikis 8
+- k: Язык
+  v: русский, педагоги говорят и по-английски
+- k: Цена
+  v: €120 за три дня в декабре, €200 за 4–8 января. Стоимость продлёнки не указана.
+- k: Питание
+  v: Не указано.
+- k: Программа
+  v: Рисование, знакомство с музыкальными инструментами и ритмом, квесты и игры на воздухе.
+- k: Контакт
+  v: +357 97 767337 · @lyra_music_limassol
+sources:
+- title: summerafter.com ↗
+  url: https://summerafter.com/camps/lyra-winter-camp/
+verified_at: '2026-12-23'

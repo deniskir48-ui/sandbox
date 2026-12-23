@@ -1,6 +1,8 @@
 title: 'Рождественский грузовик Coca-Cola: маршрут 2026'
-source: Расписание прислал владелец 12.12.2026 (анонс маршрута)
-checked: '2026-12-12'
+source: Официальное расписание Coca-Cola, сверено 23.12.2026 (первую версию прислал владелец 12.12.2026)
+url: https://www.coca-cola.com/cy/el/offerings/christmas-truck-tour
+url_en: https://www.coca-cola.com/cy/el/offerings/christmas-truck-tour-en
+checked: '2026-12-23'
 geo: 'Координаты по OpenStreetMap (Nominatim, Photon) и адресам: с сайтов магазинов и от владельца 12.12.2026 (Gazebo Mare, Barleys, Rio Bravo, MAS Mikropolis, Lysiotis, Karseras, Papa Johns). approx: true — дом на карте не найден, точка на улице или в посёлке; ссылка «Карта» ведёт по адресу.'
 days:
 - date: '2026-12-17'
@@ -130,17 +132,10 @@ days:
     lat: 34.66829
     lon: 32.90558
     address: 'MW94+868 Episkopi'
-  - venue: MAS Karseras Hypermarket
-    area: Лимассол
-    area_en: Limassol
-    time: 17:30–18:30
-    lat: 34.6865
-    lon: 33.0275
-    address: 'Le Corbusier 47, Limassol'
   - venue: Sklavenitis Hypermarket (Columbia)
     area: Гермасойя, Лимассол
     area_en: Germasogeia, Limassol
-    time: 19:00–20:30
+    time: 17:45–19:45
     lat: 34.70151
     lon: 33.07628
 - date: '2026-12-29'

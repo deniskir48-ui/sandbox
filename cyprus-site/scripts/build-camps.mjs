@@ -41,6 +41,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   const list = loadCamps(lang);
   if (!list.length) return null;
   const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
+    .slist .going { color: var(--copper); font-weight: 600; } .slist .going[hidden], .chip[hidden] { display: none; }
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; } .slist .pr { font-weight: 700; } .pr { font-weight: 700; margin: 8px 0 0; } .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .camps { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 12px; }
@@ -72,12 +73,16 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   // Как во всём Гиде: в списке короткая плитка, у каждого лагеря своя страница (решение владельца 12.12).
   const datesOf = (c) => (c.facts.find((f) => f.k === 'Даты' || f.k === 'Dates') ?? {}).v ?? '';
   const tile = (c) => `
-      <li data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-food="${c.food ? 1 : ''}" data-days=" ${c.days} "><a href="${P}${c.slug}/">
+      <li data-city="${c.city}" data-type="${c.type}" data-min="${c.age_min ?? ''}" data-max="${c.age_max ?? ''}" data-lang="${esc(c.language ?? '')}" data-food="${c.food ? 1 : ''}" data-days=" ${c.days} " data-start="${firstDay(c)}" data-last="${lastDay(c)}"><a href="${P}${c.slug}/">
         <span class="top"><b>${esc(c.name)}</b><span class="kind">${esc(TYPE[c.type])}</span></span>
         <span class="where">${esc([CITY[c.city], c.ages].join(' · '))}</span>
         <span class="where">${esc(datesOf(c))}</span>
+        ${c.type === 'overnight' ? `<span class="where going" hidden>${t('Смена уже идёт', 'Already under way')}</span>` : ''}
         ${priceShort(c) ? `<span class="lng pr">${esc(priceShort(c))}</span>` : ''}
       </a></li>`;
+  const vd = (c) => { const n = +String(c.verified_at instanceof Date ? c.verified_at.toISOString() : c.verified_at).slice(8, 10); return [`${n} декабря 2026 года`, `${n} December 2026`]; };
+  // Последний день программы: после него карточка в списке скрывается (DEC-W139).
+  const lastDay = (c) => String(c.days).trim().split(/\s+/).map((x) => dayIso(+x)).sort().pop(), firstDay = (c) => String(c.days).trim().split(/\s+/).map((x) => dayIso(+x)).sort()[0];
   const detail = (c) => {
     const others = list.filter((x) => x.city === c.city && x.slug !== c.slug);
     return `
@@ -89,7 +94,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     <dl class="facts">${c.facts.map((f) => `<dt>${esc(f.k)}</dt><dd>${dd(f)}</dd>`).join('')}</dl>
     ${c.note ? `<p class="note">${esc(c.note)}</p>` : ''}
     ${c.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${c.sources.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title.replace(/\s*↗$/, ''))} ↗</a></li>`).join('')}</ul>` : ''}
-    <p class="meta">${t('Проверено 12 декабря 2026 года по сайтам организаторов и афишам. Наличие мест не проверялось: перед записью уточняйте у организатора.', 'Checked on 12 December 2026 against organisers’ websites and listings. Availability was not checked: confirm with the organiser before booking.')}</p>
+    <p class="meta">${t(`Проверено ${vd(c)[0]} по сайтам организаторов и афишам. Наличие мест не проверялось: перед записью уточняйте у организатора.`, `Checked on ${vd(c)[1]} against organisers’ websites and listings. Availability was not checked: confirm with the organiser before booking.`)}</p>
     ${others.length ? `<nav class="more" aria-label="${t('Другие лагеря', 'Other camps')}"><h2>${t('Ещё лагеря', 'More camps')}: ${esc(CITY[c.city])}</h2><ul>${others.map((x) => `<li><a href="${P}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
   const nDay = list.filter((c) => c.type === 'day').length, nNight = list.length - nDay;
@@ -102,7 +107,7 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   <main class="sch">
     <p class="crumb"><a href="${AF}">${t('Афиша', 'What’s on')}</a> · ${t('Детям', 'For kids')}</p>
     <h1>${t('Детские лагеря на зимних каникулах', 'Kids’ camps over the winter holidays')}</h1>
-    <p class="lead">${EN ? `20 December – 8 January: ${nDay} day programmes and ${nNight} overnight camps. Checked on 12 December 2026 against organisers’ websites, local listings and announcements sent to us. Availability was not checked: confirm with the organiser before booking.` : `20 декабря – 8 января: ${nDay} дневных программ и ${nNight} смен с проживанием. Проверено 12 декабря 2026 года по сайтам организаторов, местным афишам и присланным анонсам. Наличие мест не проверялось: перед записью уточняйте у организатора.`}</p>
+    <p class="lead">${EN ? `20 December – 8 January: ${nDay} day programmes and ${nNight} overnight camps. Almost all were rechecked on 23 December 2026; each camp’s page shows its own check date. Finished programmes are hidden. Availability was not checked: confirm with the organiser before booking.` : `20 декабря – 8 января: ${nDay} дневных программ и ${nNight} смен с проживанием. Почти все перепроверены 23 декабря 2026 года, дата проверки есть на странице каждого лагеря. Закончившиеся программы скрыты. Наличие мест не проверялось: перед записью уточняйте у организатора.`}</p>
     <div class="chips" role="group" aria-label="${t('Город', 'City')}">
       <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${list.length}</small></button>${CITIES.filter(([c]) => counts[c]).map(([c, t]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(t)} <small>${counts[c]}</small></button>`).join('')}
@@ -127,9 +132,16 @@ export function buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
   ${s.foot}
 </div>
 <script>(function () {
-  var chips = document.querySelectorAll('.chips .chip'), items = document.querySelectorAll('#cl li'), found = document.getElementById('found'), reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
+  var chips = document.querySelectorAll('.chips .chip'), items = [].slice.call(document.querySelectorAll('#cl li')), found = document.getElementById('found'), reset = document.getElementById('f-reset'), empty = document.getElementById('empty'),
     sel = { type: document.getElementById('f-type'), age: document.getElementById('f-age'), lang: document.getElementById('f-lang'), day: document.getElementById('f-day'), food: document.getElementById('f-food') }, st = { city: '', type: '', age: '', lang: '', day: '', food: '' };
   ${EN ? "function w(n) { return n === 1 ? 'programme' : 'programmes'; }" : "function w(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'программа' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'программы' : 'программ'; }"}
+  // Закончившиеся программы и прошедшие дни убираем, счётчики городов пересчитываем.
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+  if (today <= '2027-01-08') {
+    items = items.filter(function (li) { var past = li.dataset.last < today; if (past) li.remove(); else if (li.dataset.start < today && li.querySelector('.going')) li.querySelector('.going').hidden = false; return !past; });
+    chips.forEach(function (b) { var n = items.filter(function (li) { return !b.dataset.city || li.dataset.city === b.dataset.city; }).length; b.querySelector('small').textContent = n; if (!n) b.hidden = true; });
+    [].slice.call(sel.day.options).forEach(function (o) { if (o.value && (+o.value >= 15 ? '2026-12-' + o.value : '2027-01-0' + o.value) < today) o.remove(); });
+  }
   function ok(li) { var d = li.dataset;
     if (st.city && d.city !== st.city) return false;
     if (st.type && d.type !== st.type) return false;

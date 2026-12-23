@@ -40,17 +40,18 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     .xd-top { display: inline-block; margin-left: 6px; vertical-align: 2px; font: 700 .72rem var(--body); color: #fff; background: var(--copper); border-radius: 999px; padding: 2px 8px; }
     .xd-l a { color: var(--patina); font-weight: 600; text-underline-offset: 3px; } .xd-a { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .92rem; }
     .xd-w { display: flex; flex-wrap: wrap; gap: 4px; } .xd-w span { font-size: .74rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
+    .xd-past { margin: 14px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .xd-past[hidden], .xd-c[hidden] { display: none; } .body .xd-sum ul { margin: 0; padding-left: 20px; } .xd-pg { color: var(--copper) !important; }
     .xd-empty { margin: 18px 0 0; color: var(--muted); } .xd-sum { margin: 34px 0 0; } .xd-sum h2 { font: 700 1.4rem/1.15 var(--display); margin: 0 0 10px; }` });
   const s = shell('/cyprus/christmas/', false);
   const whoName = Object.fromEntries(WHO);
-  const li = (x, d) => `<li data-type="${typeOf(x)}" data-first="${x.days[0] === d ? 1 : 0}" data-days="${x.days.join(' ')}" data-who="${x.who.join(' ')}" data-city="${esc(x.city)}" data-p="${x.prio}">
+  const li = (x, d) => `<li data-type="${typeOf(x)}" data-days="${x.days.join(' ')}" data-who="${x.who.join(' ')}" data-city="${esc(x.city)}" data-p="${x.prio}">
         <span class="xd-t">${esc([x.days.length > 1 ? x.date : '', x.time].filter(Boolean).join(', ') || 'Весь день')} · ${esc([x.city, x.venue].filter(Boolean).join(', '))}</span>
         <b>${esc(x.title)}${x.prio === 1 ? '<span class="xd-top">Главное</span>' : ''}</b>
         ${x.what ? `<p>${esc(x.what)}</p>` : ''}
         <p class="xd-m">${esc([x.fmt, x.price].filter(Boolean).join(' · '))}</p>
         ${x.note ? `<p class="xd-n">${esc(x.note)}</p>` : ''}
         <span class="xd-w">${x.who.map((w) => `<span>${esc(whoName[w])}</span>`).join('')}</span>
-        <span class="xd-a"><a href="${esc(x.url)}" target="_blank" rel="noopener">Анонс: ${esc(x.src || new URL(x.url).hostname.replace(/^www\./, ''))} ↗</a>${x.more ? `<a href="${esc(x.more)}" target="_blank" rel="noopener">${esc(x.more_src || new URL(x.more).hostname.replace(/^www\./, ''))} ↗</a>` : ''}</span>
+         <span class="xd-a">${x.page ? `<a class="xd-pg" href="/cyprus/afisha/${x.page}/">Подробнее →</a>` : ''}${/citycompas\.com/.test(x.url) ? '' : `<a href="${esc(x.url)}" target="_blank" rel="noopener">Анонс: ${esc(x.src || new URL(x.url).hostname.replace(/^www\./, ''))} ↗</a>`}${x.more ? `<a href="${esc(x.more)}" target="_blank" rel="noopener">${esc(x.more_src || new URL(x.more).hostname.replace(/^www\./, ''))} ↗</a>` : ''}</span>
       </li>`;
   const plural = (n) => (n % 10 === 1 && n % 100 !== 11 ? 'вариант' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'варианта' : 'вариантов');
   const n = items.length;
@@ -73,8 +74,9 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   <main class="art">
     <p class="crumb"><a href="/cyprus/christmas/">Рождество на Кипре</a></p>
     <h1>Куда пойти на Рождество: 24–26 декабря</h1>
+    <p class="xd-past" id="xd-past" hidden>Рождество уже прошло. Смотрите, <a href="/cyprus/new-year-2027/">куда пойти на Новый год</a> и что идёт сейчас в <a href="/cyprus/afisha/">афише</a>.</p>
     <div class="body">
-      <p>${n} ${plural(n)} на Сочельник, Рождество и 26 декабря: ужины и обеды, вечеринки, концерты, рождественские деревни и события для детей. Выберите день, тип и город, а если идёте с детьми или один, отметьте это. Каждое событие сверено с анонсом 17 декабря, но места и цены уточняйте у организатора.</p>
+      <p>${n} ${plural(n)} на Сочельник, Рождество и 26 декабря: ужины и обеды, вечеринки, концерты, рождественские деревни и события для детей. Выберите день, тип и город, а если идёте с детьми или один, отметьте это. Подборку перепроверили 23 декабря, но места и цены уточняйте у организатора. Прошедшие дни скрываются сами.</p>
       <div class="xd-f">
         <div class="xd-row" role="group" aria-label="С кем">${[['', 'Все'], ...WHO_F].map(([k, t]) => `<button type="button" class="xd-c" data-who="${k}" aria-pressed="${k ? 'false' : 'true'}">${esc(t)} <small>${k ? items.filter((x) => x.who.includes(k)).length : n}</small></button>`).join('')}</div>
         <div class="xd-row" role="group" aria-label="День">${[['', 'Все дни'], ...DAYS.map(([d]) => [String(d), `${d} декабря`])].map(([k, t]) => `<button type="button" class="xd-c" data-day="${k}" aria-pressed="${k ? 'false' : 'true'}">${esc(t)}</button>`).join('')}</div>
@@ -85,6 +87,12 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
       ${DAYS.map(([d, t, sub]) => `<h2 class="xd-day" data-day="${d}">${esc(t)}<small>${esc(sub)}</small></h2>
       <ul class="xd-l" data-day="${d}">${items.filter((x) => x.days.includes(d)).map((x) => li(x, d)).join('')}</ul>`).join('\n      ')}
       <p class="xd-empty" id="xd-empty" hidden>Под такие фильтры ничего нет. Попробуйте другой день или город.</p>
+ <section class="xd-sum" aria-labelledby="xd-imp-h"><h2 id="xd-imp-h">Важно знать</h2><ul>
+        <li>25 декабря деревни открываются позже: большинство в 15:00–16:00, Дериния в 18:30, Какопетрия в 11:00.</li>
+        <li>Санты 25 декабря нет в программах Какопетрии и Лофу. В Статосе и Деринии он будет.</li>
+        <li>25 и 26 декабря закрыты рынки в Пафосе, на площади Элефтерия и у Mall of Cyprus. Рынок в Ларнаке открывается 26-го.</li>
+        <li>Обеды 25 декабря часто распроданы заранее, поэтому сначала позвоните. В ресторане Red Pepper в Ларнаке мест на Рождество уже нет.</li>
+        <li>В горах на 5–10 градусов холоднее, чем в городе.</li></ul></section>
       <section class="xd-sum" aria-labelledby="xd-sum-h"><h2 id="xd-sum-h">Коротко: Рождество на Кипре 24–26 декабря</h2><p>${esc(sumIntro)}</p>${sumDays.map((s) => `<p>${esc(s.text)}</p>`).join('')}</section>
       <p class="meta">Подборка City Compas по анонсам организаторов, visitcyprus.com и афиш. Наличие мест не проверялось: перед походом бронируйте или звоните. Ещё: <a href="/cyprus/christmas/">Рождество на Кипре</a> (парки и деревни на весь сезон) и <a href="/cyprus/afisha/">афиша на неделю</a>.</p>
     </div>
@@ -94,12 +102,17 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
 <script>(function () {
   var who = '', day = '', type = '', city = '', sel = document.getElementById('xd-city'), cnt = document.getElementById('xd-cnt'), empty = document.getElementById('xd-empty');
   function pl(n) { var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'вариант' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'варианта' : 'вариантов'; }
+  // Сегодня по Кипру: прошедшие дни (24–26 декабря) прячем.
+  var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' }), min = /^2026-12-2[56]$/.test(t) ? +t.slice(8) : 24;
+  if (t > '2026-12-26') document.getElementById('xd-past').hidden = false;
+  document.querySelectorAll('.xd-c[data-day]').forEach(function (b) { if (b.dataset.day && +b.dataset.day < min) b.hidden = true; });
+  function first(li) { return li.dataset.days.split(' ').filter(function (d) { return +d >= min; })[0]; }
   function apply() {
     var total = 0;
     document.querySelectorAll('.xd-l').forEach(function (ul) {
       var shown = 0;
       ul.querySelectorAll('li').forEach(function (li) {
-        var ok = (day ? ul.dataset.day === day : li.dataset.first === '1') && (!who || li.dataset.who.split(' ').indexOf(who) >= 0) && (!day || li.dataset.days.split(' ').indexOf(day) >= 0) && (!city || li.dataset.city === city) && (!type || li.dataset.type === type);
+        var ok = +ul.dataset.day >= min && (day ? ul.dataset.day === day : ul.dataset.day === first(li)) && (!who || li.dataset.who.split(' ').indexOf(who) >= 0) && (!day || li.dataset.days.split(' ').indexOf(day) >= 0) && (!city || li.dataset.city === city) && (!type || li.dataset.type === type);
         li.hidden = !ok; if (ok) shown++;
       });
       ul.hidden = !shown; document.querySelector('.xd-day[data-day="' + ul.dataset.day + '"]').hidden = !shown; total += shown;
@@ -110,8 +123,7 @@ export function buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     document.querySelectorAll('.xd-c[data-' + attr + ']').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); set(b.dataset[attr]); apply(); }); }); }
   chips('who', function (v) { who = v; }); chips('type', function (v) { type = v; }); chips('day', function (v) { day = v; });
   sel.addEventListener('change', function () { city = sel.value; apply(); });
-  // Сегодня (24–26 декабря по Кипру) открываем сразу на текущий день.
-  var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
+  // В дни праздника открываем сразу на текущий день.
   if (/^2026-12-2[4-6]$/.test(t)) { var b = document.querySelector('.xd-c[data-day="' + +t.slice(8) + '"]'); if (b) b.click(); else apply(); } else apply();
 })();</script>
 </body>

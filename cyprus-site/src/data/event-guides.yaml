@@ -2070,10 +2070,7 @@ items:
       - t: 16:00–17:00
         ru: Lysiotis Hypermarket, Эпископи, Лимассол
         en: Lysiotis Hypermarket, Episkopi, Limassol
-      - t: 17:30–18:30
-        ru: MAS Karseras Hypermarket, Лимассол
-        en: MAS Karseras Hypermarket, Limassol
-      - t: 19:00–20:30
+      - t: 17:45–19:45
         ru: Sklavenitis Hypermarket (Columbia), Гермасойя, Лимассол
         en: Sklavenitis Hypermarket (Columbia), Germasogeia, Limassol
       '2026-12-29':
@@ -4209,3 +4206,31 @@ items:
       - 'Check the price and start time when you book: 96 334495.'
       - 'Address: Georgiou A’ 89A, Germasogeia.'
       - On 2 January there is [karaoke](/en/cyprus/afisha/leningradskoe-karaoke-2027-01-02/) here.
+  true-match-vip-xmas-dinner-2026-12-25:
+    lead:
+      ru: 'Маленький ужин для русскоязычных одиноких: за столом восемь человек.'
+      en: A small dinner for Russian-speaking singles, with eight people at the table.
+    days: {}
+    notes:
+      ru:
+      - В €250 входят ужин с напитками, вечеринка [Red Xmas](/cyprus/afisha/true-match-red-xmas-2026-12-25/) в 21:45 и танцы после полуночи.
+      - Адрес сообщают только тем, чью запись подтвердили.
+      en:
+      - The €250 covers dinner with drinks, the [Red Xmas party](/en/cyprus/afisha/true-match-red-xmas-2026-12-25/) at 21:45 and dancing after midnight.
+      - The address is sent only to confirmed guests.
+  true-match-red-xmas-2026-12-25:
+    lead:
+      ru: 'Вечер знакомств в рождественскую ночь: игры, чтобы разговориться, и танцы.'
+      en: A singles night on Christmas Day with games to break the ice, then dancing.
+    days: {}
+    notes:
+      ru:
+      - В билет входят первый напиток и вечеринка после полуночи.
+      - Точное место сообщают за день и только тем, кто купил билет.
+      - Бесплатна только анкета в базе организатора, вход по билетам.
+      - 'Дресс-код: красный, золотой или серебряный.'
+      en:
+      - The ticket includes the first drink and the after-party.
+      - The exact venue is announced the day before, to ticket holders only.
+      - Only registration in the organiser’s database is free; entry needs a ticket.
+      - 'Dress code: red, gold or silver.'

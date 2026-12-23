@@ -277,6 +277,7 @@ const { loadCamps, CAMPS_PATH } = await import('./build-camps.mjs');
 const CAMPS = loadCamps();
 const campsBanner = () => (CAMPS.length ? `  <a class="xbanner camps" href="${CAMPS_PATH}" data-until="2027-01-08"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.kids}</svg><span><b>Детские лагеря на каникулах</b><small>${CAMPS.filter((c) => c.type === 'day').length} дневных программ и ${CAMPS.filter((c) => c.type !== 'day').length} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
 // Рождественский грузовик Coca-Cola (DEC-W117): плашка на «Рождестве» и афише, пока идёт маршрут.
+const { xmasExtra, XMAS_JUMP, datingExtra } = await import('./xmas-extra.mjs');
 const { loadTruck, TRUCK_PATH } = await import('./build-truck.mjs');
 const TRUCK = loadTruck();
 const truckBanner = (en) => (TRUCK ? `  <a class="xbanner truck" href="${en ? '/en' : ''}${TRUCK_PATH}" data-until="${TRUCK.days[TRUCK.days.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'Coca-Cola Christmas truck: route' : 'Грузовик Coca-Cola: маршрут'}</b><small>${en ? 'Where and when Santa’s truck stops, 17–30 December' : 'Где и когда останавливается грузовик с Сантой, 17–30 декабря'}</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
@@ -301,6 +302,7 @@ const XMAS = {
   title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
   kicker: 'Сезон 2026–2027', h1: 'Рождество <em>на&nbsp;Кипре</em>', garland: true,
+  extra: () => xmasExtra(false, esc), jump: XMAS_JUMP(false),
   events: ALL.filter((e) => tags(e).includes('christmas')),
   kinds: KINDS.map(([t, label]) => ({ t, label, icon: KIND_ICON[t] })),
   kindOf: (e) => xmasKind(e)[0],
@@ -333,18 +335,22 @@ const AFISHA = {
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
+const SOLO_TYPE = { 'rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24': ['Общий стол', 'Shared table'], 'christmas-latin-party-2026-12-25': ['Танцы', 'Dancing'], 'peshkom-iz-kato-dris-v-lefkaru-2026-12-27': ['Поход', 'Hike'],
+  'latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02': ['Танцы', 'Dancing'], 'iz-troodosa-v-kakopetriyu-peshkom-2027-01-03': ['Поход', 'Hike'] };
 const DATING_KINDS = [{ t: 'dating-singles', label: 'Для одиноких', icon: 'heart' }, { t: 'dating-company', label: 'Новая компания', icon: 'people' }];
 const DATING = {
   nav: 'Знакомства на Рождество', tab: 'Рождество', tabIcon: 'tree', navAs: XMAS, artifactUrl: null, path: '/cyprus/christmas/znakomstva/', og: 'static/cyprus/christmas/znakomstva/og.png',
-  title: 'Знакомства на Рождество на Кипре 2026: свидания, вечеринки и новая компания', ogTitle: 'Знакомства на Рождество на Кипре 2026',
-  description: 'Встречи для одиноких на Кипре в декабре 2026: быстрые свидания, кофейные встречи, рождественские вечеринки, а также ужины и встречи, где можно найти новую компанию.',
+  title: 'Знакомства на Рождество и Новый год на Кипре: вечеринки и новая компания', ogTitle: 'Знакомства на Рождество на Кипре 2026',
+  description: 'Куда пойти одному на Кипре на Рождество и в начале января: вечеринки для одиноких, общий стол экспатов, танцы и походы. Даты, цены и как записаться.',
   kicker: 'Рождество 2026', h1: 'Знакомства и новая компания на Рождество', garland: true,
   after: 'Знаете встречу, которой здесь нет? <a href="https://www.threads.com/@junky2s" target="_blank" rel="noopener">Напишите мне в Threads</a>, добавлю.',
-  events: ALL.filter((e) => tags(e).includes('dating')),
+  // solo-ok – обычные события афиши, куда удобно прийти одному (DEC-W139): остаются и в афише.
+  extra: () => datingExtra(false, esc, XDAYS.filter((x) => x.who.includes('solo')).length),
+  events: ALL.filter((e) => tags(e).includes('dating') || tags(e).includes('solo-ok')).map((e) => ({ ...e, priority: 2 })), // одинаковый приоритет – список идёт по датам
   kinds: DATING_KINDS,
-  kindOf: (e) => (tags(e).includes('dating-company') ? 'dating-company' : 'dating-singles'),
-  typeOf: (e) => e.format ?? 'Встреча',
-  iconOf: (e) => (tags(e).includes('dating-company') ? 'people' : 'heart'),
+  kindOf: (e) => (tags(e).includes('dating-company') || tags(e).includes('solo-ok') ? 'dating-company' : 'dating-singles'),
+  typeOf: (e) => e.format ?? SOLO_TYPE[e.id.slice(2)]?.[0] ?? 'Встреча',
+  iconOf: (e) => (tags(e).includes('dating-company') || tags(e).includes('solo-ok') ? 'people' : 'heart'),
 };
 const PAGES = [AFISHA, XMAS, DATING];
 // Раздел «Статьи» строит scripts/build-articles.mjs (DEC-W55); здесь — только вкладка и ссылка в подвале.
@@ -437,7 +443,7 @@ const PROTO_CSS = `
     .more { background: var(--card); }
 
     .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic, .xbanner.ny .ic { color: #8A5B00; }
-    header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.xdays .ic { color: #28744A; } .xbanner.camps .ic { color: #A8432A; }
+    header + .xbanner { margin: 4px 0 14px; } header + .xbanner:has(+ .xbanner) { margin-bottom: 0; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.xdays .ic { color: #28744A; } .xbanner.camps .ic { color: #A8432A; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
     .xbanner:hover { border-color: var(--line); } .xbanner:hover b { text-decoration: underline; text-underline-offset: 4px; }
@@ -756,7 +762,8 @@ ${proto ? PROTO_CSS : ''}  </style>
   ${cfg.garland ? GARLAND : ''}  <header>${cfg.navAs ? `
       <a class="back" href="${artifact ? (cfg.navAs.artifactUrl ?? SITE_URL + cfg.navAs.path) + '" target="_blank" rel="noopener' : cfg.navAs.path}">← ${esc(cfg.navAs.nav)}</a>` : ''}
       <h1>${proto ? cfg.h1.replace(/<\/?em>/g, '') : cfg.h1}</h1>${cfg.lead ? `
-      <p class="lead">${esc(cfg.lead)}</p>` : ''}
+      <p class="lead">${esc(cfg.lead)}</p>` : ''}${cfg.jump && !artifact ? `
+      ${cfg.jump}` : ''}
     </header>
   ${cfg.top ? (proto ? cfg.top(artifact).replaceAll('<span class="go" aria-hidden="true">→</span>', '') : cfg.top(artifact)) : ''}
     <!-- Фильтры: две строки, прилипают под верхней полосой. Дни; район, «Бесплатно», «На русском» и виды. Поиск — по значку лупы. -->
@@ -792,7 +799,8 @@ ${proto ? PROTO_CSS : ''}  </style>
       <button type="button" class="more" id="all" hidden></button>
       <p class="empty" id="empty" hidden>Ничего не нашлось. <button type="button" id="reset">Сбросить фильтры</button></p>
     </div>${cfg.after ? `
-    <p class="after">${cfg.after}</p>` : ''}
+    <p class="after">${cfg.after}</p>` : ''}${cfg.extra && !artifact ? `
+    ${cfg.extra()}` : ''}
 
   </main>
     <footer>
@@ -1762,14 +1770,14 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
       kicker: '2026–2027 season', h1: 'Christmas <em>in&nbsp;Cyprus</em>', events: pick(XMAS.events), kinds: XMAS.kinds.map((k) => ({ ...k, label: XK_EN[k.t][0] })),
       typeOf: (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_EN[e.type] ?? 'Festive event' : XK_EN[xmasKind(e)[0]][full ? 2 : 1]),
-      top: () => nyBanner(true) + truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
+      extra: () => xmasExtra(true, esc), jump: XMAS_JUMP(true), top: () => nyBanner(true) + truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
     const EN_DT = { ...DATING, path: `/en${DATING.path}`, nav: 'Meet people this Christmas', tab: 'Christmas', navAs: EN_XM, artifactUrl: null,
       title: 'Meet people this Christmas in Cyprus 2026: dates, parties and new friends', ogTitle: 'Meet people this Christmas in Cyprus 2026',
-      description: 'Events for singles in Cyprus in December 2026: speed dating, coffee dates, Christmas parties, plus dinners and meetups to find new friends.',
+      description: 'Where to go on your own in Cyprus at Christmas and in early January: singles parties, an expat table, dance nights and hikes. Dates, prices and booking.',
       kicker: 'Christmas 2026', h1: 'Dating and new friends this Christmas',
       after: 'Know a meetup that is missing here? <a href="https://www.threads.com/@junky2s" target="_blank" rel="noopener">Message me on Threads</a> and I will add it.',
-      events: pick(DATING.events), kinds: DATING_KINDS.map((k) => ({ ...k, label: k.t === 'dating-singles' ? 'For singles' : 'New friends' })),
-      typeOf: (e) => e.format ?? 'Meetup' };
+      events: pick(DATING.events).map((e) => ({ ...e, priority: 2 })), kinds: DATING_KINDS.map((k) => ({ ...k, label: k.t === 'dating-singles' ? 'For singles' : 'New friends' })),
+      extra: () => datingExtra(true, esc, 0), typeOf: (e) => e.format ?? SOLO_TYPE[e.id.slice(2)]?.[1] ?? 'Meetup' };
     const EN_PAGES = [EN_AF, EN_XM, EN_DT].filter((c) => c.events.length);
     const navEn = [EN_AF, EN_XM, { nav: 'Cyprus guide', tab: 'Guide', tabIcon: 'grid', path: '/en/cyprus/guide/', artifactUrl: null }, { nav: 'Articles', tab: 'Articles', tabIcon: 'book', path: '/en/cyprus/articles/', artifactUrl: null }];
     const keepNav = NAV, keepFoot = FOOT_LINKS;

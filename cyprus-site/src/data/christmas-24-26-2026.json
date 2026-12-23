@@ -1,5 +1,5 @@
 {
- "source": "Таблица владельца «Кипр · Рождество 24–26 декабря 2026 · куда пойти», приоритет 1–2, сверено с анонсами 17.12.2026",
+ "source": "Таблица владельца «Кипр · Рождество 24–26 декабря 2026 · куда пойти», приоритет 1–2; 23.12.2026 перепроверено и дополнено событиями афиши (DEC-W139)",
  "items": [
   {
    "days": [
@@ -24,7 +24,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kiperunda-2026-11-21"
   },
   {
    "days": [
@@ -73,7 +74,8 @@
    "url": "https://cyprusnow.app/event/official-nicosia-christmas-market-2026-2026-12-19-2",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "handmade-in-cyprus-2026-12-21"
   },
   {
    "days": [
@@ -122,7 +124,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-statos-ayos-fotios-2026-11-21"
   },
   {
    "days": [
@@ -147,7 +150,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-fikardu-2026-11-21"
   },
   {
    "days": [
@@ -172,7 +176,8 @@
    "url": "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf",
    "src": "kakopetriaxmasvillage.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kakopetriya-2026-11-21"
   },
   {
    "days": [
@@ -197,7 +202,58 @@
    "url": "https://www.checkincyprus.com/article/90710/khristougenna-sten-pole-khrusokhous-me-hovig-teukro-neokleous-kai-giortines-peripeteies-gia-ta-paidia/",
    "src": "checkincyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "rozhdestvenskaya-derevnya-v-polise-2026-12-24"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "11:00",
+   "city": "Никосия",
+   "venue": "YALLA, улица Периклеус",
+   "title": "Мимозы перед Рождеством",
+   "what": "Поздний завтрак с коктейлями и растительным буфетом. С 12:00 до 14:00 играет Windcraft Band.",
+   "price": "Буфет €10",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://cyprusnow.app/event/the-m-mosas-before-christmas-in-nicosia-2026-12-24",
+   "src": "cyprusnow.app",
+   "more": null,
+   "more_src": "",
+   "page": "the-m-mosas-before-christmas-2026-12-24"
+  },
+  {
+   "days": [
+    24,
+    25,
+    26
+   ],
+   "date": "24–26 дек",
+   "time": "11:00",
+   "city": "Лимассол",
+   "venue": "театр «Станиславский в отпуске»",
+   "title": "«Рукавичка»",
+   "what": "Музыкальная сказка на русском для детей до 5 лет, 40 минут.",
+   "price": "€20 за человека, и ребёнку, и взрослому",
+   "fmt": "Спектакль",
+   "note": "Бронь: 97 621303, есть WhatsApp.",
+   "who": [
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4717/lang/en",
+   "src": "soldout.com.cy",
+   "more": null,
+   "more_src": "",
+   "page": "rukavichka-2026-12-23"
   },
   {
    "days": [
@@ -222,7 +278,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-lofu-2026-11-21"
   },
   {
    "days": [
@@ -247,7 +304,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-agros-2026-11-21"
   },
   {
    "days": [
@@ -271,7 +329,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -320,7 +379,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": "https://kids.cy/ru/journal/christmas-village-events-2026",
-   "more_src": "kids.cy"
+   "more_src": "kids.cy",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -350,6 +410,29 @@
     24
    ],
    "date": "24 дек",
+   "time": "днём",
+   "city": "Никосия",
+   "venue": "Margherita Artigianale",
+   "title": "Lunch Fiesta с DJK",
+   "what": "Рождественская вечеринка за обедом.",
+   "price": "По запросу",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/events/2026-12-24-margherita-lunch-fiesta/",
+   "src": "thepearcyprus.com",
+   "more": null,
+   "more_src": ""
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
    "time": "13:00–20:00",
    "city": "Паралимни",
    "venue": "Kapparis Avenue, у Just Italian",
@@ -368,7 +451,8 @@
    "url": "https://cyprus-mail.com/2026/12/16/kapparis-christmas-fair-spreads-the-holiday-cheer-to-paralimni",
    "src": "cyprus-mail.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "kapparis-christmas-fair-2026-12-24"
   },
   {
    "days": [
@@ -421,6 +505,29 @@
     24
    ],
    "date": "24 дек",
+   "time": "14:00–21:00",
+   "city": "Никосия",
+   "venue": "Нису, Wonderland City",
+   "title": "Снежки в Wonderland City",
+   "what": "Снежная арена и поделки до 19:00, Санта с 16:00 до 20:00.",
+   "price": "Дети €10, взрослые €5, до 3 лет бесплатно",
+   "fmt": "Парк",
+   "note": "25 декабря закрыто.",
+   "who": [
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://wonderlandcity.com.cy/christmas-village/",
+   "src": "wonderlandcity.com.cy",
+   "more": null,
+   "more_src": "",
+   "page": "snezhki-v-wonderland-city-2026-12-21"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
    "time": "14:30–22:30",
    "city": "Деринья",
    "venue": "Christmas Strawberry Land",
@@ -439,7 +546,8 @@
    "url": "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf",
    "src": "events.visitfamagusta.com.cy",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-deriniya-2026-11-21"
   },
   {
    "days": [
@@ -494,6 +602,166 @@
     24
    ],
    "date": "24 дек",
+   "time": "16:00–22:00",
+   "city": "Пафос",
+   "venue": "улицы Макариу и Павлу Хрисанту",
+   "title": "Рождественский рынок в старом городе",
+   "what": "Домики с подарками, сладостями и горячей едой на пешеходных улицах.",
+   "price": "Вход свободный",
+   "fmt": "Ярмарка",
+   "note": "25 и 26 декабря рынка нет.",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/events/2026-12-13-paphos-christmas-avenue/",
+   "src": "thepearcyprus.com",
+   "more": null,
+   "more_src": "",
+   "page": "paphos-christmas-avenue-2026-12-21"
+  },
+  {
+   "days": [
+    24,
+    25,
+    26
+   ],
+   "date": "24–26 дек",
+   "time": "24 и 25 декабря с 16:00, 26-го с 11:00, до 23:00",
+   "city": "Никосия",
+   "venue": "ров у площади Элефтерия",
+   "title": "Парк аттракционов и каток",
+   "what": "Карусель, колесо обозрения, поезд и праздничная еда. Работает и в само Рождество.",
+   "price": "Аттракционы платные",
+   "fmt": "Парк",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 1,
+   "url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf",
+   "src": "nicosia.org.cy",
+   "more": null,
+   "more_src": "",
+   "page": "nicosia-christmas-fairyland-paramythoupoli-2026-11-13"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "16:30",
+   "city": "Пелендри",
+   "venue": "парковка напротив Café Phelandrio",
+   "title": "Сочельник в Пелендри",
+   "what": "Живая музыка, глинтвейн и жареные каштаны. Санта раздаст детям подарки.",
+   "price": "",
+   "fmt": "Деревня",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://www.checkincyprus.com/article/91074/zesto-krasi-kastana-kai-boltes-me-to-giortino-leophoreio-sto-pelendri/",
+   "src": "checkincyprus.com",
+   "more": null,
+   "more_src": "",
+   "page": "sochelnik-v-pelendri-2026-12-24"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "17:00–21:00",
+   "city": "Пафос",
+   "venue": "площадь 28 Октября",
+   "title": "Красный Love Bus",
+   "what": "Бесплатная поездка по украшенным улицам, отправление каждые полчаса.",
+   "price": "Бесплатно",
+   "fmt": "Экскурсия",
+   "note": "25 и 26 декабря не ходит.",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://www.cyprus-mail.com/2026/12/12/festive-events-in-paphos",
+   "src": "cyprus-mail.com",
+   "more": null,
+   "more_src": "",
+   "page": "love-bus-2026-12-27"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "17:00–22:00",
+   "city": "Никосия",
+   "venue": "улица Стасикратус",
+   "title": "Уличная вечеринка на Стасикратус",
+   "what": "Музыка прямо на улице с магазинами. Рядом, на углу Макариу и Мнасиаду, акробаты с 17:30 до 18:30.",
+   "price": "",
+   "fmt": "Уличная вечеринка",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 1,
+   "url": "https://www.nicosia.org.cy/uploads/XMAS/ab8f718100.pdf",
+   "src": "nicosia.org.cy",
+   "more": null,
+   "more_src": "",
+   "page": "christmas-stasikratous-street-party-2026-12-24"
+  },
+  {
+   "days": [
+    24,
+    25,
+    26
+   ],
+   "date": "24–26 дек",
+   "time": "17:00–20:00",
+   "city": "Лимассол",
+   "venue": "Columbia Beach",
+   "title": "Ярмарка у моря",
+   "what": "Вафли, блинчики, горячий шоколад и глинтвейн. Санта с подарками приходит только 24-го.",
+   "price": "",
+   "fmt": "Ярмарка",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://cyprusnow.app/event/christmas-by-the-beach-2026-at-columbia-beach-2026-12-18",
+   "src": "cyprusnow.app",
+   "more": null,
+   "more_src": "",
+   "page": "christmas-by-the-beach-2026-12-24"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
    "time": "18:00–00:00",
    "city": "Никосия",
    "venue": "360 Nicosia",
@@ -511,7 +779,8 @@
    "url": "https://cyprusnow.app/event/sky-novel-xmas-eve-at-360-nicosia-2026-12-24",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "sky-novel-xmas-eve-2026-12-24"
   },
   {
    "days": [
@@ -536,6 +805,34 @@
    "src": "cyprusnow.app",
    "more": null,
    "more_src": ""
+  },
+  {
+   "days": [
+    24,
+    25,
+    26
+   ],
+   "date": "24–26 дек",
+   "time": "18:00",
+   "city": "Лимассол",
+   "venue": "театр «Станиславский в отпуске»",
+   "title": "«Последняя овца»",
+   "what": "Рождественский спектакль на русском для детей от 5 лет и взрослых, час.",
+   "price": "€30 за человека",
+   "fmt": "Спектакль",
+   "note": "Бронь: 97 621303, есть WhatsApp.",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://soldout.com.cy/easyconsole.cfm/page/event/event_id/4717/lang/en",
+   "src": "soldout.com.cy",
+   "more": null,
+   "more_src": "",
+   "page": "poslednyaya-ovca-2026-12-23"
   },
   {
    "days": [
@@ -652,6 +949,54 @@
    "url": "https://thepearcyprus.com/events/2026-12-24-leila-christmas-supra/",
    "src": "thepearcyprus.com",
    "more": null,
+   "more_src": "",
+   "page": "rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24"
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "вечер",
+   "city": "Ларнака",
+   "venue": "SeaNatra, Пиале Паша",
+   "title": "Ужин с DJ Pambos",
+   "what": "Музыкальный вечер на набережной.",
+   "price": "По запросу",
+   "fmt": "Ужин",
+   "note": "+357 24322593",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/events/2026-12-24-seanatra-christmas-eve-dj-pambos/",
+   "src": "thepearcyprus.com",
+   "more": null,
+   "more_src": ""
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
+   "time": "вечер",
+   "city": "Лимассол",
+   "venue": "City of Dreams, Aura",
+   "title": "Ужин с фокусником",
+   "what": "Шведский стол, аквагрим, фокусы и музыкальное трио.",
+   "price": "€75, с алкоголем €90, дети 6–11 лет €37,50, до 6 бесплатно",
+   "fmt": "Ужин",
+   "note": "",
+   "who": [
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "src": "thepearcyprus.com",
+   "more": null,
    "more_src": ""
   },
   {
@@ -676,7 +1021,8 @@
    "url": "https://cyprusnow.app/event/%D0%BB%D0%B8%D1%85%D0%B8%D0%B5-90-%D0%B5-2026-12-24",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "lihie-90-e-2026-12-24"
   },
   {
    "days": [
@@ -724,6 +1070,30 @@
    "src": "cavozoe.com",
    "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
    "more_src": "thepearcyprus.com"
+  },
+  {
+   "days": [
+    24,
+    25
+   ],
+   "date": "24–25 дек",
+   "time": "20:00",
+   "city": "Лимассол",
+   "venue": "Агиос-Атанасиос, SOVA Bistrot",
+   "title": "Ужин с Дарьей Савиной",
+   "what": "Два вечера с живым вокалом и праздничным меню.",
+   "price": "По запросу",
+   "fmt": "Ужин",
+   "note": "+357 99363353",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "src": "thepearcyprus.com",
+   "more": null,
+   "more_src": ""
   },
   {
    "days": [
@@ -874,30 +1244,6 @@
     24
    ],
    "date": "24 дек",
-   "time": "23:00",
-   "city": "Никосия",
-   "venue": "S//IP",
-   "title": "Christmas Eve с VSSLS",
-   "what": "За пультами VSSLS, OUST и Pesha Jones. Заявлен вход сразу на две ночи.",
-   "price": "От €20",
-   "fmt": "Электроника",
-   "note": "Один билет действует на обе ночи, 24 и 25 декабря.",
-   "who": [
-    "solo",
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://cyprusnow.app/event/xmass-eve-2026-12-24",
-   "src": "cyprusnow.app",
-   "more": null,
-   "more_src": ""
-  },
-  {
-   "days": [
-    24
-   ],
-   "date": "24 дек",
    "time": "22:00",
    "city": "Никосия",
    "venue": "Лация, Asmation",
@@ -970,6 +1316,30 @@
     24
    ],
    "date": "24 дек",
+   "time": "23:00",
+   "city": "Никосия",
+   "venue": "S//IP",
+   "title": "Christmas Eve с VSSLS",
+   "what": "За пультами VSSLS, OUST и Pesha Jones. Заявлен вход сразу на две ночи.",
+   "price": "От €20",
+   "fmt": "Электроника",
+   "note": "Один билет действует на обе ночи, 24 и 25 декабря.",
+   "who": [
+    "solo",
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://cyprusnow.app/event/xmass-eve-2026-12-24",
+   "src": "cyprusnow.app",
+   "more": null,
+   "more_src": ""
+  },
+  {
+   "days": [
+    24
+   ],
+   "date": "24 дек",
    "time": "23:00–03:00",
    "city": "Лимассол",
    "venue": "Sacred Garden",
@@ -1018,29 +1388,6 @@
     24
    ],
    "date": "24 дек",
-   "time": "днём",
-   "city": "Никосия",
-   "venue": "Margherita Artigianale",
-   "title": "Lunch Fiesta с DJK",
-   "what": "Рождественская вечеринка за обедом.",
-   "price": "По запросу",
-   "fmt": "Обед",
-   "note": "",
-   "who": [
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://thepearcyprus.com/events/2026-12-24-margherita-lunch-fiesta/",
-   "src": "thepearcyprus.com",
-   "more": null,
-   "more_src": ""
-  },
-  {
-   "days": [
-    24
-   ],
-   "date": "24 дек",
    "time": "",
    "city": "Никосия",
    "venue": "Mall of Cyprus",
@@ -1059,78 +1406,58 @@
    "url": "https://cyprusnow.app/event/mall-of-cyprus-christmas-market-2026-2026-12-19",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "mall-of-cyprus-prazdnichnyy-market-2026-11-21"
   },
   {
    "days": [
-    24
+    25
    ],
-   "date": "24 дек",
-   "time": "вечер",
-   "city": "Ларнака",
-   "venue": "SeaNatra, Пиале Паша",
-   "title": "Ужин с DJ Pambos",
-   "what": "Музыкальный вечер на набережной.",
-   "price": "По запросу",
-   "fmt": "Ужин",
-   "note": "+357 24322593",
+   "date": "25 дек",
+   "time": "8:00–14:00",
+   "city": "Протарас",
+   "venue": "Пернера, Mouflon Coffee Co., Pinias 59",
+   "title": "Рождественское утро в кофейне",
+   "what": "Кофейня зовёт тех, кто встречает Рождество один: выпить кофе и поговорить.",
+   "price": "",
+   "fmt": "Знакомства",
+   "note": "Бронь не нужна.",
    "who": [
-    "friends",
-    "couple"
+    "solo"
    ],
    "prio": 2,
-   "url": "https://thepearcyprus.com/events/2026-12-24-seanatra-christmas-eve-dj-pambos/",
-   "src": "thepearcyprus.com",
+   "url": "https://citycompas.com/cyprus/afisha/mouflon-christmas-morning-2026-12-25/",
+   "src": "",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "mouflon-christmas-morning-2026-12-25"
   },
   {
    "days": [
-    24
+    25,
+    26
    ],
-   "date": "24 дек",
-   "time": "вечер",
-   "city": "Лимассол",
-   "venue": "City of Dreams, Aura",
-   "title": "Ужин с фокусником",
-   "what": "Шведский стол, аквагрим, фокусы и музыкальное трио.",
-   "price": "€75, с алкоголем €90, дети 6–11 лет €37,50, до 6 бесплатно",
-   "fmt": "Ужин",
-   "note": "",
+   "date": "25 и 26 дек",
+   "time": "весь день",
+   "city": "Омодос",
+   "venue": "площадь Честного Креста",
+   "title": "Рождество в Омодосе",
+   "what": "Музыка и танцы на мощёной площади у монастыря, для детей занятия и Санта с подарками.",
+   "price": "",
+   "fmt": "Деревня",
+   "note": "Часы община не опубликовала. Перед дорогой позвоните: 25 422453.",
    "who": [
+    "solo",
     "friends",
     "couple",
     "kids"
    ],
    "prio": 2,
-   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "src": "thepearcyprus.com",
+   "url": "https://wgolimassol.com/en/event/omodos-christmas-celebrations-2026",
+   "src": "wgolimassol.com",
    "more": null,
-   "more_src": ""
-  },
-  {
-   "days": [
-    24,
-    25
-   ],
-   "date": "24–25 дек",
-   "time": "20:00",
-   "city": "Лимассол",
-   "venue": "Агиос-Атанасиос, SOVA Bistrot",
-   "title": "Ужин с Дарьей Савиной",
-   "what": "Два вечера с живым вокалом и праздничным меню.",
-   "price": "По запросу",
-   "fmt": "Ужин",
-   "note": "+357 99363353",
-   "who": [
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "src": "thepearcyprus.com",
-   "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "rozhdestvo-v-omodose-2026-12-25"
   },
   {
    "days": [
@@ -1152,7 +1479,8 @@
    "url": "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf",
    "src": "kakopetriaxmasvillage.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kakopetriya-2026-11-21"
   },
   {
    "days": [
@@ -1225,6 +1553,53 @@
    "src": "limassol.crowneplaza.com",
    "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
    "more_src": "thepearcyprus.com"
+  },
+  {
+   "days": [
+    25
+   ],
+   "date": "25 дек",
+   "time": "днём",
+   "city": "Пафос",
+   "venue": "Annabelle",
+   "title": "Обед в Annabelle",
+   "what": "Праздничное меню с фиксированной ценой.",
+   "price": "€96",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://www.annabelle.com.cy/Resources/files/Annabelle/Annabelle-Festive-Menus-2026.pdf",
+   "src": "annabelle.com.cy",
+   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "more_src": "thepearcyprus.com"
+  },
+  {
+   "days": [
+    25
+   ],
+   "date": "25 дек",
+   "time": "днём",
+   "city": "Куклия",
+   "venue": "Aphrodite Hills",
+   "title": "Обед в отеле или гольф-клубе",
+   "what": "Две площадки с разными детскими тарифами.",
+   "price": "€90, дети €45 в отеле или €63 в клубе",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "src": "thepearcyprus.com",
+   "more": null,
+   "more_src": ""
   },
   {
    "days": [
@@ -1370,6 +1745,31 @@
   },
   {
    "days": [
+    25,
+    26
+   ],
+   "date": "25–26 дек",
+   "time": "13:00–15:30",
+   "city": "Айя-Напа",
+   "venue": "Adams Beach, Le Jardin",
+   "title": "Обед в Le Jardin",
+   "what": "Шведский стол в оба дня. Живая музыка заявлена 25-го.",
+   "price": "€59, до 12 лет €29,50",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://www.adams.com.cy/festive-season-2026/",
+   "src": "adams.com.cy",
+   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "more_src": "thepearcyprus.com"
+  },
+  {
+   "days": [
     25
    ],
    "date": "25 дек",
@@ -1413,7 +1813,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -1438,7 +1839,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-fikardu-2026-11-21"
   },
   {
    "days": [
@@ -1463,7 +1865,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kiperunda-2026-11-21"
   },
   {
    "days": [
@@ -1488,32 +1891,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": "https://kids.cy/ru/journal/christmas-village-events-2026",
-   "more_src": "kids.cy"
-  },
-  {
-   "days": [
-    25
-   ],
-   "date": "25 дек",
-   "time": "16:00–21:00",
-   "city": "Лофу",
-   "venue": "школа и площадь Акиса Теодору",
-   "title": "Эльфы, театральные игры и лаико",
-   "what": "Сказка в 16:00, театральные игры в 17:00 и 18:00. Группа Asikides с 19:00.",
-   "price": "Бесплатно",
-   "fmt": "Деревня",
-   "note": "",
-   "who": [
-    "solo",
-    "friends",
-    "couple",
-    "kids"
-   ],
-   "prio": 2,
-   "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
-   "src": "visitcyprus.com",
-   "more": null,
-   "more_src": ""
+   "more_src": "kids.cy",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -1538,7 +1917,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-statos-ayos-fotios-2026-11-21"
   },
   {
    "days": [
@@ -1562,7 +1942,34 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
+  },
+  {
+   "days": [
+    25
+   ],
+   "date": "25 дек",
+   "time": "16:00–21:00",
+   "city": "Лофу",
+   "venue": "школа и площадь Акиса Теодору",
+   "title": "Эльфы, театральные игры и лаико",
+   "what": "Сказка в 16:00, театральные игры в 17:00 и 18:00. Группа Asikides с 19:00.",
+   "price": "Бесплатно",
+   "fmt": "Деревня",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
+   "src": "visitcyprus.com",
+   "more": null,
+   "more_src": "",
+   "page": "christmas-village-lofu-2026-11-21"
   },
   {
    "days": [
@@ -1587,7 +1994,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-lefkara-2026-11-21"
   },
   {
    "days": [
@@ -1611,7 +2019,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kiperunda-2026-11-21"
   },
   {
    "days": [
@@ -1635,7 +2044,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-agros-2026-11-21"
   },
   {
    "days": [
@@ -1704,7 +2114,8 @@
    "url": "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf",
    "src": "events.visitfamagusta.com.cy",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-deriniya-2026-11-21"
   },
   {
    "days": [
@@ -1726,7 +2137,8 @@
    "url": "https://lima.events/ru/events/5436",
    "src": "lima.events",
    "more": "https://allevents.in/limassol/vip-xmas-dinner-singles-event/200031266901234",
-   "more_src": "allevents.in"
+   "more_src": "allevents.in",
+   "page": "true-match-vip-xmas-dinner-2026-12-25"
   },
   {
    "days": [
@@ -1846,7 +2258,8 @@
    "url": "https://cyprusnow.app/event/%D0%BE%D0%B4%D0%B8%D0%BD-%D0%B4%D0%BE%D0%BC%D0%B0-2-1-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%88%D0%BE%D1%83-2026-12-25",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "odin-doma-2-1-2026-12-25"
   },
   {
    "days": [
@@ -1942,7 +2355,8 @@
    "url": "https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios",
    "src": "danz.ly",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-latin-party-2026-12-25"
   },
   {
    "days": [
@@ -1964,7 +2378,8 @@
    "url": "https://allevents.in/limassol/after-dinner-red-xmas-singles-event/200031202200621",
    "src": "allevents.in",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "true-match-red-xmas-2026-12-25"
   },
   {
    "days": [
@@ -2115,29 +2530,6 @@
     25
    ],
    "date": "25 дек",
-   "time": "днём",
-   "city": "Пафос",
-   "venue": "Annabelle",
-   "title": "Обед в Annabelle",
-   "what": "Праздничное меню с фиксированной ценой.",
-   "price": "€96",
-   "fmt": "Обед",
-   "note": "",
-   "who": [
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://www.annabelle.com.cy/Resources/files/Annabelle/Annabelle-Festive-Menus-2026.pdf",
-   "src": "annabelle.com.cy",
-   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "more_src": "thepearcyprus.com"
-  },
-  {
-   "days": [
-    25
-   ],
-   "date": "25 дек",
    "time": "",
    "city": "Никосия",
    "venue": "Cleopatra Hotel",
@@ -2154,55 +2546,6 @@
    "prio": 2,
    "url": "https://cleopatrahotel.com.cy/news/christmas-festivities-2/",
    "src": "cleopatrahotel.com.cy",
-   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "more_src": "thepearcyprus.com"
-  },
-  {
-   "days": [
-    25
-   ],
-   "date": "25 дек",
-   "time": "днём",
-   "city": "Куклия",
-   "venue": "Aphrodite Hills",
-   "title": "Обед в отеле или гольф-клубе",
-   "what": "Две площадки с разными детскими тарифами.",
-   "price": "€90, дети €45 в отеле или €63 в клубе",
-   "fmt": "Обед",
-   "note": "",
-   "who": [
-    "friends",
-    "couple",
-    "kids"
-   ],
-   "prio": 2,
-   "url": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "src": "thepearcyprus.com",
-   "more": null,
-   "more_src": ""
-  },
-  {
-   "days": [
-    25,
-    26
-   ],
-   "date": "25–26 дек",
-   "time": "13:00–15:30",
-   "city": "Айя-Напа",
-   "venue": "Adams Beach, Le Jardin",
-   "title": "Обед в Le Jardin",
-   "what": "Шведский стол в оба дня. Живая музыка заявлена 25-го.",
-   "price": "€59, до 12 лет €29,50",
-   "fmt": "Обед",
-   "note": "",
-   "who": [
-    "friends",
-    "couple",
-    "kids"
-   ],
-   "prio": 2,
-   "url": "https://www.adams.com.cy/festive-season-2026/",
-   "src": "adams.com.cy",
    "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
    "more_src": "thepearcyprus.com"
   },
@@ -2254,7 +2597,8 @@
    "url": "https://cyprusnow.app/event/feel-the-christmas-magic-2026-12-26",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "prazdnik-na-ferme-petrides-2026-12-26"
   },
   {
    "days": [
@@ -2278,7 +2622,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-lefkara-2026-11-21"
   },
   {
    "days": [
@@ -2303,7 +2648,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kiperunda-2026-11-21"
   },
   {
    "days": [
@@ -2352,7 +2698,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-statos-ayos-fotios-2026-11-21"
   },
   {
    "days": [
@@ -2402,7 +2749,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-lofu-2026-11-21"
   },
   {
    "days": [
@@ -2424,7 +2772,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-fikardu-2026-11-21"
   },
   {
    "days": [
@@ -2449,7 +2798,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-BROCHURE-2026-ENG.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-agros-2026-11-21"
   },
   {
    "days": [
@@ -2474,7 +2824,104 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "pohod-po-trope-elidzis-2026-12-26"
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "11:00–14:00",
+   "city": "Хлорака",
+   "venue": "Meraki Market Café",
+   "title": "Blunchers: общий стол",
+   "what": "Еженедельная встреча экспатов, присоединиться можно в любой момент. Говорят по-английски.",
+   "price": "Бесплатно, свой заказ отдельно",
+   "fmt": "Знакомства",
+   "note": "",
+   "who": [
+    "solo",
+    "friends"
+   ],
+   "prio": 2,
+   "url": "https://www.facebook.com/blunchers/",
+   "src": "facebook.com",
+   "more": null,
+   "more_src": "",
+   "page": "blunchers-2026-12-26"
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "с 11:00",
+   "city": "Прастио-Келлакиу",
+   "venue": "центр деревни",
+   "title": "Рождественская деревня в Прастио",
+   "what": "Мастерская эльфов, надувные горки, картинг и ярмарка. В 19:00 оркестр морских скаутов, в 19:30 огненное шоу.",
+   "price": "",
+   "fmt": "Деревня",
+   "note": "",
+   "who": [
+    "solo",
+    "friends",
+    "couple",
+    "kids"
+   ],
+   "prio": 1,
+   "url": "https://www.checkincyprus.com/article/91121/khristougenniatiko-khorio-sto-prasteio-kellakiou-me-xotika-photies-kai-zesto-krasi/",
+   "src": "checkincyprus.com",
+   "more": null,
+   "more_src": "",
+   "page": "rozhdestvenskaya-derevnya-v-prastio-kellakiu-2026-12-26"
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "11:00–21:00",
+   "city": "Никосия",
+   "venue": "Нису, Wonderland City",
+   "title": "Снежки и цирк в Wonderland City",
+   "what": "Снежки, поделки и аквагрим до 19:00, Санта с 16:00, цирк с 18:00 до 19:00.",
+   "price": "Дети €10, взрослые €5, до 3 лет бесплатно",
+   "fmt": "Парк",
+   "note": "",
+   "who": [
+    "kids"
+   ],
+   "prio": 2,
+   "url": "https://wonderlandcity.com.cy/christmas-village/",
+   "src": "wonderlandcity.com.cy",
+   "more": null,
+   "more_src": "",
+   "page": "snezhki-v-wonderland-city-2026-12-21"
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "11:00–17:00",
+   "city": "Лимассол",
+   "venue": "Paradox Museum, марина",
+   "title": "Рождество с Паддингтоном",
+   "what": "Шесть получасовых спектаклей за день, потом фото с медвежонком. В билет входит музей иллюзий.",
+   "price": "С 12 лет €17, 4–11 лет €13, до 3 лет бесплатно",
+   "fmt": "Спектакль",
+   "note": "",
+   "who": [
+    "kids"
+   ],
+   "prio": 1,
+   "url": "https://www.limassolmarina.com/event/paddington-brings-christmas-magic-paradox-museum-limassol",
+   "src": "limassolmarina.com",
+   "more": null,
+   "more_src": "",
+   "page": "rozhdestvo-s-paddingtonom-2026-12-26"
   },
   {
    "days": [
@@ -2524,7 +2971,8 @@
    "url": "https://cyprusnow.app/event/x-mas-horse-spirit-day-2026-12-26",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "x-mas-horse-spirit-day-2026-12-26"
   },
   {
    "days": [
@@ -2546,7 +2994,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": "https://kids.cy/ru/journal/christmas-village-events-2026",
-   "more_src": "kids.cy"
+   "more_src": "kids.cy",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -2593,6 +3042,30 @@
    "prio": 1,
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
+   "more": null,
+   "more_src": "",
+   "page": "na-retroavtobuse-po-derevnyam-2026-12-26"
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "днём",
+   "city": "Никосия",
+   "venue": "Margherita Artigianale",
+   "title": "Lunch Fiesta с DJ Dino",
+   "what": "Второй праздничный обед в итальянском ресторане.",
+   "price": "По запросу",
+   "fmt": "Обед",
+   "note": "",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://thepearcyprus.com/events/2026-12-24-margherita-lunch-fiesta/",
+   "src": "thepearcyprus.com",
    "more": null,
    "more_src": ""
   },
@@ -2644,7 +3117,8 @@
    "url": "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf",
    "src": "kakopetriaxmasvillage.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kakopetriya-2026-11-21"
   },
   {
    "days": [
@@ -2668,7 +3142,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-statos-ayos-fotios-2026-11-21"
   },
   {
    "days": [
@@ -2691,7 +3166,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "kvest-festivarte-2026-12-26"
   },
   {
    "days": [
@@ -2716,7 +3192,8 @@
    "url": "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf",
    "src": "events.visitfamagusta.com.cy",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-deriniya-2026-11-21"
   },
   {
    "days": [
@@ -2741,7 +3218,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf",
    "src": "visitcyprus.com",
    "more": "https://kids.cy/en/events/christmas-drone-light-show-in-lefkara-2026-12-26",
-   "more_src": "kids.cy"
+   "more_src": "kids.cy",
+   "page": "shou-dronov-nad-lefkaroy-2026-12-26"
   },
   {
    "days": [
@@ -2765,7 +3243,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/Lofou_Christmas_Village_2026-2027_EN-1.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-lofu-2026-11-21"
   },
   {
    "days": [
@@ -2833,7 +3312,8 @@
    "url": "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanagiotis_Christmas_Programme_2026_2027.pdf",
    "src": "visitcyprus.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "christmas-village-kalopanayotis-2026-11-21"
   },
   {
    "days": [
@@ -2858,7 +3338,8 @@
    "url": "https://cyprus-mail.com/2026/12/16/kapparis-christmas-fair-spreads-the-holiday-cheer-to-paralimni",
    "src": "cyprus-mail.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "kapparis-christmas-fair-2026-12-24"
   },
   {
    "days": [
@@ -2882,7 +3363,8 @@
    "url": "https://cyprusnow.app/event/santa-nosha-x-rhythmic-pulse-x-deadline-pres-unwrapped-2026-12-26",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "unwrapped-2026-12-26"
   },
   {
    "days": [
@@ -2907,7 +3389,8 @@
    "url": "https://cyprusnow.app/event/larnaca-christmas-market-2026-2026-12-26",
    "src": "cyprusnow.app",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "larnaca-christmas-market-2026-12-26"
   },
   {
    "days": [
@@ -2931,7 +3414,8 @@
    "url": "https://cyprusnow.app/event/barking-cats-street-party-xmas-edition-2026-12-26",
    "src": "cyprusnow.app",
    "more": "https://thepearcyprus.com/events/2026-12-26-barking-cats-boxing-day-street/",
-   "more_src": "thepearcyprus.com"
+   "more_src": "thepearcyprus.com",
+   "page": "barking-cats-radio-2026-12-26"
   },
   {
    "days": [
@@ -2978,7 +3462,8 @@
    "url": "https://etkocyprus.com/events/xmasfestival/",
    "src": "etkocyprus.com",
    "more": "https://eventshub.cy/en/event/etko-xmas-festival-2026-12-26",
-   "more_src": "eventshub.cy"
+   "more_src": "eventshub.cy",
+   "page": "xmas-festival-v-etko-2026-12-26"
   },
   {
    "days": [
@@ -3003,6 +3488,29 @@
    "src": "thepearcyprus.com",
    "more": null,
    "more_src": ""
+  },
+  {
+   "days": [
+    26
+   ],
+   "date": "26 дек",
+   "time": "вечер",
+   "city": "Ларнака",
+   "venue": "Red Pepper",
+   "title": "Boxing Day в Red Pepper",
+   "what": "Ужин с фиксированным меню и бокалом итальянского игристого.",
+   "price": "€55",
+   "fmt": "Ужин",
+   "note": "Бронь по почте bookings@redpepper.co.",
+   "who": [
+    "friends",
+    "couple"
+   ],
+   "prio": 2,
+   "url": "https://www.redpeppercyprus.com/christmas/",
+   "src": "redpeppercyprus.com",
+   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
+   "more_src": "thepearcyprus.com"
   },
   {
    "days": [
@@ -3290,7 +3798,8 @@
    "url": "https://www.thecastleclub.com/event/liva-k",
    "src": "thecastleclub.com",
    "more": null,
-   "more_src": ""
+   "more_src": "",
+   "page": "liva-k-2026-12-26"
   },
   {
    "days": [
@@ -3339,52 +3848,7 @@
    "src": "cyprusnow.app",
    "more": null,
    "more_src": ""
-  },
-  {
-   "days": [
-    26
-   ],
-   "date": "26 дек",
-   "time": "вечер",
-   "city": "Ларнака",
-   "venue": "Red Pepper",
-   "title": "Boxing Day в Red Pepper",
-   "what": "Ужин с фиксированным меню и бокалом итальянского игристого.",
-   "price": "€55",
-   "fmt": "Ужин",
-   "note": "Бронь по почте bookings@redpepper.co.",
-   "who": [
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://www.redpeppercyprus.com/christmas/",
-   "src": "redpeppercyprus.com",
-   "more": "https://thepearcyprus.com/guides/christmas-menus-cyprus-2026/",
-   "more_src": "thepearcyprus.com"
-  },
-  {
-   "days": [
-    26
-   ],
-   "date": "26 дек",
-   "time": "днём",
-   "city": "Никосия",
-   "venue": "Margherita Artigianale",
-   "title": "Lunch Fiesta с DJ Dino",
-   "what": "Второй праздничный обед в итальянском ресторане.",
-   "price": "По запросу",
-   "fmt": "Обед",
-   "note": "",
-   "who": [
-    "friends",
-    "couple"
-   ],
-   "prio": 2,
-   "url": "https://thepearcyprus.com/events/2026-12-24-margherita-lunch-fiesta/",
-   "src": "thepearcyprus.com",
-   "more": null,
-   "more_src": ""
   }
- ]
+ ],
+ "checked": "2026-12-23"
 }

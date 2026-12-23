@@ -187,13 +187,19 @@ export function buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav,
     <h1>${t('Рождественский грузовик Coca-Cola: маршрут', 'Coca-Cola Christmas truck: route')}</h1>
     <p class="meta">${t(`${n} ${nStops} с 17 по 30 декабря: Лимассол, Никосия, Пафос и Ларнака`, `${n} stops from 17 to 30 December: Limassol, Nicosia, Paphos and Larnaca`)}</p>
     <div class="body">
-      <p>${t('Расписание по анонсу маршрута. Время на месте может сдвигаться, поэтому лучше приходить к началу остановки. Прошедшие дни скрываются сами.', 'Schedule from the route announcement. Times on the day can shift, so it is best to arrive at the start of a stop. Past days are hidden automatically.')}</p>
+      <p>${t(`Маршрут сверен с <a href="${T.url}" target="_blank" rel="noopener">сайтом Coca-Cola</a> 23 декабря. Время на месте может сдвигаться, поэтому лучше приходить к началу остановки. Прошедшие дни скрываются сами.`, `Route checked against the <a href="${T.url_en}" target="_blank" rel="noopener">Coca-Cola website</a> on 23 December. Times on the day can shift, so it is best to arrive at the start of a stop. Past days are hidden automatically.`)}</p>
       ${truckMap(T, EN, esc)}
       <h2 class="tall">${t('Всё расписание', 'Full schedule')}</h2>
       ${T.days.map((x) => `<section class="tday" id="d-${x.date}" data-date="${x.date}"><h2>${esc(dayTitle(x.date))} <small hidden>${t('сегодня', 'today')}</small></h2><ul class="stops">${x.stops.map((s) => `
         <li><span class="tm">${esc(s.time)}</span><div><b>${esc(EN ? s.venue_en ?? s.venue : s.venue)}</b> <span>· ${esc(EN ? s.area_en : s.area)}</span></div><a href="${map(s)}" target="_blank" rel="noopener">${t('На карте', 'On the map')} ↗</a></li>`).join('')}
       </ul></section>`).join('\n      ')}
       <p class="tnone" id="tnone" hidden>${t('Маршрут грузовика на этот сезон закончился.', 'The truck’s route for this season is over.')}</p>
+      <h2 class="tall">${t('Если грузовик не по пути: где ещё встретить Санту', 'Not on your way? Where else to meet Santa')}</h2>
+      <ul>${[['christmas-village-statos-ayos-fotios-2026-11-21', 'Статос', 'Statos', 'каждый день до 6 января, время в программе не указано', 'every day until 6 January; the programme gives no exact time'],
+        ['christmas-village-lofu-2026-11-21', 'Лофу', 'Lofou', '24, 26, 27, 31 декабря, 2 и 3 января, 15:00–17:00', '24, 26, 27 and 31 December, 2 and 3 January, 15:00–17:00'],
+        ['christmas-village-deriniya-2026-11-21', 'Дериния', 'Deryneia', '24, 26 и 31 декабря, 16:00–18:00', '24, 26 and 31 December, 16:00–18:00'],
+        ['vstrecha-s-santoy-iz-laplandii-2026-12-27', 'Mall of Cyprus, Никосия', 'Mall of Cyprus, Nicosia', '27–30 декабря, 15:00–18:30', '27–30 December, 15:00–18:30'],
+        ['christmas-village-kalopanayotis-2026-11-21', 'Калопанайотис', 'Kalopanayiotis', '31 декабря в 16:00 и 1 января в 15:00, с подарками', '31 December at 16:00 and 1 January at 15:00, with presents']].map(([sl, ru, en, wr, we]) => `<li><a href="${EN ? '/en' : ''}/cyprus/afisha/${sl}/">${t(ru, en)}</a>: ${t(wr, we)}.</li>`).join('')}</ul>
       <p><a href="${X}">${t('Все рождественские события на Кипре →', 'All Christmas events in Cyprus →')}</a></p>
     </div>
   </main>
