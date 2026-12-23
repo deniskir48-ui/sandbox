@@ -78,7 +78,7 @@ You can check the VIN straight away against the lists on the [Road Transport Dep
 Also find out:
 
 - **Until what date the technical inspection (MOT) is valid.** If it expires in a month, that is already your expense and possibly a repair. I explain how to pass it [below](#mot).
-- **Whether road tax has been paid, and until when.** Paid tax stays with the car, but the seller should clear any arrears before the sale.
+- **Whether road tax has been paid, and until when.** Paid tax stays with the car, but arrears also pass to you with it, so have the seller clear them before the sale. Traffic fines stay with the seller.
 - **Whether there is a loan or lease on the car.** If the car is financed, ask for confirmation that the loan has been closed, or for the bank's consent to the sale.
 
 ## 4. Agree the price and sign a contract {#contract}
@@ -113,6 +113,8 @@ The seller's insurance does not pass to you, and the car will not be transferred
 ## 6. Transfer the car and pay {#transfer}
 
 **Where.** The official procedure is called transfer of ownership. You can do it at the Road Transport Department, at a KEP citizen service centre or at a KEPO post office centre. An officer there will witness the buyer's and seller's signatures if both come with ID, so it is best to go together.
+
+**When.** You have 30 days after buying the car. After that you may not drive it until it is registered in your name.
 
 If you do not want to go, you can have an intermediary handle the transfer under a power of attorney, which I cover [at the end](#delegate).
 
@@ -158,7 +160,7 @@ The MOT is the mandatory technical inspection. You cannot drive without it: the 
 
 **When.** A new car needs its first MOT 4 years after registration, then every 2 years. Check the date of the next inspection on the previous MOT certificate. If you are buying a car whose MOT is about to expire, it is better to pass it straight away.
 
-**Where.** At private inspection centres (called IKTEO) and government centres. They are in every town, and the list is on the RTD website. You usually do not need to book: there is a live queue. At the end of the month and before holidays the queues are long, so it is better to arrive early.
+**Where.** At private inspection centres, called IKTEO. They are in every town, and the list is on the RTD website. Government centres take ordinary cars only in special cases, for example if the district has no private centre. You usually do not need to book: there is a live queue. At the end of the month and before holidays the queues are long, so it is better to arrive early.
 
 **What to bring:**
 
@@ -167,7 +169,7 @@ The MOT is the mandatory technical inspection. You cannot drive without it: the 
 - valid insurance
 - the previous MOT certificate, if there is one
 
-**How much it costs.** The price is set by the state. At the end of 2025, parliament raised it for passenger cars from €35 to €43 at private centres and from €40 to €46 at government centres. A re-test after a failure is cheaper.
+**How much it costs.** The price is set by the state. At the end of 2025, parliament raised it for passenger cars from €35 to €43 at private centres and from €40 to €46 at government centres. A re-test at the same centre within 30 days costs €10.
 
 **What is checked.** Brakes, steering, suspension, lights, seat belts, tyres and exhaust.
 
@@ -195,9 +197,11 @@ Road tax is the annual road tax. You cannot drive a car without it.
 | 180 g/km | €300 |
 | 200 g/km | €500 |
 
-The maximum is €1,500 per year. The portal will show the amount for your car before you pay.
+The maximum is €1,500 per year. Electric cars are exempt. The portal will show the amount for your car before you pay.
 
-**When.** You can pay the tax for 3, 6, 9 or 12 months. The main renewal falls at the start of the year: in 2026 the deadline was 11 March, then it was extended to 31 March. A surcharge applies for being late: €10 plus 10% of the tax for the current year.
+**When.** You can pay the tax for 3, 6, 9 or 12 months. The main renewal falls at the start of the year. In 2027 it is due to open on 7 January; the deadline has not been announced yet. In 2026 it was 11 March, then it was extended to 31 March. A surcharge applies for being late: €10 plus 10% of the tax for the current year. The fine for driving without paid road tax is €150.
+
+Paying quarterly costs about 10% more than paying for the whole year at once.
 
 **What you need.** A valid MOT and insurance. The insurer passes the policy data to the state database itself, and with an expired MOT the system will not accept payment.
 
@@ -205,7 +209,7 @@ The maximum is €1,500 per year. The portal will show the amount for your car b
 
 - **Online** on the [Road Transport Department portal](https://rtd.mcw.gov.cy/): enter the car's number and the owner's details, choose the period and pay. The renewal is complete when the Print Registration Permit screen appears: save or print the permit. You do not need to register, and the site is available in English and Greek.
 - **In person** at a post office or an RTD office in any town.
-- **At a KEP**, they will help you fill in the online form if you cannot manage it yourself.
+- **At a KEP**, they will help you fill in the online form if you cannot manage it yourself. KEPs work by appointment only.
 
 Road tax is no longer accepted through JCC Smart or in banks.
 
