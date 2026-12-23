@@ -101,12 +101,12 @@ items:
       - t: 12:00–14:00
         ru: Игры «Миссия эльфов»
         en: “The Elves’ Mission” games
+      - t: 13:00–14:30
+        ru: 'Фортепиано: Саввас Игнатиу'
+        en: 'Piano: Savvas Ignatiou'
       - t: 14:00–16:00
         ru: Делаем рождественский фонарик
         en: Make a Christmas lantern
-      - t: 14:30–16:00
-        ru: 'Фортепиано: Саввас Игнатиу'
-        en: 'Piano: Savvas Ignatiou'
       '2026-12-25':
       - t: 15:00–20:00
         ru: Мини-поезд
@@ -136,11 +136,14 @@ items:
       - t: 13:00–15:00
         ru: Прогулка с гидом, ткачество в музее
         en: Guided walk, weaving at the museum
+      - t: 15:30–17:30
+        ru: Рамка для фото из коконов шелкопряда
+        en: Picture frame with silkworm cocoons
       - t: 17:00–18:30
-        ru: 'Живая музыка: Марилена Хараламбус'
-        en: 'Live music: Marilena Charalambous'
+        ru: 'Концерт: Рафаэла Хараламбус и Йоргос Симеонидис'
+        en: 'Concert: Rafaela Charalambous and Giorgos Symeonidis'
       '2026-12-27':
-      - t: 11:00–19:00
+      - t: 11:00–20:00
         ru: Мини-поезд
         en: Miniature train
       - t: 11:00–13:00
@@ -153,8 +156,11 @@ items:
         ru: Поиск сокровищ «От сосны к сосне»
         en: Treasure hunt “From Pine to Pine”
       - t: 15:00–17:00
-        ru: Встреча с Гринчем, иконопись
-        en: Meet the Grinch, icon painting
+        ru: Византийская иконопись
+        en: Byzantine icon painting
+      - t: 15:30–17:30
+        ru: Встреча с Гринчем, рождественские фонарики
+        en: Meet the Grinch, Christmas lanterns
       - t: 17:00–18:30
         ru: Маринос Стефану с группой
         en: Marinos Stefanou and his band
@@ -318,31 +324,34 @@ items:
     days:
       '2026-12-24':
       - t: 11:00–13:00
-        ru: Глина, печать с деревянных форм, бальзам с мёдом
-        en: Clay, woodblock printing, honey lip balm
+        ru: Украшения из воска (платно), фигурки, бальзам с мёдом
+        en: Beeswax ornaments (paid), painting figures, honey lip balm
       - t: 14:00–16:00
         ru: Прогулка с Сантой и миссис Клаус
         en: A walk with Santa and Mrs Claus
-      - t: 15:00–17:00
-        ru: Глина, печать с деревянных форм, саксофон на улицах
-        en: Clay, woodblock printing, saxophone in the streets
-      - t: 16:00–17:00
+      - t: 15:00–16:00
         ru: Кукольный спектакль «Забытые рождественские игрушки»
         en: Puppet show “The Forgotten Christmas Toys”
+      - t: 15:00–17:00
+        ru: Раскрашиваем фигурки, саксофон на улицах
+        en: Painting figures, saxophone in the streets
       - t: 16:00–18:00
         ru: Песни с DoronAdoron
         en: Sing-along with DoronAdoron
       - t: 17:00–19:00
         ru: Концерт Triple L.A.V.
         en: 'Concert: Triple L.A.V.'
+      - t: 17:30–19:30
+        ru: 'Рождественские песни мира: Теодоро де Кастильо'
+        en: 'Christmas songs from around the world: Teodoro de Castillo'
       '2026-12-25':
       - t: 16:00–17:00
         ru: Танцы с эльфами
         en: Dancing with elves
       - t: 16:00–18:00
-        ru: Гончарная мастерская, кипрские травы, украшения
-        en: Pottery, Cypriot herbs, ornaments
-      - t: '16:00'
+        ru: Свечи и украшения из воска, мозаика
+        en: Beeswax candles and ornaments, mosaic
+      - t: 16:00–20:00
         ru: Диджей
         en: DJ
       '2026-12-26':
@@ -369,20 +378,20 @@ items:
         en: 'Concert: Swing it Back'
       '2026-12-27':
       - t: 11:00–13:00
-        ru: Открытка для ёлки, кукла пуппа
-        en: A card for the tree, traditional pouppa doll
+        ru: Кукла пуппа, украшения из воска (платно)
+        en: Traditional pouppa doll, beeswax ornaments (paid)
       - t: 12:00 и 14:00
         ru: Акробаты On Silks
         en: Aerial silks by On Silks
       - t: 15:00–17:00
         ru: Песни с Jazzaura
         en: Sing-along with Jazzaura
-      - t: 16:00–18:00
-        ru: Европейские танцы, саксофон на улицах
-        en: European dances, saxophone in the streets
+      - t: 16:00–17:30
+        ru: Европейские танцы
+        en: European dances
       - t: 18:00–20:00
-        ru: Концерт «Сани Санты»
-        en: Concert “Santa’s Sleigh”
+        ru: 'Два концерта: «Сани Санты» и Фидиас'
+        en: 'Two concerts: “Santa’s Sleigh” and Feidias'
     notes:
       ru:
       - Концерты проходят во дворе начальной школы, мастерские – у церкви и в «Парке желаний».
@@ -462,12 +471,14 @@ items:
       ru:
       - Письмо Санте можно написать каждый день, пока открыта деревня.
       - Монастырь и музей икон открыты с 10:00 до 16:00, поэтому начните с них.
+      - На главной дороге одностороннее движение. Оставьте машину на парковке Zaroupas, от неё в деревню ходит бесплатный автобус.
       - Лифт платный, €2.
       - 'На шахматы 25 декабря нужна запись: 99 197313. Мест 16.'
       - 'Программа может измениться. Перед дорогой позвоните: 22 952297.'
       en:
       - You can write a letter to Santa every day while the village is open.
       - The monastery and the icon museum are open 10:00–16:00, so start there.
+      - The main road is one-way. Park at the Zaroupas car park, where a free shuttle runs to the village.
       - The village lift costs €2.
       - 'Chess on 25 December needs booking: 99 197313, 16 places.'
       - 'The programme may change. Call before you set off: 22 952297.'
@@ -620,6 +631,9 @@ items:
       - t: 11:30 и 15:00
         ru: Театральная игра «Снеговик с тёплым сердцем»
         en: Theatre workshop “The Snowman with the Warm Heart”
+      - t: 13:00–14:30
+        ru: Мультфильм «Гринч» в школе
+        en: Film “The Grinch” at the school
       - t: 15:00–17:00
         ru: Санта в домике у школы, поделки с лавандой
         en: Santa in his hut at the school, lavender crafts
@@ -646,6 +660,9 @@ items:
       - t: 11:00–13:00
         ru: Оригами, глина, свечи
         en: Origami, clay, candles
+      - t: 13:00–14:30
+        ru: Мультфильм «Гринч» в школе
+        en: Film “The Grinch” at the school
       - t: 14:00–16:00
         ru: Квест для всех возрастов
         en: Escape game for all ages
@@ -666,8 +683,11 @@ items:
         ru: Опыты для детей
         en: Science experiments for children
       - t: 11:30–13:00
-        ru: Шахматы, украшения из дерева
-        en: Chess, wooden decorations
+        ru: Украшения из дерева
+        en: Wooden decorations
+      - t: 13:30–15:00
+        ru: Шахматы
+        en: Chess
       - t: 14:00–16:00
         ru: Квест для всех возрастов
         en: Escape game for all ages
@@ -682,10 +702,10 @@ items:
         en: 'Concert: Voice n Keys'
     notes:
       ru:
-      - Рождественский поезд ездит по деревне от школы.
+      - 'Участие во всём бесплатное, кроме рождественского поезда: €3 с человека, отправление от школы.'
       - Санты 25 декабря в программе нет, приезжайте 24, 26 или 27 декабря.
       en:
-      - The Christmas train runs around the village from the school.
+      - 'Everything is free except the Christmas train: €3 per person, leaving from the school.'
       - Santa is not on the 25 December programme. Come on 24, 26 or 27 December.
   limassol-christmas-land-2026-11-20:
     lead:

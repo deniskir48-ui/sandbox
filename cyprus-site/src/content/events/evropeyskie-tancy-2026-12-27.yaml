@@ -10,9 +10,11 @@ time: "16:00"
 city: "Пано-Лефкара"
 venue: "двор начальной школы"
 summary: "Выступление культурного и фольклорного общества Дасаки-Ахнас."
-end_time: "18:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
+end_time: "17:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/LEFKARA-23_12_2026-EN.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/LEFKARA-23_12_2026-EN.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/CHRISTMAS-VILLAGE-PROGRAMME-Santa-Lefkara_en_new.pdf#page=19"
 tags: [christmas, christmas-other]

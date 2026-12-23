@@ -6,13 +6,15 @@ status: published
 type: kids
 priority: 4
 date: "2026-12-29"
-time: "14:00"
+time: "11:00"
 city: "Статос – Агиос Фотиос"
 venue: "район Пафоса"
 summary: "Детская образовательная игра о проектах Евросоюза."
-end_time: "16:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=18"
+end_time: "13:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/STATOS_PROGRAMME.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/STATOS_PROGRAMME.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=18"
 tags: [christmas, christmas-other]

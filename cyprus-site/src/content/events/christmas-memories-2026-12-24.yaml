@@ -6,13 +6,15 @@ status: published
 type: concert
 priority: 4
 date: "2026-12-24"
-time: "14:30"
+time: "13:00"
 city: "Статос – Агиос Фотиос"
 venue: "рождественская деревня, район Пафоса"
 summary: "Пианист Саввас Игнатиу сыграет рождественскую программу."
-end_time: "16:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=13"
+end_time: "14:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/STATOS_PROGRAMME.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/STATOS_PROGRAMME.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=13"
 tags: [christmas, christmas-other]

@@ -5,14 +5,17 @@ title: "Рисуем с эльфами"
 status: published
 type: kids
 priority: 4
-date: "2026-12-30"
-end_date: "2027-01-01"
+date: "2026-12-31"
+end_date: "2027-01-05"
+open_days: ["2026-12-31", "2027-01-04", "2027-01-05"]
 city: "Пано Лефкара"
 venue: "район Ларнаки"
-summary: "Детское занятие по рисованию. 30 декабря проходит на церковной площади."
-sessions: "30–31 декабря, 11:00–13:00; 1 января, 16:00–17:00"
-ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+summary: "Детское занятие по рисованию."
+sessions: "31 декабря, 11:00–13:00; 4 января, 15:00–17:00; 5 января, 11:00–13:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/LEFKARA-23_12_2026-EN.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/LEFKARA-23_12_2026-EN.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://lefkara.travel/events/lefkara-christmas-village"
 tags: [christmas, christmas-other]
