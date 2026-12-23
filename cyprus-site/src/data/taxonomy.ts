@@ -78,6 +78,7 @@ export const SECTIONS: Section[] = [
     title: 'Досуг и развлечения',
     intro: 'Аренда лодок и яхт, кино и развлечения, организаторы и площадки, билетные сервисы. Сами мероприятия — в «Афише».',
     categories: [
+      { slug: 'flamingo', title: 'Где смотреть фламинго', sourceCategories: [] },
       { slug: 'boats', title: 'Аренда лодок и яхт', sourceCategories: ['Аренда лодок'] },
       { slug: 'cinema', title: 'Кино и развлечения', sourceCategories: ['Кино и развлечения'] },
       { slug: 'organizers', title: 'Организаторы и площадки', sourceCategories: ['События и досуг'] },

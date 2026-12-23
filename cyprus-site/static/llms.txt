@@ -20,6 +20,7 @@ Russian pages are at the root (/cyprus/...), English pages under /en/ (/en/cypru
 - [Saunas and spa](https://citycompas.com/en/cyprus/guide/spa/): Russian banyas, saunas, hammams and spa
 - [Glamping and yurts](https://citycompas.com/en/cyprus/guide/glamping/)
 - [Padel and tennis](https://citycompas.com/en/cyprus/guide/courts/): clubs with court types, hours and Playtomic booking
+- [Where to see flamingos in Cyprus](https://citycompas.com/en/cyprus/guide/flamingo/): 9 viewpoints in Larnaca, Akrotiri, Oroklini and Paralimni with coordinates, parking, season and this winter's sightings
 - [Cars from Japan](https://citycompas.com/en/cyprus/guide/japan-import/): companies that import cars from Japan to Cyprus
 - [Kids' winter camps](https://citycompas.com/en/cyprus/kids-camps/): day and overnight camps over the winter holidays
 
