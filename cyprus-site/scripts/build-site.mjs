@@ -1511,6 +1511,8 @@ fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
   `/christmas ${XMAS.path} 302`, `/christmas/ ${XMAS.path} 302`,
   // Green Points переехали в «Статьи» (DEC-W56): старые адреса пересылают навсегда.
   '/green-points /cyprus/articles/green-points/ 301', '/green-points/ /cyprus/articles/green-points/ 301',
+  // Anemi – не day pass, вход в спа на 2 часа (23.12.2026): карточка в «Банях и SPA».
+  '/cyprus/guide/day-pass/anemi-hotel-and-suites /cyprus/guide/spa/althaea-spa/ 301', '/cyprus/guide/day-pass/anemi-hotel-and-suites/ /cyprus/guide/spa/althaea-spa/ 301',
   '/cyprus/green-points /cyprus/articles/green-points/ 301', '/cyprus/green-points/ /cyprus/articles/green-points/ 301',
   '/articles /cyprus/articles/ 302', '/articles/ /cyprus/articles/ 302',
   // Статья про машину получила короткий адрес buy-used-car (DEC-W57).
