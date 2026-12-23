@@ -3,6 +3,7 @@
 # Проверка в таблице: 22.12 · Билеты · more.com
 # Замечание редактора: Двери в 21:00. Время выступления по билетному оператору.
 title: "Nightstalker"
+age: "18+"
 status: published
 type: concert
 priority: 2
@@ -11,7 +12,7 @@ time: "22:00"
 city: "Строволос"
 venue: "DownTown Live, район Никосии"
 summary: "Концерт греческой стоунер-рок-группы в Никосии."
-price: "€25"
+price: "€25 заранее, €30 на входе"
 ticket_url: "https://www.more.com/cy-en/music/nightstalker-downtown-live/"
 sources:
   - title: "Источник из таблицы афиши"

@@ -1554,7 +1554,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
   const GUIDES = parse(fs.readFileSync(path.resolve('src/data/event-guides.yaml'), 'utf8')).items;
   for (const k of Object.keys(GUIDES)) if (!ALL.concat(PAST).some((x) => x.id.slice(2) === k && hasPage(x))) throw new Error(`event-guides.yaml: нет страницы события ${k}`);
   const { sectionKit } = await import('./sections.mjs');
-  const gk = sectionKit(esc);
+  const gk0 = sectionKit(esc), gk = { rich: (t) => gk0.rich(t).replace(/\b(\d{2}) (?=\d{6}\b)/g, '$1\u00a0') }; // телефон не рвётся между строками
   const guideOf = (e, lg) => { const g = GUIDES[e.id.slice(2)]; if (!g) return null; const en = lg === 'en', days = Object.entries(g.days);
     const dname = (d) => { const x = new Date(`${d}T12:00:00Z`).toLocaleDateString(en ? 'en-GB' : 'ru-RU', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); return x[0].toUpperCase() + x.slice(1); };
     return { lead: `<p class="lead">${gk.rich(g.lead[lg])}</p>`, more: `${days.length ? `<section class="prog" id="prog"><h2 class="evg">${en ? 'Programme' : 'Программа по дням'}</h2>${days.map(([d, rows]) => `<details class="pday" data-d="${d}" open><summary><h3>${esc(dname(d))}</h3></summary><table><tbody>${rows.map((x) => `<tr><th scope="row">${esc(en ? x.t.replace(' и ', ' and ') : x.t)}</th><td>${gk.rich(x[lg])}</td></tr>`).join('')}</tbody></table></details>`).join('')}</section>
