@@ -1,4 +1,10 @@
-district: "Ypsonas"
-hours: "Mon, Tue, Thu, Fri 09:00–13:00, 16:00–19:00; Wed, Sat 09:00–13:00; Sun closed"
-reviews_summary: "A modern centre with a laboratory, X-ray and surgery, including orthopaedics and ophthalmology. Reviewers praise the vets' professionalism, the fact that they treat rabbits as well as dogs and cats, and the spacious car park."
-services: "Surgery (soft tissue, ophthalmology, orthopaedics), in-house laboratory, X-ray. By appointment"
+district: Ypsonas
+hours: Mon, Tue, Thu, Fri 09:00–13:00, 16:00–19:00; Wed, Sat 09:00–13:00; Sun closed
+reviews_summary: A modern centre with a laboratory, X-ray and surgery, including orthopaedics and ophthalmology. Reviewers praise the vets' professionalism, the fact that they treat rabbits as well as dogs
+  and cats, and the spacious car park.
+services: Surgery (soft tissue, ophthalmology, orthopaedics), in-house laboratory, X-ray. By appointment
+summary: A clinic in Ypsonas with two vets. Surgery ranges from routine to advanced, including orthopaedics and eye operations.
+notes:
+- By appointment.
+- Open until 13:00 only on Wednesdays and Saturdays.
+- Tests are run in the in-house lab.

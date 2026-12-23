@@ -1,3 +1,7 @@
-district: "Strovolos"
-hours: "Mon–Fri 09:00–13:00, 15:30–18:30; Sat 09:00–13:30; Sun closed"
-reviews_summary: "A large team of five vets and affordable prices. Owners thank the clinic for home visits and for seeing animals in the middle of the night in critical situations."
+district: Strovolos
+hours: Mon–Fri 09:00–13:00, 15:30–18:30; Sat 09:00–13:30; Sun closed
+reviews_summary: A large team of five vets and affordable prices. Owners thank the clinic for home visits and for seeing animals in the middle of the night in critical situations.
+summary: A clinic in Strovolos with five vets. It closes for a lunch break.
+night: The website lists a 24-hour emergency service.
+notes:
+- Services include check-ups, vaccinations, surgery, dental care and nutrition advice.

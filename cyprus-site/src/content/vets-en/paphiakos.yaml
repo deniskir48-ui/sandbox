@@ -1,3 +1,10 @@
-district: "Kato Paphos"
-hours: "Daily 07:00–19:00; 24/7 emergency call-outs"
-reviews_summary: "A clinic attached to the largest animal rescue centre in Paphos: open seven days a week from 7 am, it treats pets for a fee as well as injured and stray animals that have been found. Reviews are mixed because of the heavy emergency caseload and the basic shelter conditions."
+district: Kato Paphos
+hours: Daily 07:00–19:00; 24/7 emergency call-outs
+reviews_summary: 'A clinic attached to the largest animal rescue centre in Paphos: open seven days a week from 7 am, it treats pets for a fee as well as injured and stray animals that have been found. Reviews
+  are mixed because of the heavy emergency caseload and the basic shelter conditions.'
+summary: 'The clinic of the Animal Rescue Cyprus shelter. This is where to take a stray or injured animal you have found: with no owner, it is treated free of charge.'
+night: 24-hour emergency call-out; charges apply.
+notes:
+- Treatment is free if you cannot keep the animal and sign it over to the shelter.
+- Pets with owners are treated for a fee.
+- The clinic can look after up to 100 animals at a time and is full most days.

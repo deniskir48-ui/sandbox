@@ -1,5 +1,12 @@
-district: "Erimi"
-hours: "Mon–Fri 09:00–13:00, 15:00–18:00; Sat 09:00–13:00; Sun 10:00–12:00"
-reviews_summary: "A veterinary clinic and large pet hotel in Erimi. Reviewers praise Dr Georgia Lamprou for daily updates during inpatient treatment, the calm countryside setting and the convenience of combining treatment with boarding."
-services: "Inpatient care, laboratory, diagnostics, orthopaedic and soft-tissue surgery, dentistry, dermatology, ophthalmology; pet hotel, grooming, pet shop"
-languages: "English, Greek, Russian, Czech"
+district: Erimi
+hours: Mon–Fri 09:00–13:00, 15:00–18:00; Sat 09:00–13:00; Sun 10:00–12:00
+reviews_summary: A veterinary clinic and large pet hotel in Erimi. Reviewers praise Dr Georgia Lamprou for daily updates during inpatient treatment, the calm countryside setting and the convenience of combining
+  treatment with boarding.
+services: Inpatient care, laboratory, diagnostics, orthopaedic and soft-tissue surgery, dentistry, dermatology, ophthalmology; pet hotel, grooming, pet shop
+languages: English, Greek, Russian, Czech
+summary: A clinic and pet hotel on two hectares in Erimi. Handy for leaving a pet with vets nearby while you travel.
+notes:
+- 'Do not rely on Google Maps: the clinic says it gives wrong directions. It asks visitors to use Waze to Konstantinou Kavafi.'
+- Look for the big green electric gates.
+- There is parking and space to walk your dog.
+- Open for two hours on Sundays, 10:00 to 12:00.

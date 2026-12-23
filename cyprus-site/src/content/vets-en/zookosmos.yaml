@@ -1,5 +1,11 @@
-district: "Aradippou"
-hours: "Mon, Tue, Thu, Fri 08:30–18:30; Wed 08:30–16:00; Sat 08:30–13:30; Sun closed"
-reviews_summary: "A family clinic run by Drs Pavlos and Natalia Kyprianou, open since 2006. Reviewers highlight the surgery, including tumour removal, as well as grooming, ultrasound and X-ray, and attentive follow-up care."
-services: "Blood tests and biochemistry, ultrasound, X-ray, inpatient care, surgery (neutering, tumour removal, dentistry), dog and cat grooming, pharmacy. Dogs, cats, rabbits and other small animals"
-languages: "the clinic's website has a Russian version"
+district: Aradippou
+hours: Mon, Tue, Thu, Fri 08:30–18:30; Wed 08:30–16:00; Sat 08:30–13:30; Sun closed
+reviews_summary: A family clinic run by Drs Pavlos and Natalia Kyprianou, open since 2006. Reviewers highlight the surgery, including tumour removal, as well as grooming, ultrasound and X-ray, and attentive
+  follow-up care.
+services: Blood tests and biochemistry, ultrasound, X-ray, inpatient care, surgery (neutering, tumour removal, dentistry), dog and cat grooming, pharmacy. Dogs, cats, rabbits and other small animals
+languages: the clinic's website has a Russian version
+summary: A family clinic in Aradippou since 2006. The website has a Russian version.
+notes:
+- Blood tests, ultrasound, X-ray, surgery and inpatient care are available.
+- Dogs and cats can be groomed at the same clinic.
+- The website mentions “24/7 support” but gives no separate night number.

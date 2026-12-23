@@ -4,12 +4,15 @@
  * переводы текстовых полей — src/content/vets-en/<slug>.yaml, «Открыто сейчас» считается по русским часам.
  * Источник — src/content/vets/*.yaml: списки владельца (сводки Gemini по Google Картам 13.12.2026), адрес, часы и услуги
  * сверены с сайтами клиник, где сайт открывается (site_checked: true). Рейтинг и сводка отзывов — по Google Картам.
+ * Подробные карточки (DEC-W131): summary — кому подойдёт, night — как устроена помощь ночью, notes — «Полезно знать»; только с сайтов клиник,
+ * дата сверки — site_checked_at. Из night собирается таблица «Куда звонить ночью» на странице раздела.
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
+import { SEC_CSS, sectionKit } from './sections.mjs';
 
 const DIR = path.resolve('src/content/vets');
 const DIR_EN = path.resolve('src/content/vets-en');
@@ -80,7 +83,8 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
   const flagName = (f) => { const x = FLAGS.find(([k]) => k === f); return EN ? x[2] : x[1]; };
   const word = (n) => (EN ? (n === 1 ? 'clinic' : 'clinics') : plural(n, 'клиника', 'клиники', 'клиник'));
   const dateL = (d) => { const x = new Date(d); return EN ? `${x.getUTCDate()} ${MON_EN[x.getUTCMonth()]} ${x.getUTCFullYear()}` : `${x.getUTCDate()} ${MON[x.getUTCMonth()]} ${x.getUTCFullYear()} года`; };
-  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + SEC_CSS + `
+    .sec[id] { scroll-margin-top: 80px; } .ptab td:first-child { width: 42%; } .ptab td a { font-weight: 600; } .ptab .ph { display: block; margin-top: 2px; white-space: nowrap; } .ptab .ct th { padding-top: 18px; color: var(--ink, inherit); font-size: 1rem; font-weight: 700; }
     .slist .rt { color: var(--text); font-size: .9rem; font-weight: 700; white-space: nowrap; } .slist .rt small { color: var(--muted); font-weight: 500; }
     .flg { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; } .flg span { font-size: .76rem; font-weight: 600; color: var(--patina); background: #E3EFEC; border-radius: 999px; padding: 2px 8px; }
     .flg span.h24 { color: #fff; background: #B3261E; }
@@ -101,11 +105,12 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     .faq summary { cursor: pointer; font-weight: 700; } .faq details p { margin: 8px 0 0; } .faq details a { color: var(--patina); text-underline-offset: 3px; }
     .faq .meta { margin-top: 10px; }
     .revs h2 { font: 700 1.15rem/1.1 var(--display); margin: 0 0 6px; } .revs p { margin: 0; } .revs small { display: block; margin-top: 8px; color: var(--muted); font-size: .82rem; }` });
+  const { section, metaDesc } = sectionKit(esc);
   const counts = Object.fromEntries(ZONES.map(([z]) => [z, list.filter((v) => v.zone === z).length]));
   const ccounts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((v) => v.city === c).length]));
   const mobile = (v) => v.zone.startsWith('mobile');
   const th = (x) => x.replace(/\(.*?\)/g, '').replace(/[^\d+]/g, '');
-  const tel = (p) => p.split(/,\s*(?![^(]*\))/).map((x) => `<a href="tel:${th(x)}">${esc(x)}</a>`).join(', ');
+  const tel = (p) => p.split(/,\s*(?![^(]*\))/).map((x) => { const [, n, c] = x.match(/^(.*?)(\s*\(.*\))?$/); return `<a href="tel:${th(x)}">${esc(n)}</a>${esc(c || '')}`; }).join(', ');
   const link = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').replace(/^(.{60}).+$/, '$1…'))}</a>`;
   const mail = (m) => `<a href="mailto:${esc(m)}">${esc(m)}</a>`;
   // Карточка места в Google Картах по place_id, если он есть; иначе поиск по названию и адресу.
@@ -124,6 +129,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
       </a></li>`;
 
   const sosList = list.filter((v, i, a) => v.emergency_phone && a.findIndex((x) => x.emergency_phone && th(x.emergency_phone) === th(v.emergency_phone)) === i);
+  const revs = (v, gg) => `${gg && v.reviews_summary ? `<section class="revs"><h2>${t('Что пишут в отзывах', 'What reviews say')}</h2><p>${esc(v.reviews_summary)}</p><small>${t(`Сводка отзывов в Google Картах на ${dateL(v.verified_at)}. Мнения посетителей, а не оценка City Compas.`, `Summary of Google Maps reviews as of ${dateL(v.verified_at)}. Visitors’ opinions, not a City Compas rating.`)}</small></section>` : ''}`;
   const detail = (v) => {
     const others = list.filter((x) => x.zone === v.zone && x.slug !== v.slug);
     const gg = g(v);
@@ -133,15 +139,17 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     <p class="kicker">${t('Ветклиника', 'Vet clinic')} · ${esc(where(v))}</p>
     ${gg ? `<p class="stars"><b>★ ${gg.rating.toFixed(1)}</b> ${t('из 5', 'out of 5')} <small>· ${gg.reviews} ${EN ? (gg.reviews === 1 ? 'review' : 'reviews') : plural(gg.reviews, 'отзыв', 'отзыва', 'отзывов')} ${t('в Google', 'on Google')}</small></p>` : ''}
     ${badges(v)}
-    ${gg && v.reviews_summary ? `<section class="revs"><h2>${t('Что пишут в отзывах', 'What reviews say')}</h2><p>${esc(v.reviews_summary)}</p><small>${t(`Сводка отзывов в Google Картах на ${dateL(v.verified_at)}. Мнения посетителей, а не оценка City Compas.`, `Summary of Google Maps reviews as of ${dateL(v.verified_at)}. Visitors’ opinions, not a City Compas rating.`)}</small></section>` : ''}
+    ${v.summary ? `<p class="lead">${esc(v.summary)}</p>` : revs(v, gg)}
     <dl class="facts">
       <dt>${t('Где', 'Where')}</dt><dd>${esc(v.district)}${v.address ? `<br>${esc(v.address)}` : ''}</dd>
       ${row(t('Телефон', 'Phone'), v.phone, tel)}${row(t('Экстренная линия', 'Emergency line'), v.emergency_phone, tel)}${row(t('Часы', 'Hours'), v.hours)}${row(t('Языки', 'Languages'), v.languages)}
       ${row(t('Услуги', 'Services'), v.services)}${row('Email', v.email, mail)}${row(t('Сайт', 'Website'), v.website, link)}${row(t('Соцсети', 'Social media'), v.social, link)}
     </dl>
     <div class="acts">${v.phone ? `<a class="btn" href="tel:${th(v.phone.split(',')[0])}">${t('Позвонить', 'Call')}</a>` : ''}${!mobile(v) ? `<a class="btn" href="${mapUrl(v)}" target="_blank" rel="noopener">${t('Открыть на карте', 'Open in Maps')} ↗</a>` : ''}</div>
+    ${v.night ? section({ title: t('Ночью и в выходные', 'At night and at weekends'), text: v.night }) : ''}${v.notes?.length ? section({ title: t('Полезно знать', 'Good to know'), list: v.notes }) : ''}
+    ${v.summary ? revs(v, gg) : ''}
     ${v.sources?.length ? `<h2 class="grp">${t('Источники', 'Sources')}</h2><ul class="src">${v.sources.map((u) => `<li>${link(u)}</li>`).join('')}<li>${t('Google Карты', 'Google Maps')}</li></ul>` : ''}
-    <p class="meta">${t(`Проверено ${dateL(v.verified_at)}. Часы меняются, особенно в праздники: перед визитом позвоните.`, `Checked ${dateL(v.verified_at)}. Hours change, especially on holidays: call before you go.`)}</p>
+    <p class="meta">${t(`${v.site_checked_at ? `Сайт клиники сверен ${dateL(v.site_checked_at)}, данные Google – ${dateL(v.verified_at)}` : `Проверено ${dateL(v.verified_at)}`}. Часы меняются, особенно в праздники: перед визитом позвоните.`, `${v.site_checked_at ? `Clinic website checked ${dateL(v.site_checked_at)}, Google data ${dateL(v.verified_at)}` : `Checked ${dateL(v.verified_at)}`}. Hours change, especially on holidays: call before you go.`)}</p>
     ${others.length ? `<nav class="more" aria-label="${t('Другие клиники', 'Other clinics')}"><h2>${t('Ещё ветклиники', 'More vet clinics')} ${esc(zonePhrase(v.zone))}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;
   };
 
@@ -169,6 +177,47 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
   const faqHtml = `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">${t('Коротко о ветклиниках Кипра', 'Vet clinics in Cyprus: quick answers')}</h2>${FAQ.map((x) => `<details><summary>${esc(x.q)}</summary><p>${esc(x.pre(x.vs.length))}</p><p>${cityLines(x.vs, true)}</p>${x.post ? `<p>${esc(x.post)}</p>` : ''}</details>`).join('')}<p class="meta">${esc(faqNote)}</p></section>`;
   const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: [x.pre(x.vs.length), cityLines(x.vs, false) + '.', x.post].filter(Boolean).join(' ') } })) };
 
+  // Ночь, признаки срочности и выбор клиники: таблица — из поля night, остальное — с сайтов клиник, ссылки рядом.
+  const nightVs = list.filter((v) => v.night), A = (slug, text) => { const v = list.find((x) => x.slug === slug); if (!v) throw new Error(`vets: нет клиники ${slug}`); return `[${text || v.name.replace(/\s*\(.*\)$/, '')}](${IDX}${slug}/)`; };
+  const nightHtml = `<section class="sec" id="night"><h2 class="grp">${t('Куда звонить ночью', 'Who to call at night')}</h2><p>${t('«24/7» у клиник значит разное: где-то ночью есть персонал, где-то врач только отвечает по телефону. Сначала звоните, потом езжайте.', '“24/7” means different things: some clinics have staff on site at night, others only answer the phone. Call first, then drive.')}</p>
+      <table class="ptab"><tbody>${byCity(nightVs).map(([c, vs]) => `<tr class="ct"><th colspan="2" scope="colgroup">${esc(c)}</th></tr>${vs.map((v) => { const p = (v.emergency_phone || v.phone).split(',')[0].replace(/\s*\(.*/, ''); return `<tr><td><a href="${IDX}${v.slug}/">${esc(v.name.replace(/\s*\(.*\)$/, ''))}</a><a class="ph" href="tel:${th(p)}">${esc(p)}</a></td><td>${esc(v.night)}</td></tr>`; }).join('')}`).join('')}</tbody></table></section>`;
+  const V2P = EN ? 'https://vet.com.cy/en/blog/' : 'https://vet.com.cy/blog/';
+  const guide = [
+    { title: t('Когда звонить сразу', 'When to call straight away'), list: EN ? [
+      'Your pet is struggling to breathe, has collapsed or is having a seizure.', 'Heavy bleeding, or it has been hit by a car.', 'A swollen, hard tummy.', 'A male cat strains but cannot pass urine.',
+      'It may have eaten something poisonous. Do not make it vomit unless a vet tells you to, and bring the packaging.',
+      `Late winter and spring: a dog with a swollen tongue and heavy drooling after a walk among pines. This may be [processionary caterpillars](${V2P}pine-processionary-caterpillars-dogs/), usually around from January to April.`,
+      `Holidays: chocolate, raisins, onion, xylitol sweets and cooked bones [are dangerous for pets](${V2P}dangerous-christmas-foods-pets/), and lilies are toxic to cats.`] : [
+      'Животное тяжело дышит, упало в обморок или у него судороги.', 'Сильное кровотечение или его сбила машина.', 'Живот вздулся и стал твёрдым.', 'Кот тужится, но не может помочиться.',
+      'Мог съесть что-то ядовитое. Не вызывайте рвоту, пока врач не скажет, и возьмите с собой упаковку.',
+      `Конец зимы и весна: после прогулки среди сосен у собаки распух язык и текут слюни. Возможно, это [гусеницы соснового шелкопряда](${V2P}pityokampi-skylos/): обычно они ползают с января по апрель.`,
+      `Праздники: шоколад, изюм, лук, конфеты с ксилитом и варёные кости [опасны для животных](${V2P}epikindynes-trofes-xristougenna/), а лилии ядовиты для кошек.`],
+      after: t(`По материалам клиник ${A('fettas')} и ${A('vet-to-pet')}.`, `Based on advice from ${A('fettas')} and ${A('vet-to-pet')}.`) },
+    { title: t('Как выбрать', 'How to choose'), list: EN ? [
+      `Complex diagnosis: ${A('v3ts')} has MRI and CT, ${A('cyvets')} and ${A('pelekanis')} have CT.`,
+      `Eyes: ${A('healthy-paws')}, ${A('nicosia-vet-center')}. Recovery after surgery: ${A('healthy-pet')}, ${A('v3ts')}.`,
+      `Birds and reptiles: ${A('dali-vet')}, ${A('fettas')}. Rabbits: also ${A('love4pets')}, ${A('city-vet-larnaca')}, ${A('ivet')}.`,
+      `Leaving a pet while you travel: ${A('sh-pet-care')}, ${A('happy-valley')}; cats only at ${A('paw-care')}.`,
+      `Found a stray or injured animal near Paphos: ${A('paphiakos')} treats it free of charge if you sign it over to the shelter.`,
+      `Home visits: ${A('call-the-vet')} in Limassol, ${A('vethouse')} in Paphos district.`] : [
+      `Сложная диагностика: в ${A('v3ts')} есть МРТ и КТ, в ${A('cyvets')} и ${A('pelekanis')} – КТ.`,
+      `Глаза: ${A('healthy-paws')}, ${A('nicosia-vet-center')}. Восстановление после операций: ${A('healthy-pet')}, ${A('v3ts')}.`,
+      `Птицы и рептилии: ${A('dali-vet')}, ${A('fettas')}. Кролики: ещё ${A('love4pets')}, ${A('city-vet-larnaca')}, ${A('ivet')}.`,
+      `Оставить питомца на время поездки: ${A('sh-pet-care')}, ${A('happy-valley')}, только кошек – ${A('paw-care')}.`,
+      `Нашли бездомное или раненое животное в районе Пафоса: ${A('paphiakos')} лечит бесплатно, если вы передаёте его приюту.`,
+      `Врач на дом: ${A('call-the-vet')} в Лимассоле, ${A('vethouse')} в округе Пафоса.`] },
+    { title: t('Цены и документы', 'Prices and paperwork'), list: EN ? [
+      `On the clinic websites we checked there are no price lists. The one exception is the mobile vet ${A('call-the-vet')}: from €50 for a visit with a basic consultation, up to €100 depending on the drive.`,
+      'Before you go, ask what the consultation costs, which tests are likely and whether the night rate is higher.',
+      `Dogs and cats in Cyprus must be microchipped and registered by law, ${A('fettas')} reminds owners.`,
+      `For a trip within the EU you need a chip, a rabies vaccination at least 21 days before travel and an EU passport. Order matters: [the chip comes before the vaccine](${V2P}travelling-from-cyprus-with-pet/).`] : [
+      `На сайтах клиник, которые мы проверили, прайсов нет. Исключение – выездной врач ${A('call-the-vet')}: от €50 за приезд с базовым осмотром, до €100, если ехать далеко.`,
+      'До приезда спросите, сколько стоит приём, какие анализы могут понадобиться и дороже ли ночью.',
+      `Чип и регистрация обязательны по закону и для собак, и для кошек, напоминает ${A('fettas')}.`,
+      `Для поездки по ЕС нужны чип, прививка от бешенства минимум за 21 день и паспорт ЕС. Порядок важен: [сначала чип, потом прививка](${V2P}taxidi-me-katoikidio-apo-kypro/).`] },
+  ];
+  const guideHtml = guide.map((x, i) => section(x).replace('<section class="sec">', `<section class="sec" id="${['urgent', 'choose', 'prices'][i]}">`)).join('');
+
   const L = EN ? { till: 'open until ', all: 'All areas', first: 'Choose a city first', one: 'clinic', many: 'clinics' } : { till: 'открыто до ', all: 'Все районы', first: 'Сначала выберите город', f: ['клиника', 'клиники', 'клиник'] };
   const idxUrl = `${SITE_URL}${IDX}`, si = shell(HUB, false);
   const page = `${head({ title: t('Ветклиники Кипра: Лимассол, Никосия, Ларнака, Пафос, Айя-Напа — адреса, часы, экстренная помощь и отзывы', 'Vet clinics in Cyprus: Limassol, Nicosia, Larnaca, Paphos, Ayia Napa — addresses, hours, emergencies and reviews'),
@@ -183,6 +232,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     <p class="crumb"><a href="${HUB}">${t('Гид', 'Guide')}</a> · ${t('Другие сервисы', 'Other services')}</p>
     <h1>${t('Ветклиники Кипра', 'Vet clinics in Cyprus')}</h1>
     <p class="lead">${t(`${list.length} ${word(list.length)} по районам: часы, экстренные линии, выезд на дом и что пишут владельцы животных в отзывах Google.`, `${list.length} clinics by area: opening hours, emergency lines, home visits and what pet owners say in Google reviews.`)}</p>
+    <p class="jump"><a href="#night">${t('Куда звонить ночью', 'Who to call at night')}</a> · <a href="#urgent">${t('Когда звонить сразу', 'When to call straight away')}</a> · <a href="#choose">${t('Как выбрать', 'How to choose')}</a> · <a href="#prices">${t('Цены и документы', 'Prices and paperwork')}</a></p>
     <div class="chips" role="group" aria-label="${t('Город', 'City')}">
       <button class="chip" type="button" data-city="" aria-pressed="true">${t('Все', 'All')} <small>${list.length}</small></button>${CITIES.filter(([c]) => ccounts[c]).map(([c]) => `
       <button class="chip" type="button" data-city="${c}" aria-pressed="false">${esc(CITY[c])} <small>${ccounts[c]}</small></button>`).join('')}
@@ -198,6 +248,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     </ul>
     <p class="empty" id="empty" hidden>${t('Таких клиник в Гиде нет. Попробуйте убрать один из фильтров.', 'No clinics match. Try removing a filter.')}</p>
     <p class="empty" id="empty-open" hidden>${t('Сейчас здесь все клиники закрыты. Если срочно, звоните по экстренным номерам вверху страницы или посмотрите открытые клиники в соседнем городе.', 'All clinics here are closed right now. If it is urgent, call one of the emergency numbers above or look for an open clinic in a nearby town.')}</p>
+    ${nightHtml}${guideHtml}
     ${faqHtml}
     <section class="howto" aria-labelledby="howto">
       <h2 id="howto">${t('Как читать список', 'How to read the list')}</h2>
@@ -242,7 +293,7 @@ export function buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, 
     const url = `${idxUrl}${v.slug}/`, sp = shell(HUB, false), gg = g(v);
     const ld = { '@context': 'https://schema.org', '@type': 'VeterinaryCare', name: v.name, url: v.website || url, ...(v.phone ? { telephone: v.phone.split(',')[0].trim() } : {}),
       address: { '@type': 'PostalAddress', streetAddress: mobile(v) ? undefined : v.address, addressLocality: CITIES.find(([c]) => c === v.city)[2], addressCountry: 'CY' } };
-    const description = (EN
+    const description = v.summary ? metaDesc(v.name, v.summary) : (EN
       ? `${v.name}, ${where(v)}: ${gg ? `★ ${gg.rating.toFixed(1)} (${gg.reviews} Google reviews), ` : ''}address, opening hours${v.emergency_phone ? ', emergency line' : ''} and what reviews say.`
       : `${v.name}, ${where(v)}: ${gg ? `★ ${gg.rating.toFixed(1)} (${gg.reviews} отзывов в Google), ` : ''}адрес, часы${v.emergency_phone ? ', экстренная линия' : ''} и что пишут в отзывах.`).slice(0, 200);
     fs.mkdirSync(path.join(SITE_DIR, IDX, v.slug), { recursive: true });

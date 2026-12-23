@@ -1,4 +1,9 @@
-name: "AnimalCare Veterinary Center, Kallithea (Dali)"
-district: "Dali"
-hours: "Mon–Fri 09:00–18:00, Sat 09:00–13:30, Sun closed; 24/7 emergency line at the main hospital"
-reviews_summary: "A branch of the AnimalCare network with a shared electronic patient record; complex cases are referred to the main hospital in Strovolos."
+name: AnimalCare Veterinary Center, Kallithea (Dali)
+district: Dali
+hours: Mon–Fri 09:00–18:00, Sat 09:00–13:30, Sun closed; 24/7 emergency line at the main hospital
+reviews_summary: A branch of the AnimalCare network with a shared electronic patient record; complex cases are referred to the main hospital in Strovolos.
+summary: A branch of the large AnimalCare centre for Dali and Kallithea. Visits are by appointment.
+night: At night, call the main centre in Strovolos, which answers 24/7.
+notes:
+- Complex surgery is done in Strovolos.
+- You pay at the time of the visit, in cash or by Visa.

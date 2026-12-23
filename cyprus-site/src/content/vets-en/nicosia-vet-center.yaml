@@ -1,5 +1,10 @@
-district: "Nicosia city centre"
-hours: "Mon–Wed, Fri 08:30–13:00, 15:30–18:30; Thu 08:30–13:00; Sat 09:00–13:30; Sun closed"
-emergency_phone: "+357 22 345111 (press 0)"
-reviews_summary: "Reviewers praise the modern equipment: ultrasound, X-ray, laboratory, inpatient ward. One of the vets specialises in ophthalmology, and another is working towards certification in cardiology."
-services: "Eye examinations, ultrasound, X-ray, surgery, dentistry, dermatology, laboratory, inpatient care, microchipping"
+district: Nicosia city centre
+hours: Mon–Wed, Fri 08:30–13:00, 15:30–18:30; Thu 08:30–13:00; Sat 09:00–13:30; Sun closed
+emergency_phone: +357 22 345111 (press 0)
+reviews_summary: 'Reviewers praise the modern equipment: ultrasound, X-ray, laboratory, inpatient ward. One of the vets specialises in ophthalmology, and another is working towards certification in cardiology.'
+services: Eye examinations, ultrasound, X-ray, surgery, dentistry, dermatology, laboratory, inpatient care, microchipping
+summary: 'Worth choosing for eye or heart problems: Dr Alexia Georgoudes focuses on ophthalmology and Dr Constantina Petrou is training in cardiology.'
+night: According to Google, outside opening hours you call the main number and press 0. The website does not mention this.
+notes:
+- The team has four vets, one of them focused on surgery and emergencies.
+- Ultrasound, X-ray, a lab and an inpatient ward are on site.

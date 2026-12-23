@@ -1,4 +1,11 @@
-district: "Episkopi"
-hours: "Mon–Fri 09:00–19:00, Sat 09:00–14:00, Sun closed; 24h number for urgent cases"
-reviews_summary: "One of the highest-rated clinics in the western suburbs. Reviewers note strong diagnostics, honest vets who avoid unnecessary tests, high-quality surgery and rehabilitation, and humane treatment of stray animals."
-services: "Vaccinations, dentistry, surgery, CT (with a radiologist), grooming, pet shop. The website has a Russian version"
+district: Episkopi
+hours: Mon–Fri 09:00–19:00, Sat 09:00–14:00, Sun closed; 24h number for urgent cases
+reviews_summary: One of the highest-rated clinics in the western suburbs. Reviewers note strong diagnostics, honest vets who avoid unnecessary tests, high-quality surgery and rehabilitation, and humane
+  treatment of stray animals.
+services: Vaccinations, dentistry, surgery, CT (with a radiologist), grooming, pet shop. The website has a Russian version
+summary: A clinic in Episkopi with its own CT scanner. Pets referred by other vets can be booked in for a scan too.
+night: There is a 24-hour number for urgent cases. Call first, then drive.
+notes:
+- CT scans are by appointment and are read by a radiologist.
+- Both routine and advanced surgery are done on site, in two operating rooms.
+- There is a grooming service and a pet shop that also sells medicines.

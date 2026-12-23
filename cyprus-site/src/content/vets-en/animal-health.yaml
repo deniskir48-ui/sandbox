@@ -1,3 +1,10 @@
-district: "City centre"
-hours: "Mon–Fri 09:00–19:00, Sat 09:00–14:00, Sun closed; 24/7 inpatient care and emergency line"
-reviews_summary: "One of the oldest veterinary centres in Cyprus. Reviewers note the vets' extensive clinical experience (Dr Marinos Nicolaou in particular), ultrasound and an in-house lab, short waiting times and attentive handling of severe infectious and post-operative cases."
+district: City centre
+hours: Mon–Fri 09:00–19:00, Sat 09:00–14:00, Sun closed; 24/7 inpatient care and emergency line
+reviews_summary: One of the oldest veterinary centres in Cyprus. Reviewers note the vets' extensive clinical experience (Dr Marinos Nicolaou in particular), ultrasound and an in-house lab, short waiting
+  times and attentive handling of severe infectious and post-operative cases.
+summary: The clinic describes itself as the first fully equipped animal hospital in Cyprus and can accommodate more than 60 pets.
+night: The hospital runs 24 hours a day. At night and on Sundays, call the emergency number.
+notes:
+- Dogs and cats stay in separate wards, and there is an isolation room for infectious patients.
+- Gastroscopy, colonoscopy, bronchoscopy and eye pressure tests are available.
+- There is a grooming service and a pet shop on site.

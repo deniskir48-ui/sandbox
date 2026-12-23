@@ -1,4 +1,10 @@
-district: "Paphos"
-hours: "Mon–Fri 09:00–19:00, Sat 09:00–13:00"
-reviews_summary: "One of Cyprus's leading veterinary referral centres, headed by Dr Christos Yiapanis: advanced diagnostics including MRI, orthopaedics and surgery. Owners note the professionalism in unusual cases and the transparent agreement of the cost estimate before treatment begins."
-services: "Surgery, internal medicine, advanced diagnostic imaging; referral centre (referrals from other vets, second opinions)"
+district: Paphos
+hours: Mon–Fri 09:00–19:00, Sat 09:00–13:00
+reviews_summary: 'One of Cyprus''s leading veterinary referral centres, headed by Dr Christos Yiapanis: advanced diagnostics including MRI, orthopaedics and surgery. Owners note the professionalism in unusual
+  cases and the transparent agreement of the cost estimate before treatment begins.'
+services: Surgery, internal medicine, advanced diagnostic imaging; referral centre (referrals from other vets, second opinions)
+summary: A centre for complex cases and second opinions rather than a routine jab. It is by the Paphos General Hospital roundabout.
+notes:
+- Ultrasound, CT, endoscopy and laparoscopy are available on site. The website does not mention MRI, although reviews do.
+- Surgery covers the chest and eyes, neurosurgery and cancer.
+- 'Overseas specialists visit regularly: ask for dates if you need a particular field.'

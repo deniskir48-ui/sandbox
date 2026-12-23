@@ -1,5 +1,10 @@
-district: "Empa"
-hours: "Mon, Tue, Thu, Fri 08:00–13:00, 14:30–18:00; Wed, Sat 08:00–13:00; Sun closed"
-reviews_summary: "A family clinic run by Dr Yiannis Stylianou: on-site lab tests, X-ray and ultrasound, surgery, dentistry and microchipping."
-services: "Check-ups, surgery (neutering, soft tissue, orthopaedics), dentistry, X-ray and ultrasound, laboratory, pharmacy, microchipping, pet food"
-languages: "Greek, English, Russian"
+district: Empa
+hours: Mon, Tue, Thu, Fri 08:00–13:00, 14:30–18:00; Wed, Sat 08:00–13:00; Sun closed
+reviews_summary: 'A family clinic run by Dr Yiannis Stylianou: on-site lab tests, X-ray and ultrasound, surgery, dentistry and microchipping.'
+services: Check-ups, surgery (neutering, soft tissue, orthopaedics), dentistry, X-ray and ultrasound, laboratory, pharmacy, microchipping, pet food
+languages: Greek, English, Russian
+summary: A small clinic where Dr Stylianou has practised since 1991. Opens at 8:00.
+night: There is an emergency number. The website does not say when it is answered.
+notes:
+- Most blood tests are run in house; the rest go to an outside lab.
+- There is a pharmacy, so most medicines are dispensed at the visit.

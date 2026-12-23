@@ -1,5 +1,12 @@
-district: "Mesogi"
-hours: "Mon, Tue, Thu, Fri 08:00–19:00; Wed 08:00–13:00, 15:00–19:00; Sat 08:00–15:00; Sun closed; 24/7 emergency care"
-reviews_summary: "The clinic with the most reviews in the district. It is run by Dr Dimitris Dimitriou and surgeon Dr Natalia Dimitriou, graduates of the Moscow Veterinary Academy; consultations in Russian, English and Greek. In-house rapid lab, digital X-ray, ultrasound, inpatient care, grooming and a pet shop."
-services: "Digital X-ray, ultrasound, IDEXX laboratory, surgery (orthopaedic and soft tissue), dentistry, inpatient care, grooming, pet shop"
-languages: "Greek, English, Russian"
+district: Mesogi
+hours: Mon, Tue, Thu, Fri 08:00–19:00; Wed 08:00–13:00, 15:00–19:00; Sat 08:00–15:00; Sun closed; 24/7 emergency care
+reviews_summary: The clinic with the most reviews in the district. It is run by Dr Dimitris Dimitriou and surgeon Dr Natalia Dimitriou, graduates of the Moscow Veterinary Academy; consultations in Russian,
+  English and Greek. In-house rapid lab, digital X-ray, ultrasound, inpatient care, grooming and a pet shop.
+services: Digital X-ray, ultrasound, IDEXX laboratory, surgery (orthopaedic and soft tissue), dentistry, inpatient care, grooming, pet shop
+languages: Greek, English, Russian
+summary: A practical choice in Paphos if you need help at night or a Russian-speaking team. The clinic has worked since 2004 and has its own lab, digital X-ray, ultrasound and operating room.
+night: Staff are on site around the clock and inpatients are never left alone. You will be told the likely consultation fee on the phone.
+notes:
+- 'The clinic has a separate emergency number for the Nicosia area: +357 96 525646.'
+- Critical patients are seen first.
+- The pet shop sells prescription diets and airline-approved carriers.

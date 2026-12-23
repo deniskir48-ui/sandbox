@@ -1,5 +1,11 @@
-district: "Acropolis, Strovolos"
-hours: "Mon–Fri 09:00–18:30, Sat 09:00–13:00, Sun closed; evenings and Sundays emergencies only"
-emergency_phone: "+357 96 747372 (answering machine with instructions)"
-reviews_summary: "Four vets, separate inpatient wards for cats and dogs. Reviews highlight the surgery and the staff's tact."
-services: "Annual check-ups, ECG, inpatient care, in-house laboratory, X-ray"
+district: Acropolis, Strovolos
+hours: Mon–Fri 09:00–18:30, Sat 09:00–13:00, Sun closed; evenings and Sundays emergencies only
+emergency_phone: +357 96 747372 (answering machine with instructions)
+reviews_summary: Four vets, separate inpatient wards for cats and dogs. Reviews highlight the surgery and the staff's tact.
+services: Annual check-ups, ECG, inpatient care, in-house laboratory, X-ray
+summary: A clinic in Acropolis open since 2009. It promises to discuss costs before treatment starts.
+night: Evenings and Sundays are for emergencies only. The emergency number plays a recorded message with instructions.
+notes:
+- 'In-house lab: many results are ready within minutes.'
+- Cats and dogs are kept in separate wards whenever possible.
+- ECG and X-ray are available.
