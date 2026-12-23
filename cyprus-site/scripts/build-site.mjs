@@ -1564,11 +1564,12 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
   // Подробности главных событий (DEC-W135): вступление, программа по дням, полезное — src/data/event-guides.yaml.
   const GUIDES = parse(fs.readFileSync(path.resolve('src/data/event-guides.yaml'), 'utf8')).items;
   for (const k of Object.keys(GUIDES)) if (!ALL.concat(PAST).some((x) => x.id.slice(2) === k && hasPage(x))) throw new Error(`event-guides.yaml: нет страницы события ${k}`);
-  const { sectionKit } = await import('./sections.mjs');
+  const { sectionKit, SEC_CSS: G_CSS } = await import('./sections.mjs');
   const gk0 = sectionKit(esc), gk = { rich: (t) => gk0.rich(t).replace(/\b(\d{2}) (?=\d{6}\b)/g, '$1\u00a0') }; // телефон не рвётся между строками
   const guideOf = (e, lg) => { const g = GUIDES[e.id.slice(2)]; if (!g) return null; const en = lg === 'en', days = Object.entries(g.days);
     const dname = (d) => { const x = new Date(`${d}T12:00:00Z`).toLocaleDateString(en ? 'en-GB' : 'ru-RU', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); return x[0].toUpperCase() + x.slice(1); };
-    return { lead: `<p class="lead">${gk.rich(g.lead[lg])}</p>`, more: `${days.length ? `<section class="prog" id="prog"><h2 class="evg">${en ? 'Programme' : 'Программа по дням'}</h2>${days.map(([d, rows]) => `<details class="pday" data-d="${d}" open><summary><h3>${esc(dname(d))}</h3></summary><table><tbody>${rows.map((x) => `<tr><th scope="row">${esc(en ? x.t.replace(' и ', ' and ') : x.t)}</th><td>${gk.rich(x[lg])}</td></tr>`).join('')}</tbody></table></details>`).join('')}</section>
+    // sections – таблица билетов, программа, дорога (концерты, DEC-W140); price_short заменяет в карточке длинный список цен, он есть в таблице.
+    return { full: !!g.sections, price: g.price_short?.[lg], lead: `<p class="lead">${gk.rich(g.lead[lg])}</p>`, more: `${g.sections ? `<style>${G_CSS} .ptab td.pr { white-space: nowrap; }</style>${g.sections[lg].map((x) => gk0.section(x).replace('class="grp"', 'class="evg"')).join('')}` : ''}${days.length ? `<section class="prog" id="prog"><h2 class="evg">${en ? 'Programme' : 'Программа по дням'}</h2>${days.map(([d, rows]) => `<details class="pday" data-d="${d}" open><summary><h3>${esc(dname(d))}</h3></summary><table><tbody>${rows.map((x) => `<tr><th scope="row">${esc(en ? x.t.replace(' и ', ' and ') : x.t)}</th><td>${gk.rich(x[lg])}</td></tr>`).join('')}</tbody></table></details>`).join('')}</section>
       <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Nicosia'}),p=document.getElementById('prog'),n=0;p.querySelectorAll('.pday').forEach(function(x){x.hidden=x.dataset.d<t;if(!x.hidden){n++;x.open=n<3||p.querySelectorAll('.pday').length<5}});p.hidden=!n})()</script>` : ''}${g.notes[lg].length ? `<h2 class="evg">${en ? 'Good to know' : 'Полезно знать'}</h2><ul class="tips">${g.notes[lg].map((x) => `<li>${gk.rich(x)}</li>`).join('')}</ul>` : ''}` }; };
   // Ближайшие похожие для страницы прошедшего события: тот же тип в том же городе, затем тот же тип, затем главное.
   const upcoming = ALL.filter((x) => hasPage(x) && (x.end_date ?? x.date) >= TODAY_CY && !tags(x).includes('dating')).sort((a, b) => key(a).localeCompare(key(b)));
@@ -1612,9 +1613,9 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     ${past ? `<p class="past"><b>Событие прошло</b> ${esc(when)}. Что идёт сейчас, смотрите в <a href="${AFISHA.path}">афише Кипра на неделю</a>.</p>` : ''}
     <div class="body">
       ${G ? G.lead : e.description ?? e.summary ? `<p>${esc(e.description ?? e.summary)}</p>` : ''}
-      <ul class="facts">${facts(e).map(row).join('')}</ul>
+      <ul class="facts">${facts(G?.price ? { ...e, price: G.price } : e).map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}<a href="${cfg.path}${past ? '' : `#${e.id}`}">Все события: ${esc(cfg.nav)}</a></p>
-      ${G ? `${G.more}${e.description ? `<h2 class="evg">О месте</h2><p>${esc(e.description)}</p>` : ''}` : ''}
+      ${G ? `${G.more}${e.description && !G.full ? `<h2 class="evg">О месте</h2><p>${esc(e.description)}</p>` : ''}` : ''}
       ${past ? '' : (({ day1, venue }) => `${day1.length ? `<h2 class="evg">Ещё ${esc(full(e.date))} · ${esc(e.city)}</h2><ul class="evl">${day1.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(x.time ?? 'весь день')} · ${esc(cfgOf(x).typeOf(x, true))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}${venue.length ? `<h2 class="evg">Ещё на площадке ${esc(e.venue)}</h2><ul class="evl">${venue.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}`)(related(e, upcoming))}
       ${past ? `<h2 class="evg">Ближайшие события</h2><ul class="evl">${similar(e, upcoming).map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))} · ${esc(x.city)}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}
     </div>
@@ -1659,7 +1660,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       const G = past ? null : guideOf(e, 'en');
       const place = [evCityEn(e), x.venue ?? (e.venue && e.venue !== e.city ? e.venue : null)].filter(Boolean).join(', ');
       const rows = [['When', evWhenEn(e)], ['Sessions', x.sessions], ['More dates', x.more_dates], ['Where', place], ['Address', x.address ?? (/[А-Яа-яЁё]/.test(e.address ?? '') ? null : e.address)],
-        ['Hours', x.hours], ['Price', x.price], ['Language', x.language], ['Age', x.age], ['Booking', x.booking, e.booking_url],
+        ['Hours', x.hours], ['Price', G?.price ?? x.price], ['Language', x.language], ['Age', x.age], ['Booking', x.booking, e.booking_url],
         ['Details', e.info_url && new URL(e.info_url).hostname.replace(/^www\./, ''), e.info_url], lr && [lr[0] === 'Билеты' ? 'Tickets' : 'Details', lr[1], lr[2]]].filter((r) => r && r[1]);
       const row = ([kk, v, h]) => `<li><b>${esc(kk)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
       const ld = JSON.parse(jsonLd([e], AFISHA))[0]; ld.url = url; ld.name = x.title; ld.description = (x.text ?? '').slice(0, 160); ld.location.address.addressLocality = evCityEn(e); ld.location.name = x.venue ?? (/[А-Яа-яЁё]/.test(ld.location.name ?? '') ? evCityEn(e) : ld.location.name); if (/[А-Яа-яЁё]/.test(ld.location.address.streetAddress ?? '')) ld.location.address.streetAddress = x.address;
@@ -1677,7 +1678,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       ${G ? G.lead : x.text ? `<p>${esc(x.text)}</p>` : ''}
       <ul class="facts">${rows.map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Open in Google Maps ↗</a>` : ''}<a href="${EP}">All main events</a></p>
-      ${G ? `${G.more}${e.description && x.text ? `<h2 class="evg">About the place</h2><p>${esc(x.text)}</p>` : ''}` : ''}
+      ${G ? `${G.more}${e.description && x.text && !G.full ? `<h2 class="evg">About the place</h2><p>${esc(x.text)}</p>` : ''}` : ''}
       ${past ? '' : (() => { const d1 = isLong(e) ? [] : enUpcoming.filter((y) => y.id !== e.id && !isLong(y) && y.date === e.date && y.city === e.city).slice(0, 5);
         const vname = x.venue ?? (/[А-Яа-яЁё]/.test(e.venue ?? '') ? null : e.venue);
         const vn = vname && !/^(рождественская деревня|район )/i.test(e.venue ?? '') ? enUpcoming.filter((y) => y.id !== e.id && y.venue === e.venue && !d1.includes(y)).slice(0, 4) : [];

@@ -4234,3 +4234,600 @@ items:
       - The exact venue is announced the day before, to ticket holders only.
       - Only registration in the organiser’s database is free; entry needs a ticket.
       - 'Dress code: red, gold or silver.'
+  big-baby-tape-limassol-2027-01-10:
+    price_short:
+      ru: €79–349
+      en: €79–349
+    lead:
+      ru: Первый большой концерт рэпера в Лимассоле. Идёт около двух часов, пускают с 19:00.
+      en: The Russian rapper’s first big concert in Limassol. About two hours, doors open at 19:00.
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: 'Егор Ракитин, рэпер и продюсер, родился в 2000 году. В 12 лет начал сам писать биты, а в 2018 году выстрелил с альбомом Dragonborn: песня Gimme the Loot возглавила чарты. Его музыка – трэп с тяжёлыми битами, в текстах много английского сленга.'
+      - title: Что послушать до концерта
+        list:
+        - Gimme the Loot – с неё всё началось.
+        - Turbo и Hokage – другие известные песни.
+        - Bandana I – альбом 2021 года вместе с Kizaru.
+        - Nobody – поднималась до 14-го места в мировом чарте Shazam.
+        - I Love Benzo – альбом 2026 года.
+      - title: Чего ждать
+        text: Организатор обещает громкие хиты и плотный звук. Fan Zone и Golden Zone стоячие, поэтому приходите к открытию, если хотите быть ближе к сцене. Список песен заранее не публиковали.
+      - title: Билеты
+        table:
+          head:
+          - Категория
+          - Цена
+          rows:
+          - - Fan Zone, стоя
+            - €79
+          - - Golden Zone, стоя
+            - €119
+          - - Столы Right Tables
+            - €199–219
+          - - Столы Right Outer
+            - €219
+          - - Столы Upper и Right Inner
+            - €249
+          - - Столы Upper Inner
+            - €299–349
+        after: Сборы уже в цене. В начале декабря стоячие билеты стоили на €10 дешевле, так что цены растут.
+      en:
+      - title: Who he is
+        text: Egor Rakitin, born in 2000, is a Russian rapper and producer. He started making his own beats at 12 and broke through in 2018 with the album Dragonborn, when Gimme the Loot topped the charts. Expect trap with heavy beats and Russian lyrics full of
+          English slang.
+      - title: What to listen to first
+        list:
+        - Gimme the Loot, the song that started it all.
+        - Turbo and Hokage, two more well-known tracks.
+        - Bandana I, a 2021 album with Kizaru.
+        - Nobody, which reached number 14 on the global Shazam chart.
+        - I Love Benzo, his 2026 album.
+      - title: What to expect
+        text: The organiser promises the big hits and a heavy sound. The Fan Zone and Golden Zone are standing, so come when the doors open if you want to be near the stage. No setlist has been published.
+      - title: Tickets
+        table:
+          head:
+          - Category
+          - Price
+          rows:
+          - - Fan Zone, standing
+            - €79
+          - - Golden Zone, standing
+            - €119
+          - - Right Tables
+            - €199–219
+          - - Right Outer Tables
+            - €219
+          - - Upper and Right Inner Tables
+            - €249
+          - - Upper Inner Tables
+            - €299–349
+        after: Fees are included. In early December standing tickets were €10 cheaper, so prices are going up.
+    notes:
+      ru:
+      - Вход с 16 лет.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся действительны, если отменят, вернут всю сумму со сборами.
+      - 'Организатор Vice Island: 95 960422.'
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола.
+      en:
+      - Over-16s only.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get the full amount back, fees included.
+      - 'Organiser Vice Island: 95 960422.'
+      - Monte Caputo is in Pyrgos, east of Limassol.
+  the-exploited-limassol-2027-01-20:
+    lead:
+      ru: Шотландские панки, которые выходят на сцену уже больше сорока лет.
+      en: Scottish punks who have been on stage for more than forty years.
+    days: {}
+    notes:
+      ru:
+      - Концерт перенесён на эту дату. Билеты, купленные раньше, действуют.
+      - Организатор сообщает, что вокалист Уотти Бьюкен вернулся на сцену.
+      - Билеты по €40 закончились, остались по €45 и €55.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      - 'Ещё один панк-концерт в этом зале: Cockney Rejects 27 мая, он есть в [списке концертов 2027 года](/cyprus/concerts-2027/).'
+      - Возраст 6+. Ребёнку возьмите защитные наушники.
+      en:
+      - The concert was moved to this date. Tickets bought earlier remain valid.
+      - The organiser says singer Wattie Buchan is back on stage.
+      - The €40 tickets are gone; €45 and €55 are left.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+      - 'Another punk show at the same hall: Cockney Rejects on 27 May, see the [2027 concert list](/en/cyprus/concerts-2027/).'
+      - Age 6+. Bring ear defenders for a child.
+    sections:
+      ru:
+      - title: Кто это
+        text: Панк-группа из Эдинбурга, на сцене с конца 70-х. Состав менялся много раз, но вокалист Уотти Бьюкен остаётся с первых лет. Начинали с уличного панка, позже добавили скорости и трэш-метала. Их песни играли и Slayer.
+      - title: Что играют
+        text: В 2026 году группа ездит с туром к 45-летию альбома Punks Not Dead. На [концерте в Эйндховене](https://www.setlist.fm/setlist/the-exploited/2026/klokgebouw-eindhoven-netherlands-6b7df6a2.html) 14 ноября 2026 года были Troops of Tomorrow, Beat the Bastards, Army
+          Life, USA, Punks Not Dead и Sex & Violence. В Лимассоле список может отличаться.
+      - title: Чего ждать
+        text: Короткие, быстрые и громкие песни почти без пауз. Обычно группа играет около часа с четвертью. Бывает, что Sex & Violence поют фанаты, которых зовут на сцену. У сцены толкаются, поэтому с ребёнком держитесь подальше.
+      en:
+      - title: Who they are
+        text: A punk band from Edinburgh, on stage since the late 1970s. The line-up has changed many times, but singer Wattie Buchan has been there since the early days. They began with street punk and later added speed and thrash metal. Slayer have covered
+          their songs.
+      - title: What they play
+        text: In 2026 the band has been touring to mark 45 years of the album Punks Not Dead. At the [Eindhoven show](https://www.setlist.fm/setlist/the-exploited/2026/klokgebouw-eindhoven-netherlands-6b7df6a2.html) on 14 November 2026 they played Troops of Tomorrow, Beat the Bastards,
+          Army Life, USA, Punks Not Dead and Sex & Violence. The Limassol set may differ.
+      - title: What to expect
+        text: Short, fast and loud songs with hardly a break. The band usually plays for about an hour and a quarter. Sometimes fans are invited on stage to sing Sex & Violence. It gets rough at the front, so stay back if you are with a child.
+  skryptonite-limassol-2027-02-12:
+    price_short:
+      ru: €79–359
+      en: €79–359
+    lead:
+      ru: Скриптонит едет в европейский тур с самыми известными песнями разных лет. В Лимассоле концерт идёт около 90 минут.
+      en: Skryptonite is touring Europe with his best-known songs from different years. The Limassol show lasts about 90 minutes.
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: Адиль Жалелов, рэпер и продюсер из Павлодарской области Казахстана. Известным стал в 2015 году с альбомом «Дом с нормальными явлениями». По подсчётам «Музыки Первого», в 2021 году его слушали больше всех в СНГ. В его музыке рэп смешан с соулом.
+      - title: Что послушать до концерта
+        list:
+        - «Танцуй сама» – с первого альбома, The Flow поставил её на третье место среди песен 2015 года.
+        - «Вечеринка» – с альбома «Праздник на улице 36», 2017.
+        - «Космос» – с Дашей Чарушей.
+        - «Лёд» и «Миллионер из трущоб» – с Бастой и Смоки Мо.
+        - «безмятежность.exe» – альбом 2024 года.
+      - title: Чего ждать
+        text: Организатор обещает хиты разных лет. В Лимассол Скриптонит уже приезжал в апреле 2025 года. Обычно под этим именем он выступает с диджеем, а с живой группой играет в другом проекте, Gruppa Skryptonite.
+      - title: Билеты
+        table:
+          head:
+          - Категория
+          - Цена
+          rows:
+          - - General Admission, стоя
+            - €79
+          - - Место за столом
+            - €199–359
+      en:
+      - title: Who he is
+        text: Adil Zhalelov is a rapper and producer from the Pavlodar region of Kazakhstan. He made his name in 2015 with his first album. According to Muzyka Pervogo, he was the most-streamed artist in the CIS in 2021. He raps in Russian and mixes rap with soul.
+      - title: What to listen to first
+        list:
+        - Tantsui Sama, from his first album; The Flow ranked it third among the songs of 2015.
+        - Vecherinka, from the 2017 album Prazdnik na Ulitse 36.
+        - Kosmos, with Dasha Charusha.
+        - Lyod and Millioner iz Trushchob, with Basta and Smoky Mo.
+        - Bezmyatezhnost.exe, his 2024 album.
+      - title: What to expect
+        text: The organiser promises hits from different years. Skryptonite already played Limassol in April 2025. Under this name he usually performs with a DJ; his live band is a separate project, Gruppa Skryptonite.
+      - title: Tickets
+        table:
+          head:
+          - Category
+          - Price
+          rows:
+          - - General Admission, standing
+            - €79
+          - - Table seat
+            - €199–359
+    notes:
+      ru:
+      - Двери открывают в 19:00, начало в 20:00.
+      - 'В одной из афиш стоит 27 февраля, это ошибка: у продавца билетов 12-е.'
+      - Двумя днями раньше, 10 февраля, он выступает в Берлине.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола.
+      - На следующий день в Music Hall играет [АлоэВера](/cyprus/afisha/aloevera-limassol-2027-02-14/).
+      en:
+      - Doors open at 19:00, the show starts at 20:00.
+      - One listing shows 27 February by mistake; the ticket seller has the 12th.
+      - Two days earlier, on 10 February, he plays Berlin.
+      - Monte Caputo is in Pyrgos, east of Limassol.
+      - '[AloeVera](/en/cyprus/afisha/aloevera-limassol-2027-02-14/) plays Music Hall the next day.'
+  aloevera-limassol-2027-02-14:
+    price_short:
+      ru: €40–70
+      en: €40–70
+    lead:
+      ru: 'Поп-рок Веры Мусаелян накануне Дня Валентина: два часа песен, ироничных и нежных.'
+      en: 'Vera Musaelyan’s pop-rock band the night before Valentine’s Day: two hours of songs, ironic and tender.'
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: Поп-рок из Екатеринбурга, группа существует с 2011 года. Песни пишет и поёт Вера Мусаелян, она единственная в составе с самого начала. Кроме гитар и барабанов в группе есть труба. Недавно Вера ездила ещё и в тур с «Би-2» и оркестром.
+      - title: Что послушать до концерта
+        list:
+        - «Капитан» и «Лётчики».
+        - «Чтобыцеловаться», «Платье в точку» и «Стой», все 2020 года.
+        - «Сделаем вид» – последний студийный альбом, 2022.
+        - «Песня не про тебя» – новая, 2026.
+        - ELEKTRIKA LIVE BERLIN – концертный альбом 2026 года, по нему понятно, как группа звучит вживую.
+      - title: Чего ждать
+        text: Танцы и блёстки. Тексты ироничные и нежные. Организатор обещает два часа без перерыва. Самые дешёвые билеты в стоячую фан-зону, там и танцуют.
+      - title: Билеты
+        table:
+          head:
+          - Где
+          - Цена
+          rows:
+          - - Фан-зона, стоя
+            - €40
+          - - Сбоку от сцены и дальние столы
+            - €50
+          - - Места у окна
+            - €50–70
+          - - Центр и ближние столы
+            - €70
+        after: Сборы уже в цене.
+      en:
+      - title: Who they are
+        text: A pop-rock band from Yekaterinburg, formed in 2011. Vera Musaelyan writes and sings the songs and is the only member from the original line-up. Besides guitars and drums the band has a trumpet. Vera has also recently toured with Bi-2 and an orchestra.
+      - title: What to listen to first
+        list:
+        - Kapitan and Lyotchiki.
+        - Chtobytselovatsya, Platye v Tochku and Stoy, all from 2020.
+        - Sdelaem Vid, their latest studio album, 2022.
+        - Pesnya ne pro tebya, a new song from 2026.
+        - ELEKTRIKA LIVE BERLIN, a 2026 live album that shows how the band sounds on stage.
+      - title: What to expect
+        text: Dancing and glitter. The lyrics, in Russian, are ironic and tender. The organiser promises two hours without a break. The cheapest tickets are for the standing fan zone, which is where
+          people dance.
+      - title: Tickets
+        table:
+          head:
+          - Where
+          - Price
+          rows:
+          - - Fan zone, standing
+            - €40
+          - - Side of the stage and outer tables
+            - €50
+          - - Window seats
+            - €50–70
+          - - Centre and inner tables
+            - €70
+        after: Fees are included.
+    notes:
+      ru:
+      - Раньше концерт стоял на 14 февраля. Теперь у всех продавцов суббота, 13-е.
+      - 'Возраст указан по-разному: 6+ на Radario, 18+ на EventHero. Если идёте с ребёнком, позвоните организатору.'
+      - Пускают с 19:00.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся действительны, если отменят, вернут всю сумму со сборами.
+      - 'Организатор Live Music Zone: 94 201630.'
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя.'
+      en:
+      - The concert used to be listed for 14 February. All sellers now show Saturday the 13th.
+      - 'The age limit differs: 6+ on Radario, 18+ on EventHero. Call the organiser if you are bringing a child.'
+      - Doors open at 19:00.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get the full amount back, fees included.
+      - 'Organiser Live Music Zone: 94 201630.'
+      - 'Music Hall: 89A Georgiou A'', Germasogeia.'
+  stigmata-limassol-2027-04-09:
+    price_short:
+      ru: €40–60
+      en: €40–60
+    lead:
+      ru: 'Тур к 20-летию альбома «Stigmata»: метал, пост-хардкор и альтернатива, около двух часов.'
+      en: 'A tour for the 20th anniversary of the album Stigmata: metal, post-hardcore and alternative rock, about two hours.'
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: Метал-группа из Петербурга, которая играет с начала 2000-х. Тяжёлые гитары и крик у них соседствуют с мелодичными припевами. Были на разогреве у Slipknot, Korn и Оззи Осборна, когда те приезжали в Россию.
+      - title: Что играют
+        text: 'Альбом «Stigmata» вышел в 2007 году, и тур посвящён ему. Главная песня того времени – «Сентябрь»: это самый большой хит группы и давний мем. Из той же эпохи «Лёд» и «Крылья». На юбилейном концерте в Минске группа обещает сыграть альбом целиком
+          и добавить хиты с других пластинок. Для Лимассола список песен не публиковали.'
+      - title: Чего ждать
+        text: Громко и тяжело, но с мелодичными припевами. Концерт идёт около двух часов. Если не хотите в толпу у сцены, берите место за столом.
+      - title: Билеты
+        table:
+          head:
+          - Где
+          - Цена
+          rows:
+          - - Фан-зона, стоя
+            - €40
+          - - Сбоку от сцены и дальние столы
+            - €40
+          - - Ближние столы и места у окна
+            - €50–60
+        after: Сборы уже в цене.
+      en:
+      - title: Who they are
+        text: A metal band from St Petersburg, playing since the early 2000s. Heavy guitars and screaming sit next to melodic choruses. They have opened for Slipknot, Korn and Ozzy Osbourne in Russia.
+      - title: What they play
+        text: The album Stigmata came out in 2007, and the tour celebrates it. The key song from that time is Sentyabr (“September”), the band’s biggest hit and a long-running internet meme. Lyod and Krylya are from the same era. At the anniversary show
+          in Minsk the band promises to play the whole album plus hits from other records. No setlist has been published for Limassol.
+      - title: What to expect
+        text: Loud and heavy, but with melodic choruses. The concert lasts about two hours. If you would rather avoid the crowd by the stage, take a table seat.
+      - title: Tickets
+        table:
+          head:
+          - Where
+          - Price
+          rows:
+          - - Fan zone, standing
+            - €40
+          - - Side of the stage and outer tables
+            - €40
+          - - Inner tables and window seats
+            - €50–60
+        after: Fees are included.
+    notes:
+      ru:
+      - 'Возраст указан по-разному: 6+ на Radario, 18+ на EventHero. С подростком лучше заранее позвонить организатору.'
+      - Пускают с 19:00.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся действительны, если отменят, вернут всю сумму со сборами.
+      - 'Организатор Live Music Zone: 94 201630.'
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя.'
+      en:
+      - 'The age limit differs: 6+ on Radario, 18+ on EventHero. If you are bringing a teenager, call the organiser first.'
+      - Doors open at 19:00.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get the full amount back, fees included.
+      - 'Organiser Live Music Zone: 94 201630.'
+      - 'Music Hall: 89A Georgiou A'', Germasogeia.'
+  thirty-seconds-to-mars-limassol-2027-06-04:
+    price_short:
+      ru: €69–955
+      en: €69–955
+    lead:
+      ru: Джаред и Шеннон Лето впервые в Лимассоле. В туре к ним вернулся гитарист Томо Миличевич, который ушёл из группы в 2018 году.
+      en: Jared and Shannon Leto play Limassol for the first time. Guitarist Tomo Miličević, who left the band in 2018, rejoins them for the tour.
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: Американская рок-группа братьев Лето. Джаред поёт, а ещё снимается в кино, за «Далласский клуб покупателей» у него «Оскар». Шеннон играет на барабанах. Они продали больше 15 миллионов альбомов и попали в Книгу рекордов Гиннесса за самый длинный
+          тур.
+      - title: Что будут играть
+        text: 'Программа построена на двух альбомах: A Beautiful Lie 2005 года и This Is War 2009 года. С первого самые известные The Kill и From Yesterday, со второго Kings and Queens, This Is War и Closer to the Edge.'
+      - title: Чего ждать
+        text: Это концерт, где зал участвует. На [прошлом туре в Лондоне](https://therockfix.com/live_review/thirty-seconds-to-mars-seasons-tour-the-o2-arena-london/) Джаред звал фанатов на сцену, играл песни по просьбам и делал акустическую часть, а на
+          последней Closer to the Edge с группой стояли почти сто человек. Были конфетти и большой экран. Концерт идёт от 2 часов до 2 часов 20 минут.
+      - title: Билеты
+        table:
+          head:
+          - Категория
+          - Цена
+          rows:
+          - - Трибуны
+            - €69–259
+          - - Фан-зона
+            - €99
+          - - VIP-зоны
+            - €499 и €599
+          - - 'Escape: ранний вход, подписанный постер, сувениры'
+            - €290
+          - - 'The Kill: то же и встреча с группой с фото'
+            - €475
+          - - 'Closer to the Edge: то же и место сбоку от сцены'
+            - €770
+          - - 'The Fantasy: то же и выход на сцену на последней песне'
+            - €955
+        after: Часть категорий уже распродана. Билеты не возвращают и не меняют.
+      en:
+      - title: Who they are
+        text: The American rock band of the Leto brothers. Jared sings and also acts, with an Oscar for Dallas Buyers Club. Shannon plays drums. They have sold more than 15 million albums and hold a Guinness World Record for the longest tour.
+      - title: What they will play
+        text: 'The show is built around two albums: A Beautiful Lie from 2005 and This Is War from 2009. The first gave us The Kill and From Yesterday, the second Kings and Queens, This Is War and Closer to the Edge.'
+      - title: What to expect
+        text: The audience takes part. On the [previous tour in London](https://therockfix.com/live_review/thirty-seconds-to-mars-seasons-tour-the-o2-arena-london/) Jared brought fans on stage, took requests and played an acoustic section, and nearly a
+          hundred people joined the band for the final Closer to the Edge. There was confetti and a big screen. The concert lasts 2 hours to 2 hours 20 minutes.
+      - title: Tickets
+        table:
+          head:
+          - Category
+          - Price
+          rows:
+          - - Stands
+            - €69–259
+          - - Fan zone
+            - €99
+          - - VIP zones
+            - €499 and €599
+          - - 'Escape: early entry, signed print, merchandise'
+            - €290
+          - - 'The Kill: the same plus meeting the band and a photo'
+            - €475
+          - - 'Closer to the Edge: the same plus side-stage viewing'
+            - €770
+          - - 'The Fantasy: the same plus going on stage for the last song'
+            - €955
+        after: Some categories have already sold out. Tickets cannot be returned or exchanged.
+    notes:
+      ru:
+      - Возраст 7+. VIP-пакеты до 18 лет только вместе со взрослым.
+      - 'У арены есть парковка, но приезжайте заранее: в день концерта будут пробки.'
+      - В части афиш время 17:00 или 19:00. У продавца билетов и в Cyprus Mail начало в 20:00.
+      - 'Организатор: Eventation.'
+      en:
+      - Age 7+. Under-18s need an adult for the VIP packages.
+      - The arena has parking, but come early as traffic will be heavy.
+      - Some listings show 17:00 or 19:00. The ticket seller and Cyprus Mail say 20:00.
+      - 'Organiser: Eventation.'
+  jennifer-lopez-space-angel-tour-larnaka-2027-07-10:
+    price_short:
+      ru: €89,16–602,37
+      en: €89.16–602.37
+    lead:
+      ru: Единственный концерт Дженнифер Лопес на Кипре. Она приедет сразу после Афин, где поёт 9 июля.
+      en: Jennifer Lopez’s only concert in Cyprus. She comes straight from Athens, where she sings on 9 July.
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: Певица, актриса и танцовщица, на сцене больше 25 лет. Продала свыше 80 миллионов записей. Четыре её песни были первыми в США, а On the Floor с Pitbull возглавила чарты больше чем в 30 странах.
+      - title: Что поёт
+        text: Организатор обещает главные хиты и новые песни. Для примера, на [шоу в Лас-Вегасе](https://en.wikipedia.org/wiki/Jennifer_Lopez:_Up_All_Night_Live_in_Las_Vegas) 30 декабря 2025 года были Waiting for Tonight, Jenny from the Block, Love Don’t
+          Cost a Thing, If You Had My Love, On the Floor и Let’s Get Loud. Программа тура 2027 года может быть другой.
+      - title: Чего ждать
+        text: Это не только песни, но и танцевальное шоу. В Лас-Вегасе [Billboard](https://www.billboard.com/lists/jennifer-lopez-vegas-up-all-night-live-concert-best-moments/) насчитал 27 песен за два часа, постоянные переодевания и много хореографии.
+          Для летнего тура тоже обещают танцы и яркие костюмы, но уже на открытых площадках и стадионах.
+      - title: Билеты
+        table:
+          head:
+          - Категория
+          - Цена
+          rows:
+          - - Arena, стоя
+            - €89,16
+          - - Golden Ring, стоя
+            - €189,74
+          - - Grandstand Standard A и B, сидя
+            - €280–330,33
+          - - Grandstand Premium, сидя
+            - €360,05
+          - - VIP Seating, сидя
+            - €602,37
+        after: Все сборы и НДС уже в цене. В VIP входят парковка, отдельный вход и угощение до концерта. Билеты продаёт только Ticketmaster.cy.
+      - title: Как добраться
+        text: 'Land of Tomorrow находится в Ларнаке, на дороге в сторону Декелии. На машине без пробок: около 30 минут из Айя-Напы, 40 из Протараса, 50 из Никосии, час из Лимассола. В день концерта закладывайте больше.'
+      - title: Как было на этой площадке в 2024 году
+        text: 'Правила на 2027 год ещё не объявили. На концертах Эда Ширана, которые проводил тот же организатор, [было так](https://www.sharecyprus.com/esc-ed-sheeran-concert-information/):'
+        list:
+        - Ворота открывались около 16:00, арена около 18:00. Сам артист по расписанию выходил около 21:00.
+        - Детей до 5 лет не пускали. С 5 до 11 лет только на трибуны, в стоячие зоны с 12 лет.
+        - Парковку продавали заранее, и к концерту мест не осталось. Специальных автобусов по Ларнаке не было, а дорогу у площадки сужали.
+        - Нельзя было проносить воду и еду, рюкзаки, зонты, коляски, селфи-палки и профессиональные камеры. Маленькую сумку можно.
+        - На входе просили документ. Еду и напитки продавали за жетоны, вода стоила €2.
+        - 'Площадка открытая, земля пыльная: каблуки лучше не надевать.'
+      en:
+      - title: Who she is
+        text: A singer, actress and dancer with more than 25 years on stage. She has sold over 80 million records. Four of her songs reached number one in the US, and On the Floor with Pitbull topped the charts in more than 30 countries.
+      - title: What she sings
+        text: The organiser promises the greatest hits and new songs. As an example, the [Las Vegas show](https://en.wikipedia.org/wiki/Jennifer_Lopez:_Up_All_Night_Live_in_Las_Vegas) on 30 December 2025 included Waiting for Tonight, Jenny from the Block,
+          Love Don’t Cost a Thing, If You Had My Love, On the Floor and Let’s Get Loud. The 2027 tour may have a different programme.
+      - title: What to expect
+        text: It is a dance show as much as a concert. In Las Vegas [Billboard](https://www.billboard.com/lists/jennifer-lopez-vegas-up-all-night-live-concert-best-moments/) counted 27 songs in two hours, constant costume changes and plenty of choreography.
+          The summer tour also promises dancing and bright outfits, this time mostly in arenas, stadiums and open-air venues.
+      - title: Tickets
+        table:
+          head:
+          - Category
+          - Price
+          rows:
+          - - Arena, standing
+            - €89.16
+          - - Golden Ring, standing
+            - €189.74
+          - - Grandstand Standard A and B, seated
+            - €280–330.33
+          - - Grandstand Premium, seated
+            - €360.05
+          - - VIP Seating, seated
+            - €602.37
+        after: All fees and VAT are included. VIP comes with parking, a separate entrance and pre-show hospitality. Tickets are sold only by Ticketmaster.cy.
+      - title: Getting there
+        text: Land of Tomorrow is in Larnaca, on the road towards Dhekelia. By car without traffic it is about 30 minutes from Ayia Napa, 40 from Protaras, 50 from Nicosia and an hour from Limassol. Allow more on the day.
+      - title: How it worked at this venue in 2024
+        text: 'The rules for 2027 have not been announced yet. At the Ed Sheeran concerts, run by the same organiser, [it was like this](https://www.sharecyprus.com/esc-ed-sheeran-concert-information/):'
+        list:
+        - Gates opened at about 16:00 and the arena at about 18:00. The headliner was scheduled for about 21:00.
+        - Under-5s were not admitted. Ages 5–11 were allowed in the grandstand only, standing areas from age 12.
+        - Parking was sold in advance and ran out before the concert. There were no special shuttle buses in Larnaca, and the road outside was narrowed.
+        - Water and food, rucksacks, umbrellas, pushchairs, selfie sticks and professional cameras were not allowed in. A small handbag was fine.
+        - ID was checked at the entrance. Food and drinks were sold for tokens; water cost €2.
+        - It is an open-air site with dusty ground, so skip the heels.
+    notes:
+      ru:
+      - Время начала и возрастные правила пока не объявили.
+      - Если концерт отменят, сборы за билет не вернут.
+      - 'Билеты для людей с инвалидностью: €89,16, пишите на cy-info@ticketmaster.cy.'
+      - 'Телефоны Ticketmaster: 77 777040, 70 007066.'
+      en:
+      - The start time and age rules have not been announced yet.
+      - If the concert is cancelled, ticket fees are not refunded.
+      - 'Tickets for people with disabilities: €89.16, write to cy-info@ticketmaster.cy.'
+      - 'Ticketmaster phones: 77 777040, 70 007066.'
+  robbie-williams-larnaka-2027-07-24:
+    price_short:
+      ru: €84,50–501,23
+      en: €84.50–501.23
+    lead:
+      ru: Робби Уильямс выступит под открытым небом в Ларнаке. Организатор ждёт до 28 000 зрителей.
+      en: Robbie Williams plays an open-air show in Larnaca. The organiser expects up to 28,000 people.
+    days: {}
+    sections:
+      ru:
+      - title: Кто это
+        text: 'Британский певец, начинал в группе Take That. Продал 90 миллионов альбомов и получил 18 премий BRIT. В январе 2026 года его альбом Britpop стал шестнадцатым, занявшим первое место в Великобритании: это рекорд.'
+      - title: Что поёт
+        text: Программу на Кипр не объявляли. В [туре 2026 года](https://toursetlist.com/?p=14898) он начинал с Rocket и Let Me Entertain You, потом были Rock DJ, Supreme, Millennium и She’s the One, а на бис Feel и Angels. Между своими песнями пел чужие
+          хиты, от AC/DC до ABBA.
+      - title: Чего ждать
+        text: Робби много шутит и разговаривает с залом. В ноябре 2026 года в Австралии он выходил на сцену в костюме астронавта, а во время The Road to Mandalay [шёл с музыкантами через толпу](https://www.waxxlyrical.com/post/robbie-williams-live-review-brisbane-2026).
+          С ним духовые и танцоры, концерт шёл около двух часов. Angels в конце поёт весь стадион.
+      - title: Билеты
+        table:
+          head:
+          - Категория
+          - Цена
+          rows:
+          - - Arena
+            - €84,50
+          - - Golden Ring
+            - €176,03
+          - - Grandstand A и B, сидя
+            - €321,18
+          - - Grandstand Premium, сидя
+            - €361,19
+          - - VIP Seating, сидя
+            - €501,23
+        after: Все сборы и НДС уже в цене. В VIP входят парковка, отдельный вход и угощение до концерта. Билеты продаёт только Ticketmaster.cy.
+      - title: Как добраться
+        text: 'Land of Tomorrow находится в Ларнаке, на дороге в сторону Декелии. На машине без пробок: около 30 минут из Айя-Напы, 40 из Протараса, 50 из Никосии, час из Лимассола. В день концерта закладывайте больше.'
+      - title: Как было на этой площадке в 2024 году
+        text: 'Правила на 2027 год ещё не объявили. На концертах Эда Ширана, которые проводил тот же организатор, [было так](https://www.sharecyprus.com/esc-ed-sheeran-concert-information/):'
+        list:
+        - Ворота открывались около 16:00, арена около 18:00. Сам артист по расписанию выходил около 21:00.
+        - Детей до 5 лет не пускали. С 5 до 11 лет только на трибуны, в стоячие зоны с 12 лет.
+        - Парковку продавали заранее, и к концерту мест не осталось. Специальных автобусов по Ларнаке не было, а дорогу у площадки сужали.
+        - Нельзя было проносить воду и еду, рюкзаки, зонты, коляски, селфи-палки и профессиональные камеры. Маленькую сумку можно.
+        - На входе просили документ. Еду и напитки продавали за жетоны, вода стоила €2.
+        - 'Площадка открытая, земля пыльная: каблуки лучше не надевать.'
+      en:
+      - title: Who he is
+        text: A British singer who started out in Take That. He has sold 90 million albums and won 18 BRIT Awards. In January 2026 Britpop became his sixteenth UK number one album, which is a record.
+      - title: What he sings
+        text: No programme has been announced for Cyprus. On the [2026 tour](https://toursetlist.com/?p=14898) he opened with Rocket and Let Me Entertain You, went on to Rock DJ, Supreme, Millennium and She’s the One, and closed with Feel and Angels. In
+          between he sang other people’s hits, from AC/DC to ABBA.
+      - title: What to expect
+        text: Robbie jokes and talks to the crowd a lot. In Australia in November 2026 he came on stage dressed as an astronaut, and during The Road to Mandalay he [walked through the crowd with the band](https://www.waxxlyrical.com/post/robbie-williams-live-review-brisbane-2026).
+          He had a horn section and dancers, and the show ran for about two hours. The whole stadium sings Angels at the end.
+      - title: Tickets
+        table:
+          head:
+          - Category
+          - Price
+          rows:
+          - - Arena
+            - €84.50
+          - - Golden Ring
+            - €176.03
+          - - Grandstand A and B, seated
+            - €321.18
+          - - Grandstand Premium, seated
+            - €361.19
+          - - VIP Seating, seated
+            - €501.23
+        after: All fees and VAT are included. VIP comes with parking, a separate entrance and pre-show hospitality. Tickets are sold only by Ticketmaster.cy.
+      - title: Getting there
+        text: Land of Tomorrow is in Larnaca, on the road towards Dhekelia. By car without traffic it is about 30 minutes from Ayia Napa, 40 from Protaras, 50 from Nicosia and an hour from Limassol. Allow more on the day.
+      - title: How it worked at this venue in 2024
+        text: 'The rules for 2027 have not been announced yet. At the Ed Sheeran concerts, run by the same organiser, [it was like this](https://www.sharecyprus.com/esc-ed-sheeran-concert-information/):'
+        list:
+        - Gates opened at about 16:00 and the arena at about 18:00. The headliner was scheduled for about 21:00.
+        - Under-5s were not admitted. Ages 5–11 were allowed in the grandstand only, standing areas from age 12.
+        - Parking was sold in advance and ran out before the concert. There were no special shuttle buses in Larnaca, and the road outside was narrowed.
+        - Water and food, rucksacks, umbrellas, pushchairs, selfie sticks and professional cameras were not allowed in. A small handbag was fine.
+        - ID was checked at the entrance. Food and drinks were sold for tokens; water cost €2.
+        - It is an open-air site with dusty ground, so skip the heels.
+    notes:
+      ru:
+      - Время начала и возрастные правила пока не объявили.
+      - Если концерт отменят, сборы за билет не вернут.
+      - 'Билеты для людей с инвалидностью: €80, пишите на cy-info@ticketmaster.cy.'
+      - 'Телефоны Ticketmaster: 77 777040, 70 007066.'
+      en:
+      - The start time and age rules have not been announced yet.
+      - If the concert is cancelled, ticket fees are not refunded.
+      - 'Tickets for people with disabilities: €80, write to cy-info@ticketmaster.cy.'
+      - 'Ticketmaster phones: 77 777040, 70 007066.'
