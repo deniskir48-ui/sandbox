@@ -1,7 +1,7 @@
 # week-import
 # Строка 376 листа «Все события» таблицы «АФИША КИПРА · 21–27 ДЕКАБРЯ 2026».
 # Проверка в таблице: 19.12 · Оф. программа · visitcyprus.com
-title: "Безалкогольные коктейли"
+title: "Аквагрим для родителей"
 status: published
 type: workshop
 priority: 4
@@ -9,10 +9,12 @@ date: "2026-12-26"
 time: "13:00"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
-summary: "Дети смогут придумать и смешать собственный напиток."
+summary: "Взрослых научат рисовать на лицах детей. Приходить вместе с ребёнком."
 end_time: "15:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
+ticket_url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=20"
 sources:
+  - title: "Программа деревни, обновлена 22 декабря"
+    url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=20"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=20"
   - title: "Источник из таблицы афиши"

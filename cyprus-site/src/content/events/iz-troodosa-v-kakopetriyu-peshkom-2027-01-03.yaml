@@ -2,18 +2,20 @@
 # Строка 18 листа «Все события» таблицы «АФИША КИПРА  ·  28 ДЕКАБРЯ 2026 – 3 ЯНВАРЯ 2027».
 # Проверка в таблице: 22.12 · Оф. программа · visitcyprus.com
 # Замечание редактора: Точка старта в Троодосе. Уточнить сбор и обратный транспорт по телефону 99 412298.
-title: "Из Троодоса в Какопетрию пешком"
+title: "Поход вдоль реки Каркотис"
 status: published
 type: tour
 priority: 1
 date: "2027-01-03"
 time: "10:45"
 city: "Какопетрия"
-venue: "район Никосии"
-summary: "Маршрут на 11 км от Ксиловриси через «Могилы епископов» до Какопетрии. Место сбора и обратную дорогу уточните по телефону 99 412298."
+venue: "сбор у церкви Святого Николая"
+summary: "Маршрут 8,7 км вдоль реки Каркотис и мимо старых рудников. Телефон организатора: 99 412298."
 end_time: "15:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
+ticket_url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=28"
 sources:
+  - title: "Программа деревни, обновлена 22 декабря"
+    url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=28"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=28"
 tags: [christmas, christmas-other]

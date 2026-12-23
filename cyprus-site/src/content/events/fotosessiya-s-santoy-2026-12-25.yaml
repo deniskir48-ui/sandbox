@@ -5,14 +5,17 @@ title: "Фотосессия с Сантой"
 status: published
 type: kids
 priority: 3
-date: "2026-12-25"
-time: "16:00"
+date: "2026-12-24"
+end_date: "2026-12-27"
+open_days: ["2026-12-24", "2026-12-26", "2026-12-27"]
+sessions: "24, 26 и 27 декабря, 15:00–17:00"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
-summary: "Два часа для семейных фотографий с Санта-Клаусом."
-end_time: "18:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+summary: "Семейные фото с Сантой 24, 26 и 27 декабря. 25 декабря Санты в программе нет."
+ticket_url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=18"
 sources:
+  - title: "Программа деревни, обновлена 22 декабря"
+    url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=18"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
 tags: [christmas, christmas-other]

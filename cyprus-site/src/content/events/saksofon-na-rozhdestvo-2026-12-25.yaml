@@ -6,13 +6,15 @@ status: published
 type: concert
 priority: 4
 date: "2026-12-25"
-time: "13:00"
+time: "16:00"
 city: "Какопетрия"
 venue: "рождественская деревня, район Никосии"
 summary: "Зенон Папафилиппу сыграет праздничные мелодии."
-end_time: "14:00"
-ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
+end_time: "17:00"
+ticket_url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=19"
 sources:
+  - title: "Программа деревни, обновлена 22 декабря"
+    url: "https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=19"
   - title: "Источник из таблицы афиши"
     url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=18"
 tags: [christmas, christmas-other]
