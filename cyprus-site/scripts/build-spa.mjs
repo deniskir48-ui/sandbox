@@ -30,7 +30,7 @@ export function loadSpa(lang = 'ru') {
   if (!fs.existsSync(DIR)) return [];
   return fs.readdirSync(DIR).filter((f) => f.endsWith('.yaml')).map((f) => {
     const s = { slug: f.slice(0, -5), ...yaml.load(fs.readFileSync(path.join(DIR, f), 'utf8')) }, fe = path.join(DIR_EN, f);
-    return lang === 'en' && fs.existsSync(fe) ? { ...s, ...yaml.load(fs.readFileSync(fe, 'utf8')) } : s;
+    return lang === 'en' && fs.existsSync(fe) ? { ...s, sections: undefined, ...yaml.load(fs.readFileSync(fe, 'utf8')) } : s;
   })
     .filter((s) => s.status === 'published')
     // Русские бани первыми, затем хамамы, спа-центры и спа при отелях; внутри по городу и названию.
@@ -46,6 +46,9 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
+    .sec p, .sec ul { margin: 10px 0 0; } .sec ul { padding-left: 20px; } .sec li { margin: 6px 0; } .sec a { color: var(--patina); text-underline-offset: 3px; }
+    .ptab { width: 100%; border-collapse: collapse; margin: 12px 0 0; font-variant-numeric: tabular-nums; } .ptab th, .ptab td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .ptab th { color: var(--muted); font-size: .85rem; font-weight: 600; } .ptab td + td { font-weight: 600; }
     .sels.s1 { grid-template-columns: minmax(0, 320px); }` });
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((s) => s.city === c).length]));
   const where = (s) => [CITY[s.city], s.area && s.area !== CITY[s.city] ? s.area : null].filter(Boolean).join(', ');
@@ -55,6 +58,11 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
   const src = (u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(decodeURI(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').replace(/^(.{70}).+$/, '$1…'))}</a>`;
   const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name}, ${s.address || s.area || ''}, Cyprus`)}`;
   const row = (dt, v, fmt = esc) => (v ? `<dt>${dt}</dt><dd>${fmt(v)}</dd>` : '');
+
+  // Подробные блоки карточки: sections: [{ title, text, table: { head, rows }, list, after }]. В тексте можно ставить ссылки [текст](адрес).
+  const rich = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`);
+  const paras = (t) => (t ? String(t).trim().split(/\n\s*\n/).map((x) => `<p>${rich(x)}</p>`).join('') : '');
+  const section = (x) => `<section class="sec"><h2 class="grp">${esc(x.title)}</h2>${paras(x.text)}${x.table ? `<table class="ptab">${x.table.head ? `<thead><tr>${x.table.head.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${x.table.rows.map((row) => `<tr>${row.map((c) => `<td>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}${x.list ? `<ul>${x.list.map((c) => `<li>${rich(c)}</li>`).join('')}</ul>` : ''}${paras(x.after)}</section>`;
 
   const tile = (s) => `
       <li data-city="${s.city}" data-type="${s.type}"><a href="${IDX}${s.slug}/">
@@ -75,7 +83,8 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
       ${row('Телефон', s.phone, tel)}${row('Часы', s.hours)}${row('Что есть', s.facilities)}${row('Как попасть', s.access)}${row('Цена', s.price)}
       ${row('Сайт', s.website, site)}${row('Instagram', s.instagram, ig)}
     </dl>
-    <div class="acts">${s.booking ? `<a class="btn" href="${esc(s.booking)}" target="_blank" rel="noopener">Записаться онлайн ↗</a>` : ''}<a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts">${s.booking ? `<a class="btn" href="${esc(s.booking)}" target="_blank" rel="noopener">${esc(s.booking_label ?? "Записаться онлайн ↗")}</a>` : ''}<a class="btn" href="${mapUrl(s)}" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    ${(s.sections ?? []).map(section).join('')}
     ${s.sources?.length ? `<h2 class="grp">Источники</h2><ul class="src">${s.sources.map((u) => `<li>${src(u)}</li>`).join('')}</ul>` : ''}
     <p class="meta">Проверено ${dateRu(s.verified_at)}. Часы, цены и правила записи меняются: перед визитом уточняйте у заведения.</p>
     ${others.length ? `<nav class="more" aria-label="Другие места"><h2>Ещё бани и SPA ${CITIES.find(([c]) => c === s.city)[2]}</h2><ul>${others.map((x) => `<li><a href="${IDX}${x.slug}/">${esc(x.name)}</a></li>`).join('')}</ul></nav>` : ''}`;

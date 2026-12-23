@@ -1,6 +1,60 @@
 area: Agios Theodoros
 hours: slots 9:00–13:00, 13:00–18:00 and 18:00–22:00
-facilities: three wood-fired banyas, a large banya for up to 10 people, plunge pools (warm, hot, ice-cold), venik (birch/oak bath brooms), samovar tea
-access: banya rental by slots, by appointment (WhatsApp, Telegram, phone); open sessions on Wednesdays and Thursdays
-price: 2-hour slot from €120 (weekday mornings) to €180 (Friday to Sunday evenings), up to 6 guests, excluding VAT (per the website)
-summary: A banya club among orange groves between Larnaca and Limassol, not far from Mazotos. Three wood-fired banyas, booking by slots, open sessions on Wednesdays and Thursdays.
+facilities: three wood-fired banyas, the large one fits up to 10 people in the steam room; plunge pools, veniks (bath brooms), a steam master and food cost extra
+access: book by WhatsApp, Telegram or phone; on Wednesdays and Thursdays there are shared evenings for people coming on their own
+price: 2 hours from €120 to €180 for the whole banya, up to 6 guests, excluding VAT (per the website)
+booking_label: Message on WhatsApp ↗
+summary: Three wood-fired banyas among orange groves in Agios Theodoros, between Larnaca and Limassol. You rent the whole banya for your group, and on Wednesdays and Thursdays you can join a shared evening on your own.
+sections:
+  - title: How much the banya costs
+    text: Price for 2 hours and the whole banya, up to 6 guests.
+    table:
+      head: [Time, Mon–Thu, Fri–Sun]
+      rows:
+        - ['9:00–13:00', €120, €140]
+        - ['13:00–18:00', €140, €160]
+        - ['18:00–22:00', €160, €180]
+    after: |-
+      Each guest above six: €20. The large banya, up to 10 people in the steam room: €250 per slot.
+
+      All prices on the website exclude VAT, so ask for the final amount when you book.
+  - title: What costs extra
+    table:
+      rows:
+        - [Plunge pool at outdoor temperature, €30]
+        - [Hot tub, €60]
+        - [Ice plunge pool, €120]
+        - [Venik (bath broom), €25]
+        - ['Steaming by a master, up to 4 people, venik included', €250]
+        - [Steaming for each additional guest, €50]
+        - ['Samovar with herbal tea and sweets, up to 6 guests', €100]
+        - [Wood-fired plov (pilaf) with salad, €300]
+    after: 'Example: six people on a Saturday evening take the banya, the basic plunge pool and one venik. That is €180 + €30 + €25 = €235, or about €39 per person before VAT.'
+  - title: Ready-made packages
+    text: Every package includes a plunge pool, a venik, towels, slippers, banya hats, snacks, a samovar and lemonades.
+    table:
+      head: [Package, Price excl. VAT]
+      rows:
+        - ['Light: up to 4 guests, 2 hours', €450]
+        - ['Standard: 6 guests, 2 hours', €600]
+        - ['VIP: 6 guests, 3 hours, plus bathrobes and a bigger spread', €950]
+  - title: If you come on your own
+    text: On Wednesdays and Thursdays there are shared sessions with other guests. These prices exclude VAT too.
+    list:
+      - 'Open banya: Wednesday €30, Thursday €30–60, up to 16 people. Daytime sessions 15:00–18:00, evening ones from 19:30.'
+      - 'Ladies’ night: Wednesday from 19:30, €60, up to 8 women, with snacks and a samovar.'
+      - 'Banya Thursday with dinner: from 19:30, €60, up to 16 people. Includes the banya, plunge pools, towels and a barbecue or plov.'
+    after: The schedule on the website is not consistent, so confirm the day and time before you go.
+  - title: Who it suits
+    list:
+      - 'Groups of 4–6: the price is per banya, so sharing makes it cheaper.'
+      - Anyone who wants to steam and meet people can come on a Wednesday or Thursday.
+      - 'For two it costs more: from €60 per person for 2 hours, without a plunge pool or venik.'
+  - title: What to ask when booking
+    list:
+      - The final amount including VAT.
+      - 'Whether towels and slippers are provided: they come with the packages, but the website does not mention them for hourly rental.'
+      - Which plunge pool you will get and what it costs.
+      - Whether you can bring your own food.
+  - title: Staying overnight
+    text: Domes and safari tents are rented on the same site. See the [Geometry Park glamping page](/en/cyprus/guide/glamping/geometry-park/).
