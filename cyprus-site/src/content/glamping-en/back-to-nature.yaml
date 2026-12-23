@@ -1,6 +1,27 @@
 area: Arakapas
 units: '3 wooden cabins: Lemon, Mandarin and Orange House'
 capacity: Lemon House up to 4 guests, Mandarin and Orange House up to 6
-facilities: pool, playground, barbecue
-pets: pets allowed
+facilities: pool, playground, outdoor gym, Wi-Fi, parking; each cabin has its own barbecue and firepit
+pets: dogs allowed, on a leash
+tile_price: price on request
 summary: Three wooden cabins by the river in the village of Arakapas. There is a pool and a playground on site, booking on the website.
+sections:
+- title: Which cabin to choose
+  list:
+  - 'Lemon House: up to 4 guests, for a couple or a small family.'
+  - 'Mandarin House and Orange House: up to 6 guests, for a larger family or friends.'
+  after: All guests share the pool and the playground.
+- title: Who it suits
+  list:
+  - 'Families with small children: there is a playground, and the cabins are away from the road.'
+  - Groups of up to 6 who want an evening by the fire and a barbecue.
+  - Anyone travelling with a dog.
+- title: Good to know
+  list:
+  - Check-in from 15:00, check-out by 11:00.
+  - In summer fires are banned by law, so count on the barbecue only.
+  - Bed linen and towels are provided, bring your own for the pool.
+  - Outside guests are not allowed at the pool.
+  - A taverna and a small shop in Arakapas are 5 minutes away by car, a larger shop and a bakery in Eptagonia 10 minutes.
+- title: What to ask when booking
+  text: There are no prices on the website, as they depend on dates. Ask for the price of the whole cabin and the minimum number of nights at weekends.

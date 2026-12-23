@@ -1,5 +1,47 @@
 area: Eptagonia
 units: '10 glamping domes: 28 m² igloos and 14 m² mirror domes'
-facilities: 'igloos: bathroom, air conditioning, minibar, small yard with gazebo; mirror domes: fan, gazebo, shower and toilet separate; breakfast included'
+capacity: 'igloo: two people and one more on a folding chair bed; mirror dome: two people'
+facilities: 'igloos: bathroom, air conditioning, minibar, small yard with a gazebo; mirror domes: fan, gazebo, shower and toilet separate; breakfast and playground entry included'
 price: igloo €240 per night, mirror dome €180 per night, with breakfast (per the website)
+tile_price: from €180 per night with breakfast
 summary: Domes in a family leisure park in the mountains of Limassol district. The grounds also have a Russian banya, a pool, a restaurant and a children's area.
+sections:
+- title: Igloo or mirror dome
+  table:
+    head:
+    - ''
+    - Igloo
+    - Mirror dome
+    rows:
+    - - Per night with breakfast
+      - €240
+      - €180
+    - - Area
+      - 28 m²
+      - 14 m²
+    - - Bed
+      - king-size and a folding chair bed
+      - double, cot on request
+    - - Shower and toilet
+      - inside
+      - separate
+    - - Cooling in summer
+      - air conditioning
+      - fan
+    - - Check-out
+      - by 12:30
+      - by 12:00
+  after: Check-in from 14:00. The difference is €60 per night. In hot weather or with a child the igloo is more comfortable, as it has air conditioning and its own bathroom.
+- title: What is on site
+  list:
+  - A Russian banya, a spa, a restaurant, fishing and a kids’ zone. Details and hours are on the [Greenland banya page](/en/cyprus/guide/spa/greenland/).
+  - The website does not say whether the banya, pool and fishing are included in the nightly price. Ask when you book.
+- title: Who it suits
+  list:
+  - Families who want everything nearby and something for the child to do.
+  - The best night to stay is Saturday to Sunday, as the kids’ zone is open only at weekends.
+  - On Mondays and Tuesdays the glamping is closed.
+- title: What to ask when booking
+  list:
+  - How the domes are heated in winter. The website does not say.
+  - Whether the pool is open on your dates.

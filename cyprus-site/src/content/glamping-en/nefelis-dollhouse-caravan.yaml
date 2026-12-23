@@ -2,4 +2,16 @@ area: Geroskipou
 units: 'whole caravan home: 2 bedrooms and a living room'
 facilities: terrace, garden
 pets: no pets
+tile_price: price depends on dates
 summary: A two-bedroom caravan in Geroskipou, not far from the beach. Booking via Booking.com.
+sections:
+- title: Who it suits
+  list:
+  - Anyone who wants their own place not far from Geroskipou beach.
+  - It will not work with a pet, as animals are not allowed.
+- title: What to ask when booking
+  text: There is no website, so ask for details in the Booking.com chat.
+  list:
+  - How many guests the caravan is made for. It has two bedrooms, but one website says up to 3 people.
+  - How far the walk to the beach really is.
+  - Whether both bedrooms have air conditioning.

@@ -1,4 +1,19 @@
 area: Kato Drys
 units: double yurt of 90 m² (two connected yurts), whole plot
 facilities: kitchen, bathroom with shower, gazebo, outdoor fireplace, solar panels
-summary: Two connected yurts on a farm in the village of Kato Drys. Guests rent the whole plot.
+price: temporarily closed (per the website on 23 December 2026)
+tile_price: temporarily closed
+summary: 'Closed for now: on 23 December 2026 the website was marked “Temporary Closed”. These are two connected yurts on a farm in the village of Kato Drys, where guests rent the whole plot.'
+sections:
+- title: When it will reopen
+  text: The website gives no reopening date. If you like the place, ask the owners, whose email is at the bottom of their website.
+- title: What is there when it is open
+  list:
+  - A living room with a kitchen and sofa bed, a separate bedroom and a bathroom with a large shower.
+  - A plot of more than 15,000 m² with a vineyard, a garden and a gazebo, and no other guests.
+  - The owners leave eggs, vegetables, fruit and homemade jam for your arrival, depending on the season.
+  - Solar power, heating and air conditioning.
+- title: Where to go instead
+  list:
+  - 'Also yurts: [Yurts in Cyprus](/en/cyprus/guide/glamping/yurts-in-cyprus/) in Paphos district.'
+  - 'Also without neighbours and not far away: [Dome in Nature](/en/cyprus/guide/glamping/dome-in-nature/) in Vavatsinia.'

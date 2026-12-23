@@ -1,4 +1,16 @@
 area: Chlorakas
 units: converted bus for two
 facilities: air conditioning, living room, garden
+tile_price: price depends on dates
 summary: A converted bus in Chlorakas, about a 15-minute walk to the beach. Booking via Booking.com.
+sections:
+- title: Who it suits
+  list:
+  - Couples who want an unusual night near Paphos.
+  - 'It is too small for a family: the bus is made for two.'
+- title: What to ask when booking
+  text: There is no website, so ask for details in the Booking.com chat.
+  list:
+  - Where the shower and toilet are, inside the bus or separate.
+  - Whether you can bring a dog and how much it costs.
+  - Whether there is a kitchen.

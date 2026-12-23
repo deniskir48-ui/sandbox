@@ -1,4 +1,20 @@
 area: Maroni
-units: domes by the sea
-facilities: beach access, parking, garden; jacuzzi not in all domes
-summary: Domes by the sea in Maroni between Larnaca and Limassol. Booking via Booking.com and Airbnb.
+units: domes by the sea with air conditioning and a private bathroom
+facilities: beach, garden, Wi-Fi, parking, water sports equipment; jacuzzi and barbecue for a fee
+pets: no pets
+tile_price: price depends on dates
+summary: Domes right on the beach in Maroni, between Larnaca and Limassol. A good choice if you want to wake up by the sea rather than in the mountains.
+sections:
+- title: Who it suits
+  list:
+  - 'Anyone who wants the sea above all: the domes stand right by the beach.'
+  - It will not work with a dog, as pets are not allowed.
+- title: Good to know
+  list:
+  - Check-in from 14:00, check-out by 12:00.
+  - The jacuzzi and barbecue cost extra, so ask for the price before booking.
+  - Breakfast can be ordered, including a vegan one.
+- title: What to ask when booking
+  list:
+  - How much the jacuzzi costs and whether your dome has one.
+  - How the dome is heated, if you are coming in winter.

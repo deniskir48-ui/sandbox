@@ -1,10 +1,36 @@
 area: Agros
 units: 40 m² geodesic domes and a Safari House tent
+capacity: up to 4–6 guests per dome
 facilities: kitchen, bathroom, pellet fireplace, air conditioning, terrace with jacuzzi (extra €50 per day or €80 for two days, per the website), banya with pool (discount for guests), barbecue, quad bike safaris
+price: the price depends on dates; a gift voucher for a night in a dome with a jacuzzi costs €310 (Surprisy, December 2026)
+tile_price: price depends on dates
 summary: Domes in the mountain village of Agros (Troodos) with a fireplace and a terrace with a jacuzzi. Booking on the website and via Booking.com.
+review: 'We stayed here ourselves. The domes are really cool, the tent was warm, cosy and very quiet. A good banya with a beautiful view, and glamping guests get a discount on it. The staff were polite and attentive: they helped with lighting the barbecue and with the banya.'
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - 'Voucher: a night in a dome with a fireplace and jacuzzi'
+      - €310
+    - - Jacuzzi, if it is not included in your booking
+      - €50 a day, €80 for two days
+    - - Banya with a pool, 3 hours, up to 5 people
+      - €230
+  after: Without a voucher the nightly price depends on the dates, so check the website. The banya comes with tea, towels and sheets, and glamping guests get a discount.
+- title: Dome or tent
+  list:
+  - 'Dome: a fireplace, a kitchen and a terrace, and some domes have a jacuzzi.'
+  - 'Safari House tent: also has a fireplace. We found it warm and very quiet.'
+- title: Who it suits
+  list:
+  - 'A winter trip: there is a pellet fireplace and a hot jacuzzi.'
+  - Couples on an anniversary, or a group that wants to combine a stay with the banya.
+- title: What to ask when booking
+  list:
+  - Whether the jacuzzi is included in the price of your dome. Some options charge extra and some do not.
+  - How big the banya discount for guests is.
 sources:
 - https://agrosglamping.lodgify.com/ru
 - https://www.booking.com/hotel/cy/agros-glamorous-camping.html
+- https://surprisy.com/merchant/201
 - author's personal experience
-capacity: up to 4–6 guests per dome
-review: 'We stayed here ourselves. The domes are really cool, the tent was warm, cosy and very quiet. A good banya with a beautiful view, and glamping guests get a discount on it. The staff were polite and attentive: they helped with lighting the barbecue and with the banya.'

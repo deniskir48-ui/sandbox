@@ -1,4 +1,32 @@
 area: Agios Theodoros
-units: geodesic domes and safari tents (per Airbnb)
-facilities: wood-fired banyas, plunge pools, barbecue, garden
-summary: An art park among olive and orange trees with wood-fired banyas. Overnight stays in domes and tents are booked via Airbnb.
+units: dome houses, a “space house” and safari tents
+facilities: wood-fired banyas, plunge pools, barbecue, trampolines and table tennis, parking
+pets: allowed, €20
+price: a night in a dome house or “space house” from €180 excluding VAT (per the website)
+tile_price: from €180 per night + VAT
+summary: A park among olive and orange trees with three wood-fired banyas. You can use the banya in the evening and stay overnight in a dome. Book directly on WhatsApp or Telegram.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Night in a dome house or “space house”
+      - from €180
+    - - Banya for 2 hours, up to 6 guests
+      - from €120
+    - - Romantic dinner in a transparent dome, 3 hours
+      - €250
+    - - Pet
+      - €20
+    - - Day guest without an overnight stay
+      - €20
+  after: The dome, banya and dinner prices exclude VAT, so ask for the final amount. All banya prices are on the [Geometry Park banya page](/en/cyprus/guide/spa/geometry-park/).
+- title: Who it suits
+  list:
+  - Groups going to the banya who do not want to drive home at night.
+  - 'Families: there are trampolines, balls and table tennis, plus high chairs and cots for little ones.'
+  - 'If you need complete quiet, ask whether there is an event on those days: the park is rented for weddings and birthdays.'
+- title: Good to know
+  list:
+  - The sea and tavernas are about 5 minutes away by car.
+  - Loud music is not allowed after 22:00.
+  - Early check-in and late check-out are arranged separately.

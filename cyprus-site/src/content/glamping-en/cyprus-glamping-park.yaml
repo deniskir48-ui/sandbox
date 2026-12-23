@@ -1,6 +1,31 @@
 area: Agios Theodoros
-units: '15 wooden cottages: studios and 2-bedroom houses'
-facilities: kitchen, bathroom, air conditioning, barbecue, gazebos, breakfast on request
+units: '15 wooden cottages: 10 studios and 5 two-bedroom houses'
+capacity: studio up to 4 guests, two-bedroom house up to 6
+facilities: kitchen, bathroom, air conditioning, Wi-Fi, gas barbecue, gazebos, breakfast for a fee
 pets: dogs up to 12 kg, €10 per pet for the whole stay
-price: studio from €55 per night, 2-bedroom house from €75 per night (per the website)
-summary: A park of 15 wooden cottages in an olive grove, operating since 2017. The sea is a few minutes away by car.
+price: studio from €55 per night, two-bedroom house from €75–85 per night (per the website)
+tile_price: from €55 per night
+summary: A park of 15 wooden cottages in an olive garden, open since 2017. The cheapest glamping among those that publish prices, and the beach is 2–3 minutes away by car.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - 'Studio: double bed and sofa bed, up to 4 guests'
+      - from €55
+    - - 'House: 2 bedrooms and a sofa bed, up to 6 guests'
+      - from €75–85
+    - - Dog up to 12 kg, for the whole stay
+      - €10
+  after: The website shows two different prices for the house, €75 and €85, and the final price depends on dates. The barbecue and Wi-Fi are free, breakfast is extra.
+- title: Important about cancellation
+  text: You get a refund only if you cancel at least 2 months ahead. After that you can ask to move the booking. Booking on the website requires full payment, while a direct booking needs a deposit of 10–20%.
+- title: Who it suits
+  list:
+  - 'A family or two couples: for six people the two-bedroom house starts from €13–14 each.'
+  - Anyone who wants to be near the sea but not in a hotel.
+  - 'If you want a dome, a jacuzzi or mountain views, look elsewhere: these are simple wooden houses in a garden.'
+- title: Good to know
+  list:
+  - Check-in from 14:00, check-out by 12:00. Self check-in is possible late in the evening.
+  - Larnaca Airport and Limassol are 20–25 minutes away by car.
+  - Some dog breeds are not accepted, such as pit bulls and Dobermans.

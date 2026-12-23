@@ -1,14 +1,29 @@
 name: Nirvana Glamping
 status: published
+closed: true
 type: yurt
 city: larnaca
 area: Като-Дрис
 website: https://www.nirvanaglamping.com/
-booking: https://www.booking.com/hotel/cy/luxury-double-yurt-at-nirvana-spiritual-farm-kato-drys.html
 units: двойная юрта 90 м² (две соединённые юрты), участок целиком
 facilities: кухня, санузел с душем, беседка, уличный камин, солнечные панели
-summary: Две соединённые юрты на ферме в деревне Като-Дрис. Гости арендуют весь участок.
+price: временно закрыто (по сайту на 23 декабря 2026)
+tile_price: временно закрыто
+summary: 'Сейчас закрыто: 23 декабря 2026 года на сайте стоит пометка Temporary Closed. Это две соединённые юрты на ферме в деревне Като-Дрис, гости снимают весь участок.'
+sections:
+- title: Когда откроется
+  text: Дату открытия на сайте не пишут. Если место вам нравится, спросите хозяев, почта есть внизу их сайта.
+- title: Что там есть, когда открыто
+  list:
+  - Гостиная с кухней и диваном-кроватью, отдельная спальня, ванная с большим душем.
+  - Участок больше 15 000 м² с виноградником, садом и беседкой, других гостей нет.
+  - К приезду хозяева оставляют яйца, овощи, фрукты и домашнее варенье по сезону.
+  - Электричество от солнечных батарей, есть обогрев и кондиционер.
+- title: Куда поехать вместо
+  list:
+  - 'Тоже юрты: [Yurts in Cyprus](/cyprus/guide/glamping/yurts-in-cyprus/) в районе Пафоса.'
+  - 'Тоже без соседей и недалеко: [Dome in Nature](/cyprus/guide/glamping/dome-in-nature/) в Ваватсинии.'
 sources:
 - https://www.nirvanaglamping.com/the-yurts
 - https://www.booking.com/hotel/cy/luxury-double-yurt-at-nirvana-spiritual-farm-kato-drys.html
-verified_at: '2026-12-10'
+verified_at: '2026-12-23'

@@ -1,4 +1,31 @@
 area: Kidasi
-units: geodesic domes
-facilities: pool, air conditioning, bathroom, barbecue, parking; the wood-fired banya Mistoria is nearby
-summary: Geodesic domes near the village of Kidasi in Paphos district. Booking on the website and via Booking.com. The Russian banya Mistoria operates at the glamping site.
+units: '4 domes in different styles: Modern, Tropic, Buddha and Bamboo'
+capacity: 2 guests, extra bed for a fee
+facilities: pool, air conditioning, bathroom, barbecue, fire pit, open-air cinema, billiards; the wood-fired banya Mistoria is on site
+price: from €130 per night for two, extra bed €25 (per the website)
+tile_price: from €130 per night
+summary: A private estate with a garden near the village of Kidasi in the mountains of Paphos district. Four domes, a pool, seven small waterfalls and its own Russian banya.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Any of the four domes, 2 guests, per night
+      - from €130
+    - - Extra bed
+      - €25
+    - - Wood-fired banya for 2 hours, up to 6 guests
+      - €120
+  after: More about the banya on the [Mistoria page](/en/cyprus/guide/spa/mistoria/).
+- title: Food and drink
+  list:
+  - 'There is no restaurant, but the owners cook on request: plov (pilaf), manti, samsa, and vegetarian dishes too. Tell them in advance.'
+  - You can bring your own wine and beer. They ask guests not to bring a lot of strong alcohol.
+- title: Important about cancellation
+  text: Cancelled bookings are not refunded. You can move the date if you write at least 4 days before check-in.
+- title: Who it suits
+  list:
+  - 'Couples: each dome is made for two.'
+  - Anyone who wants to combine a night in the mountains, a banya and Uzbek food.
+  - If your plans may change, read about cancellation above first.
+- title: Good to know
+  text: Check-in from 15:00, check-out by 11:00.

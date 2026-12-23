@@ -1,4 +1,16 @@
 area: Kalopanayiotis
 units: 3 domes
 facilities: air conditioning, bathroom, parking
+tile_price: price depends on dates
 summary: Domes by the river in the village of Kalopanayiotis, Marathasa valley (Troodos). There is no official website, booking via Booking.com and Airbnb.
+sections:
+- title: Who it suits
+  list:
+  - Anyone visiting the Marathasa valley who wants to explore Kalopanayiotis without rushing.
+  - 'Anyone who does not like big hotels: there are only three domes.'
+- title: What to ask when booking
+  text: There is no website, so ask for details in the Booking.com or Airbnb chat.
+  list:
+  - How the dome is heated, if you are coming in winter. The village is in the mountains and nights are cold.
+  - Whether breakfast is included and whether there is a kitchen.
+  - How to get there and where to leave the car.

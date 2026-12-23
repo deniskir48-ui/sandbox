@@ -9,10 +9,33 @@ website: https://backtonature.cy/
 instagram: https://www.instagram.com/back_to_nature_cy/
 units: '3 деревянных домика: Lemon, Mandarin и Orange House'
 capacity: Lemon House до 4 гостей, Mandarin и Orange House до 6
-facilities: бассейн, детская площадка, барбекю
-pets: можно с животными
+facilities: бассейн, детская площадка, уличные тренажёры, Wi-Fi, парковка; у каждого домика своё барбекю и место для костра
+pets: можно с собаками, на поводке
+tile_price: цена по запросу
 summary: Три деревянных домика у реки в деревне Аракапас. На территории бассейн и детская площадка, бронирование на сайте.
+sections:
+- title: Какой домик выбрать
+  list:
+  - 'Lemon House: до 4 гостей, для пары или небольшой семьи.'
+  - 'Mandarin House и Orange House: до 6 гостей, для большой семьи или друзей.'
+  after: Бассейном и детской площадкой пользуются все гости.
+- title: Кому подойдёт
+  list:
+  - 'Семье с маленькими детьми: есть детская площадка, а домики стоят вдали от дороги.'
+  - Компании до 6 человек, которая хочет вечер у костра и барбекю.
+  - Тем, кто едет с собакой.
+- title: Что важно знать
+  list:
+  - Заезд с 15:00, выезд до 11:00.
+  - Летом костры запрещены законом, рассчитывайте только на барбекю.
+  - Постельное бельё и полотенца дают, для бассейна возьмите свои.
+  - Приглашать гостей со стороны в бассейн нельзя.
+  - Таверна и магазин в Аракапасе в 5 минутах на машине, большой магазин и пекарня в Эптагонии, в 10.
+- title: Что спросить при брони
+  text: Цен на сайте нет, они зависят от дат. Спросите сразу стоимость за весь домик и минимальное число ночей в выходные.
 sources:
 - https://backtonature.cy/
-- https://backtonature.cy/contact/
-verified_at: '2026-12-10'
+- https://backtonature.cy/accommodation/couples-family-cabin-swimming-pool/
+- https://backtonature.cy/accommodation/mountain-wood-cabin-kids-playground-cyprus/
+- https://backtonature.cy/accommodation/wooden-cabin-bbq-pool-for6/
+verified_at: '2026-12-23'

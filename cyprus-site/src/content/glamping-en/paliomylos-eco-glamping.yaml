@@ -3,4 +3,19 @@ units: bell tents Sparkle and Comet, some with a bathroom
 capacity: from 2 to 5 guests per tent
 facilities: sauna, jacuzzi, mini kitchen, restaurant; breakfast included
 price: from €90 per night (Sparkle) to €270 per night (Comet Family with bathroom), with breakfast (per the website, website last updated in 2023)
+tile_price: from €90 per night (2023 prices)
 summary: Eco glamping in tents in the mountain village of Paliomylos (Troodos, Limassol district), at an altitude of 1140 m. There is a sauna, a jacuzzi and a restaurant, and breakfast is included in the price.
+sections:
+- title: Call first
+  text: The website has not been updated since 2023, and the online booking page did not open on 23 December 2026. Before planning a trip, call to find out whether the glamping is open and how much a night costs.
+- title: Who it suits
+  list:
+  - Anyone who wants to sleep in a tent high in Troodos, at 1,140 metres.
+  - 'Summer trips: it is cooler in the mountains than on the coast.'
+- title: How to get there
+  text: 50 km from Limassol, 80 km from Nicosia, 72 km from Paphos Airport and 113 km from Larnaca Airport.
+- title: What to ask by phone
+  list:
+  - Whether your tent has its own bathroom and heating.
+  - Whether the sauna, jacuzzi and restaurant are open now.
+  - Whether breakfast is included.

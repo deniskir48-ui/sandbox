@@ -1,5 +1,18 @@
 area: Protaras
 units: 'garden cabin studios: bedroom, bathroom, mini kitchen, terrace'
-facilities: pool, garden, air conditioning, parking, picnic area
-pets: dogs allowed (per the listing on the Dog Friendly Retreats website)
+facilities: year-round pool, pool bar, garden, barbecue, air conditioning, Wi-Fi, parking, picnic area
+pets: allowed, arrange it in advance
+tile_price: price depends on dates
 summary: Cabin studios with a shared pool and garden in Protaras, about 2 km from Vizakia beach. Booking via Booking.com.
+sections:
+- title: Who it suits
+  list:
+  - 'Anyone who wants the sea in Protaras but not a big hotel: Vyzakia beach is 2.2 km away.'
+  - People who like walking, as Cape Greco park is 3.7 km away.
+  - Anyone travelling with a dog.
+- title: Good to know
+  list:
+  - Check-in from 15:00 to 18:00, check-out by 11:00. If you arrive later, let them know.
+  - The pool is shared by all the studios.
+  - Larnaca Airport is 59 km away.
+  - These are studios in a garden rather than tents or domes.

@@ -1,6 +1,39 @@
 area: Agios Theodoros
-units: '3 whole tents: Fat Owl and Aura with a private hot tub, Mudra with an open-air tub'
+units: '3 whole tents: Fat Owl and Aura with a private hot tub, Mudra with an open-air bathtub'
 capacity: Fat Owl up to 5 guests, Aura and Mudra up to 4
-facilities: bedroom, 2 beds and bathroom in each tent, heating, hot tubs, panoramic view
-price: Fat Owl and Aura €159 per night, Mudra €109 per night (per the website, December 2026)
-summary: Three heated tents on a hill by the village of Agios Theodoros, each with its own tub. Booking on the website.
+facilities: each tent has a double bed and a sofa bed, heating and cooling, Wi-Fi; next to it a private bathroom with a hot shower and a gazebo with a kitchen and gas barbecue
+pets: dogs allowed, ask about the fee
+price: Fat Owl and Aura €159 per night, Mudra €109 per night (per the website on 10 December 2026)
+tile_price: from €109 per night
+summary: Three heated tents on a hill near the village of Agios Theodoros. Two have a private hot tub, the third has an open-air bathtub.
+sections:
+- title: Which tent to choose
+  table:
+    head:
+    - Tent
+    - Per night
+    - Guests and extras
+    rows:
+    - - Mudra
+      - €109
+      - up to 4, open-air bathtub
+    - - Aura
+      - €159
+      - up to 4, hot tub
+    - - Fat Owl
+      - €159
+      - up to 5, hot tub
+  after: These are the prices we saw on the website on 10 December. Sunday to Thursday is promised to be cheaper. A gift voucher for a night for two costs €170.
+- title: What is included
+  text: Bed linen, towels, shampoo, tea and coffee, dishes and everything for cooking. You can make breakfast yourself or order it for a fee.
+- title: Who it suits
+  list:
+  - 'Couples: the hot tub is yours alone.'
+  - 'A winter trip: the tents are heated and open all year round.'
+  - 'If you do not like going outside, think twice: the shower and toilet are private but a few steps from the tent.'
+- title: Good to know
+  list:
+  - Check-in from 15:00, check-out by 12:00.
+  - One-night stays are possible only from Sunday to Thursday.
+  - Bring swimwear, slippers and warm clothes for the evening.
+  - The village tavernas are a 6–10 minute walk away, the sea is 10 minutes by car.

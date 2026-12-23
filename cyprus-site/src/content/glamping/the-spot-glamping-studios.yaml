@@ -6,9 +6,23 @@ area: Протарас
 address: Protaras 5297, Paralimni
 booking: https://www.booking.com/hotel/cy/the-spot-glamping-studios-protaras.html
 units: 'студии-домики в саду: спальня, санузел, мини-кухня, терраса'
-facilities: бассейн, сад, кондиционер, парковка, зона для пикника
-pets: можно с собаками (по объявлению на сайте Dog Friendly Retreats)
+facilities: бассейн круглый год, бар у бассейна, сад, барбекю, кондиционер, Wi-Fi, парковка, зона для пикника
+pets: можно, согласуйте заранее
+tile_price: цена по датам
 summary: Студии-домики с общим бассейном и садом в Протарасе, около 2 км от пляжа Визакия. Бронирование через Booking.com.
+sections:
+- title: Кому подойдёт
+  list:
+  - 'Тем, кто хочет к морю в Протарас, но не в большой отель: до пляжа Визакия 2,2 км.'
+  - Любителям прогулок, до парка Каво-Греко 3,7 км.
+  - Тем, кто едет с собакой.
+- title: Что важно знать
+  list:
+  - Заезд с 15:00 до 18:00, выезд до 11:00. Если приедете позже, предупредите.
+  - Бассейн общий, на все студии.
+  - До аэропорта Ларнаки 59 км.
+  - Это скорее студии в саду, чем палатки или купола.
 sources:
 - https://www.booking.com/hotel/cy/the-spot-glamping-studios-protaras.html
-verified_at: '2026-12-10'
+- https://www.laterooms.com/hotel/protaras/the-spot-glamping-studios/
+verified_at: '2026-12-23'

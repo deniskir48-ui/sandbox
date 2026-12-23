@@ -1,4 +1,16 @@
 area: Prodromi
 units: glamping pod
 facilities: mini kitchen, bathroom, balcony, terrace, garden
+tile_price: price depends on dates
 summary: A small pod house in the village of Prodromi near Polis. Booking via Booking.com.
+sections:
+- title: Who it suits
+  list:
+  - Anyone exploring Polis and the west of the island who wants a small house instead of a hotel.
+  - Anyone who cooks for themselves, as there is a mini kitchen.
+- title: What to ask when booking
+  text: The place has no website of its own, so ask the key questions in the Booking.com chat.
+  list:
+  - How many guests the pod is made for.
+  - Whether there is air conditioning and heating.
+  - Whether cleaning and bed linen are included.

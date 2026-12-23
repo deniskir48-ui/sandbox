@@ -9,6 +9,7 @@ import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
 import { trPlaces } from './i18n-places.mjs';
+import { SEC_CSS, sectionKit } from './sections.mjs';
 
 const DIR = path.resolve('src/content/spa');
 // Английская версия (WEB-130): переводы текстовых полей — src/content/spa-en/<slug>.yaml, подписи интерфейса — i18n-places.mjs.
@@ -42,14 +43,10 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
   const EN = lang === 'en', HUB = `${EN ? '/en' : ''}${HUB_RU}`, IDX = `${EN ? '/en' : ''}${IDX_RU}`, out = (h) => (EN ? trPlaces(h) : h);
   const list = loadSpa(lang);
   if (!list.length) return {};
-  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + `
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + SEC_CSS + `
     .slist .kind { color: var(--muted); font-size: .88rem; font-weight: 600; white-space: nowrap; }
     .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; overflow-wrap: anywhere; } .src a { color: var(--patina); text-underline-offset: 3px; }
     .grp { font: 700 1.35rem/1.1 var(--display); margin: 28px 0 0; } .ftext { margin: 12px 0 0; }
-    .sec p, .sec ul { margin: 10px 0 0; } .sec ul { padding-left: 20px; } .sec li { margin: 6px 0; } .sec a { color: var(--patina); text-underline-offset: 3px; }
-    .ptab { width: 100%; border-collapse: collapse; margin: 12px 0 0; font-variant-numeric: tabular-nums; } .ptab th, .ptab td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-    .ptab th { color: var(--muted); font-size: .85rem; font-weight: 600; } .ptab .pr { font-weight: 600; } .jump { margin: 12px 0 0; } .jump a { color: var(--patina); text-underline-offset: 3px; font-weight: 600; }
-    .slist .prc { display: block; font-weight: 600; margin-top: 4px; }
     .sels.s1 { grid-template-columns: minmax(0, 320px); }` });
   const counts = Object.fromEntries(CITIES.map(([c]) => [c, list.filter((s) => s.city === c).length]));
   const where = (s) => [CITY[s.city], s.area && s.area !== CITY[s.city] ? s.area : null].filter(Boolean).join(', ');
@@ -60,10 +57,7 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
   const mapUrl = (s) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${s.name}, ${s.address || s.area || ''}, Cyprus`)}`;
   const row = (dt, v, fmt = esc) => (v ? `<dt>${dt}</dt><dd>${fmt(v)}</dd>` : '');
 
-  // Подробные блоки карточки: sections: [{ title, text, table: { head, rows }, list, after }]. В тексте можно ставить ссылки [текст](адрес).
-  const rich = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${u}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${a}</a>`);
-  const paras = (t) => (t ? String(t).trim().split(/\n\s*\n/).map((x) => `<p>${rich(x)}</p>`).join('') : '');
-  const section = (x) => `<section class="sec"><h2 class="grp">${esc(x.title)}</h2>${paras(x.text)}${x.table ? `<table class="ptab">${x.table.head ? `<thead><tr>${x.table.head.map((c) => `<th scope="col">${esc(c)}</th>`).join('')}</tr></thead>` : ''}<tbody>${x.table.rows.map((row) => `<tr>${row.map((c, i) => `<td${i && c.includes('€') ? ' class="pr"' : ''}>${rich(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}${x.list ? `<ul>${x.list.map((c) => `<li>${rich(c)}</li>`).join('')}</ul>` : ''}${paras(x.after)}</section>`;
+  const { section, metaDesc } = sectionKit(esc);
 
   const tile = (s) => `
       <li data-city="${s.city}" data-type="${s.type}"><a href="${IDX}${s.slug}/">
@@ -184,9 +178,7 @@ export function buildSpa({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav, l
     const url = `${idxUrl}${s.slug}/`, sp = shell(HUB, false);
     const ld = { '@context': 'https://schema.org', '@type': s.type === 'hotel_spa' ? 'HealthAndBeautyBusiness' : 'DaySpa', name: s.name, url: s.website || url,
       address: { '@type': 'PostalAddress', streetAddress: s.address || undefined, addressLocality: s.area || CITY[s.city], addressCountry: 'CY' }, ...(s.phone ? { telephone: s.phone.split(',')[0].trim() } : {}) };
-    // Описание для поиска: целые предложения из summary, до 160 знаков.
-    let description = '';
-    for (const x of `${s.name}. ${s.summary ?? ''}`.split(/(?<=[.!?])\s+(?=[А-ЯA-Z0-9])/)) { if (`${description} ${x}`.trim().length > 160) break; description = `${description} ${x}`.trim(); }
+    const description = metaDesc(s.name, s.summary);
     fs.mkdirSync(path.join(SITE_DIR, IDX, s.slug), { recursive: true });
     fs.writeFileSync(path.join(SITE_DIR, IDX, s.slug, 'index.html'), out(`${head({ title: `${s.name}: ${TYPE[s.type].toLowerCase()} ${CITIES.find(([c]) => c === s.city)[2]}`, description, url, image: `${SITE_URL}${HUB_RU}og.png`, type: 'website', ld: [ld, crumbsLd([['Гид', `${SITE_URL}${HUB}`], ['Бани и SPA', idxUrl], [s.name, url]])] })}
 <div class="wrap">

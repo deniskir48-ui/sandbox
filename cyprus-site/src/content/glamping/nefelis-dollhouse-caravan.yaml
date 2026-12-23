@@ -7,7 +7,19 @@ booking: https://www.booking.com/hotel/cy/nefelis-dollhouse-caravan-3-minutes-fr
 units: 'дом-караван целиком: 2 спальни и гостиная'
 facilities: терраса, сад
 pets: без животных
+tile_price: цена по датам
 summary: Караван с двумя спальнями в Героскипу, недалеко от пляжа. Бронирование через Booking.com.
+sections:
+- title: Кому подойдёт
+  list:
+  - Тем, кто хочет жить отдельно и недалеко от пляжа Героскипу.
+  - С питомцем не получится, животных не принимают.
+- title: Что спросить при брони
+  text: Своего сайта нет, поэтому детали узнавайте в переписке на Booking.com.
+  list:
+  - На сколько гостей рассчитан караван. Спальни две, но на одном из сайтов указано до 3 человек.
+  - Сколько на самом деле идти до пляжа.
+  - Есть ли кондиционер в обеих спальнях.
 sources:
 - https://www.booking.com/hotel/cy/nefelis-dollhouse-caravan-3-minutes-from-geroskipou-beach.html
 - https://www.expedia.com/Geroskipou-Hotels-Nefelis-Dollhouse-Caravan-3-Minutes-From-Geroskipou-Beach.h116480333.Hotel-Information

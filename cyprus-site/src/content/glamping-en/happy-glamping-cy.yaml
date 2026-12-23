@@ -1,5 +1,21 @@
 area: Agios Theodoros
-units: wooden chalets
+units: '3 wooden chalets: Pervolaria with 2 bedrooms, Evilion and Evaeron with one each'
 capacity: up to 4 guests (per Booking.com)
 facilities: mini kitchen, terrace with mountain view, bicycles
-summary: Wooden chalets on a farm in the Pentashinos valley by the village of Agios Theodoros.
+tile_price: price depends on dates
+summary: Three wooden chalets on a small farm in the Pentashinos valley. Guests can collect eggs and fruit themselves, and bicycles are free.
+sections:
+- title: Which chalet to choose
+  list:
+  - 'Pervolaria: two bedrooms, in a fruit orchard next to the hens. Good for a family.'
+  - 'Evilion and Evaeron: one bedroom each, on the slope with a view of the valley. Good for a couple or two couples side by side.'
+- title: Who it suits
+  list:
+  - 'Families with children: a real farm with hens and a vegetable garden.'
+  - Anyone who wants to cycle around the valley.
+- title: What to ask when booking
+  text: The website has not been updated for a long time, so check the details by phone or on Booking.com.
+  list:
+  - The price per night and the minimum number of nights.
+  - Whether there is heating, if you are coming in winter.
+  - Whether pets are allowed.

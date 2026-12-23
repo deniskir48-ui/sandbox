@@ -1,5 +1,35 @@
 area: Vavatsinia
 units: 1 dome of 50 m²
 capacity: up to 4 guests
-facilities: kitchen, fireplace, air conditioning, heating, bathroom, garden, grill
-summary: A single dome on a private plot about 500 m from the mountain village of Vavatsinia. Booking via Booking.com and Airbnb.
+facilities: kitchen, wood-burning fireplace, air conditioning, bathroom, washer and dryer, Wi-Fi, garden, parking
+pets: allowed (per Airbnb)
+price: €215 per night Monday to Thursday, €230–250 Friday to Sunday, for the whole dome (per the website)
+tile_price: from €215 per night
+summary: A single 50 m² dome in a pine forest near the mountain village of Vavatsinia, with no neighbours around. There is a window in the roof for watching the stars.
+sections:
+- title: How much it costs
+  table:
+    rows:
+    - - Night, Monday–Thursday
+      - €215
+    - - Night, Friday–Sunday
+      - €230–250
+    - - Firewood
+      - €10 a day
+    - - Barbecue
+      - €20
+    - - Massage on site, 1 hour, one person or two
+      - €200 / €260
+  after: The price is for the whole dome. On a weekday that is about €54 each for four people, or €107.50 each for two.
+- title: What guests say
+  text: On Airbnb the dome has 4.99 out of 5 from 158 reviews (December 2026). Guests most often praise the quiet and the forest around.
+- title: Who it suits
+  list:
+  - 'A couple or a family with children: there are two large double beds.'
+  - 'A winter trip: there is a wood-burning fireplace and heating.'
+  - Anyone who wants nobody else around.
+- title: Good to know
+  list:
+  - 'Self check-in: the key is in a box by the entrance, and the gate opens with a code.'
+  - From the Larnaca–Limassol motorway take the Skarinou exit, then it is about 20 minutes via Lefkara.
+  - There is no TV. There are tavernas in the village, 500 metres away.

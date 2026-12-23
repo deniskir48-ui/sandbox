@@ -7,11 +7,27 @@ address: Pentashinou Road, Agios Theodoros, Larnaca 7730
 phone: +357 99 082534
 website: https://www.happyglampingcy.com/
 booking: https://www.booking.com/hotel/cy/happy-glampers.html
-units: деревянные шале
+units: '3 деревянных шале: Pervolaria с 2 спальнями, Evilion и Evaeron с одной'
 capacity: до 4 гостей (по Booking.com)
 facilities: мини-кухня, терраса с видом на горы, велосипеды
-summary: Деревянные шале на ферме в долине Пенташинос у деревни Агиос-Теодорос.
+tile_price: цена по датам
+summary: Три деревянных шале на маленькой ферме в долине Пенташинос. Гостям можно самим собрать яйца и фрукты, велосипеды бесплатно.
+sections:
+- title: Какое шале выбрать
+  list:
+  - 'Pervolaria: две спальни, стоит во фруктовом саду рядом с курами. Удобно семье.'
+  - 'Evilion и Evaeron: по одной спальне, на склоне, с видом на долину. Удобно паре или двум парам рядом.'
+- title: Кому подойдёт
+  list:
+  - 'Семье с детьми: настоящая ферма, куры и огород.'
+  - Тем, кто хочет покататься на велосипеде по долине.
+- title: Что спросить при брони
+  text: Сайт давно не обновлялся, поэтому условия уточняйте по телефону или на Booking.com.
+  list:
+  - Цену за ночь и минимальное число ночей.
+  - Есть ли отопление, если едете зимой.
+  - Можно ли с питомцем.
 sources:
 - https://www.happyglampingcy.com/
 - https://www.booking.com/hotel/cy/happy-glampers.html
-verified_at: '2026-12-10'
+verified_at: '2026-12-23'

@@ -1,6 +1,42 @@
 area: Simou
-units: 3 Mongolian yurts and a wooden cabin, Koliba
-capacity: yurt Nasu up to 4 guests, Qadan up to 2, Koliba up to 4
-facilities: wood-burning stove, shower and toilet at each unit, terrace with a hammock, breakfast included, vegetarian dinner on request
-pets: pets allowed
-summary: 'An eco guesthouse in the village of Simou in Paphos district: three Mongolian yurts and a wooden cabin. Booking on the website, by email or by phone.'
+units: 3 Mongolian yurts (Nasu, Engke, Qadan) and a wooden cabin, Koliba
+capacity: Nasu up to 4 guests, Engke for a family, Qadan up to 2, Koliba up to 4
+facilities: wood-burning stove, firewood, private outdoor shower and toilet, terrace with a hammock, Wi-Fi, breakfast included, vegetarian dinner on request
+pets: dogs allowed
+tile_price: price depends on dates, breakfast included
+summary: Real Mongolian yurts and a wooden cabin on a hill near the village of Simou in Paphos district. Open all year round, with breakfast and firewood included.
+sections:
+- title: Which one to choose
+  table:
+    head:
+    - Where to stay
+    - Guests
+    - What is different
+    rows:
+    - - Nasu
+      - up to 4
+      - closest to the entrance, terrace facing the sunset
+    - - Engke
+      - family
+      - the most secluded, with a waterfall nearby in winter
+    - - Qadan
+      - up to 2
+      - above a gorge, for a couple
+    - - Koliba
+      - up to 4
+      - a cabin with a kitchenette and fridge, children sleep upstairs
+  after: The yurts are 50–80 metres apart so that guests do not disturb each other.
+- title: What is included
+  list:
+  - Breakfast from 8 to 10 am, tell them about dietary needs in advance.
+  - Firewood for the stove, tea and coffee, water in reusable bottles.
+  - Wi-Fi across the whole site, which the owners say is good enough for work.
+- title: Who it suits
+  list:
+  - 'Anyone who wants real nature: the place is off-grid and asks guests not to bring plastic.'
+  - Anyone travelling with a dog, as dogs are welcome here.
+  - If you dislike going outside at night, note that the shower and toilet are private but outdoors.
+- title: Good to know
+  list:
+  - Dinner is vegetarian or vegan, with no meat. Order it a day ahead.
+  - Mountain and electric bikes are available for hire.
