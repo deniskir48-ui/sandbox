@@ -26,7 +26,7 @@ Payment is in stages: the first half of the commission before purchase, the invo
 
 ## AJ Auto Group
 
-Anafotida, Larnaca district. Finds a car and provides a quote through to receiving the car with plates, including delivery, customs, inspections and registration. The FAQ gives the usual deposit as **15–20%** before bidding or purchase. If the car has not yet been bought, the company states a full refund of the deposit.
+Anafotida, Larnaca district. Finds a car and provides a quote through to receiving the car with plates, including delivery, customs, inspections and registration. The website gives a deposit of **10%** before bidding or purchase. If the car has not yet been bought, the company states a full refund of the deposit.
 
 [Submit a request](https://www.aj-auto-group.com/) · [Order terms](https://www.aj-auto-group.com/faq.html)
 
@@ -44,7 +44,7 @@ Buys cars at Japanese auctions or from dealers and ships them to Limassol. Catal
 
 ## ARG Premium Cars
 
-Aradippou, Larnaca district. Finds cars at Japanese auctions and hands them over with Cypriot plates. The website states a deposit of **€1,000**, payment of **70% after winning the lot**, and the balance three days before the ship arrives. Guideline from auction to handover: **5–6 months**.
+Aradippou, Larnaca district. Finds cars at Japanese auctions and hands them over with Cypriot plates. The website states a deposit of **€1,000**, payment of **70% after winning the lot**, and the balance three days before the ship arrives. Guideline from auction to handover: **4–6 months**.
 
 [Order a car](https://argpremiumcars.com/japan-import)
 

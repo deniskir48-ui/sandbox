@@ -1,0 +1,1323 @@
+# Заказ машины из Японии: условия, цены и контакты по сайтам компаний (DEC-W134). Текст владельца — в src/content/guide/japan-import.md.
+# tile — депозит и срок на плитке; ru_spoken — есть русская версия сайта или русский в контактах.
+checked: "2026-12-23"
+items:
+  a-cars:
+    summary:
+      ru: 'Понятная схема: 10% на старте, 65% после покупки, 25% при получении. До выигрыша лота депозит возвращают целиком.'
+      en: 'A clear plan: 10% to start, 65% after purchase, 25% at handover. The deposit is fully refundable until the lot is won.'
+    tile:
+      deposit:
+        ru: 10%
+        en: 10%
+      term:
+        ru: 3 мес.
+        en: 3 months
+    contact:
+      ru:
+        phone: +357 24 103 643
+        email: info@a.cars
+        address: Larnaca 7060
+      en:
+        phone: +357 24 103 643
+        email: info@a.cars
+        address: Larnaca 7060
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 10% от ожидаемой цены машины
+        en: 10% of the estimated car price
+      refund:
+        ru: 100% в любой момент, пока лот не выигран
+        en: 100% at any time until the lot is won
+      pay:
+        ru: 65% после покупки, 25% при получении на Кипре
+        en: 65% after purchase, 25% on collection in Cyprus
+      term:
+        ru: около 3 месяцев с момента покупки
+        en: about 3 months from purchase
+      insurance:
+        ru: на полную стоимость, от повреждений до угона
+        en: full value, from damage to theft
+  adn-group-stock:
+    summary:
+      ru: 'Редкий случай, когда весь расчёт открыт: на сайте видно каждую строку от цены в Японии до номеров.'
+      en: 'A rare case of a fully open quote: the website shows every line from the price in Japan to the plates.'
+    tile:
+      term:
+        ru: 3,5 мес.
+        en: 3.5 months
+    contact:
+      ru:
+        phone: +357 94 145 377
+        phone2: +357 96 625 371 (Viber)
+        email: sales@adngroup.co.jp
+      en:
+        phone: +357 94 145 377
+        phone2: +357 96 625 371 (Viber)
+        email: sales@adngroup.co.jp
+    ru_spoken: true
+    terms:
+      fee:
+        ru: €1 320 в примере на сайте
+        en: €1,320 in the website’s example
+      pay:
+        ru: половина комиссии до покупки, машина и доставка переводом в Японию, остальное по прибытии
+        en: half the fee before purchase, the car and shipping by transfer to Japan, the rest on arrival
+      term:
+        ru: 3,5 месяца от покупки до прибытия
+        en: 3.5 months from purchase to arrival
+      insurance:
+        ru: входит в стоимость фрахта
+        en: included in the freight
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Машина с номерами
+        - Цена
+        rows:
+        - - Toyota Yaris Cross Z, 2026
+          - €20 739
+        - - Toyota GR86 SZ, 2024
+          - €22 581
+        - - Honda Stepwagon e:HEV, 2026
+          - €26 555
+        - - BMW X3 20d, 2023
+          - €40 669
+        note: Примеры с сайта компании. BMW собран не в Японии, поэтому в цене есть пошлина 10%.
+      en:
+        title: Example prices
+        head:
+        - Car with plates
+        - Price
+        rows:
+        - - Toyota Yaris Cross Z, 2026
+          - €20,739
+        - - Toyota GR86 SZ, 2024
+          - €22,581
+        - - Honda Stepwagon e:HEV, 2026
+          - €26,555
+        - - BMW X3 20d, 2023
+          - €40,669
+        note: Examples from the company’s website. The BMW was built outside Japan, so its price includes 10% duty.
+    notes:
+      ru:
+      - Место на судне ждут от двух недель до полутора месяцев, само плавание занимает около двух.
+      - Коносамент выписывают на ваше имя.
+      en:
+      - Waiting for space on a ship takes from two weeks to a month and a half; the voyage itself is about two months.
+      - The bill of lading is issued in your name.
+  aj-auto-group:
+    summary:
+      ru: Одна цена «ключи в руки» и депозит, который возвращают даже после одобренной ставки, пока машину не купили.
+      en: One keys-in-hand price and a deposit that is refundable even after you approve a bid, until the car is bought.
+    tile:
+      deposit:
+        ru: 10%
+        en: 10%
+    contact:
+      ru:
+        phone: +357 97 699 766
+        email: ajautogroupcy@gmail.com
+        address: Grigori Afxentiou 4, Anafotida 7573
+      en:
+        phone: +357 97 699 766
+        email: ajautogroupcy@gmail.com
+        address: Grigori Afxentiou 4, Anafotida 7573
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 10% от итоговой цены
+        en: 10% of the final price
+      refund:
+        ru: полностью, пока машина не куплена
+        en: in full until the car is bought
+      pay:
+        ru: после покупки доплатить до 50–80%, остаток при выдаче
+        en: top up to 50–80% after purchase, the rest on delivery
+      term:
+        ru: перевозка 4–6 недель, плюс таможня и регистрация
+        en: shipping takes 4–6 weeks, plus customs and registration
+      warranty:
+        ru: от 1 до 5 лет, зависит от машины
+        en: 1 to 5 years, depending on the car
+      insurance:
+        ru: частичные повреждения и полная утрата
+        en: partial damage and total loss
+      incl:
+        ru: машина, доставка, пошлина, НДС, проверки, регистрация
+        en: car, shipping, duty, VAT, inspections, registration
+    notes:
+      ru:
+      - Историю аукционов по номеру кузова проверяют от €15. Пригодится и для машины, которую покупаете с рук.
+      en:
+      - An auction history check by frame number starts from €15. Useful even for a car you buy privately.
+  algys-autos-cyprus:
+    summary:
+      ru: Работает за фиксированную комиссию и на японских, и на британских аукционах.
+      en: Works for a fixed commission at both Japanese and UK auctions.
+    contact:
+      ru:
+        phone: +357 25 335 046
+      en:
+        phone: +357 25 335 046
+    terms:
+      fee:
+        ru: €500 + НДС
+        en: €500 + VAT
+      refund:
+        ru: комиссию вернут, если не нашли машину
+        en: the fee is refunded if no car is secured
+    notes:
+      ru:
+      - 'Комиссия не входит в ориентировочную цену «на ходу»: прибавьте её сами.'
+      - Документы из Японии отправляют курьером за €30.
+      en:
+      - The fee is not included in the estimated on-the-road price, so add it yourself.
+      - Documents are sent from Japan by courier for €30.
+  ar7-traders:
+    summary:
+      ru: Продаёт до порта Лимассола. Таможню и номера оформляете сами.
+      en: Sells to the port of Limassol. You arrange customs and plates yourself.
+    contact:
+      ru:
+        email: ar7tradersinfo@gmail.com
+      en:
+        email: ar7tradersinfo@gmail.com
+    terms:
+      refund:
+        ru: депозит для торгов возвратный
+        en: the auction deposit is refundable
+      pay:
+        ru: переводом в долларах или иенах
+        en: by bank transfer in US dollars or yen
+      insurance:
+        ru: входит в цену CIF, в цену FOB нет
+        en: included in CIF prices, not in FOB
+  arg-premium-cars:
+    summary:
+      ru: Премиальные машины с гарантией 4 года. На часть машин дают рассрочку на год.
+      en: Premium cars with a 4-year warranty. Some cars can be paid for over 12 months.
+    tile:
+      deposit:
+        ru: €1 000
+        en: €1,000
+      term:
+        ru: 4–6 мес.
+        en: 4–6 months
+    contact:
+      ru:
+        phone: +357 94 204 849
+        email: premiumcarscy@gmail.com
+      en:
+        phone: +357 94 204 849
+        email: premiumcarscy@gmail.com
+    terms:
+      deposit:
+        ru: €1 000
+        en: €1,000
+      pay:
+        ru: 70% после выигрыша лота, 30% за три дня до прихода судна
+        en: 70% after winning the lot, 30% three days before the ship arrives
+      term:
+        ru: 4–6 месяцев от аукциона до ключей
+        en: 4–6 months from auction to keys
+      warranty:
+        ru: 4 года на двигатель и коробку
+        en: 4 years on the engine and gearbox
+      incl:
+        ru: доставка, таможня, НДС, регистрация, MOT, SVA и адаптация меню
+        en: shipping, customs, VAT, registration, MOT, SVA and menu localisation
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Машина с номерами
+        - Цена
+        rows:
+        - - Volkswagen Golf, 2023, 27 000 км
+          - €33 000
+        - - Audi Q3 Sportback, 2023
+          - €35 500
+        - - Audi Q7 50 TDI, 2024
+          - €49 000
+        - - BMW X5 xDrive40d, 2026
+          - €77 500
+        note: Предложения с сайта на 23 декабря 2026 года.
+      en:
+        title: Example prices
+        head:
+        - Car with plates
+        - Price
+        rows:
+        - - Volkswagen Golf, 2023, 27,000 km
+          - €33,000
+        - - Audi Q3 Sportback, 2023
+          - €35,500
+        - - Audi Q7 50 TDI, 2024
+          - €49,000
+        - - BMW X5 xDrive40d, 2026
+          - €77,500
+        note: Offers on the website as of 23 December 2026.
+  auto-japan-cyprus:
+    contact:
+      ru:
+        phone: +357 95 950 909
+        email: contact@autojapancyprus.com
+      en:
+        phone: +357 95 950 909
+        email: contact@autojapancyprus.com
+  autocy:
+    summary:
+      ru: Фиксированная плата за сопровождение и гарантия 2 года. Калькулятор показывает все строки до покупки.
+      en: A fixed service fee and a 2-year warranty. The calculator shows every line before you buy.
+    contact:
+      ru:
+        phone: +357 99 635 286
+        email: info@autocy.com
+        address: Ayios Dometios, Nicosia
+        hours: пн–пт 8:00–18:00, сб и вс 9:00–14:00
+      en:
+        phone: +357 99 635 286
+        email: info@autocy.com
+        address: Ayios Dometios, Nicosia
+        hours: Mon–Fri 8:00–18:00, Sat and Sun 9:00–14:00
+    terms:
+      fee:
+        ru: Basic €2 000 + НДС, Premium €2 300 + НДС
+        en: Basic €2,000 + VAT, Premium €2,300 + VAT
+      refund:
+        ru: депозит возвратный
+        en: the deposit is refundable
+      warranty:
+        ru: 2 года с даты выдачи
+        en: 2 years from delivery
+    notes:
+      ru:
+      - В Basic уже есть перевод аукционного листа, выпуск из порта и регистрация. Premium добавляет химчистку и помощь с красивым номером.
+      en:
+      - Basic already includes the auction sheet translation, port clearance and registration. Premium adds valeting and help with a private plate.
+  autoexpert:
+    summary:
+      ru: Подбор с договором и постановкой на учёт. Своя мастерская в Лимассоле.
+      en: Car sourcing with a contract and registration. Has its own workshop in Limassol.
+    contact:
+      ru:
+        phone: +357 97 557 770
+        email: autoexpert.cy@gmail.com
+        address: Giannou Kranidioti 21, Limassol 3110
+        hours: пн–пт 9:00–18:00, сб 9:00–14:00
+      en:
+        phone: +357 97 557 770
+        email: autoexpert.cy@gmail.com
+        address: Giannou Kranidioti 21, Limassol 3110
+        hours: Mon–Fri 9:00–18:00, Sat 9:00–14:00
+    ru_spoken: true
+  automotion:
+    summary:
+      ru: 'Каталог с ценами: видно, что можно заказать, что уже плывёт и что стоит на Кипре.'
+      en: 'A catalogue with prices: you can see what can be ordered, what is on the way and what is in Cyprus.'
+    contact:
+      ru:
+        phone: +357 97 953 803
+        email: info@automotion.cy
+      en:
+        phone: +357 97 953 803
+        email: info@automotion.cy
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Машина
+        - Цена
+        rows:
+        - - Toyota Yaris X, 2024, под заказ
+          - €12 000
+        - - Nissan Note e-Power, 2022, в пути
+          - €11 000
+        - - Nissan Note e-Power, 2023, в пути
+          - €13 500
+        - - Toyota Land Cruiser FJ, 2026, под заказ
+          - €37 500
+        note: Из каталога на 23 декабря 2026 года. Уточните, с номерами ли это цена.
+      en:
+        title: Example prices
+        head:
+        - Car
+        - Price
+        rows:
+        - - Toyota Yaris X, 2024, to order
+          - €12,000
+        - - Nissan Note e-Power, 2022, in transit
+          - €11,000
+        - - Nissan Note e-Power, 2023, in transit
+          - €13,500
+        - - Toyota Land Cruiser FJ, 2026, to order
+          - €37,500
+        note: From the catalogue on 23 December 2026. Check whether the price includes plates.
+  automotive-remarketing-services:
+    summary:
+      ru: Вторую часть платите, когда машину уже можно посмотреть на Кипре.
+      en: You pay the second part once you can see the car in Cyprus.
+    contact:
+      ru:
+        email: sales@autoremarketing.net
+        address: Nicosia 1075
+      en:
+        email: sales@autoremarketing.net
+        address: Nicosia 1075
+    terms:
+      refund:
+        ru: полностью, если машина не соответствует описанию, например по пробегу
+        en: in full if the car does not match the description, for example the mileage
+      pay:
+        ru: остаток после осмотра машины на Кипре
+        en: the balance after you inspect the car in Cyprus
+      term:
+        ru: до 3 месяцев
+        en: up to 3 months
+      warranty:
+        ru: 2 года
+        en: 2 years
+  be-forward:
+    summary:
+      ru: Огромный каталог экспортёра. Номера на Кипре оформляете сами.
+      en: A huge exporter’s catalogue. You arrange registration in Cyprus yourself.
+    terms:
+      refund:
+        ru: 100%, если машины не оказалось в наличии
+        en: 100% if the car turns out to be unavailable
+      insurance:
+        ru: по желанию, выбирайте цену CIF
+        en: optional; choose a CIF price
+  carlife-motors:
+    contact:
+      ru:
+        phone: +357 99 995 452
+      en:
+        phone: +357 99 995 452
+    terms:
+      deposit:
+        ru: 10–20%
+        en: 10–20%
+      refund:
+        ru: по условиям сайта может быть невозвратным
+        en: may be non-refundable under the website’s terms
+    notes:
+      ru:
+      - В правилах сайта все продажи окончательные. Условия возврата депозита попросите прописать в договоре.
+      en:
+      - The website’s terms say all sales are final. Ask for the deposit refund terms in writing.
+  carsjapan-cyprus:
+    summary:
+      ru: 'Честно пишет о задержках: сейчас машины ждут погрузки 4–6 недель.'
+      en: 'Open about delays: cars currently wait 4–6 weeks to be loaded.'
+    tile:
+      deposit:
+        ru: 10%
+        en: 10%
+    contact:
+      ru:
+        phone: +357 94 007 000
+      en:
+        phone: +357 94 007 000
+    terms:
+      deposit:
+        ru: 10%, для редких машин больше
+        en: 10%, more for rare cars
+      refund:
+        ru: полностью по запросу, если машину не нашли
+        en: in full on request if no car is found
+      term:
+        ru: ожидание судна 4–6 недель и около 2,5 месяца в море
+        en: 4–6 weeks waiting for a ship and about 2.5 months at sea
+      insurance:
+        ru: полная
+        en: full
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Машина
+        - Цена
+        rows:
+        - - Toyota Corolla Sport Hybrid, 2023
+          - €21 900
+        - - Toyota Yaris Cross, 2024
+          - €23 500
+        - - Honda Vezel, 2024
+          - €25 300
+        - - Toyota RAV4 Hybrid, 2022
+          - €31 900
+        note: Машины в пути по данным сайта на 23 декабря 2026 года.
+      en:
+        title: Example prices
+        head:
+        - Car
+        - Price
+        rows:
+        - - Toyota Corolla Sport Hybrid, 2023
+          - €21,900
+        - - Toyota Yaris Cross, 2024
+          - €23,500
+        - - Honda Vezel, 2024
+          - €25,300
+        - - Toyota RAV4 Hybrid, 2022
+          - €31,900
+        note: Cars in transit, from the website on 23 December 2026.
+    notes:
+      ru:
+      - Берут вашу машину в зачёт, если ей меньше 12 лет.
+      - Наличными можно внести только депозит.
+      en:
+      - They take your car in part exchange if it is under 12 years old.
+      - Only the deposit can be paid in cash.
+  christis-motors:
+    summary:
+      ru: Цена фиксируется в договоре до покупки. Если подорожает доставка, доплачивает компания.
+      en: The price is fixed in the contract before purchase. If shipping costs rise, the company covers it.
+    tile:
+      deposit:
+        ru: 20%
+        en: 20%
+    contact:
+      ru:
+        phone: +357 99 978 188
+        phone2: +357 99 997 222
+        email: sales@christis.net
+        address: Artemis Complex No. 4, Block A, Office 001, Paphos 8021
+      en:
+        phone: +357 99 978 188
+        phone2: +357 99 997 222
+        email: sales@christis.net
+        address: Artemis Complex No. 4, Block A, Office 001, Paphos 8021
+    terms:
+      deposit:
+        ru: 20%
+        en: 20%
+      refund:
+        ru: полностью, если машину не купили за 30 дней
+        en: in full if the car is not bought within 30 days
+      pay:
+        ru: 50% перед отправкой из Японии, 30% после осмотра на Кипре
+        en: 50% before shipping from Japan, 30% after inspection in Cyprus
+      insurance:
+        ru: есть, франшизу платит компания
+        en: yes, and the company pays the excess
+      incl:
+        ru: машина, страховка, доставка, номера и регистрация
+        en: car, insurance, shipping, plates and registration
+    notes:
+      ru:
+      - 'После подтверждения машины отменить заказ нельзя: деньги не вернут.'
+      - До отправки присылают больше 50 фотографий.
+      en:
+      - Once the car is confirmed, the order cannot be cancelled or refunded.
+      - You get more than 50 photos before shipping.
+  clg-trade:
+    contact:
+      ru:
+        phone: +357 96 445 708
+        email: info@clgtrade.com
+      en:
+        phone: +357 96 445 708
+        email: info@clgtrade.com
+  cyprus-autoservice:
+    summary:
+      ru: Подробно расписывает, что входит в цену. После покупки обслуживает в своём сервисе.
+      en: Spells out exactly what the price includes. Offers servicing in its own garage afterwards.
+    tile:
+      deposit:
+        ru: 10%, от €2 000
+        en: 10%, min. €2,000
+    contact:
+      ru:
+        phone: +357 96 111 153
+        phone2: 7000 3443
+        address: Larnaca 6027
+      en:
+        phone: +357 96 111 153
+        phone2: 7000 3443
+        address: Larnaca 6027
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 10%, минимум €2 000; для машин дороже €50 000 обычно 30%
+        en: 10%, at least €2,000; usually 30% for cars over €50,000
+      refund:
+        ru: если ставка не сыграла, переносят на следующую машину; если передумали вы, не возвращают
+        en: if the bid fails, it moves to the next car; if you change your mind, it is not refunded
+      pay:
+        ru: 50% за 3 рабочих дня после покупки, 40% за неделю до прихода судна
+        en: 50% within 3 working days of purchase, 40% a week before arrival
+      warranty:
+        ru: 2 года на машины с оценкой от 4, которые осмотрели сотрудники
+        en: 2 years for cars graded 4+ and inspected by staff
+      insurance:
+        ru: входит в цену
+        en: included
+      incl:
+        ru: доставка, пошлина, НДС, таможня, регистрация, диагностика
+        en: shipping, duty, VAT, customs, registration, diagnostics
+  daxiauto:
+    summary:
+      ru: Калькулятор показывает цену доставки по размеру машины. За перевозку платите уже на Кипре.
+      en: The calculator shows shipping by car size. You pay for shipping once the car is in Cyprus.
+    contact:
+      ru:
+        phone: +357 97 777 559
+        address: Limassol
+      en:
+        phone: +357 97 777 559
+        address: Limassol
+    ru_spoken: true
+    terms:
+      term:
+        ru: около 4 недель ожидания погрузки, затем море
+        en: about 4 weeks waiting to be loaded, then the voyage
+      pay:
+        ru: машина и сборы в Японии сразу, доставка после прибытия
+        en: the car and Japanese charges up front, shipping on arrival
+    prices:
+      ru:
+        title: Сколько стоит доставка
+        head:
+        - Доставка из Японии
+        - Цена
+        rows:
+        - - 'Малая: March, Note, Yaris'
+          - €1 650
+        - - 'Средняя: Mazda 3, C-HR, BMW 3'
+          - €1 850
+        - - 'Большая: CX-5, BMW X3, RAV4'
+          - €1 990
+        - - Доплата за электромобиль
+          - €450
+        note: По калькулятору компании.
+      en:
+        title: Shipping prices
+        head:
+        - Shipping from Japan
+        - Price
+        rows:
+        - - 'Small: March, Note, Yaris'
+          - €1,650
+        - - 'Medium: Mazda 3, C-HR, BMW 3'
+          - €1,850
+        - - 'Large: CX-5, BMW X3, RAV4'
+          - €1,990
+        - - Electric car surcharge
+          - €450
+        note: From the company’s calculator.
+  desire-auto:
+    summary:
+      ru: Пока машина плывёт, дают свою в аренду со скидкой и без депозита.
+      en: While your car is at sea, they rent you one of theirs at a discount and with no deposit.
+    tile:
+      deposit:
+        ru: 20%
+        en: 20%
+    contact:
+      ru:
+        phone: +357 94 041 144
+        hours: ежедневно 8:30–18:00
+      en:
+        phone: +357 94 041 144
+        hours: daily 8:30–18:00
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 20% от аукционной цены
+        en: 20% of the auction price
+      pay:
+        ru: 'в три этапа: депозит, расходы в Японии, платежи по прибытии и таможня'
+        en: 'in three parts: deposit, costs in Japan, then arrival and customs'
+  dream-car:
+    tile:
+      term:
+        ru: 3 мес.
+        en: 3 months
+    contact:
+      ru:
+        phone: +357 96 872 772
+        email: driveyourdream.cy@gmail.com
+      en:
+        phone: +357 96 872 772
+        email: driveyourdream.cy@gmail.com
+    terms:
+      term:
+        ru: около 3 месяцев, оформление ещё около недели
+        en: about 3 months, plus about a week for paperwork
+    notes:
+      ru:
+      - Машины в наличии отбирают с пробегом до 50 000 км.
+      en:
+      - Stock cars are chosen with under 50,000 km.
+  driveclick:
+    summary:
+      ru: Депозит возвращают по первой просьбе, пока лот не выигран.
+      en: The deposit is returned on request until the lot is won.
+    tile:
+      deposit:
+        ru: 15%
+        en: 15%
+    contact:
+      ru:
+        phone: +357 25 222 707
+        email: sales@driveclick.cy
+      en:
+        phone: +357 25 222 707
+        email: sales@driveclick.cy
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 15% от стоимости машины
+        en: 15% of the car’s cost
+      refund:
+        ru: 100%, пока ставка не сыграла
+        en: 100% until the bid wins
+      insurance:
+        ru: на полную стоимость
+        en: for the full value
+  drivex:
+    contact:
+      ru:
+        phone: +357 96 465 743
+        address: Georgiou Averof 3, Larnaca 6052
+        hours: пн–пт 9:00–18:00, сб 9:00–14:00
+      en:
+        phone: +357 96 465 743
+        address: Georgiou Averof 3, Larnaca 6052
+        hours: Mon–Fri 9:00–18:00, Sat 9:00–14:00
+    terms:
+      warranty:
+        ru: 12 месяцев на двигатель и коробку
+        en: 12 months on the engine and gearbox
+  emodas:
+    tile:
+      deposit:
+        ru: €1 000–1 600
+        en: €1,000–1,600
+    contact:
+      ru:
+        phone: +357 95 959 633
+        email: info@emodas.cy
+        hours: пн–сб 9:00–18:00
+      en:
+        phone: +357 95 959 633
+        email: info@emodas.cy
+        hours: Mon–Sat 9:00–18:00
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: €1 600 на английской версии сайта, €1 000 на русской
+        en: €1,600 on the English site, €1,000 on the Russian one
+    notes:
+      ru:
+      - Размер депозита на сайте указан по-разному. Уточните его до договора.
+      en:
+      - The website gives two different deposit amounts. Check before signing.
+  gph-revline-motors:
+    summary:
+      ru: 'Спортивные и заряженные машины: GR86, M2, Golf R. Цены на сайте уже с номерами.'
+      en: 'Sports and performance cars: GR86, M2, Golf R. Prices on the website include plates.'
+    tile:
+      term:
+        ru: 3–4 мес.
+        en: 3–4 months
+    contact:
+      ru:
+        phone: +357 22 056 817
+        email: contact@revline.cy
+        address: 28th October 21, Agios Ioannis, Nicosia 2611
+      en:
+        phone: +357 22 056 817
+        email: contact@revline.cy
+        address: 28th October 21, Agios Ioannis, Nicosia 2611
+    terms:
+      term:
+        ru: 3–4 месяца
+        en: 3–4 months
+      incl:
+        ru: пошлина, НДС и регистрация
+        en: duty, VAT and registration
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Машина с номерами
+        - От
+        rows:
+        - - Toyota GR86 RZ, механика
+          - €30 000
+        - - Volkswagen Golf R Mk8
+          - €38 000
+        - - Toyota Crown Sport Z
+          - €40 000
+        - - BMW M2 G87
+          - €75 000
+        note: Ориентиры с сайта компании.
+      en:
+        title: Example prices
+        head:
+        - Car with plates
+        - From
+        rows:
+        - - Toyota GR86 RZ, manual
+          - €30,000
+        - - Volkswagen Golf R Mk8
+          - €38,000
+        - - Toyota Crown Sport Z
+          - €40,000
+        - - BMW M2 G87
+          - €75,000
+        note: Guide prices from the company’s website.
+  grand-car-sale:
+    summary:
+      ru: 'Можно в рассрочку: от 30% сразу, остальное до двух лет. Цену фиксируют в договоре.'
+      en: 'Instalments are possible: from 30% up front and the rest over up to two years. The price is fixed in the contract.'
+    tile:
+      term:
+        ru: 3 мес.
+        en: 3 months
+    contact:
+      ru:
+        phone: +357 94 486 811
+        address: Mouttagiaka, Limassol
+        tg: grandcarsale
+      en:
+        phone: +357 94 486 811
+        address: Mouttagiaka, Limassol
+        tg: grandcarsale
+    ru_spoken: true
+    terms:
+      refund:
+        ru: по договору, если машину не нашли в срок
+        en: under the contract, if no car is found in time
+      pay:
+        ru: 'рассрочка: от 30% сразу, до 24 месяцев'
+        en: 'instalments: from 30% down, up to 24 months'
+      term:
+        ru: около 3 месяцев
+        en: about 3 months
+      warranty:
+        ru: 2 года на двигатель и коробку
+        en: 2 years on the engine and gearbox
+      incl:
+        ru: машина, аукцион, доставка, пошлина 10%, НДС 19%, регистрация
+        en: car, auction fee, shipping, 10% duty, 19% VAT, registration
+    prices:
+      ru:
+        title: Примеры цен
+        head:
+        - Пример рассрочки
+        - Сразу
+        - В месяц, 18 мес.
+        rows:
+        - - Mazda 3, 2021
+          - €8 000 (40%)
+          - €870
+        - - Toyota Yaris Cross, 2023
+          - €12 000 (51%)
+          - €790
+        - - Mazda CX-5, 2022
+          - €13 770 (48%)
+          - €1 110
+        note: Сделки, которые компания показывает на сайте.
+      en:
+        title: Example prices
+        head:
+        - Instalment example
+        - Up front
+        - Per month, 18 months
+        rows:
+        - - Mazda 3, 2021
+          - €8,000 (40%)
+          - €870
+        - - Toyota Yaris Cross, 2023
+          - €12,000 (51%)
+          - €790
+        - - Mazda CX-5, 2022
+          - €13,770 (48%)
+          - €1,110
+        note: Deals shown on the company’s website.
+  igetauto:
+    summary:
+      ru: 'Экспортная площадка: привезёт до Лимассола, таможню и номера оформляете сами.'
+      en: 'An export platform: it ships to Limassol, and you arrange customs and plates.'
+    tile:
+      term:
+        ru: 5–8 нед.
+        en: 5–8 weeks
+    contact:
+      ru:
+        email: info@igetauto.com
+      en:
+        email: info@igetauto.com
+    terms:
+      deposit:
+        ru: для машин из каталога не нужен, для аукциона нужен
+        en: not needed for catalogue cars, required for auctions
+      refund:
+        ru: полностью, если лот не выигран
+        en: in full if the lot is not won
+      insurance:
+        ru: по желанию
+        en: optional
+  isellcars:
+    summary:
+      ru: 'Отдельного депозита нет: первый платёж уже по договору, и цена после подписания не меняется.'
+      en: 'There is no separate deposit: the first payment is made under the contract, and the price does not change after signing.'
+    tile:
+      deposit:
+        ru: нет
+        en: none
+    contact:
+      ru:
+        phone: +357 95 967 777
+        address: Agios Tychonas, Limassol
+      en:
+        phone: +357 95 967 777
+        address: Agios Tychonas, Limassol
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: отдельного нет, первый платёж по договору
+        en: none; the first payment is under the contract
+      incl:
+        ru: перевод аукционного листа, доставка, оформление, меню на европейском языке
+        en: auction sheet translation, shipping, paperwork, European menu language
+    notes:
+      ru:
+      - Машины после ДТП (оценка R) не предлагают.
+      en:
+      - They do not offer accident-repaired cars (grade R).
+  japan-motors-cyprus:
+    summary:
+      ru: 'Расписана вся оплата: 20% до торгов, до 70% после покупки, 30% перед выдачей.'
+      en: 'The whole payment plan is clear: 20% before bidding, up to 70% after purchase, 30% before handover.'
+    tile:
+      deposit:
+        ru: 20%
+        en: 20%
+    contact:
+      ru:
+        phone: +357 99 761 076
+      en:
+        phone: +357 99 761 076
+    terms:
+      deposit:
+        ru: 20% от ожидаемой цены
+        en: 20% of the estimated price
+      refund:
+        ru: если лот не выигран, остаётся для следующих торгов по вашему указанию
+        en: if the lot is lost, it is kept for the next auction on your instructions
+      pay:
+        ru: за 48 часов доплатить до 70%, ещё 30% по прибытии
+        en: top up to 70% within 48 hours, the last 30% on arrival
+      warranty:
+        ru: письменная, на основные узлы
+        en: written, on the main components
+      insurance:
+        ru: полная
+        en: full
+  jdm-hq:
+    summary:
+      ru: 'Есть и обычные машины, и редкие японские: в каталоге стоит даже Skyline GT-R.'
+      en: 'Both everyday cars and rare Japanese ones: the catalogue even has a Skyline GT-R.'
+    contact:
+      ru:
+        phone: +357 99 369 000
+        address: Arsakeiou, Strovolos, Nicosia 2045
+        hours: 9:00–19:00
+      en:
+        phone: +357 99 369 000
+        address: Arsakeiou, Strovolos, Nicosia 2045
+        hours: 9:00–19:00
+  kensei-motors-cyprus:
+    contact:
+      ru:
+        phone: +357 99 022 636 (русский, английский)
+        phone2: +357 99 474 864 (греческий, английский)
+        email: info@ksm.cy
+        address: Spyrou Kyprianou 70, Germasogeia, Limassol 4042
+      en:
+        phone: +357 99 022 636 (Russian, English)
+        phone2: +357 99 474 864 (Greek, English)
+        email: info@ksm.cy
+        address: Spyrou Kyprianou 70, Germasogeia, Limassol 4042
+    ru_spoken: true
+  ltn-quality-car-import-cy:
+    contact:
+      ru:
+        phone: +357 96 773 905
+        email: info@ltncarimportcy.com
+        address: Pallouriotissa, Nicosia 1047
+      en:
+        phone: +357 96 773 905
+        email: info@ltncarimportcy.com
+        address: Pallouriotissa, Nicosia 1047
+  marlin:
+    contact:
+      ru:
+        phone: +357 94 065 310
+        address: Ayiou Athanasiou 62, 3rd floor, Limassol
+      en:
+        phone: +357 94 065 310
+        address: Ayiou Athanasiou 62, 3rd floor, Limassol
+    terms:
+      warranty:
+        ru: 12 месяцев на все машины
+        en: 12 months on every car
+  mattheos-ioannou-motors:
+    summary:
+      ru: 'Для тех, кто хочет новую машину: Alphard, Lexus LX и другие версии для японского рынка.'
+      en: 'For those who want a new car: Alphard, Lexus LX and other Japanese-market versions.'
+    tile:
+      term:
+        ru: 4–8 нед.
+        en: 4–8 weeks
+    contact:
+      ru:
+        phone: +357 25 399 100
+        address: Elassonos 2, Kato Polemidia, Limassol 4153
+        hours: пн–пт 8:00–13:00 и 15:00–17:30, сб 9:00–14:00
+      en:
+        phone: +357 25 399 100
+        address: Elassonos 2, Kato Polemidia, Limassol 4153
+        hours: Mon–Fri 8:00–13:00 and 15:00–17:30, Sat 9:00–14:00
+    terms:
+      deposit:
+        ru: нужен, размер при заказе
+        en: required, amount set when ordering
+      term:
+        ru: 4–8 недель от заказа до выдачи
+        en: 4–8 weeks from order to delivery
+      warranty:
+        ru: 24 месяца на двигатель
+        en: 24 months on the engine
+    notes:
+      ru:
+      - Гарантия действует, только если обслуживать машину у двух партнёрских механиков. Электрику она не покрывает.
+      - Для новых гибридов из Японии до 18 июня 2027 года действует квота ЕС. Спросите, не задержит ли она вашу машину.
+      en:
+      - The warranty is valid only if two partner mechanics service the car. It does not cover electrical faults.
+      - An EU quota applies to new hybrids from Japan until 18 June 2027. Ask whether it could delay your car.
+  mintcarz:
+    summary:
+      ru: Одна цена до номеров, но без гарантии, рассрочки и обмена. Компания пишет об этом прямо.
+      en: One price up to plates, but no warranty, financing or part exchange. The company says so openly.
+    contact:
+      ru:
+        phone: +357 99 365 893
+        email: hello@mintcarz.com
+        address: Limassol
+        hours: пн–пт 9:00–19:00, сб 9:00–12:00
+      en:
+        phone: +357 99 365 893
+        email: hello@mintcarz.com
+        address: Limassol
+        hours: Mon–Fri 9:00–19:00, Sat 9:00–12:00
+    terms:
+      refund:
+        ru: условия дают письменно до оплаты
+        en: terms are given in writing before payment
+      warranty:
+        ru: нет
+        en: none
+      incl:
+        ru: машина, доставка, пошлина, НДС, MOT, регистрация и номера
+        en: car, shipping, duty, VAT, MOT, registration and plates
+    notes:
+      ru:
+      - Путь машины можно смотреть по коду.
+      en:
+      - You can track the car with a code.
+  nam-motors:
+    contact:
+      ru:
+        phone: +357 99 621 629
+        phone2: +357 25 574 073
+        email: info@nammotors.com
+        address: 98 Omonias, Limassol 3048
+      en:
+        phone: +357 99 621 629
+        phone2: +357 25 574 073
+        email: info@nammotors.com
+        address: 98 Omonias, Limassol 3048
+  noak:
+    summary:
+      ru: 'Экспортёр: цены на сайте в долларах и без доставки.'
+      en: 'An exporter: prices on the website are in US dollars and exclude shipping.'
+    contact:
+      ru:
+        email: contact@noakjp.com
+      en:
+        email: contact@noakjp.com
+    terms:
+      insurance:
+        ru: входит только в цену CIF
+        en: included only in the CIF price
+  premium-select-cars:
+    summary:
+      ru: Премиальные машины в закрытом контейнере, с переводом аукционного листа и гарантией на год.
+      en: Premium cars shipped in a closed container, with a translated auction sheet and a one-year warranty.
+    tile:
+      deposit:
+        ru: 10%
+        en: 10%
+    contact:
+      ru:
+        phone: +357 97 989 805
+        email: premiumselectcars@gmail.com
+        address: Germasogeia, Limassol 4047
+      en:
+        phone: +357 97 989 805
+        email: premiumselectcars@gmail.com
+        address: Germasogeia, Limassol 4047
+    ru_spoken: true
+    terms:
+      deposit:
+        ru: 10%
+        en: 10%
+      warranty:
+        ru: 1 год
+        en: 1 year
+      incl:
+        ru: растаможка, НДС и кипрские номера
+        en: customs, VAT and Cypriot plates
+    notes:
+      ru:
+      - 'На сайте есть пример: Toyota Land Cruiser 250, 2025 год, €43 700 под ключ.'
+      en:
+      - 'The website gives an example: a 2025 Toyota Land Cruiser 250 for €43,700 all in.'
+  prestyn-motors:
+    summary:
+      ru: 'Два тарифа: дешёвый без гарантии и полный с подготовкой и гарантией на год.'
+      en: 'Two plans: a cheap one with no warranty and a full one with preparation and a one-year warranty.'
+    contact:
+      ru:
+        phone: +357 96 307 227
+        email: info@prestynmotors.com
+        address: Limassol
+      en:
+        phone: +357 96 307 227
+        email: info@prestynmotors.com
+        address: Limassol
+    terms:
+      fee:
+        ru: Standard €700 + НДС, Premium 10% от цены машины + НДС
+        en: Standard €700 + VAT, Premium 10% of the car price + VAT
+      pay:
+        ru: 80% до покупки, 20% после выдачи на Кипре
+        en: 80% before purchase, 20% after delivery in Cyprus
+      refund:
+        ru: полностью, пока машину не купили
+        en: in full until the car is bought
+      warranty:
+        ru: 12 месяцев на двигатель и коробку, только в Premium
+        en: 12 months on the engine and gearbox, Premium only
+      insurance:
+        ru: от порта до Кипра
+        en: from the port to Cyprus
+    notes:
+      ru:
+      - Для машины за €20 000 услуги стоят €833 в Standard и €2 380 в Premium, с НДС.
+      - Если курс иены вырастет до дня покупки, разницу платите вы.
+      en:
+      - For a €20,000 car the service costs €833 in Standard and €2,380 in Premium, including VAT.
+      - If the yen rises before the purchase date, you pay the difference.
+  procar:
+    contact:
+      ru:
+        phone: +357 95 510 010
+        email: procarcy@gmail.com
+        address: Georgiou A' 39, Germasogeia, Limassol 4047
+        hours: пн–пт 10:00–18:00
+      en:
+        phone: +357 95 510 010
+        email: procarcy@gmail.com
+        address: Georgiou A' 39, Germasogeia, Limassol 4047
+        hours: Mon–Fri 10:00–18:00
+  provide-cars:
+    summary:
+      ru: Экспортёр с открытыми правилами. До порта ведёт сам, на Кипре нужен свой оформитель.
+      en: An exporter with open terms. It handles everything to the port; in Cyprus you need your own agent.
+    tile:
+      deposit:
+        ru: 10%
+        en: 10%
+      term:
+        ru: 4–8 нед.
+        en: 4–8 weeks
+    terms:
+      deposit:
+        ru: 10%, для машин дешевле 1 млн иен – 100 000 иен
+        en: 10%, or ¥100,000 for cars under ¥1 million
+      refund:
+        ru: по запросу, минус 5 000 иен за перевод
+        en: on request, minus a ¥5,000 transfer fee
+      term:
+        ru: 4–8 недель до порта
+        en: 4–8 weeks to the port
+    notes:
+      ru:
+      - 'Отказаться от выигранного лота дорого: обычно около 70 000 иен.'
+      en:
+      - 'Cancelling a won lot is costly: usually around ¥70,000.'
+  ptochopoulos-trade:
+    contact:
+      ru:
+        email: ptochopoulosnihon@hotmail.com
+      en:
+        email: ptochopoulosnihon@hotmail.com
+  redline-motorsports:
+    summary:
+      ru: Итоговую цену называют до ставки, выше вашего лимита не торгуются.
+      en: You get the final price before bidding, and they never bid above your limit.
+    tile:
+      term:
+        ru: 12–16 нед.
+        en: 12–16 weeks
+    contact:
+      ru:
+        phone: +357 94 417 201
+        email: alex@redlinemotorsports.eu
+        address: Limassol
+      en:
+        phone: +357 94 417 201
+        email: alex@redlinemotorsports.eu
+        address: Limassol
+    ru_spoken: true
+    terms:
+      pay:
+        ru: депозит до торгов, остаток после покупки
+        en: a deposit before bidding, the balance after purchase
+      term:
+        ru: 12–16 недель от заказа до выдачи
+        en: 12–16 weeks from order to handover
+      insurance:
+        ru: от аукциона до порта Лимассола
+        en: from the auction yard to the port of Limassol
+      incl:
+        ru: таможня, пошлина, НДС, техосмотр, номера, первое ТО
+        en: customs, duty, VAT, inspection, plates, first service
+    notes:
+      ru:
+      - Помогают получить кредит в Bank of Cyprus или Eurobank.
+      en:
+      - They help arrange a loan with Bank of Cyprus or Eurobank.
+  sbt-japan:
+    summary:
+      ru: Крупный экспортёр. Продаёт до порта, остальное оформляете на Кипре.
+      en: A large exporter. It sells to the port; the rest you arrange in Cyprus.
+    contact:
+      ru:
+        phone: +81 80 8821 0314 (WhatsApp)
+        email: csd@sbtjapan.com
+      en:
+        phone: +81 80 8821 0314 (WhatsApp)
+        email: csd@sbtjapan.com
+    terms:
+      pay:
+        ru: цены FOB или CFR, оформление на Кипре отдельно
+        en: FOB or CFR prices; clearance in Cyprus is separate
+  skipdealer:
+    summary:
+      ru: Вы платите японской стороне и таможне напрямую, а сервис помогает за фиксированную сумму.
+      en: You pay the Japanese side and customs directly, and the service helps for a fixed fee.
+    contact:
+      ru:
+        phone: +357 95 167 068
+        email: info@skipdealer.cy
+      en:
+        phone: +357 95 167 068
+        email: info@skipdealer.cy
+    ru_spoken: true
+    terms:
+      fee:
+        ru: Copilot €699, Autopilot €2 499
+        en: Copilot €699, Autopilot €2,499
+      refund:
+        ru: комиссию вернут, пока вы не подтвердили начало работы
+        en: the fee is refunded until you confirm the start in writing
+      warranty:
+        ru: нет, компания не продаёт машину
+        en: none; the company does not sell the car
+    notes:
+      ru:
+      - 'Пример с сайта: BMW 1 Series 2024 года, €17 391 с номерами.'
+      en:
+      - 'An example from the website: a 2024 BMW 1 Series for €17,391 with plates.'
+  suncars:
+    summary:
+      ru: Калькулятор считает машину до номеров. Пока ждёте, можно взять их машину в аренду.
+      en: The calculator works out the price up to plates. While you wait, you can rent one of their cars.
+    terms:
+      fee:
+        ru: €800 в калькуляторе
+        en: €800 in the calculator
+    prices:
+      ru:
+        title: Из чего складывается цена
+        head:
+        - 'Пример: машина за €8 000 на аукционе'
+        - Сумма
+        rows:
+        - - Экспорт и доставка морем
+          - €1 600
+        - - Пошлина 10%
+          - €960
+        - - НДС 19%
+          - €2 006
+        - - Регистрация и номера
+          - €400
+        - - Подбор и оформление
+          - €800
+        - - Итого с номерами
+          - €13 078–14 730
+        note: Калькулятор на сайте компании, хэтчбек.
+      en:
+        title: What the price is made of
+        head:
+        - 'Example: a car at €8,000 at auction'
+        - Amount
+        rows:
+        - - Export and sea shipping
+          - €1,600
+        - - Duty 10%
+          - €960
+        - - VAT 19%
+          - €2,006
+        - - Registration and plates
+          - €400
+        - - Sourcing and paperwork
+          - €800
+        - - Total with plates
+          - €13,078–14,730
+        note: The calculator on the company’s website, for a hatchback.
+  sv-car-studio:
+    tile:
+      term:
+        ru: 3–4 мес.
+        en: 3–4 months
+    contact:
+      ru:
+        phone: +357 96 801 022
+        address: Athinon Avenue 34, Nearchos Court, Shop 1, Paphos 8035
+        hours: ежедневно 9:00–20:00
+      en:
+        phone: +357 96 801 022
+        address: Athinon Avenue 34, Nearchos Court, Shop 1, Paphos 8035
+        hours: daily 9:00–20:00
+    ru_spoken: true
+    terms:
+      term:
+        ru: 3–4 месяца
+        en: 3–4 months
+    notes:
+      ru:
+      - Проверка одной машины на Кипре стоит от €50, поиск по всему острову до €500.
+      en:
+      - Checking one car in Cyprus starts from €50; a search across the island costs up to €500.
