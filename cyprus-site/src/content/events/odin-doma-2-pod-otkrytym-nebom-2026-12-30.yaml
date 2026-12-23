@@ -3,6 +3,7 @@
 # Проверка в таблице: 22.12 · Вторичный · cyprusnow.app
 # Замечание редактора: Базовая цена Starlit Screens. Язык и тариф конкретного сеанса проверьте при покупке.
 title: "«Один дома 2» под открытым небом"
+language: "английский, греческие субтитры"
 status: published
 type: cinema
 priority: 1
@@ -12,7 +13,7 @@ city: "Айя-Напа"
 venue: "марина, Starlit Screens"
 summary: "На этот раз Кевин встречает праздники в Нью-Йорке. Последний сеанс года в марине."
 price: "Обычно €12, до 12 лет €8"
-ticket_url: "https://cyprusnow.app/event/dennis-the-menace-2026-12-28"
+ticket_url: "https://starlitscreens.com/"
 sources:
   - title: "Источник из таблицы афиши"
     url: "https://cyprusnow.app/event/dennis-the-menace-2026-12-28"

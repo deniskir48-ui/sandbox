@@ -110,7 +110,9 @@
     .ch[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; } .cnt { color: var(--muted); margin: 14px 0 0; }
     .more { min-height: 42px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--text); background: transparent; color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .more[hidden] { display: none; }
     .past { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .past a { color: var(--patina); text-underline-offset: 3px; } .body .evl.nx { padding: 0; } .evl.nx li { margin: 0; }
-    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--line); } .prog summary::-webkit-details-marker { display: none; }
+    .prog summary::after { content: '+'; font: 500 1.5rem/1 var(--body); color: var(--copper); } .pday[open] summary::after { content: '–'; } .prog summary:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 0; } .pday[open] { margin-bottom: 14px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
     .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
     .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"Christmas Classic Car Parade","startDate":"2026-12-29T18:30:00+02:00","endDate":"2026-12-29","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"28 October Square","address":{"@type":"PostalAddress","addressLocality":"Paphos","addressCountry":"CY"}},"description":"A line of decorated cars sets off from the square, past the Medieval Castle and through the city streets.","url":"https://citycompas.com/en/cyprus/afisha/parad-rozhdestvenskih-retroavtomobiley-2026-12-29/","image":["https://citycompas.com/cyprus/afisha/og.png"]}]</script>
@@ -129,10 +131,10 @@
     <p class="meta">Festival</p>
     
     <div class="body">
-      <p>A line of decorated cars sets off from the square, past the Medieval Castle and through the city streets.</p>
+      <p class="lead">Antique cars in festive décor drive past the Medieval Castle and through central Paphos.</p>
       <ul class="facts"><li><b>When</b><span>Tuesday, 29 December 2026, 18:30</span></li><li><b>Where</b><span>Paphos, 28 October Square</span></li><li><b>Details</b><span><a href="https://www.cyprus-mail.com/2026/12/05/festive-events-in-paphos-love-bus-classic-cars-and-a-santa-run" target="_blank" rel="noopener">cyprus-mail.com ↗</a></span></li></ul>
       <p class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Paphos%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a><a href="/en/cyprus/afisha/">All main events</a></p>
-      
+      <h2 class="evg">Good to know</h2><ul class="tips"><li>It starts at 18:30 from 28th October Square, the best place to see the cars up close.</li><li>The free <a href="/en/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/">Love Bus</a> leaves from the square every half hour that evening.</li></ul>
       <h2 class="evg">More at 28 October Square</h2><ul class="evl nx"><li><a href="/en/cyprus/afisha/love-bus-2026-12-27/"><small>until 27 December 2026</small><b>Love Bus</b></a></li><li><a href="/en/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/"><small>28 December 2026 – 3 January 2027</small><b>Paphos by night on the red Love Bus</b></a></li></ul>
       
     </div>

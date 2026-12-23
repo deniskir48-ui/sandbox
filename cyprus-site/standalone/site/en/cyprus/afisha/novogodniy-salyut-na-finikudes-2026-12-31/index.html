@@ -110,7 +110,9 @@
     .ch[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; } .cnt { color: var(--muted); margin: 14px 0 0; }
     .more { min-height: 42px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--text); background: transparent; color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .more[hidden] { display: none; }
     .past { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .past a { color: var(--patina); text-underline-offset: 3px; } .body .evl.nx { padding: 0; } .evl.nx li { margin: 0; }
-    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--line); } .prog summary::-webkit-details-marker { display: none; }
+    .prog summary::after { content: '+'; font: 500 1.5rem/1 var(--body); color: var(--copper); } .pday[open] summary::after { content: '–'; } .prog summary:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 0; } .pday[open] { margin-bottom: 14px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
     .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
     .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"New Year’s fireworks at Finikoudes","startDate":"2026-12-31T23:00:00+02:00","endDate":"2026-12-31T01:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Finikoudes promenade","address":{"@type":"PostalAddress","addressLocality":"Larnaca","addressCountry":"CY"}},"description":"The DJ starts at 23:00. At midnight fireworks go off over the sea, followed by another hour of dancing.","url":"https://citycompas.com/en/cyprus/afisha/novogodniy-salyut-na-finikudes-2026-12-31/","image":["https://citycompas.com/cyprus/afisha/og.png"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR","url":"https://larnakaregion.com/en/event-detail/-nye-celebration-2026-larnaka-city"}}]</script>
@@ -129,10 +131,11 @@
     <p class="meta">Festival</p>
     
     <div class="body">
-      <p>The DJ starts at 23:00. At midnight fireworks go off over the sea, followed by another hour of dancing.</p>
+      <p class="lead">The city’s New Year on the palm tree promenade: a DJ, fireworks over the sea and dancing.</p>
       <ul class="facts"><li><b>When</b><span>Thursday, 31 December 2026, 23:00–01:00</span></li><li><b>Where</b><span>Larnaca, Finikoudes promenade</span></li><li><b>Price</b><span>Free</span></li><li><b>Details</b><span><a href="https://larnakaregion.com/en/event-detail/-nye-celebration-2026-larnaka-city" target="_blank" rel="noopener">larnakaregion.com ↗</a></span></li></ul>
       <p class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Larnaca%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a><a href="/en/cyprus/afisha/">All main events</a></p>
-      
+      <section class="prog" id="prog"><h2 class="evg">Programme</h2><details class="pday" data-d="2026-12-31" open><summary><h3>Thursday 31 December</h3></summary><table><tbody><tr><th scope="row">23:00</th><td>DJ</td></tr><tr><th scope="row">00:00</th><td>Fireworks</td></tr><tr><th scope="row">00:00–01:00</th><td>Dancing</td></tr></tbody></table></details></section>
+      <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Nicosia'}),p=document.getElementById('prog'),n=0;p.querySelectorAll('.pday').forEach(function(x){x.hidden=x.dataset.d<t;if(!x.hidden){n++;x.open=n<3||p.querySelectorAll('.pday').length<5}});p.hidden=!n})()</script><h2 class="evg">Good to know</h2><ul class="tips"><li>Admission is free and no tickets are needed.</li><li>As of 23 December we have found no road closure notices.</li></ul>
       
       
     </div>

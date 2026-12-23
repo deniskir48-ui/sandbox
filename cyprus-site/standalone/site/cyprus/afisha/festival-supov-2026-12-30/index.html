@@ -105,7 +105,9 @@
     .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; }
     .body .evl { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); } .evl li { border-bottom: 1px solid var(--line); margin: 0; }
     .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); }
-    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--line); } .prog summary::-webkit-details-marker { display: none; }
+    .prog summary::after { content: '+'; font: 500 1.5rem/1 var(--body); color: var(--copper); } .pday[open] summary::after { content: '–'; } .prog summary:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 0; } .pday[open] { margin-bottom: 14px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
     .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
     .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"Фестиваль супов","startDate":"2026-12-30T18:30:00+02:00","endDate":"2026-12-30","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"площадь Апостолоса Лукаса, район Ларнаки","address":{"@type":"PostalAddress","addressLocality":"Арадиппу","addressCountry":"CY"}},"description":"В центре Арадиппу пройдёт уличный гастрономический праздник Soup Fest.","url":"https://citycompas.com/cyprus/afisha/festival-supov-2026-12-30/","image":["https://citycompas.com/cyprus/christmas/og.png"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Рождество на Кипре","item":"https://citycompas.com/cyprus/christmas/"},{"@type":"ListItem","position":2,"name":"Фестиваль супов","item":"https://citycompas.com/cyprus/afisha/festival-supov-2026-12-30/"}]}]</script>
@@ -124,10 +126,11 @@
     <p class="meta">Праздник</p>
     
     <div class="body">
-      <p>В центре Арадиппу пройдёт уличный гастрономический праздник Soup Fest.</p>
-      <ul class="facts"><li><b>Когда</b><span>30 декабря, среда, 18:30</span></li><li><b>Где</b><span>Арадиппу · площадь Апостолоса Лукаса, район Ларнаки</span></li><li><b>Подробнее</b><span><a href="https://cyprusnow.app/event/soup-fest-2026-12-30" target="_blank" rel="noopener">cyprusnow.app ↗</a></span></li></ul>
+      <p class="lead">Кипрская трахана, тыквенный суп, борщ и авторский суп шефа Ставриса Георгиу из MasterChef. Рядом ярмарка с глинтвейном и эгногом.</p>
+      <ul class="facts"><li><b>Когда</b><span>30 декабря, среда, 18:30</span></li><li><b>Где</b><span>Арадиппу · площадь Апостолоса Лукаса, район Ларнаки</span></li><li><b>Подробнее</b><span><a href="https://aradippou.org.cy/el/event/soup-fest/" target="_blank" rel="noopener">aradippou.org.cy ↗</a></span></li></ul>
       <p class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Aradippou%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a><a href="/cyprus/christmas/#e-festival-supov-2026-12-30">Все события: Рождество на Кипре</a></p>
-      
+      <section class="prog" id="prog"><h2 class="evg">Программа по дням</h2><details class="pday" data-d="2026-12-30" open><summary><h3>Среда, 30 декабря</h3></summary><table><tbody><tr><th scope="row">18:30–19:15</th><td>Детская мастерская «Фартук маленького шефа»</td></tr><tr><th scope="row">19:30–20:15</th><td>Детская мастерская, вторая группа</td></tr></tbody></table></details></section>
+      <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Nicosia'}),p=document.getElementById('prog'),n=0;p.querySelectorAll('.pday').forEach(function(x){x.hidden=x.dataset.d<t;if(!x.hidden){n++;x.open=n<3||p.querySelectorAll('.pday').length<5}});p.hidden=!n})()</script><h2 class="evg">Полезно знать</h2><ul class="tips"><li>Приходите к началу: афиши обещают праздник до 20:30, календарь муниципалитета – до 22:00.</li><li>На детскую мастерскую нужна запись: 99 963938, мест мало.</li></ul>
       
       
     </div>

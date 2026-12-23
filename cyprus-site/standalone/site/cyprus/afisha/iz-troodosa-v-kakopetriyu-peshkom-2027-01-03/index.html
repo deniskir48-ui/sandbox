@@ -105,7 +105,9 @@
     .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; }
     .body .evl { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); } .evl li { border-bottom: 1px solid var(--line); margin: 0; }
     .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); }
-    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; border-bottom: 1px solid var(--line); } .prog summary::-webkit-details-marker { display: none; }
+    .prog summary::after { content: '+'; font: 500 1.5rem/1 var(--body); color: var(--copper); } .pday[open] summary::after { content: '–'; } .prog summary:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 0; } .pday[open] { margin-bottom: 14px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
     .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
     .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }</style>
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"Поход вдоль реки Каркотис","startDate":"2027-01-03T10:45:00+02:00","endDate":"2027-01-03T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"сбор у церкви Святого Николая","address":{"@type":"PostalAddress","addressLocality":"Какопетрия","addressCountry":"CY"}},"description":"Маршрут 8,7 км вдоль реки Каркотис и мимо старых рудников. Телефон организатора: 99 412298.","url":"https://citycompas.com/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/","image":["https://citycompas.com/cyprus/christmas/og.png"]},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Рождество на Кипре","item":"https://citycompas.com/cyprus/christmas/"},{"@type":"ListItem","position":2,"name":"Поход вдоль реки Каркотис","item":"https://citycompas.com/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/"}]}]</script>
@@ -124,10 +126,10 @@
     <p class="meta">Праздник</p>
     
     <div class="body">
-      <p>Маршрут 8,7 км вдоль реки Каркотис и мимо старых рудников. Телефон организатора: 99 412298.</p>
+      <p class="lead">Поход на четыре часа вдоль реки, мимо старых рудников Какопетрии. Маршрут 8,7 км.</p>
       <ul class="facts"><li><b>Когда</b><span>3 января 2027, воскресенье, 10:45–15:00</span></li><li><b>Где</b><span>Какопетрия · сбор у церкви Святого Николая</span></li><li><b>Подробнее</b><span><a href="https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=28" target="_blank" rel="noopener">kakopetriaxmasvillage.com ↗</a></span></li></ul>
       <p class="acts"><a href="https://www.google.com/maps/search/?api=1&query=Kakopetria%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a><a href="/cyprus/christmas/#e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03">Все события: Рождество на Кипре</a></p>
-      
+      <h2 class="evg">Полезно знать</h2><ul class="tips"><li>Сбор в 10:45 у церкви Святого Николая.</li><li>Уточнить детали: Саввас Илиадис, 99 412298.</li><li>Маршрут изменили 22 декабря: раньше планировали идти из Троодоса.</li><li>После похода в <a href="/cyprus/afisha/christmas-village-kakopetriya-2026-11-21/">деревне</a> живая музыка с 15:30 до 18:00.</li></ul>
       
       
     </div>

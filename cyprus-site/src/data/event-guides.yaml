@@ -74,6 +74,151 @@ items:
       - t: '16:30'
         ru: 'Живая музыка: Андреас Милиотис'
         en: 'Live music: Andreas Miliotis'
+      '2026-12-28':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–17:00
+        ru: Глина и поделки, перерыв 13:00–14:00
+        en: Clay and crafts, break 13:00–14:00
+      - t: 12:00–18:00
+        ru: Рождественские сладости, маски эльфов, перерыв 14:00–15:00
+        en: Christmas sweets, elf masks, break 14:00–15:00
+      - t: '16:00'
+        ru: Ансамбль саксофонов Mirabillis
+        en: Mirabillis saxophone ensemble
+      - t: '17:00'
+        ru: 'Живая музыка: Мария Хараламбус'
+        en: 'Live music: Maria Charalambous'
+      '2026-12-29':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–17:00
+        ru: Глина и поделки, перерыв 13:00–14:00
+        en: Clay and crafts, break 13:00–14:00
+      - t: 12:00–18:00
+        ru: Сладости, театральная мастерская сказок, перерыв 14:00–15:00
+        en: Sweets, folk tales theatre workshop, break 14:00–15:00
+      - t: '17:00'
+        ru: Оркестр Строволоса
+        en: Strovolos Municipal Band
+      - t: '18:00'
+        ru: Приезд Санты с эльфами и подарками
+        en: Santa arrives with elves and gifts
+      '2026-12-30':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–17:00
+        ru: Глина и поделки, перерыв 13:00–14:00
+        en: Clay and crafts, break 13:00–14:00
+      - t: 12:00–18:00
+        ru: Открытки, инструменты из тростника, перерыв 14:00–15:00
+        en: Cards, reed instruments, break 14:00–15:00
+      - t: '16:30'
+        ru: 'Ретромузыка: Antzoulino и Tetris Band'
+        en: 'Retro music: Antzoulino & Tetris Band'
+      '2026-12-31':
+      - t: 10:30–18:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–18:00
+        ru: Праздничные раскраски
+        en: Christmas colouring
+      - t: 12:00–18:00
+        ru: Открытки, инструменты из тростника, перерыв 14:00–15:00
+        en: Cards, reed instruments, break 14:00–15:00
+      - t: '16:00'
+        ru: Санта разносит подарки по домам, по записи
+        en: Santa delivers presents door to door, booking required
+      '2027-01-01':
+      - t: 12:00–19:00
+        ru: Кино и раскраски, квест-комната с 12:30
+        en: Cinema and colouring, escape room from 12:30
+      - t: 15:00–18:00
+        ru: Глинтвейн
+        en: Mulled wine workshop
+      - t: 16:00–19:00
+        ru: Как делают зиванию
+        en: How zivania is made
+      - t: '17:00'
+        ru: Новогодние песнопения
+        en: New Year carols
+      - t: '17:30'
+        ru: Разрезают василопиту
+        en: Cutting the vasilopita
+      '2027-01-02':
+      - t: 10:30–19:00
+        ru: Квест-комната, кино с 13:00
+        en: Escape room, cinema from 13:00
+      - t: 11:00–17:00
+        ru: Шахматы, перерыв 13:00–14:00
+        en: Chess, break 13:00–14:00
+      - t: '12:00'
+        ru: Детский спектакль «Подарки Рождества»
+        en: Children’s play “The Gifts of Christmas”
+      - t: 12:00–18:00
+        ru: Поделки, ткань, движение, перерыв 14:00–15:00
+        en: Crafts, fabrics, movement, break 14:00–15:00
+      - t: '17:00'
+        ru: Музыкальное шоу La Familia
+        en: La Familia live show
+      '2027-01-03':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: '12:00'
+        ru: Театр теней «Рождество ворчуна»
+        en: Shadow theatre “The Grump’s Christmas”
+      - t: 12:00–18:00
+        ru: Сумки, поделки, движение, перерыв 14:00–15:00
+        en: Bags, crafts, movement, break 14:00–15:00
+      - t: 14:00–18:00
+        ru: Куклы для театра теней, ещё в 10:30
+        en: Shadow puppets, also at 10:30
+      - t: '16:30'
+        ru: 'Живая музыка: Марина Константину и Хараламбос Александру'
+        en: 'Live music: Marina Konstantinou & Charalambos Alexandrou'
+      '2027-01-04':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–17:00
+        ru: Рождественские поделки, перерыв 13:00–14:00
+        en: Christmas crafts, break 13:00–14:00
+      - t: 12:00–18:00
+        ru: Рождественские сладости, перерыв 14:00–15:00
+        en: Christmas sweets, break 14:00–15:00
+      - t: '17:00'
+        ru: 'Живая музыка: Kalwduo'
+        en: 'Live music: Kalwduo'
+      '2027-01-05':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–17:00
+        ru: Инструменты из тростника, перерыв 13:00–14:00
+        en: Reed instruments, break 13:00–14:00
+      - t: 12:00–18:00
+        ru: Маски эльфов, линогравюра, перерыв 14:00–15:00
+        en: Elf masks, linocut, break 14:00–15:00
+      - t: '16:30'
+        ru: 'Живая музыка: Voice n Keys'
+        en: 'Live music: Voice n Keys'
+      '2027-01-06':
+      - t: 10:30–19:00
+        ru: Кино и квест-комната
+        en: Cinema and escape room
+      - t: 11:00–14:00
+        ru: Сказка с эльфом Санты
+        en: A story with Santa’s elf
+      - t: 12:00–18:00
+        ru: Линогравюра и поделки, перерыв 14:00–15:00
+        en: Linocut and crafts, break 14:00–15:00
+      - t: '16:30'
+        ru: 'Закрытие деревни: концерт и лукумадес'
+        en: Closing party with live music and loukoumades
     notes:
       ru:
       - Мастерские проходят в «Мастерской эльфов» на площади.
@@ -164,6 +309,169 @@ items:
       - t: 17:00–18:30
         ru: Маринос Стефану с группой
         en: Marinos Stefanou and his band
+      '2026-12-28':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:30–13:30
+        ru: Печенье из виноградного сиропа
+        en: Grape-syrup biscuits
+      - t: 14:00–18:00
+        ru: Открытки до 17:00, игры «Миссия эльфов»
+        en: Cards until 17:00, “The Elves’ Mission” games
+      - t: 16:00–18:00
+        ru: Игра «Тайна мешка Санты»
+        en: “The Mystery of Santa’s Sack” game
+      - t: 17:00–18:30
+        ru: 'Концерт: Рафаэла Хараламбус и Йоргос Симеонидис'
+        en: 'Concert: Rafaela Charalambous & Giorgos Symeonidis'
+      '2026-12-29':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:30–13:30
+        ru: Делаем трахану
+        en: Making trahanas
+      - t: 14:00–17:00
+        ru: Рождественские открытки
+        en: Christmas cards
+      - t: 14:30–16:00
+        ru: 'Фортепиано: Саввас Игнатиу'
+        en: 'Piano: Savvas Ignatiou'
+      - t: 17:00–18:30
+        ru: Концерт Swing it Back
+        en: 'Concert: Swing it Back'
+      '2026-12-30':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:30–13:30
+        ru: Делаем халлуми
+        en: Making halloumi
+      - t: 14:00–16:00
+        ru: Рождественские венки для детей
+        en: Christmas wreaths for children
+      - t: 15:00–17:00
+        ru: Византийская иконопись
+        en: Byzantine icon painting
+      - t: 16:00–17:30
+        ru: Концерт ансамбля Dias
+        en: 'Concert: Dias Music Ensemble'
+      '2026-12-31':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:30–13:30
+        ru: Палузе и судзукос
+        en: Palouzes and soutzoukos
+      - t: 12:00–14:00
+        ru: Мультфильм и фото с пингвином Пико
+        en: Film and photos with Pico the Penguin
+      - t: 15:00–19:00
+        ru: Травы Кипра
+        en: Cypriot herbs
+      - t: 17:00–18:30
+        ru: 'Джаз и свинг: Христос Телевандос'
+        en: 'Jazz and swing: Christos Televandos'
+      '2027-01-01':
+      - t: 15:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 15:00–16:30
+        ru: Рождественское печенье
+        en: Christmas biscuits
+      - t: 15:00–17:00
+        ru: Астрономия и мифология
+        en: Astronomy and mythology
+      - t: 16:00–18:00
+        ru: Ткачество
+        en: Weaving
+      - t: 17:00–18:30
+        ru: 'Новогодний джаз: Христос Телевандос'
+        en: 'New Year jazz: Christos Televandos'
+      '2027-01-02':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:00–13:00
+        ru: Снежный шар своими руками
+        en: Make a snow globe
+      - t: 11:30–13:30
+        ru: Печём катимерья
+        en: Baking katimeria
+      - t: 14:00–16:00
+        ru: Рождественский фонарик
+        en: Christmas lantern
+      - t: 16:00–18:00
+        ru: Мультфильм и фото с Гринчем
+        en: Film and photos with the Grinch
+      - t: 17:30–18:30
+        ru: Рождественские песни
+        en: Christmas carols
+      '2027-01-03':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:00–14:00
+        ru: Командные игры и акварель с эльфом
+        en: Team games and watercolours with an elf
+      - t: 11:30–13:30
+        ru: Печём хлеб
+        en: Bread-making
+      - t: 12:00–14:00
+        ru: Встреча с Соником
+        en: Meet Sonic
+      - t: 15:00–17:00
+        ru: Византийская иконопись
+        en: Byzantine icon painting
+      - t: 17:00–18:30
+        ru: 'Концерт: Марилена Хараламбус'
+        en: 'Concert: Marilena Charalambous'
+      '2027-01-04':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:30–13:30
+        ru: Делаем трахану
+        en: Making trahanas
+      - t: 15:00–17:00
+        ru: Ткачество, бумажные цветы
+        en: Weaving, paper flowers
+      - t: 16:00–17:30
+        ru: 'Концерт: Александра Зинонос и Элиас Кутлис'
+        en: 'Concert: Alexandra Zinonos & Elias Koutlis'
+      '2027-01-05':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:00–13:00
+        ru: Ткачество
+        en: Weaving
+      - t: 11:30–13:30
+        ru: Печенье из виноградного сиропа
+        en: Grape-syrup biscuits
+      - t: 14:00–17:00
+        ru: Рождественские открытки
+        en: Christmas cards
+      - t: 17:00–18:30
+        ru: Концерт Swing it Back
+        en: 'Concert: Swing it Back'
+      '2027-01-06':
+      - t: 11:00–20:00
+        ru: Мини-поезд
+        en: Miniature train
+      - t: 11:00–13:00
+        ru: Печать чернилами
+        en: Ink printing
+      - t: 11:30–13:30
+        ru: Курабьедес и меломакарона
+        en: Kourabiedes and melomakarona
+      - t: 13:00–17:00
+        ru: Ткачество
+        en: Weaving
+      - t: 17:00–18:30
+        ru: 'Вокал и фортепиано: Каталина и Алекс'
+        en: 'Vocals and piano: Catalina & Alex'
     notes:
       ru:
       - 'Санта и искусственный снег в программе каждый день без точного времени: «в течение дня».'
@@ -251,6 +559,178 @@ items:
       - t: 19:00–21:30
         ru: 'Живая музыка: Панос Кумасис и Димитрис Пасхалис'
         en: 'Live music: Panos Koumasis and Dimitris Paschalis'
+      '2026-12-28':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–17:00
+        ru: Фигурки для театра теней, печенье с местными хозяйками
+        en: Shadow puppets, baking with local women
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 17:15–18:15
+        ru: Театр теней «Карагиозис-певец»
+        en: Shadow theatre “Karagiozis the Singer”
+      - t: 18:30–19:30
+        ru: Танцы Греции, Польши, Венгрии и Румынии
+        en: Dances from Greece, Poland, Hungary and Romania
+      - t: '20:00'
+        ru: 'Старые лаико: Ирини Пелагиа с группой'
+        en: 'Classic laiko songs: Irini Pelagia and band'
+      '2026-12-29':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–17:00
+        ru: Варим клубничное варенье
+        en: Strawberry jam workshop
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 16:00–17:00
+        ru: Театральная мастерская для детей, по записи
+        en: Children’s theatre workshop, booking required
+      - t: 17:00–18:30
+        ru: Поиск клубничного клада
+        en: Strawberry treasure hunt
+      - t: 19:00–21:30
+        ru: 'Народная музыка: Antamoman'
+        en: 'Folk music: Antamoman'
+      '2026-12-30':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–16:00
+        ru: Детский мюзикл «Червячок и маленький барабанщик»
+        en: Children’s musical “The Worm and the Little Drummer Boy”
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 16:00–18:00
+        ru: Санта
+        en: Santa
+      - t: 18:00–18:20
+        ru: Огненное шоу
+        en: Fire show
+      - t: 19:00–21:30
+        ru: 'Рок и энтехно: Христофорос Христофи и Encarnita'
+        en: 'Rock and entechno: Christoforos Christofi & Encarnita'
+      - t: '21:30'
+        ru: Лукас Йоркас в Mouseio Cafe
+        en: Loukas Yiorkas at Mouseio Cafe
+      '2026-12-31':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 14:30–15:30
+        ru: Театральные игры для детей
+        en: Theatre games for children
+      - t: 14:30–18:30
+        ru: Выставка про Пиноккио, мастерские
+        en: Pinocchio exhibition, workshops
+      - t: 15:30–18:30
+        ru: Проводы года с DJ Puffy
+        en: New Year’s Eve party with DJ Puffy
+      - t: 16:00–18:00
+        ru: Санта
+        en: Santa
+      '2027-01-01':
+      - t: '18:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 18:30–20:30
+        ru: Мастерские
+        en: Workshops
+      - t: 18:30–21:30
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 18:30–21:30
+        ru: 'Новогоднее застолье: живая музыка и мезе'
+        en: New Year’s feast with live music and meze
+      '2027-01-02':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–17:00
+        ru: Палузе с клубникой, фигурки для театра теней
+        en: Palouze with strawberries, shadow puppets
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 16:00–17:30
+        ru: Концерт Gaba Project
+        en: 'Concert: Gaba Project'
+      - t: 17:30–18:30
+        ru: Театр теней «Необычный Новый год»
+        en: Shadow theatre “A New Year’s Day Like No Other”
+      - t: 19:00–21:30
+        ru: Музыка Кипра и Крита
+        en: Music of Cyprus and Crete
+      '2027-01-03':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 14:30–16:30
+        ru: 'Свинг: Христос Телевандос; шахматы'
+        en: 'Swing: Christos Televandos; chess'
+      - t: 14:30–17:00
+        ru: Экскурсия на клубничную плантацию, по записи
+        en: Strawberry plantation tour, booking required
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 19:00–21:30
+        ru: Ребетико и лаико
+        en: Rembetiko and laiko songs
+      '2027-01-04':
+      - t: '14:30'
+        ru: Открывается ярмарка, саксофон с 15:00 до 17:30
+        en: Market opens, saxophone 15:00–17:30
+      - t: 15:00–19:00
+        ru: 'Мастерские: глина, дерево, поделки из шишек'
+        en: 'Workshops: clay, wood, pinecone crafts'
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 17:30–18:30
+        ru: Рисование песком и танец
+        en: Sand art and dance show
+      - t: 19:00–21:30
+        ru: 'Рок-концерт: Христос Вракас и Томас Георгиу'
+        en: 'Rock concert: Christos Vrakas & Thomas Georgiou'
+      '2027-01-05':
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–19:00
+        ru: Мастерские
+        en: Workshops
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 17:15–18:15
+        ru: Театр теней «Крещение в хижине Карагиозиса»
+        en: Shadow theatre “Epiphany in Karagiozis’ Hut”
+      - t: 19:00–21:30
+        ru: Ребетико и народные песни, танцы
+        en: Rembetika, folk songs and dancing
+      '2027-01-06':
+      - t: 10:00–17:00
+        ru: Лукумадес к празднику Крещения
+        en: Loukoumades for Epiphany
+      - t: '14:30'
+        ru: Открывается ярмарка
+        en: Market opens
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 16:30–19:00
+        ru: 'Джаз и песни из мюзиклов: Cats with Ties'
+        en: 'Jazz and musicals: Cats with Ties'
+      - t: '19:30'
+        ru: 'Финальный концерт: Саввас Хрисостому'
+        en: 'Grand finale concert: Savvas Chrisostomou'
     notes:
       ru:
       - 'На мастерские 25 декабря нужна запись: 23 811000.'
@@ -320,6 +800,88 @@ items:
       - t: '19:00'
         ru: Бинго в школе
         en: Bingo at the school
+      '2026-12-28':
+      - t: 11:00–17:00
+        ru: Сказки по ролям, вязаные украшения, брелоки, перерыв 13:00–15:00
+        en: Role-play fairy tales, knitted ornaments, keychains, break 13:00–15:00
+      - t: '17:00'
+        ru: 'Живая музыка: Андреас, Нефели и Христина Цолаки'
+        en: 'Live music: Andreas, Nefeli and Christina Tsolaki'
+      '2026-12-29':
+      - t: 11:00–17:00
+        ru: Конфеты на фабрике роз, рисование, поделки, перерыв 13:00–15:00
+        en: Chocolates at the Rose Factory, painting, crafts, break 13:00–15:00
+      - t: '12:00'
+        ru: Рождественские песнопения
+        en: Christmas chants
+      - t: '17:00'
+        ru: 'Живая музыка: Андреас Эфстатиу'
+        en: 'Live music: Andreas Efstathiou'
+      '2026-12-30':
+      - t: 11:00–17:00
+        ru: Танец и движение, украшения с инициалами, игра «Большая миссия», перерыв 13:00–15:00
+        en: Dance and movement, jewellery with initials, “The Big Mission” game, break 13:00–15:00
+      - t: '17:00'
+        ru: 'Живая музыка: Теодора Рафти и Яковос Бейкер'
+        en: 'Live music: Theodora Rafti & Iakovos Baker'
+      '2026-12-31':
+      - t: 11:00–17:00
+        ru: Сумки из шерсти, новогодние украшения, перерыв 13:00–15:00
+        en: Woollen bags, festive decorations, break 13:00–15:00
+      - t: 16:00–18:00
+        ru: 'Греческая музыка: Ренос Каунтас и Никос Николау'
+        en: 'Greek music: Renos Kaountas & Nikos Nikolaou'
+      '2027-01-01':
+      - t: 16:00–20:00
+        ru: Роспись тыкв, миниатюрный кипрский стул
+        en: Gourd painting, miniature Cypriot chair
+      - t: '17:00'
+        ru: Разрезают василопиту, разыгрывают поездку на двоих
+        en: Cutting the vasilopita, with a trip for two to be won
+      - t: 17:30–19:30
+        ru: 'Живая музыка: Йоргос Георгиу и Антонис Бузикас'
+        en: 'Live music: Giorgos Georgiou & Antonis Mpouzikas'
+      '2027-01-02':
+      - t: 11:00–17:00
+        ru: Роспись тыкв, миниатюрный кипрский стул, перерыв 13:00–15:00
+        en: Gourd painting, miniature Cypriot chair, break 13:00–15:00
+      - t: 11:30–13:30
+        ru: Детские игры с DJ Peris
+        en: Children’s games with DJ Peris
+      - t: 17:00–19:00
+        ru: 'Музыкальное шоу: Саввас Хрисанту и Филиппос Ктенас'
+        en: 'Music show: Savvas Chrysanthou & Filippos Ktenas'
+      '2027-01-03':
+      - t: 11:30–14:30
+        ru: Фокусники, ходулист и жонглёр
+        en: Magicians, a stilt walker and a juggler
+      - t: '12:00'
+        ru: Забег и велопрогулка с Санта-Клаусами
+        en: Run, walk or cycle with Santas
+      - t: 17:00–19:00
+        ru: 'Живая музыка: Месьос Стилиану и Стилиани Пициллу'
+        en: 'Live music: Messios Stylianou & Styliani Pitsillou'
+      '2027-01-04':
+      - t: 11:00–17:00
+        ru: Как делают копчёности, спортивные игры, перерыв 13:00–15:00
+        en: How smoked meats are made, sports games, break 13:00–15:00
+      - t: 17:00–19:00
+        ru: 'Живая музыка: Ангелики Куали и Кириакос Ксидиас'
+        en: 'Live music: Aggeliki Kouali & Kiriakos Xydias'
+      '2027-01-05':
+      - t: 11:00–17:00
+        ru: Крещенские пирожки, духи на фабрике роз, перерыв 13:00–15:00
+        en: Epiphany pastries, make your own perfume at the Rose Factory, break 13:00–15:00
+      - t: 17:00–19:00
+        ru: 'Живая музыка: Христалла Полидору и Танос Тану'
+        en: 'Live music: Chrystalla Polydorou & Thanos Thanou'
+      '2027-01-06':
+      - t: 11:00–17:00
+        ru: Горячее вино, праздничные украшения, перерыв 13:00–15:00
+        en: Hot wine, festive decorations, break 13:00–15:00
+      - t: 17:00–19:00
+        ru: 'Саксофон: Андреас Эфстатиу'
+        en: 'Saxophone: Andreas Efstathiou'
     notes:
       ru:
       - Фото с Сантой на площади 24 и 26 декабря, снимать можно на свой телефон.
@@ -331,8 +893,8 @@ items:
       - 'The programme may change. Call before you set off: 25 521333.'
   christmas-village-lefkara-2026-11-21:
     lead:
-      ru: 'Деревня кружева и серебра. Главный вечер недели – суббота, 26 декабря: акробаты на полотнах, шоу дронов и концерт.'
-      en: 'The village of lace and silver. The big evening of the week is Saturday 26 December: aerial silks, a drone show and a concert.'
+      ru: 'Деревня кружева и серебра: мастерские местных ремёсел, концерты во дворе школы, прогулки с Сантой. 26 декабря здесь акробаты и шоу дронов.'
+      en: 'The village of lace and silver: local craft workshops, concerts in the school courtyard and walks with Santa. On 26 December there are aerial silks and a drone show.'
     days:
       '2026-12-24':
       - t: 11:00–13:00
@@ -404,6 +966,106 @@ items:
       - t: 18:00–20:00
         ru: 'Два концерта: «Сани Санты» и Фидиас'
         en: 'Two concerts: “Santa’s Sleigh” and Feidias'
+      '2026-12-28':
+      - t: 10:00–11:00
+        ru: Прогулка по деревне с гидом
+        en: Guided tour of the village
+      - t: 11:00–13:00
+        ru: Украшаем дерево желаний, танцы с Сантой и Рудольфом
+        en: Decorating the Wish Tree, dancing with Santa and Rudolph
+      - t: 17:00–18:00
+        ru: Учимся танцевать зейбекико, диджей
+        en: Zeibekiko dance workshop, DJ
+      '2026-12-29':
+      - t: 10:00–11:00
+        ru: Прогулка по деревне с гидом
+        en: Guided tour of the village
+      - t: 11:00–13:00
+        ru: Лефкара из глины, курабье, поделки
+        en: Lefkara in clay, kourabiedes, crafts
+      - t: 17:00–19:00
+        ru: Концерт Kalodyo
+        en: 'Concert: Kalodyo'
+      - t: 18:00–20:00
+        ru: 'Концерт у церкви: Мария Парадисиоти и Христофорос Эвлавис'
+        en: 'Church Square concert: Maria Paradisioti & Christoforos Evlavis'
+      '2026-12-30':
+      - t: 10:00–11:00
+        ru: Прогулка по деревне с гидом
+        en: Guided tour of the village
+      - t: 11:00–13:00
+        ru: Украшения, масло с розмарином, поделки
+        en: Ornaments, rosemary oil, crafts
+      - t: 17:00–19:00
+        ru: 'Ребетико: Rebetiki FaTrias'
+        en: 'Rebetiko: Rebetiki FaTrias'
+      '2026-12-31':
+      - t: 11:00–13:00
+        ru: Рисуем с эльфами, брелок крючком
+        en: Painting with elves, crochet keyring
+      - t: 11:30–12:30
+        ru: Спектакль «Рудольф, который хотел выходной»
+        en: Play “Rudolph Who Wanted a Day Off”
+      - t: 15:00–17:00
+        ru: Травы и ароматы, поделки
+        en: Herbs and scents, crafts
+      - t: 16:00–18:00
+        ru: DoronAdoron у церкви
+        en: DoronAdoron by the church
+      - t: 17:30–19:30
+        ru: Концерт Antiqairoi
+        en: 'Concert: Antiqairoi'
+      '2027-01-01':
+      - t: 16:00–17:00
+        ru: Глина, вязание крючком, бальзам для губ
+        en: Clay, crochet, lip balm
+      - t: 16:30–18:30
+        ru: Музыка Крита, Кипра и островов
+        en: Music of Crete, Cyprus and the islands
+      '2027-01-02':
+      - t: 11:00–13:00
+        ru: Серебряное дело, мозаика из стекла, гранат на удачу
+        en: Silversmithing, glass mosaic, a lucky pomegranate
+      - t: 16:00–18:00
+        ru: 'Концерт: Мария Парадисиоти и Христофорос Эвлавис'
+        en: 'Concert: Maria Paradisioti & Christoforos Evlavis'
+      '2027-01-03':
+      - t: 11:00 и 15:00
+        ru: 'Мир Playmobil, €6, запись: 99 817686'
+        en: 'Playmobil world, €6, booking: 99 817686'
+      - t: 11:00–20:00
+        ru: Диджей
+        en: DJ
+      - t: 15:00–17:00
+        ru: Печать с деревянных форм
+        en: Woodblock printing
+      '2027-01-04':
+      - t: 10:00–11:00
+        ru: Прогулка по деревне с гидом
+        en: Guided tour of the village
+      - t: 11:00–13:00
+        ru: Печать с деревянных форм, замешиваем тесто
+        en: Woodblock printing, dough-making
+      - t: 15:00–17:00
+        ru: Тесто, рисуем с эльфами
+        en: Dough-making, painting with elves
+      '2027-01-05':
+      - t: 10:00–11:00
+        ru: Прогулка по деревне с гидом
+        en: Guided tour of the village
+      - t: 11:00–13:00
+        ru: Лукумадес, поделки, рисуем с эльфами
+        en: Loukoumades, crafts, painting with elves
+      - t: 17:00–20:00
+        ru: Диджей
+        en: DJ
+      '2027-01-06':
+      - t: 11:00 и 15:00
+        ru: Готовим ттавас по-лефкарски, по записи
+        en: Cooking Lefkara ttavas, booking required
+      - t: 17:00–19:00
+        ru: Концерт Divina Voices, танцы, закрытие и василопита
+        en: Divina Voices concert, dances, closing ceremony and vasilopita
     notes:
       ru:
       - Концерты проходят во дворе начальной школы, мастерские – у церкви и в «Парке желаний».
@@ -479,11 +1141,133 @@ items:
       - t: 19:30–20:00
         ru: Огненное шоу
         en: Fire show
+      '2026-12-28':
+      - t: 11:00–13:00
+        ru: Пчеловод на один день, по записи
+        en: Beekeeper for a day, booking required
+      - t: '14:00'
+        ru: Прогулка по часовням, по записи
+        en: Walk around the chapels, booking required
+      - t: 16:00–17:00
+        ru: Бальзам из пчелиного воска, по записи
+        en: Beeswax balm, booking required
+      '2026-12-29':
+      - t: '12:00'
+        ru: Экскурсия на рыбную ферму, по записи
+        en: Fish farm visit, booking required
+      - t: '14:00'
+        ru: Прогулка по часовням, по записи
+        en: Walk around the chapels, booking required
+      '2026-12-30':
+      - t: '14:00'
+        ru: Часовни нижней дороги, по записи
+        en: Chapels along the lower road, booking required
+      - t: '15:00'
+        ru: Домашние пирожки пурекья, по записи
+        en: Homemade pourekia, booking required
+      '2026-12-31':
+      - t: '12:00'
+        ru: По десяти церквям на велосипеде в костюме Санты
+        en: Ten churches by bike in Santa suits
+      - t: 12:00–15:00
+        ru: Игры и аквагрим с Минни Маус
+        en: Games and face painting with Minnie Mouse
+      - t: 15:00–15:45
+        ru: Спектакль «Рудольф, который хотел выходной»
+        en: Play “Rudolph Who Wanted a Day Off”
+      - t: 16:00–17:00
+        ru: Санта дарит подарки
+        en: Santa gives presents
+      - t: 18:00–20:00
+        ru: Музыка Кипра, Крита и островов
+        en: Music of Cyprus, Crete and the islands
+      '2027-01-01':
+      - t: '15:00'
+        ru: Прогулка с Сантой, подарки и фото
+        en: Walk with Santa, gifts and photos
+      - t: 15:30–16:00
+        ru: Кипрские танцы
+        en: Traditional Cypriot dances
+      - t: 16:00–19:00
+        ru: Игры и аквагрим с Соником
+        en: Games and face painting with Sonic
+      - t: 16:30–18:30
+        ru: Песни под бузуки и гитару
+        en: Songs with bouzouki and guitar
+      - t: 19:00–22:00
+        ru: Дискотека с DJ Michael K
+        en: Party with DJ Michael K
+      '2027-01-02':
+      - t: 14:00–15:00
+        ru: 'Аквагрим: стань калликанцаром'
+        en: 'Face painting: become a kalikantzaros'
+      - t: 14:30–15:00
+        ru: Танцы ансамбля Potami
+        en: Potami dance group
+      - t: 15:30–16:30
+        ru: Шествие калликанцаров
+        en: Procession of the kalikantzaroi
+      - t: 16:00–17:00
+        ru: Лютня, скрипка и вокал
+        en: Laouto, violin and vocals
+      - t: 16:30–18:30
+        ru: Игры со Стичем
+        en: Games with Stitch
+      - t: 18:30–20:00
+        ru: Гитара и вокал
+        en: Guitar and vocals
+      '2027-01-03':
+      - t: 12:00–13:30
+        ru: Прогулка по деревне с гидом
+        en: Guided village walk
+      - t: 12:00–15:00
+        ru: Фокусник Яннакис Хаджияннис
+        en: Magician Giannakis Hadjigiannis
+      - t: 15:00–17:00
+        ru: 'Гитара и голос: Панайотис Кутрузас'
+        en: 'Guitar and vocals: Panayiotis Koutrouzas'
+      - t: 18:30–20:00
+        ru: Концерт «Колядки из глины»
+        en: Concert “The Carols of Clay”
+      '2027-01-04':
+      - t: 10:00–12:00
+        ru: Печенье терзиеллудкия, по записи
+        en: Terziellouthkia cookies, booking required
+      - t: 12:30–14:00
+        ru: Прогулка по деревне с гидом, по записи
+        en: Guided village walk, booking required
+      - t: '15:00'
+        ru: Домашние пирожки пурекья, по записи
+        en: Homemade pourekia, booking required
+      '2027-01-05':
+      - t: 10:00–12:00
+        ru: Печенье терзиеллудкия, по записи
+        en: Terziellouthkia cookies, booking required
+      - t: '14:00'
+        ru: Прогулка по часовням, по записи
+        en: Walk around the chapels, booking required
+      '2027-01-06':
+      - t: 9:30–10:30
+        ru: Освящение воды у средневекового моста
+        en: Blessing of the waters at the medieval bridge
+      - t: '10:30'
+        ru: Жарят колбаски, которые не достались калликанцарам
+        en: Roasting the sausages saved from the kalikantzari
+      - t: 13:00–15:30
+        ru: 'Народные песни: Эрмина Калогиру и Парис Параскос'
+        en: 'Folk songs: Ermina Kalogirou & Paris Paraschos'
+      - t: 18:00–18:45
+        ru: Кипрские танцы
+        en: Traditional Cypriot dances
+      - t: '19:00'
+        ru: Закрытие деревни
+        en: Closing ceremony
     notes:
       ru:
       - Письмо Санте можно написать каждый день, пока открыта деревня.
       - Монастырь и музей икон открыты с 10:00 до 16:00, поэтому начните с них.
       - На главной дороге одностороннее движение. Оставьте машину на парковке Zaroupas, от неё в деревню ходит бесплатный автобус.
+      - 'На всё, что помечено «по записи», записывайтесь минимум за два дня: 99 823009 (прогулки, пирожки, рыбная ферма), 99 438247 (пчёлы), 99 765397 (бальзам), 99 875655 (печенье), 96 516517 (прогулка с гидом).'
       - Лифт платный, €2.
       - 'На шахматы 25 декабря нужна запись: 99 197313. Мест 16.'
       - 'Программа может измениться. Перед дорогой позвоните: 22 952297.'
@@ -491,6 +1275,7 @@ items:
       - You can write a letter to Santa every day while the village is open.
       - The monastery and the icon museum are open 10:00–16:00, so start there.
       - The main road is one-way. Park at the Zaroupas car park, where a free shuttle runs to the village.
+      - 'Anything marked “booking required” must be booked at least two days ahead: 99 823009 (walks, pourekia, fish farm), 99 438247 (bees), 99 765397 (balm), 99 875655 (cookies), 96 516517 (guided walk).'
       - The village lift costs €2.
       - 'Chess on 25 December needs booking: 99 197313, 16 places.'
       - 'The programme may change. Call before you set off: 22 952297.'
@@ -560,6 +1345,127 @@ items:
       - t: 16:30–17:30
         ru: Оркестр Строволоса
         en: Strovolos Symphonic Band
+      '2026-12-28':
+      - t: 11:00–13:00
+        ru: Гирлянда из цитрусовых и хвои, 6+
+        en: Citrus and pine garland, 6+
+      - t: 13:00–15:00
+        ru: Прогулка по тропе Ватерис
+        en: Walk on the Vateris trail
+      - t: 15:00–17:00
+        ru: Кипрские танцы, 12+
+        en: Cypriot dances, 12+
+      - t: 17:00–19:00
+        ru: Печём меломакарона
+        en: Baking melomakarona
+      '2026-12-29':
+      - t: 11:00–13:00
+        ru: Поделки из ткани, 6+
+        en: Fabric crafts, 6+
+      - t: 12:00–14:00
+        ru: Гирлянда из цитрусовых и хвои, 5+
+        en: Citrus and pine garland, 5+
+      - t: 13:00–15:00
+        ru: Инструменты из тростника, 11+
+        en: Reed instruments, 11+
+      - t: 15:00–17:00
+        ru: Греческие танцы, 12+
+        en: Greek dances, 12+
+      - t: 15:30–18:00
+        ru: 'Живая музыка: Андреас Элесницалис и Рафаэль Агапиу'
+        en: 'Live music: Andreas Elesnitsalis & Rafael Agapiou'
+      '2026-12-30':
+      - t: 11:00–13:00
+        ru: Карандашницы, 6+
+        en: Pencil holders, 6+
+      - t: 12:00–14:00
+        ru: Гранат на удачу, 6+
+        en: Lucky pomegranate, 6+
+      - t: 13:00–15:00
+        ru: Кикбоксинг под музыку, 5+
+        en: Kickboxing to music, 5+
+      - t: 16:30–18:30
+        ru: Messy play для детей 6–12 лет
+        en: Messy play for ages 6–12
+      - t: 16:30–19:00
+        ru: 'Концерт: Стелиос Месимерис и Маринос Михаил'
+        en: 'Concert: Stelios Mesimeris & Marinos Michail'
+      '2026-12-31':
+      - t: 11:00–13:00
+        ru: Печём печенье, 2–12 лет
+        en: Baking cookies, ages 2–12
+      - t: 13:00–15:00
+        ru: Аквагрим для родителей с детьми, поделки 4+
+        en: Face painting for parents with children, crafts 4+
+      - t: 15:00–17:00
+        ru: Музыкальная импровизация, 12+
+        en: Musical improvisation, 12+
+      '2027-01-01':
+      - t: 11:00–13:00
+        ru: Открытки и украшения, 6+
+        en: Cards and ornaments, 6+
+      - t: 15:00–17:00
+        ru: Украшаем праздничный колпак, 4+
+        en: Decorate a festive hat, 4+
+      - t: 16:00–19:00
+        ru: 'Концерт: Стелиос Хараламбидис'
+        en: 'Concert: Stelios Charalambides'
+      - t: 17:00–19:00
+        ru: Поделки из дерева 4+, мастерская стендапа 15+
+        en: Wooden crafts 4+, stand-up workshop 15+
+      '2027-01-02':
+      - t: 11:00–13:00
+        ru: Рисуем календарь, 6+
+        en: Paint a calendar, 6+
+      - t: 12:30–14:30
+        ru: Календарь для малышей, 4+
+        en: A calendar for little ones, 4+
+      - t: 15:00–17:00
+        ru: Снеговик своими руками, 3+
+        en: Make a snowman, 3+
+      - t: 16:30–18:30
+        ru: DJ Metaxas
+        en: DJ Metaxas
+      - t: 17:00–19:00
+        ru: Мастерская стендапа, 15+
+        en: Stand-up workshop, 15+
+      '2027-01-03':
+      - t: 10:45–15:00
+        ru: Поход вдоль реки Каркотис, 8,7 км
+        en: Hike along the Karkotis river, 8.7 km
+      - t: 11:00–13:00
+        ru: Снеговик 3+, синие фотоотпечатки на сумке 6+
+        en: Snowman 3+, cyanotype on a bag 6+
+      - t: 15:00–17:00
+        ru: Messy play для детей 6–12 лет
+        en: Messy play for ages 6–12
+      - t: 15:30–18:00
+        ru: 'Живая музыка: Андреас Элесницалис и Рафаэль Агапиу'
+        en: 'Live music: Andreas Elesnitsalis & Rafael Agapiou'
+      '2027-01-04':
+      - t: 11:00–13:00
+        ru: Прогулка по природной тропе, плетение корзин
+        en: Nature trail walk, basket weaving
+      - t: 15:00–17:00
+        ru: Печём печенье, 2+
+        en: Baking cookies, 2+
+      - t: 18:00–19:30
+        ru: Хор Кипрского университета
+        en: University of Cyprus choir
+      '2027-01-05':
+      - t: 11:00–13:00
+        ru: Гранат на удачу и фотоотпечатки 6+, гимнастика для взрослых
+        en: Lucky pomegranate and cyanotype 6+, fitness for adults
+      - t: 16:30–18:30
+        ru: Ароматы для дома, 8+
+        en: Home fragrances, 8+
+      '2027-01-06':
+      - t: 11:00–13:00
+        ru: Прогулка с зарядкой, карандашницы и фотоотпечатки 6+
+        en: Nature walk with exercise, pencil holders and cyanotype 6+
+      - t: 17:00–19:00
+        ru: Талисманы на удачу, 5+
+        en: Lucky charms, 5+
     notes:
       ru:
       - 25 декабря Санты в программе нет. Программу обновили 22 декабря, старые афиши неверны.
@@ -619,6 +1525,112 @@ items:
       - t: 16:00–17:00
         ru: Фото с рождественскими персонажами
         en: Photos with Christmas characters
+      '2026-12-28':
+      - t: 11:00 и 14:30
+        ru: Снежный шар, знакомство с вином
+        en: Snow globes, wine tasting basics
+      - t: '11:00'
+        ru: Прогулка по деревне
+        en: Village tour
+      - t: '14:30'
+        ru: Прогулка по тропам
+        en: Walk on the trails
+      - t: 15:00–17:00
+        ru: Музыка с диджеем
+        en: Music with a DJ
+      '2026-12-29':
+      - t: 11:00 и 14:30
+        ru: Природа Фикарду, рождественский светильник, кипрские вина
+        en: Nature tour, Christmas lights, Cypriot wines
+      - t: 15:00–17:00
+        ru: Музыка с диджеем
+        en: Music with a DJ
+      '2026-12-30':
+      - t: 11:00 и 14:30
+        ru: Украшения, глина, прогулка по деревне
+        en: Jewellery, clay, village tour
+      - t: 15:00–17:00
+        ru: Концерт Swing it Back
+        en: 'Concert: Swing it Back'
+      '2026-12-31':
+      - t: 11:00 и 14:30
+        ru: Волшебная игрушка, талисманы, сумка, вино
+        en: Magic toys, charms, bags, wine
+      - t: 15:00–17:00
+        ru: Греческие песни под бузуки
+        en: Greek songs with bouzouki
+      '2027-01-01':
+      - t: 15:00–16:00
+        ru: Герб и щит, фоторамка, глина, прогулка по деревне
+        en: Coat of arms, photo frame, clay, village tour
+      - t: 15:00–17:00
+        ru: 'Живая музыка: Христиана Хараламбус'
+        en: 'Live music: Christiana Charalambous'
+      '2027-01-02':
+      - t: '11:00'
+        ru: 'Горный велосипед: горы на двух колёсах'
+        en: 'Mountain biking: the mountain on two wheels'
+      - t: 11:00 и 14:30
+        ru: Замок маленьких строителей, наклейки
+        en: The castle’s little builders, stickers
+      - t: '14:30'
+        ru: Велосипед для начинающих
+        en: Cycling for beginners
+      - t: 15:00–17:00
+        ru: 'Живая музыка: Скеви Кулумбри'
+        en: 'Live music: Skevi Kouloumpri'
+      - t: '17:00'
+        ru: Огненное шоу
+        en: Fire show
+      '2027-01-03':
+      - t: '11:00'
+        ru: Горный велосипед
+        en: Mountain biking
+      - t: 11:00 и 14:30
+        ru: Код спрятанного сокровища, рисуем Фикарду
+        en: The code of the hidden treasure, Fikardou on canvas
+      - t: '14:30'
+        ru: Велосипед для начинающих
+        en: Cycling for beginners
+      - t: 15:00–17:00
+        ru: Скрипка и народные танцы
+        en: Violin and folk dances
+      - t: 16:00–17:00
+        ru: Фото с рождественскими персонажами
+        en: Photos with Christmas characters
+      '2027-01-04':
+      - t: 11:00 и 14:30
+        ru: Травы, шишки, печенье с мёдом, прогулка
+        en: Herbs, pine cones, honey pastries, village tour
+      - t: 15:00–17:00
+        ru: Музыка с диджеем
+        en: Music with a DJ
+      '2027-01-05':
+      - t: 11:00 и 14:30
+        ru: Травы, поделки из шишек
+        en: Herbs, pine cone crafts
+      - t: '11:00'
+        ru: Прогулка по деревне
+        en: Village tour
+      - t: '14:30'
+        ru: Прогулка по тропам
+        en: Walk on the trails
+      - t: 15:00–17:00
+        ru: Музыка с диджеем
+        en: Music with a DJ
+      '2027-01-06':
+      - t: 11:00 и 14:30
+        ru: Роспись тыкв, снежный шар, глина, прогулка
+        en: Gourds, snow globes, clay, village tour
+      - t: 15:00–17:00
+        ru: Музыкальный дуэт Kazandibi
+        en: Music duo Kazandibi
+      - t: 16:00–17:00
+        ru: Фото с рождественскими персонажами
+        en: Photos with Christmas characters
+      - t: '17:00'
+        ru: Жонглёры-калликанцары
+        en: Kalikantzaroi jugglers
     notes:
       ru:
       - 'Мастерские идут по часу, обычно дважды в день: в 11:00 и в 14:30.'
@@ -712,6 +1724,163 @@ items:
       - t: 18:00–20:00
         ru: Концерт Voice n Keys
         en: 'Concert: Voice n Keys'
+      '2026-12-28':
+      - t: 10:00–12:00
+        ru: Гранатовый джем
+        en: Pomegranate jam
+      - t: 11:00–13:00
+        ru: Лепёшки на садже, кипрские пишиес
+        en: Satzis flatbreads and Cypriot pisiia
+      - t: 14:30–16:15
+        ru: Фильм «Рождественские хроники» в школе
+        en: Film “The Christmas Chronicles” at the school
+      - t: 15:00–17:00
+        ru: Мозаика
+        en: Mosaic
+      - t: 17:00–19:00
+        ru: 'Саксофон: Симос Стилиану'
+        en: 'Saxophone: Simos Stylianou'
+      '2026-12-29':
+      - t: 11:00–12:00
+        ru: Поиск сокровищ
+        en: Treasure hunt
+      - t: 11:30–13:00
+        ru: Печём курабьедес
+        en: Baking kourabiedes
+      - t: 14:30–16:15
+        ru: Фильм «Мальчик по имени Рождество» в школе
+        en: Film “A Boy Called Christmas” at the school
+      - t: 15:30–17:30
+        ru: Театр теней «Гринч», потом делаем кукол
+        en: Shadow theatre “The Grinch”, then puppet-making
+      - t: 17:00–19:30
+        ru: Гитара и вокал
+        en: Guitar and vocals
+      '2026-12-30':
+      - t: 11:00–12:00
+        ru: Прогулка по деревне с гидом
+        en: Guided village walk
+      - t: 11:00 и 14:00
+        ru: Печём рождественское печенье
+        en: Baking Christmas biscuits
+      - t: 15:00–16:45
+        ru: Фильм «Рождественские хроники 2» в школе
+        en: Film “The Christmas Chronicles 2” at the school
+      - t: 15:30–17:30
+        ru: Театр теней «Забытые игрушки», потом делаем кукол
+        en: Shadow theatre “Forgotten Toys”, then puppet-making
+      - t: 18:00–20:00
+        ru: Концерт «На санях Санты»
+        en: Concert “On Santa’s Sleigh”
+      '2026-12-31':
+      - t: 10:30–12:00
+        ru: Печём василопиту
+        en: Baking a vasilopita
+      - t: 11:30–12:00
+        ru: Обряд «Святой Василий-царь»
+        en: The “Agios Vasilis the King” custom
+      - t: 15:00–17:00
+        ru: Фильм «Джингл Джангл» в школе
+        en: 'Film “Jingle Jangle: A Christmas Journey” at the school'
+      - t: 15:00–17:00
+        ru: Санта в домике у школы
+        en: Santa in his hut at the school
+      - t: 16:00–17:00
+        ru: 'Театр теней: Карагиозис'
+        en: 'Shadow theatre: Karagiozis'
+      '2027-01-01':
+      - t: 8:30–10:30
+        ru: Служба в церкви и василопита
+        en: Church service and vasilopita
+      - t: 11:00–12:00
+        ru: Поиск сокровищ
+        en: Treasure hunt
+      - t: 15:00–16:30
+        ru: Мультфильм «В то Рождество» в школе
+        en: Film “That Christmas” at the school
+      - t: 15:00–18:00
+        ru: Новогодние талисманы
+        en: Good-luck charms
+      - t: 18:00–20:00
+        ru: Гитара и вокал
+        en: Guitar and vocals
+      '2027-01-02':
+      - t: 11:00–12:00
+        ru: Поход по тропе Элидзис
+        en: Hike on the Elitzis trail
+      - t: 11:30–13:00
+        ru: Рисуем «окно в Лофу»
+        en: Paint a “window on Lofou”
+      - t: 14:30–15:30
+        ru: Детский спектакль «Рождество в радуге»
+        en: Children’s play “Christmas in the Rainbow”
+      - t: 15:00–17:00
+        ru: Санта в домике у школы, мультфильм «Скрудж»
+        en: 'Santa in his hut, film “Scrooge: A Christmas Carol”'
+      - t: 18:00–20:30
+        ru: Концерт «Коты в галстуках»
+        en: 'Concert: Cats in Ties'
+      '2027-01-03':
+      - t: 11:00–12:00
+        ru: Велопрогулка вокруг деревни
+        en: Bike ride around the village
+      - t: 11:30–13:00
+        ru: Новогодние талисманы
+        en: Good-luck charms
+      - t: 15:00–17:00
+        ru: Санта в домике у школы, мультфильм «Гринч»
+        en: Santa in his hut, film “The Grinch”
+      - t: 17:30–18:00
+        ru: Шоу дронов у школы
+        en: Drone show by the school
+      - t: 18:00–20:00
+        ru: 'Концерт: Стелиос и Элена Пасиарди'
+        en: 'Concert: Stelios & Elena Pasiardi'
+      '2027-01-04':
+      - t: 11:00–12:00
+        ru: Лепёшки на садже
+        en: Satzis flatbreads
+      - t: 15:00–16:45
+        ru: Мультфильм «Клаус» в школе
+        en: Film “Klaus” at the school
+      - t: 15:30–16:30
+        ru: Дегустация граната в Agrovino
+        en: Pomegranate tasting at Agrovino
+      - t: 16:30–17:30
+        ru: Детский спектакль о потерянном письме Санте
+        en: Children’s play about a lost Christmas letter
+      - t: 18:00–20:00
+        ru: 'Джаз и мюзиклы: Христос Телевандос'
+        en: 'Jazz and musicals: Christos Televandos'
+      '2027-01-05':
+      - t: 10:00–12:00
+        ru: Гранатовый джем
+        en: Pomegranate jam
+      - t: 11:00–13:00
+        ru: Колядки по домам, мозаика
+        en: Carolling door to door, mosaic
+      - t: 15:00–16:45
+        ru: Фильм «Рождественские хроники» в школе
+        en: Film “The Christmas Chronicles” at the school
+      - t: 15:00–17:00
+        ru: Ткачество, рисуем улицы Лофу
+        en: Weaving, sketching the streets of Lofou
+      - t: 18:00–20:00
+        ru: 'Лаико: Ta Pio Oraia Laika'
+        en: 'Laiko songs: Ta Pio Oraia Laika'
+      '2027-01-06':
+      - t: 11:00 и 15:00
+        ru: Лукумадес
+        en: Loukoumades
+      - t: 12:30–13:00
+        ru: Шествие калликанцаров
+        en: Kalikantzaroi re-enactment
+      - t: 15:30–16:30
+        ru: Детский спектакль о мышонке и звезде
+        en: Children’s play about a mouse and a star
+      - t: 18:00–20:00
+        ru: 'Саксофон: Симос Стилиану'
+        en: 'Saxophone: Simos Stylianou'
     notes:
       ru:
       - 'Участие во всём бесплатное, кроме рождественского поезда: €3 с человека, отправление от школы.'
@@ -925,3 +2094,293 @@ items:
       en:
       - There are no stops on 24, 25 and 26 December.
       - A map and every stop are on the [truck page](/cyprus/christmas/coca-cola-truck/) (in Russian).
+  po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28:
+    lead:
+      ru: Красный автобус бесплатно возит по украшенным улицам Пафоса.
+      en: A free ride on a red bus through the brightly lit streets of Paphos.
+    days: {}
+    notes:
+      ru:
+      - Автобус отходит каждые полчаса с 17:00 до 21:00 от площади 28 Октября.
+      - 31 декабря и 1 января он не ходит, последние поездки 2 и 3 января.
+      - 29 декабря в 18:30 с той же площади едет [парад ретроавтомобилей](/cyprus/afisha/parad-rozhdestvenskih-retroavtomobiley-2026-12-29/).
+      en:
+      - The bus leaves every half hour between 17:00 and 21:00 from 28th October Square.
+      - It does not run on 31 December or 1 January. The last rides are on 2 and 3 January.
+      - On 29 December at 18:30 the [classic car parade](/en/cyprus/afisha/parad-rozhdestvenskih-retroavtomobiley-2026-12-29/) sets off from the same square.
+  parad-rozhdestvenskih-retroavtomobiley-2026-12-29:
+    lead:
+      ru: Старинные машины в гирляндах проедут мимо средневекового замка и по центру Пафоса.
+      en: Antique cars in festive décor drive past the Medieval Castle and through central Paphos.
+    days: {}
+    notes:
+      ru:
+      - 'Старт в 18:30 с площади 28 Октября: там машины удобнее всего рассмотреть.'
+      - В этот же вечер с площади каждые полчаса ходит бесплатный [Love Bus](/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/).
+      en:
+      - It starts at 18:30 from 28th October Square, the best place to see the cars up close.
+      - The free [Love Bus](/en/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/) leaves from the square every half hour that evening.
+  festival-supov-2026-12-30:
+    lead:
+      ru: Кипрская трахана, тыквенный суп, борщ и авторский суп шефа Ставриса Георгиу из MasterChef. Рядом ярмарка с глинтвейном и эгногом.
+      en: Cypriot trahanas, pumpkin soup, borscht and a signature soup by MasterChef’s Stavris Georgiou, plus a market with mulled wine and eggnog.
+    days:
+      '2026-12-30':
+      - t: 18:30–19:15
+        ru: Детская мастерская «Фартук маленького шефа»
+        en: Children’s workshop “The Little Chef’s Apron”
+      - t: 19:30–20:15
+        ru: Детская мастерская, вторая группа
+        en: Children’s workshop, second group
+    notes:
+      ru:
+      - 'Приходите к началу: афиши обещают праздник до 20:30, календарь муниципалитета – до 22:00.'
+      - 'На детскую мастерскую нужна запись: 99 963938, мест мало.'
+      en:
+      - 'Come early: posters say it ends at 20:30, the municipality’s calendar says 22:00.'
+      - 'The children’s workshop needs booking: 99 963938. Places are limited.'
+  odin-doma-2-pod-otkrytym-nebom-2026-12-30:
+    lead:
+      ru: Последний вечер кино под открытым небом в марине. Фильм на английском, субтитры греческие.
+      en: The last open-air film night at the marina. In English with Greek subtitles.
+    days:
+      '2026-12-28':
+      - t: '17:00'
+        ru: «Деннис-мучитель», на английском
+        en: Dennis the Menace, in English
+      - t: '19:15'
+        ru: The Christmas Carols, на греческом
+        en: The Christmas Carols, in Greek
+      '2026-12-29':
+      - t: '17:00'
+        ru: «Полярный экспресс», на греческом с английскими субтитрами
+        en: The Polar Express, in Greek with English subtitles
+      - t: '19:15'
+        ru: «Человек, который изобрёл Рождество», на английском
+        en: The Man Who Invented Christmas, in English
+      '2026-12-30':
+      - t: '17:00'
+        ru: «Секретная служба Санта-Клауса», на греческом с английскими субтитрами
+        en: Arthur Christmas, in Greek with English subtitles
+      - t: '19:15'
+        ru: «Один дома 2», на английском
+        en: Home Alone 2, in English
+    notes:
+      ru:
+      - Билеты продают на [сайте Starlit Screens](https://starlitscreens.com/).
+      - Места не нумерованы, приходите минут за 15. Свою еду приносить можно.
+      - 30 декабря в 16:00 в марине ещё и [забег Санта-Клаусов](/cyprus/afisha/zabeg-santa-klausov-u-morya-2026-12-30/).
+      en:
+      - Tickets are sold on the [Starlit Screens website](https://starlitscreens.com/).
+      - Seats are not numbered, so come 15 minutes early. You can bring your own food.
+      - On 30 December at 16:00 the marina also hosts the [Santa Run](/en/cyprus/afisha/zabeg-santa-klausov-u-morya-2026-12-30/).
+  zabeg-santa-klausov-u-morya-2026-12-30:
+    lead:
+      ru: Лёгкий забег или прогулка по марине в красных колпаках. Участвовать можно в любом возрасте и с любой подготовкой.
+      en: An easy run or walk around the marina in Santa hats, for all ages and fitness levels.
+    days:
+      '2026-12-30':
+      - t: '16:00'
+        ru: Разминка
+        en: Warm-up
+      - t: '16:15'
+        ru: Старт
+        en: Start
+      - t: '17:00'
+        ru: Кино «Секретная служба Санта-Клауса»
+        en: 'Film: Arthur Christmas'
+      - t: '19:15'
+        ru: Кино «Один дома 2»
+        en: 'Film: Home Alone 2'
+    notes:
+      ru:
+      - Колпаки участникам дают бесплатно.
+      - После забега можно остаться на [кино под открытым небом](/cyprus/afisha/odin-doma-2-pod-otkrytym-nebom-2026-12-30/), оно платное.
+      en:
+      - Participants get a free Santa hat.
+      - After the run you can stay for the [open-air cinema](/en/cyprus/afisha/odin-doma-2-pod-otkrytym-nebom-2026-12-30/), which is ticketed.
+  novogodniy-salyut-na-finikudes-2026-12-31:
+    lead:
+      ru: 'Городской Новый год на набережной с пальмами: диджей, салют над морем и танцы.'
+      en: 'The city’s New Year on the palm tree promenade: a DJ, fireworks over the sea and dancing.'
+    days:
+      '2026-12-31':
+      - t: '23:00'
+        ru: Диджей
+        en: DJ
+      - t: 00:00
+        ru: Фейерверк
+        en: Fireworks
+      - t: 00:00–01:00
+        ru: Танцы
+        en: Dancing
+    notes:
+      ru:
+      - Вход свободный, билеты не нужны.
+      - На 23 декабря объявлений о перекрытии улиц мы не нашли.
+      en:
+      - Admission is free and no tickets are needed.
+      - As of 23 December we have found no road closure notices.
+  novyy-god-na-molose-2026-12-31:
+    lead:
+      ru: 'Городская вечеринка у моря: DJ Bereck и фейерверк.'
+      en: The city’s seaside party with DJ Bereck and fireworks.
+    days:
+      '2026-12-31':
+      - t: 22:00–01:00
+        ru: DJ Bereck и фейерверк, скейт-парк на Молосе
+        en: DJ Bereck and fireworks, Molos skate park
+    notes:
+      ru:
+      - Вход свободный, билеты не нужны.
+      - 'Справки в муниципалитете: 77 777788.'
+      - На 23 декабря объявлений о перекрытии улиц мы не нашли.
+      en:
+      - Admission is free and no tickets are needed.
+      - 'Municipality information line: 77 777788.'
+      - As of 23 December we have found no road closure notices.
+  deborah-de-luca-v-etko-2027-01-01:
+    lead:
+      ru: Итальянская техно-диджейка из Неаполя впервые играет в Лимассоле. В 2022 году она выступала на первом BEONIX.
+      en: The Italian techno DJ from Naples plays Limassol for the first time. In 2022 she performed at the first BEONIX.
+    days: {}
+    notes:
+      ru:
+      - Вход с 18 лет.
+      - В программе также African Stevenson, Dalton, Paradise X и Elenkrig.
+      - 'Скидка 20% до 25 декабря, 23:59: промокод XMAS20GA для обычного билета, XMAS20VIP для VIP.'
+      - 'Адрес: Tsiflikoudia 31, Лимассол.'
+      en:
+      - Over-18s only.
+      - African Stevenson, Dalton, Paradise X and Elenkrig are also on the line-up.
+      - '20% off until 23:59 on 25 December: code XMAS20GA for general admission, XMAS20VIP for VIP.'
+      - 'Address: 31 Tsiflikoudia, Limassol.'
+  shestvie-kallikancarov-2027-01-02:
+    lead:
+      ru: Калликанцары – озорные духи, которые, по кипрским поверьям, выходят к людям от Рождества до Крещения. В Калопанайотисе они проходят по деревне шествием.
+      en: In Cypriot folklore, the kalikantzaroi are mischievous spirits that roam among people from Christmas to Epiphany. In Kalopanayiotis they parade through the village.
+    days:
+      '2027-01-02':
+      - t: 14:00–15:00
+        ru: Аквагрим для детей у ресторана Theoxenia
+        en: Children’s face painting near Theoxenia restaurant
+      - t: 14:30–15:00
+        ru: Танцы ансамбля Potami
+        en: Potami dance group
+      - t: 15:30–16:30
+        ru: Шествие от Theoxenia к деревне
+        en: Procession from Theoxenia to the village
+      - t: 16:00–17:00
+        ru: Лютня, скрипка и вокал
+        en: Laouto, violin and vocals
+    notes:
+      ru:
+      - Хотите, чтобы ребёнок шёл в образе? Приходите к 14:00 на аквагрим.
+      - Оставьте машину на парковке Zaroupas, от неё ходит бесплатный автобус.
+      - 6 января в 10:30 жарят колбаски, которые «не достались» калликанцарам. Программа – на [странице деревни](/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/).
+      en:
+      - To have your child join in costume, come at 14:00 for face painting.
+      - Park at the Zaroupas car park, where a free shuttle runs to the village.
+      - On 6 January at 10:30 they roast the sausages “saved” from the kalikantzaroi. See the [village page](/en/cyprus/afisha/christmas-village-kalopanayotis-2026-11-21/).
+  ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03:
+    lead:
+      ru: Дериния выращивает больше всего клубники на Кипре. Фермер Викторас Караяннис покажет, как она растёт.
+      en: Deryneia is the main strawberry grower in Cyprus. Victoras Karagiannis shows visitors how they are grown.
+    days:
+      '2027-01-03':
+      - t: 14:30–17:00
+        ru: Экскурсия на плантацию
+        en: Plantation tour
+      - t: 14:30–16:30
+        ru: 'Свинг: Христос Телевандос'
+        en: 'Swing: Christos Televandos'
+      - t: 15:00–20:00
+        ru: Выставка про Пиноккио
+        en: Pinocchio exhibition
+      - t: 19:00–21:30
+        ru: Ребетико и лаико
+        en: Rembetiko and laiko songs
+    notes:
+      ru:
+      - 'Нужна запись: 23 811000.'
+      - После экскурсии загляните в [рождественскую деревню](/cyprus/afisha/christmas-village-deriniya-2026-11-21/), она открыта до 22:30.
+      en:
+      - 'Booking required: 23 811000.'
+      - Afterwards, visit the [Christmas village](/en/cyprus/afisha/christmas-village-deriniya-2026-11-21/), open until 22:30.
+  iz-troodosa-v-kakopetriyu-peshkom-2027-01-03:
+    lead:
+      ru: Поход на четыре часа вдоль реки, мимо старых рудников Какопетрии. Маршрут 8,7 км.
+      en: A four-hour hike along the river and past the old Kakopetria mines, 8.7 km.
+    days: {}
+    notes:
+      ru:
+      - Сбор в 10:45 у церкви Святого Николая.
+      - 'Уточнить детали: Саввас Илиадис, 99 412298.'
+      - 'Маршрут изменили 22 декабря: раньше планировали идти из Троодоса.'
+      - После похода в [деревне](/cyprus/afisha/christmas-village-kakopetriya-2026-11-21/) живая музыка с 15:30 до 18:00.
+      en:
+      - Meet at 10:45 at Saint Nicholas church.
+      - For details call Savvas Iliadis, 99 412298.
+      - 'The route was changed on 22 December: the original plan was to walk from Troodos.'
+      - After the hike there is live music in the [village](/en/cyprus/afisha/christmas-village-kakopetriya-2026-11-21/) from 15:30 to 18:00.
+  s-santa-klausami-po-agrosu-2027-01-03:
+    lead:
+      ru: Бежать, идти или ехать на велосипеде вместе с Санта-Клаусами. Участникам вручат дипломы, медали и кубки.
+      en: Run, walk or cycle with Santas. There are certificates, medals and trophies.
+    days:
+      '2027-01-03':
+      - t: 11:30–14:30
+        ru: Фокусники, ходулист и жонглёр
+        en: Magicians, a stilt walker and a juggler
+      - t: '12:00'
+        ru: Старт на площади Каурас
+        en: Start at Kaouras square
+      - t: 17:00–19:00
+        ru: Живая музыка
+        en: Live music
+    notes:
+      ru:
+      - Записаться можно в группе бегового клуба Periklis Dimitriou на Facebook, вопросы по телефону 99 411411.
+      - В горах холоднее, чем в городе, на 5–10 градусов. Возьмите куртку, особенно на вечер.
+      en:
+      - Register in the Periklis Dimitriou Running Club group on Facebook, or call 99 411411.
+      - It is 5–10°C colder in the mountains than in the cities. Bring a jacket, especially for the evening.
+  shou-dronov-nad-lofu-2027-01-03:
+    lead:
+      ru: Полчаса светового шоу с музыкой над начальной школой, сразу после него концерт.
+      en: Half an hour of lights and music above the primary school, followed by a concert.
+    days:
+      '2027-01-03':
+      - t: 15:00–17:00
+        ru: Санта в домике у школы
+        en: Santa in his hut at the school
+      - t: 17:30–18:00
+        ru: Шоу дронов
+        en: Drone show
+      - t: 18:00–20:00
+        ru: 'Концерт: Стелиос и Элена Пасиарди'
+        en: 'Concert: Stelios & Elena Pasiardi'
+    notes:
+      ru:
+      - 'Приезжайте засветло: в 15:00 здесь Санта и бесплатный мультфильм «Гринч».'
+      - Программа на остальные дни – на [странице Лофу](/cyprus/afisha/christmas-village-lofu-2026-11-21/).
+      en:
+      - 'Come before dark: from 15:00 there is Santa and a free screening of The Grinch.'
+      - The rest of the programme is on the [Lofou page](/en/cyprus/afisha/christmas-village-lofu-2026-11-21/).
+  tribyut-linkin-park-2027-01-03:
+    lead:
+      ru: Группа The Champions из Казахстана играет вживую хиты со всех альбомов Linkin Park и новые песни.
+      en: The Champions, a tribute band from Kazakhstan, play Linkin Park hits from every album and new tracks live.
+    days:
+      '2027-01-03':
+      - t: '19:00'
+        ru: Вход
+        en: Doors
+      - t: 20:00–22:00
+        ru: Концерт
+        en: Concert
+    notes:
+      ru:
+      - Билеты от €25.
+      en:
+      - Tickets from €25.
