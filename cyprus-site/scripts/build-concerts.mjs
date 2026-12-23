@@ -33,6 +33,8 @@ export function loadConcerts(events) {
     return { ...c, name: (e.display_title ?? e.title).replace(/ (в Лимассоле|на Кипре).*$/, ''), dates: [{ date: e.date, time: e.time, city: e.city, venue: e.venue }], url: e.ticket_url, en: { name: e.title.split(':')[0], ...c.en } };
   });
   for (const e of events) if (!used.has(e.id)) throw new Error(`concerts-2027.yaml: событие ${e.id.slice(2)} с меткой big-concert не добавлено на страницу концертов`);
+  // page – своя страница концерта в афише (без метки big-concert): дата в файле события должна совпадать с последней датой в списке.
+  for (const c of list) if (c.page && !c.page.endsWith(c.dates[c.dates.length - 1].date) && !c.dates.some((x) => c.page.endsWith(x.date))) throw new Error(`concerts-2027.yaml: страница ${c.page} не совпадает с датами «${c.name}»`);
   for (const c of list) for (const [k] of c.kinds.map((x) => [x])) if (!KINDS.some(([v]) => v === k)) throw new Error(`concerts-2027.yaml: неизвестный вид ${k}`);
   return { checked: String(checked), list: list.sort((a, b) => a.dates[0].date.localeCompare(b.dates[0].date)) };
 }
@@ -56,7 +58,7 @@ export function buildConcerts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   const dm = (d) => `${D(d).getUTCDate()} ${(EN ? MON_EN : MON_G)[D(d).getUTCMonth()]}`;
   const nm = (c) => (EN ? c.en?.name : null) ?? c.name, city = (x) => (EN ? CITY_EN[x] ?? x : x), venue = (x) => (EN ? VENUE_EN[x] ?? x : x);
   const price = (p) => (EN ? p.replace('от ', 'from ') : p);
-  const page = (c) => (c.event ? `${EN && hasEn(c.event) ? '/en' : ''}${afisha}${c.event}/` : null);
+  const page = (c) => { const p = c.event ?? c.page; return p ? `${EN && hasEn(p) ? '/en' : ''}${afisha}${p}/` : null; };
   const place = (x) => `${city(x.city)}, ${venue(x.venue)}`;
   const item = (c) => {
     const many = c.dates.length > 1, same = many && new Set(c.dates.map(place)).size === 1, last = c.dates[c.dates.length - 1].date, lbl = c.link === 'info' ? t('Подробнее', 'Details') : t('Билеты', 'Tickets');

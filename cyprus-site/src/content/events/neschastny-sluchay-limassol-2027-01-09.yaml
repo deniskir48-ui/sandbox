@@ -1,0 +1,20 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Несчастный случай"
+status: published
+type: concert
+priority: 2
+date: "2027-01-09"
+end_date: "2027-01-10"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€60–100"
+age: "6+"
+language: "русский"
+sessions: "9 января в 20:00, 10 января в 20:00"
+summary: "Группа Алексея Кортнева: два вечера и две разные программы."
+ticket_url: "https://lims.radario.ru/events/2903263/tickets"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://lims.radario.ru/events/2903263/tickets"

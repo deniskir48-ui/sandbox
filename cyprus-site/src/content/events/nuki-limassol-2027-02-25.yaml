@@ -1,0 +1,21 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Нуки"
+display_title: "Нуки в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-02-25"
+time: "21:00"
+end_time: "23:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€60–100"
+language: "русский"
+summary: "Тур «В норме» с новым альбомом Дарьи Ставрович."
+ticket_url: "https://fienta.com/nuki-limassol"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://fienta.com/nuki-limassol"
+  - title: "Официальный сайт Нуки"
+    url: "https://nukiband.com/"

@@ -1,0 +1,15 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "K-Pop Fever"
+status: published
+type: concert
+priority: 2
+date: "2027-01-17"
+time: "19:00"
+city: "Никосия"
+venue: "Муниципальный театр Никосии"
+price: "от €25"
+summary: "Трибьют-шоу из Лондона с хитами BTS, Blackpink, Twice и Stray Kids."
+ticket_url: "https://www.more.com/cy-en/tickets/music/k-pop-fever-cyprus/"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.more.com/cy-en/tickets/music/k-pop-fever-cyprus/"

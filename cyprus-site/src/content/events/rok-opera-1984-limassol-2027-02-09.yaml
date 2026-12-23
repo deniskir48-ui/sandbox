@@ -1,0 +1,19 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Рок-опера «1984»"
+status: published
+type: theatre
+priority: 2
+date: "2027-02-09"
+end_date: "2027-02-10"
+time: "19:30"
+city: "Лимассол"
+venue: "Театр Паттихио"
+address: "Agias Zonis 4, Limassol"
+age: "12+"
+language: "русский"
+sessions: "9 февраля в 19:30, 10 февраля в 19:30"
+summary: "Рок-опера по роману Оруэлла на стихи Веры Полозковой, два вечера в театре Паттихио."
+ticket_url: "https://www.atriamusic.com/1984"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/1984"

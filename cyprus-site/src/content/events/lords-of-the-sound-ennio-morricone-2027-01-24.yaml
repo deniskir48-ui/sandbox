@@ -1,0 +1,16 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Lords of the Sound: музыка Эннио Морриконе"
+status: published
+type: concert
+priority: 2
+date: "2027-01-24"
+time: "19:00"
+city: "Никосия"
+venue: "Муниципальный театр Никосии"
+price: "от €49"
+more_dates: "20 января в Пафосе"
+summary: "Музыка Эннио Морриконе из «Однажды в Америке» и вестернов Леоне с оркестром."
+ticket_url: "https://www.atriamusic.com/ennio-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/ennio-2027"

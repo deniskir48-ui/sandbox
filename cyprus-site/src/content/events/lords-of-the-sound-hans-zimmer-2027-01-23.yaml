@@ -1,0 +1,16 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Lords of the Sound: музыка Ханса Циммера"
+status: published
+type: concert
+priority: 2
+date: "2027-01-23"
+time: "19:30"
+city: "Никосия"
+venue: "Муниципальный театр Никосии"
+price: "от €49"
+more_dates: "19 января в Пафосе, 21 января в Лимассоле"
+summary: "Музыка из «Интерстеллара», «Дюны» и «Пиратов Карибского моря» с оркестром, хором и рок-группой."
+ticket_url: "https://www.atriamusic.com/hans-zimmer-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/hans-zimmer-2027"

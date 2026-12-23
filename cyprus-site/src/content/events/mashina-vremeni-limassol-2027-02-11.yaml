@@ -1,0 +1,22 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Машина времени"
+display_title: "«Машина времени» в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-02-11"
+time: "20:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "€40–200"
+language: "русский"
+summary: "Европейский тур «Пой со мной!»: новые песни и классика группы."
+ticket_url: "https://biletkartina.tv/ru/event/Masina_vremeni_Evropejskij_tur_2026/limassol-2027-02-11"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://biletkartina.tv/ru/event/Masina_vremeni_Evropejskij_tur_2026/limassol-2027-02-11"
+  - title: "UzNews: программа концерта в Ташкенте"
+    url: "https://uznews.uz/ru/news/114309"
+  - title: "rRock: мини-альбом «Пой со мной!»"
+    url: "https://rrock.ru/news.rrock?id=66330"

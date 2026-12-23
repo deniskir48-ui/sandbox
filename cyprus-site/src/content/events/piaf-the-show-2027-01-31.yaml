@@ -1,0 +1,18 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Piaf! The Show"
+status: published
+type: concert
+priority: 2
+date: "2027-01-31"
+time: "19:00"
+city: "Лимассол"
+venue: "Театр Паттихио"
+address: "Agias Zonis 4, Limassol"
+price: "от €49"
+language: "французский"
+more_dates: "29 января в Пафосе, 30 января в Никосии"
+summary: "Песни Эдит Пиаф в исполнении Натали Лермитт, на французском."
+ticket_url: "https://www.atriamusic.com/piaf"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/piaf"

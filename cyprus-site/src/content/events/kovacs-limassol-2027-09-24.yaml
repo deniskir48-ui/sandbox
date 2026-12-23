@@ -1,0 +1,20 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Kovacs"
+display_title: "Kovacs в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-09-24"
+time: "20:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €39"
+age: "16+"
+summary: "Нидерландская певица с хитом My Love."
+ticket_url: "https://eventhero.cy/ru/kovacs"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://eventhero.cy/ru/kovacs"
+  - title: "SoldOut Tickets"
+    url: "https://www.soldoutticketbox.com/"

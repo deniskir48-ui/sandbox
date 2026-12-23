@@ -1,0 +1,17 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Malevo: Argentina Show"
+status: published
+type: concert
+priority: 2
+date: "2027-02-21"
+time: "19:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €49"
+more_dates: "20 февраля в Никосии"
+summary: "16 танцоров из Аргентины: маламбо, барабаны и болеадорас."
+ticket_url: "https://www.atriamusic.com/malevo"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/malevo"

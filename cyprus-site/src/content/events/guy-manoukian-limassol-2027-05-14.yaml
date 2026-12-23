@@ -1,0 +1,17 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Guy Manoukian"
+display_title: "Guy Manoukian в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-05-14"
+time: "20:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €70"
+summary: "Ливанский пианист: восточные мелодии и рояль."
+ticket_url: "https://www.soldoutticketbox.com/en/event/guy-manoukian-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.soldoutticketbox.com/en/event/guy-manoukian-2027"

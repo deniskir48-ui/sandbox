@@ -199,7 +199,7 @@ const factsRu = (e) => [
 
 // Ссылка события (ticket_url или первый источник): «Билеты», если это сайт продажи, иначе «Подробнее»; адрес сайта виден (DEC-W104).
 // Не повторяем ссылку, которая уже стоит в «Запись» или «Подробнее».
-const SELLERS = /(^|\.)(soldout\.com\.cy|soldoutticketbox\.com|livemusiczone\.fun|radario\.ru|rsrvin\.com|eventor\.com\.cy|tickets\.atriamusic\.com|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
+const SELLERS = /(^|\.)(soldout\.com\.cy|soldoutticketbox\.com|livemusiczone\.fun|radario\.ru|rsrvin\.com|eventor\.com\.cy|(?:tickets\.)?atriamusic\.com|fienta\.com|biletkartina\.tv|adatickets\.com|myticketcy\.com|interticket\.com|tickets\.thoc\.org\.cy|luma\.com|lu\.ma|tickettailor\.com|mticket\.eu|ticket\.satirikotheatro\.com|eventhero\.cy|eventbrite\.[a-z.]+|ticketmaster\.[a-z.]+|more\.com|fever\.pxf\.io|feverup\.com|gisekibris\.com|ra\.co|ticketshop\.cy|tickethour\.com\.cy|bookycy\.com)$/;
 const linkRow = (e) => {
   const u = e.ticket_url ?? e.sources?.[0]?.url;
   if (!u || u === e.booking_url || u === e.info_url) return null;
@@ -223,7 +223,9 @@ const dayEnd = (e) => {
 // Отдельная страница события (DEC-W106): только у главного и интересного (приоритет 1–2), у «Знакомств»
 // и у того, что идёт дольше недели (деревни, парки, выставки). Остальное — на афише, в подборках и поиске, без своей страницы
 // и без карты сайта: Google не индексирует сотни коротких страниц на пару дней, а они тянут вниз остальной сайт.
-const hasPage = (e) => (e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
+// Концерт в нескольких городах (DEC-W145): запись на каждый день, а страница одна, у последней даты; остальные ведут на неё через page_of.
+const pageOf = (e) => e.page_of ?? (hasPage(e) ? e.id.slice(2) : null);
+const hasPage = (e) => !e.page_of && ((e.priority ?? 3) <= 2 || tags(e).includes('dating') || (isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7));
 const isPick = (e) => (e.priority ?? 3) === 1 && !(isLong(e) && (day(e.end_date) - day(e.date)) / 864e5 > 7);
 // Метки на плитке (как «бесплатно» и «сегодня» на больших афишах): только когда это прямо сказано в данных события.
 const isFree = (e) => (e._ru ? isFree(e._ru) : e.price ? /бесплатн|свободн|free/i.test(e.price) && !/\d/.test(e.price)
@@ -249,7 +251,7 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
     eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
-    description: (e.summary ?? e.description ?? '').slice(0, 160), url: hasPage(e) ? `${SITE_URL}/cyprus/afisha/${e.id.slice(2)}/` : `${SITE_URL}${cfg.path}#${e.id}`,
+    description: (e.summary ?? e.description ?? '').slice(0, 160), url: pageOf(e) ? `${SITE_URL}/cyprus/afisha/${pageOf(e)}/` : `${SITE_URL}${cfg.path}#${e.id}`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
     image: [`${SITE_URL}${cfg.path}og.png`],
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
@@ -481,7 +483,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   const attrs = (e) => `data-id="${e.id}" data-kind="${cfg.kindOf(e)}"${cfg.collections ? ` data-c="${collectionsOf(e).join(' ')}"` : ''} data-start="${e.date}" data-end="${e.end_date ?? e.date}" data-time="${e.time ?? ''}" data-prio="${e.priority ?? 3}" data-reg="${esc(regionsOfEvent(e).join('|'))}"${isLong(e) ? ' data-long="1"' : ''}${e.open_days?.length ? ` data-days="${e.open_days.join(' ')}"` : ''}${dayEnd(e) ? ` data-et="${dayEnd(e)}"` : ''}${isFree(e) ? ' data-free="1"' : ''}${isRu(e) ? ' data-ru="1"' : ''} data-q="${esc(searchText(e, cfg))}"`;
   const tagsOf = (e) => (isFree(e) || isRu(e) ? `<span class="ev-tags">${isFree(e) ? '<span class="tag free">Бесплатно</span>' : ''}${isRu(e) ? '<span class="tag ru">На русском</span>' : ''}</span>` : '');
   // Плитка ведёт на страницу события, если она есть (DEC-W108): в коде страницы прямые ссылки для поисковиков; клик скрипт перехватывает и открывает карточку, как раньше.
-  const evHref = (e) => (!artifact && hasPage(e) ? `/cyprus/afisha/${e.id.slice(2)}/` : `#${e.id}`);
+  const evHref = (e) => (!artifact && pageOf(e) ? `/cyprus/afisha/${pageOf(e)}/` : `#${e.id}`);
   const card = (e) => `
         <li ${attrs(e)}>
           <a class="ev" href="${evHref(e)}" data-id="${e.id}">
@@ -507,7 +509,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
 
   // Данные для карточки события — только публичные поля.
   const detail = Object.fromEntries(list.map((e) => [e.id, {
-    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ...(hasPage(e) ? [['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${e.id.slice(2)}/`]] : [])],
+    kind: cfg.typeOf(e, true), icon: cfg.iconOf(e), group: cfg.kindOf(e), title: e.display_title ?? e.title, orig: e.display_title && e.display_title !== e.title ? e.title : '', facts: [...facts(e), ...(pageOf(e) ? [['Страница', 'Открыть отдельно', `${artifact ? SITE_URL : ''}/cyprus/afisha/${pageOf(e)}/`]] : [])],
     // Подробное описание из источников (description), если есть; иначе — строка из таблицы.
     summary: e.description ?? e.summary ?? '', map: mapUrl(e),
     start: e.date, end: e.end_date ?? e.date, park: (e.tags ?? []).includes('christmas-parks'),
@@ -1479,7 +1481,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">This week’s highlights</h2><a href="/en/cyprus/afisha/">All events →</a></div>
       <ul class="hpicks" id="hp">${enPicks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${hasPage(e) ? `/en/cyprus/afisha/${e.id.slice(2)}/` : '/en/cyprus/afisha/'}">
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pageOf(e) ? `/en/cyprus/afisha/${pageOf(e)}/` : '/en/cyprus/afisha/'}">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(EV_TYPE_EN[e.type] ?? 'Event')}</span>
           <b>${esc(e.en.title)}</b>
           <span class="w">${esc(dShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(evCityEn(e))}</span>
@@ -1697,7 +1699,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     // по умолчанию главное и интересное (приоритет 1–2), остальное по кнопке «Show all».
     const REG_EN = { 'Никосия': 'Nicosia', 'Лимассол': 'Limassol', 'Ларнака': 'Larnaca', 'Пафос': 'Paphos', 'Айя-Напа и Протарас': 'Ayia Napa and Protaras', 'Троодос': 'Troodos', 'Северный Кипр': 'Northern Cyprus', 'Онлайн': 'Online' };
     const COL_EN = { deti: 'For kids', music: 'Concerts and music', stage: 'Theatre, cinema and stand-up', expo: 'Exhibitions', party: 'Parties and clubs', learn: 'Workshops', active: 'Sport and outdoors', tours: 'Tours and walks', food: 'Food and wine', markets: 'Fairs and markets', talks: 'Talks and meetups' };
-    const hrefOf = (e) => (hasPage(e) ? `${EP}${e.id.slice(2)}/` : (linkRow(e)?.[2] ?? null));
+    const hrefOf = (e) => (pageOf(e) ? `${EP}${pageOf(e)}/` : (linkRow(e)?.[2] ?? null));
     const item = (e) => { const h = hrefOf(e), ext = h && /^https?:/.test(h), regs = regionsOfEvent(e).map((r) => REG.regions.indexOf(r)).filter((x) => x >= 0);
       return `<li data-end="${e.end_date ?? e.date}" data-p="${e.priority ?? 3}" data-r="${regs.join(' ')}" data-c="${collectionsOf(e).join(' ')}"${(e.priority ?? 3) > 2 ? ' hidden' : ''}>${h ? `<a href="${esc(h)}"${ext ? ' target="_blank" rel="noopener"' : ''}>` : '<div class="na">'}<small>${esc(EV_TYPE_EN[e.type] ?? 'Event')}</small><b>${esc(e.en.title)}${ext ? ' ↗' : ''}</b><span>${esc(evWhenEn(e))} · ${esc(evCityEn(e))}</span>${e.en.text ? `<em>${esc(e.en.text.length > 140 ? `${e.en.text.slice(0, 140).replace(/\s+\S*$/, '')}…` : e.en.text)}</em>` : ''}${h ? '</a>' : '</div>'}</li>`; };
     const listPage = ({ path: lp, title, description, h1, lead, events, layers = true }) => {

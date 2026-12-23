@@ -1,0 +1,18 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "JONY"
+display_title: "JONY в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-03-11"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €69"
+age: "12+"
+language: "русский"
+summary: "Певец с хитами «Комета» и «Аллея»."
+ticket_url: "https://www.soldoutticketbox.com/en/event/jony-mar-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.soldoutticketbox.com/en/event/jony-mar-2027"

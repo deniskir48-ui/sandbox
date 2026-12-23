@@ -1,0 +1,19 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Piaf! The Show"
+status: published
+type: concert
+priority: 2
+page_of: piaf-the-show-2027-01-31
+date: "2027-01-29"
+time: "20:00"
+city: "Пафос"
+venue: "Театр Маркидио"
+address: "Andrea Geroudi 18, Paphos 8010"
+price: "от €49"
+language: "французский"
+more_dates: "30 января в Никосии, 31 января в Лимассоле"
+summary: "Песни Эдит Пиаф в исполнении Натали Лермитт, на французском."
+ticket_url: "https://www.atriamusic.com/piaf"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/piaf"

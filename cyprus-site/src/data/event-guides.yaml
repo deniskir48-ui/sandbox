@@ -4831,3 +4831,886 @@ items:
       - If the concert is cancelled, ticket fees are not refunded.
       - 'Tickets for people with disabilities: €80, write to cy-info@ticketmaster.cy.'
       - 'Ticketmaster phones: 77 777040, 70 007066.'
+  zero-people-limassol-2027-01-06:
+    lead:
+      ru: Рояль, голос и песни-исповеди. На Кипр дуэт везёт праздничную программу «Zeroждество».
+      en: A piano, a voice and confessional songs. The duo brings a festive programme to Cyprus.
+    days: {}
+    notes:
+      ru:
+      - 6 января на Кипре выходной, праздник Крещения.
+      - 'Красовицкого можно услышать ещё раз в феврале: он играет Уинстона Смита в [рок-опере «1984»](/cyprus/afisha/rok-opera-1984-limassol-2027-02-09/).'
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      - Возраст 6+.
+      en:
+      - 6 January is a public holiday in Cyprus, Epiphany.
+      - Krasovitsky is back in February as Winston Smith in the [rock opera 1984](/en/cyprus/afisha/rok-opera-1984-limassol-2027-02-09/).
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+      - Age 6+.
+    sections:
+      ru:
+      - title: Кто это
+        text: 'Дуэт Александра Красовицкого, лидера группы Animal ДжаZ, и пианиста Александра Заранкина. Они играют пиано-рок: вместо гитар фортепиано, вместо громких припевов личные тексты. За 15 лет у группы вышло восемь студийных альбомов.'
+      - title: Чего ждать
+        text: Это концерт, на котором слушают слова. Прозвучат песни с нового альбома и главные хиты.
+      en:
+      - title: Who they are
+        text: 'A duo of Alexander Krasovitsky, leader of the band Animal JaZ, and pianist Alexander Zarankin. They play piano rock: a piano instead of guitars and very personal lyrics. In 15 years they have released eight studio albums.'
+      - title: What to expect
+        text: A concert where people listen to the words. The duo will play songs from the new album and its best-known ones.
+  neschastny-sluchay-limassol-2027-01-09:
+    lead:
+      ru: Группа Алексея Кортнева играет в Лимассоле два вечера подряд, и программы разные.
+      en: Alexey Kortnev’s band plays two evenings in a row in Limassol, and the programmes are different.
+    days: {}
+    notes:
+      ru:
+      - 23 декабря на 10 января оставалось 54 билета, не откладывайте.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      - Возраст 6+.
+      en:
+      - On 23 December there were 54 tickets left for 10 January, so do not wait.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+      - Age 6+.
+    sections:
+      ru:
+      - title: Какой вечер выбрать
+        table:
+          head:
+          - Когда
+          - Программа
+          - Билеты
+          rows:
+          - - 9 января, 20:00
+            - '«Халатный концерт»: камерный, можно сидеть рядом с артистами'
+            - €90–100
+          - - 10 января, 20:00
+            - '«С 1-го по 13-е»: большой новогодний концерт'
+            - €60–90
+      - title: Кто это
+        text: Комедийный рок, джаз и инди-поп с юмором и театром. Песни группы звучат в «Дне радио» и «Дне выборов», и в спектаклях, и в фильмах.
+      - title: Что такое «Халатный концерт»
+        text: Название от домашнего халата. На таких вечерах в Москве в 2018 году музыканты выходили в халатах и пижамах, и концерт превращался в [театрализованное чаепитие](https://www.mk.ru/culture/2018/12/15/aleksey-kortnev-i-ego-komanda-primeryat-khalaty-radi-zriteley.html). Как будет в Лимассоле, организатор подробно не пишет.
+      en:
+      - title: Which evening to choose
+        table:
+          head:
+          - When
+          - Programme
+          - Tickets
+          rows:
+          - - 9 January, 20:00
+            - '“Dressing gown” concert: intimate, with seats close to the musicians'
+            - €90–100
+          - - 10 January, 20:00
+            - '“From the 1st to the 13th”: the big New Year concert'
+            - €60–90
+      - title: Who they are
+        text: Comedy rock, jazz and indie pop with humour and theatre. The band’s songs feature in the Russian comedies Radio Day and Election Day, on stage and on screen.
+      - title: What the “dressing gown” concert is
+        text: At similar evenings in Moscow in 2018 the musicians came out in dressing gowns and pyjamas, and the concert turned into a [theatrical tea party](https://www.mk.ru/culture/2018/12/15/aleksey-kortnev-i-ego-komanda-primeryat-khalaty-radi-zriteley.html). The organiser does not give details for Limassol.
+  luca-minnelli-2027-01-12:
+    lead:
+      ru: Итальянский тенор поёт с симфоническим оркестром классику и современные песни в оперной манере.
+      en: An Italian tenor sings classics and modern songs in an operatic style with a symphony orchestra.
+    days: {}
+    notes:
+      ru:
+      - Пускают с любого возраста.
+      - На некоторых сайтах ещё висят старые даты, 21–22 июня 2026 года. Верные даты – 10 и 12 января.
+      - 'Театр Паттихио: Agias Zonis 4. Опоздавших могут не пустить.'
+      en:
+      - All ages are welcome.
+      - Some websites still show the old dates, 21–22 June 2026. The correct dates are 10 and 12 January.
+      - 'Pattihio Theatre: 4 Agias Zonis. Latecomers may not be admitted.'
+    sections:
+      ru:
+      - title: Где и когда
+        table:
+          head:
+          - Дата
+          - Город и зал
+          - Начало
+          rows:
+          - - 10 января
+            - Никосия, Муниципальный театр Никосии
+            - '20:00'
+          - - 12 января
+            - Лимассол, Театр Паттихио
+            - '20:00'
+      - title: Чего ждать
+        text: 'Luca Minnelli – лирический тенор. Свой стиль он называет поп-оперой: рядом с классическими номерами звучат современные песни в новых аранжировках. Полный список песен организатор не публикует. Концерт идёт 1 час 40 минут.'
+      en:
+      - title: Where and when
+        table:
+          head:
+          - Date
+          - City and venue
+          - Start
+          rows:
+          - - 10 January
+            - Nicosia, Nicosia Municipal Theatre
+            - '20:00'
+          - - 12 January
+            - Limassol, Pattihio Theatre
+            - '20:00'
+      - title: What to expect
+        text: 'Luca Minnelli is a lyric tenor. He calls his style pop opera: classical pieces next to modern songs in new arrangements. The organiser does not publish the full programme. The concert lasts 1 hour 40 minutes.'
+  k-pop-fever-nicosia-2027-01-17:
+    lead:
+      ru: Танцевальное шоу из Лондона с главными хитами кей-попа. Удобно, если ребёнок просит концерт BTS.
+      en: A dance show from London with the biggest K-pop hits. A good choice if your child is asking for a BTS concert.
+    days: {}
+    notes:
+      ru:
+      - Начало в 19:00, для воскресенья перед школой это удобно.
+      - Возраст организатор на странице не указал, уточните при покупке.
+      en:
+      - It starts at 19:00, which is handy for a Sunday before school.
+      - The organiser’s page does not state an age limit, so check when you buy.
+    sections:
+      ru:
+      - title: Чего ждать
+        text: 'На сцене 12 певцов и танцоров. Они исполняют хиты BTS, Blackpink, Twice и Stray Kids. Это трибьют: самих групп на сцене не будет, и детям об этом лучше сказать заранее.'
+      en:
+      - title: What to expect
+        text: 'Twelve singers and dancers perform hits by BTS, Blackpink, Twice and Stray Kids. It is a tribute: the original groups do not appear, and it is better to tell the kids in advance.'
+  lords-of-the-sound-hans-zimmer-2027-01-23:
+    lead:
+      ru: Музыка из «Интерстеллара», «Гладиатора» и «Пиратов Карибского моря» с оркестром, хором и рок-группой.
+      en: Music from Interstellar, Gladiator and Pirates of the Caribbean with an orchestra, a choir and a rock band.
+    days: {}
+    notes:
+      ru:
+      - Тот же оркестр привозит вторую программу, [музыку Эннио Морриконе](/cyprus/afisha/lords-of-the-sound-ennio-morricone-2027-01-24/). Её играют в Пафосе и Никосии.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      - 'Театр Маркидио в Пафосе: Andrea Geroudi 18.'
+      en:
+      - The same orchestra brings a second programme, [the music of Ennio Morricone](/en/cyprus/afisha/lords-of-the-sound-ennio-morricone-2027-01-24/), to Paphos and Nicosia.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+      - 'Markideio Theatre in Paphos: 18 Andrea Geroudi.'
+    sections:
+      ru:
+      - title: Где и когда
+        table:
+          head:
+          - Дата
+          - Город и зал
+          - Начало
+          rows:
+          - - 19 января
+            - Пафос, Театр Маркидио
+            - '19:00'
+          - - 21 января
+            - Лимассол, Monte Caputo
+            - '19:30'
+          - - 23 января
+            - Никосия, Муниципальный театр Никосии
+            - '19:30'
+      - title: Что сыграют
+        text: 'Организатор обещает музыку из «Дюны», «Тёмного рыцаря», «Интерстеллара», «Начала», «Гладиатора», «Пиратов Карибского моря», «Шерлока Холмса», «Пёрл-Харбора» и «Мадагаскара». Самого Циммера на сцене не будет: это концерт с его музыкой.'
+      - title: Кто играет
+        text: 'Lords of the Sound – симфонический оркестр, который делает из концерта шоу: свет, экраны, спецэффекты, рядом с оркестром рок-группа, хор и солисты. Коллективу около десяти лет.'
+      en:
+      - title: Where and when
+        table:
+          head:
+          - Date
+          - City and venue
+          - Start
+          rows:
+          - - 19 January
+            - Paphos, Markideio Theatre
+            - '19:00'
+          - - 21 January
+            - Limassol, Monte Caputo
+            - '19:30'
+          - - 23 January
+            - Nicosia, Nicosia Municipal Theatre
+            - '19:30'
+      - title: What they play
+        text: 'The organiser promises music from Dune, The Dark Knight, Interstellar, Inception, Gladiator, Pirates of the Caribbean, Sherlock Holmes, Pearl Harbor and Madagascar. Hans Zimmer himself does not appear: this is a concert of his music.'
+      - title: Who is playing
+        text: 'Lords of the Sound is a symphony orchestra that turns a concert into a show: lights, screens and effects, with a rock band, a choir and soloists next to the orchestra. It is about ten years old.'
+  lords-of-the-sound-ennio-morricone-2027-01-24:
+    lead:
+      ru: Мелодии из вестернов Серджо Леоне и «Однажды в Америке» с большим оркестром и солистами.
+      en: Melodies from Sergio Leone’s westerns and Once Upon a Time in America with a large orchestra and soloists.
+    days: {}
+    notes:
+      ru:
+      - В Лимассол эту программу не везут. Там оркестр играет [музыку Ханса Циммера](/cyprus/afisha/lords-of-the-sound-hans-zimmer-2027-01-23/).
+      - 'Театр Маркидио в Пафосе: Andrea Geroudi 18.'
+      en:
+      - This programme does not come to Limassol. There the orchestra plays [the music of Hans Zimmer](/en/cyprus/afisha/lords-of-the-sound-hans-zimmer-2027-01-23/).
+      - 'Markideio Theatre in Paphos: 18 Andrea Geroudi.'
+    sections:
+      ru:
+      - title: Где и когда
+        table:
+          head:
+          - Дата
+          - Город и зал
+          - Начало
+          rows:
+          - - 20 января
+            - Пафос, Театр Маркидио
+            - '19:00'
+          - - 24 января
+            - Никосия, Муниципальный театр Никосии
+            - '19:00'
+      - title: Что сыграют
+        text: Музыку из фильмов «Хороший, плохой, злой», «Однажды в Америке», «Миссия», «Новый кинотеатр „Парадизо“» и других. За оркестром на экранах идёт видеоряд.
+      - title: Кто играет
+        text: 'Lords of the Sound – симфонический оркестр, который делает из концерта шоу: свет, экраны, спецэффекты, рядом с оркестром рок-группа, хор и солисты. Коллективу около десяти лет.'
+      en:
+      - title: Where and when
+        table:
+          head:
+          - Date
+          - City and venue
+          - Start
+          rows:
+          - - 20 January
+            - Paphos, Markideio Theatre
+            - '19:00'
+          - - 24 January
+            - Nicosia, Nicosia Municipal Theatre
+            - '19:00'
+      - title: What they play
+        text: Music from The Good, the Bad and the Ugly, Once Upon a Time in America, The Mission, Cinema Paradiso and other films, with visuals on LED screens behind the orchestra.
+      - title: Who is playing
+        text: 'Lords of the Sound is a symphony orchestra that turns a concert into a show: lights, screens and effects, with a rock band, a choir and soloists next to the orchestra. It is about ten years old.'
+  anime-sympho-show-limassol-2027-01-22:
+    lead:
+      ru: Больше 20 саундтреков из аниме, от «Наруто» до «Ходячего замка», с оркестром, рок-группой и хором.
+      en: More than 20 anime soundtracks, from Naruto to Howl’s Moving Castle, with an orchestra, a rock band and a choir.
+    days: {}
+    notes:
+      ru:
+      - За день до этого в том же зале Lords of the Sound играют [музыку Ханса Циммера](/cyprus/afisha/lords-of-the-sound-hans-zimmer-2027-01-23/).
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - The day before, Lords of the Sound play [the music of Hans Zimmer](/en/cyprus/afisha/lords-of-the-sound-hans-zimmer-2027-01-23/) at the same venue.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Что сыграют
+        text: Музыку из «Атаки титанов», «Наруто», «Евангелиона», «Ван-Писа», «Тетради смерти», «Блича», «Ходячего замка», «Ковбоя Бибопа», «Клинка, рассекающего демонов», «Токийского гуля» и других.
+      - title: Кто играет
+        text: 'Оркестр «38 самураев»: 38 музыкантов, проект вырос из Lords of the Sound. С ними поют приглашённые солисты Yasya и Elias. На Кипр шоу приезжает впервые.'
+      en:
+      - title: What they play
+        text: Music from Attack on Titan, Naruto, Neon Genesis Evangelion, One Piece, Death Note, Bleach, Howl’s Moving Castle, Cowboy Bebop, Demon Slayer, Tokyo Ghoul and more.
+      - title: Who is playing
+        text: 'The 38 Samurai orchestra: 38 musicians, a project that grew out of Lords of the Sound, with guest soloists Yasya and Elias. It is the show’s first time in Cyprus.'
+  nesterov-quartet-limassol-2027-01-24:
+    lead:
+      ru: Знакомые мелодии из кино и мультфильмов, сыгранные как джаз. Самый дешёвый концерт в нашем списке на 2027 год.
+      en: Familiar tunes from films and cartoons played as jazz. The cheapest concert on our 2027 list.
+    days: {}
+    notes:
+      ru:
+      - Вход с 19:00, начало в 20:00.
+      - Возраст 18+.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся в силе, если отменят, вернут всю сумму.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Doors open at 19:00, the concert starts at 20:00.
+      - Age 18+.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get a full refund.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Чего ждать
+        text: Саундтреки в новых аранжировках с живой импровизацией. Угадывать, откуда мелодия, – половина удовольствия. Вечер длится около двух часов.
+      - title: Сколько стоит
+        table:
+          head:
+          - Место
+          - Цена
+          rows:
+          - - Сбоку от сцены
+            - €15
+          - - Ближе к центру, у окна
+            - €20–25
+          - - По центру
+            - €25–30
+      en:
+      - title: What to expect
+        text: Soundtracks in new arrangements with live improvisation. Guessing where each tune comes from is half the fun. The evening lasts about two hours.
+      - title: Ticket prices
+        table:
+          head:
+          - Seat
+          - Price
+          rows:
+          - - At the side of the stage
+            - €15
+          - - Closer to the centre, by the window
+            - €20–25
+          - - Centre
+            - €25–30
+  alexia-nicosia-2027-01-25:
+    lead:
+      ru: Певица Алексия (Αλέξια) показывает на Кипре программу о своих сорока годах в музыке. До этого в Афинах она проходила с аншлагами.
+      en: Singer Alexia (Αλέξια) brings to Cyprus a programme about her forty years in music. It was sold out in Athens.
+    days: {}
+    notes:
+      ru:
+      - Билеты продаёт Ticketmaster Cyprus, справки по телефону 99 059257.
+      - 'Театр: Strovolou Ave 100, Строволос. Телефон: 22 313010.'
+      en:
+      - 'Tickets are sold by Ticketmaster Cyprus; enquiries: 99 059257.'
+      - 'The theatre: 100 Strovolou Ave, Strovolos. Phone: 22 313010.'
+    sections:
+      ru:
+      - title: Чего ждать
+        text: Личный концерт-рассказ. Алексия переходит от попа и джаза к трип-хопу, госпелу, фолку и электронике. В программе есть музыка из кино, Микис Теодоракис и Чик Кориа, много импровизации. Певица говорит с залом, скорее всего, по-гречески.
+      en:
+      - title: What to expect
+        text: A personal concert. Alexia moves from pop and jazz to trip hop, gospel, folk and electronic music. The programme includes film music, Mikis Theodorakis and Chick Corea, with plenty of improvisation. She talks to the audience, most likely in Greek.
+  engelbert-humperdinck-limassol-2027-01-28:
+    lead:
+      ru: Голос хитов Release Me и The Last Waltz. Ему 90 лет, он сам выходит на сцену и поёт полный концерт.
+      en: The voice of Release Me and The Last Waltz. He is 90 and still performs a full concert.
+    days: {}
+    notes:
+      ru:
+      - Ближе к дате проверьте, что концерт не перенесли.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - Check closer to the date that the concert has not been moved.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Что он поёт
+        text: На [концерте в Окленде](https://13thfloor.co.nz/engelbert-humperdinck-kiri-te-kanawa-theatre-june-30-2026-13th-floor-concert-review/) 30 июня 2026 года были A Man Without Love, After the Lovin’, Spanish Eyes, Quando, Quando, Quando, The Last Waltz и Release Me, а на бис My Way. В Лимассоле список может отличаться.
+      - title: Чего ждать
+        text: 'Концерт в духе Лас-Вегаса: живая группа, шутки про возраст, истории между песнями. Часть песен он поёт сидя. В Окленде зал подпевал и танцевал в проходах.'
+      - title: Правда ли, что это прощальный тур
+        text: В кипрской афише тур называется The Last Waltz, «Последний вальс». Но летом 2026 года певец ездил уже с туром под названием Celebration и говорил со сцены, что скоро вернётся.
+      en:
+      - title: What he sings
+        text: At his [Auckland concert](https://13thfloor.co.nz/engelbert-humperdinck-kiri-te-kanawa-theatre-june-30-2026-13th-floor-concert-review/) on 30 June 2026 the set included A Man Without Love, After the Lovin’, Spanish Eyes, Quando, Quando, Quando, The Last Waltz and Release Me, with My Way as the encore. Limassol may differ.
+      - title: What to expect
+        text: 'A Las Vegas-style show: a live band, jokes about his age and stories between songs. He sings part of the set sitting down. In Auckland people sang along and danced in the aisles.'
+      - title: Is it really a farewell tour
+        text: The Cyprus listing calls the tour The Last Waltz. But in summer 2026 the singer was already touring under the name Celebration and told the audience he would be back soon.
+  piaf-the-show-2027-01-31:
+    lead:
+      ru: Песни Эдит Пиаф вживую поёт французская певица Натали Лермитт.
+      en: French singer Nathalie Lermitte performs Édith Piaf’s songs live.
+    days: {}
+    notes:
+      ru:
+      - Летом для Никосии объявляли другой зал. Сейчас у организатора стоит Pallas Theatre, своей парковки у него нет.
+      - 'Театр Паттихио: Agias Zonis 4. Опоздавших могут не пустить.'
+      - 'Театр Маркидио: Andrea Geroudi 18, Пафос.'
+      en:
+      - In summer another Nicosia venue was announced. The organiser now lists Pallas Theatre, which has no parking of its own.
+      - 'Pattihio Theatre: 4 Agias Zonis. Latecomers may not be admitted.'
+      - 'Markideio Theatre: 18 Andrea Geroudi, Paphos.'
+    sections:
+      ru:
+      - title: Где и когда
+        table:
+          head:
+          - Дата
+          - Город и зал
+          - Начало
+          rows:
+          - - 29 января
+            - Пафос, Театр Маркидио
+            - '20:00'
+          - - 30 января
+            - Никосия, Pallas Theatre
+            - '20:00'
+          - - 31 января
+            - Лимассол, Театр Паттихио
+            - '19:00'
+      - title: Чего ждать
+        text: 'Концерт-спектакль о жизни Пиаф: живая музыка, архивные кадры и песни на французском. Главная тема новой версии – любовь певицы к своей публике. По словам организатора, шоу видели больше двух миллионов человек.'
+      - title: Кто придумал
+        text: Постановщик и продюсер Жиль Марсалья. На Кипр шоу приезжает впервые, это часть мирового тура.
+      en:
+      - title: Where and when
+        table:
+          head:
+          - Date
+          - City and venue
+          - Start
+          rows:
+          - - 29 January
+            - Paphos, Markideio Theatre
+            - '20:00'
+          - - 30 January
+            - Nicosia, Pallas Theatre
+            - '20:00'
+          - - 31 January
+            - Limassol, Pattihio Theatre
+            - '19:00'
+      - title: What to expect
+        text: 'A concert with a story: live music, archive footage and songs in French. The new version is about Piaf’s love for her audience. The organiser says more than two million people have seen the show.'
+      - title: Who created it
+        text: Director and producer Gil Marsalla. This is the show’s first time in Cyprus, part of a world tour.
+  yulia-kogan-limassol-2027-02-05:
+    lead:
+      ru: Голос хитов «Ленинграда» поёт их в Лимассоле и добавляет свои песни.
+      en: The voice behind many Leningrad hits sings them in Limassol and adds her own songs.
+    days: {}
+    notes:
+      ru:
+      - В песнях «Ленинграда» бывает мат, хотя возраст у концерта 12+. Подумайте, брать ли подростка.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Leningrad songs can contain strong language, although the age limit is 12+. Think twice before bringing a teenager.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Кто это
+        text: Юлия Коган несколько лет пела в «Ленинграде» рядом с Сергеем Шнуровым, а потом начала сольную карьеру.
+      - title: Чего ждать
+        text: 'Громкий и весёлый вечер: шуточные песни «Ленинграда», свои песни и несколько баллад.'
+      en:
+      - title: Who she is
+        text: Yulia Kogan sang for several years in Leningrad, the band led by Sergey Shnurov, and then started a solo career.
+      - title: What to expect
+        text: 'A loud and cheerful evening: Leningrad’s comic songs, her own songs and a few ballads.'
+  rok-opera-1984-limassol-2027-02-09:
+    lead:
+      ru: История Уинстона и Джулии из романа Оруэлла, перенесённая в мир ток-шоу и экранов. Стихи написала Вера Полозкова.
+      en: The story of Winston and Julia from Orwell’s novel, moved to a world of talk shows and screens. The lyrics are by poet Vera Polozkova.
+    days: {}
+    notes:
+      ru:
+      - Спектакль идёт три часа с антрактом.
+      - Цену на странице организатора не видно, смотрите у продавца.
+      - 'Театр Паттихио: Agias Zonis 4. Опоздавших могут не пустить.'
+      - Возраст 12+.
+      en:
+      - The show lasts three hours with an interval, in Russian.
+      - The organiser’s page does not show the price, so check with the seller.
+      - 'Pattihio Theatre: 4 Agias Zonis. Latecomers may not be admitted.'
+      - Age 12+.
+    sections:
+      ru:
+      - title: О чём
+        text: Большой Брат здесь не следит из-за камеры, а ведёт прямой эфир. Двое пытаются сохранить любовь там, где чувства стали преступлением. Режиссёр Константин Каменский говорит, что хотел рассказать историю с надеждой, без оруэлловской тяжести.
+      - title: Кто играет
+        table:
+          head:
+          - Роль
+          - Артист
+          rows:
+          - - Уинстон Смит
+            - Александр Красовицкий, Animal ДжаZ и Zero People
+          - - Джулия
+            - Теона Дольникова
+          - - Телеведущий
+            - Евгений Пронин
+          - - Парсонс
+            - Владимир Дараганов
+        after: Аранжировки написал Красовицкий, вся музыка создана для этого спектакля.
+      en:
+      - title: What it is about
+        text: 'Big Brother no longer watches from behind a camera: he goes live on air. Two people try to keep their love where feelings are a crime. Director Konstantin Kamensky says he wanted to tell a story with hope rather than Orwell’s heaviness.'
+      - title: The cast
+        table:
+          head:
+          - Role
+          - Artist
+          rows:
+          - - Winston Smith
+            - Alexander Krasovitsky of Animal JaZ and Zero People
+          - - Julia
+            - Teona Dolnikova
+          - - The TV host
+            - Evgeny Pronin
+          - - Parsons
+            - Vladimir Daraganov
+        after: Krasovitsky wrote the arrangements, and all the music was composed for this production.
+  mashina-vremeni-limassol-2027-02-11:
+    lead:
+      ru: Андрей Макаревич, Александр Кутиков и классика русского рока. Тур называется «Пой со мной!», и подпевать здесь будут все.
+      en: Andrey Makarevich, Alexander Kutikov and the classics of Russian rock. The tour is called “Sing with me!”, and everyone will.
+    days: {}
+    notes:
+      ru:
+      - 23 декабря у продавца оставалось три самых дешёвых билета.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - On 23 December the seller had three of the cheapest tickets left.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Что сыграют
+        text: 'Программа названа по мини-альбому 2025 года. В нём пять песен: заглавную написал Кутиков, остальные Макаревич. Старые хиты тоже будут: для концерта в Ташкенте в декабре 2026 года [объявляли](https://uznews.uz/ru/news/114309) «Марионеток», «Синюю птицу» и «Поворот».'
+      - title: Почему стоит проверить дату
+        text: 11 февраля стоит на сайте группы и у продавца BiletKartina. В части афиш до сих пор 5 февраля. В 2026 году концерт на Кипре срывался дважды, поэтому перед дорогой проверьте ещё раз.
+      en:
+      - title: What they play
+        text: 'The programme is named after a 2025 mini-album of five songs: Kutikov wrote the title track, Makarevich the rest. The old hits are there too: for the Tashkent concert in December 2026 the band [announced](https://uznews.uz/ru/news/114309) Marionettes, Blue Bird and Povorot.'
+      - title: Why check the date
+        text: 11 February is on the band’s website and at the seller BiletKartina. Some listings still show 5 February. The Cyprus concert fell through twice in 2026, so check again before you go.
+  vasya-oblomov-limassol-2027-02-19:
+    lead:
+      ru: Сатира, ирония и песни, которые разбирают на цитаты. В Лимассоле Обломов представит альбом «Как всё было на самом деле».
+      en: Satire, irony and songs people quote. In Limassol Oblomov presents his latest album.
+    days: {}
+    notes:
+      ru:
+      - Вход с 19:00, начало в 20:00.
+      - Возраст 18+.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся в силе, если отменят, вернут всю сумму.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Doors open at 19:00, the concert starts at 20:00.
+      - Age 18+.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get a full refund.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Кто это
+        text: Музыкант, поэт и продюсер, известный социальной сатирой. Участвовал в проекте «Гражданин поэт».
+      - title: Чего ждать
+        text: Прозвучат песни с альбома, который вышел осенью 2025 года, и самые известные старые. Вечер длится около двух часов.
+      - title: Сколько стоит
+        table:
+          head:
+          - Место
+          - Цена
+          rows:
+          - - Сбоку от сцены
+            - €40
+          - - Ближе к центру, у окна
+            - €50
+          - - По центру
+            - €60–80
+      en:
+      - title: Who he is
+        text: A musician, poet and producer known for social satire. He took part in the project Citizen Poet.
+      - title: What to expect
+        text: Songs from the album released in autumn 2025 and the best-known older ones. The evening lasts about two hours.
+      - title: Ticket prices
+        table:
+          head:
+          - Seat
+          - Price
+          rows:
+          - - At the side of the stage
+            - €40
+          - - Closer to the centre, by the window
+            - €50
+          - - Centre
+            - €60–80
+  malevo-argentina-show-2027-02-21:
+    lead:
+      ru: Шестнадцать танцоров, огромные барабаны и чечётка, за которой не успевает глаз.
+      en: Sixteen dancers, huge drums and footwork too fast for the eye.
+    days: {}
+    notes:
+      ru:
+      - В некоторых афишах начало 20:00. У организатора 19:00, приезжайте к этому времени.
+      - Слов в шоу почти нет, язык знать не нужно.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - Some listings say 20:00. The organiser says 19:00, so come for that time.
+      - There are hardly any words in the show.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Где и когда
+        table:
+          head:
+          - Дата
+          - Город и зал
+          - Начало
+          rows:
+          - - 20 февраля
+            - Никосия, Муниципальный театр Никосии
+            - '19:00'
+          - - 21 февраля
+            - Лимассол, Monte Caputo
+            - '19:00'
+      - title: Что такое маламбо
+        text: Мужской танец аргентинских пастухов-гаучо, похожий на поединок. Танцоры отбивают ногами быстрый сложный ритм, у Malevo к нему добавлены движения фламенко.
+      - title: Что ещё на сцене
+        text: 'Большие барабаны бомбо легуэро и болеадорас: ремни с тяжёлыми шарами, которые артисты раскручивают на огромной скорости. Раньше это было оружие гаучо.'
+      - title: Кто это
+        text: Труппу собрал в 2015 году хореограф Матиас Хайме. Она выступала на Royal Variety Performance перед британской королевской семьёй. На Кипр приезжает впервые.
+      en:
+      - title: Where and when
+        table:
+          head:
+          - Date
+          - City and venue
+          - Start
+          rows:
+          - - 20 February
+            - Nicosia, Nicosia Municipal Theatre
+            - '19:00'
+          - - 21 February
+            - Limassol, Monte Caputo
+            - '19:00'
+      - title: What malambo is
+        text: A men’s dance of the Argentine gauchos that looks like a duel. The dancers beat out a fast, complex rhythm with their feet, and Malevo adds elements of flamenco.
+      - title: What else is on stage
+        text: 'Large bombo legüero drums and boleadoras: straps with heavy balls that the performers spin at great speed. They used to be a gaucho weapon.'
+      - title: Who they are
+        text: Choreographer Matías Jaime founded the company in 2015. It has performed at the Royal Variety Performance in front of the British royal family. This is its first time in Cyprus.
+  nuki-limassol-2027-02-25:
+    lead:
+      ru: 'Лимассол открывает тур «В норме»: новый альбом Нуки вышел 11 декабря 2026 года.'
+      en: 'Limassol opens Nuki’s new tour: the album came out on 11 December 2026.'
+    days: {}
+    notes:
+      ru:
+      - Вход с 20:00, начало в 21:00.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Doors open at 20:00, the concert starts at 21:00.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Кто это
+        text: Нуки – это Дарья Ставрович, бывшая вокалистка группы «Слот». Многие запомнили её по шоу «Голос» 2016 года, где она спела Zombie группы The Cranberries и дошла до полуфинала.
+      - title: Чего ждать
+        text: Альтернативный рок, громкий и злой. На альбоме 13 треков, среди них «Батискаф», «Край» и «Притворяться». Концерт идёт до 23:00.
+      - title: Сколько стоит
+        table:
+          head:
+          - Билет
+          - Цена
+          rows:
+          - - Обычный
+            - €60
+          - - Столы, зоны 1–3
+            - €70, €80, €90
+          - - У бара
+            - €80
+          - - FAN
+            - €100
+          - - Билет на двоих
+            - €100
+        after: 'Вдвоём выгоднее взять билет на двоих: по €50 вместо €60.'
+      en:
+      - title: Who she is
+        text: Nuki is Daria Stavrovich, former vocalist of the band Slot. Many remember her from the 2016 season of the Russian show The Voice, where she sang Zombie by The Cranberries and reached the semi-final.
+      - title: What to expect
+        text: Loud and angry alternative rock. The new album has 13 tracks. The concert ends at 23:00.
+      - title: Ticket prices
+        table:
+          head:
+          - Ticket
+          - Price
+          rows:
+          - - Regular
+            - €60
+          - - Tables, zones 1–3
+            - €70, €80, €90
+          - - Bar zone
+            - €80
+          - - FAN
+            - €100
+          - - Ticket for two
+            - €100
+        after: 'For a couple the ticket for two is the better deal: €50 each instead of €60.'
+  jony-limassol-2027-03-11:
+    lead:
+      ru: Автор «Кометы» и «Аллеи» с большим концертом в Лимассоле.
+      en: The singer of Kometa and Alleya with a big concert in Limassol.
+    days: {}
+    notes:
+      ru:
+      - 'Время в афишах разное, 19:00 и 20:00: сверьте в билете.'
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      - Возраст 12+.
+      en:
+      - 'Listings give different times, 19:00 and 20:00: check your ticket.'
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+      - Age 12+.
+    sections:
+      ru:
+      - title: Кто это
+        text: 'Джахид Гусейнли родился в Баку и поёт поп и R&B на русском. Известные песни: «Комета», «Аллея», «Титры», Love Your Voice. В 2021 году выиграл шоу «Маска», в 2024 году был наставником в «Голос. Дети».'
+      - title: Чего ждать
+        text: Список песен не объявлен. Последний альбом «Рядом» вышел в 2025 году.
+      en:
+      - title: Who he is
+        text: Jahid Huseynli was born in Baku and sings pop and R&B in Russian. His best-known songs are Kometa, Alleya, Titry and Love Your Voice. He won the Russian show The Mask in 2021 and was a coach on The Voice Kids in 2024.
+      - title: What to expect
+        text: The set list has not been announced. His latest album came out in 2025.
+  loqiemean-limassol-2027-03-12:
+    lead:
+      ru: Рэп, альтернативный рок и электроника. Локимин говорит о личном и о том, что происходит вокруг, часто с чёрным юмором.
+      en: Rap, alternative rock and electronics. Loqiemean speaks about personal and social issues, often with dark humour.
+    days: {}
+    notes:
+      ru:
+      - Вход с 19:00, начало в 20:00, вечер длится около двух часов.
+      - Возраст 18+.
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся в силе, если отменят, вернут всю сумму.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Doors open at 19:00, the concert starts at 20:00 and lasts about two hours.
+      - Age 18+.
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get a full refund.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Что нового
+        text: В 2026 году он выпускает альбом «Шкурный интерес» частями, по два трека раз в несколько месяцев. Предыдущий альбом ACCEPT ALL COOKIES вышел в 2025 году.
+      - title: Сколько стоит
+        table:
+          head:
+          - Место
+          - Цена
+          rows:
+          - - Фан-зона, места сбоку
+            - €45
+          - - Ближе к центру, у окна
+            - €60
+          - - По центру
+            - €75
+      en:
+      - title: What is new
+        text: In 2026 he has been releasing a new album in parts, two tracks every few months. The previous album, ACCEPT ALL COOKIES, came out in 2025.
+      - title: Ticket prices
+        table:
+          head:
+          - Seat
+          - Price
+          rows:
+          - - Fan zone, side seats
+            - €45
+          - - Closer to the centre, by the window
+            - €60
+          - - Centre
+            - €75
+  kasta-paphos-2027-05-02:
+    lead:
+      ru: Классика русского рэпа под открытым небом. В нашем списке это единственный русскоязычный концерт в Пафосе.
+      en: Russian rap classics in the open air. It is the only Russian-language concert in Paphos on our list.
+    days: {}
+    notes:
+      ru:
+      - 2 мая 2027 года – православная Пасха. Такси, столик и жильё бронируйте заранее.
+      - Площадка открытая, вечером в мае бывает прохладно.
+      - Возраст 18+.
+      en:
+      - 2 May 2027 is Orthodox Easter Sunday. Book a taxi, a table and a place to stay in advance.
+      - The venue is outdoors, and May evenings can be cool.
+      - Age 18+.
+    sections:
+      ru:
+      - title: Кто это
+        text: 'Группа из Ростова-на-Дону, вместе с 1999 года: Влади, Шым, Хамиль и Змей. Музыку делает Влади, тексты каждый пишет сам.'
+      - title: Чего ждать
+        text: Программу для Пафоса пока не объявили. На концертах 2026 года группа играла Greatest Hits, главные песни за 25 с лишним лет.
+      en:
+      - title: Who they are
+        text: 'A group from Rostov-on-Don, together since 1999: Vladi, Shym, Khamil and Zmey. Vladi makes the music, and everyone writes their own lyrics.'
+      - title: What to expect
+        text: The Paphos programme has not been announced. In 2026 the group toured with Greatest Hits, its main songs from more than 25 years.
+  guy-manoukian-limassol-2027-05-14:
+    lead:
+      ru: Рояль и восточные мелодии в современной обработке.
+      en: A piano and oriental melodies in modern arrangements.
+    days: {}
+    notes:
+      ru:
+      - €70 – ранняя цена, дальше билеты могут подорожать.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - €70 is the early-bird price, so tickets may go up.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Кто это
+        text: Ливанский пианист и композитор армянского происхождения. По образованию юрист, играл в баскетбол за бейрутский клуб «Оменетмен».
+      - title: Чего ждать
+        text: Восточные мелодии в современной обработке. Программу для Лимассола организатор пока не публикует.
+      en:
+      - title: Who he is
+        text: A Lebanese-Armenian pianist and composer. He has a law degree and played basketball for the Homenetmen club in Beirut.
+      - title: What to expect
+        text: Oriental melodies in modern arrangements. The organiser has not published the Limassol programme yet.
+  cockney-rejects-limassol-2027-05-27:
+    lead:
+      ru: Уличный панк из Восточного Лондона, на сцене с 1978 года. Их песня дала имя целому жанру, Oi!.
+      en: Street punk from the East End of London, on stage since 1978. One of their songs gave the Oi! genre its name.
+    days: {}
+    notes:
+      ru:
+      - Вход с 20:00, начало в 21:00.
+      - Возраст 18+.
+      - 'Ещё один панк-концерт в этом зале: [The Exploited](/cyprus/afisha/the-exploited-limassol-2027-01-20/) 20 января.'
+      - Билеты не возвращают и не меняют. Если концерт перенесут, они останутся в силе, если отменят, вернут всю сумму.
+      - 'Music Hall: Georgiou A'' 89A, Гермасойя. Телефон: 96 334495.'
+      en:
+      - Doors open at 20:00, the concert starts at 21:00.
+      - Age 18+.
+      - 'Another punk show at the same hall: [The Exploited](/en/cyprus/afisha/the-exploited-limassol-2027-01-20/) on 20 January.'
+      - Tickets cannot be returned or exchanged. If the concert is moved they stay valid; if it is cancelled you get a full refund.
+      - 'Music Hall: 89A Georgiou A'', Germasogeia. Phone: 96 334495.'
+    sections:
+      ru:
+      - title: Кто приедет
+        text: Вокалист Джефф «Стинки» Тёрнер, гитарист Майкл «Ольга» Алгар, басист Джей-Джей Каос и барабанщик Рэй Даст. На Кипр группа возвращается.
+      - title: Что играют
+        text: Среди песен [последних концертов](https://www.setlist.fm/setlists/cockney-rejects-3bd6b05c.html) – The Greatest Cockney Rip Off, Bad Man и War on the Terraces.
+      - title: Сколько стоит
+        table:
+          head:
+          - Место
+          - Цена
+          rows:
+          - - Фан-зона
+            - €25
+          - - Сидячие места
+            - €30–50
+      en:
+      - title: Who is coming
+        text: Singer Jeff “Stinky” Turner, guitarist Michael “Olga” Algar, bassist JJ Kaos and drummer Ray Dust. The band returns to Cyprus.
+      - title: What they play
+        text: Songs from [recent concerts](https://www.setlist.fm/setlists/cockney-rejects-3bd6b05c.html) include The Greatest Cockney Rip Off, Bad Man and War on the Terraces.
+      - title: Ticket prices
+        table:
+          head:
+          - Place
+          - Price
+          rows:
+          - - Fan zone
+            - €25
+          - - Seats
+            - €30–50
+  kovacs-limassol-2027-09-24:
+    lead:
+      ru: Низкий голос, меховая шапка и мрачноватый соул. Концерт перенесли с 4 декабря 2026 года.
+      en: A deep voice, a fur hat and dark soul. The concert was moved from 4 December 2026.
+    days: {}
+    notes:
+      ru:
+      - Билеты с прежней даты, 4 декабря 2026 года, действительны.
+      - 'Цены у продавцов разные: на SoldOut от €39, на EventHero от €49. Сравните перед покупкой.'
+      - Вход с 19:00, начало в 20:00.
+      - Возраст 16+.
+      - Зал Monte Caputo находится в Пиргосе, к востоку от Лимассола. Обратную дорогу продумайте заранее.
+      en:
+      - Tickets for the earlier date, 4 December 2026, remain valid.
+      - 'Prices differ: from €39 on SoldOut, from €49 on EventHero. Compare before you buy.'
+      - Doors open at 19:00, the concert starts at 20:00.
+      - Age 16+.
+      - Monte Caputo is in Pyrgos, east of Limassol. Plan your way back in advance.
+    sections:
+      ru:
+      - title: Кто это
+        text: Шэрон Ковач из Нидерландов. Прославилась в 2014 году с синглом My Love, а дебютный альбом Shades of Black возглавил нидерландский чарт. Из-за шапки её прозвали Wolflady.
+      - title: Чего ждать
+        text: Соул и нуар-поп с живым вокалом, около 90 минут. В 2026 году у неё вышел [новый альбом Static Tears](https://kovacsmusic.com/).
+      en:
+      - title: Who she is
+        text: Sharon Kovacs from the Netherlands. She became known in 2014 with the single My Love, and her debut album Shades of Black topped the Dutch chart. The hat earned her the nickname Wolflady.
+      - title: What to expect
+        text: Soul and pop noir with live vocals, about 90 minutes. Her [new album Static Tears](https://kovacsmusic.com/) came out in 2026.

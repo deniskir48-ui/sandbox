@@ -1,0 +1,19 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Юлия Коган"
+display_title: "Юлия Коган в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-02-05"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€30–60"
+age: "12+"
+language: "русский"
+summary: "Бывшая вокалистка «Ленинграда» с хитами группы и своими песнями."
+ticket_url: "https://lims.radario.ru/events/2727283/tickets"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://lims.radario.ru/events/2727283/tickets"

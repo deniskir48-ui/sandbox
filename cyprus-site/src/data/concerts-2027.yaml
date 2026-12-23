@@ -6,6 +6,7 @@
 checked: "2026-12-23"
 concerts:
   - name: "Zero People"
+    page: zero-people-limassol-2027-01-06
     dates: [{ date: "2027-01-06", time: "20:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [ru, rock]
     price: "€45–90"
@@ -13,6 +14,7 @@ concerts:
     text: "Фортепианный рок Александра Красовицкого и Александра Заранкина. Праздничная программа «Zeroждество»: песни с нового альбома и главные хиты. 6+."
     en: { text: "Piano rock duo of Alexander Krasovitsky and Alexander Zarankin. A festive programme with songs from the new album and the main hits. In Russian, age 6+." }
   - name: "Несчастный случай"
+    page: neschastny-sluchay-limassol-2027-01-09
     dates:
       - { date: "2027-01-09", time: "20:00", city: "Лимассол", venue: "Music Hall", price: "€90–100" }
       - { date: "2027-01-10", time: "20:00", city: "Лимассол", venue: "Music Hall", price: "€60–90" }
@@ -27,6 +29,7 @@ concerts:
     text: "Первый большой концерт рэпера в Лимассоле. Стоячая фан-зона €79, Golden Zone ближе к сцене €119, места за столами от €199. 16+."
     en: { text: "The Russian rapper's first big concert in Limassol. Standing Fan Zone €79, Golden Zone €119, table seats from €199. Age 16+." }
   - name: "Luca Minnelli"
+    page: luca-minnelli-2027-01-12
     dates:
       - { date: "2027-01-10", time: "20:00", city: "Никосия", venue: "Муниципальный театр Никосии" }
       - { date: "2027-01-12", time: "20:00", city: "Лимассол", venue: "Театр Паттихио" }
@@ -36,6 +39,7 @@ concerts:
     text: "Итальянский тенор с симфоническим оркестром: классика и поп-опера. Идёт 1 час 40 минут, пускают с любого возраста."
     en: { text: "Italian tenor with a symphony orchestra: classics and pop opera. 1 hour 40 minutes, all ages." }
   - name: "K-Pop Fever"
+    page: k-pop-fever-nicosia-2027-01-17
     dates: [{ date: "2027-01-17", time: "19:00", city: "Никосия", venue: "Муниципальный театр Никосии" }]
     kinds: [show]
     price: "от €25"
@@ -43,6 +47,7 @@ concerts:
     text: "Трибьют из Лондона: 12 певцов и танцоров с хитами BTS, Blackpink, Twice и Stray Kids. Самих групп на сцене не будет."
     en: { text: "A tribute show from London: 12 singers and dancers with hits by BTS, Blackpink, Twice and Stray Kids. The original groups do not perform." }
   - name: "Lords of the Sound: музыка Ханса Циммера"
+    page: lords-of-the-sound-hans-zimmer-2027-01-23
     dates:
       - { date: "2027-01-19", time: "19:00", city: "Пафос", venue: "Театр Маркидио" }
       - { date: "2027-01-21", time: "19:30", city: "Лимассол", venue: "Monte Caputo" }
@@ -58,6 +63,7 @@ concerts:
     text: "Легенды британского панка, группа играет с 1979 года. Билеты с прежней даты действительны. 6+."
     en: { text: "British punk legends, on stage since 1979. Tickets bought for the earlier date remain valid. Age 6+." }
   - name: "Lords of the Sound: музыка Эннио Морриконе"
+    page: lords-of-the-sound-ennio-morricone-2027-01-24
     dates:
       - { date: "2027-01-20", time: "19:00", city: "Пафос", venue: "Театр Маркидио" }
       - { date: "2027-01-24", time: "19:00", city: "Никосия", venue: "Муниципальный театр Никосии" }
@@ -67,6 +73,7 @@ concerts:
     text: "Тот же оркестр, другая программа: «Хороший, плохой, злой», «Однажды в Америке», «Миссия», «Новый кинотеатр „Парадизо“». В Лимассол её не везут."
     en: { name: "Lords of the Sound: The Music of Ennio Morricone", text: "The same orchestra with another programme: The Good, the Bad and the Ugly, Once Upon a Time in America, The Mission, Cinema Paradiso. No Limassol date." }
   - name: "Anime Sympho-Show"
+    page: anime-sympho-show-limassol-2027-01-22
     dates: [{ date: "2027-01-22", time: "19:30", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [show]
     price: "от €49"
@@ -74,6 +81,7 @@ concerts:
     text: "Оркестр 38 Samurai, рок-группа и хор: больше 20 саундтреков из аниме, от «Наруто» и «Атаки титанов» до «Ходячего замка»."
     en: { text: "The 38 Samurai orchestra, a rock band and a choir: more than 20 anime soundtracks, from Naruto and Attack on Titan to Howl's Moving Castle." }
   - name: "Квартет Леонида Нестерова"
+    page: nesterov-quartet-limassol-2027-01-24
     dates: [{ date: "2027-01-24", time: "20:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [show]
     price: "€15–30"
@@ -81,6 +89,7 @@ concerts:
     text: "Музыка из фильмов и мультфильмов в джазовой обработке. Самый дешёвый концерт в списке. 18+."
     en: { name: "Leonid Nesterov Quartet", text: "Music from films and cartoons played as jazz. The cheapest concert on this list. Age 18+." }
   - name: "Алексия"
+    page: alexia-nicosia-2027-01-25
     orig: "Αλέξια"
     dates: [{ date: "2027-01-25", time: "20:30", city: "Никосия", venue: "Муниципальный театр Строволоса" }]
     kinds: [world]
@@ -89,14 +98,16 @@ concerts:
     text: "Кипрская певица с программой The Singer and her Voice: от поп-музыки и джаза до Теодоракиса. Билеты на Ticketmaster Cyprus, справки: 99 059257."
     en: { name: "Alexia", text: "The Cypriot singer with her programme The Singer and her Voice: from pop and jazz to Theodorakis. Tickets on Ticketmaster Cyprus, enquiries: 99 059257." }
   - name: "Энгельберт Хампердинк"
+    page: engelbert-humperdinck-limassol-2027-01-28
     orig: "Engelbert Humperdinck"
     dates: [{ date: "2027-01-28", time: "20:00", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [world]
     price: "от €69"
     url: "https://www.soldoutticketbox.com/event/engelbert-hamperdinck-cy-2027"
-    text: "Певец, который прославился с песней Release Me в 1967 году. Прощальный тур The Last Waltz, на Кипре один концерт."
-    en: { name: "Engelbert Humperdinck", text: "The singer who became famous with Release Me in 1967. The Last Waltz farewell tour, one night in Cyprus." }
+    text: "Певец, который прославился с песней Release Me в 1967 году. Ему 90 лет. Тур называется The Last Waltz, на Кипре один концерт."
+    en: { name: "Engelbert Humperdinck", text: "The singer who became famous with Release Me in 1967. He is 90. The Last Waltz tour, one night in Cyprus." }
   - name: "Piaf! The Show"
+    page: piaf-the-show-2027-01-31
     dates:
       - { date: "2027-01-29", time: "20:00", city: "Пафос", venue: "Театр Маркидио" }
       - { date: "2027-01-30", time: "20:00", city: "Никосия", venue: "Pallas Theatre" }
@@ -107,6 +118,7 @@ concerts:
     text: "Песни Эдит Пиаф поёт Натали Лермитт. Для Никосии летом объявляли другой зал, теперь у организатора стоит Pallas Theatre."
     en: { text: "Nathalie Lermitte sings Édith Piaf. The Nicosia venue has changed since summer: the organiser now lists Pallas Theatre." }
   - name: "Юлия Коган"
+    page: yulia-kogan-limassol-2027-02-05
     dates: [{ date: "2027-02-05", time: "20:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [ru]
     price: "€30–60"
@@ -114,6 +126,7 @@ concerts:
     text: "Бывшая вокалистка «Ленинграда» с хитами группы и своими песнями. 12+."
     en: { name: "Yulia Kogan", text: "Former vocalist of the band Leningrad with its hits and her own songs. In Russian, age 12+." }
   - name: "Рок-опера «1984»"
+    page: rok-opera-1984-limassol-2027-02-09
     dates:
       - { date: "2027-02-09", time: "19:30", city: "Лимассол", venue: "Театр Паттихио" }
       - { date: "2027-02-10", time: "19:30", city: "Лимассол", venue: "Театр Паттихио" }
@@ -122,6 +135,7 @@ concerts:
     text: "По роману Оруэлла, стихи Веры Полозковой. Поют Александр Красовицкий и Теона Дольникова. Три часа с антрактом, 12+."
     en: { name: "1984, a rock opera", text: "Based on Orwell's novel, lyrics by Vera Polozkova. With Alexander Krasovitsky and Teona Dolnikova. Three hours with an interval, in Russian, age 12+." }
   - name: "Машина времени"
+    page: mashina-vremeni-limassol-2027-02-11
     dates: [{ date: "2027-02-11", time: "20:00", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [ru, rock]
     price: "€40–200"
@@ -139,6 +153,7 @@ concerts:
     text: "Вечер накануне Дня Валентина. Раньше концерт стоял на 14 февраля, теперь у обоих продавцов 13-е. Возраст указан по-разному: 6+ на Radario, 18+ на EventHero. Если идёте с ребёнком, спросите организатора."
     en: { name: "AloeVera", text: "The night before Valentine's Day. The concert used to be listed for the 14th; both sellers now show the 13th. The age limit differs: 6+ on Radario, 18+ on EventHero. Ask the organiser if you bring a child. In Russian." }
   - name: "Вася Обломов"
+    page: vasya-oblomov-limassol-2027-02-19
     dates: [{ date: "2027-02-19", time: "20:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [ru]
     price: "€40–80"
@@ -146,6 +161,7 @@ concerts:
     text: "Новый альбом «Как всё было на самом деле» и лучшие песни. Вход с 19:00, 18+."
     en: { name: "Vasya Oblomov", text: "The latest album and best songs. Doors open at 19:00. In Russian, age 18+." }
   - name: "Malevo: Argentina Show"
+    page: malevo-argentina-show-2027-02-21
     dates:
       - { date: "2027-02-20", time: "19:00", city: "Никосия", venue: "Муниципальный театр Никосии" }
       - { date: "2027-02-21", time: "19:00", city: "Лимассол", venue: "Monte Caputo" }
@@ -155,6 +171,7 @@ concerts:
     text: "Мужской танцевальный коллектив из Аргентины: маламбо, барабаны и болеадорас. В некоторых афишах начало 20:00, у организатора 19:00."
     en: { text: "An all-male dance company from Argentina: malambo, drums and boleadoras. Some listings say 20:00, the organiser says 19:00." }
   - name: "Нуки"
+    page: nuki-limassol-2027-02-25
     dates: [{ date: "2027-02-25", time: "21:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [ru, rock]
     price: "€60–100"
@@ -162,6 +179,7 @@ concerts:
     text: "Тур «В норме» с новым альбомом. Вход с 20:00. Есть билет на двоих за €100."
     en: { name: "Nuki", text: "A tour with the new album. Doors open at 20:00. There is a ticket for two at €100. In Russian." }
   - name: "JONY"
+    page: jony-limassol-2027-03-11
     dates: [{ date: "2027-03-11", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [ru]
     price: "от €69"
@@ -169,6 +187,7 @@ concerts:
     text: "Время в афишах разное, 19:00 и 20:00: сверьте при покупке. 12+."
     en: { text: "Listings give different times, 19:00 and 20:00: check when you buy. In Russian, age 12+." }
   - name: "Loqiemean"
+    page: loqiemean-limassol-2027-03-12
     dates: [{ date: "2027-03-12", time: "20:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [ru]
     price: "€45–75"
@@ -181,6 +200,7 @@ concerts:
     text: "Тур к 20-летию альбома «Stigmata». Возраст: 6+ на Radario, 18+ на EventHero, с подростком лучше уточнить."
     en: { text: "A tour for the 20th anniversary of the album Stigmata. Age limit: 6+ on Radario, 18+ on EventHero, so check if you bring a teenager. In Russian." }
   - name: "Каста"
+    page: kasta-paphos-2027-05-02
     dates: [{ date: "2027-05-02", time: "19:30", city: "Пафос", venue: "Lime Park by INEX" }]
     kinds: [ru]
     price: "€69–255"
@@ -188,6 +208,7 @@ concerts:
     text: "Единственный концерт под открытым небом в списке до июля и единственный русскоязычный в Пафосе. 18+."
     en: { name: "Kasta", text: "An open-air rap concert and the only Russian-language one on this list in Paphos. Age 18+." }
   - name: "Guy Manoukian"
+    page: guy-manoukian-limassol-2027-05-14
     dates: [{ date: "2027-05-14", time: "20:00", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [world]
     price: "от €70"
@@ -195,6 +216,7 @@ concerts:
     text: "Ливанский пианист армянского происхождения: восточные мелодии в современной обработке. €70 – ранняя цена, дальше может вырасти."
     en: { text: "Lebanese-Armenian pianist: oriental melodies in modern arrangements. €70 is the early-bird price and may go up." }
   - name: "Cockney Rejects"
+    page: cockney-rejects-limassol-2027-05-27
     dates: [{ date: "2027-05-27", time: "21:00", city: "Лимассол", venue: "Music Hall" }]
     kinds: [world, rock]
     price: "€25–50"
@@ -217,6 +239,7 @@ concerts:
     text: "Та же площадка, что у Дженнифер Лопес, через две недели. Организатор ждёт до 28 000 зрителей. Время начала не объявлено."
     en: { text: "The same venue as Jennifer Lopez, two weeks later. The organiser expects up to 28,000 people. The start time has not been announced." }
   - name: "Kovacs"
+    page: kovacs-limassol-2027-09-24
     dates: [{ date: "2027-09-24", time: "20:00", city: "Лимассол", venue: "Monte Caputo" }]
     kinds: [world]
     price: "от €39"

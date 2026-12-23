@@ -1,0 +1,18 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Zero People"
+status: published
+type: concert
+priority: 2
+date: "2027-01-06"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€45–90"
+age: "6+"
+language: "русский"
+summary: "Фортепианный рок и праздничная программа «Zeroждество»."
+ticket_url: "https://lims.radario.ru/events/2903971/tickets"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://lims.radario.ru/events/2903971/tickets"

@@ -1,0 +1,18 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Каста"
+display_title: "«Каста» в Пафосе"
+status: published
+type: concert
+priority: 2
+date: "2027-05-02"
+time: "19:30"
+city: "Пафос"
+venue: "Lime Park by INEX"
+price: "€69–255"
+age: "18+"
+language: "русский"
+summary: "Классика русского рэпа под открытым небом."
+ticket_url: "https://kasta.world/concert/"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://kasta.world/concert/"

@@ -1,0 +1,17 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Luca Minnelli"
+status: published
+type: concert
+priority: 2
+date: "2027-01-12"
+time: "20:00"
+city: "Лимассол"
+venue: "Театр Паттихио"
+address: "Agias Zonis 4, Limassol"
+price: "от €30"
+more_dates: "10 января в Никосии"
+summary: "Итальянский тенор с симфоническим оркестром: классика и поп-опера."
+ticket_url: "https://www.soldoutticketbox.com/event/luca-minnelli-live-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.soldoutticketbox.com/event/luca-minnelli-live-2027"

@@ -1,0 +1,16 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Anime Sympho-Show"
+status: published
+type: concert
+priority: 2
+date: "2027-01-22"
+time: "19:30"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €49"
+summary: "Больше 20 саундтреков из аниме с оркестром, рок-группой и хором."
+ticket_url: "https://www.atriamusic.com/anime"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/anime"

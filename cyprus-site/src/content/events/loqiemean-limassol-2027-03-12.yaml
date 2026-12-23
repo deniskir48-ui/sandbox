@@ -1,0 +1,21 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Loqiemean"
+display_title: "Loqiemean в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-03-12"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€45–75"
+age: "18+"
+language: "русский"
+summary: "Рэп с альтернативным роком и электроникой."
+ticket_url: "https://eventhero.cy/ru/loqiemean"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://eventhero.cy/ru/loqiemean"
+  - title: "The Flow: «Ши 1/6»"
+    url: "https://the-flow.ru/news/loqiemean-shi-1-6"

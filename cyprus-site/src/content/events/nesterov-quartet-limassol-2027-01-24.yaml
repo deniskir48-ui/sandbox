@@ -1,0 +1,17 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Квартет Леонида Нестерова"
+status: published
+type: concert
+priority: 2
+date: "2027-01-24"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+address: "Georgiou A' 89A, Germasogeia, Limassol 4046"
+price: "€15–30"
+age: "18+"
+summary: "Музыка из фильмов и мультфильмов в джазовой обработке."
+ticket_url: "https://eventhero.cy/ru/nesterov-quartet"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://eventhero.cy/ru/nesterov-quartet"

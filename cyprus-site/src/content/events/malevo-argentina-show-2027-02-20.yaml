@@ -1,0 +1,17 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Malevo: Argentina Show"
+status: published
+type: concert
+priority: 2
+page_of: malevo-argentina-show-2027-02-21
+date: "2027-02-20"
+time: "19:00"
+city: "Никосия"
+venue: "Муниципальный театр Никосии"
+price: "от €49"
+more_dates: "21 февраля в Лимассоле"
+summary: "16 танцоров из Аргентины: маламбо, барабаны и болеадорас."
+ticket_url: "https://www.atriamusic.com/malevo"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.atriamusic.com/malevo"

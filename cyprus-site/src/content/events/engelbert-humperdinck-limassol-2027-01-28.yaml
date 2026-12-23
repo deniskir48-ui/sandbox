@@ -1,0 +1,20 @@
+# Заведено 23.12.2026 вместе со страницей «Концерты 2027» (DEC-W145), данные сверены с продавцом или организатором.
+title: "Engelbert Humperdinck"
+display_title: "Энгельберт Хампердинк в Лимассоле"
+status: published
+type: concert
+priority: 2
+date: "2027-01-28"
+time: "20:00"
+city: "Лимассол"
+venue: "Monte Caputo"
+address: "Pyrgos, Limassol 4534"
+price: "от €69"
+language: "английский"
+summary: "Певец с хитом Release Me, которому уже 90 лет. На Кипре один концерт."
+ticket_url: "https://www.soldoutticketbox.com/event/engelbert-hamperdinck-cy-2027"
+sources:
+  - title: "Продажа билетов или страница организатора"
+    url: "https://www.soldoutticketbox.com/event/engelbert-hamperdinck-cy-2027"
+  - title: "Рецензия на концерт в Окленде, 13th Floor"
+    url: "https://13thfloor.co.nz/engelbert-humperdinck-kiri-te-kanawa-theatre-june-30-2026-13th-floor-concert-review/"
