@@ -2,11 +2,11 @@ name: Goldcar
 status: published
 order: 48
 type: Сеть
-cities: не указано
-office: не указано
-airports: не указано
+cities: 'Ларнака, Пафос'
+office: 'аэропорты Ларнаки и Пафоса, 7:00–23:00'
+airports: 'Ларнака, Пафос'
 delivery: не указано
-phone: не указано
+phone: 'Ларнака +357 96 606 023, Пафос +357 96 606 019'
 messengers: не указано
 email: не указано
 website: https://www.goldcar.es/
@@ -19,15 +19,18 @@ licence: МВУ по условиям
 no_credit_card: да, Visa или Mastercard дебетовая (франшизу списывают, а не блокируют)
 payment: карта, наличные нет
 deposit: зависит от класса и пакета
-north: не указано
+north: 'ехать можно только на свой риск: страховка и помощь там не действуют, за машину отвечаете полностью'
 features: Колёса, шины, стёкла, зеркала, днище, салон и ключи не входят в базовую страховку.
 verified: 30.11–01.12.2026
 author_review: false
 sources:
 - https://www.goldcar.es/api/v1/terminos/downloadPdf/q/LC1/en
 kind: network
-city_codes: []
+city_codes:
+- larnaca
+- paphos
 term: day
 term_label: От дня
 deposit_flag: 'yes'
 checked: false
+keep_manual: true  # 23.12.2026: пустые поля заполнены с сайта проката (DEC-W144)

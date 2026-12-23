@@ -3,10 +3,10 @@ status: published
 order: 51
 type: Сеть
 cities: Пафос
-office: аэропорт Пафоса
+office: 'аэропорт Пафоса, зал прилёта, 24/7'
 airports: Пафос
 delivery: не указано
-phone: не указано
+phone: '+357 96 900 232'
 messengers: не указано
 email: не указано
 website: https://www.paylesscar.com/en/locations/cy/paphos/pfo
@@ -31,3 +31,4 @@ term: day
 term_label: От дня
 deposit_flag: 'yes'
 checked: false
+keep_manual: true  # 23.12.2026: пустые поля заполнены с сайта проката (DEC-W144)

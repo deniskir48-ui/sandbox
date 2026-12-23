@@ -65,6 +65,17 @@ items:
       - 'На главной обещают нулевую франшизу, но в условиях есть исключения: за бездорожье или нарушение договора платите до €500.'
       en:
       - 'The home page promises zero excess, but the terms have exceptions: up to €500 for off-road driving or breaking the rental agreement.'
+  aercar:
+    summary:
+      ru: Кипрский прокат, где второй водитель и кресло стоят недорого, но нужна кредитная карта и большой депозит.
+      en: A Cypriot company with cheap second-driver and child-seat fees, but you need a credit card and a large deposit.
+    fees:
+      driver2:
+        ru: €4,50 в день
+        en: €4.50 per day
+      seat:
+        ru: €4,50 в день
+        en: €4.50 per day
   aida-rent-a-car:
     summary:
       ru: 'Прокат в Лимассоле для аренды до 28 дней. Нужна кредитная карта: на ней блокируют сумму франшизы.'
@@ -209,6 +220,20 @@ items:
       en:
       - The minimum rental is three days.
       - The cost of a full tank is blocked on your card. Return the car full and nothing is charged.
+  auto-europe:
+    summary:
+      ru: Агрегатор с поддержкой по телефону во время поездки. Сборов за бронь и оплату картой нет.
+      en: An aggregator with a phone hotline during your trip. No booking or credit card fees.
+    cancel:
+      ru: бесплатно за 48 часов
+      en: free up to 48 hours before
+    fees:
+      young:
+        ru: до 30 лет возможна доплата
+        en: under 30 there may be a surcharge
+      senior:
+        ru: старше 65 лет возможна доплата
+        en: over 65 there may be a surcharge
   autotrust:
     summary:
       ru: 'Прокат с понятной таблицей франшиз: от €300. Депозит можно оставить картой или наличными.'
@@ -256,6 +281,38 @@ items:
       en:
       - The no-show fee is €49.50.
       - A €45 processing fee is added to any damage bill.
+  budget:
+    summary:
+      ru: Сеть с круглосуточной стойкой в терминале Ларнаки. Залог берут только с кредитной карты.
+      en: A chain with a 24-hour desk in the Larnaca terminal. The deposit is taken only from a credit card.
+    fuel:
+      ru: вернуть с тем же уровнем; иначе топливо плюс €20
+      en: return with the same level; otherwise fuel plus €20
+    fees:
+      driver2:
+        ru: €5 в день
+        en: €5 per day
+      young:
+        ru: '21–24 года: €10 в день, максимум 10 дней'
+        en: 'ages 21–24: €10 per day, capped at 10 days'
+      delivery:
+        ru: по городу €20–25, заказать минимум за день
+        en: within town €20–25, order at least a day ahead
+      zero:
+        ru: €25–60 в день, на части машин остаётся до €520
+        en: €25–60 per day; on some cars up to €520 remains
+      glass:
+        ru: лобовое стекло около €7,50 в день
+        en: windscreen about €7.50 per day
+    notes:
+      ru:
+      - Дорогие машины дают с 25 или 30 лет.
+      - При повреждении к ремонту добавят €45 за оформление.
+      - За грязный салон €30–90, за курение оплатите чистку.
+      en:
+      - More expensive cars need a driver aged 25 or 30 and over.
+      - A €45 processing fee is added to any damage bill.
+      - A dirty interior costs €30–90; if you smoke, you pay for cleaning.
   camel-car-hire:
     summary:
       ru: Семейный прокат в Пафосе без депозита на короткий срок. На сайте открытый прайс на день и на месяц.
@@ -599,6 +656,56 @@ items:
       en:
       - The deposit is released within 24 hours of return, but cars are not inspected at night.
       - For rentals over three weeks the deposit is taken in cash.
+  drivecyprus:
+    summary:
+      ru: Кипрский сайт бронирования из Лимассола. Подойдёт, если машину нужно привезти к отелю на побережье.
+      en: A Cypriot booking site based in Limassol. Good if you need the car brought to a hotel on the coast.
+    excess:
+      ru: €1 200–1 500 по классу машины
+      en: €1,200–1,500 depending on the class
+    fuel:
+      ru: бак оплачиваете сразу, вернуть можно пустым
+      en: you prepay the tank and can return it empty
+    km:
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: за 72 часа, позже деньги не вернут
+      en: up to 72 hours before; no refund after that
+    fees:
+      driver2:
+        ru: €7 в день плюс НДС
+        en: €7 per day plus VAT
+      young:
+        ru: '21–24 года: €10 в день плюс НДС, стаж от 3 лет'
+        en: 'ages 21–24: €10 per day plus VAT, 3+ years of driving'
+      senior:
+        ru: 'старше 70 лет: €10 в день плюс НДС'
+        en: 'over 70: €10 per day plus VAT'
+      airport:
+        ru: €20, Ларнака и Пафос
+        en: €20, Larnaca and Paphos
+      delivery:
+        ru: с 8:00 до 18:00 бесплатно, в другое время только в аэропорт
+        en: free 8:00–18:00; at other times only to the airport
+      oneway:
+        ru: €45
+        en: €45
+      zero:
+        ru: 'до нуля: €14 в день плюс НДС, минимум €28'
+        en: 'to zero: €14 per day plus VAT, minimum €28'
+      glass:
+        ru: €10 в день
+        en: €10 per day
+    notes:
+      ru:
+      - Бронируйте минимум за 24 часа.
+      - Привозят в отели с круглосуточной стойкой. На частную виллу не привезут.
+      - В разделе вопросов на их сайте другие суммы франшизы. Мы взяли цифры из условий, перед оплатой уточните.
+      en:
+      - Book at least 24 hours ahead.
+      - They deliver only to places with a 24-hour reception, not to private villas.
+      - The FAQ on their site gives different excess amounts. We used the terms and conditions, so check before you pay.
   elephant-rent-a-car:
     summary:
       ru: 'Прокат в Пафосе, где депозит зависит от того, по какой стороне вы привыкли ездить: €450 для левостороннего движения, €900 для правостороннего.'
@@ -681,6 +788,25 @@ items:
       - Кресла для детей младше 6 месяцев нет.
       en:
       - There are no seats for babies under 6 months.
+  firefly:
+    summary:
+      ru: Недорогая сеть, где берут дебетовые карты. Доплаты за возраст и второго водителя небольшие и с потолком.
+      en: A budget chain that takes debit cards. Extra charges for age and a second driver are small and capped.
+    fees:
+      driver2:
+        ru: €4 в день, максимум 10 дней
+        en: €4 per day, capped at 10 days
+      young:
+        ru: '21–24 года: €4 в день, максимум 3 дня'
+        en: 'ages 21–24: €4 per day, capped at 3 days'
+      senior:
+        ru: 'старше 71 года: €4 в день, максимум 3 дня'
+        en: 'over 71: €4 per day, capped at 3 days'
+    notes:
+      ru:
+      - Опоздать можно на 29 минут без доплаты.
+      en:
+      - You can be 29 minutes late at no charge.
   flexcar:
     summary:
       ru: Подписка на новую машину вместо покупки. Подходит, если остаётесь на Кипре больше года.
@@ -889,22 +1015,59 @@ items:
       en:
       - Leasing for 12–36 months costs from €465 a month. The upfront payment from €500 is not refunded.
       - Rent to own costs from €266 a month with a 40% down payment.
-  hertz-flex-drive:
+  goldcar:
     summary:
-      ru: 'Подписка без долгого договора: 2 000 км в месяц и второй водитель уже в цене.'
-      en: 'A subscription with no long contract: 2,000 km a month and a second driver are included.'
+      ru: 'Сеть со стойками в аэропортах Ларнаки и Пафоса. Можно с дебетовой картой, но доплат много: сложите их до брони.'
+      en: 'A chain with desks at Larnaca and Paphos airports. A debit card is fine, but there are many extra charges: add them up before you book.'
+    excess:
+      ru: €1 100–1 500 по классу машины
+      en: €1,100–1,500 depending on the class
+    fuel:
+      ru: 'вернуть полным или платный Flex Fuel: бак оплачиваете при получении, за неизрасходованное вернут, но минус сбор'
+      en: 'return it full, or take paid Flex Fuel: you pay for the tank at pick-up and get unused fuel back minus a service charge'
     km:
-      ru: 2 000 км в месяц
-      en: 2,000 km a month
+      ru: без лимита
+      en: unlimited
+    cancel:
+      ru: за 24 часа и раньше, позже спишут стоимость аренды
+      en: up to 24 hours before; after that you are billed for the rental
     fees:
       driver2:
-        ru: бесплатно
-        en: free
+        ru: €7 в день
+        en: €7 per day
+      seat:
+        ru: €9 в день, максимум €63
+        en: €9 per day, maximum €63
+      young:
+        ru: '21–24 года: €10 в день'
+        en: 'ages 21–24: €10 per day'
+      senior:
+        ru: '71–78 лет: €10 в день'
+        en: 'ages 71–78: €10 per day'
+      airport:
+        ru: 15% от аренды, доп. услуг и топлива
+        en: 15% of the rental, extras and fuel
+      night:
+        ru: €40, с 23:01 до 6:59
+        en: €40, from 23:01 to 6:59
+      oneway:
+        ru: между Ларнакой и Пафосом €45
+        en: between Larnaca and Paphos €45
+      late:
+        ru: €40 в день плюс аренда, если опоздали больше чем на 59 минут
+        en: €40 per day plus the rental if you are more than 59 minutes late
+      fine:
+        ru: €25
+        en: €25
     notes:
       ru:
-      - Захотите машину дороже, доплатите разницу вступительного платежа.
+      - С дебетовой карты франшизу спишут целиком, а не заблокируют. Вернут потом.
+      - Если рейс изменили и вы забираете машину в другом аэропорту, сбор €100.
+      - За курение и сильную грязь до €100.
       en:
-      - If you switch to a more expensive car, you pay the difference in the subscription fee.
+      - On a debit card the excess is charged in full, not blocked. You get it back later.
+      - If your flight is diverted and you collect the car at the other airport, the fee is €100.
+      - Smoking or heavy dirt costs up to €100.
   hertz:
     summary:
       ru: Сеть со стойками в зоне прилёта обоих аэропортов. Аэропортовый сбор уже в цене.
@@ -935,6 +1098,22 @@ items:
       en:
       - 'The deposit depends on the class: €300, €500, €750 or €950.'
       - For rentals of three days or more you prepay the fuel. The unused part can be refunded, minus a service charge.
+  hertz-flex-drive:
+    summary:
+      ru: 'Подписка без долгого договора: 2 000 км в месяц и второй водитель уже в цене.'
+      en: 'A subscription with no long contract: 2,000 km a month and a second driver are included.'
+    km:
+      ru: 2 000 км в месяц
+      en: 2,000 km a month
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+    notes:
+      ru:
+      - Захотите машину дороже, доплатите разницу вступительного платежа.
+      en:
+      - If you switch to a more expensive car, you pay the difference in the subscription fee.
   houlos-car-rental:
     summary:
       ru: 'Семейный прокат под Пафосом: без депозита и кредитки, платите при получении машины.'
@@ -1268,6 +1447,62 @@ items:
       en:
       - If you return the car early, two days’ rent is kept. For rentals over a week, half of the remaining days is kept.
       - You need a credit card for the deposit.
+  localrent:
+    summary:
+      ru: Удобно, если хотите сравнить местные прокаты на русском языке. Сразу платите 15–20%, остальное при получении.
+      en: Handy for comparing local companies. You pay 15–20% now and the rest at pick-up.
+    fuel:
+      ru: вернуть с тем же уровнем
+      en: return with the same level
+    cancel:
+      ru: за 7 дней, люкс и кабриолеты за 30; с отметкой «Бесплатная отмена» за 24 часа
+      en: up to 7 days before, 30 for luxury cars and convertibles; with the “Free cancellation” option, 24 hours
+    prices:
+      ru:
+        head:
+        - Месяц
+        - Аренда в день
+        rows:
+        - - Январь – март
+          - €20
+        - - Апрель и ноябрь
+          - €27
+        - - Май, сентябрь, октябрь
+          - €32
+        - - Июнь и август
+          - €33–34
+        - - Июль
+          - €37
+        - - Декабрь
+          - €25
+        note: Ориентир с сайта Localrent. Цена зависит от машины и срока.
+      en:
+        head:
+        - Month
+        - Per day
+        rows:
+        - - January – March
+          - €20
+        - - April and November
+          - €27
+        - - May, September, October
+          - €32
+        - - June and August
+          - €33–34
+        - - July
+          - €37
+        - - December
+          - €25
+        note: A guide from the Localrent website. The price depends on the car and the length of rental.
+    notes:
+      ru:
+      - При отмене могут удержать 6% от аванса за платёж.
+      - 'На грунтовые дороги нельзя: в списке Акамас, Лара-Бич, Голубая лагуна и мыс Каво-Греко.'
+      - Нужны оригинал прав и карта на имя водителя, если её требует прокат.
+      en:
+      - If you cancel, 6% of the prepayment may be kept as a payment fee.
+      - 'Dirt roads are forbidden: the list includes Akamas, Lara Beach, the Blue Lagoon and Cape Greco.'
+      - Bring the original licence and, if the company asks for it, a card in the driver’s name.
   mas-cars:
     summary:
       ru: Прокат под Лимассолом с помесячной арендой и лизингом. Без кредитной карты.
@@ -1326,6 +1561,44 @@ items:
       - Если в аварии виноваты не вы, франшизу платить не нужно.
       en:
       - If the accident was not your fault, you do not pay the excess.
+  payless:
+    summary:
+      ru: Стойка в зале прилёта аэропорта Пафоса, работает круглосуточно. Нужна кредитная карта на имя водителя.
+      en: A 24-hour desk in the arrivals hall of Paphos Airport. You need a credit card in the driver’s name.
+    excess:
+      ru: €850–2 300 по классу машины, если взяли защиту от угона
+      en: €850–2,300 depending on the class, if you take theft protection
+    fuel:
+      ru: дают с полным баком; можно купить бак заранее и вернуть с любым уровнем
+      en: full at pick-up; you can prepay a tank and return it at any level
+    fees:
+      driver2:
+        ru: €5,50 в день
+        en: €5.50 per day
+      young:
+        ru: '21–23 года без трёх лет стажа: €10 в день, в цене брони не видно'
+        en: 'ages 21–23 without three years of driving: €10 per day, not shown in the booking price'
+      airport:
+        ru: €20 за аренду
+        en: €20 per rental
+    notes:
+      ru:
+      - Ещё к каждому дню добавляют мелкие сборы, вместе €1,45.
+      - Опоздать можно на 29 минут, дальше считают по часам.
+      en:
+      - Small daily fees are added too, €1.45 in total.
+      - You can be 29 minutes late; after that hours are charged.
+  petrides-rentals:
+    summary:
+      ru: Семейный прокат в Пафосе и Лачи. Удобно, если кроме машины нужен квадроцикл, багги или велосипед.
+      en: A family-run company in Paphos and Latchi. Handy if you also want a quad bike, a buggy or a bicycle.
+    notes:
+      ru:
+      - Цен на сайте нет, их считают по заявке.
+      - Есть гибриды и дорогие машины, например Porsche Cayenne.
+      en:
+      - There are no prices on the website; you get a quote on request.
+      - They have hybrids and premium cars, such as a Porsche Cayenne.
   petsas:
     summary:
       ru: Крупный кипрский прокат. Если берёте машину на неделю и дольше, полная страховка без франшизы уже в цене.
@@ -1499,6 +1772,10 @@ items:
           - €45
           - €35
         note: Price per day. The deposit is €300, or €500 for the Raize and Serena.
+  rentalcars:
+    summary:
+      ru: 'Агрегатор из группы Booking.com. Удобно сравнить большие сети: Hertz, Avis, Budget, Thrifty, Goldcar и другие.'
+      en: 'An aggregator from the Booking.com group. Handy for comparing the big chains: Hertz, Avis, Budget, Thrifty, Goldcar and others.'
   rents-in-cyprus:
     summary:
       ru: Прокат в Пафосе с подробными правилами на сайте. Говорят по-русски, сдают водителям до 90 лет.
@@ -1687,6 +1964,22 @@ items:
           - €300
           - €1,800
         note: Prices from the fleet page.
+  sixt:
+    summary:
+      ru: Международная сеть с офисами почти во всех городах. Подойдёт, если хотите забрать машину в центре, а не в аэропорту.
+      en: An international chain with offices in almost every town. Good if you want to collect the car in town rather than at the airport.
+    fuel:
+      ru: полный бак, вернуть полным
+      en: full to full
+    notes:
+      ru:
+      - Если вернуть машину раньше срока, деньги за оставшиеся дни не вернут.
+      - 'Если в договоре есть лимит пробега, не превышайте его: за перебег больше 100 км штраф €500.'
+      - В машинах нельзя курить, за чистку придётся заплатить.
+      en:
+      - If you return the car early, unused days are not refunded.
+      - 'If your contract has a mileage limit, keep to it: going over by more than 100 km costs €500.'
+      - Smoking in the car is not allowed, and you pay for any special cleaning.
   smoothride:
     summary:
       ru: 'Прокат в Никосии: машину забираете только в офисе в Агландзии, доставки нет.'
@@ -1740,6 +2033,20 @@ items:
       seat:
         ru: одно бесплатно по заказу
         en: one free on request
+  stevens-car-rentals:
+    summary:
+      ru: Прокат в Ларнаке без депозита. Второй водитель, кресло и полная страховка уже в цене.
+      en: A Larnaca company with no deposit. Extra drivers, a child seat and full insurance are included.
+    excess:
+      ru: €0, если сообщили об аварии по телефону с места
+      en: €0 if you report the accident by phone from the scene
+    fees:
+      driver2:
+        ru: бесплатно
+        en: free
+      seat:
+        ru: бесплатно, бустер тоже
+        en: free, boosters too
   sun-rent-a-car:
     summary:
       ru: Прокат на севере острова. До трёх водителей в договоре без доплаты.
@@ -1857,6 +2164,10 @@ items:
       zero:
         ru: за €15–20 в день снижают до €350–500, ещё за €12–20 в день до нуля
         en: €15–20 per day reduces it to €350–500, another €12–20 per day to zero
+  u2-car-hire-cyprus:
+    summary:
+      ru: 'Семейный прокат в Корал-Бэй. Цен на сайте нет: их считают под вашу машину, срок и сезон.'
+      en: 'A family-run company in Coral Bay. There are no prices on the website: they depend on the car, the dates and the season.'
   windmills-car-hire:
     summary:
       ru: Прокат в Ларнаке, где доплаты берут за всю аренду, а не за день. Это выгодно, если машина нужна надолго.

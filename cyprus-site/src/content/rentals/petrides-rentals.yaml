@@ -14,7 +14,7 @@ day: да
 week: да
 month: не указано
 long_term: не указано
-age: не указано
+age: 'от 21 года, стаж от 3 лет'
 licence: не указано
 no_credit_card: не указано
 payment: не указано
@@ -32,3 +32,4 @@ term: day
 term_label: От дня
 deposit_flag: ''
 checked: false
+keep_manual: true  # 23.12.2026: пустые поля заполнены с сайта проката (DEC-W144)

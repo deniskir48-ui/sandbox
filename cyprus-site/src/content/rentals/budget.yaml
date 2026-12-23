@@ -5,7 +5,7 @@ type: Сеть
 cities: Ларнака
 office: аэропорт Ларнаки, в терминале
 airports: Ларнака (24/7)
-delivery: не указано
+delivery: 'в отель, €20–25 по городу'
 phone: +357 24 008 707
 messengers: не указано
 email: не указано
@@ -14,12 +14,12 @@ day: да
 week: да
 month: не указано
 long_term: не указано
-age: не указано
-licence: не указано
-no_credit_card: не указано
-payment: не указано
-deposit: уточнять у станции
-north: не указано
+age: 'от 21 года, стаж от 3 лет; часть машин с 25 и 30 лет; до 25 доплата'
+licence: 'права не на латинице только с МВУ; электронные права не принимают'
+no_credit_card: 'нет, залог блокируют только на кредитной карте'
+payment: 'карта или наличные евро; залог только с кредитной Visa или Mastercard'
+deposit: 'блокируют сумму не больше франшизы'
+north: 'запрещено'
 verified: 30.11–01.12.2026
 author_review: false
 sources:
@@ -29,5 +29,6 @@ city_codes:
 - larnaca
 term: day
 term_label: От дня
-deposit_flag: ''
+deposit_flag: 'yes'
 checked: false
+keep_manual: true  # 23.12.2026: пустые поля заполнены с сайта проката (DEC-W144)

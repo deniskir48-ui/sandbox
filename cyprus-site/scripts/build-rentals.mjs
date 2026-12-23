@@ -174,6 +174,10 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
 
   // Карточка: контакты (пустые и «не указано» скрыты, кроме телефона), сроки и условия (с «не указано»), особенности, источники.
   const row = (dt, v, fmt = esc, always = false) => (v && (v !== NA || always) ? `<dt>${dt}</dt><dd${v === NA ? ' class="na"' : ''}>${v === NA ? NA : fmt(v)}</dd>` : '');
+  // Агрегатор: показываем только те правила, которые площадка публикует для всех машин (DEC-W144); остальное зависит от проката.
+  const fixed = (v) => (/^(зависит|depends)/.test(v || '') ? '' : v), ownRules = (r) => Boolean(fixed(r.north));
+  const aggFacts = (r) => { const f = `${row(t('Возраст', 'Age'), fixed(r.age))}${row(t('Франшиза', 'Excess'), more(r, 'excess'))}${row(t('Топливо', 'Fuel'), more(r, 'fuel'))}${row(t('Пробег', 'Mileage'), more(r, 'km'))}${row(t('Отмена', 'Cancellation'), more(r, 'cancel'))}${row(t('Выезд на север', 'Driving to the north'), fixed(r.north))}`;
+    return f ? `<h2 class="grp">${t('Правила площадки', 'Platform rules')}</h2><dl class="facts">${f}</dl>` : ''; };
   const detail = (r, artifact) => {
     const agg = r.type === 'Агрегатор';
     // Главный город — первый в тексте «Города»; в «Ещё прокаты» до 12 ссылок, сначала того же типа.
@@ -197,7 +201,7 @@ export function buildRentals({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     ${T[r.slug]?.prices ? section({ title: T[r.slug].prices[lg].title || t('Цены', 'Prices'), table: T[r.slug].prices[lg], after: T[r.slug].prices[lg].note }) : ''}
     ${T[r.slug]?.fees ? section({ title: t('Что добавится к цене', 'What is added to the price'), table: { rows: FEES.filter(([k]) => T[r.slug].fees[k]).map(([k, ru, en]) => [EN ? en : ru, T[r.slug].fees[k][lg]]) } }).replace('class="ptab"', 'class="ptab fees"') : ''}
     ${more(r, 'notes') ? section({ title: t('Полезно знать', 'Good to know'), list: more(r, 'notes') }) : ''}
-    ${agg ? `<p class="note">${t('Площадка собирает предложения разных прокатов. Срок, возраст, права, оплата, депозит и выезд на север зависят от проката и тарифа, которые вы выберете.', 'The platform collects offers from different rental companies. Rental period, age, licence, payment, deposit and driving to the north depend on the company and rate you choose.')}</p>` : `
+    ${agg ? `<p class="note">${ownRules(r) ? t('Площадка собирает предложения разных прокатов. Срок, права, оплата и депозит зависят от проката и тарифа, которые вы выберете.', 'The platform collects offers from different rental companies. Rental period, licence, payment and deposit depend on the company and rate you choose.') : t('Площадка собирает предложения разных прокатов. Срок, возраст, права, оплата, депозит и выезд на север зависят от проката и тарифа, которые вы выберете.', 'The platform collects offers from different rental companies. Rental period, age, licence, payment, deposit and driving to the north depend on the company and rate you choose.')}</p>${aggFacts(r)}` : `
     <h2 class="grp">${t('Сроки', 'Rental periods')}</h2>
     <dl class="facts">${row(t('На день', 'One day'), r.day, esc, true)}${row(t('На неделю', 'One week'), r.week, esc, true)}${row(t('На месяц', 'One month'), r.month, esc, true)}${row(t('Долгий срок', 'Long term'), r.long_term, esc, true)}</dl>
     <h2 class="grp">${t('Условия', 'Conditions')}</h2>

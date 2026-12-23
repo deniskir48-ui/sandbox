@@ -1,7 +1,7 @@
 cities: Larnaca
 office: Larnaca Airport, in the terminal
 airports: Larnaca (24/7)
-delivery: not stated
+delivery: 'to your hotel, €20–25 within town'
 phone: +357 24 008 707
 messengers: not stated
 email: not stated
@@ -9,11 +9,11 @@ day: yes
 week: yes
 month: not stated
 long_term: not stated
-age: not stated
-licence: not stated
-no_credit_card: not stated
-payment: not stated
-deposit: check with the station
-north: not stated
+age: 'from 21, 3+ years of driving; some cars from 25 or 30; surcharge under 25'
+licence: 'non-Latin licences only with an IDP; digital licences are not accepted'
+no_credit_card: 'no, the deposit is blocked only on a credit card'
+payment: 'card or cash in euros; deposit only on a Visa or Mastercard credit card'
+deposit: 'a hold no larger than the excess'
+north: 'not allowed'
 sources:
 - https://www.budget.com/en/locations/cy/larnaca/lca

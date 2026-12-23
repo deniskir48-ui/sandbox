@@ -1,8 +1,8 @@
-cities: not stated
-office: not stated
-airports: not stated
+cities: 'Larnaca, Paphos'
+office: 'Larnaca and Paphos airports, 7:00–23:00'
+airports: 'Larnaca, Paphos'
 delivery: not stated
-phone: not stated
+phone: 'Larnaca +357 96 606 023, Paphos +357 96 606 019'
 messengers: not stated
 email: not stated
 day: yes
@@ -14,7 +14,7 @@ licence: IDP as per the terms
 no_credit_card: yes, Visa or Mastercard debit (the excess is charged, not blocked)
 payment: card, no cash
 deposit: depends on the class and package
-north: not stated
+north: 'only at your own risk: insurance and assistance do not apply there and you are liable for the full value of the car'
 features: Wheels, tyres, glass, mirrors, underbody, interior and keys are not included in the basic insurance.
 sources:
 - https://www.goldcar.es/api/v1/terminos/downloadPdf/q/LC1/en
