@@ -6,13 +6,15 @@ status: published
 type: festival
 priority: 2
 date: "2026-12-30"
-time: "18:30"
+time: "18:00"
 city: "Деринья"
 venue: "Christmas Strawberry Land, район Фамагусты"
 summary: "Анастасия и Майкл покажут двадцатиминутный танец с огнём перед концертом."
-end_time: "18:50"
-ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=32"
+end_time: "18:20"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/DERYNEIA-PROGRAMME.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/DERYNEIA-PROGRAMME.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=32"
 tags: [christmas, christmas-lights]

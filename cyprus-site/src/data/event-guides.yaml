@@ -266,6 +266,9 @@ items:
       en: The village of roses. Concerts and children’s shows are on Kaouras square, and local factories tell the story of roses and spoon sweets.
     days:
       '2026-12-24':
+      - t: 11:00–17:00
+        ru: Фото с Сантой на площади, поделки из дерева, перерыв 13:00–15:00
+        en: Photos with Santa on the square, wooden crafts, break 13:00–15:00
       - t: 11:30–14:30
         ru: Фокусники, ходулист и жонглёр
         en: Magicians, a stilt walker and a juggler
@@ -276,10 +279,16 @@ items:
         ru: 'Живая музыка: Василики Хаджиадаму с группой'
         en: 'Live music: Vasiliki Hadjiadamou and her group'
       '2026-12-25':
+      - t: 16:00–20:00
+        ru: Делаем свисток, рассказ о церкви Элеуса
+        en: Make a whistle, the story of Eleousa church
       - t: 17:00–19:00
         ru: 'Живая музыка: Lebare Band'
         en: 'Live music: Lebare Band'
       '2026-12-26':
+      - t: 11:00–17:00
+        ru: Фото с Сантой на площади, рисование, сумки из шерсти, перерыв 13:00–15:00
+        en: Photos with Santa on the square, painting, woollen bags, break 13:00–15:00
       - t: '11:00'
         ru: Фокусник и аквагрим
         en: Magician and face painting
@@ -296,6 +305,9 @@ items:
       - t: '11:00'
         ru: Танцы школы Ксении Цолаки
         en: Dance show by the Xenia Tsolaki school
+      - t: 11:00–17:00
+        ru: Рисуем пейзажи Агроса, перерыв 13:00–15:00
+        en: Painting Agros landscapes, break 13:00–15:00
       - t: '12:00'
         ru: Спектакль для детей «Мы потеряли Рождество»
         en: Children’s play “We Lost Christmas”
@@ -310,11 +322,11 @@ items:
         en: Bingo at the school
     notes:
       ru:
-      - 25 декабря в программе только вечерний концерт. С детьми лучше приехать 24, 26 или 27 декабря.
+      - Фото с Сантой на площади 24 и 26 декабря, снимать можно на свой телефон.
       - В горах холоднее, чем в городе, на 5–10 градусов. Возьмите куртку, особенно на вечер.
       - 'Программа может измениться. Перед дорогой позвоните: 25 521333.'
       en:
-      - On 25 December there is only an evening concert. With children, 24, 26 or 27 December is a better choice.
+      - Photos with Santa on the square on 24 and 26 December, using your own phone.
       - It is 5–10°C colder in the mountains than in the cities. Bring a jacket, especially for the evening.
       - 'The programme may change. Call before you set off: 25 521333.'
   christmas-village-lefkara-2026-11-21:

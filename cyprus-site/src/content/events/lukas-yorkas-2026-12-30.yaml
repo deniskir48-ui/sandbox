@@ -6,11 +6,13 @@ status: published
 type: concert
 priority: 3
 date: "2026-12-30"
-time: "21:00"
+time: "21:30"
 city: "Деринья"
 venue: "Mouseio Cafe Bar Resto, район Фамагусты"
 summary: "Четвёртый год подряд певец возвращается на эту площадку с предновогодним концертом."
-ticket_url: "https://cyprusnow.app/event/loukas-yorkas-at-mouseio-cafe-bar-2026-12-30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/DERYNEIA-PROGRAMME.pdf"
 sources:
+  - title: "Программа деревни, декабрь"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/DERYNEIA-PROGRAMME.pdf"
   - title: "Источник из таблицы афиши"
     url: "https://cyprusnow.app/event/loukas-yorkas-at-mouseio-cafe-bar-2026-12-30"
