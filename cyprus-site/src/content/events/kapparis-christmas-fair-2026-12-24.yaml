@@ -12,9 +12,11 @@ city: "Паралимни"
 venue: "проспект Каппарис, у Just Italian"
 summary: "Уличная ярмарка с живой музыкой, диджеями, едой и занятиями для детей."
 open_days: ["2026-12-24", "2026-12-26", "2026-12-27"]
-sessions: "24 декабря, 16:00 (открытие); 26–27 декабря"
-ticket_url: "https://events.visitfamagusta.com.cy/events/kapparis-christmas-fair-2026/"
+sessions: "24 декабря, 13:00–20:00; 26 декабря, 16:00–23:00; 27 декабря, 16:00–21:00"
+ticket_url: "https://www.checkincyprus.com/article/91109/3-meres-khristougenniatikes-giortes-ston-kappare-me-mousike-zesto-krasi-kai-paidika-ergasteria/"
 sources:
+  - title: "Программа ярмарки, 22 декабря"
+    url: "https://www.checkincyprus.com/article/91109/3-meres-khristougenniatikes-giortes-ston-kappare-me-mousike-zesto-krasi-kai-paidika-ergasteria/"
   - title: "Источник из таблицы афиши"
     url: "https://events.visitfamagusta.com.cy/events/kapparis-christmas-fair-2026/"
 tags: [christmas, christmas-other]
