@@ -55,6 +55,9 @@ items:
       - t: 12:00–18:00
         ru: Шахматы, открытки, поделки, перерыв 14:00–15:00
         en: Chess, cards and crafts, break 14:00–15:00
+      - t: '16:00'
+        ru: Шоу фокусников Liotatis Magic Show
+        en: Liotatis Magic Show
       - t: '17:30'
         ru: DJ Kyriakides
         en: DJ Kyriakides
