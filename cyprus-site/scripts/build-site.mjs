@@ -284,6 +284,9 @@ const truckBanner = (en) => (TRUCK ? `  <a class="xbanner truck" href="${en ? '/
 const { loadXmasDays, XDAYS_PATH } = await import('./build-xmas-days.mjs');
 const XDAYS = loadXmasDays();
 const xdaysBanner = () => (XDAYS?.length ? `  <a class="xbanner xdays" href="${XDAYS_PATH}" data-until="2026-12-26">${TREE_SVG}<span><b>Куда пойти 24–26 декабря</b><small>${XDAYS.length} ${((n) => (n % 10 === 1 && n % 100 !== 11 ? 'вариант' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'варианта' : 'вариантов'))(XDAYS.length)}: одному, с друзьями, вдвоём и с детьми</small></span><span class="go" aria-hidden="true">→</span></a>\n` : '');
+// Новый год 2027 (DEC-W138): страница и плашки до 1 января.
+const { buildNewYear, NY_PATH, NY_UNTIL, NY_N } = await import('./build-newyear.mjs');
+const nyBanner = (en, cls = 'xbanner ') => `<a class="${cls}ny" href="${en ? '/en' : ''}${NY_PATH}" data-until="${NY_UNTIL}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>${en ? 'New Year’s Eve: where to go' : 'Новый год: куда пойти'}</b><small>${en ? `Free fireworks, dinners with children’s prices and parties: ${NY_N} options` : `Бесплатные салюты, ужины с детскими ценами, вечеринки: ${NY_N} ${NY_N % 10 === 1 && NY_N % 100 !== 11 ? 'вариант' : NY_N % 10 >= 2 && NY_N % 10 <= 4 && (NY_N % 100 < 12 || NY_N % 100 > 14) ? 'варианта' : 'вариантов'}`}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 const { buildConcerts, loadConcerts, CONCERTS_PATH: BIG_PATH } = await import('./build-concerts.mjs');
 const BIG = ALL.filter((e) => tags(e).includes('big-concert')).sort((a, b) => a.date.localeCompare(b.date));
 const BIG_N = BIG.length ? loadConcerts(BIG).list.length : 0; // все концерты страницы, не только со своей страницей в афише
@@ -293,7 +296,7 @@ const bigBanner = (artifact) => {
   return `  <a class="xbanner big" href="${artifact ? SITE_URL : ''}${BIG_PATH}${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${BIG[BIG.length - 1].end_date ?? BIG[BIG.length - 1].date}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.star}</svg><span><b>Концерты 2027</b><small>${esc(e.display_title ?? e.title)}: ${esc(full(e.date))}, ${esc(e.city)}${more}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 };
 const XMAS = {
-  top: (artifact) => (artifact ? '' : xdaysBanner() + truckBanner(false)) + datingBanner(artifact),
+  top: (artifact) => (artifact ? '' : xdaysBanner() + nyBanner(false) + truckBanner(false)) + datingBanner(artifact),
   nav: 'Рождество на Кипре', tab: 'Рождество', tabIcon: 'tree', artifactUrl: 'https://claude.ai/artifact/LCR4o4541mrEkLVJNQg7Gi', path: '/cyprus/christmas/', og: 'standalone/og-christmas.png',
   title: 'Рождество на Кипре 2026: парки, деревни, ярмарки и огни', ogTitle: 'Рождество на Кипре — сезон 2026–2027',
   description: 'Рождественские парки, деревни, ярмарки и зажжение огней на Кипре в сезоне 2026–2027: даты, часы работы, цены и карта.',
@@ -326,7 +329,7 @@ const AFISHA = {
     const until = XMAS.events.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     // В артефакте Claude ссылка ведёт на артефакт с Рождеством (относительные адреса сайта там не работают).
     const href = artifact ? `${XMAS_ARTIFACT}" target="_blank" rel="noopener` : XMAS.path;
-    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : xdaysBanner() + truckBanner(false) + campsBanner()) + bigBanner(artifact);
+    return (until ? `  <a class="xbanner" href="${href}" data-until="${until}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>\n` + datingBanner(artifact) : '') + (artifact ? '' : xdaysBanner() + nyBanner(false) + truckBanner(false) + campsBanner()) + bigBanner(artifact);
   },
 };
 // Знакомства на Рождество (DEC-W85): та же афиша — карточки, фильтры по дате, городу и виду; во вкладках — «Рождество».
@@ -433,7 +436,7 @@ const PROTO_CSS = `
     .tag.free { color: var(--patina); } .tag.ru { color: #1F5FA3; }
     .more { background: var(--card); }
 
-    .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic { color: #8A5B00; }
+    .xbanner + .xbanner { margin-top: 0; border-top: 0; } .xbanner.big .ic, .xbanner.ny .ic { color: #8A5B00; }
     header + .xbanner { margin: 4px 0 14px; } .xbanner.dating .ic { color: #AD2E68; } .xbanner.truck .ic { color: #C8102E; } .xbanner.xdays .ic { color: #28744A; } .xbanner.camps .ic { color: #A8432A; }
     /* Ссылка на Рождество — строкой, без плашки и стрелки. */
     .xbanner { background: transparent; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 14px 0; }
@@ -1365,7 +1368,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hcols a .ic { width: 16px; height: 16px; color: var(--patina); } .hcols a:hover { border-color: var(--text); }
     .hban { display: grid; gap: 10px; } .hban a { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 8px; background: #13263B; color: #fff; text-decoration: none; }
     .hban a[hidden] { display: none; } .hban b { display: block; font: 700 1.35rem/1.1 var(--display); } .hban small { color: #c9d3dc; } .hban .ic { width: 28px; height: 28px; color: #6fe3a5; flex: none; }
-    .hban a.dating .ic { color: #ff9ec4; } .hban a.camps .ic { color: #ffb38a; } .hban a.big .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
+    .hban a.dating .ic { color: #ff9ec4; } .hban a.camps .ic { color: #ffb38a; } .hban a.big .ic, .hban a.ny .ic { color: #ffd166; } .hban .go { margin-left: auto; font-size: 1.3rem; }
     .hguide { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
     .hguide a { display: grid; gap: 6px; padding: 16px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; color: inherit; text-decoration: none; }
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
@@ -1411,7 +1414,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     </section>
 
     <section class="hsec hban" aria-label="Сезон">
-      <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${nyBanner(false, '')}      <a href="${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Рождество на Кипре</b><small>Парки, рождественские деревни, ярмарки и зажжение огней</small></span><span class="go" aria-hidden="true">→</span></a>
       ${/* Подпись плашки — громкие имена вручную (решение владельца 10.12), а не ближайший по дате концерт. */ ''}${BIG.length ? `<a class="big" href="${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Концерты 2027</b><small>${esc(`Дженнифер Лопес, Робби Уильямс, 30 Seconds to Mars${BIG_N > 3 ? ` и ещё ${BIG_N - 3} ${plural(BIG_N - 3, 'концерт', 'концерта', 'концертов')}` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${campsLive ? `<a class="camps" href="${campsLive.path}" data-until="${campsLive.until}">${svg('kids')}<span><b>Детские лагеря на каникулах</b><small>${campsLive.nDay} дневных программ и ${campsLive.nNight} смен с проживанием, 20 декабря – 8 января</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>
@@ -1478,7 +1481,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     </section>
 
     <section class="hsec hban" aria-label="Season">
-      <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
+      ${nyBanner(true, '')}      <a href="/en${XMAS.path}" data-until="${until(XMAS.events)}">${TREE_SVG}<span><b>Christmas in Cyprus</b><small>Parks, Christmas villages, fairs and tree lighting</small></span><span class="go" aria-hidden="true">→</span></a>
       ${BIG.length ? `<a class="big" href="/en${BIG_PATH}" data-until="${until(BIG)}">${svg('star')}<span><b>Concerts 2027</b><small>${esc(`Jennifer Lopez, Robbie Williams, 30 Seconds to Mars${BIG_N > 3 ? ` and ${BIG_N - 3} more concerts` : ''}`)}</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       ${enCamps ? `<a class="camps" href="${enCamps.path}" data-until="${enCamps.until}">${svg('kids')}<span><b>Kids’ camps over the holidays</b><small>${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January</small></span><span class="go" aria-hidden="true">→</span></a>` : ''}
       <a class="dating" href="/en${DATING.path}" data-until="${until(DATING.events)}">${svg('heart')}<span><b>Meet people this Christmas</b><small>Dates, singles parties and meetups you can go to on your own</small></span><span class="go" aria-hidden="true">→</span></a>
@@ -1751,7 +1754,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Where to go in Cyprus: concerts, shows, exhibitions, events for kids and festivals in the coming days. Dates, prices, venues and a map.',
       kicker: "What's happening", h1: "What's on <em>in&nbsp;Cyprus</em>", events: pick(AFISHA.events), kinds: GROUPS.map((g) => ({ ...g, label: GROUPS_EN[g.t] })),
       typeOf: (e) => TYPE_FULL_EN[e.type] ?? 'Other',
-      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + truckBanner(true) : '')
+      banner: () => { const u = lastDay(XMAS.events); return (u ? xban('', `/en${XMAS.path}`, TREE_SVG, 'Christmas in Cyprus', 'Parks, Christmas villages, fairs and tree lighting', u) + datingBan() + nyBanner(true) + truckBanner(true) : '')
         + (enCamps ? xban('camps', enCamps.path, svg('kids'), 'Kids’ camps over the holidays', `${enCamps.nDay} day programmes and ${enCamps.nNight} overnight camps, 20 December – 8 January`, enCamps.until) : '')
         + (BIG.length ? xban('big', `/en${BIG_PATH}`, svg('star'), 'Concerts 2027', `Jennifer Lopez, Robbie Williams, 30 Seconds to Mars and ${BIG_N - 3} more concerts`, lastDay(BIG)) : ''); } };
     const EN_XM = { ...XMAS, path: `/en${XMAS.path}`, nav: 'Christmas in Cyprus', tab: 'Christmas', artifactUrl: null,
@@ -1759,7 +1762,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       description: 'Christmas parks, villages, fairs and tree lighting in Cyprus in the 2026–2027 season: dates, opening hours, prices and a map.',
       kicker: '2026–2027 season', h1: 'Christmas <em>in&nbsp;Cyprus</em>', events: pick(XMAS.events), kinds: XMAS.kinds.map((k) => ({ ...k, label: XK_EN[k.t][0] })),
       typeOf: (e, full) => (xmasKind(e)[0] === 'christmas-other' ? OTHER_EN[e.type] ?? 'Festive event' : XK_EN[xmasKind(e)[0]][full ? 2 : 1]),
-      top: () => truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
+      top: () => nyBanner(true) + truckBanner(true) + datingBan(), banner: () => xban('to-afisha', `/en${AFISHA.path}`, svg('calendar'), "What's on in Cyprus", 'Concerts, shows, exhibitions and events for kids this week') };
     const EN_DT = { ...DATING, path: `/en${DATING.path}`, nav: 'Meet people this Christmas', tab: 'Christmas', navAs: EN_XM, artifactUrl: null,
       title: 'Meet people this Christmas in Cyprus 2026: dates, parties and new friends', ogTitle: 'Meet people this Christmas in Cyprus 2026',
       description: 'Events for singles in Cyprus in December 2026: speed dating, coffee dates, Christmas parties, plus dinners and meetups to find new friends.',
@@ -1812,6 +1815,12 @@ if (BIG.length) {
   const n = buildConcerts({ ...kit, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })) });
   buildConcerts({ ...kit, nav: EN_NAV, lang: 'en' });
   console.log(`site${BIG_PATH}: ${n} концертов (RU и EN)`);
+}
+{
+  const kit = { SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, all: ALL.concat(PAST), afisha: AFISHA.path, enOf: (id) => EV_EN.get(id) ?? null };
+  const n = buildNewYear({ ...kit, nav: NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl })) });
+  buildNewYear({ ...kit, nav: EN_NAV, lang: 'en' });
+  console.log(`site${NY_PATH}: ${n} вариантов (RU и EN)`);
 }
 // noindex (DEC-W125): метка в <head> у страниц из NOINDEX.
 for (const p of NOINDEX) { const f = path.join(SITE_DIR, p, 'index.html'); if (fs.existsSync(f)) fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace('<meta charset="utf-8">', `<meta charset="utf-8">\n${NOINDEX_META}`)); }
