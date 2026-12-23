@@ -1542,9 +1542,21 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     .past a, .evl a:hover b { color: var(--patina); text-underline-offset: 3px; }
     .evg { font: 700 1.5rem/1.1 var(--display); margin: 30px 0 0; }
     .body .evl { list-style: none; padding: 0; margin: 14px 0 0; border-top: 1px solid var(--line); } .evl li { border-bottom: 1px solid var(--line); margin: 0; }
-    .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); }` });
+    .evl a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .evl small { color: var(--copper); font-weight: 600; } .evl b { font: 700 1.3rem/1.1 var(--display); }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
+    .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }` });
   const seen = new Set();
   let n = 0;
+  // Подробности главных событий (DEC-W135): вступление, программа по дням, полезное — src/data/event-guides.yaml.
+  const GUIDES = parse(fs.readFileSync(path.resolve('src/data/event-guides.yaml'), 'utf8')).items;
+  for (const k of Object.keys(GUIDES)) if (!ALL.concat(PAST).some((x) => x.id.slice(2) === k && hasPage(x))) throw new Error(`event-guides.yaml: нет страницы события ${k}`);
+  const { sectionKit } = await import('./sections.mjs');
+  const gk = sectionKit(esc);
+  const guideOf = (e, lg) => { const g = GUIDES[e.id.slice(2)]; if (!g) return null; const en = lg === 'en', days = Object.entries(g.days);
+    const dname = (d) => { const x = new Date(`${d}T12:00:00Z`).toLocaleDateString(en ? 'en-GB' : 'ru-RU', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' }); return x[0].toUpperCase() + x.slice(1); };
+    return { lead: `<p class="lead">${gk.rich(g.lead[lg])}</p>`, more: `${days.length ? `<section class="prog" id="prog"><h2 class="evg">${en ? 'Programme' : 'Программа по дням'}</h2>${days.map(([d, rows]) => `<div class="pday" data-d="${d}"><h3>${esc(dname(d))}</h3><table><tbody>${rows.map((x) => `<tr><th scope="row">${esc(en ? x.t.replace(' и ', ' and ') : x.t)}</th><td>${gk.rich(x[lg])}</td></tr>`).join('')}</tbody></table></div>`).join('')}</section>
+      <script>(function(){var t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Nicosia'}),p=document.getElementById('prog'),n=0;p.querySelectorAll('.pday').forEach(function(x){x.hidden=x.dataset.d<t;if(!x.hidden)n++});p.hidden=!n})()</script>` : ''}${g.notes[lg].length ? `<h2 class="evg">${en ? 'Good to know' : 'Полезно знать'}</h2><ul class="tips">${g.notes[lg].map((x) => `<li>${gk.rich(x)}</li>`).join('')}</ul>` : ''}` }; };
   // Ближайшие похожие для страницы прошедшего события: тот же тип в том же городе, затем тот же тип, затем главное.
   const upcoming = ALL.filter((x) => hasPage(x) && (x.end_date ?? x.date) >= TODAY_CY && !tags(x).includes('dating')).sort((a, b) => key(a).localeCompare(key(b)));
   const similar = (e, pool) => { const out = [];
@@ -1555,7 +1567,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
   // Связанные события (16.12): что ещё в этот день в том же городе и что ещё на той же площадке — только из данных афиши.
   const related = (e, pool) => {
     const day1 = isLong(e) ? [] : pool.filter((x) => x.id !== e.id && !isLong(x) && x.date === e.date && x.city === e.city).slice(0, 5);
-    const venue = e.venue ? pool.filter((x) => x.id !== e.id && x.venue === e.venue && !day1.includes(x)).slice(0, 4) : [];
+    const venue = e.venue && !/^(рождественская деревня|район )/i.test(e.venue) ? pool.filter((x) => x.id !== e.id && x.venue === e.venue && !day1.includes(x)).slice(0, 4) : [];
     return { day1, venue };
   };
   const jobs = [...[DATING, XMAS, AFISHA].flatMap((cfg) => cfg.events.map((e) => [cfg, e, false])), ...PAST.map((e) => [cfgOf(e), e, true])];
@@ -1565,7 +1577,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     const slug = e.id.slice(2), url = `${SITE_URL}${AFISHA.path}${slug}/`, title = e.display_title ?? e.title, sec = cfg.navAs ?? cfg;
     const ld = JSON.parse(jsonLd([e], cfg))[0]; ld.url = url;
     const row = ([k, v, h]) => `<li><b>${esc(k)}</b><span>${h ? `<a href="${esc(h)}"${/^https?:/.test(h) ? ' target="_blank" rel="noopener"' : ''}>${esc(v)}${/^https?:/.test(h) ? ' ↗' : ''}</a>` : esc(v)}</span></li>`;
-    const map = mapUrl(e), s = shell(sec.path, false);
+    const map = mapUrl(e), s = shell(sec.path, false), G = past ? null : guideOf(e, 'ru');
     // Заголовок и описание для поиска (DEC-W109): название, дата, город; описание — краткое описание, затем дата, место и цена,
     // чтобы короткие стали содержательнее, а у повторяющихся (Blunchers, Coffee Date, Vienna Mozart) — разными.
     const when = isLong(e) ? `${full(e.date)} – ${full(e.end_date)}` : full(e.date);
@@ -1586,9 +1598,10 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     <p class="meta">${esc(cfg.typeOf(e, true))}${e.display_title && e.display_title !== e.title ? ` · ${esc(e.title)}` : ''}</p>
     ${past ? `<p class="past"><b>Событие прошло</b> ${esc(when)}. Что идёт сейчас, смотрите в <a href="${AFISHA.path}">афише Кипра на неделю</a>.</p>` : ''}
     <div class="body">
-      ${e.description ?? e.summary ? `<p>${esc(e.description ?? e.summary)}</p>` : ''}
+      ${G ? G.lead : e.description ?? e.summary ? `<p>${esc(e.description ?? e.summary)}</p>` : ''}
       <ul class="facts">${facts(e).map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Открыть на карте ↗</a>` : ''}<a href="${cfg.path}${past ? '' : `#${e.id}`}">Все события: ${esc(cfg.nav)}</a></p>
+      ${G ? `${G.more}${e.description ? `<h2 class="evg">О месте</h2><p>${esc(e.description)}</p>` : ''}` : ''}
       ${past ? '' : (({ day1, venue }) => `${day1.length ? `<h2 class="evg">Ещё ${esc(full(e.date))} · ${esc(e.city)}</h2><ul class="evl">${day1.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(x.time ?? 'весь день')} · ${esc(cfgOf(x).typeOf(x, true))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}${venue.length ? `<h2 class="evg">Ещё на площадке ${esc(e.venue)}</h2><ul class="evl">${venue.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}`)(related(e, upcoming))}
       ${past ? `<h2 class="evg">Ближайшие события</h2><ul class="evl">${similar(e, upcoming).map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))} · ${esc(x.city)}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}
     </div>
@@ -1616,7 +1629,10 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     .fch { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; } .ch { min-height: 36px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 .9rem var(--body); cursor: pointer; }
     .ch[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; } .cnt { color: var(--muted); margin: 14px 0 0; }
     .more { min-height: 42px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--text); background: transparent; color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .more[hidden] { display: none; }
-    .past { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .past a { color: var(--patina); text-underline-offset: 3px; } .body .evl.nx { padding: 0; } .evl.nx li { margin: 0; }` });
+    .past { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .past a { color: var(--patina); text-underline-offset: 3px; } .body .evl.nx { padding: 0; } .evl.nx li { margin: 0; }
+    .prog h3 { font: 700 1.2rem/1.2 var(--display); margin: 22px 0 6px; } .prog table { width: 100%; border-collapse: collapse; } .prog th, .prog td { text-align: left; vertical-align: top; padding: 9px 0; border-bottom: 1px solid var(--line); }
+    .prog th { width: 122px; padding-right: 12px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--copper); } .prog[hidden], .pday[hidden] { display: none; }
+    .body .tips { padding-left: 20px; margin: 12px 0 0; } .tips li { margin: 8px 0; } .tips a { color: var(--patina); text-underline-offset: 3px; } .body .lead { margin: 0; }` });
     const EP = '/en/cyprus/afisha/';
     const enUpcoming = enEvents.filter((x) => (x.end_date ?? x.date) >= TODAY_CY && !tags(x).includes('dating'));
     const enSimilar = (e) => { const out = [];
@@ -1625,6 +1641,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
       return out; };
     for (const [e, past] of [...enEvents.map((e) => [e, false]), ...enPast.map((e) => [e, true])]) {
       const slug = e.id.slice(2), url = `${SITE_URL}${EP}${slug}/`, x = e.en, s = k.shell(EP, false), map = mapUrl(e), lr = linkRow(e);
+      const G = past ? null : guideOf(e, 'en');
       const place = [evCityEn(e), x.venue ?? (e.venue && e.venue !== e.city ? e.venue : null)].filter(Boolean).join(', ');
       const rows = [['When', evWhenEn(e)], ['Sessions', x.sessions], ['More dates', x.more_dates], ['Where', place], ['Address', x.address ?? (/[А-Яа-яЁё]/.test(e.address ?? '') ? null : e.address)],
         ['Hours', x.hours], ['Price', x.price], ['Language', x.language], ['Age', x.age], ['Booking', x.booking, e.booking_url],
@@ -1642,12 +1659,13 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     <p class="meta">${esc(EV_TYPE_EN[e.type] ?? 'Event')}</p>
     ${past ? `<p class="past"><b>This event has ended</b> (${esc(evWhenEn(e))}). For what's on now, see <a href="${EP}">What's on in Cyprus this week</a>.</p>` : ''}
     <div class="body">
-      ${x.text ? `<p>${esc(x.text)}</p>` : ''}
+      ${G ? G.lead : x.text ? `<p>${esc(x.text)}</p>` : ''}
       <ul class="facts">${rows.map(row).join('')}</ul>
       <p class="acts">${map ? `<a href="${map}" target="_blank" rel="noopener">Open in Google Maps ↗</a>` : ''}<a href="${EP}">All main events</a></p>
+      ${G ? `${G.more}${e.description && x.text ? `<h2 class="evg">About the place</h2><p>${esc(x.text)}</p>` : ''}` : ''}
       ${past ? '' : (() => { const d1 = isLong(e) ? [] : enUpcoming.filter((y) => y.id !== e.id && !isLong(y) && y.date === e.date && y.city === e.city).slice(0, 5);
         const vname = x.venue ?? (/[А-Яа-яЁё]/.test(e.venue ?? '') ? null : e.venue);
-        const vn = vname ? enUpcoming.filter((y) => y.id !== e.id && y.venue === e.venue && !d1.includes(y)).slice(0, 4) : [];
+        const vn = vname && !/^(рождественская деревня|район )/i.test(e.venue ?? '') ? enUpcoming.filter((y) => y.id !== e.id && y.venue === e.venue && !d1.includes(y)).slice(0, 4) : [];
         const li = (y, sm) => `<li><a href="${EP}${y.id.slice(2)}/"><small>${esc(sm)}</small><b>${esc(y.en.title)}</b></a></li>`;
         return `${d1.length ? `<h2 class="evg">Also on ${esc(evDateEn(e.date, false))} · ${esc(evCityEn(e))}</h2><ul class="evl nx">${d1.map((y) => li(y, `${y.time ?? 'all day'} · ${EV_TYPE_EN[y.type] ?? 'Event'}`)).join('')}</ul>` : ''}${vn.length ? `<h2 class="evg">More at ${esc(vname)}</h2><ul class="evl nx">${vn.map((y) => li(y, isLong(y) ? (y.date <= TODAY_CY ? `until ${evDateEn(y.end_date, false)}` : `${evDateEn(y.date, false)} – ${evDateEn(y.end_date, false)}`) : evDateEn(y.date, false))).join('')}</ul>` : ''}`; })()}
       ${past ? `<h2 class="evg">Coming up</h2><ul class="evl nx">${enSimilar(e).map((y) => `<li><a href="${EP}${y.id.slice(2)}/"><small>${esc(isLong(y) ? (y.date <= TODAY_CY ? `until ${evDateEn(y.end_date, false)}` : `${evDateEn(y.date, false)} – ${evDateEn(y.end_date, false)}`) : evDateEn(y.date, false))} · ${esc(evCityEn(y))}</small><b>${esc(y.en.title)}</b></a></li>`).join('')}</ul>` : ''}

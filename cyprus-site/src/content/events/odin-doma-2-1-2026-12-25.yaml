@@ -3,13 +3,14 @@
 # Проверка в таблице: 20.12 · Вторичный · cyprusnow.app
 # Замечание редактора: Вход с 19:00. Время из текста анонса, совпадает с Plans.
 title: "«Один дома 2.1»"
+language: "русский"
 status: published
 type: party
 priority: 1
 date: "2026-12-25"
 time: "20:00"
 city: "Гермасойя"
-venue: "Music Hall, район Лимассола"
+venue: "Music Hall, Georgiou A’ 89A"
 summary: "Рождественская вечеринка с живым исполнением хитов 90-х и нулевых."
 price: "от €10"
 ticket_url: "https://cyprusnow.app/event/%D0%BE%D0%B4%D0%B8%D0%BD-%D0%B4%D0%BE%D0%BC%D0%B0-2-1-%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5-%D1%88%D0%BE%D1%83-2026-12-25"
