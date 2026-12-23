@@ -5,22 +5,25 @@ city: paphos
 area: Героскипу
 booking: https://www.booking.com/hotel/cy/nefelis-dollhouse-caravan-3-minutes-from-geroskipou-beach.html
 units: 'дом-караван целиком: 2 спальни и гостиная'
-facilities: терраса, сад
+capacity: 2 гостя (по Airbnb)
+facilities: свой бассейн, кухня, душ, крытая терраса, огороженный сад 800 м², Wi-Fi, парковка
 pets: без животных
 tile_price: цена по датам
-summary: Караван с двумя спальнями в Героскипу, недалеко от пляжа. Бронирование через Booking.com.
+summary: Караван с двумя спальнями, садом и своим бассейном в Героскипу, 700 метров до пляжа. Бронирование через Booking.com и Airbnb.
 sections:
 - title: Кому подойдёт
   list:
-  - Тем, кто хочет жить отдельно и недалеко от пляжа Героскипу.
+  - Паре, которая хочет жить отдельно, со своим садом и бассейном.
+  - 'Тем, кому нужен и пляж, и город: до пляжа Героскипу 700 метров, до аэропорта Пафоса 12 км, до аквапарка Aphrodite 3,8 км.'
   - С питомцем не получится, животных не принимают.
 - title: Что спросить при брони
-  text: Своего сайта нет, поэтому детали узнавайте в переписке на Booking.com.
+  text: Своего сайта нет, поэтому детали узнавайте в переписке на Booking.com или Airbnb.
   list:
-  - На сколько гостей рассчитан караван. Спальни две, но на одном из сайтов указано до 3 человек.
-  - Сколько на самом деле идти до пляжа.
+  - 'Можно ли приехать втроём или вчетвером: спальни две, кроватей три, но на Airbnb указано 2 гостя.'
+  - Подогревают ли бассейн, если едете не летом.
   - Есть ли кондиционер в обеих спальнях.
 sources:
+- https://www.airbnb.com/rooms/1414483883994000053
 - https://www.booking.com/hotel/cy/nefelis-dollhouse-caravan-3-minutes-from-geroskipou-beach.html
 - https://www.expedia.com/Geroskipou-Hotels-Nefelis-Dollhouse-Caravan-3-Minutes-From-Geroskipou-Beach.h116480333.Hotel-Information
-verified_at: '2026-12-10'
+verified_at: '2026-12-23'

@@ -8,12 +8,13 @@ type: exhibition
 priority: 4
 date: "2026-12-03"
 end_date: "2027-01-10"
-time: "19:30"
 city: "Никосия"
 venue: "Galerie Lefakis"
-summary: "Выставка работ известного греческого художника в Galerie Lefakis."
-sessions: "открытие 3 декабря в 19:30"
+address: "Stasikratous 14, Nicosia"
+summary: "Знаменитые «человечки» греческого художника (1923–1984): одинаковые фигуры в полосатых костюмах и шляпах. До 10 января, часы работы уточняйте в галерее: +357 22 313773."
 ticket_url: "https://www.philenews.com/events/giannis-ga%ce%90tis-i-taftotita-tou-plithous-ta-emvlimatika-anthropakia-tou-spoudeou-ellina-dimiourgou-sti-lefkosia/"
 sources:
+  - title: "Galerie Lefakis"
+    url: "https://www.galerielefakis.com/"
   - title: "Источник из таблицы афиши"
     url: "https://www.philenews.com/events/giannis-ga%ce%90tis-i-taftotita-tou-plithous-ta-emvlimatika-anthropakia-tou-spoudeou-ellina-dimiourgou-sti-lefkosia/"

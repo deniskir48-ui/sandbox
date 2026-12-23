@@ -17,8 +17,8 @@ A daytime site of Study.ua at Loizou Askani 24. In its [own description](https:/
 
 ## Fees and the school day
 
-[An older DOM LiVE reference](https://dom.com.cy/en/live/blogs/limassol-schools/): €2,260 per term for part-time attendance and €900 for three months of after-school care. A [third-party catalogue](https://info.doris.school/schools/cyprus/neo-study) states lessons of about 08:00–13:20 and after-school care until 18:00.
+[An older DOM LiVE reference](https://dom.com.cy/en/live/blogs/limassol-schools/): €2,260 per term for part-time attendance and €900 for three months of after-school care. A [third-party catalogue](https://info.doris.school/schools/cyprus/neo-study) states lessons of about 08:00–13:20 and after-school care until 18:00. The [school's website](https://neostudy.school/) says there are 16 students in a class and homework is done in the classroom with tutors. You can visit the school [by appointment](https://neostudy.school/about-us.html).
 
 ## Reviews and results
 
-[Mama Bandita](https://mamabandita.com/en/place/neo-study-international-school-limassol/) reproduces 4.5/5 from 57 Google ratings in November 2026. One author who identified as a parent describes four years of study and her daughter's smooth transition to teaching in English.
+[Mama Bandita](https://mamabandita.com/en/place/neo-study-international-school-limassol/) reproduces 4.5/5 from 58 Google ratings in November 2026. One author who identified as a parent describes four years of study and her daughter's smooth transition to teaching in English.

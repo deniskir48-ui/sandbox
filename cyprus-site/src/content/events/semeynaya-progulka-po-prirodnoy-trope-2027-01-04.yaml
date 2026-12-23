@@ -9,8 +9,8 @@ priority: 2
 date: "2027-01-04"
 time: "11:00"
 city: "Какопетрия"
-venue: "район Никосии"
-summary: "Двухчасовой маршрут заявлен для участников любого возраста."
+summary: "Двухчасовая прогулка для любого возраста. Место сбора в программе деревни не указано, его подскажет ведущий по телефону +357 99 171340."
+booking_url: tel:+35799171340
 end_time: "13:00"
 ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
 sources:

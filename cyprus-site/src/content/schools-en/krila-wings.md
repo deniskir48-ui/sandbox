@@ -15,4 +15,4 @@ A Ukrainian educational space at 14 Aleksandrou Papadiamanti. The [Ukrainian sta
 
 ## Fees, reviews and daily life
 
-The directory gives the primary programme's school day as [08:30–18:00](https://vsesvit.miok.lviv.ua/schools/410) and mentions a Saturday group.
+The directory gives the primary programme's school day as [Monday to Friday, 08:30–18:00](https://vsesvit.miok.lviv.ua/schools/410). The Saturday school runs from 9:00 to 15:30. According to the directory, the school has been open since 2022 and has about 40 children aged 5–10. Besides lessons there are crafts, cooking, theatre and singing. Fees are not listed, so ask on the [school's Facebook page](https://www.facebook.com/WingsUACyprus/).

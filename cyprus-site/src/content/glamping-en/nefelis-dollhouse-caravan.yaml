@@ -1,17 +1,19 @@
 area: Geroskipou
 units: 'whole caravan home: 2 bedrooms and a living room'
-facilities: terrace, garden
+capacity: 2 guests (per Airbnb)
+facilities: private pool, kitchen, shower, covered terrace, fenced 800 m² garden, Wi-Fi, parking
 pets: no pets
 tile_price: price depends on dates
-summary: A two-bedroom caravan in Geroskipou, not far from the beach. Booking via Booking.com.
+summary: A two-bedroom caravan with a garden and private pool in Geroskipou, 700 metres from the beach. Booking via Booking.com and Airbnb.
 sections:
 - title: Who it suits
   list:
-  - Anyone who wants their own place not far from Geroskipou beach.
+  - A couple who want a place of their own with a garden and a pool.
+  - 'Anyone who wants both the beach and the town: Geroskipou beach is 700 metres away, Paphos airport 12 km, the Aphrodite water park 3.8 km.'
   - It will not work with a pet, as animals are not allowed.
 - title: What to ask when booking
-  text: There is no website, so ask for details in the Booking.com chat.
+  text: There is no website, so ask for details in the Booking.com or Airbnb chat.
   list:
-  - How many guests the caravan is made for. It has two bedrooms, but one website says up to 3 people.
-  - How far the walk to the beach really is.
+  - 'Whether three or four people can stay: there are two bedrooms and three beds, but Airbnb says 2 guests.'
+  - Whether the pool is heated, if you are not coming in summer.
   - Whether both bedrooms have air conditioning.

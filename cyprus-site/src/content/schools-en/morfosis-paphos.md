@@ -17,3 +17,7 @@ Morfosis gives the address Thetidos 4, Paphos 8027 and [accepts applications](ht
 ## Programme and fees
 
 The brand [describes Russian-language teaching](https://www.morfosisschool.com/programme) with English and Greek, and [announces English classes](https://www.morfosisschool.com/en/english) in Paphos for children from age six.
+
+## After-school care and clubs
+
+The school's after-school care runs [until 18:20](https://kids.cy/en/organisations/morfosis-private-school). For the Paphos venue the school lists these [clubs](https://www.morfosisschool.com/paphos): painting, theatre, music, programming, robotics and design. You apply through a form on the website.
