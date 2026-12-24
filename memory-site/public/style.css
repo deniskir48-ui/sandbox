@@ -217,3 +217,35 @@ body{--road:#241d22;background:#241d22}
 #tonight button{background:#2a1c2c8c}#tonight button:hover{background:#2a1c2c}
 @media(min-width:821px){.tower{grid-template-columns:repeat(var(--c),4px);gap:1.5px;padding-inline:1.5px}.tower i{width:4px;height:5px}.block{padding-inline:2px}.era{margin-inline:-2px}}
 @media(min-width:821px){.sky-row{gap:0}.block{padding-inline:1px}.era{margin-inline:-1px}}
+
+/* Cosy things */
+#weather{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+#sound{min-height:44px;padding:6px 14px;border:1.5px solid #ffffff55;border-radius:3px;background:none;white-space:nowrap}
+#sound:hover{border-color:#fff}#sound[aria-pressed=true]{border-color:var(--lamp);color:var(--glow)}
+.smoke i{position:absolute;left:3px;bottom:100%;width:16px;height:16px;border-radius:50%;background:#f3e6dc;opacity:0;animation:smoke 6s ease-out infinite}
+.smoke i:nth-child(2){animation-delay:2s}.smoke i:nth-child(3){animation-delay:4s}
+@keyframes smoke{0%{opacity:0;transform:translate(0,8px) scale(.4)}18%{opacity:.34}100%{opacity:0;transform:translate(34px,-62px) scale(2.3)}}
+.cat{padding:0;border:0;background:none;display:block}.cat svg{display:block;width:100%;height:auto;overflow:visible}
+.step{flex:none;align-self:flex-end;width:62px;margin:0 14px 0 -6px;position:relative;z-index:2}
+.tail{transform-origin:66px 84px;animation:tail 4.5s ease-in-out infinite}@keyframes tail{0%,60%,100%{transform:none}75%{transform:rotate(14deg)}88%{transform:rotate(-5deg)}}
+.eyes{transform-origin:45px 36px;animation:blink 5.5s infinite}@keyframes blink{0%,94%,100%{transform:none}97%{transform:scaleY(.08)}}
+.nap{margin:26px auto 0;width:170px;font-size:14px;color:var(--s)}.nap figcaption{margin-top:6px}
+.breath{transform-origin:75px 58px;animation:breath 3.6s ease-in-out infinite}@keyframes breath{50%{transform:scaleY(1.045)}}
+.petted svg{animation:pet .5s ease-in-out 3}@keyframes pet{50%{transform:translateY(-2px) rotate(-1.5deg)}}
+.snow{display:none}
+[data-season=winter] .snow{display:block}
+[data-season=winter] .roof{background-image:linear-gradient(#f6f1e6 0 11px,#d9cfcb 11px 13px,transparent 13px)}
+[data-season=winter] .r1{border-top-color:#f6f1e6}
+[data-season=winter] .stackc{border-top-color:#f6f1e6}
+[data-season=winter] .win i::before{content:"";position:absolute;z-index:1;left:-4px;right:-4px;bottom:-4px;height:5px;border-radius:4px 4px 1px 1px;background:#f6f1e6}
+[data-season=winter] .pave{border-top:10px solid #f1e9de}
+[data-season=winter] .corner b{box-shadow:0 -7px 0 -1px #f6f1e6}
+[data-season=winter] .tower{box-shadow:inset 0 2px #e9dfd9}
+[data-season=winter] .post::after{border-top:4px solid #f6f1e6}
+[data-season=autumn] .garden ellipse:first-of-type{fill:#a8562f}[data-season=autumn] .garden ellipse:nth-of-type(2){fill:#c98a3a}
+[data-season=spring] .garden ellipse:nth-of-type(2){fill:#d99aa6}
+[data-night=late] .sky{background:radial-gradient(circle at 57% 84px,#fdf3d8 0 25px,#fdf3d822 26px 60px,transparent 61px),linear-gradient(#0d1226,#1c1c3a 30%,#33284a 55%,#5b3a50 78%,#7a4a48)}
+[data-night=late] .house{filter:brightness(.88)}[data-night=late] .post::after{box-shadow:0 0 60px 34px #ffc76a99}
+@media(max-width:820px){#sound{order:3;flex:1 1 100%}[data-night=late] .sky{background:linear-gradient(#0d1226,#1c1c3a 30%,#33284a 55%,#5b3a50 78%,#7a4a48)}}
+@media(prefers-reduced-motion:reduce){.smoke{display:none}}
+.street{padding-top:78px;margin-top:-66px}.street-name{z-index:2;pointer-events:none}

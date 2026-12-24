@@ -1,6 +1,7 @@
 import { check, MAX } from "./filter.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
+import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, purr } from "./cosy.js";
 
 const $ = id => document.getElementById(id);
 const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG, V = window.VIDEOS || {};
@@ -95,10 +96,10 @@ const glow = id => { const c = lights[id] || 0; return !isLit(id) ? 0 : c >= 200
 const pane = p => `<button class="win ${isLit(p.id) ? "lit" : ""}" data-glow="${glow(p.id)}" type="button" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}</span></button>`;
 const EVEN = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37"];
 const post = `<div class="post"></div>`;
-const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
+const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><g class="snow" fill="#f6f1e6"><path d="M14 66q8-36 34-36t34 36q-10-12-18-6-8-10-17-2-9-8-17 2-8-4-16 6z"/><path d="M95 100q7-28 27-28t27 28q-8-9-14-4-7-8-13-1-7-7-13 1-7-4-14 4z"/><path d="M62 178q0-7 6-7h38q6 0 6 7z"/></g><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
 function house(part, title, note, k, n = 0) {
   const rows = part.length < 3 ? part.length : part.length > 10 ? 3 : 2;
-  const top = k ? TOP[k] + `<div class="roof r1"></div>` : `<div class="stackc"></div><div class="roof r${n % 4}"></div>`;
+  const top = k ? TOP[k] + `<div class="roof r1"></div>` : `<div class="stackc">${smoke}</div><div class="roof r${n % 4}"></div>`;
   return `<section class="house" style="--w:${k ? WALL[k] : EVEN[n % 5]};--rows:${rows}" data-house="${k || ""}" aria-label="${esc(title)}, ${esc(note)}">${top}<div class="rows">${part.map(pane).join("")}</div><div class="shop"><b>${esc(title)}<small>${esc(note)}</small></b>${k && part.length > 6 ? shop(k, part, esc) : ""}<u></u></div></section>`;
 }
 function daily(list, k) { // the same pick for everyone all day, a new one tomorrow
@@ -112,7 +113,7 @@ function tonight() {
   const loved = take(P.filter(p => (lights[p.id] || 0) >= SHOW_FROM).sort((a, b) => lights[b.id] - lights[a.id])).slice(0, 10);
   const dark = take(daily(P.filter(p => !isLit(p.id)), 10)), late = take([...P].sort((a, b) => b.died.localeCompare(a.died))).slice(0, 10);
   return [[week, "This is their week", "The city keeps these lights on"], [mine, "Your lights", "They stay on for a day"], [loved, "Brightest tonight", "Most visitors in the last day"],
-    [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post : "")).join("");
+    [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post + `<div class="step">${catSitting}</div>` : "")).join("");
 }
 const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
 const placeName = () => words().length ? "Search" : place === "tonight" ? "Tonight" : KINDS[place] ? `${KINDS[place]}, through the years` : districtName(place);
@@ -168,21 +169,21 @@ function openRoom(id) {
   $("room").innerHTML = `<div class="room" style="--w:${WALL[p.kind]}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
-      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>
+      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>
     <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
       <div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
     <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;
   drawThing(); refresh(id);
   if (!$("dlg").open) $("dlg").showModal();
-  $("dlg").scrollTop = 0;
+  $("dlg").scrollTop = 0; soundIn(true);
   drawWords(id);
 }
 function play(id, name) { // the video is loaded from YouTube only after this press
   $("player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${esc(name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
-  $("room").firstElementChild.classList.add("playing");
+  $("room").firstElementChild.classList.add("playing"); hush(true);
 }
-function stop() { if ($("player")) $("player").innerHTML = ""; $("room").firstElementChild?.classList.remove("playing"); }
+function stop() { if ($("player")?.innerHTML) { $("player").innerHTML = ""; hush(false); } $("room").firstElementChild?.classList.remove("playing"); }
 function drawThing(pick = -1) {
   if (thing !== "Listen") stop();
   document.querySelectorAll("[data-thing]").forEach(b => b.setAttribute("aria-pressed", b.dataset.thing === thing));
@@ -237,6 +238,8 @@ document.addEventListener("click", e => {
   if (d.open) go(d.open);
   else if (d.light) pull(d.light);
   else if (d.walk) walk(+d.walk);
+  else if ("cat" in d) purr(b);
+  else if (b.id === "sound") { const on = toggleSound(); b.setAttribute("aria-pressed", on); b.textContent = on ? "Sound is on" : "Evening sounds"; }
   else if (d.play) play(d.play, d.name);
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.place) { place = d.place; $("q").value = ""; drawStreet(e.target.closest("[data-year]")?.dataset.year); }
@@ -253,7 +256,7 @@ document.addEventListener("click", e => {
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
 $("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
 $("dlg").addEventListener("close", () => {
-  stop();
+  stop(); soundIn(false);
   const id = current; current = null;
   if (location.hash === "#" + id) history.replaceState(null, "", location.pathname + location.search);
   if (place === "tonight" && !words().length) { const x = $("street").scrollLeft; drawStreet(); $("street").scrollLeft = x; }
@@ -271,6 +274,7 @@ async function sync() {
   P.forEach(p => refresh(p.id)); drawCount();
 }
 $("credits").innerHTML = sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
+weather($("weather"), () => $("dlg").open);
 drawDays(); drawCity(); drawStreet(); drawCount();
 if (!window.PREVIEW) { await sync(); if (online) drawStreet(); }
 if (!online) $("how").textContent = "This is a preview: lights and notes are kept only in your browser.";
