@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>A Light Still On</title>
-<meta name="claude:search" content="An illustrated evening street where every window belongs to a musician, actor, writer, artist, scientist or athlete who has died. Visitors step into a room, pull the lamp cord to leave a light on for a day, and pick a record, film or book to remember someone by. Search, sections, anniversaries, visitors' notes.">
-<meta name="description" content="An evening street where every window belongs to someone we miss. Leave a light on, then play their song, watch their film or read their book.">
+<meta name="claude:search" content="An illustrated evening city, laid out by the year people died, where every window belongs to a musician, actor, writer, artist, scientist or athlete who has died. Visitors step into a room, pull the lamp cord to leave a light on for a day, and pick a record, film or book to remember someone by. Search, sections, anniversaries, visitors' notes.">
+<meta name="description" content="An evening city where every window belongs to someone we miss. Leave a light on, then play their song, watch their film or read their book.">
 <meta property="og:title" content="A Light Still On">
-<meta property="og:description" content="Every window belongs to someone we miss. Leave a light on.">
+<meta property="og:description" content="Every window in this city belongs to someone we miss. Leave a light on.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#17324a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
   <div class="wrap top">
     <div>
       <h1>A Light Still On</h1>
-      <p class="lead">Every window on this street belongs to someone we miss. Step in and leave a light on for them.</p>
+      <p class="lead">Every window in this city belongs to someone we miss. Step in and leave a light on for them.</p>
       <p class="count" id="count" aria-live="polite"></p>
     </div>
     <aside id="tonight" aria-label="Whose day it is"></aside>
@@ -28,6 +28,8 @@
     <div class="kinds" id="kinds" role="group" aria-label="Part of the street"></div>
     <label class="find"><span class="vh">Find a window</span><input id="q" type="search" placeholder="Name, song, film or book" autocomplete="off"></label>
   </div>
+  <div class="horizon" role="group" aria-label="The city by the year they left"><div class="city" id="city"></div></div>
+  <h2 class="wrap street-name" id="street-name"></h2>
   <div class="street" id="street" tabindex="0" role="region" aria-label="The street"></div>
   <div class="pave"><div class="wrap">
     <button class="btn" type="button" data-walk="-1">Walk left</button>

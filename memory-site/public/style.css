@@ -12,7 +12,7 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 .btn.main{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}
 
 /* Sky */
-.sky{position:relative;background:radial-gradient(circle at 57% 84px,#fdf3d8 0 25px,#fdf3d822 26px 60px,transparent 61px),linear-gradient(#132b42,#27475f 34%,#6f7f86 58%,#e09a78 80%,#f0b98c)}
+.sky{position:relative;background:radial-gradient(circle at 57% 84px,#fdf3d8 0 25px,#fdf3d822 26px 60px,transparent 61px),linear-gradient(#132b42,#27475f 30%,#6f7f86 44%,#e09a78 56%,#f0b98c 66%,#c98a72)}
 .sky::before{content:"";position:absolute;inset:0 0 55%;background:radial-gradient(1.5px 1.5px at 12% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 27% 48%,#fffc,transparent),radial-gradient(1px 1px at 41% 14%,#fff,transparent),radial-gradient(1.5px 1.5px at 55% 36%,#fffa,transparent),radial-gradient(1px 1px at 66% 12%,#fff,transparent),radial-gradient(1.5px 1.5px at 91% 40%,#fffc,transparent);pointer-events:none}
 .top{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end;padding-top:clamp(24px,3.4vw,44px)}
 h1{font-size:clamp(38px,5.6vw,68px)}
@@ -46,7 +46,7 @@ h1{font-size:clamp(38px,5.6vw,68px)}
 .r2{height:70px;clip-path:polygon(0 100%,50% 0,100% 100%)}
 .r3{height:58px;clip-path:polygon(0 100%,0 45%,16% 45%,16% 22%,34% 22%,34% 0,66% 0,66% 22%,84% 22%,84% 45%,100% 45%,100% 100%)}
 .stackc{position:absolute;right:18%;top:-14px;width:26px;height:44px;background:color-mix(in srgb,var(--w) 68%,#10151d);border-top:6px solid color-mix(in srgb,var(--w) 40%,#10151d)}
-.rows{display:grid;grid-template-rows:repeat(3,auto);grid-auto-flow:column;grid-auto-columns:102px;justify-content:space-evenly;gap:4px 6px;padding:14px 14px 2px;background:linear-gradient(90deg,#0003,transparent 12% 88%,#0004),var(--w)}
+.rows{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:102px;justify-content:space-evenly;gap:4px 6px;padding:14px 14px 2px;background:linear-gradient(90deg,#0003,transparent 12% 88%,#0004),var(--w)}
 .win{display:block;padding:0;border:0;background:none;text-align:center;font-size:13px;line-height:1.2;color:#f3e9dfd9}
 .win i{display:block;position:relative;height:98px;margin:0 5px;padding:4px;background:color-mix(in srgb,var(--w) 40%,#efe3d0);box-shadow:0 5px 0 color-mix(in srgb,var(--w) 60%,#0c1016);transition:box-shadow .8s,background .8s}
 .win img,.win .noimg{width:100%;height:100%;object-fit:cover;object-position:50% 15%;filter:grayscale(1) brightness(.72) contrast(1.08);transition:filter .9s}
@@ -154,3 +154,38 @@ dialog{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding
 @media(max-width:520px){.shelf{gap:8px;padding-inline:2px}.shelf button{font-size:14px}.keep{font-size:13px}.kinds{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:4px;scrollbar-width:none;flex:0 0 calc(100% + 32px)}.kinds button{flex:none}.lead{font-size:17px}.top{gap:14px}.pave .btn{padding-inline:10px;font-size:15px;flex:1 1 auto}.items li{padding-inline:0}.choose{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 .street>:first-child{margin-left:auto}.street>:last-child{margin-right:auto}
+
+/* The city on the horizon */
+.horizon{position:relative;margin-top:14px;border-bottom:5px solid #14202e}
+.city{display:flex;align-items:flex-end;overflow-x:auto;scrollbar-width:none;max-width:1240px;margin:auto;padding:8px clamp(8px,3vw,28px) 0}
+.city::-webkit-scrollbar{display:none}
+.block{flex:1 0 auto;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:118px;padding:0 5px;border:0;background:none;border-radius:4px 4px 0 0}
+.block:hover{background:#ffffff14}.block[aria-pressed=true]{background:#ffd58a3d}
+.sky-row{display:flex;align-items:flex-end;gap:2px}
+.tower{display:grid;grid-template-columns:repeat(var(--c),6px);gap:3px;padding:6px 4px 5px;background:#1c2c3f}
+.tower:hover{background:#0f1a27}
+.t1{padding-top:12px;clip-path:polygon(0 8px,50% 0,100% 8px,100% 100%,0 100%)}.t2{border-top:4px solid #2c4058}.t3{padding-top:14px;clip-path:polygon(0 9px,30% 9px,30% 0,55% 0,55% 9px,100% 9px,100% 100%,0 100%)}
+.tower i{width:6px;height:7px;background:#46607a;transition:background .8s}
+.tower i.lit{background:#ffd98a;box-shadow:0 0 7px 2px #ffc45ccc}
+.era{align-self:stretch;margin:0 -5px;padding:2px 4px 3px;background:#14202e;font-size:14px;text-align:center;white-space:nowrap}
+.block[aria-pressed=true] .era{color:var(--glow);font-weight:600}
+.street-name{position:relative;padding-top:14px;font-size:26px;color:#fff;text-shadow:0 1px 8px #14202eaa}
+.sign{height:54px}.sign text{font:400 46px "Young Serif",Georgia,serif;fill:#ffe9b8}
+.win[data-glow="2"] i{box-shadow:0 5px 0 #a8743a,0 0 44px 9px #ffc45ce6}
+.win[data-glow="3"] i{box-shadow:0 5px 0 #a8743a,0 0 58px 15px #ffcf70}
+.win[data-glow="4"] i{box-shadow:0 5px 0 #a8743a,0 0 76px 24px #ffdc92}
+.report{display:block;margin:10px 0 0 auto;min-height:32px;padding:0;border:0;background:none;font-size:14px;color:#6b5a55;text-decoration:underline}
+.near{max-width:1160px;margin:auto;padding:0 clamp(16px,4vw,40px) 64px}.near h3{font-size:30px}
+.near div{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:18px;margin-top:18px;max-width:900px}
+.near button{padding:0;border:0;background:none;text-align:center;font-weight:500;font-size:15px}
+.near img,.near .noimg{width:100%;aspect-ratio:4/5;object-fit:cover;border:7px solid #5b3a26;margin-bottom:8px}
+.near button:hover img{filter:none}
+@media(max-width:520px){.near div{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.street-name{font-size:23px}}
+@media(min-width:821px){
+  .top{padding-top:22px}h1{font-size:clamp(38px,5vw,60px)}.lead{max-width:62ch;margin-top:8px}.count{margin-top:4px}.bar{padding-top:8px}
+  .horizon{margin-top:4px}.block{min-height:104px;padding:0 3px}.sky-row{gap:1px}.era{margin:0 -3px;padding-inline:2px}
+  .tower{grid-template-columns:repeat(var(--c),5px);gap:2px;padding-inline:3px}.tower i{width:5px;height:6px}
+  .street-name{padding-top:8px}.street{padding-top:4px}.r2{height:52px}
+}
+.near img{filter:none}
+@media(min-width:821px){.lead{max-width:50ch}.city{max-width:1400px;padding-inline:8px}.tower{padding-inline:2px}}

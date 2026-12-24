@@ -4,8 +4,11 @@ const PEOPLE = new Set(IDS), DAY = 864e5, HOUR = 36e5;
 const json = (o, status = 200, cache = "no-store") => Response.json(o, { status, headers: { "cache-control": cache } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, "0")).join("");
 
-// The address itself is never stored, only a salted hash.
-const visitor = (req, env) => sha(env.VISITOR_SALT + (req.headers.get("cf-connecting-ip") || "local"));
+// Each browser gets a random anonymous cookie, so people behind one address count separately.
+// The address is stored only as a salted hash and only limits abuse.
+const MAX_PER_ADDRESS = 40; // lights for one person from one address in a day
+const browser = req => /(?:^|;\s*)v=([0-9a-f-]{36})(?:;|$)/.exec(req.headers.get("cookie") || "")?.[1];
+const address = (req, env) => sha(env.VISITOR_SALT + (req.headers.get("cf-connecting-ip") || "local"));
 
 async function admin(req, env) {
   const t = (req.headers.get("authorization") || "").replace(/^Bearer /, "");
@@ -32,6 +35,7 @@ async function api(req, env, url) {
       const b = await body(req);
       if (!b || !Number.isInteger(b.id) || !["approve", "delete"].includes(b.action)) return json({ error: "Bad request." }, 400);
       await env.DB.prepare(b.action === "approve" ? "UPDATE words SET status = 'approved' WHERE id = ?" : "DELETE FROM words WHERE id = ?").bind(b.id).run();
+      await env.DB.prepare("DELETE FROM reports WHERE word = ?").bind(b.id).run(); // a person has decided
       return json({ ok: true });
     }
     return json({ error: "Not found." }, 404);
@@ -42,21 +46,32 @@ async function api(req, env, url) {
   if (route === "GET /api/words") {
     const p = url.searchParams.get("person");
     if (!PEOPLE.has(p)) return json({ error: "Not found." }, 404);
-    return json((await env.DB.prepare("SELECT name, text, at FROM words WHERE person = ? AND status = 'approved' ORDER BY at DESC LIMIT 50").bind(p).all()).results, 200, "public, max-age=30");
+    return json((await env.DB.prepare("SELECT id, name, text, at FROM words WHERE person = ? AND status = 'approved' ORDER BY at DESC LIMIT 50").bind(p).all()).results, 200, "public, max-age=30");
   }
 
-  if (req.method === "POST" && (route.endsWith("/lights") || route.endsWith("/words"))) {
+  if (req.method === "POST" && ["/api/lights", "/api/words", "/api/report"].includes(url.pathname)) {
     const from = req.headers.get("origin");
     if (from && from !== url.origin) return json({ error: "Not allowed." }, 403);
     const b = await body(req);
-    if (!b || !PEOPLE.has(b.person)) return json({ error: "Bad request." }, 400);
-    const v = await visitor(req, env);
+    if (!b) return json({ error: "Bad request." }, 400);
+    const v = await address(req, env);
+    if (url.pathname === "/api/report") { // three different addresses send a note back to review
+      if (!Number.isInteger(b.id)) return json({ error: "Bad request." }, 400);
+      await env.DB.prepare("INSERT OR IGNORE INTO reports (word, address, at) SELECT id, ?2, ?3 FROM words WHERE id = ?1").bind(b.id, v, now).run();
+      await env.DB.prepare("UPDATE words SET status = 'pending' WHERE id = ?1 AND status = 'approved' AND (SELECT COUNT(*) FROM reports WHERE word = ?1) >= 3").bind(b.id).run();
+      return json({ ok: true });
+    }
+    if (!PEOPLE.has(b.person)) return json({ error: "Bad request." }, 400);
 
     if (url.pathname === "/api/lights") {
       // One light per person a day: a second one within 24 hours changes nothing.
-      await env.DB.prepare("INSERT INTO lights (person, visitor, at) VALUES (?1, ?2, ?3) ON CONFLICT (person, visitor) DO UPDATE SET at = ?3 WHERE at <= ?4").bind(b.person, v, now, now - DAY).run();
+      const id = browser(req) || crypto.randomUUID(), who = await sha(env.VISITOR_SALT + id);
+      const same = await env.DB.prepare("SELECT COUNT(*) n FROM lights WHERE person = ? AND address = ? AND at > ?").bind(b.person, v, now - DAY).first();
+      if (same.n < MAX_PER_ADDRESS) await env.DB.prepare("INSERT INTO lights (person, visitor, address, at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT (person, visitor) DO UPDATE SET at = ?4, address = ?3 WHERE at <= ?5").bind(b.person, who, v, now, now - DAY).run();
       const r = await env.DB.prepare("SELECT COUNT(*) n FROM lights WHERE person = ? AND at > ?").bind(b.person, now - DAY).first();
-      return json({ n: r.n });
+      const res = json({ n: r.n });
+      res.headers.append("set-cookie", `v=${id}; Path=/api; Max-Age=31536000; HttpOnly; Secure; SameSite=Strict`);
+      return res;
     }
     if (url.pathname === "/api/words") {
       const text = String(b.text ?? "").trim(), name = String(b.name ?? "").trim(), why = check(text, name);
