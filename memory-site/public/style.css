@@ -466,3 +466,12 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 .dark .keep svg,.room:not(.on) .keep svg{overflow:visible;filter:drop-shadow(0 0 1.5px #ffe9bfcc) drop-shadow(0 0 7px #ffd98a66)}
 .keep{flex-basis:118px}.keep figcaption{text-wrap:balance}
 @media(min-width:821px){.keep{flex-basis:132px}.keep svg{width:min(106px,100%)}}
+
+/* A thing on the shelf can be picked up: it tells what it is and why it is here */
+.shelf .keep{font-size:15px;font-weight:500;line-height:1.25;color:var(--t);text-wrap:balance}.shelf .keep span{padding:4px 0 6px}
+.items .story{display:grid;grid-template-columns:clamp(104px,16vw,150px) minmax(0,1fr);gap:22px;align-items:center;padding:6px 0;border:0}
+.story svg{width:100%;height:auto;overflow:visible}.story div{display:block}.story h3{font-size:25px;line-height:1.2}.story p{margin:8px 0 0;font-size:18px;line-height:1.5;text-wrap:pretty}
+.dark .story svg,.room:not(.on) .story svg{filter:drop-shadow(0 0 1.5px #ffe9bfcc) drop-shadow(0 0 7px #ffd98a66)}
+@media(min-width:821px){.shelf .keep{flex:0 1 132px}}
+@media(max-width:520px){.shelf .keep{font-size:14px}.items .story{grid-template-columns:92px minmax(0,1fr);gap:16px}.story h3{font-size:22px}.story p{font-size:17px}}
+@media(prefers-reduced-motion:no-preference){.story{animation:pick .35s ease-out}@keyframes pick{from{transform:translateY(-10px)}}}

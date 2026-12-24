@@ -6,7 +6,7 @@
 - `public/` сам сайт, `public/admin.html` проверка записей
 - `worker/` сервер Cloudflare: общие огоньки и слова, база D1 (`schema.sql`)
 - `public/look.js` вид комнаты: обои и лампа по годам работы человека, цвета, пол, рама и сторона по имени
-- `public/icons.js` рисунки мелких вещей, `tools/things.txt` кому какая вещь (после правки `python3 tools/things.py`), `public/keepsakes.js` 49 вещей, нарисованных отдельно
+- `public/icons.js` рисунки мелких вещей, `tools/things.txt` кому какая вещь, `tools/why.txt` почему (после правки `python3 tools/things.py`), `public/keepsakes.js` 49 вещей, нарисованных отдельно
 - `public/decor.js` комнаты: афиши из песен, фильмов и книг человека, мебель по профессии (правила в `pick`)
 - `public/cosy.js` погода по сезону, дым, кот, звук
 - `public/houses.js`, `public/keepsakes.js` рисунки домов и личных вещей

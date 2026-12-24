@@ -66,5 +66,7 @@ const K = {
   "avicii": ["Black cap, worn backwards", F("M22 76q0-40 34-40t34 40z", "#1d1d22") + F("M26 74h-6q-14 0-16 10 18 6 36-6z", "#2f2f36") + S("M56 36v40", 1.5, "#3f3f48")]
 };
 const drawn = id => { if (K[id]) return K[id]; const t = THINGS[id]; return t && ICONS[t[0]] && [t[2], ICONS[t[0]](t[1], t[3])]; };
-export const keepsake = id => { const d = drawn(id); return d && `<figure class="keep"><svg viewBox="0 0 100 100" aria-hidden="true">${d[1]}</svg><figcaption>${d[0]}</figcaption></figure>`; };
+const picture = d => `<svg viewBox="0 0 100 100" aria-hidden="true">${d[1]}</svg>`;
+export const keepsake = id => { const d = drawn(id); return d && `<button type="button" class="keep" data-thing="Keep">${picture(d)}<span>${d[0]}</span></button>`; };
+export const story = async id => { const d = drawn(id), { WHY } = await import("./why.js"); return `<li class="story">${picture(d)}<div><h3>${d[0]}</h3><p>${WHY[id] || ""}</p></div></li>`; };
 export const KEPT = Object.keys(K);

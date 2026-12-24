@@ -1,7 +1,7 @@
 import { check, MAX } from "./filter.js";
 import { look } from "./look.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
-import { keepsake } from "./keepsakes.js";
+import { keepsake, story } from "./keepsakes.js";
 import { furnish, trinket } from "./decor.js";
 import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, pet } from "./cosy.js";
 
@@ -202,6 +202,8 @@ function stop() { if ($("player")?.innerHTML) { $("player").innerHTML = ""; hush
 function drawThing(pick = -1) {
   if (thing !== "Listen") stop();
   document.querySelectorAll("[data-thing]").forEach(b => b.setAttribute("aria-pressed", b.dataset.thing === thing));
+  const keep = thing === "Keep", id = current; document.querySelector("[data-pick]").hidden = keep;
+  if (keep) return story(id).then(h => { if (current === id && thing === "Keep") { $("items").innerHTML = h; $("items").scrollIntoView({ block: "nearest", behavior: still.matches ? "auto" : "smooth" }); } });
   $("items").innerHTML = ways(byId.get(current)).find(x => x[0] === thing)[1].map((x, i) => `<li class="${i === pick ? "pick" : ""}"><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.video && !window.PREVIEW ? `<button type="button" data-play="${x.video}" data-name="${esc(x.t)}">Play here</button>` : ""}${x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("")}</div></li>`).join("");
 }
 async function drawWords(id) {
