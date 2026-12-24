@@ -1,0 +1,628 @@
+# One small thing for each person: id|drawing in public/icons.js|colour|caption|text on the thing (optional)
+# Only things from the person's own life or work. Edit here, then run things.py
+george-harrison|guitar|n|Ukulele
+amy-winehouse|hoops|y|Hoop earrings
+prince|umbrella|p|For the purple rain
+whitney-houston|book|b|Hymn book
+aretha-franklin|hatbow|s|A hat with a very large bow
+tina-turner|heel|r|High heels that never stopped
+elvis-presley|flat|b|Blue suede shoe
+janis-joplin|feather|i|Feather for her hair
+jim-morrison|book|n|Notebook of poems
+chester-bennington|headphones|k|Headphones, turned up
+chris-cornell|sun|k|A black sun
+dolores-o-riordan|bicycle|g|The bicycle to the audition
+sinead-o-connor|drop|b|One tear
+jeff-buckley|coffee|w|Coffee from Sin-é
+ella-fitzgerald|flat|i|Dancing shoes, just in case
+billie-holiday|flower|w|White gardenia
+nina-simone|sheet|k|A page of Bach
+nat-king-cole|piano|k|The piano came first
+ray-charles|sunglasses|k|Dark glasses
+otis-redding|ship|v|Ships rolling in
+sam-cooke|record|g|His gospel records
+marvin-gaye|beanie|r|Red knitted cap
+buddy-holly|specs|k|Thick black frames
+john-denver|mountain|t|The Rockies
+karen-carpenter|sticks|n|Drumsticks
+tom-petty|tag|y|The old price|$8.98
+george-michael|gift|r|A present from last Christmas
+dusty-springfield|ticket|p|Ticket to Memphis|MEMPHIS
+donna-summer|discoball|s|Mirror ball
+luciano-pavarotti|kerchief|w|White handkerchief
+maria-callas|mask|w|A mask for every role
+cesaria-evora|foot|n|Bare feet, no shoes
+ennio-morricone|whistle|s|A whistle for the desert
+ryuichi-sakamoto|piano|n|A piano that survived a tsunami
+quincy-jones|sign|w|The sign on the studio door|CHECK YOUR/EGO AT/THE DOOR
+ozzy-osbourne|bat|k|A rubber bat
+brian-wilson|surfboard|y|Surfboard, hardly used
+christine-mcvie|bird|y|Songbird
+meat-loaf|motorbike|r|Motorcycle, like a bat
+viktor-tsoi|shovel|s|Boiler room shovel
+vladimir-vysotsky|guitar|o|Seven-string guitar
+marilyn-monroe|dress|w|White dress
+james-dean|jacket|r|Red jacket
+heath-ledger|card|g|One card|J
+river-phoenix|guitar|y|Guitar, between films
+philip-seymour-hoffman|specs|n|Capote's glasses
+alan-rickman|bottle|g|Potion, bottled
+maggie-smith|witchhat|k|A professor's pointed hat
+chadwick-boseman|claws|s|Necklace of claws
+carrie-fisher|pencil|r|Red pencil, for other people's scripts
+patrick-swayze|melon|g|Somebody carried a watermelon
+paul-newman|bottle|y|Salad dressing|OIL
+robert-redford|ticket|b|Ticket to Sundance|FILM
+diane-keaton|tie|g|A tie from her own wardrobe
+gene-hackman|porkpie|n|Popeye Doyle's hat
+val-kilmer|sunglasses|s|Iceman's sunglasses
+david-lynch|coffee|r|A damn fine cup of coffee
+leonard-nimoy|vulcan|y|Live long and prosper
+christopher-reeve|specs|v|Clark Kent's glasses
+christopher-lee|fangs|w|Fangs, retired
+peter-sellers|magnifier|n|Clouseau's magnifying glass
+gene-wilder|ticket|y|Golden ticket|GOLD
+john-candy|rings|s|Shower curtain rings
+leslie-nielsen|phone|y|Don't call me Shirley
+chris-farley|van|g|A van down by the river
+betty-white|cake|w|Cheesecake
+matthew-perry|duck|y|The duck
+grace-kelly|handbag|n|The bag that took her name
+ingrid-bergman|letter|n|Letters of transit
+humphrey-bogart|bird|k|A black bird
+katharine-hepburn|trousers|n|Trousers
+bette-davis|eye|b|Those eyes
+vivien-leigh|dress|g|A dress made of curtains
+elizabeth-taylor|diamond|b|A very large diamond
+gregory-peck|pwatch|y|Atticus's pocket watch
+james-stewart|bell|y|A bell, for an angel
+gene-kelly|closed|k|Umbrella, not needed
+fred-astaire|tophat|k|Top hat
+judy-garland|heel|r|Ruby slipper
+debbie-reynolds|tapshoe|i|Worn-out tap shoe
+marcello-mastroianni|sunglasses|k|Sunglasses, even at night
+federico-fellini|megaphone|k|Megaphone
+akira-kurosawa|sword|k|Samurai sword
+agnes-varda|potato|n|A heart-shaped potato
+andrei-tarkovsky|candle|w|A candle to carry across
+stanley-kubrick|chess|k|Chess, between takes
+satoshi-kon|butterfly|b|A blue butterfly
+isao-takahata|tin|r|A tin of fruit drops|DROPS
+nora-ephron|sandwich|n|A sandwich from Katz's
+rob-reiner|amp|k|This one goes to eleven|11
+stan-lee|sunglasses|y|Tinted glasses
+bruce-lee|nunchaku|y|Nunchaku
+james-earl-jones|book|v|Poems, read aloud
+sidney-poitier|newspaper|k|The waiter's newspaper
+olivia-newton-john|jacket|k|Black leather jacket
+anthony-bourdain|bowl|b|Noodles on a plastic stool
+c-s-lewis|lamppost|k|A lamp post in the snow
+ursula-k-le-guin|dragon|g|A dragon from Earthsea
+ray-bradbury|coin|s|Dimes for the typewriter|10
+kurt-vonnegut|bird|t|Poo-tee-weet?
+virginia-woolf|type|k|A piece of type|w
+jane-austen|quill|w|Quill and ink
+oscar-wilde|flower|g|Green carnation
+astrid-lindgren|socks|o|Two different stockings
+tove-jansson|tophat|k|A hat from Moominvalley
+maya-angelou|cage|y|A cage with the door open
+toni-morrison|alarm|r|Alarm clock, set for four|4
+harper-lee|bird|s|A mockingbird
+gabriel-garcia-marquez|butterfly|y|Yellow butterfly
+umberto-eco|rose|r|A rose, in name only
+anna-akhmatova|scarf|v|A long shawl
+joseph-brodsky|cat|o|A cat called Mississippi
+terry-jones|coconut|n|Two halves of a coconut
+maya-plisetskaya|swan|w|A swan
+pina-bausch|flower|i|One of thousands of carnations
+anna-pavlova|meringue|w|Pavlova
+alexander-mcqueen|scissors|k|Savile Row shears
+keith-haring|chalk|w|White chalk
+sally-ride|newspaper|k|The student newspaper
+richard-feynman|bongos|n|Bongos
+albert-einstein|violin|n|Violin
+alan-turing|mug|w|Mug, chained to the radiator|chain
+ada-lovelace|punch|w|Punched card
+oliver-sacks|hat|n|Definitely a hat
+steve-irwin|croc|g|A small crocodile
+jesse-owens|medal|y|One of four gold medals
+arthur-ashe|racket|n|Wooden racket
+marianne-faithfull|record|k|Broken English
+garth-hudson|book|g|Music lessons for the band
+sam-moore|phone|g|Hold on, I'm comin'
+roberta-flack|board|g|Her classroom blackboard|ABC
+sly-stone|badge|r|A badge|STAND!
+lalo-schifrin|fuse|r|A fuse, already lit
+connie-francis|lipstick|r|Lipstick for a collar
+chuck-mangione|hat|o|Brown felt hat
+tom-lehrer|tile|t|All the elements, in one song|He
+rick-davies|piano|r|Electric piano
+d-angelo|hourglass|n|Worth the wait
+ace-frehley|star|s|Silver star, for the eyes
+jimmy-cliff|record|y|The Harder They Come
+steve-cropper|electric|y|His Telecaster
+chris-rea|car|r|Still driving home
+bob-weir|banjo|n|The banjo behind the door
+neil-sedaka|heart|r|For Carol
+asha-bhosle|micold|s|Studio microphone
+sonny-rollins|bridge|r|The bridge he practised on
+abdullah-ibrahim|piano|t|The piano from Mannenberg
+peabo-bryson|carpet|p|A magic carpet
+glen-hansard|guitar|n|Guitar, worn right through
+cassandra-wilson|moon|b|A blue light till dawn
+andy-taylor|newspaper|k|The advert he answered|MELODY
+don-mclean|pie|n|American pie
+duncan-sheik|flower|p|Spring, awake
+frankie-valli|leaf|o|One of four seasons
+michelle-trachtenberg|book|k|Harriet's notebook|PRIVATE
+richard-chamberlain|stethoscope|k|Dr. Kildare's stethoscope
+george-wendt|beer|y|Norm's beer
+loretta-swit|dogtags|s|Dog tags from the 4077th
+malcolm-jamal-warner|shirt|t|Theo's home-made shirt|?
+terence-stamp|bus|p|Priscilla
+claudia-cardinale|dress|w|Ballgown from The Leopard
+graham-greene|bison|n|A buffalo
+june-lockhart|robot|s|The family robot
+prunella-scales|rowing|g|A boat for the canals
+diane-ladd|rose|i|Rambling Rose
+udo-kier|dryer|i|Hairdryer from Swan Song
+drew-struzan|brush|r|Poster brush
+tom-stoppard|coin|y|A coin that only lands on heads|H
+sophie-kinsella|sbag|g|A very full shopping bag
+mario-vargas-llosa|hippo|s|One of his hippos
+frederick-forsyth|passport|v|Passport in another name
+len-deighton|pan|k|Omelette pan
+marjane-satrapi|ink|k|Black ink, nothing else
+sebastiao-salgado|seedling|g|One of millions of trees
+giorgio-armani|jacket|s|Jacket, without the stiffness
+valentino|dress|r|A red dress
+frank-gehry|fish|s|A fish
+david-hockney|tablet|k|Drawing tablet
+bela-tarr|horse|k|The horse of Turin
+catherine-o-hara|wig|y|One of Moira's wigs
+james-van-der-beek|rowing|n|Rowing boat on the creek
+robert-duvall|tree|g|A hollow tree with a gift inside
+eric-dane|shirt|v|Surgeon's scrubs|+
+chuck-norris|belt|k|Black belt
+roger-allers|lion|y|A lion
+bud-cort|banjo|r|Maude's banjo
+anthony-head|book|r|A very old book
+brenda-fricker|bird|w|A turtle dove
+hayden-panettiere|pompom|r|Pom-pom
+tim-curry|candlestick|y|Candlestick, in the hall
+peter-cullen|truck|r|A red truck
+patrick-stewart|mug|b|Tea, Earl Grey, hot
+eva-marie-saint|glove|w|The glove she dropped
+tom-skerritt|rod|n|Fly rod
+walter-koenig|compass|y|A navigator's compass
+stacy-keach|hat|k|Mike Hammer's hat
+lee-majors|bionic|s|A six-million-dollar hand
+lance-henriksen|knife|s|Knife, for a party trick
+michael-caine|specs|k|Harry Palmer's glasses
+jim-lovell|tape|s|Duct tape
+margaret-hamilton|stack|w|Code, as tall as she was
+kevin-keegan|shirt|r|Shirt number 7|7
+wolfgang-amadeus-mozart|wig|w|Powdered wig|bow
+ludwig-van-beethoven|eartrumpet|y|Ear trumpet
+frederic-chopin|heart|r|A heart, taken home
+pyotr-ilyich-tchaikovsky|nutcracker|r|Nutcracker
+claude-debussy|moon|w|Moonlight
+erik-satie|closed|k|One of a great many umbrellas
+george-gershwin|taxihorn|k|Paris taxi horn
+bessie-smith|train|y|Her own railway car
+glenn-miller|trombone|y|Trombone
+mary-shelley|lightning|y|Lightning over the lake
+edgar-allan-poe|bird|k|A raven
+charles-dickens|tin|k|Pot of boot blacking|BLACK
+charlotte-bronte|letter|v|Post for Currer Bell
+fyodor-dostoevsky|roulette|n|Roulette wheel
+leo-tolstoy|boot|n|Boots he made himself
+mark-twain|comet|y|Halley's Comet
+franz-kafka|beetle|n|A large insect
+arthur-conan-doyle|deerstalker|n|Somebody else's hat
+f-scott-fitzgerald|lantern|g|A green light
+james-joyce|soap|y|Lemon soap
+beatrix-potter|bluecoat|n|A rabbit in a blue coat
+lucy-maud-montgomery|slate|k|A slate, cracked over a head
+anne-frank|diary|r|Red checked diary
+claude-monet|waterlily|i|Water lily
+gustav-klimt|leaf|y|Gold leaf
+harry-houdini|cuffs|s|Handcuffs
+charles-darwin|bird|n|A finch
+louis-braille|braille|w|Six dots
+george-orwell|mug|n|A nice cup of tea
+fanny-brice|bow|i|Baby Snooks's bow
+maria-montessori|blocks|i|The pink tower
+hank-williams|cowboy|w|White hat
+django-reinhardt|guitar|o|A guitar, two fingers
+dylan-thomas|house|w|The boathouse
+henri-matisse|scissors|b|Scissors, instead of a brush
+charlie-parker|sax|w|White plastic saxophone
+a-a-milne|bear|y|His son's bear
+bela-lugosi|cape|k|Cape
+babe-didrikson-zaharias|golf|w|Golf ball
+oliver-hardy|tie|r|A tie to twiddle
+stan-laurel|bowler|k|Bowler, a little flat
+rosalind-franklin|xray|k|Photograph 51
+duncan-edwards|shirt|r|Shirt number 6|6
+raymond-chandler|bottle|o|The office bottle|RYE
+frank-lloyd-wright|waterfall|w|A house on a waterfall
+lou-costello|base|w|Who's on it?
+albert-camus|football|w|The goalkeeper's ball
+boris-pasternak|candle|y|The candle on the table
+zora-neale-hurston|hat|g|A hat, worn at an angle
+gary-cooper|badge|s|The marshal's star|*
+ernest-hemingway|cat|w|A six-toed cat
+chico-marx|pointhat|g|Pointed hat
+harpo-marx|taxihorn|r|A horn, instead of words
+groucho-marx|moustache|k|Moustache, freshly painted
+william-faulkner|shovel|n|Night shift shovel
+hermann-hesse|beads|t|Glass beads
+patsy-cline|gogo|r|Cowgirl boot
+sylvia-plath|hive|y|Beehive
+dinah-washington|crown|y|A queen's crown
+rachel-carson|egg|t|A bird's egg, unbroken
+ian-fleming|book|g|A book about birds|BIRDS
+cole-porter|champagne|y|Champagne
+shirley-jackson|slip|w|A slip with a black dot
+alberto-giacometti|thin|n|A very thin man
+montgomery-clift|trumpet|o|Bugle
+spencer-tracy|gavel|n|The judge's gavel
+john-coltrane|sax|y|Tenor saxophone
+woody-guthrie|guitar|n|Guitar with a message
+edward-hopper|coffee|w|Coffee after midnight
+rene-magritte|pipe|n|Not a pipe
+langston-hughes|plate|w|Three poems beside a plate
+john-steinbeck|dog|v|Charley
+jim-clark|sheep|w|One of his sheep
+lise-meitner|snowflake|w|Snow from the walk
+boris-karloff|bolt|s|A bolt, for the neck
+jack-kerouac|scroll|w|One very long page
+rocky-marciano|gloves|r|Gloves, never beaten
+mark-rothko|painting|r|Colour, seen up close
+erich-maria-remarque|boot|k|Boots from the front
+igor-stravinsky|bird|r|A firebird
+duane-allman|bottle|t|Medicine bottle, for a slide
+harold-lloyd|clock|n|A clock to hang from
+mahalia-jackson|fan|w|Church fan
+m-c-escher|stairs|s|Stairs with no top
+roberto-clemente|box|n|A box of supplies
+jackie-robinson|cap|b|Blue cap
+jim-croce|bottle|b|Time in a bottle|TIME
+gram-parsons|flower|r|Embroidered poppy
+duke-ellington|train|b|The A train
+nick-drake|moon|i|A pink moon
+cass-elliot|leaf|n|One of the brown leaves
+josephine-baker|sheet|b|Sheet music with a secret
+barbara-hepworth|holestone|w|A stone with a hole
+rod-serling|door|n|A door to somewhere else
+umm-kulthum|radio|n|The Thursday radio
+steve-prefontaine|runshoe|y|Running shoe
+man-ray|iron|k|An iron with nails
+alexander-calder|mobile|r|A mobile
+howlin-wolf|book|b|School book, at forty|MATHS
+marc-bolan|star|p|Glitter
+keith-moon|drum|r|What is left of the drums
+norman-rockwell|magazine|r|A magazine cover
+jacques-brel|boat|r|Boat for the Marquesas
+sandy-denny|hourglass|k|Where it all goes
+mary-pickford|curl|y|A golden curl
+jean-renoir|frame|t|Portrait by his father
+minnie-riperton|bird|b|Birdsong
+charles-mingus|porkpie|k|Pork pie hat, for Lester
+steve-mcqueen|motorbike|g|Motorcycle, for one fence
+ian-curtis|pulsar|k|Signals from a pulsar
+bill-evans|metronome|n|A waltz for Debby
+john-bonham|gong|y|Gong
+natalie-wood|letter|r|A letter to Santa
+bill-haley|clock|r|Around the clock
+glenn-gould|gloves|n|Gloves for July
+thelonious-monk|beret|g|One of his hats
+romy-schneider|crown|s|Empress's crown
+jacques-tati|pipe|k|Monsieur Hulot's pipe
+gilles-villeneuve|tyre|k|The missing wheel
+muddy-waters|amp|n|Amplifier, plugged in
+joan-miro|star|r|A star from his sky
+tennessee-williams|unicorn|s|A glass unicorn
+count-basie|sailor|k|Captain's cap
+ansel-adams|camera|n|Camera for Yosemite
+francois-truffaut|book|t|The book he should have been reading|MATHS
+orson-welles|sled|r|A sled
+yul-brynner|comb|s|A comb, unused
+marc-chagall|violin|r|A fiddle over Vitebsk
+italo-calvino|tree|t|A tree to live in
+e-b-white|web|s|A web with good news
+dian-fossey|gorilla|k|A mountain gorilla
+benny-goodman|clarinet|k|Clarinet
+cary-grant|biplane|y|A crop duster, coming closer
+georgia-o-keeffe|skull|w|A skull from the desert
+jorge-luis-borges|labyrinth|n|A small labyrinth
+christa-mcauliffe|apple|r|An apple for the teacher
+phil-lynott|mirror|k|The mirror from his bass
+andy-warhol|soup|r|A can of soup
+rita-hayworth|glove|k|Gilda's glove
+james-baldwin|ticket|r|One way to Paris|PARIS
+bob-fosse|bowler|k|Bowler hat
+primo-levi|tile|k|Carbon|C
+danny-kaye|chalice|y|The vessel with the pestle
+roy-orbison|sunglasses|k|Dark glasses, kept on
+chet-baker|heart|i|A funny valentine
+jean-michel-basquiat|crown|k|A crown, drawn quickly
+raymond-carver|bread|n|Warm rolls, a small good thing
+lucille-ball|chocolate|n|Chocolates, coming too fast
+irving-berlin|piano|v|A piano with one key
+samuel-beckett|baretree|n|A tree to wait by
+mel-blanc|carrot|o|A carrot
+daphne-du-maurier|gate|k|The gate to Manderley
+sugar-ray-robinson|car|i|Pink Cadillac
+vladimir-horowitz|bow|r|Bow tie
+greta-garbo|sign|w|A request|I WANT TO/BE ALONE
+ava-gardner|frame|r|The photograph in the window|2
+leonard-bernstein|baton|w|Baton, no rehearsal
+sammy-davis-jr|tapshoe|k|Tap shoe
+stevie-ray-vaughan|concho|k|Black hat with silver
+sarah-vaughan|ticket|p|Amateur night|APOLLO
+barbara-stanwyck|bracelet|y|An anklet
+martha-graham|scarf|p|A length of purple jersey
+frank-capra|suitcase|n|Suitcase from the crossing
+stan-getz|sax|o|His saxophone
+margot-fonteyn|pointe|i|Pointe shoe
+gene-roddenberry|planet|o|A strange new world
+marlene-dietrich|lantern|y|Lili Marleen's lantern
+anthony-perkins|key|s|Key to cabin one|1
+astor-piazzolla|bandoneon|r|Bandoneon
+satyajit-ray|train|k|The train beyond the field
+grace-hopper|wire|y|One nanosecond
+dizzy-gillespie|benttrumpet|y|Bent trumpet
+frank-zappa|soulpatch|k|Moustache and company
+rudolf-nureyev|train|r|The train he was born on
+vincent-price|book|r|His cookbook|COOK
+james-hunt|bird|g|One of his budgerigars
+drazen-petrovic|basketball|o|Basketball
+burt-lancaster|trapeze|n|Trapeze
+henry-mancini|cat|i|A pink cat, on tiptoe
+jack-kirby|pencil|y|Pencil from the basement
+cab-calloway|hat|w|White hat
+giulietta-masina|trumpet|r|Gelsomina's trumpet
+selena|needle|p|Thread for the stage clothes
+dean-martin|glass|o|A glass in his hand
+jerry-garcia|rose|r|A rose for the Dead
+ginger-rogers|feather|w|A feather from the dress
+juan-manuel-fangio|cup|y|One of five championships
+james-herriot|boot|g|Wellington boots
+jonas-salk|sun|y|Not patented
+michael-ende|turtle|g|A slow turtle
+krzysztof-kieslowski|tablets|s|Ten commandments
+george-burns|cigar|n|Cigar
+bill-monroe|mandolin|n|Mandolin
+p-l-travers|parrot|k|Umbrella with a parrot's head
+michael-hutchence|sign|w|Cue card|NEED YOU/TONIGHT
+stephane-grappelli|violin|o|Violin from the street
+gianni-versace|pin|y|A golden safety pin
+roy-lichtenstein|burst|y|Loud, dot by dot|WHAAM!
+townes-van-zandt|horse|s|A horse, fast as polished steel
+falco|wig|i|A wig for Amadeus|bow
+florence-griffith-joyner|polish|r|Nail polish
+roy-rogers|horse|y|Trigger
+joe-dimaggio|rose|r|Roses for Marilyn
+curtis-mayfield|train|g|The train that is coming
+madeline-kahn|wig|k|A monster's bride's hair
+joseph-heller|sign|w|A catch|22
+shel-silverstein|tree|g|A tree that gives
+amalia-rodrigues|orange|o|Fruit from the docks
+yehudi-menuhin|violin|r|A twelve-year-old's violin
+charles-m-schulz|kennel|r|A red doghouse
+walter-matthau|hand|w|Cards, for poker night
+jack-lemmon|racket|o|Racket, for straining spaghetti
+alec-guinness|specs|k|Smiley's glasses
+hedy-lamarr|torpedo|s|Torpedo, hard to jam
+tito-puente|bongos|y|Drums for Oye Como Va
+kirsty-maccoll|bell|s|Bells, ringing out
+edward-gorey|cat|k|One of his cats
+emil-zatopek|boot|k|Army boots, for running
+john-lee-hooker|flat|n|One stamping foot
+joey-ramone|sneaker|k|Canvas sneaker
+aaliyah|sunglasses|k|Dark glasses
+chet-atkins|guitar|o|Orange guitar
+don-bradman|stump|n|A stump and a golf ball
+billy-wilder|sign|w|His last line|NOBODY'S/PERFECT
+layne-staley|jar|g|A jar of flies
+peggy-lee|thermometer|r|Fever
+dudley-moore|organ|s|Organ pipes
+richard-harris|lemon|y|A sherbet lemon
+joe-strummer|campfire|o|Campfire
+chuck-jones|anvil|k|An anvil, special delivery
+barry-white|speaker|k|Speaker, for the low notes
+june-carter-cash|firering|o|A ring of fire
+celia-cruz|sugar|w|Azúcar!
+elliott-smith|jacket|w|White suit
+maurice-gibb|hat|k|His black hat
+robin-gibb|sunglasses|b|Blue glasses
+peter-ustinov|poirot|n|Poirot's moustache
+janet-leigh|shower|s|Shower head, avoided
+henri-cartier-bresson|leica|k|Camera with black tape
+julia-child|whisk|s|Whisk
+anne-bancroft|stocking|k|Mrs. Robinson's stocking
+richard-pryor|mic|r|Microphone, no filter
+arthur-miller|hammer|n|Hammer from the cabin
+luther-vandross|frame|b|A dance with his father|2
+ibrahim-ferrer|shoebrush|n|Shoeshine brush
+robert-moog|synth|n|Synthesizer
+syd-barrett|diamond|y|A crazy diamond
+robert-altman|bubbles|w|Everybody, at once
+octavia-e-butler|alarm|g|Two in the morning|2
+ferenc-puskas|fboot|k|His left foot
+marcel-marceau|hatflower|k|Bip's hat
+madeleine-l-engle|letter|r|Rejection, one of twenty-six
+oscar-peterson|piano|k|The Maharaja's keyboard
+deborah-kerr|wave|b|A wave on the beach
+isaac-hayes|chain|y|Gold chains
+miriam-makeba|suitcase|r|Suitcase, packed for thirty years
+bo-diddley|sqguitar|r|Guitar with square corners
+yves-saint-laurent|jacket|k|A tuxedo, for her
+eartha-kitt|catmask|k|Cat mask
+edmund-hillary|honey|y|Honey from his bees
+les-paul|sqguitar|n|The Log
+farrah-fawcett|swimsuit|r|One red swimsuit
+merce-cunningham|coin|s|A coin to toss|?
+mercedes-sosa|poncho|r|Poncho
+natasha-richardson|boa|i|Sally Bowles's boa
+frank-mccourt|slate|g|Thirty years of blackboards|A+
+tony-curtis|sax|y|Saxophone, for a disguise
+lena-horne|rain|s|Stormy weather
+louise-bourgeois|spider|k|Maman
+ronnie-james-dio|horns|y|His grandmother's sign
+jose-saramago|wrench|s|Mechanic's wrench
+benoit-mandelbrot|romanesco|g|Romanesco, a fractal you can eat
+steve-jobs|type|k|A beautiful letter|a
+clarence-clemons|sax|y|The Big Man's saxophone
+gil-scott-heron|tv|k|Television, switched off
+peter-falk|coat|n|His own raincoat
+seve-ballesteros|club|s|One old club
+socrates|headband|w|Headband
+diana-wynne-jones|castle|n|A castle that walks
+etta-james|weddingcake|w|Wedding cake, at last
+levon-helm|barn|r|The barn
+ravi-shankar|sitar|o|Sitar
+dave-brubeck|die|w|Five
+maurice-sendak|boat|y|A private boat
+adam-yauch|flags|b|Prayer flags
+michael-clarke-duncan|mouse|s|A clever mouse
+lou-reed|banana|y|A banana
+peter-o-toole|camel|y|A camel
+james-gandolfini|duck|w|A duck from the pool
+roger-ebert|thumb|y|One thumb, up
+ray-harryhausen|skeleton|w|One of seven
+doris-lessing|groceries|n|The shopping
+chinua-achebe|yam|n|A yam
+seamus-heaney|pen|k|The squat pen
+jj-cale|moon|y|After midnight
+shirley-temple|lollipop|r|From the good ship
+lauren-bacall|whistle|s|You know how to whistle
+harold-ramis|digital|k|Again|6:00
+pete-seeger|banjo|w|Banjo with a message
+paco-de-lucia|guitar|y|Flamenco guitar
+joe-cocker|shirt|t|Shirt from Woodstock|&#9728;
+h-r-giger|alienegg|g|An egg, best left alone
+eusebio|shirt|r|Shirt number 13|13
+alfredo-di-stefano|cup|s|One of five European Cups
+bob-hoskins|rabbit|w|A framed rabbit
+omar-sharif|hand|w|Bridge hand
+maureen-o-hara|bicycle|k|Bicycle from The Quiet Man
+ben-e-king|moon|w|The only light we'll see
+percy-sledge|heart|r|When a man loves
+lemmy|card|k|The ace|A
+yogi-berra|mitt|n|Catcher's mitt
+john-forbes-nash-jr|letter|b|A letter with one line
+zaha-hadid|curve|w|One long curve
+george-martin|violin|n|One quarter of a quartet
+merle-haggard|ticket|k|Seat at San Quentin|CASH
+anton-yelchin|skate|w|His parents' ice skate
+garry-marshall|jukebox|r|Jukebox
+abbas-kiarostami|car|n|The car that listened
+sharon-jones|keys|s|The guard's keys
+bud-spencer|pan|k|Pan of beans|beans
+arnold-palmer|halfglass|o|Half iced tea, half lemonade
+john-glenn|capsule|k|Friendship 7
+malcolm-young|amp|k|The one at the back
+fats-domino|berries|b|Blueberries
+roger-moore|eyebrow|n|An eyebrow, raised
+mary-tyler-moore|beret|t|The hat she threw
+john-hurt|brush|i|Make-up brush
+bill-paxton|tornado|s|A tornado
+adam-west|phone|r|The red telephone
+harry-dean-stanton|cap|r|Red cap
+gregg-allman|ironing|w|Ironing board, with lyrics
+jeanne-moreau|cap|n|Catherine's cap
+maryam-mirzakhani|scroll|w|A very big sheet of paper
+burt-reynolds|car|k|Black car, going fast
+milos-forman|nest|t|A cuckoo's nest
+penny-marshall|piano|r|The piano on the floor
+neil-simon|socks|r|An odd couple
+stephen-hillenburg|sponge|y|A sponge
+mac-miller|headphones|b|Headphones
+alan-bean|brush|s|Brush with moon dust
+roger-bannister|stopwatch|s|Under four minutes
+doris-day|phone|i|Pillow talk
+albert-finney|medal|s|Politely declined
+peter-mayhew|hairbrush|n|Hairbrush, extra large
+mary-oliver|pencil|g|A pencil from the tree
+mark-hollis|rest|k|A rest
+keith-flint|match|r|A match
+i-m-pei|pyramid|t|Glass pyramid
+bruno-ganz|feather|w|An angel's feather
+joao-gilberto|tub|w|The room that echoed
+marie-fredriksson|balloon|r|For a joyride
+caroll-spinney|feather|y|A big yellow feather
+katherine-johnson|slate|g|Checked by hand|&#8730;
+olivia-de-havilland|scales|y|Her law
+little-richard|icecream|i|Tutti frutti
+john-prine|mailbag|b|Mailbag
+eddie-van-halen|stripes|r|Striped with tape
+bill-withers|toolbox|r|Toolbox, in case
+max-von-sydow|chess|w|A game with Death
+ian-holm|book|r|There and back again
+diana-rigg|rose|p|A rose, with thorns
+neil-peart|motorbike|s|Motorcycle, between concerts
+kenny-rogers|hand|w|Know when to fold
+vera-lynn|bird|b|A bluebird
+irrfan-khan|lunchbox|s|A lunchbox
+john-horton-conway|glider|k|A glider
+charlie-watts|bed|k|Another hotel bed
+christopher-plummer|edelweiss|w|Edelweiss
+cloris-leachman|horse|n|A horse, startled
+cicely-tyson|book|t|A script, turned down|NO
+michael-k-williams|whistle|y|A tune in the street
+stephen-sondheim|puzzle|b|A puzzle
+joan-didion|sunglasses|k|Big dark glasses
+virgil-abloh|quotes|k|"THING"
+beverly-cleary|motorbike|r|A mouse's motorcycle
+helen-mccrory|bowler|p|Aunt Polly's hat
+jean-paul-belmondo|gloves|n|Boxing gloves
+eric-carle|caterpillar|g|Still hungry
+michael-collins|moon|s|The far side
+e-o-wilson|ant|r|An ant
+taylor-hawkins|cymbal|y|Cymbal
+angela-lansbury|teapot|w|A teapot that sings
+vangelis|runshoe|w|Shoes for a beach
+loretta-lynn|coal|k|A lump of coal
+ronnie-spector|spray|i|Hairspray
+robbie-coltrane|umbrella|i|A pink umbrella
+irene-cara|warmers|p|Leg warmers
+ray-liotta|pot|s|Tomato sauce, needs stirring
+nichelle-nichols|headphones|s|Hailing frequencies open
+hilary-mantel|letter|r|Letter with a Tudor seal
+james-caan|type|k|The missing key|n
+raymond-briggs|snowman|w|A snowman
+shane-warne|cball|r|Cricket ball
+bill-russell|ring|y|One of eleven rings
+monica-vitti|coat|g|Green coat
+vivienne-westwood|pin|s|Safety pin
+harry-belafonte|bananas|y|Bananas, day-o
+jane-birkin|basket|y|Straw basket
+burt-bacharach|rain|b|Raindrops, still falling
+astrud-gilberto|palm|g|A palm from Ipanema
+tony-bennett|tram|r|A little cable car
+shane-macgowan|tinwhistle|y|Tin whistle
+gordon-lightfoot|ship|r|The Edmund Fitzgerald
+jimmy-buffett|salt|w|A shaker of salt, found
+michael-gambon|socks|p|A pair of thick woollen socks|pair
+sixto-rodriguez|sledge|s|Demolition hammer
+wayne-shorter|comic|r|A comic book
+andre-braugher|badge|y|The captain's badge|99
+tom-wilkinson|gnome|r|Garden gnome
+bobby-charlton|shirt|r|Shirt number 9|9
+donald-sutherland|rose|w|A white rose
+kris-kristofferson|helicopter|g|Parked on the lawn
+shelley-duvall|wand|y|Wand from the Theatre
+gena-rowlands|house|y|The mortgaged house
+francoise-hardy|planet|v|Her star charts
+paul-auster|phone|k|Wrong number
+peter-higgs|atom|b|A particle, found at last
+akira-toriyama|dball|o|An orange ball
+willie-mays|mitt|n|The glove from the catch
+bob-newhart|phone|b|One end of a telephone call
+teri-garr|gogo|w|Go-go boot
+seiji-ozawa|rugby|n|Rugby ball
+phil-lesh|electric|r|His first bass
+quino|soupbowl|o|Soup, untouched

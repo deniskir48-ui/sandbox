@@ -1,3 +1,5 @@
+import { ICONS } from "./icons.js";
+import { THINGS } from "./things.js";
 // One small thing on the shelf that belongs to one person. Flat drawings, 100 x 100.
 const S = (d, w = 3, c = "#2b2320") => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const F = (d, c) => `<path d="${d}" fill="${c}"/>`;
@@ -63,5 +65,6 @@ const K = {
   "fred-rogers": ["Blue canvas shoes", F("M8 88V58h22l12 14 44 8q8 2 8 8z", "#3a62a8") + F("M6 86h88v8H6z", "#fff7e6") + S("M34 64l8-5M40 71l8-5M48 75l7-5", 3, "#fff7e6")],
   "avicii": ["Black cap, worn backwards", F("M22 76q0-40 34-40t34 40z", "#1d1d22") + F("M26 74h-6q-14 0-16 10 18 6 36-6z", "#2f2f36") + S("M56 36v40", 1.5, "#3f3f48")]
 };
-export const keepsake = id => K[id] && `<figure class="keep"><svg viewBox="0 0 100 100" aria-hidden="true">${K[id][1]}</svg><figcaption>${K[id][0]}</figcaption></figure>`;
+const drawn = id => { if (K[id]) return K[id]; const t = THINGS[id]; return t && ICONS[t[0]] && [t[2], ICONS[t[0]](t[1], t[3])]; };
+export const keepsake = id => { const d = drawn(id); return d && `<figure class="keep"><svg viewBox="0 0 100 100" aria-hidden="true">${d[1]}</svg><figcaption>${d[0]}</figcaption></figure>`; };
 export const KEPT = Object.keys(K);

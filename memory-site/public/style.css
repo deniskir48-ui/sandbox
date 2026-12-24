@@ -462,3 +462,7 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 .win[data-glow="4"]::after{box-shadow:0 -14px 34px 12px #ffdf9c,0 -20px 74px 26px #ffc45c}
 .win.lit span{color:#fff6e4;text-shadow:0 0 3px #3a1c10,0 1px 5px #3a1c10,0 0 9px #3a1c10cc}
 .win{position:relative}
+/* Dark things stay visible on dark walls */
+.dark .keep svg,.room:not(.on) .keep svg{overflow:visible;filter:drop-shadow(0 0 1.5px #ffe9bfcc) drop-shadow(0 0 7px #ffd98a66)}
+.keep{flex-basis:118px}.keep figcaption{text-wrap:balance}
+@media(min-width:821px){.keep{flex-basis:132px}.keep svg{width:min(106px,100%)}}
