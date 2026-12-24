@@ -12,10 +12,11 @@
 Строка в `tools/people.txt`, затем:
 
 ```bash
-cd tools && python3 build.py && python3 images.py && python3 crop.py
+cd tools && python3 build.py && python3 images.py && python3 crop.py && python3 videos.py
 ```
 
 `build.py` берёт даты и адреса IMDb из Wikidata и печатает названия, которых там нет.
+`videos.py` ищет официальные видео песен для проигрывателя в комнате.
 `images.py` берёт портреты и лицензии с Wikimedia Commons. Другое фото задаётся в `image_overrides.json`, кадр в `crops.json`.
 
 ## Запустить у себя

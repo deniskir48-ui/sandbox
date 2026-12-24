@@ -1,7 +1,9 @@
 import { check, MAX } from "./filter.js";
+import { TOP, shop } from "./houses.js";
+import { keepsake } from "./keepsakes.js";
 
 const $ = id => document.getElementById(id);
-const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG;
+const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG, V = window.VIDEOS || {};
 const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many lights are on
 const KINDS = { all: "Whole street", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport", recent: "Lost recently" };
 const RECENT = new Date().getFullYear() - 1; // this year and last year
@@ -41,7 +43,7 @@ const yt = q => ["YouTube", `https://www.youtube.com/results?search_query=${S(q)
 const wiki = t => ["Wikipedia", `https://en.wikipedia.org/wiki/${S(t.replaceAll(" ", "_"))}`];
 const imdb = i => i ? [["IMDb", `https://www.imdb.com/${i.startsWith("tt") ? "title" : "name"}/${i}/`]] : [];
 function ways(p) {
-  const s = (p.listen || []).map(([t, a]) => ({ v: "Play", t, links: [yt(`${a} ${t}`)] }));
+  const s = (p.listen || []).map(([t, a]) => ({ v: "Play", t, video: V[p.id]?.[t], links: [V[p.id]?.[t] ? ["YouTube", `https://www.youtube.com/watch?v=${V[p.id][t]}`] : yt(`${a} ${t}`)] }));
   const w = (p.watch || []).map(([t, y, i]) => ({ v: "Watch", t, note: y, links: i ? [...imdb(i), yt(`${t} ${y} trailer`)] : [yt(t.includes(p.name.split(" ").pop()) ? t : `${p.name} ${t}`)] }));
   const r = (p.read || []).map(([t, page]) => ({ v: "Read", t, links: [wiki(page)] }));
   const life = [{ v: "Learn", t: "Life story", links: [wiki(p.wiki), ...imdb(p.imdb)] }];
@@ -78,13 +80,13 @@ const wallOf = new Map();
 $("kinds").innerHTML = Object.entries(KINDS).map(([k, v]) => `<button type="button" data-kind="${k}" aria-pressed="${k === kind}">${v}</button>`).join("");
 const pane = p => `<button class="win ${isLit(p.id) ? "lit" : ""}" type="button" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}</span></button>`;
 let n = 0;
-function houses(list, title) {
+function houses(list, title, k) {
   const count = Math.ceil(list.length / 15), size = Math.ceil(list.length / count / 3) * 3 || 3, out = [];
   for (let i = 0; i < list.length; i += size) {
     const part = list.slice(i, i + size), w = WALLS[n % WALLS.length], a = surname(part[0]), z = surname(part.at(-1));
     part.forEach(p => wallOf.set(p.id, w));
-    const wide = part.length > 6;
-    out.push(`<section class="house" style="--w:${w}" aria-label="${esc(title)}, ${esc(a)} to ${esc(z)}">${n % 4 === 1 ? "" : `<div class="stackc"></div>`}<div class="roof r${n % 4}"></div><div class="rows">${part.map(pane).join("")}</div><div class="shop">${`<b>${esc(title)}${wide && title !== "Lost recently" ? `<small>${esc(a)} to ${esc(z)}</small>` : ""}</b>`}<u></u></div></section>${n % 2 ? `<div class="post"></div>` : ""}`);
+    const wide = part.length > 6, art = i === 0 && TOP[k];
+    out.push(`<section class="house" style="--w:${w}" aria-label="${esc(title)}, ${esc(a)} to ${esc(z)}">${art ? art + `<div class="roof r1"></div>` : `${n % 4 === 1 ? "" : `<div class="stackc"></div>`}<div class="roof r${n % 4}"></div>`}<div class="rows">${part.map(pane).join("")}</div><div class="shop"><b>${esc(title)}${wide && k ? `<small>${esc(a)} to ${esc(z)}</small>` : ""}</b>${wide ? shop(k, part, esc) : ""}<u></u></div></section>${n % 2 ? `<div class="post"></div>` : ""}`);
     n++;
   }
   return out.join("");
@@ -95,7 +97,7 @@ function drawStreet() {
   let html;
   if (words.length) html = houses(sorted.filter(ok), "Found");
   else if (kind === "recent") html = houses(sorted.filter(p => p.died >= `${RECENT}`).sort((a, b) => b.died.localeCompare(a.died)), KINDS.recent);
-  else html = Object.keys(KINDS).filter(k => k !== "all" && k !== "recent" && (kind === "all" || k === kind)).map(k => houses(sorted.filter(p => p.kind === k), KINDS[k])).join("");
+  else html = Object.keys(KINDS).filter(k => k !== "all" && k !== "recent" && (kind === "all" || k === kind)).map(k => houses(sorted.filter(p => p.kind === k), KINDS[k], k)).join("");
   $("street").innerHTML = html || `<p class="none">No window here yet. Check the spelling, or try a song or a film.</p>`;
   $("street").scrollLeft = 0;
 }
@@ -106,7 +108,7 @@ function drawCount() {
 
 /* The room */
 const OBJ = {
-  Listen: ["Records", `<svg viewBox="0 0 128 100"><rect x="6" y="54" width="116" height="40" rx="4" fill="#7d4a2c"/><rect x="6" y="54" width="116" height="8" fill="#a3683f"/><ellipse cx="54" cy="52" rx="42" ry="13" fill="#17171c"/><ellipse cx="54" cy="52" rx="27" ry="8" fill="none" stroke="#3d3d47"/><ellipse cx="54" cy="52" rx="12" ry="4" fill="#d9573f"/><path d="M108 34v16L78 56" fill="none" stroke="#d8d3c8" stroke-width="4" stroke-linejoin="round"/><circle cx="108" cy="34" r="6" fill="#d8d3c8"/><circle cx="100" cy="78" r="5" fill="#e8c98e"/><circle cx="84" cy="78" r="5" fill="#e8c98e"/></svg>`],
+  Listen: ["Records", `<svg viewBox="0 0 128 100"><rect x="6" y="54" width="116" height="40" rx="4" fill="#7d4a2c"/><rect x="6" y="54" width="116" height="8" fill="#a3683f"/><ellipse cx="54" cy="52" rx="42" ry="13" fill="#17171c"/><ellipse cx="54" cy="52" rx="27" ry="8" fill="none" stroke="#3d3d47"/><g><ellipse cx="54" cy="52" rx="12" ry="4" fill="#d9573f"/></g><path class="glint" d="M22 47q8-6 20-7M86 57q-8 6-20 7" stroke="#ffffff77" stroke-width="2" fill="none"/><path class="arm" d="M108 34v16L78 56" fill="none" stroke="#d8d3c8" stroke-width="4" stroke-linejoin="round"/><circle cx="108" cy="34" r="6" fill="#d8d3c8"/><circle cx="100" cy="78" r="5" fill="#e8c98e"/><circle cx="84" cy="78" r="5" fill="#e8c98e"/></svg>`],
   Watch: ["Television", `<svg viewBox="0 0 128 100"><path d="M46 4l18 20L88 2" fill="none" stroke="#2b2b30" stroke-width="3"/><rect x="8" y="22" width="112" height="68" rx="9" fill="#b5532f"/><rect x="16" y="30" width="72" height="52" rx="10" fill="#1d2a33"/><rect x="20" y="34" width="64" height="44" rx="8" fill="#9cc4c0"/><path d="M28 74l22-36h12L38 74z" fill="#c9e3de"/><circle cx="104" cy="42" r="7" fill="#f0d9ae"/><circle cx="104" cy="60" r="5" fill="#f0d9ae"/><path d="M97 74h14M97 79h14" stroke="#7d3218" stroke-width="2"/><path d="M26 90l-4 6M102 90l4 6" stroke="#2b2b30" stroke-width="5"/></svg>`],
   Read: ["Books", `<svg viewBox="0 0 128 100"><rect x="14" y="26" width="18" height="70" fill="#2f5a52"/><rect x="32" y="14" width="22" height="82" fill="#c14f3c"/><rect x="54" y="32" width="14" height="64" fill="#e0b04f"/><rect x="68" y="20" width="18" height="76" fill="#3c5478"/><path d="M88 28l16-4 14 70-16 3z" fill="#7a4a6a"/><path d="M36 26h14M36 31h14M72 32h10M17 38h12M57 44h8M57 48h8" stroke="#fff7e6" stroke-width="2.500"/></svg>`],
   Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
@@ -130,17 +132,23 @@ function openRoom(id) {
     <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>
     <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}</p><p class="about">${esc(p.about)}</p>
-      <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}</div>
-      <ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
+      <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
+      <div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
     <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section></div>`;
   drawThing(); refresh(id);
   if (!$("dlg").open) $("dlg").showModal();
   $("dlg").scrollTop = 0;
   drawWords(id);
 }
+function play(id, name) { // the video is loaded from YouTube only after this press
+  $("player").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${esc(name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+  $("room").firstElementChild.classList.add("playing");
+}
+function stop() { if ($("player")) $("player").innerHTML = ""; $("room").firstElementChild?.classList.remove("playing"); }
 function drawThing(pick = -1) {
+  if (thing !== "Listen") stop();
   document.querySelectorAll("[data-thing]").forEach(b => b.setAttribute("aria-pressed", b.dataset.thing === thing));
-  $("items").innerHTML = ways(byId.get(current)).find(x => x[0] === thing)[1].map((x, i) => `<li class="${i === pick ? "pick" : ""}"><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("")}</div></li>`).join("");
+  $("items").innerHTML = ways(byId.get(current)).find(x => x[0] === thing)[1].map((x, i) => `<li class="${i === pick ? "pick" : ""}"><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.video && !window.PREVIEW ? `<button type="button" data-play="${x.video}" data-name="${esc(x.t)}">Play here</button>` : ""}${x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("")}</div></li>`).join("");
 }
 async function drawWords(id) {
   let list = [];
@@ -193,6 +201,7 @@ document.addEventListener("click", e => {
   if (d.open) go(d.open);
   else if (d.light) pull(d.light);
   else if (d.walk) walk(+d.walk);
+  else if (d.play) play(d.play, d.name);
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.kind) { kind = d.kind; $("q").value = ""; $("kinds").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.kind === kind)); drawStreet(); }
   else if (b.id === "random") go(P[Math.floor(Math.random() * P.length)].id);
@@ -207,6 +216,7 @@ document.addEventListener("click", e => {
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
 $("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
 $("dlg").addEventListener("close", () => {
+  stop();
   const id = current, w = document.querySelector(`#street [data-win="${id}"]`); current = null;
   if (location.hash === "#" + id) history.replaceState(null, "", location.pathname + location.search);
   if (w) { face(w); w.focus({ preventScroll: true }); }
