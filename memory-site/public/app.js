@@ -1,4 +1,4 @@
-import { check, MAX } from "./filter.js";
+import { check, checkName, norm, MAX } from "./filter.js";
 import { look } from "./look.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake, story } from "./keepsakes.js";
@@ -11,7 +11,6 @@ const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many lights are
 const KINDS = { music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport" };
 const MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
-const norm = s => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/[’']/g, "").toLowerCase();
 const long = iso => { const [y, m, d] = iso.split("-"); return `${MON[m - 1]} ${+d}, ${y}`; };
 const years = p => `${p.born.slice(0, 4)}–${p.died.slice(0, 4)}`;
 const byId = new Map(P.map(p => [p.id, p]));
@@ -124,9 +123,34 @@ function tonight() {
   const bright = P.filter(p => (lights[p.id] || 0) >= SHOW_FROM).sort((a, b) => lights[b.id] - lights[a.id]), loved = bright.length < 3 ? [] : take(bright).slice(0, 10); // no house for one
   const now = soon.filter(e => !e.left).map(e => `${esc(e.p.name)}'s`);
   const moved = take(P.filter(p => p.since && Date.now() - Date.parse(p.since) < 14 * DAY).sort((a, b) => b.since.localeCompare(a.since))).slice(0, 10);
+  const wished = moved.find(p => store.get("asked")[p.id]);
   const dark = take(daily(P.filter(p => !isLit(p.id)), 10)), late = take([...P].sort((a, b) => b.died.localeCompare(a.died))).slice(0, 10);
-  return [[week, "This is their week", now.length && now.length < 3 ? `Today is ${now.join(" and ")} day` : "The city glows for them, you light the window"], [mine, "Your lights", "They stay on for a day"], [moved, "Just moved in", "Their windows opened these days"], [loved, "Brightest tonight", "Most visitors in the last day"],
+  return [[week, "This is their week", now.length && now.length < 3 ? `Today is ${now.join(" and ")} day` : "The city glows for them, you light the window"], [mine, "Your lights", "They stay on for a day"], [moved, "Just moved in", wished ? `You asked for ${esc(wished.name)}, come and see` : "Their windows opened these days"], [loved, "Brightest tonight", "Most visitors in the last day"],
     [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post + `<div class="step">${catSitting}</div>` : "")).join("");
+}
+/* People who are not in the city yet. A visitor can ask for a window; the owner sees who is asked for most (admin.html) */
+let waiting = null; // names from the archive, loaded with the first search
+const thanks = n => (online ? n > 1 ? `Thank you, you are the ${nth(n)} to ask.` : "Thank you, you are the first to ask." : "Thank you. It stays in your browser here.");
+function absent(w, none) {
+  const l = w.join("").length < 3 ? [] : (waiting || []).filter(([, n]) => { const h = norm(n); return w.every(x => h.includes(x)); }).slice(0, 8), asked = store.get("asked");
+  if (l.length) return `<section class="house shut" style="--w:#4a4652;--rows:${l.length < 3 ? l.length : 2}" aria-label="Not moved in yet"><div class="roof r1"></div><div class="rows">${l.map(([id, n]) => `<button type="button" class="win" data-ask="${id}" ${asked[id] ? "disabled" : ""}><i><em>${asked[id] ? "asked" : "ask"}</em></i><span${n.length > 22 ? ' class="long"' : ""}>${esc(n)}</span></button>`).join("")}</div><div class="shop"><b>Not moved in yet<small role="status">Press a window to ask for it</small></b></div></section>`;
+  if (!none) return "";
+  const q = $("q").value.trim(), was = asked["?" + norm(q)];
+  return `<div class="none"><b>No window by that name</b>${was ? `<p>${thanks(was)} New windows open little by little.</p>` : `<p>Check the spelling, or try a song, a film or a year. If someone is missing, tell us who.</p><form id="ask"><label for="whom">Whose window should be here?</label><div><input id="whom" maxlength="60" autocomplete="off" value="${/\d/.test(q) ? "" : esc(q)}"><button class="btn main">Ask for a window</button></div><p role="status"></p></form>`}<button class="btn" type="button" data-clear>Clear the search</button></div>`;
+}
+async function ask(data, key, out) { // answers true when it is written down
+  try {
+    const n = online ? (await call("ask", data)).n : 1, s = store.get("asked"); s[key] = n; store.set("asked", s); out(thanks(n)); return true;
+  } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); }
+}
+async function askWindow(b) {
+  const out = m => b.closest(".house").querySelector("small").textContent = m; b.disabled = true;
+  if (await ask({ person: b.dataset.ask }, b.dataset.ask, out)) b.querySelector("em").textContent = "asked"; else b.disabled = false;
+}
+async function askName(f) {
+  const name = $("whom").value.trim(), p = f.querySelector("p"), btn = f.querySelector("button"), why = checkName(name); if (why) return p.textContent = why;
+  btn.disabled = true;
+  if (await ask({ name }, "?" + norm(name), m => p.textContent = m)) { p.textContent += " New windows open little by little."; f.classList.add("done"); } else btn.disabled = false;
 }
 const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
 const placeName = () => words().length ? "Search" : place === "tonight" ? "Tonight" : place === "mine" ? "Your lights" : KINDS[place] ? `${KINDS[place]}, through the years` : districtName(place);
@@ -135,12 +159,12 @@ const corner = s => `<a class="corner" data-corner="${s.key}" ${HASH ? "" : `hre
 const chunks = (l, k) => { const out = []; for (let i = 0; i < l.length; i += k) out.push(l.slice(i, i + k)); return out; };
 function drawStreet(year) {
   const w = words(); let html;
-  if (w.length) { const l = sorted.filter(p => w.every(x => hay.get(p.id).includes(x))); html = chunks(l, 10).map((h, i) => house(h, "Found", people(l.length), "", i)).join(""); }
+  if (w.length) { const l = sorted.filter(p => w.every(x => hay.get(p.id).includes(x))); html = chunks(l, 10).map((h, i) => house(h, "Found", people(l.length), "", i)).join("") + absent(w, !l.length); }
   else if (place === "tonight") html = tonight();
   else if (place === "mine") html = chunks(P.filter(p => litUntil(p.id)), 10).map((h, i) => house(h, "Your lights", "They stay on for a day", "", i)).join("") || `<div class="none"><b>No lights of yours right now</b><p>Step into any room and pull the lamp cord.</p><button class="btn main" type="button" data-place="tonight">Back to tonight</button></div>`;
   else if (KINDS[place]) html = DISTRICTS.map((d, i) => [d, P.filter(p => p.kind === place && districtOf(streetOf(p)) === d).sort((a, b) => a.died.localeCompare(b.died))]).filter(x => x[1].length).map(([d, l], i) => chunks(l, 12).map(h => house(h, districtName(d), people(l.length), place)).join("") + (i % 2 ? post : "")).join("") + garden;
   else html = STREETS.filter(s => s.district === place).map((s, n) => corner(s) + CRAFTS.map(k => [k, s.people.filter(p => p.kind === k)]).filter(x => x[1].length).map(([k, h], i) => house([...h].sort((a, b) => a.died.localeCompare(b.died)), KINDS[k], YOUNG ? `${people(h.length)}, ${span(h)}` : people(h.length), k) + (YOUNG && i % 3 === 1 ? i % 2 ? post : garden : "")).join("") + (n % 3 === 1 ? garden : "")).join("") + garden;
-  $("street").innerHTML = html || `<div class="none"><b>No window by that name</b><p>Check the spelling, or try a song, a film or a year. The city is still filling up, so they may move in later.</p><button class="btn main" type="button" data-clear>Clear the search</button></div>`;
+  $("street").innerHTML = html;
   $("place").textContent = placeName();
   document.querySelectorAll("[data-walk]").forEach(b => b.hidden = $("street").scrollWidth <= $("street").clientWidth + 8); // nowhere to walk
   const c = year && document.querySelector(`[data-corner="${year}"]`);
@@ -329,6 +353,7 @@ document.addEventListener("click", e => {
   else if ("cat" in d) pet(b);
   else if (b.id === "sound") { const on = toggleSound(() => { b.lastChild.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.lastChild.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
+  else if (d.ask) askWindow(b);
   else if ("card" in d) picture(b);
   else if ("days" in d) days();
   else if ("share" in d) navigator.share(shot.data).catch(() => {});
@@ -340,7 +365,7 @@ document.addEventListener("click", e => {
   else if ("close" in d) $("dlg").close();
   else if ("copy" in d) navigator.clipboard?.writeText(location.href).then(() => b.textContent = "Link copied", () => b.textContent = "Copy it from the address bar");
 });
-document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
+document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } if (e.target.id === "ask") { e.preventDefault(); askName(e.target); } });
 $("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
 $("dlg").addEventListener("close", () => {
   stop(); soundIn(false); $("pic").close();
@@ -352,7 +377,7 @@ $("dlg").addEventListener("close", () => {
   if (v) { face(v); v.focus({ preventScroll: true }); }
 });
 document.addEventListener("input", e => {
-  if (e.target.id === "q") drawStreet();
+  if (e.target.id === "q") { drawStreet(); if (!waiting) { waiting = []; import("./waiting.js").then(m => { waiting = m.default; if (words().length) drawStreet(); }, () => waiting = null); } }
   if (e.target.id === "note" && current) { const d = store.get("drafts"); d[current] = e.target.value; store.set("drafts", d); }
 });
 addEventListener("hashchange", route); addEventListener("popstate", route);

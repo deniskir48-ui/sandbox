@@ -1,5 +1,7 @@
 import IDS from "./ids.json";
-import { check } from "../public/filter.js";
+import WAITING from "./waiting.json";
+import { check, checkName, norm } from "../public/filter.js";
+const BY_NAME = new Map(Object.entries(WAITING).map(([id, name]) => [norm(name), id]));
 const PEOPLE = new Set(IDS), DAY = 864e5, HOUR = 36e5;
 const json = (o, status = 200, cache = "no-store") => Response.json(o, { status, headers: { "cache-control": cache } });
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map(b => b.toString(16).padStart(2, "0")).join("");
@@ -38,6 +40,16 @@ async function api(req, env, url) {
       await env.DB.prepare("DELETE FROM reports WHERE word = ?").bind(b.id).run(); // a person has decided
       return json({ ok: true });
     }
+    if (route === "GET /api/admin/asks") { // who is asked for most; those who have moved in are left out
+      const r = (await env.DB.prepare("SELECT key, MIN(name) name, COUNT(*) n, MAX(at) at FROM asks GROUP BY key ORDER BY n DESC, at DESC LIMIT 300").all()).results;
+      return json(r.filter(x => !PEOPLE.has(x.key)).map(x => ({ ...x, card: x.key in WAITING })));
+    }
+    if (route === "POST /api/admin/asks") {
+      const b = await body(req);
+      if (!b || typeof b.key !== "string") return json({ error: "Bad request." }, 400);
+      await env.DB.prepare("DELETE FROM asks WHERE key = ?").bind(b.key).run();
+      return json({ ok: true });
+    }
     return json({ error: "Not found." }, 404);
   }
 
@@ -49,7 +61,7 @@ async function api(req, env, url) {
     return json((await env.DB.prepare("SELECT id, name, text, at FROM words WHERE person = ? AND status = 'approved' ORDER BY at DESC LIMIT 50").bind(p).all()).results, 200, "public, max-age=30");
   }
 
-  if (req.method === "POST" && ["/api/lights", "/api/words", "/api/report"].includes(url.pathname)) {
+  if (req.method === "POST" && ["/api/lights", "/api/words", "/api/report", "/api/ask"].includes(url.pathname)) {
     const from = req.headers.get("origin");
     if (from && from !== url.origin) return json({ error: "Not allowed." }, 403);
     const b = await body(req);
@@ -60,6 +72,18 @@ async function api(req, env, url) {
       await env.DB.prepare("INSERT OR IGNORE INTO reports (word, address, at) SELECT id, ?2, ?3 FROM words WHERE id = ?1").bind(b.id, v, now).run();
       await env.DB.prepare("UPDATE words SET status = 'pending' WHERE id = ?1 AND status = 'approved' AND (SELECT COUNT(*) FROM reports WHERE word = ?1) >= 3").bind(b.id).run();
       return json({ ok: true });
+    }
+    if (url.pathname === "/api/ask") { // a window for someone who is not in the city yet
+      let key = b.person, name = String(b.name ?? "").trim().replace(/\s+/g, " ");
+      if (key === undefined) { const why = checkName(name); if (why) return json({ error: why }, 422); key = BY_NAME.get(norm(name)) || "?" + norm(name); }
+      if (typeof key !== "string" || key[0] !== "?" && !Object.hasOwn(WAITING, key) || b.person?.[0] === "?") return json({ error: "Bad request." }, 400);
+      const c = await env.DB.prepare("SELECT COUNT(*) n FROM asks WHERE address = ? AND at > ?").bind(v, now - HOUR).first();
+      if (c.n >= 20) return json({ error: "That is a lot of names. Try again in an hour." }, 429);
+      const id = browser(req) || crypto.randomUUID();
+      await env.DB.prepare("INSERT OR IGNORE INTO asks (key, name, visitor, address, at) VALUES (?, ?, ?, ?, ?)").bind(key, WAITING[key] || name, await sha(env.VISITOR_SALT + id), v, now).run();
+      const res = json({ n: (await env.DB.prepare("SELECT COUNT(*) n FROM asks WHERE key = ?").bind(key).first()).n });
+      res.headers.append("set-cookie", `v=${id}; Path=/api; Max-Age=31536000; HttpOnly; Secure; SameSite=Strict`);
+      return res;
     }
     if (!PEOPLE.has(b.person)) return json({ error: "Bad request." }, 400);
 
@@ -97,5 +121,8 @@ export default {
     try { return await api(req, env, url); }
     catch (e) { console.error(e); return json({ error: "Something broke on the server. Try again." }, 500); }
   },
-  async scheduled(_, env) { await env.DB.prepare("DELETE FROM lights WHERE at < ?").bind(Date.now() - 2 * DAY).run(); }
+  async scheduled(_, env) {
+    await env.DB.prepare("DELETE FROM lights WHERE at < ?").bind(Date.now() - 2 * DAY).run();
+    for (const { key } of (await env.DB.prepare("SELECT DISTINCT key FROM asks").all()).results) if (PEOPLE.has(key)) await env.DB.prepare("DELETE FROM asks WHERE key = ?").bind(key).run(); // they have moved in
+  }
 };

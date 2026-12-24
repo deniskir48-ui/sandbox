@@ -18,3 +18,5 @@ public/why.js
 public/img/
 public/sign/
 worker/ids.json
+worker/waiting.json
+public/waiting.js

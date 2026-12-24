@@ -1,7 +1,7 @@
 """One-folder preview without a server: ../preview (photos packed into a few scripts)."""
 import base64,io,json,pathlib,shutil
 H=pathlib.Path(__file__).parent.parent;S=H/"public";D=H/"preview";shutil.rmtree(D,ignore_errors=True);D.mkdir()
-for f in("style.css","app.js","filter.js","houses.js","keepsakes.js","icons.js","things.js","why.js","cosy.js","card.js","decor.js","look.js","rooms.js","videos.js","people.js","credits.js"):shutil.copy(S/f,D/f)
+for f in("style.css","app.js","filter.js","houses.js","keepsakes.js","icons.js","things.js","why.js","cosy.js","card.js","waiting.js","decor.js","look.js","rooms.js","videos.js","people.js","credits.js"):shutil.copy(S/f,D/f)
 from PIL import Image
 def small(f): # a preview only: smaller photos load faster
     o=io.BytesIO();Image.open(f).resize((240,300),Image.LANCZOS).save(o,"JPEG",quality=72);return o.getvalue()

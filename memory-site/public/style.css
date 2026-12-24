@@ -573,3 +573,12 @@ button.cal{border:0;border-radius:0;color:#241a1c}button.cal:hover{transform:tra
 #pic h2{font-size:30px;margin:10px 0 0;color:#fff4dc}#pic .leaves{gap:28px;margin:26px 0 20px}
 #pic .cal{display:block;width:140px;max-width:none!important;color:#241a1c;text-decoration:none;box-shadow:0 10px 26px #0009;rotate:-1.5deg;transition:transform .2s}#pic .cal+.cal{rotate:1.2deg}#pic a.cal:is(:hover,:focus-visible){transform:translateY(-6px)}
 #pic .cal b,#pic .cal small{display:block}#pic .cal b{padding:7px 4px;font-size:16px}#pic .cal strong{font-size:66px}#pic .cal small{font-size:15px}#pic .cal u{display:block;margin-top:6px;padding:9px 0 4px;border-top:1.5px dashed #d8c9b4;font-weight:600;text-underline-offset:4px}
+
+/* Not moved in yet: the curtains are drawn, a visitor can ask for the window */
+.shut .win{cursor:pointer}.shut .win i{background:#6d6470}.shut .win i::before{content:"";position:absolute;inset:4px;height:auto;border-radius:0;z-index:0;background:repeating-linear-gradient(90deg,#5b2f38 0 7px,#6f3b44 7px 11px,#4c262f 11px 15px)}
+.shut .win i::after{inset:4px 49%;background:#241519}.shut em{position:absolute;z-index:2;left:50%;bottom:12px;translate:-50%;padding:3px 9px;background:#fff6e3;color:#2a1f22;font:600 13px/1.3 Figtree,sans-serif;rotate:-2deg;box-shadow:0 2px 5px #0006}
+.shut .win:not(:disabled):hover em,.shut .win:focus-visible em{background:var(--lamp)}.shut .win:disabled{cursor:default;color:inherit}.shut .win:disabled em{background:#d9c9a8}.shut .shop small{max-width:260px;white-space:normal}
+#ask{margin:18px 0 14px}#ask label{display:block;font-weight:600;margin-bottom:8px}#ask div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}#ask input{flex:1 1 220px;max-width:320px;min-height:48px;padding:8px 14px;border:0;border-radius:3px;background:var(--paper);color:var(--ink)}
+#ask p{margin:12px 0 0;font-weight:500}#ask p:empty,#ask.done :is(label,div){display:none}
+.shut{min-width:236px}.shut .shop{height:auto;min-height:74px;padding-block:10px}.shut .shop b{white-space:normal}
+.none{margin-block:48px}.none b{text-wrap:balance}.none b+p{text-wrap:balance}

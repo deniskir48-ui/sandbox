@@ -1,4 +1,5 @@
-"""Who lives in the city now: city.txt + ../archive (everybody) -> ../public (only the open windows) and ../worker/ids.json.
+"""Who lives in the city now: city.txt + ../archive (everybody) -> ../public (only the open windows), ../worker/ids.json
+and the names of those who wait, for the search and for "Ask for a window": ../public/waiting.js, ../worker/waiting.json.
 python3 city.py          builds the city
 python3 city.py add 10   the next 10 people from the archive move in today
 python3 city.py add nick-drake sandy-denny   these people move in today"""
@@ -31,4 +32,7 @@ for d,x in(("img",".jpg"),("sign",".png")):
         s,t=A/d/(i+x),PUB/d/(i+x)
         if s.exists() and (not t.exists() or t.stat().st_size!=s.stat().st_size):shutil.copy(s,t)
 (R/"worker/ids.json").write_text(json.dumps(list(since))+"\n","utf8")
+name={p["id"]:p["name"] for p in P};W={i:name[i] for i in wait}
+(R/"worker/waiting.json").write_text(json.dumps(W,ensure_ascii=False)+"\n","utf8")
+(PUB/"waiting.js").write_text("export default "+json.dumps(list(W.items()),ensure_ascii=False,separators=(",",":")).replace("],","],\n")+";\n","utf8")
 print(len(since),"in the city,",len(wait),"in the archive")
