@@ -99,12 +99,24 @@ const table = svg(110, 130, `<ellipse cx="55" cy="60" rx="52" ry="10" fill="${W2
 const plant = svg(110, 200, seq(7, i => `<path d="M55 150q${-60 + i * 20}-50 ${-46 + i * 15}-${110 - Math.abs(3 - i) * 14}q${16 - i * 3} 60 ${18 - i * 2} 110z" fill="${i % 2 ? "#3f7a55" : "#2c5b45"}"/>`) + shape("M28 146h54l-8 50H36z", "#b8603f") + box(24, 140, 62, 11, "#c9714b", 3), "plant");
 const windowPane = svg(180, 210, box(0, 0, 180, 196, "#e9d3a8", 3) + box(12, 12, 156, 172, "#22284a") + `<g>${dot(132, 46, 15, "#fdf3d8")}${seq(9, i => { const t = 34 + hash("w" + i) % 46; return box(12 + i * 17.300, 184 - t, 16, t, "#191c33") + (i % 3 ? box(17 + i * 17.300, 184 - t + 9, 4, 5, "#ffd98a") : box(22 + i * 17.300, 184 - t + 18, 4, 5, "#ffd98a")); })}</g><g class="flakes" fill="#fff">${seq(16, i => `<circle cx="${18 + hash("x" + i) % 146}" cy="${-hash("y" + i) % 170}" r="${1.200 + i % 3 * .6}" style="animation-delay:-${(hash("d" + i) % 90) / 10}s;animation-duration:${6 + i % 4}s"/>`)}</g>` + box(86, 12, 8, 172, "#e9d3a8") + box(12, 88, 156, 8, "#e9d3a8") + shape("M0 0h50q-8 90-44 150H0zM180 0h-50q8 90 44 150h6z", "#b8432fcc") + box(-6, 192, 192, 14, "#f6ead0", 3), "pane");
 
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const calendar = p => { const [y, m, d] = p.born.split("-"); return `<div class="deco cal"><b>${MONTHS[m - 1].slice(0, 3)}<span>${MONTHS[m - 1].slice(3)}</span></b><strong>${+d}</strong><small>born ${+y}</small></div>`; };
+function clock() { // shows the visitor's own time
+  const t = new Date(), m = t.getMinutes(), h = t.getHours() % 12 + m / 60;
+  return svg(120, 150, box(56, 100, 8, 34, W3) + dot(60, 134, 11, BRASS) + dot(60, 60, 56, W1) + dot(60, 60, 48, CREAM) + seq(12, i => `<path d="M60 17v${i % 3 ? 5 : 10}" stroke="${INK}" stroke-width="${i % 3 ? 2 : 4}" transform="rotate(${i * 30} 60 60)"/>`) + `<path d="M60 62V36" stroke="${INK}" stroke-width="5" stroke-linecap="round" transform="rotate(${h * 30} 60 60)"/><path d="M60 64V25" stroke="${INK}" stroke-width="3" stroke-linecap="round" transform="rotate(${m * 6} 60 60)"/>` + dot(60, 60, 4, "#c14f3c"), "clock");
+}
+function print(id, n) { const h = hash(id + "print" + n), [bg, a] = INKS[h % INKS.length]; return `<div class="deco print" style="--bg:${bg}" aria-hidden="true">${svg(200, 262, ART[(h >>> 7) % ART.length](a, h >>> 5 & 1 ? "#00000044" : "#ffffff40"), "art")}</div>`; }
+
 export function furnish(p, src, place, signed, base, esc) {
-  const works = [...(p.watch || []).filter(x => x[2]).map((x, i) => ["Watch", (p.watch || []).indexOf(x), x[0], x[1]]), ...(p.read || []).map((x, i) => ["Read", i, x[0], p.name]), ...(p.listen || []).map((x, i) => ["Listen", i, x[0], ""])];
-  const order = { music: "Listen", film: "Watch", word: "Read" }[p.kind], first = works.filter(w => w[0] === order), rest = works.filter(w => w[0] !== order), show = [...first, ...rest].slice(0, 5);
-  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map(w => poster(...w, p.id, esc));
-  const card = place ? `<div class="deco card"><b>${esc(place)}</b><small>where it all began, ${p.born.slice(0, 4)}</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : "";
-  const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : "";
-  walls.splice(Math.min(2, walls.length), 0, portrait(p, src, esc));
-  return { pane: windowPane, wall: `<section class="wall" aria-label="On the wall">${walls.join("")}${auto}${card}</section>`, floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${armchair(tint)}${table}</div>${stand(a)}${plant}</section>` };
+  const works = [...(p.watch || []).map((x, i) => ["Watch", i, x[0], x[1], x[2]]).filter(x => x[4]), ...(p.read || []).map((x, i) => ["Read", i, x[0], p.name]), ...(p.listen || []).map((x, i) => ["Listen", i, x[0], ""])];
+  const order = { music: "Listen", film: "Watch", word: "Read" }[p.kind], show = [...works.filter(w => w[0] === order), ...works.filter(w => w[0] !== order)].slice(0, 6);
+  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map(w => poster(...w.slice(0, 4), p.id, esc));
+  const card = place ? `<div class="deco card"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : print(p.id, 7);
+  const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : print(p.id, 8);
+  for (let n = 0; walls.length < 5; n++) walls.splice(n % 2 ? walls.length : 1, 0, print(p.id, n)); // nobody gets a bare wall
+  return {
+    pane: windowPane, bill: portrait(p, src, esc),
+    left: `<div class="hang hl">${calendar(p)}${card}</div>`, right: `<div class="hang hr">${clock()}${auto}</div>`,
+    wall: `<section class="wall" aria-label="On the wall">${walls.join("")}</section>`, floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${armchair(tint)}${table}</div>${stand(a)}${plant}</section>`
+  };
 }
