@@ -12,17 +12,17 @@ Aretha Franklin|music|Singer and pianist|The first woman in the Rock and Roll Ha
 Tina Turner|music|Singer|Started over in her forties with almost nothing and filled stadiums.|What's Love Got to Do with It;Proud Mary;The Best|Mad Max Beyond Thunderdome;Tina (film)|
 Leonard Cohen|music|Poet and songwriter|Was a published poet and novelist before his first record at 33. Hallelujah took him years to write.|Hallelujah;Suzanne;So Long, Marianne|Leonard Cohen: I'm Your Man|Beautiful Losers
 Johnny Cash|music|Singer|The Man in Black. Recorded his most famous album in front of the inmates of Folsom Prison.|Hurt;Ring of Fire;I Walk the Line|Walk the Line|
-Elvis Presley|music|Singer and actor|A truck driver from Memphis who walked into a studio and changed popular music.|Suspicious Minds;Can't Help Falling in Love;Jailhouse Rock|Jailhouse Rock (film);Elvis (2022 film)|
+Elvis Presley|music|Singer and actor|A boy from Tupelo who walked into a small studio in Memphis and changed popular music.|Suspicious Minds;Can't Help Falling in Love;Jailhouse Rock|Jailhouse Rock (film);Elvis (2022 film)|
 Bob Marley|music|Singer and songwriter|Carried reggae from Jamaica to the whole world.|Redemption Song;No Woman, No Cry;Three Little Birds|Marley (film)|
 Jimi Hendrix|music|Guitarist|Played a right-handed guitar upside down and closed Woodstock with it.|Purple Haze;All Along the Watchtower;Little Wing|Woodstock (film)|
 Janis Joplin|music|Singer|Left Texas for San Francisco and sang as if every night were the last one.|Piece of My Heart;Me and Bobby McGee;Mercedes Benz|Janis: Little Girl Blue|
 Jim Morrison|music|Singer of The Doors|Studied film at UCLA and wrote poems that turned into songs.|Riders on the Storm~The Doors;Light My Fire~The Doors;People Are Strange~The Doors|The Doors (film)|
 Chester Bennington|music|Singer of Linkin Park|Sang about pain so directly that millions felt less alone.|Numb~Linkin Park;In the End~Linkin Park;One More Light~Linkin Park||
 Chris Cornell|music|Singer of Soundgarden and Audioslave|One of the widest voices in rock. Also sang a James Bond theme.|Black Hole Sun~Soundgarden;Like a Stone~Audioslave;You Know My Name|Casino Royale (2006 film)|
-Dolores O'Riordan|music|Singer of The Cranberries|Turned up to the audition from Limerick with a keyboard and a sketch of Linger.|Zombie~The Cranberries;Linger~The Cranberries;Dreams~The Cranberries||
+Dolores O'Riordan|music|Singer of The Cranberries|Cycled to her audition in Limerick in a tracksuit, with a broken keyboard under her arm. She was 18.|Zombie~The Cranberries;Linger~The Cranberries;Dreams~The Cranberries||
 Sinéad O'Connor|music|Singer|One close-up, one voice and one tear made Nothing Compares 2 U unforgettable.|Nothing Compares 2 U;Mandinka;Thank You for Hearing Me|Nothing Compares (film)|
 Jeff Buckley|music|Singer and guitarist|Finished just one studio album, Grace.|Hallelujah;Grace;Lover, You Should've Come Over||
-Avicii|music|DJ and producer|Mixed dance music with country and folk at a time when nobody thought it would work.|Wake Me Up;Levels;Hey Brother|Avicii: True Stories|
+Avicii|music|DJ and producer|Put country and folk into dance music, and the whole world sang along.|Wake Me Up;Levels;Hey Brother|Avicii: True Stories|
 Louis Armstrong|music|Trumpeter and singer|Learned the cornet as a boy in a New Orleans home for waifs and taught the world to swing.|What a Wonderful World;La Vie en rose;When the Saints Go Marching In|High Society (1956 film)|
 Ella Fitzgerald|music|Jazz singer|Won an amateur night at the Apollo at 17. She had meant to dance.|Summertime;Dream a Little Dream of Me;Mack the Knife||
 Billie Holiday|music|Jazz singer|Sang slightly behind the beat, and every sad song sounded true.|Strange Fruit;God Bless the Child;Gloomy Sunday||Lady Sings the Blues (book)
@@ -33,7 +33,7 @@ Ray Charles|music|Singer and pianist|Lost his sight at seven, learned to read mu
 Otis Redding|music|Singer|Recorded Dock of the Bay days before the plane crash. The whistling at the end stayed in.|(Sittin' On) The Dock of the Bay;Try a Little Tenderness;These Arms of Mine|Monterey Pop|
 Sam Cooke|music|Singer and songwriter|Left a gospel group for pop and wrote an anthem of the civil rights movement.|A Change Is Gonna Come;Cupid;Wonderful World||
 Marvin Gaye|music|Singer and songwriter|Fought his label to release What's Going On. It became one of the great albums.|What's Going On;I Heard It Through the Grapevine;Sexual Healing||
-B. B. King|music|Blues guitarist|Named every guitar Lucille and still played about a hundred shows a year in his seventies.|The Thrill Is Gone;Every Day I Have the Blues;Rock Me Baby||
+B. B. King|music|Blues guitarist|Named every guitar Lucille and played more than two hundred shows a year into his seventies.|The Thrill Is Gone;Every Day I Have the Blues;Rock Me Baby||
 Buddy Holly|music|Singer and songwriter|Had about a year and a half of fame. The Beatles picked an insect name in homage to his Crickets.|Everyday;That'll Be the Day;Peggy Sue|The Buddy Holly Story|
 John Denver|music|Singer and songwriter|Sang about mountains and going home, and West Virginia made it a state song.|Take Me Home, Country Roads;Annie's Song;Leaving on a Jet Plane||
 Karen Carpenter|music|Singer and drummer of The Carpenters|Thought of herself as a drummer who sang.|Close to You~Carpenters;Rainy Days and Mondays~Carpenters;Superstar~Carpenters||
@@ -49,7 +49,7 @@ Ryuichi Sakamoto|music|Composer|A pioneer of electronic pop who also wrote piano
 Quincy Jones|music|Producer and composer|Arranged for Sinatra, scored films and gathered We Are the World in one night.|Soul Bossa Nova;Ai No Corrida;Killer Joe|Quincy (film)|
 Ozzy Osbourne|music|Singer of Black Sabbath|Helped invent heavy metal and said goodbye with a concert in his home city weeks before he died.|Paranoid~Black Sabbath;Crazy Train;Mama, I'm Coming Home|The Osbournes|
 Brian Wilson|music|Musician, The Beach Boys|Hardly surfed, was deaf in one ear and built the sound of California in his head.|God Only Knows~The Beach Boys;Good Vibrations~The Beach Boys;Wouldn't It Be Nice~The Beach Boys|Love & Mercy (film)|
-Christine McVie|music|Musician, Fleetwood Mac|Wrote Songbird in half an hour in the middle of the night.|Songbird~Fleetwood Mac;Everywhere~Fleetwood Mac;Don't Stop~Fleetwood Mac||
+Christine McVie|music|Musician, Fleetwood Mac|When she sat down and played Songbird, her former husband said, grown men would weep.|Songbird~Fleetwood Mac;Everywhere~Fleetwood Mac;Don't Stop~Fleetwood Mac||
 Meat Loaf|music|Singer and actor|Sang rock songs as if they were opera. Record labels kept turning Bat Out of Hell down.|I'd Do Anything for Love;Paradise by the Dashboard Light;Bat Out of Hell|The Rocky Horror Picture Show;Fight Club|
 Viktor Tsoi|music|Singer of Kino|Worked in a Leningrad boiler room while his songs spread across the Soviet Union on copied tapes.|Gruppa krovi~Kino;Zvezda po imeni Solntse~Kino;Peremen~Kino|The Needle (1988 film);Leto (film)|
 Vladimir Vysotsky|music|Poet, singer and actor|Wrote hundreds of songs in the voices of climbers, soldiers and truck drivers, and played Hamlet in Moscow.|Koni priveredlivye;Pesnya o druge|The Meeting Place Cannot Be Changed|
@@ -59,7 +59,7 @@ Charlie Chaplin|film|Actor and director|Directed, acted, edited and wrote the mu
 Buster Keaton|film|Actor and director|Never smiled on camera and did his own stunts, including the falling house front.||The General (1926 film);Sherlock Jr.;Steamboat Bill, Jr.|
 Marilyn Monroe|film|Actress|Set up her own production company at a time when studios owned their stars.|I Wanna Be Loved by You|Some Like It Hot;Gentlemen Prefer Blondes (1953 film);The Seven Year Itch|
 James Dean|film|Actor|Starred in only three films. Two of them came out after he died.||Rebel Without a Cause;East of Eden (film);Giant (1956 film)|
-Heath Ledger|film|Actor|Kept a diary in the Joker's voice to find the character. The Oscar went to his family.||The Dark Knight;Brokeback Mountain;10 Things I Hate About You|
+Heath Ledger|film|Actor|His Joker won an Oscar. His family accepted it for him.||The Dark Knight;Brokeback Mountain;10 Things I Hate About You|
 River Phoenix|film|Actor|Nominated for an Oscar at 18.||Stand by Me (film);My Own Private Idaho;Running on Empty (1988 film)|
 Philip Seymour Hoffman|film|Actor|Played losers, priests and villains, and made each one a person you recognise.||Capote (film);Synecdoche, New York;Almost Famous|
 Alan Rickman|film|Actor|Made his first Hollywood film past forty. It was Die Hard.||Die Hard;Sense and Sensibility (1995 film);Harry Potter and the Philosopher's Stone (film)|
@@ -67,7 +67,7 @@ Maggie Smith|film|Actress|Won two Oscars, then became a headmistress and a dowag
 Chadwick Boseman|film|Actor|Kept filming through years of cancer treatment and told almost no one.||Black Panther (film);42 (film);Ma Rainey's Black Bottom (film)|
 Carrie Fisher|film|Actress and writer|Princess Leia, and in between a sought-after fixer of other people's scripts.||Star Wars (film);When Harry Met Sally...|Postcards from the Edge
 Patrick Swayze|film|Actor and dancer|Trained in his mother's dance school in Houston.|She's Like the Wind|Dirty Dancing;Ghost (1990 film);Point Break|
-Paul Newman|film|Actor|Started a salad dressing company as a joke and gave all its profits to charity.||Cool Hand Luke;Butch Cassidy and the Sundance Kid;The Sting|
+Paul Newman|film|Actor|Started with a salad dressing and gave every cent of profit to charity.||Cool Hand Luke;Butch Cassidy and the Sundance Kid;The Sting|
 Robert Redford|film|Actor and director|Founded the Sundance Institute, which gave independent film a home.||Butch Cassidy and the Sundance Kid;All the President's Men (film);Out of Africa (film)|
 Diane Keaton|film|Actress|Wore her own clothes in Annie Hall and started a fashion.||Annie Hall;The Godfather;Something's Gotta Give (film)|
 Gene Hackman|film|Actor|Was voted least likely to succeed at drama school. Won two Oscars.||The French Connection (film);The Conversation;Unforgiven|
@@ -82,7 +82,7 @@ John Candy|film|Actor and comedian|A Canadian who made lonely, talkative men lov
 Leslie Nielsen|film|Actor|Spent thirty years as a serious actor before Airplane! found out how funny he was.||Airplane!;The Naked Gun: From the Files of Police Squad!;Forbidden Planet|
 Chris Farley|film|Comedian|Threw his whole body into every joke.||Tommy Boy;Black Sheep (1996 film)|
 Betty White|film|Actress|Worked in television for more than eighty years and died weeks before her hundredth birthday.||The Golden Girls;The Mary Tyler Moore Show|
-Matthew Perry|film|Actor|Chandler on Friends. Said he wanted to be remembered first for helping people get sober.||Friends;17 Again (film)|Friends, Lovers, and the Big Terrible Thing
+Matthew Perry|film|Actor|Chandler on Friends. Wrote openly about his addiction to help others through theirs.||Friends;17 Again (film)|Friends, Lovers, and the Big Terrible Thing
 Grace Kelly|film|Actress|Won an Oscar, made eleven films and left Hollywood at 26.||Rear Window;High Noon;To Catch a Thief|
 Ingrid Bergman|film|Actress|Won three Oscars. The script of Casablanca was still being written while she filmed it.||Casablanca (film);Notorious (1946 film);Autumn Sonata|
 Humphrey Bogart|film|Actor|Played small-time gangsters for years before he became a leading man past forty.||Casablanca (film);The Maltese Falcon (1941 film);The African Queen|
@@ -91,7 +91,7 @@ Bette Davis|film|Actress|Took Warner Bros. to court over bad roles. Lost, and go
 Vivien Leigh|film|Actress|An English stage actress who beat a crowd of American stars to play Scarlett O'Hara.||Gone with the Wind (film);A Streetcar Named Desire (1951 film);Waterloo Bridge (1940 film)|
 Elizabeth Taylor|film|Actress|A star at 12. Later raised huge sums to fight AIDS when few would speak of it.||Cat on a Hot Tin Roof (1958 film);Who's Afraid of Virginia Woolf? (film);National Velvet (film)|
 Gregory Peck|film|Actor|Atticus Finch on screen, and by most accounts close to him in life.||To Kill a Mockingbird (film);Roman Holiday;Spellbound (1945 film)|
-James Stewart|film|Actor|Flew bombing missions in the war, came home and made It's a Wonderful Life.||It's a Wonderful Life;Rear Window;Vertigo (film)|
+James Stewart|film|Actor|Commanded a bomber squadron in the war, came home and made It's a Wonderful Life.||It's a Wonderful Life;Rear Window;Vertigo (film)|
 Gene Kelly|film|Dancer and actor|Danced Singin' in the Rain with a high fever.|Singin' in the Rain|Singin' in the Rain;An American in Paris (film);On the Town (film)|
 Fred Astaire|film|Dancer and actor|Insisted that dances be filmed head to toe, with as few cuts as possible.|Cheek to Cheek;The Way You Look Tonight|Top Hat;Swing Time (film);The Band Wagon|
 Judy Garland|film|Singer and actress|Was 16 when she walked down the yellow brick road.|Over the Rainbow;The Man That Got Away|The Wizard of Oz;A Star Is Born (1954 film);Meet Me in St. Louis|
@@ -99,11 +99,11 @@ Debbie Reynolds|film|Actress and singer|Was not a dancer when she was cast in Si
 Marcello Mastroianni|film|Actor|The face of Italian cinema, always a little amused by his own charm.||La Dolce Vita;8½;Divorce Italian Style|
 Federico Fellini|film|Director|Drew cartoons before he made films. His name became an adjective.||La Strada;8½;Amarcord|
 Akira Kurosawa|film|Director|Painted his storyboards by hand. Westerns have borrowed from his samurai ever since.||Seven Samurai;Rashomon;Ikiru|
-Agnès Varda|film|Director|Made her first film after seeing barely any, and her last at ninety.||Cléo from 5 to 7;Faces Places (film);The Gleaners and I|
+Agnès Varda|film|Director|Made her first film after seeing only about twenty, and her last at ninety.||Cléo from 5 to 7;Faces Places (film);The Gleaners and I|
 Andrei Tarkovsky|film|Director|Made only seven features. Much of Stalker had to be shot again after the film was ruined in the lab.||Stalker (1979 film);Mirror (1975 film);Solaris (1972 film)|Sculpting in Time
 Stanley Kubrick|film|Director|Sold his first photo to Look magazine at 16. Later shot scenes by candlelight with lenses made for NASA.||2001: A Space Odyssey;Barry Lyndon;The Shining (film)|
 Satoshi Kon|film|Animation director|Finished four features that move between dream and life in a single cut.||Perfect Blue;Millennium Actress;Paprika (2006 film)|
-Isao Takahata|film|Animation director|Co-founded Studio Ghibli, though he did not draw himself.||Grave of the Fireflies;The Tale of the Princess Kaguya (film);Only Yesterday (1991 film)|
+Isao Takahata|film|Animation director|Co-founded Studio Ghibli and made animation about hunger, memory and growing old.||Grave of the Fireflies;The Tale of the Princess Kaguya (film);Only Yesterday (1991 film)|
 Nora Ephron|film|Writer and director|Took her mother's advice that everything is copy.||When Harry Met Sally...;Sleepless in Seattle;You've Got Mail|Heartburn (novel)
 Rob Reiner|film|Director|Went from spoof rock documentary to fairy tale to courtroom without repeating himself.||The Princess Bride;Stand by Me (film);When Harry Met Sally...|
 Jim Henson|film|Puppeteer|Made Kermit out of his mother's old coat and half a ping-pong ball.|Rainbow Connection~Kermit the Frog|The Muppet Movie;The Dark Crystal;Labyrinth (1986 film)|
@@ -111,7 +111,7 @@ Stan Lee|word|Comic book writer|Gave superheroes rent, doubts and teenage proble
 Bruce Lee|film|Martial artist and actor|Studied philosophy, won a cha-cha championship and filled a small library with notes.||Enter the Dragon;The Way of the Dragon;Fist of Fury|Tao of Jeet Kune Do
 James Earl Jones|film|Actor|Stuttered so badly as a child that he barely spoke for years. Reading poetry aloud helped him back.||The Lion King;Field of Dreams;Star Wars (film)|
 Sidney Poitier|film|Actor|Learned to read better with the help of a waiter and a newspaper. Won the Oscar for Best Actor in 1964.||In the Heat of the Night (film);Guess Who's Coming to Dinner;Lilies of the Field (1963 film)|
-Olivia Newton-John|film|Singer and actress|Had to be sewn into the trousers for the last scene of Grease.|Hopelessly Devoted to You;Physical;Magic|Grease (film);Xanadu (film)|
+Olivia Newton-John|film|Singer and actress|Worried she was too old for Grease and insisted on a screen test first.|Hopelessly Devoted to You;Physical;Magic|Grease (film);Xanadu (film)|
 Anthony Bourdain|word|Chef and writer|Showed that sitting down to eat with someone is the best way to understand them.||Anthony Bourdain: Parts Unknown;Anthony Bourdain: No Reservations|Kitchen Confidential (book)
 Terry Pratchett|word|Writer|Wrote forty-one Discworld novels and forged his own sword when he was knighted.||Terry Pratchett's Hogfather;Good Omens (TV series)|Small Gods;Guards! Guards!;Mort
 Douglas Adams|word|Writer|Loved deadlines, especially the whooshing sound they made as they went by.||The Hitchhiker's Guide to the Galaxy (film)|The Hitchhiker's Guide to the Galaxy (novel);Last Chance to See
@@ -131,13 +131,13 @@ Maya Angelou|word|Poet and writer|Was a dancer, a singer and a streetcar conduct
 Toni Morrison|word|Writer|Wrote before dawn, while her sons slept. Won the Nobel Prize in 1993.||Beloved (1998 film)|Beloved (novel);Song of Solomon (novel);The Bluest Eye
 Harper Lee|word|Writer|Friends gave her a year's wages for Christmas so she could write.||To Kill a Mockingbird (film)|To Kill a Mockingbird
 Gabriel García Márquez|word|Writer|Turned his grandmother's way of telling stories into a new kind of novel.|||One Hundred Years of Solitude;Love in the Time of Cholera;Chronicle of a Death Foretold
-Umberto Eco|word|Writer and scholar|Owned tens of thousands of books and valued the unread ones most.||The Name of the Rose (film)|The Name of the Rose;Foucault's Pendulum
+Umberto Eco|word|Writer and scholar|Owned more than thirty thousand books and wrote a murder mystery about a library.||The Name of the Rose (film)|The Name of the Rose;Foucault's Pendulum
 Anna Akhmatova|word|Poet|For years Requiem existed only in the memories of a few friends. Writing it down was too dangerous.|||Requiem (Anna Akhmatova)
 Joseph Brodsky|word|Poet|Was tried in Leningrad for being a "parasite". Won the Nobel Prize at 47.||Room and a Half|Less Than One
 Anton Chekhov|word|Writer and doctor|Treated peasants for free and changed the short story between patients.||Uncle Vanya (1970 film)|The Cherry Orchard;The Lady with the Dog;Three Sisters (play)
 Terry Jones|film|Comedian, director, historian|One of Monty Python, and also a serious scholar of Chaucer.||Monty Python and the Holy Grail;Monty Python's Life of Brian|
 Bob Ross|stage|Painter and TV host|Spent twenty years in the Air Force and decided he would never shout again.||The Joy of Painting|
-Fred Rogers|stage|TV host|Answered every letter from a child and swam almost every day.|Won't You Be My Neighbor?|Mister Rogers' Neighborhood;Won't You Be My Neighbor? (film)|
+Fred Rogers|stage|TV host|Made sure that every letter from a child got an answer, and swam almost every day.|Won't You Be My Neighbor?|Mister Rogers' Neighborhood;Won't You Be My Neighbor? (film)|
 Maya Plisetskaya|stage|Ballet dancer|Danced The Dying Swan for more than half a century.||yt:The Dying Swan;yt:Carmen Suite;Anna Karenina (1975 film)|
 Pina Bausch|stage|Choreographer|Asked her dancers questions and built dances from the answers.||Pina (film)|
 Anna Pavlova|stage|Ballet dancer|Took ballet to places that had never seen it, and had a dessert named after her.||yt:The Dying Swan 1925|
@@ -161,7 +161,7 @@ Jacques Cousteau|science|Ocean explorer|Helped invent the aqualung and took ever
 Oliver Sacks|science|Neurologist and writer|Wrote about his patients as people first.||Awakenings|The Man Who Mistook His Wife for a Hat;Musicophilia
 Steve Irwin|science|Zookeeper and TV host|Got his first python for his sixth birthday. Bought land simply to leave it wild.||The Crocodile Hunter|
 Muhammad Ali|sport|Boxer|Took up boxing at 12 because someone stole his bicycle.||When We Were Kings;Ali (2001 film)|The Greatest: My Own Story
-Pelé|sport|Footballer|Won the World Cup at 17 and cried on his teammate's shoulder.||Escape to Victory;Pelé (2021 film)|
+Pelé|sport|Footballer|Won the World Cup at 17. Nobody younger ever has.||Escape to Victory;Pelé (2021 film)|
 Ayrton Senna|sport|Racing driver|Unbeatable in the rain. Gave millions to poor children in Brazil and told few people about it.||Senna (film)|
 Niki Lauda|sport|Racing driver|Was back in a race six weeks after a crash that nearly killed him.||Rush (2013 film)|
 Jesse Owens|sport|Athlete|Won four gold medals at the 1936 Olympics in Berlin.||Race (2016 film)|
@@ -169,7 +169,7 @@ Arthur Ashe|sport|Tennis player|The first Black man to win Wimbledon.||Citizen A
 Johan Cruyff|sport|Footballer|Has a turn named after him that every child still tries to copy.||yt:Johan Cruyff turn 1974|
 Marianne Faithfull|music|Singer|Had a hit at 17 with a sweet voice, and came back years later with a broken one that said more.|As Tears Go By;Broken English;The Ballad of Lucy Jordan||
 Garth Hudson|music|Musician, The Band|Joined The Band on condition that he was also paid as their music teacher, to please his parents.|Chest Fever~The Band;The Weight~The Band;Up on Cripple Creek~The Band|The Last Waltz|
-Sam Moore|music|Singer of Sam & Dave|Half of the duo whose live shows other soul stars were nervous to follow.|Soul Man~Sam & Dave;Hold On, I'm Comin'~Sam & Dave;When Something Is Wrong with My Baby~Sam & Dave||
+Sam Moore|music|Singer of Sam & Dave|The voice that shouts "Play it, Steve!" in the middle of Soul Man.|Soul Man~Sam & Dave;Hold On, I'm Comin'~Sam & Dave;When Something Is Wrong with My Baby~Sam & Dave||
 Roberta Flack|music|Singer and pianist|Was a schoolteacher who sang in a Washington club at night. Clint Eastwood put her song in a film and everything changed.|Killing Me Softly with His Song;The First Time Ever I Saw Your Face;Where Is the Love||
 Sly Stone|music|Singer of Sly and the Family Stone|Led a band of men and women, Black and white, when that was still rare.|Everyday People~Sly and the Family Stone;Family Affair~Sly and the Family Stone;Dance to the Music~Sly and the Family Stone|Summer of Soul|
 Lalo Schifrin|music|Composer|Wrote the Mission: Impossible theme in five beats to the bar.|Mission: Impossible Theme;Bullitt Main Title|Bullitt;Enter the Dragon|
@@ -234,7 +234,7 @@ Brenda Fricker|film|Actress|The first Irish actress to win an Oscar, and the pig
 Hayden Panettiere|film|Actress|Began acting as a small child. Millions first met her as the cheerleader to be saved.|Telescope~Nashville Cast|Heroes (American TV series);Remember the Titans|
 Tim Curry|film|Actor|Dr. Frank-N-Furter, Pennywise and the butler who explains it all.|Sweet Transvestite;I Do the Rock|The Rocky Horror Picture Show;Clue (film);It (miniseries)|
 Peter Cullen|film|Voice actor|The voice of Optimus Prime, and of Eeyore.||The Transformers (TV series);Transformers (film)|
-Patrick Stewart|film|Actor|A Shakespearean who told friends Star Trek would be over in a year.||Star Trek: The Next Generation;X-Men (film);Logan (film)|Making It So
+Patrick Stewart|film|Actor|A Shakespearean who took Star Trek because everyone told him it would fail quickly.||Star Trek: The Next Generation;X-Men (film);Logan (film)|Making It So
 Eva Marie Saint|film|Actress|Won an Oscar for her first film and later hung off Mount Rushmore.||On the Waterfront;North by Northwest|
 Tom Skerritt|film|Actor|The captain in Alien, the instructor in Top Gun, the father in the river.||Alien (film);A River Runs Through It (film);Top Gun|
 Walter Koenig|film|Actor and writer|Chekov on the Enterprise.||Star Trek: The Original Series;Star Trek IV: The Voyage Home;Babylon 5|
