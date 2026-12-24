@@ -14,7 +14,7 @@ def curl(u,*a):
         time.sleep(wait)
 M=W/"meta.json";meta=json.loads(M.read_text("utf8")) if M.exists() else {}
 gone=set()
-for turn in range(40):
+for turn in range(60):
     need=sorted({f for f in im.values() if f not in meta and f not in gone})[:45]
     if need:
         r=curl("https://commons.wikimedia.org/w/api.php?"+U.urlencode(dict(action="query",format="json",titles="|".join("File:"+x for x in need),prop="imageinfo",iiprop="url|extmetadata",iiurlwidth=500,iiextmetadatafilter="Artist|LicenseShortName")))
@@ -27,7 +27,7 @@ for turn in range(40):
     left.sort(key=lambda k:"/thumb/" not in meta[im[k]]["url"])  # full-size files last
     print("turn",turn,"meta",len(meta),"photos left",len(left),flush=True)
     if not need and not left:break
-    for k in left[:20]:
+    for k in left[:60]:
         d=curl(meta[im[k]]["url"])
         if d:(RAW/k).write_bytes(d);time.sleep(.7)
 c={k:{a:meta[f][a] for a in("author","lic","src")} for k,f in im.items() if f in meta}

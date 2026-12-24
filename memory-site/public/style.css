@@ -215,4 +215,4 @@ body{--road:#241d22;background:#241d22}
 @media(min-width:821px){.lead{max-width:50ch}.bar{flex-wrap:nowrap}.find{flex:0 1 250px}}
 @media(max-width:820px){.sky{background:linear-gradient(#1e2440,#3a3355 24%,#6d4a5c 42%,#b8674f 58%,#e79a5e 74%,#c06f4b)}}
 #tonight button{background:#2a1c2c8c}#tonight button:hover{background:#2a1c2c}
-@media(min-width:821px){.tower{grid-template-columns:repeat(var(--c),5px);padding-inline:2px}.tower i{width:5px;height:6px}.block{padding-inline:2px}.era{margin-inline:-2px}}
+@media(min-width:821px){.tower{grid-template-columns:repeat(var(--c),5px);gap:1.5px;padding-inline:2px}.tower i{width:5px;height:6px}.block{padding-inline:2px}.era{margin-inline:-2px}}

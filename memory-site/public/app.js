@@ -52,7 +52,7 @@ function ways(p) {
 /* Days of memory */
 function upcoming() {
   const n = new Date(), today = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
-  return P.flatMap(p => ["died", "born"].map(type => {
+  return P.flatMap(p => (p.diedAbout ? ["born"] : ["died", "born"]).map(type => {
     const [y, m, d] = p[type].split("-").map(Number);
     let year = n.getFullYear(), t = Date.UTC(year, m - 1, d);
     if (t < today) t = Date.UTC(++year, m - 1, d);
@@ -85,7 +85,7 @@ let place = "tonight"; // "tonight", a craft, or a district
 
 /* The skyline behind the street: a building for every year, a small window for every person */
 function drawCity() {
-  $("city").innerHTML = DISTRICTS.map(d => { const l = STREETS.filter(s => s.district === d); return `<button type="button" class="block" data-place="${d}" aria-label="${districtName(d)}, ${people(l.reduce((n, s) => n + s.people.length, 0))}"><span class="sky-row">${l.map((s, i) => { const c = s.people.length; return `<span class="tower t${(parseInt(s.key) + i) % 4}" data-year="${s.key}" title="${s.key} Street: ${people(c)}" style="--c:${c > 24 ? 5 : c > 12 ? 4 : c > 5 ? 3 : 2}">${s.people.map(p => `<i data-win="${p.id}"></i>`).join("")}</span>`; }).join("")}</span><span class="era">${d === "old" ? "Old town" : d}</span></button>`; }).join("");
+  $("city").innerHTML = DISTRICTS.map(d => { const l = STREETS.filter(s => s.district === d); return `<button type="button" class="block" data-place="${d}" aria-label="${districtName(d)}, ${people(l.reduce((n, s) => n + s.people.length, 0))}"><span class="sky-row">${l.map((s, i) => { const c = s.people.length; return `<span class="tower t${i % 4}" data-year="${s.key}" title="${s.key} Street: ${people(c)}" style="--c:${c > 24 ? 5 : c > 8 ? 3 : 2}">${s.people.map(p => `<i data-win="${p.id}"></i>`).join("")}</span>`; }).join("")}</span><span class="era">${d === "old" ? "Old town" : d}</span></button>`; }).join("");
   document.querySelectorAll("#city i").forEach(el => el.classList.toggle("lit", !!isLit(el.dataset.win)));
   $("city").scrollLeft = 1e5;
 }
@@ -169,7 +169,7 @@ function openRoom(id) {
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>
-    <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
+    <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
       <div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
     <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;

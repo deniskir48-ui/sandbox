@@ -46,7 +46,7 @@ window.VIDEOS = {
 "What's Love Got to Do with It": "oGpFcHTxjZs"
 },
 "leonard-cohen": {
-"Hallelujah": "ttEMYvpoR-k"
+"Hallelujah": "YrLk4vdY28Q"
 },
 "johnny-cash": {
 "Ring of Fire": "1WaV2x8GXj0"
@@ -174,5 +174,95 @@ window.VIDEOS = {
 },
 "frankie-valli": {
 "December, 1963 (Oh, What a Night)": "8S9Dd0x4j3Q"
+},
+"ian-curtis": {
+"Love Will Tear Us Apart": "zuuObGsB0No",
+"Atmosphere": "1EdUjlawLJM"
+},
+"roy-orbison": {
+"Oh, Pretty Woman": "w6auVcQVtZE"
+},
+"stan-getz": {
+"The Girl from Ipanema": "Nim7Xs41UJo"
+},
+"henry-mancini": {
+"The Pink Panther Theme": "wDoDYEFIMas"
+},
+"michael-hutchence": {
+"Never Tear Us Apart": "AIBv2GEnXlc",
+"Need You Tonight": "w-rv2BQa2OU"
+},
+"falco": {
+"Der Kommissar": "8-bgiiTxhzM"
+},
+"curtis-mayfield": {
+"Move On Up": "iN3KsbnQZxU"
+},
+"kirsty-maccoll": {
+"Fairytale of New York": "j9jbdgZidu8"
+},
+"john-lee-hooker": {
+"Boom Boom": "o_6SlT3Yy10"
+},
+"joey-ramone": {
+"I Wanna Be Sedated": "bm51ihfi1p4"
+},
+"layne-staley": {
+"Would?": "Nco_kh8xJDs",
+"Down in a Hole": "f8hT3oDDf6c"
+},
+"maurice-gibb": {
+"Stayin' Alive": "I_izvAbhExY"
+},
+"luther-vandross": {
+"Never Too Much": "pNj9bXKGOiI"
+},
+"oscar-peterson": {
+"Hymn to Freedom": "0b99Ct9CSCc"
+},
+"adam-yauch": {
+"Sabotage": "z5rRZdiu1UE"
+},
+"ben-e-king": {
+"Stand by Me": "TJx9E-rUqhg",
+"Save the Last Dance for Me": "muYPoEdNb3g"
+},
+"lemmy": {
+"Ace of Spades": "wQchKv6OSQA"
+},
+"george-martin": {
+"Eleanor Rigby": "6gluNoLVKiQ",
+"A Day in the Life": "usNsCeOV4GM"
+},
+"malcolm-young": {
+"Back in Black": "pAgnJDJN4VA",
+"Highway to Hell": "l482T0yNkeo",
+"Thunderstruck": "v2AC41dglnM"
+},
+"keith-flint": {
+"Firestarter": "wmin5WkOuPw",
+"Breathe": "6_PAHbqq-o4"
+},
+"joao-gilberto": {
+"The Girl from Ipanema": "Nim7Xs41UJo"
+},
+"marie-fredriksson": {
+"It Must Have Been Love": "k2C5TjS2sh4",
+"Listen to Your Heart": "yCC_b5WHLX0",
+"Spending My Time": "eG0IYV6G0I0"
+},
+"little-richard": {
+"Tutti Frutti": "8SlOj_-_rTI"
+},
+"bill-withers": {
+"Lean on Me": "gOZgo8gMIoM",
+"Lovely Day": "QCgeitX5xg0"
+},
+"taylor-hawkins": {
+"My Hero": "EqWRaAF6_WY",
+"Everlong": "eBG7P-K-r1Y"
+},
+"shane-macgowan": {
+"Fairytale of New York": "j9jbdgZidu8"
 }
 };

@@ -250,3 +250,427 @@ George Foreman|sport|Boxer|Won back the heavyweight title at 45, and named all f
 Diogo Jota|sport|Footballer|Won the league with Liverpool and the Nations League with Portugal in his last season.||yt:Diogo Jota goals Liverpool|
 Alex Zanardi|sport|Racing driver and para-cyclist|Lost both legs in a crash, went back to racing and then won four Paralympic gold medals.||yt:Alex Zanardi story|
 Kevin Keegan|sport|Footballer|Named the best player in Europe two years running.||yt:Kevin Keegan goals|
+Wolfgang Amadeus Mozart|music|Composer|Was composing at five and died at 35, with his Requiem unfinished.|Requiem in D minor~Mozart;Eine kleine Nachtmusik~Mozart|Amadeus (film)|
+Ludwig van Beethoven|music|Composer|Was almost completely deaf when the Ninth Symphony was first played.|Symphony No. 9~Beethoven;Moonlight Sonata~Beethoven|Immortal Beloved (1994 film)|
+Frédéric Chopin|music|Composer and pianist|Gave only about thirty public concerts in his life. His heart was taken home to Warsaw.|Nocturne in E-flat major~Chopin;Raindrop Prelude~Chopin||
+Pyotr Ilyich Tchaikovsky|music|Composer|Trained as a civil servant before he wrote Swan Lake and The Nutcracker.|Swan Lake~Tchaikovsky;The Nutcracker~Tchaikovsky||
+Claude Debussy|music|Composer|Wrote music that sounds like water and moonlight.|Clair de lune~Debussy;La mer~Debussy||
+Erik Satie|music|Composer|Wrote quiet piano pieces with absurd titles and owned a great many umbrellas.|Gymnopédie No. 1~Satie;Gnossienne No. 1~Satie||
+George Gershwin|music|Composer|Left school at 15 to play songs for a publisher. Rhapsody in Blue came ten years later.|Rhapsody in Blue~Gershwin;Summertime~Gershwin|An American in Paris (film)|
+Bessie Smith|music|Blues singer|The Empress of the Blues. Janis Joplin helped pay for her gravestone.|Nobody Knows You When You're Down and Out;St. Louis Blues|Bessie (film)|
+Glenn Miller|music|Bandleader|Took his band to the soldiers in Europe and vanished over the English Channel.|In the Mood;Moonlight Serenade|The Glenn Miller Story|
+Mary Shelley|word|Writer|Began Frankenstein at 18, on a rainy holiday by Lake Geneva.||Frankenstein (1931 film);Mary Shelley (film)|Frankenstein
+Edgar Allan Poe|word|Writer|Sold The Raven for a few dollars and became famous with it overnight.||House of Usher (film)|The Raven;The Tell-Tale Heart
+Charles Dickens|word|Writer|Worked in a blacking factory at 12 and never forgot it.||Great Expectations (1946 film)|A Christmas Carol;Great Expectations
+Charlotte Brontë|word|Writer|Published Jane Eyre as Currer Bell.||Jane Eyre (2011 film)|Jane Eyre;Villette (novel)
+Fyodor Dostoevsky|word|Writer|Stood before a firing squad at 28. The pardon came at the last minute.||The Idiot (1951 film)|Crime and Punishment;The Brothers Karamazov
+Leo Tolstoy|word|Writer|At 82 he left home at night and died at a small railway station.||The Last Station|War and Peace;Anna Karenina
+Mark Twain|word|Writer|Was born with Halley's Comet in the sky and died when it came back.|||Adventures of Huckleberry Finn;The Adventures of Tom Sawyer
+Franz Kafka|word|Writer|Asked his friend to burn his manuscripts. His friend published them instead.||The Trial (1962 film)|The Metamorphosis;The Trial
+Arthur Conan Doyle|word|Writer and doctor|Killed Sherlock Holmes, and readers made him bring him back.||The Hound of the Baskervilles (1959 film)|A Study in Scarlet;The Hound of the Baskervilles
+F. Scott Fitzgerald|word|Writer|Died thinking The Great Gatsby had been forgotten.||The Great Gatsby (2013 film)|The Great Gatsby;Tender Is the Night
+James Joyce|word|Writer|Set Ulysses on the day of his first outing with Nora Barnacle.||The Dead (1987 film)|Dubliners;Ulysses (novel)
+Beatrix Potter|word|Writer and illustrator|Peter Rabbit began as a letter to a sick little boy.||Miss Potter|The Tale of Peter Rabbit
+Lucy Maud Montgomery|word|Writer|Several publishers turned Anne of Green Gables down before one said yes.||Anne of Green Gables (1985 film)|Anne of Green Gables
+Anne Frank|word|Writer of a diary|Got a diary for her thirteenth birthday. Her father was the only one of the family to come home.||The Diary of Anne Frank (1959 film)|The Diary of a Young Girl
+Claude Monet|stage|Painter|Painted the water lilies in his garden about 250 times, even as he was losing his sight.||yt:Claude Monet documentary|
+Gustav Klimt|stage|Painter|A goldsmith's son who put real gold leaf into his paintings.||Woman in Gold (film)|
+Harry Houdini|stage|Escape artist|Got out of handcuffs, milk cans and a water-filled cabinet, upside down.||Houdini (1953 film)|
+Charles Darwin|science|Naturalist|Came home from a five-year voyage with an idea and waited twenty years to publish it.||Creation (2009 film)|On the Origin of Species;The Voyage of the Beagle
+Louis Braille|science|Teacher and inventor|Lost his sight as a child and had his alphabet for the blind ready at 15.||yt:Louis Braille story|
+George Orwell|word|Writer|Finished Nineteen Eighty-Four gravely ill in a farmhouse on the island of Jura.||Nineteen Eighty-Four (1984 film)|Nineteen Eighty-Four;Animal Farm
+Fanny Brice|film|Comedian and singer|The real Funny Girl.|My Man;Second Hand Rose|Funny Girl (film)|
+Maria Montessori|science|Doctor and teacher|Watched how children learn when nobody stops them.||yt:Maria Montessori documentary|
+Hank Williams|music|Singer and songwriter|Died at 29 in the back seat of his car, on the way to a New Year's concert.|I'm So Lonesome I Could Cry;Your Cheatin' Heart|I Saw the Light (film)|
+Django Reinhardt|music|Guitarist|Lost the use of two fingers in a fire and invented a new way to play.|Minor Swing;Nuages|Django (2017 film)|
+Dylan Thomas|word|Poet|Wrote Do not go gentle into that good night while his father was dying.||yt:Dylan Thomas reads his poems|Under Milk Wood;Do not go gentle into that good night
+Henri Matisse|stage|Painter|When he could no longer stand to paint, he drew with scissors.||yt:Henri Matisse cut-outs|
+Charlie Parker|music|Saxophonist|Bird. Changed jazz on a plastic saxophone when his own was not at hand.|Ornithology;Ko-Ko|Bird (1988 film)|
+A. A. Milne|word|Writer|Wrote the Pooh books for his son, whose bear was real.||The Many Adventures of Winnie the Pooh;Goodbye Christopher Robin|Winnie-the-Pooh (book);The House at Pooh Corner
+Bela Lugosi|film|Actor|Was buried in a Dracula cape.||Dracula (1931 English-language film);Ed Wood (film)|
+Babe Didrikson Zaharias|sport|Athlete and golfer|Won Olympic medals in athletics, then took up golf and won ten majors.||yt:Babe Didrikson Zaharias documentary|
+Oliver Hardy|film|Comedian|The big one. Started out running a cinema and thought he could do better than the men on screen.|The Trail of the Lonesome Pine~Laurel and Hardy|Way Out West (1937 film);Sons of the Desert|
+Stan Laurel|film|Comedian|The thin one. Went on writing sketches for the two of them after Hardy died.||The Music Box;Stan & Ollie|
+Rosalind Franklin|science|Chemist|An X-ray photograph from her work helped show the shape of DNA.||yt:Rosalind Franklin Photo 51|Rosalind Franklin: The Dark Lady of DNA
+Duncan Edwards|sport|Footballer|One of the Busby Babes. Died at 21 after the Munich air disaster.||United (2011 film)|
+Raymond Chandler|word|Writer|Lost his job at an oil company at 44 and began writing detective stories.||The Big Sleep (1946 film)|The Big Sleep;The Long Goodbye (novel)
+Frank Lloyd Wright|stage|Architect|Built a house on top of a waterfall.||yt:Fallingwater Frank Lloyd Wright|
+Lou Costello|film|Comedian|Asked who's on first and never got a straight answer.||Buck Privates;Abbott and Costello Meet Frankenstein|
+Albert Camus|word|Writer|Played in goal as a young man. Thanked his primary school teacher when he won the Nobel Prize.|||The Stranger (Camus novel);The Plague (novel)
+Boris Pasternak|word|Writer|Won the Nobel Prize and was forced to turn it down.||Doctor Zhivago (film)|Doctor Zhivago (novel)
+Zora Neale Hurston|word|Writer and anthropologist|Was buried without a headstone until Alice Walker came looking for her.||Their Eyes Were Watching God (film)|Their Eyes Were Watching God
+Gary Cooper|film|Actor|A man of few words, and nobody needed more.||High Noon;Mr. Deeds Goes to Town|
+Ernest Hemingway|word|Writer|Rewrote the last page of A Farewell to Arms dozens of times.||The Old Man and the Sea (1958 film)|The Old Man and the Sea;A Farewell to Arms
+Chico Marx|film|Comedian and pianist|Played the piano with one finger pointed like a pistol.||A Night at the Opera (film);Duck Soup|
+Harpo Marx|film|Comedian and harpist|Never spoke on screen and taught himself the harp.||Duck Soup;A Day at the Races (film)|
+Groucho Marx|film|Comedian|The moustache was paint.|Hello, I Must Be Going;Lydia, the Tattooed Lady|Duck Soup;A Night at the Opera (film)|
+William Faulkner|word|Writer|Wrote As I Lay Dying at night while working at a power plant.||The Long, Hot Summer|As I Lay Dying;The Sound and the Fury
+Hermann Hesse|word|Writer|Ran away from school as a boy and later wrote for everyone who wanted to.|||Steppenwolf (novel);Siddhartha (novel)
+Patsy Cline|music|Singer|Recorded Crazy soon after a car crash, with ribs that still hurt.|Crazy;I Fall to Pieces|Sweet Dreams (1985 film)|
+Sylvia Plath|word|Poet|Wrote most of Ariel in a few months, before her children woke up.||Sylvia (2003 film)|Ariel (poetry collection);The Bell Jar
+Dinah Washington|music|Singer|The Queen of the Blues, who could sing anything else as well.|What a Diff'rence a Day Makes;This Bitter Earth||
+Rachel Carson|science|Biologist and writer|Wrote Silent Spring while seriously ill, and people began to protect the birds.||yt:Rachel Carson Silent Spring|Silent Spring;The Sea Around Us
+Ian Fleming|word|Writer|Took the name James Bond from the author of a book about birds.||Dr. No (film);Goldfinger (film)|Casino Royale (novel);Chitty-Chitty-Bang-Bang
+Cole Porter|music|Songwriter|Wrote both the words and the music, and made it look like champagne.|Night and Day~Ella Fitzgerald;Anything Goes~Ella Fitzgerald|De-Lovely|
+Shirley Jackson|word|Writer|The Lottery brought more letters than The New Yorker had ever had for a story.||The Haunting (1963 film)|The Haunting of Hill House;We Have Always Lived in the Castle
+Alberto Giacometti|stage|Sculptor|Made figures so thin that they seem to be seen from far away.||Final Portrait|
+Montgomery Clift|film|Actor|One of the first to bring silence and doubt to a Hollywood hero.||A Place in the Sun (1951 film);From Here to Eternity|
+Spencer Tracy|film|Actor|Won two Best Actor Oscars in a row. Finished his last scene days before he died.||Guess Who's Coming to Dinner;Inherit the Wind (1960 film)|
+John Coltrane|music|Saxophonist|Recorded A Love Supreme in a single day.|Naima;My Favorite Things;A Love Supreme|Chasing Trane: The John Coltrane Documentary|
+Woody Guthrie|music|Singer and songwriter|Wrote on his guitar: This machine kills fascists.|This Land Is Your Land;Pastures of Plenty|Bound for Glory (1976 film)|Bound for Glory (book)
+Edward Hopper|stage|Painter|Painted people sitting together and being alone.||yt:Edward Hopper Nighthawks|
+René Magritte|stage|Painter|Painted a pipe and wrote under it that it was not a pipe.||yt:René Magritte documentary|
+Langston Hughes|word|Poet|Left three poems beside a famous poet's plate when he was a busboy in a hotel.|||The Weary Blues;Montage of a Dream Deferred
+John Steinbeck|word|Writer|Drove around America at 58 with a poodle named Charley.||East of Eden (film);The Grapes of Wrath (film)|Of Mice and Men;Travels with Charley
+Jim Clark|sport|Racing driver|A quiet Scottish farmer who won the world championship twice.||yt:Jim Clark racing driver documentary|
+Lise Meitner|science|Physicist|Worked out nuclear fission on a walk in the snow, and refused to work on the bomb.||yt:Lise Meitner documentary|
+Boris Karloff|film|Actor|Frankenstein's monster, and later the voice that told children about the Grinch.||Frankenstein (1931 film);How the Grinch Stole Christmas! (TV special)|
+Jack Kerouac|word|Writer|Typed On the Road in three weeks on one long roll of paper.||On the Road (2012 film)|On the Road;The Dharma Bums
+Rocky Marciano|sport|Boxer|The only heavyweight champion who retired without a single defeat.||yt:Rocky Marciano documentary|
+Mark Rothko|stage|Painter|Wanted people to stand close to his paintings, and some of them cried.||yt:Mark Rothko documentary|
+Erich Maria Remarque|word|Writer|Was sent to the front at 18. His book about it was burned in 1933.||All Quiet on the Western Front (1930 film);All Quiet on the Western Front (2022 film)|All Quiet on the Western Front;Three Comrades (novel)
+Igor Stravinsky|music|Composer|The first night of The Rite of Spring ended in an uproar.|The Rite of Spring;The Firebird||
+Duane Allman|music|Guitarist|Learned slide guitar with a glass medicine bottle on his finger.|Statesboro Blues~The Allman Brothers Band;Whipping Post~The Allman Brothers Band||
+Harold Lloyd|film|Comedian|Hung from a clock high above the street, with a damaged hand under his glove.||Safety Last!;The Freshman (1925 film)|
+Mahalia Jackson|music|Gospel singer|Called out to Dr. King from behind him: tell them about the dream.|How I Got Over;Move On Up a Little Higher||
+M. C. Escher|stage|Graphic artist|Drew stairs that go up forever, though he had done badly at school.||yt:M. C. Escher documentary|
+Roberto Clemente|sport|Baseball player|Died in a plane taking aid to earthquake survivors on New Year's Eve.||yt:Roberto Clemente documentary|
+Jackie Robinson|sport|Baseball player|Broke baseball's colour line in 1947. Every team has retired his number, 42.||42 (film);The Jackie Robinson Story|
+Jim Croce|music|Singer and songwriter|Wrote Time in a Bottle when he learned he was going to be a father.|Time in a Bottle;Operator||
+Gram Parsons|music|Singer and songwriter|Brought country music to rock musicians, in a suit covered with embroidered poppies.|Return of the Grievous Angel;Hickory Wind~The Byrds||
+Duke Ellington|music|Composer and bandleader|Led his orchestra for half a century and wrote for each player by name.|Mood Indigo;Take the "A" Train;In a Sentimental Mood||
+Nick Drake|music|Singer and songwriter|Sold almost no records in his life. The world found him 25 years later.|Pink Moon;Northern Sky;River Man|yt:Nick Drake documentary|
+Cass Elliot|music|Singer|The voice that lifted The Mamas & the Papas.|Dream a Little Dream of Me;California Dreamin'~The Mamas & the Papas||
+Josephine Baker|stage|Dancer and singer|Carried secrets for the French Resistance, written in invisible ink on her sheet music.|J'ai deux amours|yt:Josephine Baker dance 1927|
+Barbara Hepworth|stage|Sculptor|Put a hole through a stone and let the light in.||yt:Barbara Hepworth documentary|
+Rod Serling|word|Television writer|Opened the door to The Twilight Zone.||The Twilight Zone;Requiem for a Heavyweight|
+Umm Kulthum|music|Singer|On the first Thursday of the month, the streets of Cairo emptied to hear her on the radio.|Enta Omri;Alf Leila wa Leila||
+Steve Prefontaine|sport|Runner|Held every American track record from 2,000 to 10,000 metres when he died at 24.||Without Limits;Prefontaine (film)|
+Man Ray|stage|Photographer and artist|Made photographs without a camera and drew violin holes on a woman's back.||yt:Man Ray films 1923|
+Alexander Calder|stage|Sculptor|Trained as an engineer, then taught sculpture to move in the wind.||yt:Alexander Calder circus|
+Howlin' Wolf|music|Blues singer|A huge man with a voice to match, who went back to school in his forties.|Smokestack Lightning;Spoonful||
+Marc Bolan|music|Singer of T. Rex|Put glitter under his eyes and started glam rock.|Get It On~T. Rex;Children of the Revolution~T. Rex;Cosmic Dancer~T. Rex|Born to Boogie (film)|
+Keith Moon|music|Drummer of The Who|Played drums as if they were the lead instrument.|Baba O'Riley~The Who;Won't Get Fooled Again~The Who|The Kids Are Alright (1979 film);Tommy (1975 film)|
+Norman Rockwell|stage|Painter|Painted more than three hundred covers for The Saturday Evening Post.||yt:Norman Rockwell documentary|
+Jacques Brel|music|Singer and songwriter|Stopped touring at the top, learned to fly and sailed to the Marquesas.|Ne me quitte pas;Amsterdam;Quand on n'a que l'amour||
+Sandy Denny|music|Singer|Wrote Who Knows Where the Time Goes? when she was 19.|Who Knows Where the Time Goes?;The Battle of Evermore~Led Zeppelin||
+Mary Pickford|film|Actress and producer|The first movie superstar, and one of the four founders of United Artists.||Sparrows (1926 film);Coquette (film)|
+Jean Renoir|film|Director|The painter's son. You can see him on canvas as a little boy.||La Grande Illusion;The Rules of the Game|
+Minnie Riperton|music|Singer|Had five octaves, and hid birdsong and her daughter's name in Lovin' You.|Lovin' You;Les Fleurs||
+Charles Mingus|music|Bassist and composer|Wrote Goodbye Pork Pie Hat for Lester Young.|Goodbye Pork Pie Hat;Moanin'||
+Steve McQueen|film|Actor|The King of Cool. Spent time in a reform school as a boy and later went back to visit.||The Great Escape (film);Bullitt|
+Ian Curtis|music|Singer of Joy Division|Two albums, one voice, and Love Will Tear Us Apart.|Love Will Tear Us Apart~Joy Division;Atmosphere~Joy Division|Control (2007 film)|
+Bill Evans|music|Pianist|Played with his head bowed over the keys, as if listening for something.|Waltz for Debby;Peace Piece;Blue in Green||
+John Bonham|music|Drummer of Led Zeppelin|Taught himself, and played so hard that clubs asked him to stop.|When the Levee Breaks~Led Zeppelin;Moby Dick~Led Zeppelin|The Song Remains the Same (film)|
+Natalie Wood|film|Actress|Was the little girl who doubted Santa, and grew up in front of the camera.||Miracle on 34th Street;West Side Story (1961 film)|
+Bill Haley|music|Singer|Rock Around the Clock was a B-side at first.|Rock Around the Clock;See You Later, Alligator||
+Glenn Gould|music|Pianist|Hummed as he played, wore gloves in summer and gave up concerts at 31.|Goldberg Variations;The Well-Tempered Clavier|Thirty Two Short Films About Glenn Gould|
+Thelonious Monk|music|Pianist and composer|Got up from the piano in the middle of a tune to dance.|'Round Midnight;Blue Monk|Thelonious Monk: Straight, No Chaser|
+Romy Schneider|film|Actress|Became Empress Sissi at 17 and spent years proving she was more.||Sissi (film);The Things of Life|
+Jacques Tati|film|Director and actor|Built a whole glass city for Playtime and went bankrupt.||Playtime;Mon Oncle|
+Gilles Villeneuve|sport|Racing driver|Drove a Ferrari back to the pits on three wheels.||yt:Gilles Villeneuve Arnoux Dijon 1979|
+Muddy Waters|music|Blues singer|Went from a Mississippi plantation to Chicago and plugged in.|Mannish Boy;Hoochie Coochie Man|Cadillac Records|
+Joan Miró|stage|Painter|Painted stars, birds and women like nobody before him.||yt:Joan Miró documentary|
+Tennessee Williams|word|Playwright|Put his mother and sister into The Glass Menagerie.||A Streetcar Named Desire (1951 film);Cat on a Hot Tin Roof (1958 film)|The Glass Menagerie;A Streetcar Named Desire
+Count Basie|music|Bandleader and pianist|Could swing a whole orchestra with three notes.|One O'Clock Jump;April in Paris||
+Ansel Adams|stage|Photographer|Trained to be a concert pianist, until he saw Yosemite.||yt:Ansel Adams documentary|
+François Truffaut|film|Director|A boy who skipped school for the cinema and made a film about it.||The 400 Blows;Jules and Jim|
+Orson Welles|film|Director and actor|Made Citizen Kane at 25.||Citizen Kane;The Third Man|
+Yul Brynner|film|Actor|Played the King of Siam on stage 4,625 times.|Shall We Dance?~Deborah Kerr & Yul Brynner|The King and I (1956 film);The Magnificent Seven|
+Marc Chagall|stage|Painter|Painted lovers flying over Vitebsk.||yt:Marc Chagall documentary|
+Italo Calvino|word|Writer|Sent a boy to live in the trees and never let him come down.|||The Baron in the Trees;Invisible Cities;If on a winter's night a traveler
+E. B. White|word|Writer|Lived on a farm in Maine, among the animals he wrote about.||Charlotte's Web (1973 film)|Charlotte's Web;Stuart Little
+Dian Fossey|science|Primatologist|Lived among the mountain gorillas of Rwanda and is buried beside them.||Gorillas in the Mist|Gorillas in the Mist (book)
+Benny Goodman|music|Clarinetist and bandleader|Brought swing to Carnegie Hall in 1938.|Sing, Sing, Sing;Stompin' at the Savoy|The Benny Goodman Story|
+Cary Grant|film|Actor|Archie Leach, an acrobat from Bristol, who invented Cary Grant and then became him.||North by Northwest;The Philadelphia Story (film)|
+Georgia O'Keeffe|stage|Painter|Painted flowers so large that busy people had to look.||yt:Georgia O'Keeffe documentary|
+Jorge Luis Borges|word|Writer|Became head of the National Library in the years he went blind.|||Ficciones;Labyrinths (short story collection)
+Christa McAuliffe|science|Teacher and astronaut|Was chosen from over eleven thousand teachers to give a lesson from space.||yt:Christa McAuliffe teacher in space|
+Phil Lynott|music|Singer of Thin Lizzy|A Dubliner with a bass guitar with a mirror on it.|The Boys Are Back in Town~Thin Lizzy;Whiskey in the Jar~Thin Lizzy;Old Town||
+Andy Warhol|stage|Artist|Went to church all his life, and hardly anyone knew.||yt:Andy Warhol eating a hamburger|The Philosophy of Andy Warhol
+Rita Hayworth|film|Actress and dancer|Fred Astaire called her one of his favourite partners.|Put the Blame on Mame|Gilda (film);Cover Girl (film)|
+James Baldwin|word|Writer|Went to Paris with forty dollars so that he could write.||I Am Not Your Negro;If Beale Street Could Talk (film)|Giovanni's Room;Go Tell It on the Mountain (novel);The Fire Next Time
+Bob Fosse|stage|Choreographer and director|Hats and gloves came into his dances because he was going bald and disliked his hands.||Cabaret (1972 film);All That Jazz (film)|
+Primo Levi|word|Writer and chemist|Survived Auschwitz and went back to work in a paint factory.||The Truce (1997 film)|If This Is a Man;The Periodic Table (short story collection)
+Danny Kaye|film|Actor and singer|Could rattle off the names of fifty Russian composers at top speed. UNICEF's first ambassador.|Tschaikowsky;The Ugly Duckling|The Court Jester;White Christmas (film)|
+Roy Orbison|music|Singer|Left his glasses on a plane, wore his dark ones on stage and kept them on.|Oh, Pretty Woman;Crying;You Got It|Roy Orbison and Friends: A Black and White Night|
+Chet Baker|music|Trumpeter and singer|Sang the way he played, almost in a whisper.|My Funny Valentine;Almost Blue|Let's Get Lost (1988 film);Born to Be Blue (film)|
+Jean-Michel Basquiat|stage|Artist|Went from writing on the walls of SoHo to its galleries in a couple of years.||Basquiat (film)|
+Raymond Carver|word|Writer|Wrote short stories because his children left him no time for long ones.||Short Cuts|What We Talk About When We Talk About Love;Cathedral (short story collection)
+Lucille Ball|film|Actress and producer|The first woman to run a big television studio. It made Star Trek.||I Love Lucy;The Long, Long Trailer|
+Irving Berlin|music|Songwriter|Could play in only one key and could not write music down.|White Christmas~Bing Crosby;Puttin' On the Ritz~Fred Astaire;Blue Skies~Ella Fitzgerald|White Christmas (film)|
+Samuel Beckett|word|Playwright|Drove a young neighbour to school in his truck. The boy grew up to be André the Giant.||yt:Waiting for Godot Beckett|Waiting for Godot;Krapp's Last Tape
+Mel Blanc|film|Voice actor|Bugs Bunny, Daffy Duck and Porky Pig. His gravestone says That's all folks.||What's Opera, Doc?;Who Framed Roger Rabbit|
+Daphne du Maurier|word|Writer|Last night I dreamt I went to Manderley again.||Rebecca (1940 film);The Birds (film)|Rebecca (novel);Jamaica Inn (novel)
+Sugar Ray Robinson|sport|Boxer|The phrase pound for pound was used to describe him.||yt:Sugar Ray Robinson highlights|
+Vladimir Horowitz|music|Pianist|Went home to play in Moscow after 61 years, and people in the hall cried.|Träumerei~Vladimir Horowitz;Horowitz in Moscow|yt:Horowitz in Moscow 1986|
+Greta Garbo|film|Actress|Left the screen at 36 and never came back.||Ninotchka;Grand Hotel (1932 film)|
+Ava Gardner|film|Actress|A farmer's daughter from North Carolina whose photograph hung in a shop window.||The Barefoot Contessa;The Killers (1946 film)|
+Leonard Bernstein|music|Composer and conductor|Stepped in for a sick conductor at 25, without a rehearsal, and was famous by morning.|Candide Overture;Somewhere~West Side Story|West Side Story (1961 film);Maestro (2023 film)|
+Sammy Davis Jr.|music|Singer, dancer and actor|On stage from the age of three. Lost an eye and was dancing again within months.|The Candy Man;Mr. Bojangles|Ocean's 11|
+Stevie Ray Vaughan|music|Guitarist|Played with strings so thick that they tore his fingertips.|Pride and Joy;Texas Flood;Lenny||
+Sarah Vaughan|music|Jazz singer|Won the Apollo amateur night, like Ella before her.|Misty;Lullaby of Birdland;Tenderly||
+Barbara Stanwyck|film|Actress|An orphan from Brooklyn who could be funny, tender or deadly.||Double Indemnity;The Lady Eve|
+Martha Graham|stage|Dancer and choreographer|Danced until she was 76.||yt:Martha Graham Lamentation|
+Frank Capra|film|Director|Came to America in steerage at five and filmed its best hopes.||It's a Wonderful Life;It Happened One Night|
+Stan Getz|music|Saxophonist|Brought bossa nova to the world with a warm, unhurried sound.|Desafinado;The Girl from Ipanema~Stan Getz & João Gilberto||
+Margot Fonteyn|stage|Ballet dancer|Was thinking of retiring at 42 when Nureyev arrived.||yt:Margot Fonteyn Nureyev Romeo and Juliet|
+Gene Roddenberry|word|Television writer|Flew bombers, then wrote about a ship with no enemies at home.||Star Trek: The Original Series;Star Trek: The Next Generation|
+Marlene Dietrich|film|Actress and singer|Left Germany and sang for the soldiers fighting against Hitler.|Lili Marleen;Falling in Love Again|The Blue Angel;Witness for the Prosecution (1957 film)|
+Anthony Perkins|film|Actor|One shy smile at the Bates Motel.||Psycho (1960 film);Friendly Persuasion (1956 film)|
+Astor Piazzolla|music|Composer and bandoneon player|Put jazz and Bach into the tango, and Buenos Aires argued about it for years.|Libertango;Adiós Nonino;Oblivion||
+Satyajit Ray|film|Director|Began Pather Panchali with his own savings and filmed whenever he found more money.||Pather Panchali;Jalsaghar|
+Grace Hopper|science|Computer scientist|Taught computers to understand words, and handed out pieces of wire to show a nanosecond.||yt:Grace Hopper nanosecond|
+Dizzy Gillespie|music|Trumpeter|Someone fell on his trumpet and bent it. He liked the sound.|A Night in Tunisia;Salt Peanuts;Manteca||
+Frank Zappa|music|Musician|Released more than sixty albums and defended songs in front of the Senate.|Peaches en Regalia;Watermelon in Easter Hay|Zappa (2020 film)|
+Rudolf Nureyev|stage|Ballet dancer|Was born on a train and asked for asylum at a Paris airport.||The White Crow;yt:Nureyev Le Corsaire|
+Vincent Price|film|Actor|Laughed at the end of Thriller, collected art and wrote cookbooks.||House of Wax (1953 film);Edward Scissorhands|
+James Hunt|sport|Racing driver|Won the 1976 championship by a single point, in the rain.||Rush (2013 film)|
+Dražen Petrović|sport|Basketball player|Showed the NBA that a European could be a star.||yt:Drazen Petrovic Once Brothers|
+Burt Lancaster|film|Actor|Was a circus acrobat first and did his own stunts.||The Leopard (1963 film);Sweet Smell of Success|
+Henry Mancini|music|Composer|Wrote Moon River to fit Audrey Hepburn's voice.|Moon River;The Pink Panther Theme|Breakfast at Tiffany's (film);The Pink Panther (1963 film)|
+Jack Kirby|stage|Comic book artist|Drew Captain America, the X-Men and Black Panther at a small desk in his basement.||yt:Jack Kirby documentary|
+Cab Calloway|music|Singer and bandleader|Hi-de-ho began when he forgot the words.|Minnie the Moocher|The Blues Brothers (film);Stormy Weather (1943 film)|
+Giulietta Masina|film|Actress|Could break your heart with a small smile at the end.||La Strada;Nights of Cabiria|
+Selena|music|Singer|The Queen of Tejano. Designed her own stage clothes and was 23.|Como la Flor;Dreaming of You;Bidi Bidi Bom Bom|Selena (film)|
+Dean Martin|music|Singer and actor|Made it look as if he had just walked in.|That's Amore;Ain't That a Kick in the Head?;Volare|Rio Bravo (film);Ocean's 11|
+Jerry Garcia|music|Guitarist of Grateful Dead|Lost most of a finger as a boy and learned the banjo anyway.|Ripple~Grateful Dead;Friend of the Devil~Grateful Dead;Touch of Grey~Grateful Dead|The Grateful Dead Movie|
+Ginger Rogers|film|Dancer and actress|Won her Oscar without dancing a step.|The Continental|Top Hat;Kitty Foyle (film)|
+Juan Manuel Fangio|sport|Racing driver|Won five world championships, the last at 46.||yt:Fangio Monza 1955|
+James Herriot|word|Vet and writer|Kept working as a vet long after his books became famous.||All Creatures Great and Small (1978 TV series)|
+Jonas Salk|science|Virologist|Did not patent the polio vaccine. Could you patent the sun, he asked.||yt:Jonas Salk interview patent the sun|
+Michael Ende|word|Writer|Sent a boy into a book and never told us where it ends.||The NeverEnding Story (film)|The Neverending Story;Momo (novel)
+Krzysztof Kieślowski|film|Director|Made ten films about ten commandments in one block of flats.||Three Colours: Blue;Dekalog|
+George Burns|film|Comedian|Won an Oscar at 80 and lived to be a hundred.||Oh, God! (film);The Sunshine Boys (1975 film)|
+Bill Monroe|music|Mandolin player and singer|A whole style of music is named after his band.|Blue Moon of Kentucky;Uncle Pen||
+P. L. Travers|word|Writer|Cried at the premiere of Mary Poppins, and not from joy.||Mary Poppins (film);Saving Mr. Banks|Mary Poppins (book series)
+Michael Hutchence|music|Singer of INXS|Sang Never Tear Us Apart as if to one person.|Never Tear Us Apart~INXS;Need You Tonight~INXS|Mystify: Michael Hutchence|
+Stéphane Grappelli|music|Jazz violinist|Played in the streets of Paris as a boy and on stage at 89.|Minor Swing~Django Reinhardt & Stéphane Grappelli;Tea for Two||
+Gianni Versace|stage|Fashion designer|Learned to sew in his mother's dress shop.||yt:Gianni Versace 1991 show finale|
+Roy Lichtenstein|stage|Painter|Painted comic strip dots by hand.||yt:Roy Lichtenstein documentary|
+Townes Van Zandt|music|Songwriter|Wrote Pancho and Lefty and said it came in through the window.|Pancho and Lefty;If I Needed You|Be Here to Love Me|
+Falco (musician)|music|Singer|The only artist to take a song in German to number one in America.|Rock Me Amadeus;Der Kommissar;Out of the Dark||
+Florence Griffith Joyner|sport|Sprinter|Nobody has run faster than she did in 1988.||yt:Florence Griffith Joyner 100m 1988|
+Roy Rogers|film|Actor and singer|The singing cowboy, and Trigger was his horse.|Happy Trails;Don't Fence Me In|Son of Paleface|
+Joe DiMaggio|sport|Baseball player|Got a hit in 56 games in a row. Sent roses to Marilyn's grave for twenty years.||yt:Joe DiMaggio hitting streak 1941|
+Curtis Mayfield|music|Singer and songwriter|Paralysed by a falling lighting rig, he sang his last album lying on his back.|Move On Up;People Get Ready~The Impressions;Superfly|Super Fly (1972 film)|
+Madeline Kahn|film|Actress and comedian|Trained as an opera singer and used it to be funny.|I'm Tired|Young Frankenstein;Blazing Saddles;Clue (film)|
+Joseph Heller|word|Writer|Catch-22 was going to be Catch-18.||Catch-22 (film)|Catch-22
+Shel Silverstein|word|Poet and songwriter|Wrote The Giving Tree, and also A Boy Named Sue.|A Boy Named Sue~Johnny Cash|yt:Shel Silverstein The Giving Tree 1973|The Giving Tree;Where the Sidewalk Ends
+Amália Rodrigues|music|Fado singer|Sold fruit on the docks of Lisbon as a girl. Portugal mourned her for three days.|Uma Casa Portuguesa;Estranha Forma de Vida||
+Yehudi Menuhin|music|Violinist|Played Bach, Beethoven and Brahms in one evening in Berlin at 12.|Beethoven Violin Concerto~Yehudi Menuhin||
+Charles M. Schulz|stage|Cartoonist|Drew Peanuts for almost fifty years. The last strip came out the day after he died.||A Charlie Brown Christmas|Peanuts
+Walter Matthau|film|Actor|A face like an unmade bed, and nobody grumbled better.||The Odd Couple (film);Grumpy Old Men (film)|
+Jack Lemmon|film|Actor|Won one Oscar for a comedy and one for a drama, and could do both in the same scene.||Some Like It Hot;The Apartment|
+Alec Guinness|film|Actor|Played eight members of one family in a single film.||The Bridge on the River Kwai;Kind Hearts and Coronets|
+Hedy Lamarr|film|Actress and inventor|Patented a way to guide torpedoes that is related to today's Wi-Fi.||Algiers (1938 film);Bombshell: The Hedy Lamarr Story|
+Tito Puente|music|Percussionist and bandleader|Wrote Oye Como Va.|Oye Como Va;Ran Kan Kan|The Mambo Kings|
+Kirsty MacColl|music|Singer and songwriter|The other half of Fairytale of New York. Died saving her son.|Fairytale of New York~The Pogues & Kirsty MacColl;They Don't Know;Days||
+Edward Gorey|stage|Artist and writer|Went to every performance of the New York City Ballet for 25 years.||yt:Edward Gorey Mystery intro|The Gashlycrumb Tinies
+Emil Zátopek|sport|Runner|Won the Olympic marathon in 1952. It was the first marathon he ever ran.||yt:Emil Zatopek 1952 Helsinki|
+John Lee Hooker|music|Blues singer|Stamped his foot, played one chord and needed nothing else.|Boom Boom;Boogie Chillen';One Bourbon, One Scotch, One Beer|The Blues Brothers (film)|
+Joey Ramone|music|Singer of the Ramones|A shy, very tall boy from Queens who counted to four and started something.|Blitzkrieg Bop~Ramones;I Wanna Be Sedated~Ramones;What a Wonderful World|Rock 'n' Roll High School|
+Aaliyah|music|Singer and actress|Three albums at 22, all of them ahead of their time.|Try Again;Are You That Somebody?;Rock the Boat|Romeo Must Die|
+Chet Atkins|music|Guitarist|Played the melody, the chords and the bass with one hand.|Mister Sandman;Yakety Axe||
+Don Bradman|sport|Cricketer|Practised with a stump and a golf ball. His batting average was 99.94.||yt:Donald Bradman batting|
+Billy Wilder|film|Director|His gravestone says: I'm a writer but then nobody's perfect.||Some Like It Hot;Sunset Boulevard (film);The Apartment|
+Layne Staley|music|Singer of Alice in Chains|Two voices in harmony, and one of them was his.|Would?~Alice in Chains;Nutshell~Alice in Chains;Down in a Hole~Alice in Chains||
+Peggy Lee|music|Singer|Learned to sing softly so that a noisy crowd would be quiet.|Fever;Is That All There Is?;He's a Tramp|Lady and the Tramp|
+Dudley Moore|film|Actor and pianist|Studied the organ at Oxford and became an unlikely Hollywood star.||Arthur (1981 film);Bedazzled (1967 film)|
+Richard Harris|film|Actor|Became Dumbledore because his granddaughter threatened never to speak to him again.|MacArthur Park|Harry Potter and the Philosopher's Stone (film);This Sporting Life|
+Joe Strummer|music|Singer of The Clash|Loved campfires and thought the future was unwritten.|London Calling~The Clash;White Man in Hammersmith Palais~The Clash;Johnny Appleseed|Joe Strummer: The Future Is Unwritten|
+Chuck Jones|stage|Animator|Made a coyote chase a bird, and gave him strict rules.||What's Opera, Doc?;One Froggy Evening|
+Barry White|music|Singer|His voice dropped suddenly when he was about 14 and never came back up.|You're the First, the Last, My Everything;Can't Get Enough of Your Love, Babe||
+June Carter Cash|music|Singer and songwriter|Wrote Ring of Fire while falling in love with Johnny Cash.|Jackson~Johnny Cash & June Carter;Keep on the Sunny Side|Walk the Line|
+Celia Cruz|music|Singer|Shouted Azúcar! and the whole room woke up.|La vida es un carnaval;Quimbara;Bemba colorá||
+Elliott Smith|music|Singer and songwriter|Stood alone at the Oscars in a white suit with a guitar.|Miss Misery;Between the Bars;Say Yes|Good Will Hunting|
+Maurice Gibb|music|Musician, Bee Gees|The one in the middle who played almost everything.|How Deep Is Your Love~Bee Gees;Stayin' Alive~Bee Gees|The Bee Gees: How Can You Mend a Broken Heart|
+Robin Gibb|music|Singer, Bee Gees|The trembling voice on I Started a Joke.|I Started a Joke~Bee Gees;Massachusetts~Bee Gees;Juliet|The Bee Gees: How Can You Mend a Broken Heart|
+Peter Ustinov|film|Actor and writer|Won two Oscars and played Poirot six times.||Spartacus (film);Death on the Nile (1978 film)|
+Janet Leigh|film|Actress|Did everything she could to avoid showers after she had seen the scene.||Psycho (1960 film);Touch of Evil|
+Henri Cartier-Bresson|stage|Photographer|Blacked out the shiny parts of his camera so that nobody would notice him.||yt:Henri Cartier-Bresson decisive moment|
+Julia Child|word|Cook and writer|Was almost 50 when her first book came out.||Julie & Julia;The French Chef|Mastering the Art of French Cooking
+Anne Bancroft|film|Actress|Mrs. Robinson was only six years older than Benjamin.||The Graduate;The Miracle Worker (1962 film)|
+Richard Pryor|film|Comedian|Told the truth about himself and made it funny.||Silver Streak (film);Stir Crazy (film)|
+Arthur Miller|word|Playwright|Wrote the first act of Death of a Salesman in a day, in a cabin he had built himself.||The Crucible (1996 film);The Misfits (1961 film)|Death of a Salesman;The Crucible
+Luther Vandross|music|Singer|Sang backing vocals for David Bowie before anyone knew his name.|Never Too Much;Dance with My Father;Here and Now|Luther: Never Too Much|
+Ibrahim Ferrer|music|Singer|Was shining shoes in Havana when Buena Vista Social Club called.|Dos Gardenias;Candela~Buena Vista Social Club|Buena Vista Social Club (film)|
+Robert Moog|science|Engineer|Built theremins as a teenager and gave music a new instrument.||Moog (film)|
+Syd Barrett|music|Founder of Pink Floyd|Went home to Cambridge to paint and garden. The band wrote Shine On You Crazy Diamond for him.|See Emily Play~Pink Floyd;Astronomy Domine~Pink Floyd;Octopus||
+Robert Altman|film|Director|Let everybody talk at once.||Nashville (film);McCabe & Mrs. Miller|
+Octavia E. Butler|word|Writer|Got up at two in the morning to write before work.|||Kindred (novel);Parable of the Sower (novel)
+Ferenc Puskás|sport|Footballer|Scored 84 goals for Hungary. FIFA's prize for the most beautiful goal has his name.||yt:Puskas Hungary England 1953|
+Marcel Marceau|stage|Mime|Kept children silent with mime while leading them out of occupied France.||Resistance (2020 film);yt:Marcel Marceau Youth Maturity Old Age Death|
+Madeleine L'Engle|word|Writer|A Wrinkle in Time was rejected 26 times.||A Wrinkle in Time (2018 film)|A Wrinkle in Time
+Oscar Peterson|music|Pianist|Duke Ellington called him the Maharaja of the keyboard.|Hymn to Freedom;C Jam Blues||
+Deborah Kerr|film|Actress|Six Oscar nominations, one beach and one ballroom.||From Here to Eternity;The King and I (1956 film)|
+Isaac Hayes|music|Singer and composer|The first Black composer to win the Oscar for Best Original Song.|Theme from Shaft;Walk On By|Shaft (1971 film)|
+Miriam Makeba|music|Singer|Could not go home to South Africa for thirty years. Collapsed after singing Pata Pata.|Pata Pata;Malaika;Qongqothwane||
+Bo Diddley|music|Guitarist|Gave his name to a beat and his guitars square corners.|Bo Diddley;Who Do You Love?;Road Runner||
+Yves Saint Laurent (designer)|stage|Fashion designer|Head of Dior at 21. Put women in a tuxedo.||Yves Saint Laurent (film)|
+Eartha Kitt|music|Singer and actress|Purred, sang in many languages and was Catwoman.|Santa Baby;C'est si bon;Where Is My Man|Batman (TV series);The Emperor's New Groove|
+Edmund Hillary|sport|Mountaineer|A beekeeper from New Zealand who reached the top of the world, then built schools for the Sherpas.||The Conquest of Everest|
+Les Paul|music|Guitarist and inventor|Had his broken arm set at an angle so that he could still hold a guitar.|How High the Moon~Les Paul & Mary Ford;Vaya con Dios~Les Paul & Mary Ford||
+Farrah Fawcett|film|Actress|One red swimsuit, one smile, six million posters in a year.||Charlie's Angels;The Burning Bed|
+Merce Cunningham|stage|Choreographer|Tossed coins to decide which step came next.||yt:Merce Cunningham dance|
+Mercedes Sosa|music|Singer|The voice of those who had none, she was called in Latin America.|Gracias a la vida;Alfonsina y el mar;Todo cambia||
+Natasha Richardson|film|Actress|Won a Tony as Sally Bowles.||The Parent Trap (1998 film);Nell (film)|
+Frank McCourt|word|Teacher and writer|Taught for about thirty years and published his first book at 66.||Angela's Ashes (film)|Angela's Ashes
+Tony Curtis|film|Actor|Bernie Schwartz from the Bronx.||Some Like It Hot;The Defiant Ones|
+Lena Horne|music|Singer and actress|Her scenes were filmed so that cinemas in the South could cut them out.|Stormy Weather;The Lady Is a Tramp|Stormy Weather (1943 film);Cabin in the Sky (film)|
+Louise Bourgeois|stage|Sculptor|Made a giant spider and called it Maman, after her mother, who mended tapestries.||yt:Louise Bourgeois Maman|
+Ronnie James Dio|music|Singer|Made the sign of the horns famous. He had it from his grandmother.|Holy Diver;Rainbow in the Dark;Heaven and Hell~Black Sabbath||
+José Saramago|word|Writer|A mechanic's apprentice who became famous past sixty and won the Nobel Prize.||Blindness (2008 film)|Blindness (novel);The Double (Saramago novel)
+Benoit Mandelbrot|science|Mathematician|Asked how long the coast of Britain is and found fractals.||yt:Benoit Mandelbrot TED fractals|The Fractal Geometry of Nature
+Steve Jobs|science|Computer maker|Sat in on a calligraphy class after dropping out. That is why computers have beautiful letters.||Steve Jobs (film);yt:Steve Jobs Stanford commencement address|Steve Jobs (book)
+Clarence Clemons|music|Saxophonist, E Street Band|The Big Man. When he walked in, the door blew off in the wind.|Jungleland~Bruce Springsteen;Thunder Road~Bruce Springsteen||
+Gil Scott-Heron|music|Poet and musician|Said that the revolution would not be televised.|The Revolution Will Not Be Televised;The Bottle;Me and the Devil||
+Peter Falk|film|Actor|The raincoat was his own.||Columbo;The Princess Bride;Wings of Desire|
+Seve Ballesteros|sport|Golfer|Learned golf on the beach with one old club.||yt:Seve Ballesteros 1984 Open|
+Sócrates|sport|Footballer and doctor|Captain of Brazil, with a medical degree and a headband.||yt:Socrates Brazil 1982 goal|
+Diana Wynne Jones|word|Writer|A boy at a school asked her for a book called The Moving Castle.||Howl's Moving Castle (film)|Howl's Moving Castle (novel);Fire and Hemlock
+Etta James|music|Singer|At Last was the song at a million weddings.|At Last;I'd Rather Go Blind;Something's Got a Hold on Me|Cadillac Records|
+Levon Helm|music|Drummer and singer, The Band|Lost his voice to cancer, got it back and held concerts in his barn.|The Weight~The Band;The Night They Drove Old Dixie Down~The Band|The Last Waltz|
+Ravi Shankar|music|Sitar player|At the Concert for Bangladesh the crowd applauded his tuning.|Raga Jog;Prabhati|Raga (film)|
+Dave Brubeck|music|Pianist and composer|Take Five has five beats, and the world hummed it anyway.|Take Five;Blue Rondo à la Turk||
+Maurice Sendak|word|Writer and illustrator|The wild things are his relatives.||Where the Wild Things Are (film)|Where the Wild Things Are;In the Night Kitchen
+Adam Yauch|music|Rapper, Beastie Boys|MCA. Organised the Tibetan Freedom Concerts.|Sabotage~Beastie Boys;Intergalactic~Beastie Boys|Beastie Boys Story|
+Michael Clarke Duncan|film|Actor|Dug ditches for a gas company before he was John Coffey.||The Green Mile (film);Armageddon (1998 film)|
+Lou Reed|music|Singer and songwriter|Wrote Perfect Day, and we still argue about what it means.|Walk on the Wild Side;Perfect Day;Pale Blue Eyes~The Velvet Underground|Berlin: Live at St. Ann's Warehouse|
+Peter O'Toole|film|Actor|Eight Oscar nominations and one honorary statue.||Lawrence of Arabia (film);The Lion in Winter (1968 film)|
+James Gandolfini|film|Actor|Managed a nightclub before he was Tony Soprano, and hardly ever gave interviews.||The Sopranos;Enough Said|
+Roger Ebert|word|Film critic|Lost his voice and wrote more than ever.||Life Itself (2014 film)|
+Ray Harryhausen|stage|Animator|Moved seven skeletons by hand, a frame at a time, for four months.||Clash of the Titans (1981 film);The 7th Voyage of Sinbad|
+Doris Lessing|word|Writer|Came home with her shopping to find reporters at the door. Oh Christ, she said. It was the Nobel Prize.|||The Golden Notebook;The Grass Is Singing
+Chinua Achebe|word|Writer|Nelson Mandela said that in his company the prison walls fell down.|||Things Fall Apart;No Longer at Ease
+Seamus Heaney|word|Poet|Sent his wife a last message in Latin: don't be afraid.||yt:Seamus Heaney reads Digging|Death of a Naturalist;North (poetry collection)
+JJ Cale|music|Singer and songwriter|Wrote After Midnight and Cocaine and stayed away from fame.|After Midnight;Call Me the Breeze;Magnolia||
+Shirley Temple|film|Actress|The most popular star in America before she was ten.|On the Good Ship Lollipop|Bright Eyes (1934 film);Heidi (1937 film)|
+Lauren Bacall|film|Actress|Kept her chin down to stop it trembling, and it became The Look.||To Have and Have Not (film);The Big Sleep (1946 film)|
+Harold Ramis|film|Director and actor|Egon in Ghostbusters. Made us live one day over and over.||Groundhog Day (film);Ghostbusters|
+Pete Seeger|music|Singer and songwriter|His banjo said that it surrounds hate and forces it to surrender.|Where Have All the Flowers Gone?;Turn! Turn! Turn!;If I Had a Hammer|Pete Seeger: The Power of Song|
+Paco de Lucía|music|Guitarist|Practised for hours a day as a boy and took flamenco everywhere.|Entre dos aguas;Río Ancho~Paco de Lucía & Al Di Meola||
+Joe Cocker|music|Singer|A gas fitter from Sheffield who took a Beatles song and shook it.|With a Little Help from My Friends;You Are So Beautiful;Unchain My Heart|Woodstock (film)|
+H. R. Giger|stage|Artist|Drew his nightmares to be rid of them. One became the Alien.||Alien (film);Dark Star: H. R. Giger's World|
+Eusébio|sport|Footballer|Top scorer at the 1966 World Cup with nine goals.||yt:Eusebio 1966 North Korea|
+Alfredo Di Stéfano|sport|Footballer|Scored in five European Cup finals in a row.||yt:Di Stefano 1960 European Cup final|
+Bob Hoskins|film|Actor|Got his first part by accident, waiting in a theatre bar for a friend.||Who Framed Roger Rabbit;The Long Good Friday|
+Omar Sharif|film|Actor|One of the best bridge players in the world, when he was not Doctor Zhivago.||Doctor Zhivago (film);Lawrence of Arabia (film)|
+Maureen O'Hara|film|Actress|The Queen of Technicolor, because of her red hair.||The Quiet Man;Miracle on 34th Street|
+Ben E. King|music|Singer|Stand by Me was meant for The Drifters.|Stand by Me;Spanish Harlem;Save the Last Dance for Me~The Drifters|Stand by Me (film)|
+Percy Sledge|music|Singer|Was a hospital orderly when he recorded When a Man Loves a Woman.|When a Man Loves a Woman;Take Time to Know Her||
+Lemmy|music|Singer of Motörhead|The vicar's son who played bass like a rhythm guitar.|Ace of Spades~Motörhead;Overkill~Motörhead;1916~Motörhead|Lemmy (film)|
+Yogi Berra|sport|Baseball player|Said it ain't over till it's over.||yt:Yogi Berra documentary|
+John Forbes Nash Jr.|science|Mathematician|His recommendation letter had one line: this man is a genius.||A Beautiful Mind|A Beautiful Mind (book)
+Zaha Hadid|stage|Architect|The first woman to win the Pritzker Prize on her own.||yt:Zaha Hadid documentary|
+George Martin|music|Producer|The fifth Beatle. Put a string quartet on Yesterday.|Yesterday~The Beatles;Eleanor Rigby~The Beatles;A Day in the Life~The Beatles|A Hard Day's Night (film)|
+Merle Haggard|music|Singer and songwriter|Was in the audience when Johnny Cash played San Quentin. He was a prisoner.|Mama Tried;Silver Wings;Sing Me Back Home||
+Anton Yelchin|film|Actor|Born in Leningrad to two figure skaters, and grew up to be Chekov.||Star Trek (2009 film);Like Crazy;Love, Antosha|
+Garry Marshall|film|Director|Gave us Happy Days and Pretty Woman.||Pretty Woman;Happy Days|
+Abbas Kiarostami|film|Director|Put a camera in a car and let people talk.||Taste of Cherry;Close-Up (1990 film)|
+Sharon Jones|music|Singer|A prison guard who released her first album at 40.|100 Days, 100 Nights;Stranger to My Happiness|Miss Sharon Jones!|
+Bud Spencer|film|Actor|An Olympic swimmer who became the kindest puncher in Italian cinema.||They Call Me Trinity;Watch Out, We're Mad!|
+Arnold Palmer|sport|Golfer|Has a drink named after him: half iced tea, half lemonade.||yt:Arnold Palmer documentary|
+John Glenn|science|Astronaut|The first American to orbit the Earth, and he went back up at 77.||The Right Stuff (film);Hidden Figures|
+Malcolm Young|music|Guitarist of AC/DC|Stood at the back and drove the whole thing.|Back in Black~AC/DC;Highway to Hell~AC/DC;Thunderstruck~AC/DC||
+Fats Domino|music|Singer and pianist|Stayed in New Orleans all his life. Was rescued from his roof by boat after Katrina.|Blueberry Hill;Ain't That a Shame;I'm Walkin'||
+Roger Moore|film|Actor|Played James Bond seven times and said it was mostly the eyebrows.||The Spy Who Loved Me (film);Live and Let Die (film)|
+Mary Tyler Moore|film|Actress|Threw her hat in the air.||The Mary Tyler Moore Show;Ordinary People|
+John Hurt|film|Actor|Spent hours and hours in make-up to become The Elephant Man.||The Elephant Man (1980 film);Alien (film)|
+Bill Paxton|film|Actor|As a boy he saw President Kennedy on the morning of his last day, from a man's shoulders.||Twister (1996 film);Aliens (film);Apollo 13 (film)|
+Adam West|film|Actor|Batman, with a straight face.||Batman (TV series);Batman (1966 film)|
+Harry Dean Stanton|film|Actor|Waited until 58 for a leading role.||Paris, Texas (film);Lucky (2017 American film)|
+Gregg Allman|music|Singer and organist|Wrote Whipping Post at night on an ironing board cover, with burnt matches.|Midnight Rider;Melissa~The Allman Brothers Band;Whipping Post~The Allman Brothers Band||
+Jeanne Moreau|film|Actress|Orson Welles called her the greatest actress in the world.|Le tourbillon de la vie|Jules and Jim;Elevator to the Gallows|
+Maryam Mirzakhani|science|Mathematician|Drew on big sheets of paper on the floor. Her daughter thought she was painting.||yt:Maryam Mirzakhani documentary|
+Burt Reynolds|film|Actor|A football player whose knee sent him to acting class.||Smokey and the Bandit;Deliverance|
+Miloš Forman|film|Director|Lost both parents in the camps and made films about people who would not obey.||Amadeus (film);One Flew Over the Cuckoo's Nest (film)|
+Penny Marshall|film|Actress and director|The first woman to direct a film that made over a hundred million dollars.||Big (film);A League of Their Own|
+Neil Simon|word|Playwright|Once had four plays running on Broadway at the same time.||The Odd Couple (film);Barefoot in the Park (film)|The Odd Couple (play)
+Stephen Hillenburg|stage|Animator|A marine biology teacher who drew a sponge.||SpongeBob SquarePants;The SpongeBob SquarePants Movie|
+Mac Miller|music|Rapper|Taught himself piano, guitar and drums as a child.|Self Care;Good News;The Spins||
+Alan Bean|science|Astronaut and painter|Walked on the Moon, then painted it with bits of moon dust.||yt:Alan Bean painting the Moon|
+Roger Bannister|sport|Runner and doctor|Ran the first mile under four minutes, then went back to medicine.||yt:Roger Bannister four minute mile 1954|
+Doris Day|film|Actress and singer|Did not much like Que Sera, Sera, and recorded it in one take.|Que Sera, Sera;Dream a Little Dream of Me;Perhaps, Perhaps, Perhaps|Pillow Talk;Calamity Jane (1953 film)|
+Albert Finney|film|Actor|Turned down a knighthood.||Tom Jones (1963 film);Big Fish|
+Peter Mayhew|film|Actor|A hospital orderly, 2.21 metres tall. Stood up when George Lucas came in, and was Chewbacca.||Star Wars (film);The Empire Strikes Back|
+Mary Oliver|word|Poet|Hid pencils in the trees so that she would always have one.||yt:Mary Oliver Wild Geese|American Primitive
+Mark Hollis|music|Singer of Talk Talk|Made his music quieter and quieter until he stopped.|Life's What You Make It~Talk Talk;It's My Life~Talk Talk;New Grass~Talk Talk||
+Keith Flint|music|Singer of The Prodigy|A firestarter on stage who kept a village pub.|Firestarter~The Prodigy;Breathe~The Prodigy||
+I. M. Pei|stage|Architect|Paris hated his glass pyramid, for a while.||yt:I. M. Pei Louvre pyramid|
+Bruno Ganz|film|Actor|An angel who listens to the thoughts of Berlin.||Wings of Desire;Bread and Tulips|
+João Gilberto|music|Singer and guitarist|Practised in a bathroom until bossa nova came out.|Chega de Saudade;The Girl from Ipanema~Stan Getz & João Gilberto;Wave||
+Marie Fredriksson|music|Singer of Roxette|Went back on stage years after a brain tumour and sang.|It Must Have Been Love~Roxette;Listen to Your Heart~Roxette;Spending My Time~Roxette||
+Caroll Spinney|stage|Puppeteer|Was Big Bird and Oscar the Grouch for nearly fifty years.||I Am Big Bird: The Caroll Spinney Story;Sesame Street|
+Katherine Johnson|science|Mathematician|John Glenn would not fly until she had checked the computer's numbers.||Hidden Figures|Hidden Figures (book)
+Olivia de Havilland|film|Actress|Sued her studio and won. The law is still called after her.||Gone with the Wind (film);The Heiress|
+Little Richard|music|Singer and pianist|Wrote Tutti Frutti and turned the volume up on everything.|Tutti Frutti;Long Tall Sally;Good Golly, Miss Molly|Little Richard: I Am Everything|
+John Prine|music|Singer and songwriter|A mailman who wrote songs on his route.|Angel from Montgomery;Hello in There;Sam Stone||
+Eddie Van Halen|music|Guitarist|Built his own guitar for about 130 dollars and striped it with tape.|Eruption~Van Halen;Jump~Van Halen;Panama~Van Halen||
+Bill Withers|music|Singer and songwriter|Made toilet seats for aeroplanes and kept the job until Ain't No Sunshine was a hit.|Ain't No Sunshine;Lean on Me;Lovely Day|Still Bill (film)|
+Max von Sydow|film|Actor|Played chess with Death.||The Seventh Seal;The Exorcist|
+Ian Holm|film|Actor|Bilbo, and long before that a hidden android.||The Lord of the Rings: The Fellowship of the Ring;Chariots of Fire|
+Diana Rigg|film|Actress|Emma Peel, Mrs. Bond and the Queen of Thorns.||The Avengers (TV series);On Her Majesty's Secret Service (film)|
+Neil Peart|music|Drummer and lyricist of Rush|Rode his motorcycle from concert to concert.|Tom Sawyer~Rush;Limelight~Rush;YYZ~Rush|Rush: Beyond the Lighted Stage|
+Kenny Rogers|music|Singer|Knew when to hold 'em.|The Gambler;Islands in the Stream~Kenny Rogers & Dolly Parton;Lucille||
+Vera Lynn|music|Singer|Sang for the soldiers in Burma and had a number one album at 92.|We'll Meet Again;The White Cliffs of Dover||
+Irrfan Khan|film|Actor|Could say more with his eyes than others with a page.||The Lunchbox;Life of Pi (film)|
+John Horton Conway|science|Mathematician|Invented the Game of Life and always had a game in his pocket.||yt:John Conway Game of Life|
+Charlie Watts|music|Drummer of The Rolling Stones|Drew every hotel bed he slept in on tour.|Honky Tonk Women~The Rolling Stones;Gimme Shelter~The Rolling Stones|Shine a Light (film)|
+Christopher Plummer|film|Actor|Won his Oscar at 82. Called his most famous film The Sound of Mucus.|Edelweiss|The Sound of Music (film);Beginners|
+Cloris Leachman|film|Actress|Horses neighed when somebody said her name.||Young Frankenstein;The Last Picture Show|
+Cicely Tyson|film|Actress|Turned down every part that lacked dignity, and worked until 96.||Sounder (film);The Autobiography of Miss Jane Pittman (film)|
+Michael K. Williams|film|Actor|Omar. When he whistled, the street went quiet.||The Wire;Lovecraft Country (TV series)|
+Stephen Sondheim|music|Composer and lyricist|Oscar Hammerstein lived nearby and told him his first musical was terrible, and why.|Send In the Clowns;Being Alive;Not While I'm Around|West Side Story (1961 film);Into the Woods (film)|
+Joan Didion|word|Writer|Typed out Hemingway's stories as a girl to see how the sentences worked.||Joan Didion: The Center Will Not Hold|The Year of Magical Thinking;Slouching Towards Bethlehem
+Virgil Abloh|stage|Designer|Studied engineering and architecture, and put quotation marks on everything.||yt:Virgil Abloh first Louis Vuitton show|
+Beverly Cleary|word|Writer|A librarian who wrote about ordinary children because they asked for it.||Ramona and Beezus|Beezus and Ramona;Dear Mr. Henshaw
+Helen McCrory|film|Actress|Aunt Polly, and Narcissa Malfoy.||Peaky Blinders;Harry Potter and the Half-Blood Prince (film)|
+Jean-Paul Belmondo|film|Actor|A boxer's nose, no stuntman, and Paris at his feet.||Breathless (1960 film);That Man from Rio|
+Eric Carle|word|Writer and illustrator|His caterpillar was first going to be a worm.||yt:Eric Carle The Very Hungry Caterpillar|The Very Hungry Caterpillar
+Michael Collins (astronaut)|science|Astronaut|Flew round the Moon alone while the other two walked on it.||Apollo 11 (2019 film)|Carrying the Fire
+E. O. Wilson|science|Biologist|Lost the sight in one eye as a boy, so he studied small things close up: ants.||yt:E. O. Wilson TED|The Ants
+Taylor Hawkins|music|Drummer of Foo Fighters|The widest grin behind any drum kit.|My Hero~Foo Fighters;Everlong~Foo Fighters|Foo Fighters: Back and Forth|
+Angela Lansbury|film|Actress|Did not tell the others that she thought Beauty and the Beast needed a different singer. One take.|Beauty and the Beast|Murder, She Wrote;Beauty and the Beast (1991 film)|
+Vangelis|music|Composer|Could not read music and won an Oscar.|Chariots of Fire;Blade Runner Blues;Conquest of Paradise|Blade Runner;Chariots of Fire|
+Loretta Lynn|music|Singer and songwriter|A coal miner's daughter, married at 15, who wrote what other women were thinking.|Coal Miner's Daughter;You Ain't Woman Enough|Coal Miner's Daughter (film)|
+Ronnie Spector|music|Singer of The Ronettes|Be my, be my baby.|Be My Baby~The Ronettes;Baby, I Love You~The Ronettes||
+Robbie Coltrane|film|Actor|Hagrid. Said that children fifty years from now would still be watching.||Harry Potter and the Philosopher's Stone (film);Cracker (British TV series)|
+Irene Cara|music|Singer and actress|Fame, and the feeling after it.|Fame;Flashdance... What a Feeling;Out Here on My Own|Fame (1980 film)|
+Ray Liotta|film|Actor|As far back as he could remember, he always wanted to be a gangster.||Goodfellas;Field of Dreams|
+Nichelle Nichols|film|Actress|Wanted to leave Star Trek. Martin Luther King asked her to stay.||Star Trek: The Original Series|
+Hilary Mantel|word|Writer|The first woman to win the Booker Prize twice.||Wolf Hall (TV series)|Wolf Hall;Bring Up the Bodies
+James Caan|film|Actor|Sonny Corleone.||The Godfather;Misery (film)|
+Raymond Briggs|stage|Illustrator|Said that The Snowman was about death. Everybody watches it at Christmas.||The Snowman;When the Wind Blows (1986 film)|The Snowman
+Shane Warne|sport|Cricketer|Bowled the Ball of the Century with his first ball in an Ashes Test.||yt:Shane Warne Ball of the Century|
+Bill Russell|sport|Basketball player|Eleven championships in thirteen seasons.||yt:Bill Russell Celtics|
+Monica Vitti|film|Actress|Antonioni's silent women, and then one of the funniest actresses in Italy.||L'Avventura;Red Desert (film)|
+Vivienne Westwood|stage|Fashion designer|A primary school teacher who made her own jewellery and dressed punk.||yt:Vivienne Westwood documentary|
+Harry Belafonte|music|Singer and actor|The first solo artist to sell a million copies of an album in a year.|Day-O (The Banana Boat Song);Jump in the Line;Jamaica Farewell|Carmen Jones (film)|
+Jane Birkin|music|Singer and actress|Carried a straw basket everywhere, until someone at Hermès designed her a bag.|Jane B.;Quoi;Baby Alone in Babylone|Jane by Charlotte|
+Burt Bacharach|music|Composer|Wrote tunes that sound easy and are not.|I Say a Little Prayer~Dionne Warwick;What the World Needs Now Is Love~Jackie DeShannon;Raindrops Keep Fallin' on My Head~B. J. Thomas|Butch Cassidy and the Sundance Kid|
+Astrud Gilberto|music|Singer|Had never recorded before The Girl from Ipanema.|The Girl from Ipanema~Astrud Gilberto;Água de Beber||
+Tony Bennett|music|Singer|Sang his last concerts at 95, with Alzheimer's, and remembered every word.|I Left My Heart in San Francisco;The Way You Look Tonight;Rags to Riches|The Zen of Bennett|
+Shane MacGowan|music|Singer of The Pogues|Was born on Christmas Day and wrote the Christmas song.|Fairytale of New York~The Pogues & Kirsty MacColl;A Rainy Night in Soho~The Pogues;A Pair of Brown Eyes~The Pogues|Crock of Gold: A Few Rounds with Shane MacGowan|
+Gordon Lightfoot|music|Singer and songwriter|Wrote the memorial for a ship, and changed a line when new facts were found.|If You Could Read My Mind;The Wreck of the Edmund Fitzgerald;Sundown|Gordon Lightfoot: If You Could Read My Mind|
+Jimmy Buffett|music|Singer and songwriter|Turned a lost shaker of salt into a way of life.|Margaritaville;Come Monday;Son of a Son of a Sailor||
+Michael Gambon|film|Actor|Trained as a toolmaker. Dumbledore for most of the way.||Harry Potter and the Prisoner of Azkaban (film);The Singing Detective|
+Sixto Rodriguez|music|Singer and songwriter|Worked in demolition in Detroit and did not know he was a star in South Africa.|Sugar Man;I Wonder;Crucify Your Mind|Searching for Sugar Man|
+Wayne Shorter|music|Saxophonist and composer|Loved comic books and science fiction all his life.|Footprints;Speak No Evil;Infant Eyes||
+Andre Braugher|film|Actor|Captain Holt never smiled, and that was the joke.||Brooklyn Nine-Nine;Homicide: Life on the Street|
+Tom Wilkinson|film|Actor|Danced in a job centre queue and sat at the top table in court.||The Full Monty;Michael Clayton|
+Bobby Charlton|sport|Footballer|Survived the Munich air crash and won the World Cup eight years later.||yt:Bobby Charlton goals|
+Donald Sutherland|film|Actor|Nearly 200 roles and never an Oscar nomination.||M*A*S*H (film);Don't Look Now;Ordinary People|
+Kris Kristofferson|music|Singer, songwriter and actor|Swept floors at a Nashville studio, and once landed a helicopter on Johnny Cash's lawn.|Me and Bobby McGee;Sunday Mornin' Comin' Down;Help Me Make It Through the Night|A Star Is Born (1976 film)|
+Shelley Duvall|film|Actress|Produced Faerie Tale Theatre and got everybody famous to play in it.|He Needs Me|The Shining (film);3 Women|
+Gena Rowlands|film|Actress|Mortgaged the house with John Cassavetes to make their films.||A Woman Under the Influence;The Notebook|
+Françoise Hardy|music|Singer and songwriter|Sang All the boys and girls when she was 18 and lonely.|Tous les garçons et les filles;Le Temps de l'amour;Comment te dire adieu||
+Paul Auster|word|Writer|Began a novel after a wrong number.||Smoke (film)|The New York Trilogy;Moon Palace
+Peter Higgs|science|Physicist|Predicted a particle in 1964 and waited 48 years to see it found.||Particle Fever|
+Akira Toriyama|stage|Manga artist|Made Goku's hair turn blond partly to save time on ink.||Dragon Ball (TV series)|Dragon Ball (manga);Dr. Slump
+Willie Mays|sport|Baseball player|One catch, over the shoulder, with his back to the plate.||yt:Willie Mays The Catch 1954|
+Bob Newhart|film|Comedian|An accountant who got laughs from one end of a telephone call.||The Bob Newhart Show;Elf (film)|
+Teri Garr|film|Actress|Danced in nine Elvis films before anyone learned her name.||Tootsie;Young Frankenstein|
+Seiji Ozawa|music|Conductor|A finger injury in rugby ended his piano playing, so he picked up the baton.|Symphonie fantastique~Seiji Ozawa||
+Phil Lesh|music|Bassist of Grateful Dead|Had never played the bass before he joined.|Box of Rain~Grateful Dead;Unbroken Chain~Grateful Dead||
+Quino|stage|Cartoonist|Mafalda hated soup and asked better questions than the adults.||yt:Mafalda animated|Mafalda

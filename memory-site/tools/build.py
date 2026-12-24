@@ -21,7 +21,8 @@ split=lambda s:[x.strip() for x in s.split(";") if x.strip()]
 short=lambda t:re.sub(r" \([^)]*\)$","",t)
 slug=lambda t:re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFKD",short(t)).encode("ascii","ignore").decode().lower()).strip("-")
 # Wikidata gives two dates for these; the ones used by Wikipedia:
-DATES={"Marilyn Monroe":("1926-06-01","1962-08-04"),"Gene Hackman":("1930-01-30","2025-02-18"),"Anna Pavlova":("1881-02-12","1931-01-23"),"Bonnie Tyler":("1951-06-08","2026-07-08"),"Roger Allers":("1949-06-29","2026-01-17"),"Alexander McQueen":("1969-03-17","2010-02-11")}
+DATES={"Marilyn Monroe": ["1926-06-01", "1962-08-04"], "Gene Hackman": ["1930-01-30", "2025-02-18"], "Anna Pavlova": ["1881-02-12", "1931-01-23"], "Bonnie Tyler": ["1951-06-08", "2026-07-08"], "Roger Allers": ["1949-06-29", "2026-01-17"], "Alexander McQueen": ["1969-03-17", "2010-02-11"], "Marcello Mastroianni": ["1924-09-26", "1996-12-19"], "Bessie Smith": ["1892-04-15", "1937-09-26"], "Maria Montessori": ["1870-08-31", "1952-05-06"], "Shirley Jackson": ["1916-12-14", "1965-08-08"], "Jacques Tati": ["1907-10-09", "1982-11-05"], "Michael Ende": ["1929-11-12", "1995-08-28"], "Roy Lichtenstein": ["1923-10-27", "1997-09-29"], "Tito Puente": ["1923-04-20", "2000-05-31"], "John Lee Hooker": ["1912-08-22", "2001-06-21"], "Miriam Makeba": ["1932-03-04", "2008-11-09"], "Les Paul": ["1915-06-09", "2009-08-12"], "Chinua Achebe": ["1930-11-16", "2013-03-21"], "Percy Sledge": ["1940-11-25", "2015-04-14"], "George Martin": ["1926-01-03", "2016-03-08"], "I. M. Pei": ["1917-04-26", "2019-05-16"], "Seiji Ozawa": ["1935-09-01", "2024-02-06"], "Umm Kulthum": ["1898-12-31", "1975-02-03"]}
+ABOUT={"Anne Frank":"February or March 1945"}  # the exact day is not known, so no anniversary
 YEARS={"My Left Foot":"1989"}  # wrong in Wikidata
 P={}
 for x in sparql([r[0] for r in rows],"OPTIONAL{?p wdt:P569 ?b} OPTIONAL{?p wdt:P570 ?d} OPTIONAL{?p wdt:P18 ?i} OPTIONAL{?p wdt:P345 ?m}","?b ?d ?i ?m"):P.setdefault(x["t"],[]).append(x)
@@ -40,6 +41,7 @@ for t,kind,who,about,songs,watch,read in rows:
     if t in DATES:ds=[DATES[t]]
     if len(ds)>1:print("dates",t,ds)
     i=slug(t);p=dict(id=i,name=short(t),wiki=t,imdb=c[0].get("m",""),born=ds[-1][0],died=ds[-1][1],kind=kind,who=who,about=about)
+    if t in ABOUT:p["diedAbout"]=ABOUT[t]
     if "i" in c[0]:img[i]=U.unquote(c[0]["i"].split("FilePath/")[1])
     else:print("noimage",t)
     if songs:p["listen"]=[(s.split("~")+[p["name"]])[:2] for s in split(songs)]
