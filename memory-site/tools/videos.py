@@ -1,8 +1,8 @@
-"""Finds YouTube videos for the songs in people.js: Wikidata (P1651), then checks each one with YouTube's oEmbed. -> ../public/videos.js"""
+"""Finds YouTube videos for the songs in people.js: Wikidata (P1651), then checks each one with YouTube's oEmbed. -> ../archive/videos.js"""
 import json,re,subprocess,sys,time,unicodedata,urllib.parse as U,pathlib
 from concurrent.futures import ThreadPoolExecutor
 H=pathlib.Path(__file__).parent;UA="memorial-site-build/1.0 (static site script)"
-P=[json.loads(l.strip().rstrip(",")) for l in (H.parent/"public/people.js").read_text("utf8").splitlines() if l.startswith("{")]
+P=[json.loads(l.strip().rstrip(",")) for l in (H.parent/"archive/people.js").read_text("utf8").splitlines() if l.startswith("{")]
 def N(s):
     s=unicodedata.normalize("NFKD",re.sub(r"\([^)]*\)","",s)).encode("ascii","ignore").decode().lower().replace("&","and")
     return re.sub(r"[^a-z0-9]+","",s)
@@ -40,6 +40,6 @@ out={}
 for (i,t),l in cand.items():
     for v in dict.fromkeys(l):
         if ours(i,t,v):out.setdefault(i,{})[t]=v;break
-(H.parent/"public/videos.js").write_text("// Built by tools/videos.py: song -> YouTube video.\nwindow.VIDEOS = "+json.dumps(out,ensure_ascii=False,indent=0)+";\n","utf8")
+(H.parent/"archive/videos.js").write_text("// Built by tools/videos.py: song -> YouTube video.\nwindow.VIDEOS = "+json.dumps(out,ensure_ascii=False,indent=0)+";\n","utf8")
 print("songs",len(songs),"found",sum(map(len,out.values())),"people",len(out),"of",sum("listen" in p for p in P),"codes",{c:sum(s[0]==c for s in st.values()) for c in {s[0] for s in st.values()}})
 (H/"work/vt.txt").write_text("\n".join(f"{i} | {t} | {v} | {st[v][1]['title']} | {st[v][1]['author_name']}" for i,d in out.items() for t,v in d.items()),"utf8")

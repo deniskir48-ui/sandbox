@@ -1,6 +1,6 @@
-"""Things for the walls: birthplace and signature from Wikidata -> ../public/rooms.js, signatures -> ../public/sign/<id>.png (black on clear)."""
+"""Things for the walls: birthplace and signature from Wikidata -> ../archive/rooms.js, signatures -> ../archive/sign/<id>.png (black on clear)."""
 import json,subprocess,time,re,sys,html,urllib.parse as U,pathlib,io
-H=pathlib.Path(__file__).parent;PUB=H.parent/"public";W=H/"work";S=W/"sign";S.mkdir(exist_ok=True);UA="memorial-site-build/1.0 (static site script)"
+H=pathlib.Path(__file__).parent;PUB=H.parent/"archive";W=H/"work";S=W/"sign";S.mkdir(exist_ok=True);UA="memorial-site-build/1.0 (static site script)"
 P=[json.loads(l.strip().rstrip(",")) for l in (PUB/"people.js").read_text("utf8").splitlines() if l.startswith("{")]
 F=W/"rooms.json"
 if not F.exists() or "--fresh" in sys.argv:

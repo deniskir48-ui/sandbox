@@ -1,4 +1,4 @@
-"""people.txt + Wikidata -> ../people.js (dates, IMDb ids, checked Wikipedia titles) and work/images.json.
+"""people.txt + Wikidata -> ../archive/people.js (dates, IMDb ids, checked Wikipedia titles) and work/images.json.
 Run: python3 build.py   Titles that Wikidata does not know are printed: fix them in people.txt."""
 import json,time,subprocess,re,unicodedata,urllib.parse as U,pathlib,sys
 H=pathlib.Path(__file__).parent;W=H/"work";W.mkdir(exist_ok=True)
@@ -59,8 +59,7 @@ for t,kind,who,about,songs,watch,read in rows:
             if b not in B:print("BOOK?",b)
         p["read"]=[[short(b),b] for b in split(read)]
     out.append(p)
-(H.parent/"public/people.js").write_text("// Built by tools/build.py from tools/people.txt. Edit people.txt, not this file.\nwindow.PEOPLE = [\n"+",\n".join(json.dumps(p,ensure_ascii=False) for p in out)+"\n];\n","utf8")
+(H.parent/"archive/people.js").write_text("// Built by tools/build.py from tools/people.txt. Edit people.txt, not this file.\nwindow.PEOPLE = [\n"+",\n".join(json.dumps(p,ensure_ascii=False) for p in out)+"\n];\n","utf8")
 (W/"images.json").write_text(json.dumps(img,ensure_ascii=False,indent=0),"utf8")
-(H.parent/"worker/ids.json").write_text(json.dumps([p["id"] for p in out])+"\n","utf8")
 days={p[k][5:] for p in out for k in("born","died")}
 print(len(out),"people,",len(days),"days covered")

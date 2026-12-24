@@ -84,7 +84,7 @@ def city():
         t=y/629;a,b=next((a,b) for a,b in zip(stops,stops[1:]) if t<=b[0]);k=(t-a[0])/(b[0]-a[0]);d.line((0,y,1200,y),fill=tuple(int(m+(n-m)*k) for m,n in zip(a[1],b[1])))
     d.text((600,120),"A Light Still On",font=F("YoungSerif",96),fill="#fff7e6",anchor="mm");d.text((600,205),"Every window belongs to someone we miss",font=F("Figtree",36),fill="#ffd58a",anchor="mm")
     x=0
-    for ids,w in((("george-michael","ava-gardner","david-bowie"),WALL["music"]),(("audrey-hepburn","charlie-chaplin","robin-williams"),WALL["film"]),(("j-r-r-tolkien","maya-angelou","agatha-christie"),WALL["word"])):
+    for ids,w in((("aretha-franklin","david-bowie","freddie-mercury"),WALL["music"]),(("audrey-hepburn","charlie-chaplin","robin-williams"),WALL["film"]),(("j-r-r-tolkien","maya-angelou","agatha-christie"),WALL["word"])):
         d.rectangle((x,300,x+400,630),fill=w);d.rectangle((x-4,284,x+404,306),fill="#f6f1e6")
         for q in range(x+20,x+400,36):d.ellipse((q-4,318,q+4,326),fill="#ffe9b0")
         for n,i in enumerate(ids):

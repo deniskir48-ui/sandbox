@@ -10,7 +10,7 @@ for n in range(0,len(im),120):
     (D/f"img{n//120}.js").write_text("Object.assign(window.IMG,"+json.dumps({f.stem:"data:image/jpeg;base64,"+base64.b64encode(small(f)).decode() for f in im[n:n+120]},indent=0)+");")
     tags+=f'<script src="img{n//120}.js"></script>\n'
 import random;R=random.Random(7);ids=json.loads((H/"worker/ids.json").read_text()) # made-up visitors: they never reach the real site
-demo={i:R.choice([1,1,2,2,3,4,5,7,9]) for i in R.sample(ids,190)}|{i:R.randint(11,48) for i in R.sample(ids,22)}|{"freddie-mercury":264,"david-bowie":231,"albert-einstein":88,"elvis-presley":71,"charlie-chaplin":49,"nina-simone":9,"frida-kahlo":24}
+demo={i:R.choice([1,1,2,2,3,4,5,7,9]) for i in R.sample(ids,len(ids)*3//10)}|{i:R.randint(11,48) for i in R.sample(ids,len(ids)//16)}|{"freddie-mercury":264,"david-bowie":231,"albert-einstein":88,"elvis-presley":71,"charlie-chaplin":49,"nina-simone":9,"frida-kahlo":24}
 tags+="<script>window.DEMO="+json.dumps({k:v for k,v in demo.items() if k in ids})+"</script>\n"
 sg=sorted((S/"sign").glob("*.png"));(D/"sign.js").write_text("window.SIGN="+json.dumps({f.stem:"data:image/png;base64,"+base64.b64encode(f.read_bytes()).decode() for f in sg},indent=0)+";")
 tags+='<script src="sign.js"></script>\n'

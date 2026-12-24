@@ -475,3 +475,8 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 @media(min-width:821px){.shelf .keep{flex:0 1 132px}}
 @media(max-width:520px){.shelf .keep{font-size:14px}.items .story{grid-template-columns:92px minmax(0,1fr);gap:16px}.story h3{font-size:22px}.story p{font-size:17px}}
 @media(prefers-reduced-motion:no-preference){.story{animation:pick .35s ease-out}@keyframes pick{from{transform:translateY(-10px)}}}
+
+/* A young city: fewer buildings, larger windows */
+@media(min-width:821px){.village .tower{grid-template-columns:repeat(var(--c),clamp(4px,.38vw,7px));gap:clamp(1.5px,.19vw,3px);padding-inline:clamp(1.5px,.22vw,4px)}.village .tower i{width:100%;height:clamp(6px,.55vw,10px)}}
+@media(max-width:820px){.village .tower{grid-template-columns:repeat(var(--c),7px);gap:3px}.village .tower i{width:7px;height:8px}}
+.city.village{max-width:min(100%,1700px);width:fit-content}@media(max-width:1500px){.city.village{width:auto}}

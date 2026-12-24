@@ -33,5 +33,5 @@ for turn in range(60):
 c={k:{a:meta[f][a] for a in("author","lic","src")} for k,f in im.items() if f in meta}
 for v in c.values():
     if not v["author"] or v["author"].lower().startswith("unknown"):v["author"]="Unknown author"
-(H.parent/"public/credits.js").write_text("// Portrait sources, Wikimedia Commons. Photos are cropped.\nwindow.CREDITS = "+json.dumps(c,ensure_ascii=False,indent=0)+";\n","utf8")
+(H.parent/"archive/credits.js").write_text("// Portrait sources, Wikimedia Commons. Photos are cropped.\nwindow.CREDITS = "+json.dumps(c,ensure_ascii=False,indent=0)+";\n","utf8")
 print("done",len(list(RAW.iterdir())),flush=True)

@@ -1,8 +1,8 @@
-"""work/raw/* -> ../public/img/<id>.jpg, 4:5, centred on the face. Fixes by hand go to CROPS: centre x, top y, width (shares of the photo).
+"""work/raw/* -> ../archive/img/<id>.jpg, 4:5, centred on the face. Fixes by hand go to CROPS: centre x, top y, width (shares of the photo).
 Needs: pip install pillow 'opencv-python-headless<5'"""
 import cv2,json,pathlib,numpy as np
 from PIL import Image
-H=pathlib.Path(__file__).parent;OUT=H.parent/"public/img";OUT.mkdir(exist_ok=True)
+H=pathlib.Path(__file__).parent;OUT=H.parent/"archive/img";OUT.mkdir(exist_ok=True)
 CROPS=json.loads((H/"crops.json").read_text())
 F=[cv2.CascadeClassifier(cv2.data.haarcascades+n) for n in("haarcascade_frontalface_alt2.xml","haarcascade_profileface.xml")]
 guess=[]
