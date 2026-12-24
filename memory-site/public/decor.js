@@ -110,13 +110,13 @@ function clock() { // shows the visitor's own time
   return svg(120, 150, box(56, 100, 8, 34, W3) + dot(60, 134, 11, BRASS) + dot(60, 60, 56, W1) + dot(60, 60, 48, CREAM) + seq(12, i => `<path d="M60 17v${i % 3 ? 5 : 10}" stroke="${INK}" stroke-width="${i % 3 ? 2 : 4}" transform="rotate(${i * 30} 60 60)"/>`) + `<path d="M60 62V36" stroke="${INK}" stroke-width="5" stroke-linecap="round" transform="rotate(${h * 30} 60 60)"/><path d="M60 64V25" stroke="${INK}" stroke-width="3" stroke-linecap="round" transform="rotate(${m * 6} 60 60)"/>` + dot(60, 60, 4, "#c14f3c"), "clock");
 }
 
-export function furnish(p, place, esc, era) {
+export function furnish(p, place, esc, era, cat) {
   const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p);
   const card = place ? `<div class="deco card" style="--z:${Math.max(...place.split(/[ -]/).map(w => w.length))}"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : clock();
   return {
     pane: windowPane,
     left: `<div class="hang hl">${calendar(p)}</div>`, right: `<div class="hang hr">${card}</div>`,
-    floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
+    floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}${cat}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
   };
 }
 
