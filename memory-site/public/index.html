@@ -2,52 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>A Light Left On</title>
-<meta name="claude:search" content="A memorial card catalogue of musicians, actors, writers, scientists and athletes who have died. Visitors light a candle that burns for a day, see today's anniversaries, and pick a song, film or book to remember someone by. Search, categories, visitors' words.">
-<meta name="description" content="Light a candle for someone whose work you love, then play their song, watch their film or read their book. See who is remembered today.">
-<meta property="og:title" content="A Light Left On">
-<meta property="og:description" content="Light a candle for someone whose work you love.">
+<title>A Light Still On</title>
+<meta name="claude:search" content="An illustrated evening street where every window belongs to a musician, actor, writer, artist, scientist or athlete who has died. Visitors step into a room, pull the lamp cord to leave a light on for a day, and pick a record, film or book to remember someone by. Search, sections, anniversaries, visitors' notes.">
+<meta name="description" content="An evening street where every window belongs to someone we miss. Leave a light on, then play their song, watch their film or read their book.">
+<meta property="og:title" content="A Light Still On">
+<meta property="og:description" content="Every window belongs to someone we miss. Leave a light on.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17324a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Podkova:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero">
-  <div class="wrap hero-in">
-    <div class="intro">
-      <h1>A Light Left On</h1>
-      <p>Pick someone whose work you love. Light a candle, then play their song, watch their film or read their book.</p>
-      <div class="acts">
-        <button class="btn main" id="random" type="button">Pull a card at random</button>
-        <a class="btn" href="#catalog">See all cards</a>
-      </div>
+<header class="sky">
+  <div class="wrap top">
+    <div>
+      <h1>A Light Still On</h1>
+      <p class="lead">Every window on this street belongs to someone we miss. Step in and leave a light on for them.</p>
+      <p class="count" id="count" aria-live="polite"></p>
     </div>
-    <section class="drawer" aria-labelledby="soon-h">
-      <div class="stack" id="soon"></div>
-      <div class="front"><h2 id="soon-h">Coming up</h2><i aria-hidden="true"></i></div>
-    </section>
+    <aside id="tonight" aria-label="Whose day it is"></aside>
   </div>
+  <div class="wrap bar">
+    <div class="kinds" id="kinds" role="group" aria-label="Part of the street"></div>
+    <label class="find"><span class="vh">Find a window</span><input id="q" type="search" placeholder="Name, song, film or book" autocomplete="off"></label>
+  </div>
+  <div class="street" id="street" tabindex="0" role="region" aria-label="The street"></div>
+  <div class="pave"><div class="wrap">
+    <button class="btn" type="button" data-walk="-1">Walk left</button>
+    <button class="btn" type="button" id="random">Knock on any door</button>
+    <button class="btn" type="button" data-walk="1">Walk right</button>
+  </div></div>
 </header>
 
-<main class="wrap" id="catalog">
-  <div class="tools">
-    <label class="find"><span>Find a card</span><input id="q" type="search" placeholder="Name, song, film or book" autocomplete="off"></label>
-    <div class="kinds" id="kinds" role="group" aria-label="Section"></div>
-  </div>
-  <p class="count" id="count" aria-live="polite"></p>
-  <div class="grid" id="grid"></div>
-</main>
+<main class="days"><div class="wrap">
+  <h2>Days ahead</h2>
+  <ol id="days"></ol>
+</div></main>
 
-<footer>
-  <div class="wrap">
-    <p id="how">A candle burns for 24 hours. Words from visitors are read by a person before they appear.</p>
-    <details><summary>Photo authors and licenses</summary><ul id="credits"></ul></details>
-  </div>
-</footer>
+<footer><div class="wrap">
+  <p id="how">A light stays on for 24 hours. Notes from visitors are read by a person before they appear.</p>
+  <details><summary>Photo authors and licenses</summary><ul id="credits"></ul></details>
+</div></footer>
 
-<dialog id="dlg" aria-labelledby="d-name"><div id="card"></div></dialog>
+<dialog id="dlg" aria-labelledby="d-name"><div id="room"></div></dialog>
 
 <script src="people.js"></script>
 <script src="credits.js"></script>

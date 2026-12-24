@@ -2,8 +2,8 @@ import { check, MAX } from "./filter.js";
 
 const $ = id => document.getElementById(id);
 const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG;
-const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many candles burn
-const KINDS = { all: "All", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport", recent: "Lost recently" };
+const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many lights are on
+const KINDS = { all: "Whole street", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport", recent: "Lost recently" };
 const RECENT = new Date().getFullYear() - 1; // this year and last year
 const MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -33,10 +33,6 @@ async function light(id) {
   if (online) try { lights[id] = (await call("lights", { person: id })).n; refresh(id); } catch {}
 }
 
-const candle = `<svg class="cn" viewBox="0 0 22 34" aria-hidden="true"><rect class="wax" x="6" y="18" width="10" height="15" rx="1"/><path class="wick" d="M11 18v-4"/><g class="fl"><g class="in"><path fill="#ff9d1e" d="M11 0c1 5 5.500 7 5.500 11.200A5.500 5.500 0 0 1 11 16.500a5.500 5.500 0 0 1-5.500-5.300C5.500 7 10 5 11 0Z"/><path fill="#fff1b8" d="M11 7c.6 2.500 2.600 3.500 2.600 5.700a2.600 2.600 0 0 1-5.200 0C8.400 10.500 10.400 9.500 11 7Z"/></g></g></svg>`;
-const countText = id => (lights[id] || 0) >= SHOW_FROM ? `${lights[id].toLocaleString("en")} lit today` : "";
-const lightLabel = id => litUntil(id) ? "Your candle is lit" : "Light a candle";
-const lightBtn = id => `<button class="light" type="button" data-light="${id}" aria-pressed="${!!litUntil(id)}">${candle}<span><span class="lb">${lightLabel(id)}</span><small class="n">${countText(id)}</small></span></button>`;
 const photo = (p, alt = "") => C[p.id] ? `<img src="${IMG?.[p.id] || `img/${p.id}.jpg`}" alt="${alt}" width="400" height="500" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(p.name.split(" ").map(w => w[0]).join(""))}</span>`;
 
 /* Links go only to YouTube, IMDb and Wikipedia */
@@ -62,107 +58,162 @@ function upcoming() {
     return { p, type, date: `${MON[m - 1]} ${d}`, left: Math.round((t - today) / DAY), n: year - y };
   })).sort((a, b) => a.left - b.left);
 }
-function drawSoon() {
-  const list = upcoming().slice(0, 4), n = new Date(), serial = Math.floor(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / DAY);
-  const when = l => l === 0 ? "today" : l === 1 ? "tomorrow" : `in ${l} days`;
-  const what = e => !e.n ? "Died today" : `${e.type === "born" ? "Born" : "Died"} ${e.n} year${e.n === 1 ? "" : "s"} ago`;
-  const [f, ...rest] = list, all = ways(f.p).filter(x => x[0] !== "Learn").flatMap(x => x[1]), pick = all[serial % all.length];
-  $("soon-h").textContent = f.left === 0 ? `Today, ${f.date}` : "Coming up";
-  $("soon").innerHTML = rest.reverse().map(e => `<button class="slip" type="button" data-open="${e.p.id}"><span class="name">${esc(e.p.name)}</span><b>${e.date}</b><small>${what(e)}</small><small>${when(e.left)}</small></button>`).join("")
-    + `<div class="slip top"><button type="button" data-open="${f.p.id}">${photo(f.p)}<span><span class="name">${esc(f.p.name)}</span><b>${f.date}, ${when(f.left)}</b><small>${what(f)}</small></span></button>`
-    + (pick ? `<p>For tonight: ${pick.v.toLowerCase()} <a href="${esc(pick.links[0][1])}" target="_blank" rel="noopener">${esc(pick.t)}</a></p>` : "") + `</div>`;
+const when = l => l === 0 ? "today" : l === 1 ? "tomorrow" : `in ${l} days`;
+const what = e => !e.n ? "Died today" : `${e.type === "born" ? "Born" : "Died"} ${e.n} year${e.n === 1 ? "" : "s"} ago`;
+const soon = upcoming(), WEEK = new Set(soon.filter(e => e.left <= 3 || e.left >= 362).map(e => e.p.id));
+const isLit = id => litUntil(id) || lights[id] > 0 || WEEK.has(id); // around their own day the window is lit by itself
+function drawDays() {
+  const f = soon[0];
+  $("tonight").innerHTML = `<button type="button" data-open="${f.p.id}">${photo(f.p)}<div><b>${esc(f.p.name)}</b><span>${f.date}, ${when(f.left)}. ${what(f)}.</span></div></button>`;
+  $("days").innerHTML = soon.slice(1, 13).map(e => { const [m, d] = e.date.split(" "); return `<li><button type="button" data-open="${e.p.id}"><time>${d}<small>${m.slice(0, 3)}</small></time><b>${esc(e.p.name)}</b><span>${what(e)}</span></button></li>`; }).join("");
 }
 
-/* Catalogue */
+/* The street: houses of up to 15 windows, sorted by surname within a section */
 let kind = "all";
-const last = p => norm(p.name.split(" ").pop());
-const sorted = [...P].sort((a, b) => last(a).localeCompare(last(b)) || a.name.localeCompare(b.name));
+const WALLS = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37", "#5a3b57", "#3d6070"];
+const surname = p => p.name.split(" ").pop(), key = p => norm(surname(p));
+const sorted = [...P].sort((a, b) => key(a).localeCompare(key(b)) || a.name.localeCompare(b.name));
 const hay = new Map(P.map(p => [p.id, norm([p.name, p.who, ...["listen", "watch", "read"].flatMap(k => (p[k] || []).map(x => k === "listen" ? x.join(" ") : x[0]))].join(" "))]));
+const wallOf = new Map();
 $("kinds").innerHTML = Object.entries(KINDS).map(([k, v]) => `<button type="button" data-kind="${k}" aria-pressed="${k === kind}">${v}</button>`).join("");
-function drawGrid() {
-  const words = norm($("q").value).split(/\s+/).filter(Boolean);
-  const list = sorted.filter(p => (kind === "all" || p.kind === kind || kind === "recent" && p.died >= `${RECENT}`) && words.every(w => hay.get(p.id).includes(w)));
-  if (kind === "recent") list.sort((a, b) => b.died.localeCompare(a.died));
-  $("count").textContent = `${list.length} card${list.length === 1 ? "" : "s"}`;
-  $("grid").innerHTML = list.map(p => `<article class="c ${litUntil(p.id) ? "lit" : ""}" data-card="${p.id}">
-    <button class="open" type="button" data-open="${p.id}">${photo(p)}<span class="name">${esc(p.name)}</span><span class="yrs">${years(p)}</span></button>${lightBtn(p.id)}</article>`).join("")
-    || `<p class="empty">No card matches yet. Check the spelling or choose "All".</p>`;
+const pane = p => `<button class="win ${isLit(p.id) ? "lit" : ""}" type="button" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}</span></button>`;
+let n = 0;
+function houses(list, title) {
+  const count = Math.ceil(list.length / 15), size = Math.ceil(list.length / count / 3) * 3 || 3, out = [];
+  for (let i = 0; i < list.length; i += size) {
+    const part = list.slice(i, i + size), w = WALLS[n % WALLS.length], a = surname(part[0]), z = surname(part.at(-1));
+    part.forEach(p => wallOf.set(p.id, w));
+    const wide = part.length > 6;
+    out.push(`<section class="house" style="--w:${w}" aria-label="${esc(title)}, ${esc(a)} to ${esc(z)}">${n % 4 === 1 ? "" : `<div class="stackc"></div>`}<div class="roof r${n % 4}"></div><div class="rows">${part.map(pane).join("")}</div><div class="shop">${`<b>${esc(title)}${wide && title !== "Lost recently" ? `<small>${esc(a)} to ${esc(z)}</small>` : ""}</b>`}<u></u></div></section>${n % 2 ? `<div class="post"></div>` : ""}`);
+    n++;
+  }
+  return out.join("");
+}
+function drawStreet() {
+  const words = norm($("q").value).split(/\s+/).filter(Boolean); n = 0;
+  const ok = p => words.every(w => hay.get(p.id).includes(w));
+  let html;
+  if (words.length) html = houses(sorted.filter(ok), "Found");
+  else if (kind === "recent") html = houses(sorted.filter(p => p.died >= `${RECENT}`).sort((a, b) => b.died.localeCompare(a.died)), KINDS.recent);
+  else html = Object.keys(KINDS).filter(k => k !== "all" && k !== "recent" && (kind === "all" || k === kind)).map(k => houses(sorted.filter(p => p.kind === k), KINDS[k])).join("");
+  $("street").innerHTML = html || `<p class="none">No window here yet. Check the spelling, or try a song or a film.</p>`;
+  $("street").scrollLeft = 0;
+}
+function drawCount() {
+  const c = P.filter(p => isLit(p.id)).length;
+  $("count").textContent = c ? `${c} of ${P.length} windows ${c === 1 ? "is" : "are"} lit right now.` : `All ${P.length} windows are dark right now. Yours can be the first.`;
 }
 
-/* Open card */
-const untilText = id => { const t = litUntil(id); if (!t) return "It will burn for 24 hours."; const d = new Date(t); return `Burns until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" })}, ${MON[d.getMonth()]} ${d.getDate()}.`; };
-let current = null;
-function openCard(id) {
+/* The room */
+const OBJ = {
+  Listen: ["Records", `<svg viewBox="0 0 128 100"><rect x="6" y="54" width="116" height="40" rx="4" fill="#7d4a2c"/><rect x="6" y="54" width="116" height="8" fill="#a3683f"/><ellipse cx="54" cy="52" rx="42" ry="13" fill="#17171c"/><ellipse cx="54" cy="52" rx="27" ry="8" fill="none" stroke="#3d3d47"/><ellipse cx="54" cy="52" rx="12" ry="4" fill="#d9573f"/><path d="M108 34v16L78 56" fill="none" stroke="#d8d3c8" stroke-width="4" stroke-linejoin="round"/><circle cx="108" cy="34" r="6" fill="#d8d3c8"/><circle cx="100" cy="78" r="5" fill="#e8c98e"/><circle cx="84" cy="78" r="5" fill="#e8c98e"/></svg>`],
+  Watch: ["Television", `<svg viewBox="0 0 128 100"><path d="M46 4l18 20L88 2" fill="none" stroke="#2b2b30" stroke-width="3"/><rect x="8" y="22" width="112" height="68" rx="9" fill="#b5532f"/><rect x="16" y="30" width="72" height="52" rx="10" fill="#1d2a33"/><rect x="20" y="34" width="64" height="44" rx="8" fill="#9cc4c0"/><path d="M28 74l22-36h12L38 74z" fill="#c9e3de"/><circle cx="104" cy="42" r="7" fill="#f0d9ae"/><circle cx="104" cy="60" r="5" fill="#f0d9ae"/><path d="M97 74h14M97 79h14" stroke="#7d3218" stroke-width="2"/><path d="M26 90l-4 6M102 90l4 6" stroke="#2b2b30" stroke-width="5"/></svg>`],
+  Read: ["Books", `<svg viewBox="0 0 128 100"><rect x="14" y="26" width="18" height="70" fill="#2f5a52"/><rect x="32" y="14" width="22" height="82" fill="#c14f3c"/><rect x="54" y="32" width="14" height="64" fill="#e0b04f"/><rect x="68" y="20" width="18" height="76" fill="#3c5478"/><path d="M88 28l16-4 14 70-16 3z" fill="#7a4a6a"/><path d="M36 26h14M36 31h14M72 32h10M17 38h12M57 44h8M57 48h8" stroke="#fff7e6" stroke-width="2.500"/></svg>`],
+  Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
+};
+const lampSvg = `<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M100 0v84" stroke="#2b2320" stroke-width="4"/><circle class="bulb" cx="100" cy="142" r="17"/><path class="shade" d="M82 84h36l44 54H38z"/><path d="M38 138h124" stroke="#8e3526" stroke-width="5"/><g class="pull"><path d="M128 140v48" stroke="#d9c9a4" stroke-width="2.500" stroke-dasharray="4 3"/><circle cx="128" cy="194" r="7" fill="#e8c98e"/></g></svg>`;
+const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" })}, ${MON[d.getMonth()]} ${d.getDate()}.`; };
+function tellText(id) {
+  const c = lights[id] || 0;
+  if (litUntil(id)) return c >= SHOW_FROM ? `Your light is on, one of ${c.toLocaleString("en")} today.` : "Your light is on.";
+  if (c >= SHOW_FROM) return `${c.toLocaleString("en")} people left a light on today.`;
+  if (c) return "Someone left a light on today.";
+  return WEEK.has(id) ? "It is their week, so we keep this window lit." : "";
+}
+let current = null, thing = null;
+function openRoom(id) {
   const p = byId.get(id); if (!p) return;
   current = id;
-  const draft = store.get("drafts")[id] || "";
-  $("card").innerHTML = `<div class="bar"><button type="button" data-copy>Copy link</button><button type="button" data-close>Close</button></div><div class="d">
-    <div class="side ${litUntil(id) ? "lit" : ""}" data-card="${id}">${photo(p, esc(p.name))}${lightBtn(id)}<p class="until">${untilText(id)}</p></div>
-    <div class="body"><h2 id="d-name">${esc(p.name)}</h2>
-      <p class="meta">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}</p>
-      <p class="about">${esc(p.about)}</p>
-      <div class="how"><h3>Ways to remember</h3><button type="button" data-pick>Choose for me</button></div>
-      ${ways(p).map(([title, items]) => `<section class="way"><h4>${title}</h4><ul>${items.map(x => `<li><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${n}">${n}</a>`).join("")}</div></li>`).join("")}</ul></section>`).join("")}
-      <section class="words"><h3>Words from visitors</h3><div id="words"></div>
-        <form id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(draft)}</textarea>
-        <label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Send</button><p id="said" role="status"></p></form></section>
-    </div></div>`;
+  const w = ways(p); thing = w[0][0];
+  $("room").innerHTML = `<div class="room" style="--w:${wallOf.get(id) || WALLS[P.indexOf(p) % WALLS.length]}">
+    <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
+    <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
+      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>
+    <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}</p><p class="about">${esc(p.about)}</p>
+      <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}</div>
+      <ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
+    <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section></div>`;
+  drawThing(); refresh(id);
   if (!$("dlg").open) $("dlg").showModal();
   $("dlg").scrollTop = 0;
   drawWords(id);
+}
+function drawThing(pick = -1) {
+  document.querySelectorAll("[data-thing]").forEach(b => b.setAttribute("aria-pressed", b.dataset.thing === thing));
+  $("items").innerHTML = ways(byId.get(current)).find(x => x[0] === thing)[1].map((x, i) => `<li class="${i === pick ? "pick" : ""}"><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("")}</div></li>`).join("");
 }
 async function drawWords(id) {
   let list = [];
   if (online) try { list = await call("words?person=" + id); } catch {} else list = store.get("words")[id] || [];
   if (current !== id) return;
-  $("words").innerHTML = list.map(w => `<blockquote><p>${esc(w.text)}</p>${w.name ? `<footer>${esc(w.name)}</footer>` : ""}</blockquote>`).join("") || `<p class="none">No one has written yet. You can be the first.</p>`;
+  $("words").innerHTML = list.map(w => `<blockquote class="note">${esc(w.text)}${w.name ? `<cite>${esc(w.name)}</cite>` : ""}</blockquote>`).join("");
 }
 async function say() {
   const id = current, text = $("note").value.trim(), name = $("who").value.trim(), btn = $("say").querySelector("button"), out = m => { if (current === id) $("said").textContent = m; };
   const why = check(text, name); if (why) return out(why);
   btn.disabled = true;
   try {
-    if (online) { await call("words", { person: id, text, name }); out("Thank you. A person will read it, then it will appear here."); }
-    else { const w = store.get("words"); (w[id] ||= []).unshift({ text, name, at: Date.now() }); store.set("words", w); drawWords(id); out("Saved in this browser. Only you can see it."); }
+    if (online) { await call("words", { person: id, text, name }); out("Thank you. A person will read it, then it goes on the wall."); }
+    else { const w = store.get("words"); (w[id] ||= []).unshift({ text, name, at: Date.now() }); store.set("words", w); drawWords(id); out("Pinned in this browser. Only you can see it."); }
     const d = store.get("drafts"); delete d[id]; store.set("drafts", d); if (current === id) $("note").value = "";
   } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); }
   btn.disabled = false;
 }
 function refresh(id) {
-  document.querySelectorAll(`[data-card="${id}"]`).forEach(el => {
-    el.classList.toggle("lit", !!litUntil(id));
-    const b = el.querySelector(".light");
-    b.setAttribute("aria-pressed", !!litUntil(id));
-    b.querySelector(".lb").textContent = lightLabel(id);
-    b.querySelector(".n").textContent = countText(id);
-    const u = el.querySelector(".until"); if (u) u.textContent = untilText(id);
-  });
+  document.querySelectorAll(`[data-win="${id}"]`).forEach(el => el.classList.toggle("lit", !!isLit(id)));
+  drawCount();
+  if (current !== id) return;
+  const r = $("room").firstElementChild;
+  r.classList.toggle("on", !!litUntil(id)); // the room itself waits for your hand
+  r.querySelector(".tell").textContent = tellText(id);
+  r.querySelector(".until").textContent = untilText(id);
+  r.querySelector(".pullme").hidden = !!litUntil(id);
 }
-const go = id => { if (location.hash === "#" + id) openCard(id); else location.hash = id; };
-function route() { const id = location.hash.slice(1); if (byId.has(id)) openCard(id); else if ($("dlg").open) $("dlg").close(); }
+function click() { // the sound of a lamp switch
+  try {
+    const c = new AudioContext(), b = c.createBuffer(1, 1200, c.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < 1200; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / 90) * .35;
+    const s = c.createBufferSource(); s.buffer = b; s.connect(c.destination); s.start(); s.onended = () => c.close();
+  } catch {}
+}
+function pull(id) {
+  if (litUntil(id)) return;
+  const l = $("room").querySelector(".lamp"); l.classList.add("tug"); click();
+  setTimeout(() => { l.classList.remove("tug"); light(id); }, 180);
+}
+const face = w => { const s = $("street"); s.scrollLeft += w.getBoundingClientRect().left - s.clientWidth / 2 + 50; };
+const go = id => { if (location.hash === "#" + id) openRoom(id); else location.hash = id; };
+function route() { const id = location.hash.slice(1); if (byId.has(id)) openRoom(id); else if ($("dlg").open) $("dlg").close(); }
+const still = matchMedia("(prefers-reduced-motion:reduce)");
+const walk = d => $("street").scrollBy({ left: d * $("street").clientWidth * .8, behavior: still.matches ? "auto" : "smooth" });
 
 document.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   const d = b.dataset;
   if (d.open) go(d.open);
-  else if (d.light) { if (!litUntil(d.light)) light(d.light); }
-  else if (d.kind) { kind = d.kind; $("kinds").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.kind === kind)); drawGrid(); }
+  else if (d.light) pull(d.light);
+  else if (d.walk) walk(+d.walk);
+  else if (d.thing) { thing = d.thing; drawThing(); }
+  else if (d.kind) { kind = d.kind; $("q").value = ""; $("kinds").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x.dataset.kind === kind)); drawStreet(); }
   else if (b.id === "random") go(P[Math.floor(Math.random() * P.length)].id);
   else if ("close" in d) $("dlg").close();
   else if ("pick" in d) {
-    const old = $("card").querySelector(".pick"), next = [...$("card").querySelectorAll(".way li")].filter(x => x !== old), li = next[Math.floor(Math.random() * next.length)];
-    if (!li) return;
-    old?.classList.remove("pick"); li.classList.add("pick"); li.scrollIntoView({ block: "nearest" });
-    li.querySelector("a").focus({ preventScroll: true });
+    const all = ways(byId.get(current)).filter(x => x[0] !== "Learn").flatMap(([k, l]) => l.map((_, i) => [k, i])), now = [...$("items").children].findIndex(x => x.className);
+    const next = all.filter(([k, i]) => k !== thing || i !== now), [k, i] = (next.length ? next : all.length ? all : [["Learn", 0]])[Math.floor(Math.random() * (next.length || 1))];
+    thing = k; drawThing(i);
   }
   else if ("copy" in d) navigator.clipboard?.writeText(location.href).then(() => b.textContent = "Link copied", () => b.textContent = "Copy it from the address bar");
 });
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
-$("dlg").addEventListener("click", e => { if (e.target === $("dlg")) $("dlg").close(); });
-$("dlg").addEventListener("close", () => { if (location.hash === "#" + current) history.replaceState(null, "", location.pathname + location.search); current = null; });
+$("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
+$("dlg").addEventListener("close", () => {
+  const id = current, w = document.querySelector(`#street [data-win="${id}"]`); current = null;
+  if (location.hash === "#" + id) history.replaceState(null, "", location.pathname + location.search);
+  if (w) { face(w); w.focus({ preventScroll: true }); }
+});
 document.addEventListener("input", e => {
-  if (e.target.id === "q") drawGrid();
-  if (e.target.id === "note" && current) { const n = store.get("drafts"); n[current] = e.target.value; store.set("drafts", n); }
+  if (e.target.id === "q") drawStreet();
+  if (e.target.id === "note" && current) { const d = store.get("drafts"); d[current] = e.target.value; store.set("drafts", d); }
 });
 addEventListener("hashchange", route);
 
@@ -171,8 +222,9 @@ async function sync() {
   P.forEach(p => refresh(p.id));
 }
 $("credits").innerHTML = sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
-drawSoon(); drawGrid();
+drawDays(); drawStreet(); drawCount();
+face(document.querySelector(`[data-win="${soon[0].p.id}"]`)); // arrive at a lit window
 if (!window.PREVIEW) await sync();
-if (!online) $("how").textContent = "This is a preview: candles and words are kept only in your browser.";
+if (!online) $("how").textContent = "This is a preview: lights and notes are kept only in your browser.";
 route();
 setInterval(() => { if (online && !document.hidden) sync(); else P.forEach(p => refresh(p.id)); }, 60000);

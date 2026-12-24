@@ -1,6 +1,6 @@
-# A Light Left On
+# A Light Still On
 
-Сайт памяти: карточки, огонёк на сутки, дни памяти, слова посетителей. Интерфейс на английском.
+Сайт памяти: вечерняя улица, у каждого человека своё окно. Свет в комнате горит сутки, есть дни памяти и записки посетителей. Интерфейс на английском.
 Ссылки ведут только на YouTube, IMDb и Wikipedia.
 
 - `public/` сам сайт, `public/admin.html` проверка записей
@@ -23,14 +23,14 @@ cd tools && python3 build.py && python3 images.py && python3 crop.py
 Нужен файл `.dev.vars` со строками `VISITOR_SALT=...` и `ADMIN_TOKEN=...`.
 
 ```bash
-npx wrangler d1 execute a-light-left-on --local --file schema.sql
+npx wrangler d1 execute a-light-still-on --local --file schema.sql
 npx wrangler dev
 ```
 
 ## Выложить
 
-1. `npx wrangler d1 create a-light-left-on`, полученный id вписать в `wrangler.jsonc`
-2. `npx wrangler d1 execute a-light-left-on --remote --file schema.sql`
+1. `npx wrangler d1 create a-light-still-on`, полученный id вписать в `wrangler.jsonc`
+2. `npx wrangler d1 execute a-light-still-on --remote --file schema.sql`
 3. `npx wrangler deploy`
 4. `npx wrangler secret put VISITOR_SALT` (длинная случайная строка) и `npx wrangler secret put ADMIN_TOKEN` (пароль для `/admin`)
 
