@@ -205,8 +205,8 @@ charlie-parker
 buddy-holly
 rudolf-nureyev
 john-coltrane
-michael-ende
-akira-toriyama
+shel-silverstein
+david-hockney
 mark-rothko
 hank-williams
 margot-fonteyn
@@ -409,7 +409,6 @@ robbie-coltrane
 kris-kristofferson
 gena-rowlands
 bob-newhart
-david-hockney
 glenn-miller
 janet-leigh
 albert-finney
@@ -601,7 +600,6 @@ merle-haggard
 lalo-schifrin
 howlin-wolf
 roy-rogers
-shel-silverstein
 luther-vandross
 willie-mays
 anthony-head
@@ -676,3 +674,5 @@ roger-allers
 sam-moore
 townes-van-zandt
 duncan-sheik
+michael-ende
+akira-toriyama
