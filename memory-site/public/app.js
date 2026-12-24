@@ -35,9 +35,11 @@ async function call(path, data) {
   if (!r.ok) throw Object.assign(new Error(j.error), { said: true });
   return j;
 }
-async function light(id) {
-  const l = store.get("lights"); l[id] = Date.now(); store.set("lights", l); refresh(id);
-  if (online) try { lights[id] = (await call("lights", { person: id })).n; refresh(id); } catch {}
+let sent = Promise.resolve(); // one request at a time, so quick pulls arrive in order
+function light(id, on) {
+  const l = store.get("lights"); if (on) l[id] = Date.now(); else { delete l[id]; if (lights[id]) lights[id]--; }
+  store.set("lights", l); refresh(id);
+  if (online) sent = sent.then(async () => { try { lights[id] = (await call("lights", { person: id, on })).n; refresh(id); drawCount(); } catch {} });
 }
 
 const photo = (p, alt = "") => C[p.id] ? `<img src="${IMG?.[p.id] || `${HASH ? "" : "/"}img/${p.id}.jpg`}" alt="${alt}" width="400" height="500" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(p.name.split(" ").map(w => w[0]).join(""))}</span>`;
@@ -219,12 +221,12 @@ function refresh(id) {
   document.querySelectorAll(`[data-win="${id}"]`).forEach(el => { el.classList.toggle("lit", !!isLit(id)); el.dataset.glow = glow(id); });
   if (current !== id) return;
   const r = $("room").firstElementChild;
-  const mine = !!litUntil(id), on = mine && !r.dataset.off, was = r.classList.contains("on"); // the room itself waits for your hand
+  const on = !!litUntil(id), was = r.classList.contains("on"); // the room itself waits for your hand
   r.classList.toggle("lit", on && (was ? r.classList.contains("lit") : !!r.dataset.seen)); r.dataset.seen = 1; // the light spreads only from your own pull
   r.classList.toggle("on", on);
-  r.querySelector(".lamp").setAttribute("aria-label", on ? "Pull the cord to turn the lamp off" : "Pull the cord to turn the lamp on");
-  r.querySelector(".tell").textContent = mine && !on ? "The lamp is off." : tellText(id);
-  r.querySelector(".until").textContent = mine && !on ? untilText(id).replace("It stays on", "Your light stays in the window") : untilText(id);
+  r.querySelector(".lamp").setAttribute("aria-label", on ? "Pull the cord to put your light out" : "Pull the cord to leave a light on");
+  r.querySelector(".tell").textContent = tellText(id);
+  r.querySelector(".until").textContent = untilText(id);
   r.querySelector(".pullme").hidden = !!litUntil(id);
 }
 function click() { // the sound of a lamp switch
@@ -237,9 +239,7 @@ function click() { // the sound of a lamp switch
 function pull(id) {
   const l = $("room").querySelector(".lamp"); l.classList.add("tug"); click();
   setTimeout(() => { l.classList.remove("tug");
-    if (!litUntil(id)) { light(id); drawCount(); return; }
-    const r = $("room").firstElementChild; if (r.dataset.off) delete r.dataset.off; else r.dataset.off = 1; // the lamp goes off, the light left in the window does not
-    refresh(id);
+    light(id, !litUntil(id)); drawCount(); // the lamp is the light: off here, off in the window
   }, 180);
 }
 const face = w => { const s = $("street"); s.scrollLeft += w.getBoundingClientRect().left - s.clientWidth / 2 + 50; };

@@ -64,6 +64,11 @@ async function api(req, env, url) {
     if (!PEOPLE.has(b.person)) return json({ error: "Bad request." }, 400);
 
     if (url.pathname === "/api/lights") {
+      if (b.on === false) { // the visitor put their own light out
+        const mine = browser(req);
+        if (mine) await env.DB.prepare("DELETE FROM lights WHERE person = ? AND visitor = ?").bind(b.person, await sha(env.VISITOR_SALT + mine)).run();
+        return json({ n: (await env.DB.prepare("SELECT COUNT(*) n FROM lights WHERE person = ? AND at > ?").bind(b.person, now - DAY).first()).n });
+      }
       // One light per person a day: a second one within 24 hours changes nothing.
       const id = browser(req) || crypto.randomUUID(), who = await sha(env.VISITOR_SALT + id);
       const same = await env.DB.prepare("SELECT COUNT(*) n FROM lights WHERE person = ? AND address = ? AND at > ?").bind(b.person, v, now - DAY).first();
