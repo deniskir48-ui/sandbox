@@ -187,12 +187,12 @@ function openRoom(id) {
   $("room").innerHTML = `<div class="room ${l.cls}" style="--w:${WALL[p.kind]};${l.css}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
-      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>${d.right}</div>
+      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button><div class="word" id="word" hidden><div id="paper"></div><p id="said" role="status"></p><button class="btn" type="button" data-card>Make a picture to share</button></div></div>${d.right}</div>
     <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}, ${parseInt(p.born)}–${parseInt(p.died)}</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || trinket(id)}</div>
-      <div id="player"></div><ul class="items" id="items"></ul></div></div>
-    <div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
-  drawThing(); refresh(id);
+      <div id="player"></div><ul class="items" id="items"></ul>${neighbours(p)}</div>
+    <section class="notes" id="notes" hidden><h3>Notes from visitors</h3><div class="pins" id="words"></div></section></div>${d.floor}</div>`;
+  wall = []; drawThing(); refresh(id);
   document.title = `${p.name} (${p.born.slice(0, 4)}–${p.died.slice(0, 4)}) | ${HOME}`;
   if (!$("dlg").open) $("dlg").showModal();
   $("dlg").scrollTop = 0; soundIn(true);
@@ -222,22 +222,53 @@ function drawThing() {
     return `<li class="work">${poster(thing, x.t, thing === "Read" ? p.name : x.note || "", FIRST[thing] + i, id, esc, el)}<div>${here ? `<button type="button" data-play="${x.video}" data-name="${esc(x.t)}">Play</button>` : ""}${links(x)}</div></li>`;
   }).join("");
 }
+/* A light first, then a word: the paper appears under the portrait once your lamp is on. One light, one note. */
+let wall = []; // other people's notes
+const own = id => { const m = store.get("mine")[id], t = litUntil(id); return m && t && m.at >= t - DAY ? m : null; };
+function drawPaper(id) {
+  const m = own(id), state = !litUntil(id) ? "off" : m ? "mine" : "blank", box = $("word"), was = box.dataset.state;
+  if (m) $("said").textContent = !online ? "Pinned in this browser. Only you can see it." : wall.some(w => w.text === m.text) ? "Your note is on the wall, everyone can read it." : "Thank you. A person will read it, then everyone will see it.";
+  if (state === was) return; // never redraw under someone's hands
+  box.dataset.state = state; box.hidden = state === "off"; box.classList.toggle("new", was === "off");
+  if (state === "blank") $("said").textContent = "";
+  $("paper").innerHTML = state === "off" ? "" : m ? `<blockquote class="note">${esc(m.text)}${m.name ? `<cite>${esc(m.name)}</cite>` : ""}</blockquote>`
+    : `<form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button></form>`;
+}
 async function drawWords(id) {
   let list = [];
   if (online) try { list = await call("words?person=" + id); } catch {} else list = store.get("words")[id] || [];
   if (current !== id) return;
-  $("words").innerHTML = list.map(w => `<blockquote class="note">${esc(w.text)}${w.name ? `<cite>${esc(w.name)}</cite>` : ""}${w.id ? `<button type="button" class="report" data-report="${w.id}">Report</button>` : ""}</blockquote>`).join("");
+  wall = list; drawPaper(id);
+  const m = own(id), rest = list.filter(w => w.text !== m?.text); // your own is already under the portrait
+  $("notes").hidden = !rest.length;
+  $("words").innerHTML = rest.map(w => `<blockquote class="note">${esc(w.text)}${w.name ? `<cite>${esc(w.name)}</cite>` : ""}${w.id ? `<button type="button" class="report" data-report="${w.id}">Report</button>` : ""}</blockquote>`).join("");
 }
 async function say() {
   const id = current, text = $("note").value.trim(), name = $("who").value.trim(), btn = $("say").querySelector("button"), out = m => { if (current === id) $("said").textContent = m; };
   const why = check(text, name); if (why) return out(why);
   btn.disabled = true;
   try {
-    if (online) { await call("words", { person: id, text, name }); out("Thank you. A person will read it, then it goes on the wall."); }
-    else { const w = store.get("words"); (w[id] ||= []).unshift({ text, name, at: Date.now() }); store.set("words", w); drawWords(id); out("Pinned in this browser. Only you can see it."); }
-    const d = store.get("drafts"); delete d[id]; store.set("drafts", d); if (current === id) $("note").value = "";
-  } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); }
-  btn.disabled = false;
+    const keep = (k, f) => { const s = store.get(k); f(s); store.set(k, s); }, w = { text, name, at: Date.now() };
+    if (online) await call("words", { person: id, text, name }); else keep("words", s => (s[id] ||= []).unshift(w));
+    keep("mine", s => s[id] = w); keep("drafts", s => delete s[id]);
+    if (current === id) drawWords(id);
+  } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); btn.disabled = false; }
+}
+/* The picture to share. It is made here, in the browser, and goes only where the visitor sends it. */
+let shot = null;
+async function picture(b) {
+  const p = byId.get(current), m = own(p.id), c = C[p.id], label = b.textContent; b.disabled = true; b.textContent = "Drawing it";
+  try {
+    const { card } = await import("./card.js"), lic = c && (/^(public domain|no restrictions|pdm)/i.test(c.lic) ? "public domain" : c.lic);
+    const blob = await card({ name: p.name, years: years(p), src: c && (IMG?.[p.id] || `${HASH ? "" : "/"}img/${p.id}.jpg`), wall: WALL[p.kind], note: m?.text, by: m?.name, site: HASH ? "" : location.host, credit: c && `Photo: ${/^unknown/i.test(c.author) ? "" : c.author + ", "}${lic}` });
+    if (current !== p.id) return;
+    const file = new File([blob], `a-light-for-${p.id}.jpg`, { type: "image/jpeg" }), url = URL.createObjectURL(blob); if (shot) URL.revokeObjectURL(shot.url);
+    shot = { url, data: { files: [file], text: `I left a light on for ${p.name}. ${location.href}` } };
+    const can = !HASH && !!navigator.canShare?.({ files: [file] });
+    $("pic").innerHTML = `<img src="${url}" width="1080" height="1920" alt="An evening house with a lit window. I left a light on for ${esc(p.name)}, ${years(p)}.">${HASH ? "<p>On the site there are buttons here to share or save it. In this preview, press and hold the picture or right-click it.</p>" : ""}<div>${can ? `<button class="btn main" type="button" data-share>Share</button>` : ""}${HASH ? "" : `<a class="btn${can ? "" : " main"}" href="${url}" download="${file.name}">Save picture</a>`}<button class="btn" type="button" data-shut>Back to the room</button></div>`;
+    $("pic").showModal();
+  } catch { $("said").textContent = "The picture did not come out. Try again."; }
+  finally { b.disabled = false; b.textContent = label; }
 }
 function refresh(id) {
   document.querySelectorAll(`[data-win="${id}"]`).forEach(el => { el.classList.toggle("lit", !!isLit(id)); el.classList.toggle("mine", !!litUntil(id)); el.dataset.glow = glow(id); });
@@ -249,7 +280,8 @@ function refresh(id) {
   r.querySelector(".lamp").setAttribute("aria-label", on ? "Pull the cord to put your light out" : "Pull the cord to leave a light on");
   r.querySelector(".tell").textContent = tellText(id);
   r.querySelector(".until").textContent = untilText(id);
-  r.querySelector(".pullme").hidden = !!litUntil(id);
+  const btn = r.querySelector(".pullme"), held = document.activeElement === btn; btn.hidden = !!litUntil(id); if (held && btn.hidden) r.querySelector(".lamp").focus({ preventScroll: true });
+  drawPaper(id);
 }
 function click() { // the sound of a lamp switch
   try {
@@ -289,6 +321,9 @@ document.addEventListener("click", e => {
   else if ("cat" in d) pet(b);
   else if (b.id === "sound") { const on = toggleSound(() => { b.lastChild.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.lastChild.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
+  else if ("card" in d) picture(b);
+  else if ("share" in d) navigator.share(shot.data).catch(() => {});
+  else if ("shut" in d) $("pic").close();
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.place) { place = d.place; $("q").value = ""; const t = e.target.closest("[data-year]")?.dataset; drawStreet(t?.year); const h = t?.craft && document.querySelector(`.house[data-house="${t.craft}"]`); if (h) $("street").scrollLeft = h.offsetLeft - 60; }
   else if (d.report) call("report", { id: +d.report }).then(() => { b.disabled = true; b.textContent = "Thank you, we will look"; }, () => b.textContent = "Did not send, try again");
@@ -299,7 +334,7 @@ document.addEventListener("click", e => {
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
 $("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
 $("dlg").addEventListener("close", () => {
-  stop(); soundIn(false);
+  stop(); soundIn(false); $("pic").close();
   const id = current; current = null;
   document.title = HOME;
   if (HASH ? location.hash === "#" + id : location.pathname === href(id)) history[HASH ? "replaceState" : "pushState"](null, "", HASH ? location.pathname + location.search : "/");
