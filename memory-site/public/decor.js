@@ -119,12 +119,13 @@ export function furnish(p, src, place, signed, base, esc, era) {
   const works = [...(p.watch || []).map((x, i) => ["Watch", i, x[0], x[1], x[2]]).filter(x => x[4]), ...(p.read || []).map((x, i) => ["Read", i, x[0], p.name]), ...(p.listen || []).map((x, i) => ["Listen", i, x[0], ""])];
   const order = { music: "Listen", film: "Watch", word: "Read" }[p.kind], show = [...works.filter(w => w[0] === order), ...works.filter(w => w[0] !== order)].slice(0, 6);
   const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map((w, n) => poster(...w.slice(0, 4), n, p.id, esc));
-  const card = place ? `<div class="deco card"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : print(p.id, 7);
-  const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : print(p.id, 8);
+  const card = place ? `<div class="deco card" style="--z:${Math.max(...place.split(/[ -]/).map(w => w.length))}"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : clock();
+  const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : "";
+  if (auto) walls.splice(Math.min(2, walls.length), 0, auto); // only things about the person hang near the portrait, the rest is on the wall
   for (let n = 0; walls.length < 5; n++) walls.splice(n % 2 ? walls.length : 1, 0, print(p.id, show.length + n)); // nobody gets a bare wall
   return {
     pane: windowPane, bill: portrait(p, src, esc),
-    left: `<div class="hang hl">${calendar(p)}${card}</div>`, right: `<div class="hang hr">${clock()}${auto}</div>`,
+    left: `<div class="hang hl">${calendar(p)}</div>`, right: `<div class="hang hr">${card}</div>`,
     wall: `<section class="wall" aria-label="On the wall">${walls.join("")}</section>`, floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
   };
 }

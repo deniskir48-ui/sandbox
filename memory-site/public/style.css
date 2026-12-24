@@ -488,3 +488,17 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 .village .tower i{background:color-mix(in srgb,var(--t) 45%,#d8b48a)}
 .village .tower i.empty{background:#0000002e}
 .village .tower i.lit{background:#ffc45c}.village .tower i.mine{background:#fff6dc}
+
+/* Calmer: the wallpaper whispers, two things by the portrait, both about the person */
+.room::before,.room:not(.on)::before{opacity:.032}.room.on::before{opacity:.055}.room.on.dark::before{opacity:.045}
+.wall .auto{width:166px;padding:20px 14px}
+@media(min-width:821px){.hang{margin-top:26px}.hang .card{max-width:158px}}
+@media(max-width:560px){
+  .pane{display:none}
+  .hang .card{display:block;min-height:0;padding:7px 7px 34px;max-width:92px}.hang .card b{font-size:14px;line-height:1.15;overflow-wrap:anywhere}.hang .card small{display:none}.hang .card svg{height:28px}
+  .cal{max-width:84px!important}
+}
+@media(max-width:820px){.tell,.until{width:min(360px,90vw);margin-inline:calc(50% - min(180px,45vw))}}
+@media(max-width:560px){.mid{width:min(178px,44vw)}.hang .card b{font-size:clamp(11px,calc(108px/var(--z)),14px)}}
+.pullme{white-space:nowrap}@media(max-width:560px){.hang .card b{font-size:clamp(9.5px,calc(88px/var(--z)),14px)}.pullme{padding-inline:16px}}
+@media(max-width:400px){.mid{width:40vw}.hang .card{padding-inline:5px}}
