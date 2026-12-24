@@ -1,4 +1,4 @@
-// Weather, smoke, the cat and quiet sound. Nothing here is needed for the site to work.
+// Weather, smoke, the cat and a quiet piano. Nothing here is needed for the site to work.
 const now = new Date(), month = now.getMonth(), hour = now.getHours();
 export const season = month === 11 || month < 2 ? "winter" : month < 5 ? "spring" : month < 8 ? "summer" : "autumn";
 document.body.dataset.season = season;
@@ -36,29 +36,27 @@ export const catSitting = `<button type="button" class="cat" data-cat aria-label
 export const catAsleep = id => hash(id) % 4 ? "" : `<figure class="nap"><button type="button" class="cat" data-cat aria-label="The city cat, asleep"><svg viewBox="0 0 150 70"><ellipse cx="75" cy="58" rx="70" ry="12" fill="#a8483a"/><ellipse cx="75" cy="53" rx="64" ry="10" fill="#c96a50"/><g class="breath"><path d="M22 52q0-34 48-34 52 0 56 32-4 9-52 9T22 52z" fill="${FUR}"/><path d="M26 40l2-15 10 8q9-3 17 1l10-6 1 16q-1 13-20 13T26 42z" fill="${FUR}"/><path d="M34 43q4 3 8 0M50 43q4 3 8 0" stroke="#ffd36b" stroke-width="1.800" fill="none" stroke-linecap="round"/><path d="M124 48q8 12-14 12-34 1-50-3" stroke="#3b3036" stroke-width="7" fill="none" stroke-linecap="round"/></g></svg></button><figcaption>The city cat came in to sleep</figcaption></figure>`;
 export const smoke = `<span class="smoke" aria-hidden="true"><i></i><i></i><i></i></span>`;
 
-/* Sound, only after the button: wind and far bells on the street, a crackling record in a room */
-let ac, out, wind, crackle, bell, inRoom = false; export let sounding = false;
-function noise(brown) {
-  const b = ac.createBuffer(1, ac.sampleRate * 4, ac.sampleRate), d = b.getChannelData(0); let l = 0;
-  for (let i = 0; i < d.length; i++) { const r = Math.random() * 2 - 1; if (brown) { l = (l + .02 * r) / 1.02; d[i] = l * 3; } else d[i] = Math.random() < .00035 ? r * Math.random() : r * .006; }
-  const s = ac.createBufferSource(), g = ac.createGain(); s.buffer = b; s.loop = true; g.gain.value = 0; s.connect(g).connect(out); s.start(); return g;
+/* Music, only after the button. A real piano: Schumann, Scenes from Childhood, public domain, from Musopen.
+   On the street it comes from somebody's window, muffled by the wall. Step into a room and it is clear. */
+const TUNES = ["dreaming", "fireside", "lands", "asleep", "poet"];
+let ac, wall, level, source, inRoom = false, turn = day % TUNES.length, failed = null; export let sounding = false;
+async function playNext() {
+  const name = TUNES[turn++ % TUNES.length];
+  try {
+    const r = await fetch(`music/${name}.mp3`); if (!r.ok) throw new Error(r.status);
+    const buffer = await ac.decodeAudioData(await r.arrayBuffer());
+    source = ac.createBufferSource(); source.buffer = buffer; source.connect(wall); source.onended = () => setTimeout(playNext, 5000); source.start();
+  } catch (e) { failed?.(e); }
 }
-function ring() {
-  if (sounding && !inRoom) {
-    const f = [392, 440, 523.25, 587.33, 659.25][Math.floor(Math.random() * 5)], t = ac.currentTime;
-    for (const [m, v] of [[1, .035], [2.01, .012], [3.02, .005]]) { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.value = f * m; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + 4); o.connect(g).connect(out); o.start(t); o.stop(t + 4.1); }
-  }
-  bell = setTimeout(ring, 3500 + Math.random() * 6500);
+function mix() {
+  if (!ac) return; const t = ac.currentTime;
+  wall.frequency.setTargetAtTime(inRoom ? 9000 : 750, t, .35); level.gain.setTargetAtTime(inRoom ? .55 : .5, t, .35);
 }
-function mix() { if (!ac) return; const t = ac.currentTime; wind.gain.setTargetAtTime(inRoom ? .012 : .09, t, .6); crackle.gain.setTargetAtTime(inRoom ? .5 : 0, t, .6); }
 export function room(inside) { inRoom = inside; mix(); }
 export function hush(on) { if (ac && sounding) on ? ac.suspend() : ac.resume(); } // while a song plays
-export function toggleSound() {
-  sounding = !sounding;
-  if (!ac) { ac = new AudioContext(); out = ac.createGain(); out.gain.value = .8; out.connect(ac.destination); wind = noise(true); crackle = noise(false); ring(); }
-  sounding ? ac.resume() : ac.suspend(); mix(); return sounding;
+export function toggleSound(onFail) {
+  sounding = !sounding; failed = onFail;
+  if (!ac) { ac = new AudioContext(); wall = ac.createBiquadFilter(); wall.type = "lowpass"; wall.Q.value = .3; level = ac.createGain(); level.gain.value = 0; wall.connect(level).connect(ac.destination); mix(); playNext(); }
+  sounding ? ac.resume() : ac.suspend(); return sounding;
 }
-export function purr(el) {
-  el.classList.remove("petted"); void el.offsetWidth; el.classList.add("petted");
-  try { const c = new AudioContext(), o = c.createOscillator(), l = c.createOscillator(), a = c.createGain(), g = c.createGain(), t = c.currentTime; o.type = "sawtooth"; o.frequency.value = 52; l.frequency.value = 23; a.gain.value = .05; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.07, t + .3); g.gain.linearRampToValueAtTime(0, t + 1.8); const f = c.createBiquadFilter(); f.frequency.value = 260; l.connect(a).connect(g.gain); o.connect(f).connect(g).connect(c.destination); o.start(); l.start(); o.stop(t + 1.9); l.stop(t + 1.9); o.onended = () => c.close(); } catch {}
-}
+export function pet(el) { el.classList.remove("petted"); void el.offsetWidth; el.classList.add("petted"); }

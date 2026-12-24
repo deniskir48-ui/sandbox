@@ -1,7 +1,7 @@
 import { check, MAX } from "./filter.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
-import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, purr } from "./cosy.js";
+import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, pet } from "./cosy.js";
 
 const $ = id => document.getElementById(id);
 const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG, V = window.VIDEOS || {};
@@ -238,8 +238,8 @@ document.addEventListener("click", e => {
   if (d.open) go(d.open);
   else if (d.light) pull(d.light);
   else if (d.walk) walk(+d.walk);
-  else if ("cat" in d) purr(b);
-  else if (b.id === "sound") { const on = toggleSound(); b.setAttribute("aria-pressed", on); b.textContent = on ? "Sound is on" : "Evening sounds"; }
+  else if ("cat" in d) pet(b);
+  else if (b.id === "sound") { const on = toggleSound(() => { b.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.place) { place = d.place; $("q").value = ""; drawStreet(e.target.closest("[data-year]")?.dataset.year); }
@@ -273,7 +273,7 @@ async function sync() {
   try { lights = await call("lights"); online = true; } catch { return; }
   P.forEach(p => refresh(p.id)); drawCount();
 }
-$("credits").innerHTML = sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
+$("credits").innerHTML = `<li>Evening piano: Robert Schumann, Scenes from Childhood, recording from <a href="https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_vii._dreaming.ogg" target="_blank" rel="noopener">Musopen</a>, Public domain</li>` + sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
 weather($("weather"), () => $("dlg").open);
 drawDays(); drawCity(); drawStreet(); drawCount();
 if (!window.PREVIEW) { await sync(); if (online) drawStreet(); }

@@ -10,4 +10,5 @@ for n in range(0,len(im),120):
     (D/f"img{n//120}.js").write_text("Object.assign(window.IMG,"+json.dumps({f.stem:"data:image/jpeg;base64,"+base64.b64encode(small(f)).decode() for f in im[n:n+120]},indent=0)+");")
     tags+=f'<script src="img{n//120}.js"></script>\n'
 (D/"index.html").write_text((S/"index.html").read_text("utf8").replace('<script src="people.js">',tags+'<script src="people.js">'),"utf8")
+shutil.copytree(S/"music",D/"music")
 print([f.name for f in D.iterdir()])
