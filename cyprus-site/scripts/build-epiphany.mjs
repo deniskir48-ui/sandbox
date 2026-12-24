@@ -56,7 +56,7 @@ export function buildEpiphany({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   const h1 = t(`Крещение на Кипре, 6 января ${Y}: где бросают крест в море`, `Epiphany in Cyprus, 6 January ${Y}: where to see the cross dive`);
   const doc = `${head({ title: t(`Крещение на Кипре 6 января ${Y}: где и во сколько бросают крест`, `Epiphany in Cyprus, 6 January ${Y}: cross diving places and times`),
     description: t(`${n} мест, где 6 января освящают воду и ныряют за крестом: Лимассол, Ларнака, Пафос, Айя-Напа, Никосия и деревни. Время, маршруты процессий, парковка, обычаи.`, `${n} places to see the blessing of the waters and the cross dive on 6 January: Limassol, Larnaca, Paphos, Ayia Napa, Nicosia and villages. Times, routes, parking, customs.`),
-    url, image: `${SITE_URL}${pre}/cyprus/christmas/og.png`, type: 'website',
+    url, image: `${url}og.png`, type: 'website',
     ld: [{ '@context': 'https://schema.org', '@type': 'ItemList', name: h1, numberOfItems: n, itemListElement: DATA.items.map((i, k) => ({ '@type': 'ListItem', position: k + 1, name: t(i.name, i.en) })) },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: t('Рождество на Кипре', 'Christmas in Cyprus'), item: `${SITE_URL}${X}` }, { '@type': 'ListItem', position: 2, name: h1, item: url }] }] })}
 <div class="wrap">

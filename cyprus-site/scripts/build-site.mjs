@@ -248,6 +248,10 @@ const offerPrice = (e) => { if (isFree(e) || /^(вход[^,;€]*)?(беспла
 // Сдвиг времени на Кипре в этот день: зимой +02:00, летом (с последнего воскресенья марта до последнего воскресенья октября) +03:00.
 const tzCy = (iso) => { const h = new Date(`${iso}T12:00:00Z`).toLocaleString('en-GB', { timeZone: 'Asia/Nicosia', hour: '2-digit', hour12: false }); return `+0${+h - 12}:00`; };
 // Разметка schema.org Event для поисковиков (страница сайта; в артефакте не нужна).
+// Концерты 2027 (DEC-W148): исполнители и организатор – из src/data/concerts-2027.yaml; картинка-превью события – static/cyprus/afisha/<событие>/og.png (scripts/og-events.cjs), иначе обложка раздела.
+const ORG_URL = { 'Live Music Zone': 'https://livemusiczone.fun/', 'Atria Music': 'https://www.atriamusic.com/' };
+const CONC = new Map(parse(fs.readFileSync(path.resolve('src/data/concerts-2027.yaml'), 'utf8')).concerts.map((c) => [c.event ?? c.page, c]));
+const ogOf = (e, cfg) => { const p = pathOf(e); return p && fs.existsSync(path.resolve('static', p.slice(1), 'og.png')) ? `${SITE_URL}${p}og.png` : `${SITE_URL}${cfg.path}og.png`; };
 const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
   const t = (iso, hm) => (hm ? `${iso}T${hm}:00${tzCy(iso)}` : iso);
   return {
@@ -257,7 +261,9 @@ const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
     location: { '@type': 'Place', name: e.venue ?? e.city, address: { '@type': 'PostalAddress', streetAddress: e.address, addressLocality: e.city, addressCountry: 'CY' } },
     description: (e.summary ?? e.description ?? '').slice(0, 160), url: pathOf(e) ? `${SITE_URL}${pathOf(e)}` : `${SITE_URL}${cfg.path}#${e.id}`,
     // Картинка — обложка страницы (своих фото у событий нет); цена и ссылка на билеты — только из данных события (DEC-W83).
-    image: [`${SITE_URL}${cfg.path}og.png`],
+    image: [ogOf(e, cfg)],
+    ...(CONC.get(pageOf(e))?.performer ? { performer: CONC.get(pageOf(e)).performer.map((x) => ({ '@type': x.type, name: x.name })) } : {}),
+    ...(CONC.get(pageOf(e))?.organizer ? { organizer: { '@type': 'Organization', name: CONC.get(pageOf(e)).organizer, url: ORG_URL[CONC.get(pageOf(e)).organizer] } } : {}),
     ...(isFree(e) ? { isAccessibleForFree: true } : {}),
     ...(offerPrice(e) != null ? { offers: { '@type': 'Offer', price: offerPrice(e), priceCurrency: 'EUR', ...(e.ticket_url ? { url: e.ticket_url } : {}) } } : {}),
   };
@@ -1611,7 +1617,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     const tail = `${when}, ${place}.${price ? ` ${price}.` : ''}`;
     let lead = (e.summary ?? e.description ?? cfg.typeOf(e, true)).trim().replace(/([^.!?…])$/, '$1.');
     if (lead.length + 1 + tail.length > 160) { const room = Math.max(40, 157 - tail.length); lead = lead.slice(0, room).replace(/\s+\S*$/, '').replace(/[.,;:!?…]+$/, '') + '…'; }
-    const page = `${head({ title: `${title}, ${when}, ${e.city}`, description: `${lead} ${tail}`.slice(0, 200), url, image: `${SITE_URL}${cfg.path}og.png`, type: 'website',
+    const page = `${head({ title: `${title}, ${when}, ${e.city}`, description: `${lead} ${tail}`.slice(0, 200), url, image: ogOf(e, cfg), type: 'website',
       ld: [...(past ? [] : [ld]), { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: cfg.nav, item: `${SITE_URL}${cfg.path}` }, { '@type': 'ListItem', position: 2, name: title, item: url }] }] })}
 <div class="wrap">
   ${s.top}
