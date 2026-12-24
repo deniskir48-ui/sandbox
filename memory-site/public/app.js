@@ -85,31 +85,33 @@ function drawDays() {
 const surname = p => p.name.split(" ").pop(), key = p => norm(surname(p));
 const sorted = [...P].sort((a, b) => key(a).localeCompare(key(b)) || a.name.localeCompare(b.name));
 const yearOf = p => +p.died.slice(0, 4);
-const streetOf = p => yearOf(p) < 1950 ? `${Math.floor(yearOf(p) / 10) * 10}s` : String(yearOf(p));
-const districtOf = s => parseInt(s) < 1950 ? "old" : `${Math.floor(parseInt(s) / 10) * 10}s`;
+const YOUNG = P.length < 450; // while the city is young a street is a decade, later every year gets its own (tools/pages.py counts the same way)
+const streetOf = p => YOUNG && yearOf(p) < 1950 ? "old-town" : YOUNG || yearOf(p) < 1950 ? `${Math.floor(yearOf(p) / 10) * 10}s` : String(yearOf(p));
+const streetName = s => s === "old-town" ? "Old town" : `${s} Street`;
+const districtOf = s => !(parseInt(s) >= 1950) ? "old" : `${Math.floor(parseInt(s) / 10) * 10}s`;
 const districtName = d => d === "old" ? "Old town" : `The ${d}`;
 const hay = new Map(P.map(p => [p.id, norm([p.name, p.who, streetOf(p), yearOf(p), ...["listen", "watch", "read"].flatMap(k => (p[k] || []).map(x => k === "listen" ? x.join(" ") : x[0]))].join(" "))]));
 const people = k => `${k} ${k === 1 ? "person" : "people"}`;
-const STREETS = [...new Set(P.map(streetOf))].sort((a, b) => parseInt(a) - parseInt(b)).map(k => ({ key: k, district: districtOf(k), people: sorted.filter(p => streetOf(p) === k) }));
+const STREETS = [...new Set(P.map(streetOf))].sort((a, b) => (parseInt(a) || 0) - (parseInt(b) || 0)).map(k => ({ key: k, district: districtOf(k), people: sorted.filter(p => streetOf(p) === k) }));
 const DISTRICTS = [...new Set(STREETS.map(s => s.district))];
 let place = "tonight"; // "tonight", a craft, or a district
 
 /* The skyline behind the street: a building for every year, a small window for every person */
 function drawCity() { // empty windows wait for the people who move in later
-  $("city").classList.toggle("village", P.length < 260);
-  $("city").innerHTML = DISTRICTS.map(d => { const l = STREETS.filter(s => s.district === d); return `<button type="button" class="block" data-place="${d}" aria-label="${districtName(d)}, ${people(l.reduce((n, s) => n + s.people.length, 0))}"><span class="sky-row">${l.map((s, i) => { const c = s.people.length; return `<span class="tower t${i % 4}" data-year="${s.key}" title="${s.key} Street: ${people(c)}" style="--c:${c > 24 ? 5 : c > 8 ? 3 : 2}">${s.people.map(p => `<i data-win="${p.id}"></i>`).join("")}${"<i></i>".repeat(Math.max(0, 4 + parseInt(s.key) * 7 % 6 - c))}</span>`; }).join("")}</span><span class="era">${d === "old" ? "Old town" : d}</span></button>`; }).join("");
+  $("city").classList.toggle("village", YOUNG);
+  $("city").innerHTML = DISTRICTS.map(d => { const l = STREETS.filter(s => s.district === d).flatMap(s => YOUNG ? CRAFTS.map(k => ({ key: s.key, name: `${streetName(s.key)}, ${KINDS[k].toLowerCase()}`, people: s.people.filter(p => p.kind === k) })).filter(s => s.people.length) : { ...s, name: streetName(s.key) }); return `<button type="button" class="block" data-place="${d}" aria-label="${districtName(d)}, ${people(l.reduce((n, s) => n + s.people.length, 0))}"><span class="sky-row">${l.map((s, i) => { const c = s.people.length; return `<span class="tower t${i % 4}" data-year="${s.key}" title="${s.name}: ${people(c)}" style="--c:${c > 24 ? 5 : c > 8 ? 3 : 2}">${s.people.map(p => `<i data-win="${p.id}"></i>`).join("")}${"<i></i>".repeat(Math.max(0, 6 + ((parseInt(s.key) || 0) / 10 + i * 5) % 4 * 2 - c))}</span>`; }).join("")}</span><span class="era">${d === "old" ? "Old town" : d}</span></button>`; }).join("");
   document.querySelectorAll("#city i").forEach(el => { el.classList.toggle("lit", !!isLit(el.dataset.win)); el.classList.toggle("mine", !!litUntil(el.dataset.win)); });
   $("city").scrollLeft = 1e5;
 }
 
 /* A street up close */
 const glow = id => { const c = lights[id] || 0; return !isLit(id) ? 0 : c >= 200 ? 4 : c >= 50 ? 3 : c >= 10 ? 2 : 1; }; // the more visitors, the brighter
-const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // others light the street around a window, only you light the face in it
+const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span${p.name.length > 22 ? ' class="long"' : ""}>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // others light the street around a window, only you light the face in it
 const EVEN = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37"];
 const post = `<div class="post"></div>`;
 const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><g class="snow" fill="#f6f1e6"><path d="M14 66q8-36 34-36t34 36q-10-12-18-6-8-10-17-2-9-8-17 2-8-4-16 6z"/><path d="M95 100q7-28 27-28t27 28q-8-9-14-4-7-8-13-1-7-7-13 1-7-4-14 4z"/><path d="M62 178q0-7 6-7h38q6 0 6 7z"/></g><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
 function house(part, title, note, k, n = 0) {
-  const rows = part.length < 3 ? part.length : part.length > 10 ? 3 : 2;
+  const rows = part.length < 3 ? part.length : part.length > 10 && !YOUNG ? 3 : 2;
   const top = k ? TOP[k] + `<div class="roof r1"></div>` : `<div class="stackc">${smoke}</div><div class="roof r${n % 4}"></div>`;
   return `<section class="house" style="--w:${k ? WALL[k] : EVEN[n % 5]};--rows:${rows}" data-house="${k || ""}" aria-label="${esc(title)}, ${esc(note)}">${top}<div class="rows">${part.map(pane).join("")}</div><div class="shop"><b>${esc(title)}<small>${esc(note)}</small></b>${k && part.length > 6 ? shop(k, part, esc) : ""}<u></u></div></section>`;
 }
@@ -129,7 +131,8 @@ function tonight() {
 }
 const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
 const placeName = () => words().length ? "Search" : place === "tonight" ? "Tonight" : place === "mine" ? "Your lights" : KINDS[place] ? `${KINDS[place]}, through the years` : districtName(place);
-const corner = s => `<a class="corner" data-corner="${s.key}" ${HASH ? "" : `href="/year/${s.key}"`}><b>${s.key}</b><span>Street</span></a>`;
+const span = l => { const y = l.map(yearOf), a = Math.min(...y), b = Math.max(...y); return a === b ? a : `${a} to ${b}`; };
+const corner = s => `<a class="corner" data-corner="${s.key}" ${HASH ? "" : `href="/year/${s.key}"`}>${s.key === "old-town" ? "<b>Old</b><span>Town</span>" : `<b>${s.key}</b><span>Street</span>`}</a>`;
 const chunks = (l, k) => { const out = []; for (let i = 0; i < l.length; i += k) out.push(l.slice(i, i + k)); return out; };
 function drawStreet(year) {
   const w = words(); let html;
@@ -137,7 +140,7 @@ function drawStreet(year) {
   else if (place === "tonight") html = tonight();
   else if (place === "mine") html = chunks(P.filter(p => litUntil(p.id)), 10).map((h, i) => house(h, "Your lights", "They stay on for a day", "", i)).join("") || `<div class="none"><b>No lights of yours right now</b><p>Step into any room and pull the lamp cord.</p><button class="btn main" type="button" data-place="tonight">Back to tonight</button></div>`;
   else if (KINDS[place]) html = DISTRICTS.map((d, i) => [d, P.filter(p => p.kind === place && districtOf(streetOf(p)) === d).sort((a, b) => a.died.localeCompare(b.died))]).filter(x => x[1].length).map(([d, l], i) => chunks(l, 12).map(h => house(h, districtName(d), people(l.length), place)).join("") + (i % 2 ? post : "")).join("") + garden;
-  else html = STREETS.filter(s => s.district === place).map((s, n) => corner(s) + CRAFTS.map(k => [k, s.people.filter(p => p.kind === k)]).filter(x => x[1].length).map(([k, h]) => house(h, KINDS[k], people(h.length), k)).join("") + (n % 3 === 1 ? garden : "")).join("") + garden;
+  else html = STREETS.filter(s => s.district === place).map((s, n) => corner(s) + CRAFTS.map(k => [k, s.people.filter(p => p.kind === k)]).filter(x => x[1].length).map(([k, h], i) => house([...h].sort((a, b) => a.died.localeCompare(b.died)), KINDS[k], YOUNG ? `${people(h.length)}, ${span(h)}` : people(h.length), k) + (YOUNG && i % 3 === 1 ? i % 2 ? post : garden : "")).join("") + (n % 3 === 1 ? garden : "")).join("") + garden;
   $("street").innerHTML = html || `<div class="none"><b>No window by that name</b><p>Check the spelling, or try a song, a film or a year. The city is still filling up, so they may move in later.</p><button class="btn main" type="button" data-clear>Clear the search</button></div>`;
   $("place").textContent = placeName();
   const c = year && document.querySelector(`[data-corner="${year}"]`);
@@ -186,7 +189,7 @@ function openRoom(id) {
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>${d.right}</div>
-    <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
+    <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetName(streetOf(p))}, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || trinket(id)}</div>
       <div class="beside"><div><div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div>${d.bill}</div></div></div>
     ${d.wall}<div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
@@ -260,7 +263,7 @@ function route() { // the address decides what is open
   const [, kind, key] = HASH ? [] : /^\/(p|year)\/([^/]+?)(?:\.html)?\/?$/.exec(location.pathname) || [], id = kind === "p" ? key : location.hash.slice(1);
   if (byId.has(id)) return openRoom(id);
   if ($("dlg").open) $("dlg").close();
-  if (kind === "year" && STREETS.some(s => s.key === key)) { place = districtOf(key); drawStreet(key); document.title = `${key} Street | ${HOME}`; }
+  if (kind === "year" && STREETS.some(s => s.key === key)) { place = districtOf(key); drawStreet(key); document.title = `${streetName(key)} | ${HOME}`; }
 }
 document.addEventListener("click", e => { if (e.target.closest("[data-clear]")) { const q = $("q"); q.value = ""; q.dispatchEvent(new Event("input", { bubbles: true })); q.focus(); } });
 const still = matchMedia("(prefers-reduced-motion:reduce)");

@@ -11,12 +11,14 @@ MON="January February March April May June July August September October Novembe
 KIND=dict(music="Music",film="Film",word="Books",stage="Art and stage",science="Science",sport="Sport")
 WALL=dict(music="#8a3b33",film="#3d5f66",word="#a0662c",stage="#75435a",science="#56557a",sport="#4a6644")
 def long(d):y,m,k=d.split("-");return f"{MON[int(m)-1]} {int(k)}, {int(y)}"
-street=lambda p:f"{p['died'][:3]}0s" if p["died"]<"1950" else p["died"][:4]
+YOUNG=len(P)<450 # a young city has a street for every decade, see app.js
+street=lambda p:"old-town" if YOUNG and p["died"]<"1950" else f"{p['died'][:3]}0s" if YOUNG or p["died"]<"1950" else p["died"][:4]
+sname=lambda s:"Old town" if s=="old-town" else s+" Street"
 died=lambda p:p.get("diedAbout") or long(p["died"])
 years=lambda p:f"{int(p['born'][:4])}–{int(p['died'][:4])}"
 ST={}
 for p in sorted(P,key=lambda p:p["died"]):ST.setdefault(street(p),[]).append(p)
-KEYS=sorted(ST,key=lambda k:int(k[:4]))
+KEYS=sorted(ST,key=lambda k:0 if k=="old-town" else int(k[:4]))
 def cut(s,n=158):return s if len(s)<=n else s[:n-1].rsplit(" ",1)[0].rstrip(" ,.;:")+"…"
 def page(path,title,desc,body,ld,image,kind):
     s=T.replace("<head>",'<head>\n<base href="/">',1)
@@ -35,23 +37,23 @@ def person(p):
     img=f'<img src="/img/{p["id"]}.jpg" alt="{e(p["name"])}" width="400" height="500">' if (PUB/f"img/{p['id']}.jpg").exists() else ""
     wiki="https://en.wikipedia.org/wiki/"+p["wiki"].replace(" ","_")
     w=lambda x:(f'<a href="https://www.imdb.com/title/{x[2]}/">{e(x[0])}</a> ({x[1]})' if len(x)>2 and x[2] else e(x[0]))
-    body=f'''<nav><a href="/">A Light Still On</a> / <a href="/year/{s}">{s} Street</a></nav>{img}<h1>{e(p["name"])}</h1><p>{e(p["who"])}<br>{long(p["born"])} – {died(p)}, aged {age}</p><p class="about">{e(p["about"])}</p>'''
+    body=f'''<nav><a href="/">A Light Still On</a> / <a href="/year/{s}">{sname(s)}</a></nav>{img}<h1>{e(p["name"])}</h1><p>{e(p["who"])}<br>{long(p["born"])} – {died(p)}, aged {age}</p><p class="about">{e(p["about"])}</p>'''
     body+=lst(f"Songs to remember {e(p['name'])} by",[e(t)+("" if a==p["name"] else f", {e(a)}") for t,a in p.get("listen",[])])+lst("Watch",[w(x) for x in p.get("watch",[])])
     body+=lst("Read",[f'<a href="https://en.wikipedia.org/wiki/{e(b.replace(" ","_"))}">{e(t)}</a>' for t,b in p.get("read",[])])+f'<p><a href="{e(wiki)}">Life story on Wikipedia</a></p>'
     body+=lst(f"Also left in {'the ' if s.endswith('s') else ''}{s}",[link(x)+", "+e(x["who"].lower()) for x in n[:8]])
     ld=[{"@context":"https://schema.org","@type":"Person","name":p["name"],"description":p["who"],"birthDate":p["born"],"deathDate":"1945" if p.get("diedAbout") else p["died"],"url":f"{SITE}/p/{p['id']}","image":f"{SITE}/og/{p['id']}.jpg","sameAs":[wiki]+([f"https://www.imdb.com/name/{p['imdb']}/"] if p.get("imdb") else [])},
-        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"A Light Still On","item":SITE+"/"},{"@type":"ListItem","position":2,"name":f"{s} Street","item":f"{SITE}/year/{s}"},{"@type":"ListItem","position":3,"name":p["name"]}]}]
+        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"A Light Still On","item":SITE+"/"},{"@type":"ListItem","position":2,"name":sname(s),"item":f"{SITE}/year/{s}"},{"@type":"ListItem","position":3,"name":p["name"]}]}]
     return page(f"p/{p['id']}",f"{p['name']} ({years(p)}), in memory | A Light Still On",cut(f"{p['about']} Leave a light on for {p['name']}, then play a song, watch a film or write a few words."),body,ld,f"og/{p['id']}.jpg","profile")
 def year(s):
-    l=ST[s];i=KEYS.index(s);the="the "+s if s.endswith("s") else s
-    body=f'<nav><a href="/">A Light Still On</a></nav><h1>{s} Street</h1><p>People we lost in {the}: {len(l)} on this street. Every one has a window, and you can leave a light on.</p>'
+    l=ST[s];i=KEYS.index(s);the="the years before 1950" if s=="old-town" else "the "+s if s.endswith("s") else s
+    body=f'<nav><a href="/">A Light Still On</a></nav><h1>{sname(s)}</h1><p>People we lost in {the}: {len(l)} on this street. Every one has a window, and you can leave a light on.</p>'
     for k,v in KIND.items():
         x=[p for p in l if p["kind"]==k]
         if x:body+=f"<h2>{v}</h2><ul>"+"".join(f"<li>{link(p)} ({years(p)}), {e(p['who'].lower())}. {e(p['about'])}</li>" for p in x)+"</ul>"
-    body+="<p>"+" ".join(f'<a href="/year/{KEYS[j]}">{KEYS[j]} Street</a>' for j in(i-1,i+1) if 0<=j<len(KEYS))+"</p>"
+    body+="<p>"+" ".join(f'<a href="/year/{KEYS[j]}">{sname(KEYS[j])}</a>' for j in(i-1,i+1) if 0<=j<len(KEYS))+"</p>"
     names=", ".join(p["name"] for p in l[:4])
     ld={"@context":"https://schema.org","@type":"ItemList","name":f"People we lost in {the}","itemListElement":[{"@type":"ListItem","position":n+1,"name":p["name"],"url":f"{SITE}/p/{p['id']}"} for n,p in enumerate(l)]}
-    return page(f"year/{s}",f"Famous people who died in {the} | A Light Still On",cut(f"{names}{' and others' if len(l)>4 else ''}. Walk down {s} Street and leave a light on for someone whose work you love."),body,ld,"og/city.jpg","website")
+    return page(f"year/{s}",f"Famous people who died in {the} | A Light Still On",cut(f"{names}{' and others' if len(l)>4 else ''}. Walk down {sname(s)} and leave a light on for someone whose work you love."),body,ld,"og/city.jpg","website")
 # Pictures for links: the lit window
 def F(n,s):return ImageFont.truetype(str(H/f"fonts/{n}.ttf"),s)
 def fit(d,t,w,size):
