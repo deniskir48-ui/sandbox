@@ -2,7 +2,7 @@ import { check, MAX } from "./filter.js";
 import { look } from "./look.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
-import { furnish } from "./decor.js";
+import { furnish, trinket } from "./decor.js";
 import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, pet } from "./cosy.js";
 
 const $ = id => document.getElementById(id);
@@ -132,7 +132,7 @@ function drawStreet(year) {
   else if (place === "tonight") html = tonight();
   else if (KINDS[place]) html = DISTRICTS.map((d, i) => [d, P.filter(p => p.kind === place && districtOf(streetOf(p)) === d).sort((a, b) => a.died.localeCompare(b.died))]).filter(x => x[1].length).map(([d, l], i) => chunks(l, 12).map(h => house(h, districtName(d), people(l.length), place)).join("") + (i % 2 ? post : "")).join("") + garden;
   else html = STREETS.filter(s => s.district === place).map((s, n) => corner(s) + CRAFTS.map(k => [k, s.people.filter(p => p.kind === k)]).filter(x => x[1].length).map(([k, h]) => house(h, KINDS[k], people(h.length), k)).join("") + (n % 3 === 1 ? garden : "")).join("") + garden;
-  $("street").innerHTML = html || `<p class="none">No window here yet. Check the spelling, or try a song, a film or a year.</p>`;
+  $("street").innerHTML = html || `<div class="none"><b>No window by that name</b><p>Check the spelling, or try a song, a film or a year.</p><button class="btn main" type="button" data-clear>Clear the search</button></div>`;
   $("place").textContent = placeName();
   const c = year && document.querySelector(`[data-corner="${year}"]`);
   $("street").scrollLeft = c ? c.offsetLeft - 20 : 0;
@@ -153,7 +153,7 @@ const OBJ = {
   Read: ["Books", `<svg viewBox="0 0 128 100"><rect x="14" y="26" width="18" height="70" fill="#2f5a52"/><rect x="32" y="14" width="22" height="82" fill="#c14f3c"/><rect x="54" y="32" width="14" height="64" fill="#e0b04f"/><rect x="68" y="20" width="18" height="76" fill="#3c5478"/><path d="M88 28l16-4 14 70-16 3z" fill="#7a4a6a"/><path d="M36 26h14M36 31h14M72 32h10M17 38h12M57 44h8M57 48h8" stroke="#fff7e6" stroke-width="2.500"/></svg>`],
   Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
 };
-const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" })}, ${MON[d.getMonth()]} ${d.getDate()}.`; };
+const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" }).replace(/\s/, "\u00a0")}, ${MON[d.getMonth()]}\u00a0${d.getDate()}.`; };
 function tellText(id) {
   const c = lights[id] || 0;
   if (litUntil(id)) return c >= SHOW_FROM ? `Your light is on, one of ${c.toLocaleString("en")} today.` : "Your light is on.";
@@ -178,8 +178,8 @@ function openRoom(id) {
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>${d.right}</div>
-    <div class="right">${d.pane}<h1 id="d-name">${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
-      <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
+    <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
+      <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || trinket(id)}</div>
       <div class="beside"><div><div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div>${d.bill}</div></div></div>
     ${d.wall}<div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
   drawThing(); refresh(id);
@@ -219,6 +219,7 @@ function refresh(id) {
   document.querySelectorAll(`[data-win="${id}"]`).forEach(el => { el.classList.toggle("lit", !!isLit(id)); el.dataset.glow = glow(id); });
   if (current !== id) return;
   const r = $("room").firstElementChild;
+  r.classList.toggle("lit", !!r.dataset.seen && !!litUntil(id) && !r.classList.contains("on") || r.classList.contains("lit")); r.dataset.seen = 1; // the light spreads only from your own pull
   r.classList.toggle("on", !!litUntil(id)); // the room itself waits for your hand
   r.querySelector(".tell").textContent = tellText(id);
   r.querySelector(".until").textContent = untilText(id);
@@ -248,6 +249,7 @@ function route() { // the address decides what is open
   if ($("dlg").open) $("dlg").close();
   if (kind === "year" && STREETS.some(s => s.key === key)) { place = districtOf(key); drawStreet(key); document.title = `${key} Street | ${HOME}`; }
 }
+document.addEventListener("click", e => { if (e.target.closest("[data-clear]")) { const q = $("q"); q.value = ""; q.dispatchEvent(new Event("input", { bubbles: true })); q.focus(); } });
 const still = matchMedia("(prefers-reduced-motion:reduce)");
 const walk = d => $("street").scrollBy({ left: d * $("street").clientWidth * .8, behavior: still.matches ? "auto" : "smooth" });
 

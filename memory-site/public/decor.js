@@ -128,3 +128,13 @@ export function furnish(p, src, place, signed, base, esc, era) {
     wall: `<section class="wall" aria-label="On the wall">${walls.join("")}</section>`, floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
   };
 }
+
+// Something small for the end of the shelf when we drew no keepsake for this person
+const SMALL = [
+  ["Candle", box(34, 82, 32, 8, BRASS, 4) + box(42, 38, 16, 45, CREAM, 3) + `<path class="flame" d="M50 10q14 17 0 26q-14-9 0-26z" fill="#ffc45c"/>`],
+  ["Radio", box(12, 38, 76, 48, W2, 9) + box(12, 38, 76, 48, "#0000001f", 9) + dot(35, 62, 16, "#e8cf9d") + seq(4, i => box(24, 53 + i * 5, 22, 2, W3)) + dot(70, 54, 6, BRASS) + dot(70, 72, 6, BRASS) + line("M74 38L88 14", 3, "#b9b0a4")],
+  ["Globe", line("M50 82v8M34 90h32", 6, W1) + dot(50, 48, 31, "#4f8296") + shape("M34 26q16-10 20 2t-10 14-4 14-14-8 8-22zM62 46q14-4 14 8t-12 18-8-14 6-12z", "#8fb070") + line("M50 11A37 37 0 0 1 50 85", 4, BRASS)],
+  ["Tulips", line("M50 60L34 30M50 60V24M50 60l16-30", 3, "#3f7a55") + ["#d9597a", "#e8b04a", "#d9694a"].map((c, i) => shape(`M${25 + i * 16} ${[32, 24, 32][i]}v-15l5 5 4-7 4 7 5-5v15q-9 9-18 0z`, c)).join("") + shape("M36 54h28l5 34H31z", "#e9ddc4") + box(36, 62, 28, 4, "#4d6b86")],
+  ["Letters", box(20, 52, 58, 36, "#e9d3a8", 2) + shape("M20 52l29 21 29-21z", "#cfae7a") + `<g transform="rotate(-9 50 50)">${box(18, 34, 58, 36, CREAM, 2)}${shape("M18 34l29 21 29-21z", "#ddc79b")}${dot(47, 53, 5, "#b8432f")}</g>`],
+];
+export const trinket = id => { const [name, d] = SMALL[hash(id + "shelf") % SMALL.length]; return `<figure class="keep">${svg(100, 100, d)}<figcaption>${name}</figcaption></figure>`; };
