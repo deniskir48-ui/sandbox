@@ -1,0 +1,40 @@
+# A Light Left On
+
+Сайт памяти: карточки, огонёк на сутки, дни памяти, слова посетителей. Интерфейс на английском.
+Ссылки ведут только на YouTube, IMDb и Wikipedia.
+
+- `public/` сам сайт, `public/admin.html` проверка записей
+- `worker/` сервер Cloudflare: общие огоньки и слова, база D1 (`schema.sql`)
+- `tools/people.txt` все карточки, одна строка на человека
+
+## Добавить человека
+
+Строка в `tools/people.txt`, затем:
+
+```bash
+cd tools && python3 build.py && python3 images.py && python3 crop.py
+```
+
+`build.py` берёт даты и адреса IMDb из Wikidata и печатает названия, которых там нет.
+`images.py` берёт портреты и лицензии с Wikimedia Commons. Другое фото задаётся в `image_overrides.json`, кадр в `crops.json`.
+
+## Запустить у себя
+
+Нужен файл `.dev.vars` со строками `VISITOR_SALT=...` и `ADMIN_TOKEN=...`.
+
+```bash
+npx wrangler d1 execute a-light-left-on --local --file schema.sql
+npx wrangler dev
+```
+
+## Выложить
+
+1. `npx wrangler d1 create a-light-left-on`, полученный id вписать в `wrangler.jsonc`
+2. `npx wrangler d1 execute a-light-left-on --remote --file schema.sql`
+3. `npx wrangler deploy`
+4. `npx wrangler secret put VISITOR_SALT` (длинная случайная строка) и `npx wrangler secret put ADMIN_TOKEN` (пароль для `/admin`)
+
+## Слова посетителей
+
+Сначала автоматический фильтр (`public/filter.js`): ссылки, контакты, ругань, капслок. Всё остальное ждёт одобрения на `/admin`.
+Адрес посетителя не хранится, только хеш с солью. Число огоньков показывается от 10 (`SHOW_FROM` в `public/app.js`).
