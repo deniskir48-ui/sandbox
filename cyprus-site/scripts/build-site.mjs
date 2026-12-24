@@ -245,9 +245,11 @@ const searchText = (e, cfg) => { const base = `${e.display_title ?? ''} ${e.titl
 const offerPrice = (e) => { if (isFree(e) || /^(вход[^,;€]*)?(бесплатн|свободн|free)/i.test(e.price ?? '')) return 0;
   const n = [...(e.price ?? '').matchAll(/€\s?(\d+(?:[.,]\d+)?)|(\d+(?:[.,]\d+)?)\s?€/g)].map((m) => Number((m[1] ?? m[2]).replace(',', '.')));
   return n.length ? Math.min(...n) : null; };
+// Сдвиг времени на Кипре в этот день: зимой +02:00, летом (с последнего воскресенья марта до последнего воскресенья октября) +03:00.
+const tzCy = (iso) => { const h = new Date(`${iso}T12:00:00Z`).toLocaleString('en-GB', { timeZone: 'Asia/Nicosia', hour: '2-digit', hour12: false }); return `+0${+h - 12}:00`; };
 // Разметка schema.org Event для поисковиков (страница сайта; в артефакте не нужна).
 const jsonLd = (list, cfg) => JSON.stringify(list.map((e) => {
-  const t = (iso, hm) => (hm ? `${iso}T${hm}:00+02:00` : iso);
+  const t = (iso, hm) => (hm ? `${iso}T${hm}:00${tzCy(iso)}` : iso);
   return {
     '@context': 'https://schema.org', '@type': 'Event', name: e.display_title ?? e.title,
     startDate: t(e.date, isLong(e) ? null : e.time), endDate: isLong(e) ? e.end_date : t(e.date, e.end_time ?? null),
