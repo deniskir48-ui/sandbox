@@ -102,7 +102,7 @@ function drawCity() {
 
 /* A street up close */
 const glow = id => { const c = lights[id] || 0; return !isLit(id) ? 0 : c >= 200 ? 4 : c >= 50 ? 3 : c >= 10 ? 2 : 1; }; // the more visitors, the brighter
-const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // a candle on the sill marks your own light
+const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // a small lamp by the name marks your own light
 const EVEN = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37"];
 const post = `<div class="post"></div>`;
 const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><g class="snow" fill="#f6f1e6"><path d="M14 66q8-36 34-36t34 36q-10-12-18-6-8-10-17-2-9-8-17 2-8-4-16 6z"/><path d="M95 100q7-28 27-28t27 28q-8-9-14-4-7-8-13-1-7-7-13 1-7-4-14 4z"/><path d="M62 178q0-7 6-7h38q6 0 6 7z"/></g><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
@@ -121,7 +121,7 @@ function tonight() {
   const week = take([...WEEK].map(id => byId.get(id))).slice(0, 10), mine = take(P.filter(p => litUntil(p.id))).slice(0, 10);
   const loved = take(P.filter(p => (lights[p.id] || 0) >= SHOW_FROM).sort((a, b) => lights[b.id] - lights[a.id])).slice(0, 10);
   const dark = take(daily(P.filter(p => !isLit(p.id)), 10)), late = take([...P].sort((a, b) => b.died.localeCompare(a.died))).slice(0, 10);
-  return [[week, "This is their week", "The city keeps these lights on"], [mine, "Your lights", "A candle marks each one"], [loved, "Brightest tonight", "Most visitors in the last day"],
+  return [[week, "This is their week", "The city keeps these lights on"], [mine, "Your lights", "They stay on for a day"], [loved, "Brightest tonight", "Most visitors in the last day"],
     [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post + `<div class="step">${catSitting}</div>` : "")).join("");
 }
 const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
@@ -132,7 +132,7 @@ function drawStreet(year) {
   const w = words(); let html;
   if (w.length) { const l = sorted.filter(p => w.every(x => hay.get(p.id).includes(x))); html = chunks(l, 10).map((h, i) => house(h, "Found", people(l.length), "", i)).join(""); }
   else if (place === "tonight") html = tonight();
-  else if (place === "mine") html = chunks(P.filter(p => litUntil(p.id)), 10).map((h, i) => house(h, "Your lights", "A candle marks each one", "", i)).join("") || `<div class="none"><b>No lights of yours right now</b><p>Step into any room and pull the lamp cord.</p><button class="btn main" type="button" data-place="tonight">Back to tonight</button></div>`;
+  else if (place === "mine") html = chunks(P.filter(p => litUntil(p.id)), 10).map((h, i) => house(h, "Your lights", "They stay on for a day", "", i)).join("") || `<div class="none"><b>No lights of yours right now</b><p>Step into any room and pull the lamp cord.</p><button class="btn main" type="button" data-place="tonight">Back to tonight</button></div>`;
   else if (KINDS[place]) html = DISTRICTS.map((d, i) => [d, P.filter(p => p.kind === place && districtOf(streetOf(p)) === d).sort((a, b) => a.died.localeCompare(b.died))]).filter(x => x[1].length).map(([d, l], i) => chunks(l, 12).map(h => house(h, districtName(d), people(l.length), place)).join("") + (i % 2 ? post : "")).join("") + garden;
   else html = STREETS.filter(s => s.district === place).map((s, n) => corner(s) + CRAFTS.map(k => [k, s.people.filter(p => p.kind === k)]).filter(x => x[1].length).map(([k, h]) => house(h, KINDS[k], people(h.length), k)).join("") + (n % 3 === 1 ? garden : "")).join("") + garden;
   $("street").innerHTML = html || `<div class="none"><b>No window by that name</b><p>Check the spelling, or try a song, a film or a year.</p><button class="btn main" type="button" data-clear>Clear the search</button></div>`;
@@ -157,7 +157,7 @@ const OBJ = {
   Read: ["Books", `<svg viewBox="0 0 128 100"><rect x="14" y="26" width="18" height="70" fill="#2f5a52"/><rect x="32" y="14" width="22" height="82" fill="#c14f3c"/><rect x="54" y="32" width="14" height="64" fill="#e0b04f"/><rect x="68" y="20" width="18" height="76" fill="#3c5478"/><path d="M88 28l16-4 14 70-16 3z" fill="#7a4a6a"/><path d="M36 26h14M36 31h14M72 32h10M17 38h12M57 44h8M57 48h8" stroke="#fff7e6" stroke-width="2.500"/></svg>`],
   Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
 };
-const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `A candle burns in their window until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" }).replace(/\s/, "\u00a0")}, ${MON[d.getMonth()]}\u00a0${d.getDate()}.`; };
+const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" }).replace(/\s/, "\u00a0")}, ${MON[d.getMonth()]}\u00a0${d.getDate()}.`; };
 function tellText(id) {
   const c = lights[id] || 0;
   if (litUntil(id)) return c >= SHOW_FROM ? `Your light is on, one of ${c.toLocaleString("en")} today.` : "Your light is on.";
