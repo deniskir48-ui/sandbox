@@ -9,6 +9,7 @@
 - `public/icons.js` рисунки мелких вещей, `tools/things.txt` кому какая вещь, `tools/why.txt` почему (после правки `python3 tools/things.py`), `public/keepsakes.js` 49 вещей, нарисованных отдельно
 - `public/decor.js` комнаты: афиши из песен, фильмов и книг человека, мебель по профессии (правила в `pick`)
 - `public/card.js` картинка "I left a light on for..." с горящим окном и запиской гостя, рисуется в браузере и никуда не отправляется
+- `public/day/` дни рождения и ухода файлами для календаря гостя, их делает `tools/pages.py`
 - `public/cosy.js` погода по сезону, дым, кот, звук
 - `public/houses.js`, `public/keepsakes.js` рисунки домов и личных вещей
 - `tools/people.txt` все карточки, одна строка на человека

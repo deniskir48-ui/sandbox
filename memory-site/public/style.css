@@ -555,17 +555,21 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 @media(max-width:1060px) and (min-width:821px){.kinds{flex-wrap:nowrap;gap:0}.kinds button{padding-inline:9px;white-space:nowrap}.bar{display:block}.count{text-align:left;padding-top:4px}}
 
 /* A light first, then a word, then a picture to take away */
-.word{width:min(300px,100%);margin:22px auto 0;text-align:left}.word .btn[data-card]{display:block;margin:14px auto 0}
+.word{width:min(300px,100%);margin:22px auto 0;text-align:left}
 .word .note{padding-top:30px}.word .note label{font-size:17px}#said:empty{display:none}#said{margin:12px 0 0;text-align:center;font-size:15px}
 .word.new{animation:rise .7s 1s both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}
-#pic{width:fit-content;max-width:100vw;height:auto;max-height:100dvh;margin:auto;padding:14px;background:none;overflow:auto;text-align:center}#pic::backdrop{background:#120d14e0}
+#pic{width:fit-content;max-width:100vw;height:fit-content;max-height:100dvh;margin:auto;padding:14px;background:none;overflow:auto;text-align:center}#pic::backdrop{background:#17101af5}
 #pic img{display:block;width:auto;height:auto;max-width:min(100%,460px);max-height:calc(100dvh - 120px);margin:auto;box-shadow:0 10px 40px #000a}#pic p{max-width:380px;margin:12px auto 0;font-size:15px}
 #pic div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}#pic .btn{color:#fff4dc;display:inline-flex;align-items:center;min-height:48px;text-decoration:none}
 @media(max-width:820px){.word{order:8;align-self:center;width:min(360px,100%);margin-top:20px}}
-.word .btn[data-card]{border-color:currentColor}.word textarea{field-sizing:content;max-height:260px}
+.after{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}.after .btn{border-color:currentColor;padding-inline:15px}.word textarea{field-sizing:content;max-height:260px}
 .near,.notes{max-width:none;margin:0;padding:0}.near{margin-top:44px}.near h3,.notes h3{font-size:26px}.near div{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:16px;max-width:none}.near a{font-size:14px;line-height:1.3}
 .in>.notes{grid-column:1/-1;margin-top:44px}
 @media(max-width:820px){.notes{order:12}.near{order:13}.near div{grid-template-columns:repeat(3,minmax(0,140px));justify-content:start}}
 #pic .btn.main{color:var(--ink)}
 #said{text-wrap:balance}
 .notes .pins{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+button.cal{border:0;border-radius:0;color:#241a1c}button.cal:hover{transform:translateY(-4px)}
+#pic h2{font-size:30px;margin:10px 0 0;color:#fff4dc}#pic .leaves{gap:28px;margin:26px 0 20px}
+#pic .cal{display:block;width:140px;max-width:none!important;color:#241a1c;text-decoration:none;box-shadow:0 10px 26px #0009;rotate:-1.5deg;transition:transform .2s}#pic .cal+.cal{rotate:1.2deg}#pic a.cal:is(:hover,:focus-visible){transform:translateY(-6px)}
+#pic .cal b,#pic .cal small{display:block}#pic .cal b{padding:7px 4px;font-size:16px}#pic .cal strong{font-size:66px}#pic .cal small{font-size:15px}#pic .cal u{display:block;margin-top:6px;padding:9px 0 4px;border-top:1.5px dashed #d8c9b4;font-weight:600;text-underline-offset:4px}

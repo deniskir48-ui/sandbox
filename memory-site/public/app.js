@@ -187,7 +187,7 @@ function openRoom(id) {
   $("room").innerHTML = `<div class="room ${l.cls}" style="--w:${WALL[p.kind]};${l.css}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
-      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button><div class="word" id="word" hidden><div id="paper"></div><p id="said" role="status"></p><button class="btn" type="button" data-card>Make a picture to share</button></div></div>${d.right}</div>
+      <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button><div class="word" id="word" hidden><div id="paper"></div><p id="said" role="status"></p><div class="after"><button class="btn" type="button" data-card>Make a picture</button><button class="btn" type="button" data-days>Remind me</button></div></div></div>${d.right}</div>
     <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}, ${parseInt(p.born)}–${parseInt(p.died)}</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || trinket(id)}</div>
       <div id="player"></div><ul class="items" id="items"></ul>${neighbours(p)}</div>
@@ -254,6 +254,13 @@ async function say() {
     if (current === id) drawWords(id);
   } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); btn.disabled = false; }
 }
+/* Their day in the visitor's own calendar: a plain .ics file from tools/pages.py, nothing is sent or kept */
+function days() {
+  const p = byId.get(current), leaf = k => { const [y, m, d] = p[k].split("-"), t = `<b>${MON[m - 1]}</b><strong>${+d}</strong><small>${k} ${+y}</small>`; return HASH ? `<span class="cal">${t}</span>` : `<a class="cal" href="/day/${p.id}-${k}.ics" aria-label="Add ${MON[m - 1]} ${+d}, the day ${esc(p.name)} ${k === "born" ? "was born" : "died"}, to your calendar">${t}<u>Add</u></a>`; };
+  $("pic").setAttribute("aria-label", "Their day in your calendar");
+  $("pic").innerHTML = `<h2>Let your calendar remember</h2><div class="leaves">${leaf("born")}${p.diedAbout ? "" : leaf("died")}</div><p>${HASH ? "On the site, pressing a day adds it to your calendar, and it comes back every year. This preview cannot do that." : "Press a day to add it to your calendar. It comes back every year. No email, no account."}</p><div><button class="btn" type="button" data-shut>Back to the room</button></div>`;
+  $("pic").showModal();
+}
 /* The picture to share. It is made here, in the browser, and goes only where the visitor sends it. */
 let shot = null;
 async function picture(b) {
@@ -265,6 +272,7 @@ async function picture(b) {
     const file = new File([blob], `a-light-for-${p.id}.jpg`, { type: "image/jpeg" }), url = URL.createObjectURL(blob); if (shot) URL.revokeObjectURL(shot.url);
     shot = { url, data: { files: [file], text: `I left a light on for ${p.name}. ${location.href}` } };
     const can = !HASH && !!navigator.canShare?.({ files: [file] });
+    $("pic").setAttribute("aria-label", "Your picture");
     $("pic").innerHTML = `<img src="${url}" width="1080" height="1920" alt="An evening house with a lit window. I left a light on for ${esc(p.name)}, ${years(p)}.">${HASH ? "<p>On the site there are buttons here to share or save it. In this preview, press and hold the picture or right-click it.</p>" : ""}<div>${can ? `<button class="btn main" type="button" data-share>Share</button>` : ""}${HASH ? "" : `<a class="btn${can ? "" : " main"}" href="${url}" download="${file.name}">Save picture</a>`}<button class="btn" type="button" data-shut>Back to the room</button></div>`;
     $("pic").showModal();
   } catch { $("said").textContent = "The picture did not come out. Try again."; }
@@ -322,6 +330,7 @@ document.addEventListener("click", e => {
   else if (b.id === "sound") { const on = toggleSound(() => { b.lastChild.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.lastChild.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
   else if ("card" in d) picture(b);
+  else if ("days" in d) days();
   else if ("share" in d) navigator.share(shot.data).catch(() => {});
   else if ("shut" in d) $("pic").close();
   else if (d.thing) { thing = d.thing; drawThing(); }

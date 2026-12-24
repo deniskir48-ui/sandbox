@@ -1,6 +1,7 @@
-"""Makes what search engines and messengers read: public/p/<id>.html, public/year/<year>.html, public/og/<id>.jpg, sitemap.xml, robots.txt.
+"""Makes what search engines and messengers read: public/p/<id>.html, public/year/<year>.html, public/og/<id>.jpg, sitemap.xml, robots.txt,
+and public/day/<id>-born.ics, <id>-died.ics: a person's day for a visitor's calendar.
 Wrangler runs it before every deploy. Nothing it makes is kept in git. The address of the site: SITE below, or the SITE variable."""
-import json,html,os,pathlib,re,sys
+import calendar,datetime,json,html,os,pathlib,re,sys
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 SITE=os.environ.get("SITE","https://alightstillon.com").rstrip("/")
@@ -54,6 +55,24 @@ def year(s):
     names=", ".join(p["name"] for p in l[:4])
     ld={"@context":"https://schema.org","@type":"ItemList","name":f"People we lost in {the}","itemListElement":[{"@type":"ListItem","position":n+1,"name":p["name"],"url":f"{SITE}/p/{p['id']}"} for n,p in enumerate(l)]}
     return page(f"year/{s}",f"Famous people who died in {the} | A Light Still On",cut(f"{names}{' and others' if len(l)>4 else ''}. Walk down {sname(s)} and leave a light on for someone whose work you love."),body,ld,"og/city.jpg","website")
+# A day that comes back every year in the visitor's own calendar
+def ics(p,k,today=None):
+    today=today or datetime.date.today();y,m,d=map(int,p[k].split("-"));leap=(m,d)==(2,29)
+    on=lambda n:datetime.date(n,m,calendar.monthrange(n,2)[1] if leap else d) # February 29 falls on the last day of February
+    day=on(today.year) if on(today.year)>=today else on(today.year+1);url=f"{SITE}/p/{p['id']}"
+    t=lambda s:s.replace("\\","\\\\").replace(";","\\;").replace(",","\\,").replace("\n","\\n")
+    L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//A Light Still On//EN","CALSCALE:GREGORIAN","METHOD:PUBLISH","BEGIN:VEVENT",
+       f"UID:{p['id']}-{k}@{SITE.split('//')[-1]}",f"DTSTAMP:{today:%Y%m%d}T000000Z",f"DTSTART;VALUE=DATE:{day:%Y%m%d}",f"DTEND;VALUE=DATE:{day+datetime.timedelta(1):%Y%m%d}",
+       "RRULE:FREQ=YEARLY"+(";BYMONTH=2;BYMONTHDAY=-1" if leap else ""),f"SUMMARY:{t('Leave a light on for '+p['name'])}",f"DESCRIPTION:{t(('Born' if k=='born' else 'Died')+' '+long(p[k])+'.'+chr(10)+url)}",f"URL:{url}","TRANSP:TRANSPARENT",
+       "BEGIN:VALARM","ACTION:DISPLAY",f"DESCRIPTION:{t('Leave a light on for '+p['name'])}","TRIGGER:PT9H","END:VALARM","END:VEVENT","END:VCALENDAR"]
+    out=[]
+    for l in L: # lines of the format are at most 75 bytes
+        while len(l.encode())>75:
+            n=74
+            while len(l[:n].encode())>74:n-=1
+            out.append(l[:n]);l=" "+l[n:]
+        out.append(l)
+    return "\r\n".join(out)+"\r\n"
 # Pictures for links: the lit window
 def F(n,s):return ImageFont.truetype(str(H/f"fonts/{n}.ttf"),s)
 def fit(d,t,w,size):
@@ -94,12 +113,13 @@ def city():
         d.rectangle((x,540,x+400,630),fill="#2a1c20");x+=400
     c.save(PUB/"og/city.jpg",quality=85)
 if __name__=="__main__":
-    for x in("p","year","og"):(PUB/x).mkdir(exist_ok=True)
-    keep={"p":set(BY),"year":set(ST),"og":set(BY)|{"city"}}
+    for x in("p","year","og","day"):(PUB/x).mkdir(exist_ok=True)
+    keep={"p":set(BY),"year":set(ST),"og":set(BY)|{"city"},"day":{f"{p['id']}-{k}" for p in P for k in(("born",) if p.get("diedAbout") else ("born","died"))}}
     for k,v in keep.items():
         for f in (PUB/k).iterdir():
             if f.stem not in v:f.unlink() # someone was taken out of people.txt
     for p in P:(PUB/f"p/{p['id']}.html").write_text(person(p),"utf8")
+    for f in keep["day"]:(PUB/f"day/{f}.ics").write_bytes(ics(BY[f[:-5]],f[-4:]).encode())
     for s in KEYS:(PUB/f"year/{s}.html").write_text(year(s),"utf8")
     todo=[p for p in P if not (PUB/f"og/{p['id']}.jpg").exists() or ((PUB/f"img/{p['id']}.jpg").exists() and (PUB/f"img/{p['id']}.jpg").stat().st_mtime>(PUB/f"og/{p['id']}.jpg").stat().st_mtime)]
     with ProcessPoolExecutor() as x:list(x.map(og,todo,chunksize=20))
