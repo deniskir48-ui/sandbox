@@ -37,6 +37,9 @@ npx wrangler dev
 3. `npx wrangler deploy`
 4. `npx wrangler secret put VISITOR_SALT` (длинная случайная строка) и `npx wrangler secret put ADMIN_TOKEN` (пароль для `/admin`)
 
+Перед каждой выкладкой `tools/pages.py` сам делает страницы для поиска: `/p/<человек>`, `/year/<год>`, картинки для ссылок, `sitemap.xml` и `robots.txt` (нужен Python с Pillow). Адрес сайта стоит в `SITE` вверху этого файла и в `public/index.html`.
+Подключите домен в настройках воркера в Cloudflare, затем добавьте `sitemap.xml` в Google Search Console.
+
 ## Слова посетителей
 
 Сначала автоматический фильтр (`public/filter.js`): ссылки, контакты, ругань, капслок. Всё остальное ждёт одобрения на `/admin`.

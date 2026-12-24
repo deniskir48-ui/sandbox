@@ -2,7 +2,8 @@
   "name": "a-light-still-on",
   "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "build": { "command": "python3 tools/pages.py" },
+  "assets": { "directory": "public", "binding": "ASSETS", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] },
   // Put the real id here after: npx wrangler d1 create a-light-still-on
   "d1_databases": [{ "binding": "DB", "database_name": "a-light-still-on", "database_id": "00000000-0000-0000-0000-000000000000" }],
   "triggers": { "crons": ["17 4 * * *"] }

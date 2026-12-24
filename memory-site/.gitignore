@@ -3,3 +3,8 @@ node_modules/
 .wrangler/
 .dev.vars
 preview/
+public/p/
+public/year/
+public/og/
+public/sitemap.xml
+public/robots.txt

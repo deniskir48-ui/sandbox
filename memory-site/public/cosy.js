@@ -43,7 +43,7 @@ let ac, wall, level, source, inRoom = false, turn = day % TUNES.length, failed =
 async function playNext() {
   const name = TUNES[turn++ % TUNES.length];
   try {
-    const r = await fetch(`music/${name}.mp3`); if (!r.ok) throw new Error(r.status);
+    const r = await fetch(new URL(`music/${name}.mp3`, import.meta.url)); if (!r.ok) throw new Error(r.status);
     const buffer = await ac.decodeAudioData(await r.arrayBuffer());
     source = ac.createBufferSource(); source.buffer = buffer; source.connect(wall); source.onended = () => setTimeout(playNext, 5000); source.start();
   } catch (e) { failed?.(e); }
