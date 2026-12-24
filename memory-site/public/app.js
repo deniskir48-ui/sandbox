@@ -3,7 +3,8 @@ import { check, MAX } from "./filter.js";
 const $ = id => document.getElementById(id);
 const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG;
 const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many candles burn
-const KINDS = { all: "All", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport" };
+const KINDS = { all: "All", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport", recent: "Lost recently" };
+const RECENT = new Date().getFullYear() - 1; // this year and last year
 const MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const norm = s => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/[’']/g, "").toLowerCase();
@@ -64,7 +65,7 @@ function upcoming() {
 function drawSoon() {
   const list = upcoming().slice(0, 4), n = new Date(), serial = Math.floor(Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / DAY);
   const when = l => l === 0 ? "today" : l === 1 ? "tomorrow" : `in ${l} days`;
-  const what = e => `${e.type === "born" ? "Born" : "Died"} ${e.n} year${e.n === 1 ? "" : "s"} ago`;
+  const what = e => !e.n ? "Died today" : `${e.type === "born" ? "Born" : "Died"} ${e.n} year${e.n === 1 ? "" : "s"} ago`;
   const [f, ...rest] = list, all = ways(f.p).filter(x => x[0] !== "Learn").flatMap(x => x[1]), pick = all[serial % all.length];
   $("soon-h").textContent = f.left === 0 ? `Today, ${f.date}` : "Coming up";
   $("soon").innerHTML = rest.reverse().map(e => `<button class="slip" type="button" data-open="${e.p.id}"><span class="name">${esc(e.p.name)}</span><b>${e.date}</b><small>${what(e)}</small><small>${when(e.left)}</small></button>`).join("")
@@ -80,7 +81,8 @@ const hay = new Map(P.map(p => [p.id, norm([p.name, p.who, ...["listen", "watch"
 $("kinds").innerHTML = Object.entries(KINDS).map(([k, v]) => `<button type="button" data-kind="${k}" aria-pressed="${k === kind}">${v}</button>`).join("");
 function drawGrid() {
   const words = norm($("q").value).split(/\s+/).filter(Boolean);
-  const list = sorted.filter(p => (kind === "all" || p.kind === kind) && words.every(w => hay.get(p.id).includes(w)));
+  const list = sorted.filter(p => (kind === "all" || p.kind === kind || kind === "recent" && p.died >= `${RECENT}`) && words.every(w => hay.get(p.id).includes(w)));
+  if (kind === "recent") list.sort((a, b) => b.died.localeCompare(a.died));
   $("count").textContent = `${list.length} card${list.length === 1 ? "" : "s"}`;
   $("grid").innerHTML = list.map(p => `<article class="c ${litUntil(p.id) ? "lit" : ""}" data-card="${p.id}">
     <button class="open" type="button" data-open="${p.id}">${photo(p)}<span class="name">${esc(p.name)}</span><span class="yrs">${years(p)}</span></button>${lightBtn(p.id)}</article>`).join("")

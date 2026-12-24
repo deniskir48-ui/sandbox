@@ -1,16 +1,19 @@
 """people.txt + Wikidata -> ../people.js (dates, IMDb ids, checked Wikipedia titles) and work/images.json.
 Run: python3 build.py   Titles that Wikidata does not know are printed: fix them in people.txt."""
-import json,subprocess,re,unicodedata,urllib.parse as U,pathlib,sys
+import json,time,subprocess,re,unicodedata,urllib.parse as U,pathlib,sys
 H=pathlib.Path(__file__).parent;W=H/"work";W.mkdir(exist_ok=True)
 rows=[l.split("|") for l in (H/"people.txt").read_text("utf8").splitlines() if l and l[0]!="#"]
 bad=[r[0] for r in rows if len(r)!=7]
 if bad: sys.exit(f"wrong number of columns: {bad}")
 def sparql(titles,body,sel):
     out=[]
-    for i in range(0,len(titles),90):
-        v=" ".join(json.dumps(t,ensure_ascii=False)+"@en" for t in titles[i:i+90])
+    for i in range(0,len(titles),60):
+        v=" ".join(json.dumps(t,ensure_ascii=False)+"@en" for t in titles[i:i+60])
         q=f"SELECT ?t {sel} WHERE{{VALUES ?t{{{v}}} ?a schema:name ?t;schema:isPartOf <https://en.wikipedia.org/>;schema:about ?p. {body}}}"
-        r=subprocess.run(["curl","-s","--fail","-m","55","-A","memorial-site-build/1.0 (static site script)","-H","Accept: application/sparql-results+json","--data-urlencode","query="+q,"https://query.wikidata.org/sparql"],capture_output=True)
+        for n in range(3):
+            r=subprocess.run(["curl","-s","--fail","-m","30","-A","memorial-site-build/1.0 (static site script)","-H","Accept: application/sparql-results+json","--data-urlencode","query="+q,"https://query.wikidata.org/sparql"],capture_output=True)
+            if not r.returncode:break
+            time.sleep(12)
         if r.returncode: sys.exit("Wikidata refused, try again in a minute")
         out+=[{k:x["value"] for k,x in b.items()} for b in json.loads(r.stdout)["results"]["bindings"]]
     return out
@@ -18,7 +21,8 @@ split=lambda s:[x.strip() for x in s.split(";") if x.strip()]
 short=lambda t:re.sub(r" \([^)]*\)$","",t)
 slug=lambda t:re.sub(r"[^a-z0-9]+","-",unicodedata.normalize("NFKD",short(t)).encode("ascii","ignore").decode().lower()).strip("-")
 # Wikidata gives two dates for these; the ones used by Wikipedia:
-DATES={"Marilyn Monroe":("1926-06-01","1962-08-04"),"Gene Hackman":("1930-01-30","2025-02-18"),"Anna Pavlova":("1881-02-12","1931-01-23"),"Alexander McQueen":("1969-03-17","2010-02-11")}
+DATES={"Marilyn Monroe":("1926-06-01","1962-08-04"),"Gene Hackman":("1930-01-30","2025-02-18"),"Anna Pavlova":("1881-02-12","1931-01-23"),"Bonnie Tyler":("1951-06-08","2026-07-08"),"Roger Allers":("1949-06-29","2026-01-17"),"Alexander McQueen":("1969-03-17","2010-02-11")}
+YEARS={"My Left Foot":"1989"}  # wrong in Wikidata
 P={}
 for x in sparql([r[0] for r in rows],"OPTIONAL{?p wdt:P569 ?b} OPTIONAL{?p wdt:P570 ?d} OPTIONAL{?p wdt:P18 ?i} OPTIONAL{?p wdt:P345 ?m}","?b ?d ?i ?m"):P.setdefault(x["t"],[]).append(x)
 films=sorted({f for r in rows for f in split(r[5]) if not f.startswith("yt:")});books=sorted({b for r in rows for b in split(r[6])})
@@ -45,7 +49,7 @@ for t,kind,who,about,songs,watch,read in rows:
         m=F.get(f,{})
         if "m" not in m:print("FILM?",f,m)
         yr=re.search(r"\((\d{4}) ",f)
-        w.append([short(f),yr[1] if yr else m.get("y","").replace("9999",""),m.get("m","")])
+        w.append([short(f),YEARS[f] if f in YEARS else yr[1] if yr else m.get("y","").replace("9999",""),m.get("m","")])
     if w:p["watch"]=w
     if read:
         for b in split(read):

@@ -829,5 +829,415 @@ window.CREDITS = {
 "author": "Nationaal Archief",
 "lic": "CC BY-SA 3.0 nl",
 "src": "https://commons.wikimedia.org/wiki/File:Johan_Cruyff_in_trainingspak_Nederlands_Elftal_,_kop.jpg"
+},
+"marianne-faithfull": {
+"author": "Manfred Werner - Tsui",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Marianne_Faithfull,_Women%27s_World_Awards_2009_b.jpg"
+},
+"garth-hudson": {
+"author": "Heinrich Klaffs",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:The_Band_-2005710053-.jpg"
+},
+"sam-moore": {
+"author": "Sam Moore and Joyce Moore",
+"lic": "CC BY 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Samm1_(2).jpg"
+},
+"roberta-flack": {
+"author": "Atlantic Records",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Roberta_Flack_1976.jpg"
+},
+"sly-stone": {
+"author": "NBC",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Sly_Stone_performing_on_Midnight_Special_on_NBC,_1973.jpg"
+},
+"lalo-schifrin": {
+"author": "Alexandra Spürk ( Alexi )",
+"lic": "CC BY-SA 2.5",
+"src": "https://commons.wikimedia.org/wiki/File:Lalo_schifrin_(cropped)_(2).jpg"
+},
+"connie-francis": {
+"author": "Unknown author",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Connie_Francis_1964.jpg"
+},
+"chuck-mangione": {
+"author": "John Mathew Smith and celebrity-photos.com from Laurel, Maryland",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Chuck_Mangione_1998.jpg"
+},
+"tom-lehrer": {
+"author": "Paul Winik of Boston",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tom_Lehrer_in_c._1957.jpg"
+},
+"rick-davies": {
+"author": "Ueli Frey",
+"lic": "CC BY-SA 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Supertramp_-_Rick_Davies_(1979).png"
+},
+"d-angelo": {
+"author": "Roquai",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:D%27Angelo_Pori_Jazz_2012_(cropped).jpg"
+},
+"ace-frehley": {
+"author": "Casablanca Records",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Kiss_-_Ace_Frehley_(1977).jpg"
+},
+"jimmy-cliff": {
+"author": "Thesupermat",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Jimmy_Cliff_-_Festival_du_Bout_du_Monde_2012_-_022_(cropped).jpg"
+},
+"steve-cropper": {
+"author": "Thomas Andersen",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Steve_Cropper.JPG"
+},
+"chris-rea": {
+"author": "Andrzej Barabasz (Chepry)",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Chris_Rea_01_AB.jpg"
+},
+"bob-weir": {
+"author": "The White House",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Bob_Weir_on_December_8,_2024_in_the_White_House_Oval_Office_(cropped).jpg"
+},
+"neil-sedaka": {
+"author": "AVRO",
+"lic": "CC BY-SA 3.0 nl",
+"src": "https://commons.wikimedia.org/wiki/File:Neil_Sedaka_-_TopPop_1974_3_(cropped).png"
+},
+"asha-bhosle": {
+"author": "Bollywood Hungama",
+"lic": "CC BY 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Asha_Bhosle_-_still_47160_crop_(cropped).jpg"
+},
+"sonny-rollins": {
+"author": "Distributed by Milestone Records",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Sonny_Rollins_1974_press_photo.jpg"
+},
+"abdullah-ibrahim": {
+"author": "Tore Sætre",
+"lic": "CC BY-SA 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Abdullah_Ibrahim_Oslo_Jazzfestival_(191335)_(cropped).jpg"
+},
+"peabo-bryson": {
+"author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Peabo_Bryson.jpg"
+},
+"bonnie-tyler": {
+"author": "Stefan Brending ( 2eight )",
+"lic": "CC BY-SA 3.0 de",
+"src": "https://commons.wikimedia.org/wiki/File:2016_Bonnie_Tyler_-_by_2eight_-_DSC8647.jpg"
+},
+"glen-hansard": {
+"author": "Sven-Sebastian Sajak",
+"lic": "CC BY-SA 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:WP2016_GlenHansard_FFM.jpg"
+},
+"dolly-parton": {
+"author": "David Gahr",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton.jpg"
+},
+"cassandra-wilson": {
+"author": "Professor Bop",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Cassandra_Wilson.jpg"
+},
+"andy-taylor": {
+"author": "Brian Aris; Distributed by Capitol Records",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Andy_Taylor_-_Duran_Duran_1983.jpg"
+},
+"don-mclean": {
+"author": "A Howard",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:DonMcLeanWestport2009.jpg"
+},
+"duncan-sheik": {
+"author": "P.B. Rage",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Duncan_Sheik.jpg"
+},
+"frankie-valli": {
+"author": "NewShirtAgency",
+"lic": "CC0",
+"src": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_(2022).jpg"
+},
+"michelle-trachtenberg": {
+"author": "Greg2600",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Michelle_Trachtenberg_(43904360470).jpg"
+},
+"richard-chamberlain": {
+"author": "MGM-TV",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Richard_Chamberlain_-_Dr_Kildare_1964_(cropped).jpg"
+},
+"george-wendt": {
+"author": "Alan Light",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:George_Wendt_1989.jpg"
+},
+"loretta-swit": {
+"author": "CBS Television",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Loretta_Swit_MASH_1972.JPG"
+},
+"malcolm-jamal-warner": {
+"author": "Sean Coon from Greensboro, USA",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Malcolm-Jamal_Warner.jpg"
+},
+"terence-stamp": {
+"author": "Franz Richter ( User:FRZ )",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Terence_Stamp.2794.jpg"
+},
+"claudia-cardinale": {
+"author": "Unknown author",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Claudia_Cardinale_(1960_hq).jpg"
+},
+"graham-greene": {
+"author": "Jared Purdy at https://www.flickr.com/photos/jaredpurdy/",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:GrahamGreene1998.jpg"
+},
+"june-lockhart": {
+"author": "Photographer-Alexander Bender, New York",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:June_Lockhart_1947.JPG"
+},
+"prunella-scales": {
+"author": "John Thaxter",
+"lic": "CC0",
+"src": "https://commons.wikimedia.org/wiki/File:Prunella_Scales_in_2010.JPG"
+},
+"diane-ladd": {
+"author": "Harry Chase, Los Angeles Times",
+"lic": "CC BY 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Diane_Ladd,_1975_(cropped).jpg"
+},
+"udo-kier": {
+"author": "Martin Kraft",
+"lic": "CC BY-SA 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:MJK_10214_Udo_Kier_(Figlia_Mia,_Berlinale_2018).jpg"
+},
+"drew-struzan": {
+"author": "Count3D from Vancouver, Canada",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Drew_Struzan_(2012).jpg"
+},
+"tom-stoppard": {
+"author": "Philip Romano",
+"lic": "CC BY-SA 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Tom_Stoppard.jpg"
+},
+"sophie-kinsella": {
+"author": "Elena Torre from Viareggio, Italia",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Sophie_Kinsella.jpg"
+},
+"mario-vargas-llosa": {
+"author": "Bernard Gotfryd",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Mario_Vargas_Llosa_LCCN2020733847_(cropped).png"
+},
+"frederick-forsyth": {
+"author": "Hannu Lindroos / Helsingin Sanomat",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Frederick-Forsyth-1972.jpg"
+},
+"marjane-satrapi": {
+"author": "Georges Bird",
+"lic": "CC BY 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Marjane_Satrapi_Cannes_2008(Cropped).jpg"
+},
+"sebastiao-salgado": {
+"author": "Fernando Frazão/Agência Brasil",
+"lic": "CC BY 3.0 br",
+"src": "https://commons.wikimedia.org/wiki/File:Sebasti%C3%A3o_Salgado_(cropped).jpg"
+},
+"giorgio-armani": {
+"author": "Jan Schroeder",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:GiorgioArmani.jpg"
+},
+"valentino": {
+"author": "Georges Biard",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Valentino_(cropped).jpg"
+},
+"frank-gehry": {
+"author": "City of Toronto / Jose San Juan",
+"lic": "Attribution",
+"src": "https://commons.wikimedia.org/wiki/File:Frank_Gehry,_Viljo_Revell_Centenary_reception,_2010_(S2311_fl2969_it0089)_(cropped).jpg"
+},
+"david-hockney": {
+"author": "United Press International",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:David_Hockney_in_Washington_Square_Park_(1977).jpg"
+},
+"yayoi-kusama": {
+"author": "Muriel Guingand",
+"lic": "CC BY 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_in_2005.jpg"
+},
+"bela-tarr": {
+"author": "Soppakanuuna",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:B%C3%A9la_Tarr.jpg"
+},
+"catherine-o-hara": {
+"author": "Jerry Avenaim at English Wikipedia",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:CATHERINE_OHARA.jpg"
+},
+"james-van-der-beek": {
+"author": "gdcgraphics",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:JamesVanDerBeekSept2013TIFF.jpg"
+},
+"robert-duvall": {
+"author": "Bernard Gotfryd",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Robert_Duvall_(actor,_at_home,_New_York_City_apartment,_1984)_(cropped).jpg"
+},
+"eric-dane": {
+"author": "DoD News Features",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Eric_Dane_March_2015.jpg"
+},
+"chuck-norris": {
+"author": "Yoni S.Hamenahem",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Chuck_Norris,_The_Delta_Force_1986_(slight_cropped).jpg"
+},
+"roger-allers": {
+"author": "John Mueller",
+"lic": "CC BY 2.5",
+"src": "https://commons.wikimedia.org/wiki/File:Roger_Allers,_34th_Annie_Awards,_2007.jpg"
+},
+"bud-cort": {
+"author": "https://www.flickr.com/people/tibbygirl/",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:BudCort.jpg"
+},
+"anthony-head": {
+"author": "Raven Underwood",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Anthony_Stewart_Head.jpg"
+},
+"brenda-fricker": {
+"author": "Brenda_Fricker_(1990).jpg : Photo by Alan Light derivative work: Wildhartlivie (",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Brenda_Fricker_March_1990.jpg"
+},
+"hayden-panettiere": {
+"author": "Toglenn",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Hayden_Panettiere_2009_(Straighten_Crop).jpg"
+},
+"tim-curry": {
+"author": "Alan Light",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Tim_Curry_cropped.jpg"
+},
+"peter-cullen": {
+"author": "Super Festivals",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Peter_Cullen_Photo_Op_GalaxyCon_Richmond_2020.jpg"
+},
+"patrick-stewart": {
+"author": "Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Patrick_Stewart_1999_(retouch).jpg"
+},
+"eva-marie-saint": {
+"author": "20th Century Fox. Photographer not credited",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Eva_Marie_Saint_(1951).jpg"
+},
+"tom-skerritt": {
+"author": "Gage Skidmore",
+"lic": "CC BY-SA 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Tom_Skerritt_2014_(cropped).jpg"
+},
+"walter-koenig": {
+"author": "Angela George",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:WalterKoenigHWOFSept2012.jpg"
+},
+"stacy-keach": {
+"author": "Columbia Pictures Television",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Stacy_Keach_%22Murder_Me,_Murder_You%22_(1983_Columbia_Pictures_Television_press_photo).jpg"
+},
+"lee-majors": {
+"author": "ABC Television",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Lee_Majors_1972.JPG"
+},
+"lance-henriksen": {
+"author": "Lance_Henriksen_2010.jpg : Saskia Batugowski from Ixelles derivative work: RanZa",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Lance_Henriksen_cropped.jpg"
+},
+"clint-eastwood": {
+"author": "Raffi Asdourian",
+"lic": "CC BY 2.0",
+"src": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg"
+},
+"michael-caine": {
+"author": "Unknown author",
+"lic": "CC BY 4.0",
+"src": "https://commons.wikimedia.org/wiki/File:Michael_Caine_1967_further_crop.tif"
+},
+"jim-lovell": {
+"author": "NASA",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:James_Lovell.jpg"
+},
+"margaret-hamilton": {
+"author": "Daphne Weld Nichols",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg"
+},
+"boris-spassky": {
+"author": "Rob Bogaerts for Anefo",
+"lic": "CC0",
+"src": "https://commons.wikimedia.org/wiki/File:Dhr._Boris_Spassky,_Bestanddeelnr_932-7320.jpg"
+},
+"george-foreman": {
+"author": "Bert Verhoeff, Nationaal Archief, Den Haag, Rijksfotoarchief: Fotocollectie Alge",
+"lic": "CC0",
+"src": "https://commons.wikimedia.org/wiki/File:George_Foreman_(1973).jpg"
+},
+"diogo-jota": {
+"author": "Timmy96",
+"lic": "CC0",
+"src": "https://commons.wikimedia.org/wiki/File:Diogo_Jota_2025_Cropped.jpg"
+},
+"alex-zanardi": {
+"author": "Brunhild Media",
+"lic": "CC BY-SA 3.0",
+"src": "https://commons.wikimedia.org/wiki/File:Alex_Zanardi_(cropped).JPG"
+},
+"kevin-keegan": {
+"author": "Unknown author",
+"lic": "Public domain",
+"src": "https://commons.wikimedia.org/wiki/File:Kevin_keegan_panini_card_(cropped).jpg"
 }
 };
