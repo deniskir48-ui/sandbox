@@ -21,18 +21,14 @@ const ART = [
   (a, b) => seq(5, i => seq(4, k => dot(26 + k * 50, 50 + i * 46, 17, (i + k) % 2 ? a : b))),
   (a, b) => line("M100 250V120", 7, b) + seq(5, i => `<ellipse cx="100" cy="86" rx="17" ry="40" fill="${a}" transform="rotate(${i * 72} 100 118)"/>`) + dot(100, 118, 16, b)
 ];
-const act = (thing, i, label, cls, style, inner) => `<button type="button" class="${cls}" data-show="${thing}" data-i="${i}" style="${style}" aria-label="${label}">${inner}</button>`;
+const act = (el, label, cls, css, inner) => `<${el.tag} ${el.attr} class="${cls}" style="${css}" aria-label="${label}">${inner}</${el.tag}>`;
 const style = (id, n) => { const h = hash(id); return [INKS[(h + n * 3) % INKS.length], ART[((h >>> 7) + n * 3) % ART.length], (h >>> 5) + n & 1 ? "#00000044" : "#ffffff40"]; }; // no two alike in a room
-function poster(thing, i, title, sub, n, id, esc) {
+// The song, film or book itself: el says what a press on it does
+export function poster(thing, title, sub, n, id, esc, el) {
   const [[bg, a, ink], art, b] = style(id, n), long = title.length > 26 || /[^ ]{11}/.test(title) ? " long" : "";
-  if (thing === "Listen") return act(thing, i, `Record: ${esc(title)}`, "deco sleeve" + long, `--bg:${bg};--ink:${ink}`, svg(200, 200, `<g transform="translate(0 -30)">${art(a, b)}</g>`, "art") + `<b>${esc(title)}</b>`);
-  if (thing === "Read") return act(thing, i, `Book: ${esc(title)}`, "deco cover" + long, `--bg:${bg};--ink:${ink}`, `<b>${esc(title)}</b>` + svg(200, 200, `<g transform="translate(20 -4) scale(.8)">${art(a, b)}</g>`, "art") + `<small>${esc(sub)}</small>`);
-  return act(thing, i, `Poster: ${esc(title)}`, "deco bill" + long, `--bg:${bg};--ink:${ink}`, svg(200, 262, art(a, b), "art") + `<b>${esc(title)}</b><small>${esc(sub)}</small>`);
-}
-const EVENT = { music: ["In concert", "One night only"], film: ["Now showing", "A season of films"], word: ["An evening with", "Reading and questions"], stage: ["Exhibition", "Opening night"], science: ["Public lecture", "All are welcome"], sport: ["The big day", "Every seat taken"] };
-function portrait(p, src, esc) { // a printed bill with their own face, in two inks
-  const [bg, a, ink] = INKS[hash(p.id) % INKS.length], [top, foot] = EVENT[p.kind], dark = ink === "#2a1c20" || ink === "#2a2430";
-  return `<div class="deco face${dark ? " light" : ""}" style="--bg:${bg};--ink:${ink};--a:${a}"><small>${top}</small><b class="${p.name.length > 15 || /[^ ]{8}/.test(p.name) ? "long" : ""}">${esc(p.name)}</b><span class="duo">${src ? `<img src="${src}" alt="" loading="lazy">` : ""}</span><small>${foot}</small></div>`;
+  if (thing === "Listen") return act(el, `Record: ${esc(title)}`, "deco sleeve" + long, `--bg:${bg};--ink:${ink}`, svg(200, 200, `<g transform="translate(0 -30)">${art(a, b)}</g>`, "art") + `<b>${esc(title)}</b>`);
+  if (thing === "Read") return act(el, `Book: ${esc(title)}`, "deco cover" + long, `--bg:${bg};--ink:${ink}`, `<b>${esc(title)}</b>` + svg(200, 200, `<g transform="translate(20 -4) scale(.8)">${art(a, b)}</g>`, "art") + `<small>${esc(sub)}</small>`);
+  return act(el, `Poster: ${esc(title)}`, "deco bill" + long, `--bg:${bg};--ink:${ink}`, svg(200, 262, art(a, b), "art") + `<b>${esc(title)}</b><small>${esc(sub)}</small>`);
 }
 
 /* Furniture, by craft and by the words in "who" */
@@ -113,20 +109,14 @@ function clock() { // shows the visitor's own time
   const t = new Date(), m = t.getMinutes(), h = t.getHours() % 12 + m / 60;
   return svg(120, 150, box(56, 100, 8, 34, W3) + dot(60, 134, 11, BRASS) + dot(60, 60, 56, W1) + dot(60, 60, 48, CREAM) + seq(12, i => `<path d="M60 17v${i % 3 ? 5 : 10}" stroke="${INK}" stroke-width="${i % 3 ? 2 : 4}" transform="rotate(${i * 30} 60 60)"/>`) + `<path d="M60 62V36" stroke="${INK}" stroke-width="5" stroke-linecap="round" transform="rotate(${h * 30} 60 60)"/><path d="M60 64V25" stroke="${INK}" stroke-width="3" stroke-linecap="round" transform="rotate(${m * 6} 60 60)"/>` + dot(60, 60, 4, "#c14f3c"), "clock");
 }
-function print(id, n) { const [[bg, a], art, b] = style(id, n); return `<div class="deco print" style="--bg:${bg}" aria-hidden="true">${svg(200, 262, art(a, b), "art")}</div>`; }
 
-export function furnish(p, src, place, signed, base, esc, era) {
-  const works = [...(p.watch || []).map((x, i) => ["Watch", i, x[0], x[1], x[2]]).filter(x => x[4]), ...(p.read || []).map((x, i) => ["Read", i, x[0], p.name]), ...(p.listen || []).map((x, i) => ["Listen", i, x[0], ""])];
-  const order = { music: "Listen", film: "Watch", word: "Read" }[p.kind], show = [...works.filter(w => w[0] === order), ...works.filter(w => w[0] !== order)].slice(0, 6);
-  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map((w, n) => poster(...w.slice(0, 4), n, p.id, esc));
+export function furnish(p, place, esc, era) {
+  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p);
   const card = place ? `<div class="deco card" style="--z:${Math.max(...place.split(/[ -]/).map(w => w.length))}"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : clock();
-  const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : "";
-  if (auto) walls.splice(Math.min(2, walls.length), 0, auto); // only things about the person hang near the portrait, the rest is on the wall
-  for (let n = 0; walls.length < 5; n++) walls.splice(n % 2 ? walls.length : 1, 0, print(p.id, show.length + n)); // nobody gets a bare wall
   return {
-    pane: windowPane, bill: portrait(p, src, esc),
+    pane: windowPane,
     left: `<div class="hang hl">${calendar(p)}</div>`, right: `<div class="hang hr">${card}</div>`,
-    wall: `<section class="wall" aria-label="On the wall">${walls.join("")}</section>`, floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
+    floor: `<section class="floor" aria-label="In the room">${stand(b)}<div class="nook">${SEAT[era](tint)}${table}</div>${stand(a)}${GREEN[hash(p.id + "green") % 3]}</section>`
   };
 }
 

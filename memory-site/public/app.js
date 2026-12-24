@@ -2,7 +2,7 @@ import { check, MAX } from "./filter.js";
 import { look } from "./look.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake, story } from "./keepsakes.js";
-import { furnish, trinket } from "./decor.js";
+import { furnish, poster, trinket } from "./decor.js";
 import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, pet } from "./cosy.js";
 
 const $ = id => document.getElementById(id);
@@ -174,25 +174,24 @@ function tellText(id) {
 }
 let current = null, thing = null;
 const age = p => p.died.slice(0, 4) - p.born.slice(0, 4) - (p.died.slice(5) < p.born.slice(5));
-function neighbours(p) { // others who left the same year, or the nearest ones in time
-  const y = yearOf(p), t = x => Math.abs(Date.parse(x.died) - Date.parse(p.died));
-  const same = P.filter(x => x !== p && yearOf(x) === y), l = (same.length ? same : P.filter(x => x !== p)).sort((a, b) => t(a) - t(b)).slice(0, 6);
-  return `<section class="near"><h3>${same.length ? `Also left in ${y}` : `Closest in time to ${y}`}</h3><div>${l.map(x => `<a href="${href(x.id)}" data-open="${x.id}">${photo(x)}<span>${esc(x.name)}</span></a>`).join("")}</div></section>`;
+function neighbours(p) { // others who left the same year; when they are few, the nearest ones in time
+  const y = yearOf(p), t = x => Math.abs(Date.parse(x.died) - Date.parse(p.died)), rest = P.filter(x => x !== p).sort((a, b) => t(a) - t(b));
+  const same = rest.filter(x => yearOf(x) === y), full = same.length > 2, l = full ? same.slice(0, 6) : rest.slice(0, 3);
+  return `<section class="near"><h3>${full ? `Also left in ${y}` : "Closest in time"}</h3><div>${l.map(x => `<a href="${href(x.id)}" data-open="${x.id}">${photo(x)}<span>${esc(x.name)}</span></a>`).join("")}</div></section>`;
 }
 function openRoom(id) {
   const p = byId.get(id); if (!p) return;
   current = id;
-  const w = ways(p); thing = w[0][0];
-  const [place, signed] = window.ROOMS?.[id] || [], base = HASH ? "" : "/", face = C[id] ? IMG?.[id] || `${base}img/${id}.jpg` : "";
-  const l = look(p), d = furnish(p, face, place, signed, window.SIGN?.[id] || base, esc, l.era);
+  const w = ways(p), own = { music: "Listen", film: "Watch", word: "Read" }[p.kind]; thing = (w.find(x => x[0] === own) || w[0])[0]; // what they were known for comes first
+  const l = look(p), d = furnish(p, window.ROOMS?.[id]?.[0], esc, l.era);
   $("room").innerHTML = `<div class="room ${l.cls}" style="--w:${WALL[p.kind]};${l.css}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>${d.right}</div>
-    <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetName(streetOf(p))}, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
+    <div class="right">${d.pane}<h1 id="d-name" tabindex="-1" autofocus>${esc(p.name)}</h1><p class="who">${esc(p.who)}, ${parseInt(p.born)}–${parseInt(p.died)}</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || trinket(id)}</div>
-      <div class="beside"><div><div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div>${d.bill}</div></div></div>
-    ${d.wall}<div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
+      <div id="player"></div><ul class="items" id="items"></ul></div></div>
+    <div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
   drawThing(); refresh(id);
   document.title = `${p.name} (${p.born.slice(0, 4)}–${p.died.slice(0, 4)}) | ${HOME}`;
   if (!$("dlg").open) $("dlg").showModal();
@@ -204,12 +203,24 @@ function play(id, name) { // the video is loaded from YouTube only after this pr
   $("room").firstElementChild.classList.add("playing"); hush(true);
 }
 function stop() { if ($("player")?.innerHTML) { $("player").innerHTML = ""; hush(false); } $("room").firstElementChild?.classList.remove("playing"); }
-function drawThing(pick = -1) {
+const FIRST = { Listen: 0, Watch: 3, Read: 6 }; // so that no two covers in a room look alike
+const links = x => x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("");
+function lifeStory(p, x) {
+  const [place, signed] = window.ROOMS?.[p.id] || [];
+  return `<li class="life"><p>Born ${long(p.born)}${place ? ` in ${esc(place)}` : ""}.<br>Died ${p.diedAbout || long(p.died)}, aged ${age(p)}.</p>${signed ? `<img class="hand" src="${window.SIGN?.[p.id] || `${HASH ? "" : "/"}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}">` : ""}<div>${links(x)}</div></li>`;
+}
+function drawThing() {
   if (thing !== "Listen") stop();
   document.querySelectorAll("[data-thing]").forEach(b => b.setAttribute("aria-pressed", b.dataset.thing === thing));
-  const keep = thing === "Keep", id = current; document.querySelector("[data-pick]").hidden = keep;
-  if (keep) return story(id).then(h => { if (current === id && thing === "Keep") { $("items").innerHTML = h; $("items").scrollIntoView({ block: "nearest", behavior: still.matches ? "auto" : "smooth" }); } });
-  $("items").innerHTML = ways(byId.get(current)).find(x => x[0] === thing)[1].map((x, i) => `<li class="${i === pick ? "pick" : ""}"><span>${esc(x.t)}${x.note ? ` <small>${esc(x.note)}</small>` : ""}</span><div>${x.video && !window.PREVIEW ? `<button type="button" data-play="${x.video}" data-name="${esc(x.t)}">Play here</button>` : ""}${x.links.map(([l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener" aria-label="${esc(x.t)}: ${l}">${l}</a>`).join("")}</div></li>`).join("");
+  const id = current, p = byId.get(id), box = $("items"); box.dataset.kind = thing;
+  if (thing === "Keep") return story(id).then(h => { if (current === id && thing === "Keep") { box.innerHTML = h; box.scrollIntoView({ block: "nearest", behavior: still.matches ? "auto" : "smooth" }); } });
+  const list = ways(p).find(x => x[0] === thing)[1];
+  if (thing === "Learn") return box.innerHTML = lifeStory(p, list[0]);
+  // the records, posters and books are the list: press one to play it or to open its first link
+  box.innerHTML = list.map((x, i) => {
+    const here = x.video && !window.PREVIEW, el = here ? { tag: "button", attr: `type="button" data-play="${x.video}" data-name="${esc(x.t)}"` } : { tag: "a", attr: `href="${esc(x.links[0][1])}" target="_blank" rel="noopener"` };
+    return `<li class="work">${poster(thing, x.t, thing === "Read" ? p.name : x.note || "", FIRST[thing] + i, id, esc, el)}<div>${here ? `<button type="button" data-play="${x.video}" data-name="${esc(x.t)}">Play</button>` : ""}${links(x)}</div></li>`;
+  }).join("");
 }
 async function drawWords(id) {
   let list = [];
@@ -278,17 +289,11 @@ document.addEventListener("click", e => {
   else if ("cat" in d) pet(b);
   else if (b.id === "sound") { const on = toggleSound(() => { b.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
-  else if (d.show) { thing = d.show; drawThing(+d.i); $("items").scrollIntoView({ block: "center", behavior: still.matches ? "auto" : "smooth" }); $("items").querySelectorAll("a")[0] && $("items").children[+d.i]?.querySelector("a, button")?.focus({ preventScroll: true }); }
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.place) { place = d.place; $("q").value = ""; const t = e.target.closest("[data-year]")?.dataset; drawStreet(t?.year); const h = t?.craft && document.querySelector(`.house[data-house="${t.craft}"]`); if (h) $("street").scrollLeft = h.offsetLeft - 60; }
   else if (d.report) call("report", { id: +d.report }).then(() => { b.disabled = true; b.textContent = "Thank you, we will look"; }, () => b.textContent = "Did not send, try again");
   else if (b.id === "random") go(P[Math.floor(Math.random() * P.length)].id);
   else if ("close" in d) $("dlg").close();
-  else if ("pick" in d) {
-    const all = ways(byId.get(current)).filter(x => x[0] !== "Learn").flatMap(([k, l]) => l.map((_, i) => [k, i])), now = [...$("items").children].findIndex(x => x.className);
-    const next = all.filter(([k, i]) => k !== thing || i !== now), [k, i] = (next.length ? next : all.length ? all : [["Learn", 0]])[Math.floor(Math.random() * (next.length || 1))];
-    thing = k; drawThing(i);
-  }
   else if ("copy" in d) navigator.clipboard?.writeText(location.href).then(() => b.textContent = "Link copied", () => b.textContent = "Copy it from the address bar");
 });
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
