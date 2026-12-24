@@ -323,3 +323,7 @@ button.deco:hover{transform:translateY(-5px) rotate(.6deg)}
 .hang .print{width:100%;max-width:132px}
 @media(max-width:560px){.hang>*{max-width:100%}.hang .print{border-width:4px}.mid{width:min(178px,48vw)}}
 @media(max-width:560px){.cal b span{display:none}}.until{text-wrap:balance}
+/* The chimney goes down behind the roof; in winter snow follows the slope */
+.stackc{height:84px}
+[data-season=winter] :is(.r0,.r2,.r3){background:#f6f1e6}
+[data-season=winter] :is(.r0,.r2,.r3)::before{content:"";position:absolute;inset:11px 0 0;background:color-mix(in srgb,var(--w) 55%,#10151d);clip-path:inherit}
