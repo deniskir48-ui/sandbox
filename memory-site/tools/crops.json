@@ -1,1 +1,87 @@
-{"douglas-adams":[0.74,0,0.52],"kurt-cobain":[0.62,0.04,0.9],"ryuichi-sakamoto":[0.54,0,0.53],"chuck-mangione":[0.5,0.13,1],"lalo-schifrin":[0.5,0,0.62]}
+{
+"douglas-adams": [
+0.74,
+0,
+0.52
+],
+"kurt-cobain": [
+0.62,
+0.04,
+0.9
+],
+"ryuichi-sakamoto": [
+0.54,
+0,
+0.53
+],
+"chuck-mangione": [
+0.5,
+0.13,
+1
+],
+"lalo-schifrin": [
+0.5,
+0,
+0.62
+],
+"gil-scott-heron": [
+0.72,
+0.05,
+0.53
+],
+"gilles-villeneuve": [
+0.33,
+0.06,
+0.32
+],
+"henri-cartier-bresson": [
+0.5,
+0.16,
+0.45
+],
+"rosalind-franklin": [
+0.6,
+0.03,
+0.76
+],
+"seiji-ozawa": [
+0.55,
+0.02,
+0.85
+],
+"sixto-rodriguez": [
+0.45,
+0,
+0.72
+],
+"wayne-shorter": [
+0.52,
+0.09,
+0.62
+],
+"ibrahim-ferrer": [
+0.71,
+0.04,
+0.3
+],
+"elliott-smith": [
+0.66,
+0.1,
+0.52
+],
+"peter-falk": [
+0.47,
+0.0,
+0.92
+],
+"walter-matthau": [
+0.5,
+0,
+1
+],
+"p-l-travers": [
+0.45,
+0,
+0.6
+]
+}

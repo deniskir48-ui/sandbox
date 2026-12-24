@@ -7,7 +7,10 @@ CROPS=json.loads((H/"crops.json").read_text())
 F=[cv2.CascadeClassifier(cv2.data.haarcascades+n) for n in("haarcascade_frontalface_alt2.xml","haarcascade_profileface.xml")]
 guess=[]
 for f in sorted((H/"work/raw").iterdir()):
-    m=Image.open(f).convert("RGB");W,Ht=m.size
+    m=Image.open(f)
+    if "A" in m.getbands() or "transparency" in m.info:
+        a=m.convert("RGBA");m=Image.alpha_composite(Image.new("RGBA",a.size,"#8d9aa3"),a)
+    m=m.convert("RGB");W,Ht=m.size
     if f.name in CROPS:
         cx,t,w=CROPS[f.name];cw=w*W;x=cx*W-cw/2;y=t*Ht
     else:
