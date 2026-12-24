@@ -36,10 +36,11 @@ async function call(path, data) {
   return j;
 }
 let sent = Promise.resolve(); // one request at a time, so quick pulls arrive in order
+const rank = {}; // which one you were today
 function light(id, on) {
-  const l = store.get("lights"); if (on) l[id] = Date.now(); else { delete l[id]; if (lights[id]) lights[id]--; }
+  const l = store.get("lights"); if (on) { l[id] = Date.now(); rank[id] = lights[id] = (lights[id] || 0) + 1; } else { delete l[id]; if (lights[id]) lights[id]--; }
   store.set("lights", l); refresh(id);
-  if (online) sent = sent.then(async () => { try { lights[id] = (await call("lights", { person: id, on })).n; refresh(id); drawCount(); } catch {} });
+  if (online) sent = sent.then(async () => { try { const { n } = await call("lights", { person: id, on }); lights[id] = n; if (on) rank[id] = n; refresh(id); drawCount(); } catch {} });
 }
 
 const photo = (p, alt = "") => C[p.id] ? `<img src="${IMG?.[p.id] || `${HASH ? "" : "/"}img/${p.id}.jpg`}" alt="${alt}" width="400" height="500" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(p.name.split(" ").map(w => w[0]).join(""))}</span>`;
@@ -96,13 +97,13 @@ let place = "tonight"; // "tonight", a craft, or a district
 /* The skyline behind the street: a building for every year, a small window for every person */
 function drawCity() {
   $("city").innerHTML = DISTRICTS.map(d => { const l = STREETS.filter(s => s.district === d); return `<button type="button" class="block" data-place="${d}" aria-label="${districtName(d)}, ${people(l.reduce((n, s) => n + s.people.length, 0))}"><span class="sky-row">${l.map((s, i) => { const c = s.people.length; return `<span class="tower t${i % 4}" data-year="${s.key}" title="${s.key} Street: ${people(c)}" style="--c:${c > 24 ? 5 : c > 8 ? 3 : 2}">${s.people.map(p => `<i data-win="${p.id}"></i>`).join("")}</span>`; }).join("")}</span><span class="era">${d === "old" ? "Old town" : d}</span></button>`; }).join("");
-  document.querySelectorAll("#city i").forEach(el => el.classList.toggle("lit", !!isLit(el.dataset.win)));
+  document.querySelectorAll("#city i").forEach(el => { el.classList.toggle("lit", !!isLit(el.dataset.win)); el.classList.toggle("mine", !!litUntil(el.dataset.win)); });
   $("city").scrollLeft = 1e5;
 }
 
 /* A street up close */
 const glow = id => { const c = lights[id] || 0; return !isLit(id) ? 0 : c >= 200 ? 4 : c >= 50 ? 3 : c >= 10 ? 2 : 1; }; // the more visitors, the brighter
-const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // a small lamp by the name marks your own light
+const pane = p => `<a class="win ${isLit(p.id) ? "lit" : ""} ${litUntil(p.id) ? "mine" : ""}" data-glow="${glow(p.id)}" href="${href(p.id)}" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}<em class="vh">, your light is on</em></span></a>`; // others light the street around a window, only you light the face in it
 const EVEN = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37"];
 const post = `<div class="post"></div>`;
 const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><g class="snow" fill="#f6f1e6"><path d="M14 66q8-36 34-36t34 36q-10-12-18-6-8-10-17-2-9-8-17 2-8-4-16 6z"/><path d="M95 100q7-28 27-28t27 28q-8-9-14-4-7-8-13-1-7-7-13 1-7-4-14 4z"/><path d="M62 178q0-7 6-7h38q6 0 6 7z"/></g><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
@@ -121,7 +122,7 @@ function tonight() {
   const week = take([...WEEK].map(id => byId.get(id))).slice(0, 10), mine = take(P.filter(p => litUntil(p.id))).slice(0, 10);
   const loved = take(P.filter(p => (lights[p.id] || 0) >= SHOW_FROM).sort((a, b) => lights[b.id] - lights[a.id])).slice(0, 10);
   const dark = take(daily(P.filter(p => !isLit(p.id)), 10)), late = take([...P].sort((a, b) => b.died.localeCompare(a.died))).slice(0, 10);
-  return [[week, "This is their week", "The city keeps these lights on"], [mine, "Your lights", "They stay on for a day"], [loved, "Brightest tonight", "Most visitors in the last day"],
+  return [[week, "This is their week", "The city glows for them, you light the window"], [mine, "Your lights", "They stay on for a day"], [loved, "Brightest tonight", "Most visitors in the last day"],
     [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post + `<div class="step">${catSitting}</div>` : "")).join("");
 }
 const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
@@ -146,8 +147,8 @@ function drawStreet(year) {
 $("kinds").innerHTML = `<button type="button" data-place="tonight">Tonight</button>` + Object.entries(KINDS).map(([k, v]) => `<button type="button" data-place="${k}">${v}</button>`).join("");
 function drawCount() {
   const c = P.filter(p => isLit(p.id)).length, own = P.filter(p => litUntil(p.id)).length;
-  const all = c === P.length ? "Every window in the city is lit." : `${c} ${c === 1 ? "window is" : "windows are"} lit, ${P.length - c} are still dark.`;
-  $("count").innerHTML = all + (own ? ` <button type="button" class="yours" data-place="mine">${own === 1 ? "One is yours" : `${own} are yours`}</button>` : "");
+  const all = c === P.length ? "Every window in the city is glowing." : `${c} ${c === 1 ? "window is" : "windows are"} glowing, ${P.length - c} are dark.`;
+  $("count").innerHTML = all + (own ? ` <button type="button" class="yours" data-place="mine">You lit ${own}</button>` : "");
 }
 
 /* The room */
@@ -158,12 +159,13 @@ const OBJ = {
   Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
 };
 const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" }).replace(/\s/, "\u00a0")}, ${MON[d.getMonth()]}\u00a0${d.getDate()}.`; };
+const STEPS = [10, 50, 200]; // where a window gets brighter, the same as in glow()
+const nth = n => n.toLocaleString("en") + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
 function tellText(id) {
-  const c = lights[id] || 0;
-  if (litUntil(id)) return c >= SHOW_FROM ? `Your light is on, one of ${c.toLocaleString("en")} today.` : "Your light is on.";
-  if (c >= SHOW_FROM) return `${c.toLocaleString("en")} people left a light on today. Yours is not lit yet.`;
-  if (c) return "Someone left a light on today. Yours is not lit yet.";
-  return WEEK.has(id) ? "It is their week, so the city keeps this window lit. Yours is not lit yet." : "";
+  const c = lights[id] || 0, left = (STEPS.find(s => s > c) || Infinity) - c, more = c && left <= 20 ? ` ${left === 1 ? "One more light" : `${left} more lights`} and this window gets brighter.` : "";
+  if (litUntil(id)) return (!c ? "Your light is on." : c === 1 ? "You are the first one here today." : rank[id] ? `You are the ${nth(rank[id])} here today.` : `Your light is on, one of ${c.toLocaleString("en")} today.`) + more;
+  if (c) return (c === 1 ? "Someone left a light on today." : `${c.toLocaleString("en")} people left a light on today.`) + (left === 1 ? " Yours will make this window brighter." : "");
+  return WEEK.has(id) ? "It is their week. The city glows around the window, the light inside is yours to turn on." : "Nobody has come by today. You can be the first.";
 }
 let current = null, thing = null;
 const age = p => p.died.slice(0, 4) - p.born.slice(0, 4) - (p.died.slice(5) < p.born.slice(5));
@@ -305,8 +307,9 @@ async function sync() {
 }
 $("credits").innerHTML = `<li>Evening piano: Robert Schumann, Scenes from Childhood, recording from <a href="https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_vii._dreaming.ogg" target="_blank" rel="noopener">Musopen</a>, Public domain</li>` + sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
 weather($("weather"), () => $("dlg").open);
+if (window.DEMO) { lights = window.DEMO; P.forEach(p => { if (litUntil(p.id)) lights[p.id] = (lights[p.id] || 0) + 1; }); } // made-up visitors, in the preview only
 drawDays(); drawCity(); drawStreet(); drawCount();
 if (!window.PREVIEW) { await sync(); if (online) drawStreet(); }
-if (!online) $("how").textContent = "This is a preview: lights and notes are kept only in your browser.";
+if (!online) $("how").textContent = "This is a preview: your lights and notes are kept only in your browser, and the other visitors are made up to show how the city glows.";
 route(); $("page")?.remove(); // the plain text version has done its work
 setInterval(() => { if (online && !document.hidden) sync(); else { P.forEach(p => refresh(p.id)); drawCount(); } }, 300000);
