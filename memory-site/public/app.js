@@ -71,7 +71,9 @@ const isLit = id => litUntil(id) || lights[id] > 0 || WEEK.has(id); // around th
 function drawDays() {
   const f = soon[0];
   $("tonight").innerHTML = `<a href="${href(f.p.id)}" data-open="${f.p.id}">${photo(f.p)}<div><b>${esc(f.p.name)}</b><span>${f.date}, ${when(f.left)}. ${what(f)}.</span></div></a>`;
-  $("days").innerHTML = soon.slice(1, 13).map(e => { const [m, d] = e.date.split(" "); return `<li><a href="${href(e.p.id)}" data-open="${e.p.id}"><time>${d}<small>${m.slice(0, 3)}</small></time><b>${esc(e.p.name)}</b><span>${what(e)}</span></a></li>`; }).join("");
+  const by = new Map(); for (const e of soon) { if (e === f) continue; if (!by.has(e.date) && by.size === 8) break; if (!by.has(e.date)) by.set(e.date, []); by.get(e.date).push(e); }
+  const row = e => `<a href="${href(e.p.id)}" data-open="${e.p.id}">${photo(e.p)}<span><b>${esc(e.p.name)}</b>${what(e)}</span></a>`;
+  $("days").innerHTML = [...by].map(([date, l]) => { const [m, d] = date.split(" "); return `<li><h3>${m}<strong>${d}</strong><small>${when(l[0].left)}</small></h3>${l.slice(0, 3).map(row).join("")}${l.length > 3 ? `<details><summary>${l.length - 3} more</summary>${l.slice(3).map(row).join("")}</details>` : ""}</li>`; }).join("");
 }
 
 /* One rule for the whole city: a street is a year, a house is a craft, a window is a person.
@@ -179,8 +181,7 @@ function openRoom(id) {
     <div class="right">${d.pane}<h1 id="d-name">${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
       <div class="beside"><div><div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div>${d.bill}</div></div></div>
-    ${d.wall}${d.floor}
-    <section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;
+    ${d.wall}<div class="low"><section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>${d.floor}</div>`;
   drawThing(); refresh(id);
   document.title = `${p.name} (${p.born.slice(0, 4)}–${p.died.slice(0, 4)}) | ${HOME}`;
   if (!$("dlg").open) $("dlg").showModal();

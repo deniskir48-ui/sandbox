@@ -22,8 +22,9 @@ const ART = [
   (a, b) => line("M100 250V120", 7, b) + seq(5, i => `<ellipse cx="100" cy="86" rx="17" ry="40" fill="${a}" transform="rotate(${i * 72} 100 118)"/>`) + dot(100, 118, 16, b)
 ];
 const act = (thing, i, label, cls, style, inner) => `<button type="button" class="${cls}" data-show="${thing}" data-i="${i}" style="${style}" aria-label="${label}">${inner}</button>`;
-function poster(thing, i, title, sub, id, esc) {
-  const h = hash(id + title), [bg, a, ink] = INKS[h % INKS.length], b = h >>> 5 & 1 ? "#00000044" : "#ffffff40", art = ART[(h >>> 7) % ART.length], long = title.length > 26 || /[^ ]{11}/.test(title) ? " long" : "";
+const style = (id, n) => { const h = hash(id); return [INKS[(h + n * 3) % INKS.length], ART[((h >>> 7) + n * 3) % ART.length], (h >>> 5) + n & 1 ? "#00000044" : "#ffffff40"]; }; // no two alike in a room
+function poster(thing, i, title, sub, n, id, esc) {
+  const [[bg, a, ink], art, b] = style(id, n), long = title.length > 26 || /[^ ]{11}/.test(title) ? " long" : "";
   if (thing === "Listen") return act(thing, i, `Record: ${esc(title)}`, "deco sleeve" + long, `--bg:${bg};--ink:${ink}`, svg(200, 200, `<g transform="translate(0 -30)">${art(a, b)}</g>`, "art") + `<b>${esc(title)}</b>`);
   if (thing === "Read") return act(thing, i, `Book: ${esc(title)}`, "deco cover" + long, `--bg:${bg};--ink:${ink}`, `<b>${esc(title)}</b>` + svg(200, 200, `<g transform="translate(20 -4) scale(.8)">${art(a, b)}</g>`, "art") + `<small>${esc(sub)}</small>`);
   return act(thing, i, `Poster: ${esc(title)}`, "deco bill" + long, `--bg:${bg};--ink:${ink}`, svg(200, 262, art(a, b), "art") + `<b>${esc(title)}</b><small>${esc(sub)}</small>`);
@@ -105,15 +106,15 @@ function clock() { // shows the visitor's own time
   const t = new Date(), m = t.getMinutes(), h = t.getHours() % 12 + m / 60;
   return svg(120, 150, box(56, 100, 8, 34, W3) + dot(60, 134, 11, BRASS) + dot(60, 60, 56, W1) + dot(60, 60, 48, CREAM) + seq(12, i => `<path d="M60 17v${i % 3 ? 5 : 10}" stroke="${INK}" stroke-width="${i % 3 ? 2 : 4}" transform="rotate(${i * 30} 60 60)"/>`) + `<path d="M60 62V36" stroke="${INK}" stroke-width="5" stroke-linecap="round" transform="rotate(${h * 30} 60 60)"/><path d="M60 64V25" stroke="${INK}" stroke-width="3" stroke-linecap="round" transform="rotate(${m * 6} 60 60)"/>` + dot(60, 60, 4, "#c14f3c"), "clock");
 }
-function print(id, n) { const h = hash(id + "print" + n), [bg, a] = INKS[h % INKS.length]; return `<div class="deco print" style="--bg:${bg}" aria-hidden="true">${svg(200, 262, ART[(h >>> 7) % ART.length](a, h >>> 5 & 1 ? "#00000044" : "#ffffff40"), "art")}</div>`; }
+function print(id, n) { const [[bg, a], art, b] = style(id, n); return `<div class="deco print" style="--bg:${bg}" aria-hidden="true">${svg(200, 262, art(a, b), "art")}</div>`; }
 
 export function furnish(p, src, place, signed, base, esc) {
   const works = [...(p.watch || []).map((x, i) => ["Watch", i, x[0], x[1], x[2]]).filter(x => x[4]), ...(p.read || []).map((x, i) => ["Read", i, x[0], p.name]), ...(p.listen || []).map((x, i) => ["Listen", i, x[0], ""])];
   const order = { music: "Listen", film: "Watch", word: "Read" }[p.kind], show = [...works.filter(w => w[0] === order), ...works.filter(w => w[0] !== order)].slice(0, 6);
-  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map(w => poster(...w.slice(0, 4), p.id, esc));
+  const tint = ["#a8483a", "#3f6a60", "#4d5a86", "#8a5a34", "#7a4a6a"][hash(p.id + "chair") % 5], [a, b] = pick(p), walls = show.map((w, n) => poster(...w.slice(0, 4), n, p.id, esc));
   const card = place ? `<div class="deco card"><b>${esc(place)}</b><small>where it all began</small>${svg(206, 62, dot(158, 22, 13, "#e0904a") + shape("M0 40Q40 16 86 34T206 24V62H0z", "#8fb0a8") + seq(11, i => { const t = 12 + hash(place + i) % 22; return box(8 + i * 17, 62 - t, 13, t, ["#c96a50", "#d9a441", "#4d6b86", "#7a4a6a"][hash(place + "c" + i) % 4]) + (i % 3 ? "" : shape(`M${6 + i * 17} ${62 - t}h17l-8.500-9z`, "#5a3a2a")); }))}</div>` : print(p.id, 7);
   const auto = signed ? `<figure class="deco auto"><img src="${base.startsWith("data:") ? base : `${base}sign/${p.id}.png`}" alt="Signature of ${esc(p.name)}" loading="lazy"></figure>` : print(p.id, 8);
-  for (let n = 0; walls.length < 5; n++) walls.splice(n % 2 ? walls.length : 1, 0, print(p.id, n)); // nobody gets a bare wall
+  for (let n = 0; walls.length < 5; n++) walls.splice(n % 2 ? walls.length : 1, 0, print(p.id, show.length + n)); // nobody gets a bare wall
   return {
     pane: windowPane, bill: portrait(p, src, esc),
     left: `<div class="hang hl">${calendar(p)}${card}</div>`, right: `<div class="hang hr">${clock()}${auto}</div>`,
