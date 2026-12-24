@@ -219,10 +219,12 @@ function refresh(id) {
   document.querySelectorAll(`[data-win="${id}"]`).forEach(el => { el.classList.toggle("lit", !!isLit(id)); el.dataset.glow = glow(id); });
   if (current !== id) return;
   const r = $("room").firstElementChild;
-  r.classList.toggle("lit", !!r.dataset.seen && !!litUntil(id) && !r.classList.contains("on") || r.classList.contains("lit")); r.dataset.seen = 1; // the light spreads only from your own pull
-  r.classList.toggle("on", !!litUntil(id)); // the room itself waits for your hand
-  r.querySelector(".tell").textContent = tellText(id);
-  r.querySelector(".until").textContent = untilText(id);
+  const mine = !!litUntil(id), on = mine && !r.dataset.off, was = r.classList.contains("on"); // the room itself waits for your hand
+  r.classList.toggle("lit", on && (was ? r.classList.contains("lit") : !!r.dataset.seen)); r.dataset.seen = 1; // the light spreads only from your own pull
+  r.classList.toggle("on", on);
+  r.querySelector(".lamp").setAttribute("aria-label", on ? "Pull the cord to turn the lamp off" : "Pull the cord to turn the lamp on");
+  r.querySelector(".tell").textContent = mine && !on ? "The lamp is off." : tellText(id);
+  r.querySelector(".until").textContent = mine && !on ? untilText(id).replace("It stays on", "Your light stays in the window") : untilText(id);
   r.querySelector(".pullme").hidden = !!litUntil(id);
 }
 function click() { // the sound of a lamp switch
@@ -233,9 +235,12 @@ function click() { // the sound of a lamp switch
   } catch {}
 }
 function pull(id) {
-  if (litUntil(id)) return;
   const l = $("room").querySelector(".lamp"); l.classList.add("tug"); click();
-  setTimeout(() => { l.classList.remove("tug"); light(id); drawCount(); }, 180);
+  setTimeout(() => { l.classList.remove("tug");
+    if (!litUntil(id)) { light(id); drawCount(); return; }
+    const r = $("room").firstElementChild; if (r.dataset.off) delete r.dataset.off; else r.dataset.off = 1; // the lamp goes off, the light left in the window does not
+    refresh(id);
+  }, 180);
 }
 const face = w => { const s = $("street"); s.scrollLeft += w.getBoundingClientRect().left - s.clientWidth / 2 + 50; };
 function go(id) {
