@@ -1,11 +1,12 @@
 import { check, MAX } from "./filter.js";
 import { TOP, shop } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
+import { drawModel, CRAFTS, WALL } from "./city.js";
 
 const $ = id => document.getElementById(id);
 const P = window.PEOPLE, C = window.CREDITS || {}, IMG = window.IMG, V = window.VIDEOS || {};
 const DAY = 864e5, SHOW_FROM = 10; // a count is shown once this many lights are on
-const KINDS = { tonight: "Tonight", music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport" };
+const KINDS = { music: "Music", film: "Film", word: "Books", stage: "Art and stage", science: "Science", sport: "Sport" };
 const MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 const esc = s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const norm = s => s.normalize("NFD").replace(/\p{M}/gu, "").replace(/[’']/g, "").toLowerCase();
@@ -69,32 +70,59 @@ function drawDays() {
   $("days").innerHTML = soon.slice(1, 13).map(e => { const [m, d] = e.date.split(" "); return `<li><button type="button" data-open="${e.p.id}"><time>${d}<small>${m.slice(0, 3)}</small></time><b>${esc(e.p.name)}</b><span>${what(e)}</span></button></li>`; }).join("");
 }
 
-/* Streets. A street is a list of houses, a house holds up to 10 windows. */
-let street = "tonight"; // "tonight", a craft, or a decade such as 1970; "old" is everything before 1950
-const WALLS = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37", "#5a3b57", "#3d6070"];
+/* Addresses. A street is a year (before 1950, a decade), a house is a craft, a window is a person. */
 const surname = p => p.name.split(" ").pop(), key = p => norm(surname(p));
 const sorted = [...P].sort((a, b) => key(a).localeCompare(key(b)) || a.name.localeCompare(b.name));
-const hay = new Map(P.map(p => [p.id, norm([p.name, p.who, p.died.slice(0, 4), ...["listen", "watch", "read"].flatMap(k => (p[k] || []).map(x => k === "listen" ? x.join(" ") : x[0]))].join(" "))]));
-const wallOf = new Map();
-const yearOf = p => +p.died.slice(0, 4), decadeOf = p => yearOf(p) < 1950 ? "old" : Math.floor(yearOf(p) / 10) * 10;
-const decadeName = d => d === "old" ? "Old town" : `${d}s`;
+const yearOf = p => +p.died.slice(0, 4), NOW = new Date().getFullYear();
+const streetOf = p => yearOf(p) < 1950 ? `${Math.floor(yearOf(p) / 10) * 10}s` : String(yearOf(p));
+const hay = new Map(P.map(p => [p.id, norm([p.name, p.who, streetOf(p), yearOf(p), ...["listen", "watch", "read"].flatMap(k => (p[k] || []).map(x => k === "listen" ? x.join(" ") : x[0]))].join(" "))]));
 const people = k => `${k} ${k === 1 ? "person" : "people"}`;
+const DISTRICTS = [{ key: "old", name: "Old town" }]; for (let d = 1950; d <= NOW; d += 10) DISTRICTS.push({ key: String(d), name: `${d}s` });
+const STREETS = [];
+[...new Set(P.filter(p => yearOf(p) < 1950).map(streetOf))].sort().slice(-10).forEach((k, slot) => STREETS.push({ key: k, district: "old", slot }));
+for (let y = 1950; y <= DISTRICTS.at(-1).key * 1 + 9; y++) STREETS.push({ key: String(y), district: String(Math.floor(y / 10) * 10), slot: y % 10 });
+for (const s of STREETS) s.people = sorted.filter(p => streetOf(p) === s.key);
+const built = s => parseInt(s.key) <= NOW, streetBy = new Map(STREETS.map(s => [s.key, s]));
+
+/* The model */
+let mode = "city", district = "all", street = "tonight", craft = "", view;
+const still = matchMedia("(prefers-reduced-motion:reduce)");
+function drawCity() {
+  const m = drawModel({ districts: DISTRICTS, streets: STREETS, lit: isLit, esc, built }); view = m.view; $("model").innerHTML = m.svg;
+}
+let flight = 0;
+function fly(d) {
+  district = d; const map = $("map"), a = map.getAttribute("viewBox").split(" ").map(Number), b = view[d], t0 = performance.now(), my = ++flight;
+  map.classList.toggle("near", d !== "all");
+  map.querySelectorAll("[data-in]").forEach(g => g.classList.toggle("away", d !== "all" && g.dataset.in !== d));
+  const step = t => { if (my !== flight) return; const k = still.matches ? 1 : Math.min(1, (t - t0) / 650), e = k < .5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2; map.setAttribute("viewBox", a.map((v, i) => (v + (b[i] - v) * e).toFixed(1)).join(" ")); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step); drawChips();
+}
+function drawChips() {
+  const chip = (label, attr, n, off) => `<button type="button" ${attr}${off ? " disabled" : ""}>${label}${n ? `<small>${n}</small>` : ""}</button>`;
+  $("chips").innerHTML = district === "all"
+    ? DISTRICTS.map(d => chip(d.name, `data-fly="${d.key}"`, STREETS.filter(s => s.district === d.key).reduce((n, s) => n + s.people.length, 0))).join("") + chip("Knock on any door", `id="random"`)
+    : chip("Whole city", `data-fly="all"`) + STREETS.filter(s => s.district === district && built(s)).map(s => chip(s.key, `data-street="${s.key}"`, s.people.length, !s.people.length)).join("");
+}
+function setMode(m) {
+  mode = m; document.body.dataset.mode = m;
+  document.querySelectorAll("[data-mode-btn]").forEach(b => b.setAttribute("aria-pressed", b.dataset.modeBtn === (m === "city" ? "city" : street)));
+  document.querySelectorAll("#kinds [data-craft]").forEach(b => b.setAttribute("aria-pressed", m === "city" && b.dataset.craft === craft));
+  $("model").dataset.craft = craft;
+  $("place").textContent = m === "city" ? "" : placeName();
+}
+
+/* A street up close */
 const glow = id => { const c = lights[id] || 0; return !isLit(id) ? 0 : c >= 200 ? 4 : c >= 50 ? 3 : c >= 10 ? 2 : 1; }; // the more visitors, the brighter
 const pane = p => `<button class="win ${isLit(p.id) ? "lit" : ""}" data-glow="${glow(p.id)}" type="button" data-open="${p.id}" data-win="${p.id}"><i>${photo(p)}</i><span>${esc(p.name)}</span></button>`;
-let n = 0;
-function house(part, title, note, k, art) {
-  const w = WALLS[n % WALLS.length]; part.forEach(p => wallOf.set(p.id, w));
-  const top = art ? art + `<div class="roof r1"></div>` : `${n % 4 === 1 ? "" : `<div class="stackc"></div>`}<div class="roof r${n % 4}"></div>`;
-  return `<section class="house" style="--w:${w}" data-house="${esc(title)}" aria-label="${esc(title)}, ${esc(note)}">${top}<div class="rows">${part.map(pane).join("")}</div><div class="shop"><b>${esc(title)}<small>${esc(note)}</small></b>${k && part.length > 7 ? shop(k, part, esc) : ""}<u></u></div></section>${n++ % 2 ? `<div class="post"></div>` : ""}`;
+const EVEN = ["#7a3438", "#2f5a52", "#93602c", "#46506e", "#8d4a37"];
+const post = `<div class="post"></div>`;
+const garden = `<svg class="garden" viewBox="0 0 170 210" aria-hidden="true"><path d="M48 210V120M122 210V140" stroke="#33241c" stroke-width="8"/><ellipse cx="48" cy="86" rx="42" ry="56" fill="#2c5346"/><ellipse cx="122" cy="116" rx="34" ry="44" fill="#386650"/><path d="M62 178h50v7H62zM62 192h50v6H62z" fill="#8a5a34"/><path d="M68 185v25M106 185v25" stroke="#1a1f27" stroke-width="4"/></svg>`;
+function house(part, title, note, k, n = 0) {
+  const rows = part.length < 3 ? part.length : part.length > 10 ? 3 : 2;
+  const top = k ? TOP[k] + `<div class="roof r1"></div>` : `<div class="stackc"></div><div class="roof r${n % 4}"></div>`;
+  return `<section class="house" style="--w:${k ? WALL[k] : EVEN[n % 5]};--rows:${rows}" data-house="${k || ""}" aria-label="${esc(title)}, ${esc(note)}">${top}<div class="rows">${part.map(pane).join("")}</div><div class="shop"><b>${esc(title)}<small>${esc(note)}</small></b>${k && part.length > 6 ? shop(k, part, esc) : ""}<u></u></div></section>`;
 }
-function split(list, size = 10) {
-  const c = Math.ceil(list.length / size), s = Math.ceil(list.length / c / 2) * 2 || 2, out = [];
-  for (let i = 0; i < list.length; i += s) out.push(list.slice(i, i + s));
-  return out;
-}
-const byName = (list, title, k) => split(list).map((h, i) => house(h, title, `${surname(h[0])} to ${surname(h.at(-1))}`, k, i ? "" : TOP[k])).join("");
-const sign = y => `<svg class="top-art sign" viewBox="0 0 170 60" aria-hidden="true"><path d="M30 60V44M140 60V44" stroke="#1a1f27" stroke-width="5"/><text x="85" y="46" text-anchor="middle">${y}</text></svg>`;
-const byYear = (list, title) => split(list).map((h, i, all) => house(h, title, i || all.length === 1 ? people(list.length) : `${people(list.length)}, ${all.length} houses`, "", i ? "" : sign(title))).join("");
 function daily(list, k) { // the same pick for everyone all day, a new one tomorrow
   const d = new Date(), seed = d.getFullYear() * 400 + d.getMonth() * 32 + d.getDate();
   const h = s => { let x = seed; for (const c of s) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return (x ^ x >>> 15) >>> 0; };
@@ -105,37 +133,31 @@ function tonight() {
   const week = take([...WEEK].map(id => byId.get(id))).slice(0, 10), mine = take(P.filter(p => litUntil(p.id))).slice(0, 10);
   const loved = take(P.filter(p => (lights[p.id] || 0) >= SHOW_FROM).sort((a, b) => lights[b.id] - lights[a.id])).slice(0, 10);
   const dark = take(daily(P.filter(p => !isLit(p.id)), 10)), late = take([...P].sort((a, b) => b.died.localeCompare(a.died))).slice(0, 10);
-  return (week.length ? house(week, "This is their week", "The street keeps these lights on") : "")
-    + (mine.length ? house(mine, "Your lights", "They stay on for a day") : "")
-    + (loved.length ? house(loved, "Brightest tonight", "Most visitors in the last day") : "")
-    + house(dark, "Nobody has come by yet", "Ten dark windows, new ones every day") + house(late, "New on the street", "The last ones to leave us");
+  return [[week, "This is their week", "The city keeps these lights on"], [mine, "Your lights", "They stay on for a day"], [loved, "Brightest tonight", "Most visitors in the last day"],
+    [dark, "Nobody has come by yet", "Ten dark windows, new ones every day"], [late, "New in the city", "The last ones to leave us"]].filter(x => x[0].length).map((x, i) => house(x[0], x[1], x[2], "", i) + (i % 2 ? post : "")).join("");
 }
-function drawStreet(year) {
-  const words = norm($("q").value).split(/\s+/).filter(Boolean); n = 0;
-  let html, name;
-  if (words.length) { const l = sorted.filter(p => words.every(w => hay.get(p.id).includes(w))); html = l.length ? split(l).map(h => house(h, "Found", people(l.length))).join("") : ""; name = "Search"; }
-  else if (street === "tonight") { html = tonight(); name = "Tonight's street"; }
-  else if (KINDS[street]) { html = byName(sorted.filter(p => p.kind === street), KINDS[street], street); name = `${KINDS[street]} street`; }
+const words = () => norm($("q").value).split(/\s+/).filter(Boolean);
+const placeName = () => words().length ? "Search" : street === "tonight" ? "Tonight" : `${street} Street`;
+const lived = STREETS.filter(s => s.people.length);
+function drawStreet(toHouse) {
+  const w = words(); let html;
+  if (w.length) { const l = sorted.filter(p => w.every(x => hay.get(p.id).includes(x))); html = ""; for (let i = 0; i < l.length; i += 10) html += house(l.slice(i, i + 10), "Found", people(l.length), "", i / 10); }
+  else if (street === "tonight") html = tonight();
   else {
-    const l = P.filter(p => decadeOf(p) === street).sort((a, b) => a.died.localeCompare(b.died)), ys = [...new Set(l.map(yearOf))];
-    html = street === "old" ? byYear(l, "Before 1950") : ys.map(y => byYear(l.filter(p => yearOf(p) === y), String(y))).join("");
-    name = street === "old" ? "Old town, before 1950" : `They left in the ${decadeName(street)}`;
+    const l = streetBy.get(street).people, by = CRAFTS.map(k => [k, l.filter(p => p.kind === k)]).filter(x => x[1].length);
+    html = garden + by.map(([k, h], i) => house(h, KINDS[k], people(h.length), k) + (i % 2 || i === by.length - 1 ? post : "")).join("") + garden;
   }
   $("street").innerHTML = html || `<p class="none">No window here yet. Check the spelling, or try a song, a film or a year.</p>`;
-  $("street-name").textContent = name;
-  const h = year && document.querySelector(`[data-house="${year}"]`);
-  $("street").scrollLeft = h ? h.offsetLeft - 40 : 0;
-  document.querySelectorAll("[data-street]").forEach(x => x.setAttribute("aria-pressed", !words.length && x.dataset.street === String(street)));
+  const h = toHouse && document.querySelector(`[data-house="${toHouse}"]`), s = $("street");
+  const i = lived.findIndex(x => x.key === street), nav = !w.length && i >= 0;
+  for (const [id, x] of [["prev", lived[i - 1]], ["next", lived[i + 1]]]) { $(id).hidden = !nav || !x; if (x) { $(id).textContent = `${x.key} Street`; $(id).dataset.street = x.key; } }
+  document.querySelectorAll("[data-walk]").forEach(b => b.hidden = s.scrollWidth <= s.clientWidth + 4);
+  setMode("street");
+  document.querySelectorAll("[data-walk]").forEach(b => b.hidden = s.scrollWidth <= s.clientWidth + 4);
+  const go1 = h || (matchMedia("(max-width:820px)").matches && s.querySelector(".house"));
+  s.scrollLeft = go1 ? go1.offsetLeft - 24 : 0;
 }
-$("kinds").innerHTML = Object.entries(KINDS).map(([k, v]) => `<button type="button" data-street="${k}">${v}</button>`).join("");
-
-/* The city on the horizon: one building per year, one small window per person */
-function drawCity() {
-  const by = {}; for (const p of P) ((by[decadeOf(p)] ||= {})[decadeOf(p) === "old" ? "old" : yearOf(p)] ||= []).push(p);
-  const order = Object.keys(by).sort((a, b) => a === "old" ? -1 : b === "old" ? 1 : a - b);
-  $("city").innerHTML = order.map(d => `<button type="button" class="block" data-street="${d}" aria-label="${decadeName(d)}, ${people(Object.values(by[d]).flat().length)}"><span class="sky-row">${Object.entries(by[d]).map(([y, l], i) => `<span class="tower t${(+y || 3) % 4}" data-year="${y}" title="${y === "old" ? "Before 1950" : y}: ${people(l.length)}" style="--c:${l.length > 24 ? 5 : l.length > 12 ? 4 : l.length > 5 ? 3 : 2}">${l.map(p => `<i data-win="${p.id}" class="${isLit(p.id) ? "lit" : ""}"></i>`).join("")}</span>`).join("")}</span><span class="era">${decadeName(d)}</span></button>`).join("");
-  $("city").scrollLeft = 1e5;
-}
+$("kinds").innerHTML = `<button type="button" data-mode-btn="city">The city</button><button type="button" data-mode-btn="tonight" data-street="tonight">Tonight</button>` + Object.entries(KINDS).map(([k, v]) => `<button type="button" data-craft="${k}"><i style="background:${WALL[k]}"></i>${v}</button>`).join("");
 function drawCount() {
   const c = P.filter(p => isLit(p.id)).length;
   $("count").textContent = c === P.length ? "Every window in the city is lit." : `${c} ${c === 1 ? "window is" : "windows are"} lit, ${P.length - c} are still dark.`;
@@ -168,11 +190,11 @@ function openRoom(id) {
   const p = byId.get(id); if (!p) return;
   current = id;
   const w = ways(p); thing = w[0][0];
-  $("room").innerHTML = `<div class="room" style="--w:${wallOf.get(id) || WALLS[P.indexOf(p) % WALLS.length]}">
-    <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
+  $("room").innerHTML = `<div class="room" style="--w:${WALL[p.kind]}">
+    <div class="head"><button type="button" data-close>Back to the city</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button></div>
-    <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}, aged ${age(p)}</p><p class="about">${esc(p.about)}</p>
+    <div class="right"><h2 id="d-name">${esc(p.name)}</h2><p class="who">${esc(p.who)}<br>${long(p.born)} – ${long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
       <div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
     <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;
@@ -232,7 +254,6 @@ function pull(id) {
 const face = w => { const s = $("street"); s.scrollLeft += w.getBoundingClientRect().left - s.clientWidth / 2 + 50; };
 const go = id => { if (location.hash === "#" + id) openRoom(id); else location.hash = id; };
 function route() { const id = location.hash.slice(1); if (byId.has(id)) openRoom(id); else if ($("dlg").open) $("dlg").close(); }
-const still = matchMedia("(prefers-reduced-motion:reduce)");
 const walk = d => $("street").scrollBy({ left: d * $("street").clientWidth * .8, behavior: still.matches ? "auto" : "smooth" });
 
 document.addEventListener("click", e => {
@@ -243,7 +264,10 @@ document.addEventListener("click", e => {
   else if (d.walk) walk(+d.walk);
   else if (d.play) play(d.play, d.name);
   else if (d.thing) { thing = d.thing; drawThing(); }
-  else if (d.street) { street = /^\d+$/.test(d.street) ? +d.street : d.street; $("q").value = ""; drawStreet(e.target.closest("[data-year]")?.dataset.year); }
+  else if (d.street) { street = d.street; $("q").value = ""; drawStreet(); }
+  else if (d.craft) { craft = craft === d.craft ? "" : d.craft; $("q").value = ""; setMode("city"); }
+  else if (d.fly) fly(d.fly);
+  else if (d.modeBtn) { const up = d.modeBtn === "up" && streetBy.get(street); craft = ""; $("q").value = ""; setMode("city"); fly(up ? up.district : "all"); }
   else if (d.report) call("report", { id: +d.report }).then(() => { b.disabled = true; b.textContent = "Thank you, we will look"; }, () => b.textContent = "Did not send, try again");
   else if (b.id === "random") go(P[Math.floor(Math.random() * P.length)].id);
   else if ("close" in d) $("dlg").close();
@@ -255,17 +279,28 @@ document.addEventListener("click", e => {
   else if ("copy" in d) navigator.clipboard?.writeText(location.href).then(() => b.textContent = "Link copied", () => b.textContent = "Copy it from the address bar");
 });
 document.addEventListener("submit", e => { if (e.target.id === "say") { e.preventDefault(); say(); } });
+$("model").addEventListener("click", e => { // first the district, then the street
+  const s = e.target.closest("[data-street]"), d = s ? streetBy.get(s.dataset.street).district : e.target.closest("[data-d]")?.dataset.d;
+  if (!d) return fly("all");
+  if (district !== d) return fly(d);
+  if (s && streetBy.get(s.dataset.street).people.length) { street = s.dataset.street; drawStreet(s.dataset.craft); }
+});
 $("street").addEventListener("keydown", e => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); walk(e.key === "ArrowRight" ? 1 : -1); } });
 $("dlg").addEventListener("close", () => {
   stop();
   const id = current; current = null;
   if (location.hash === "#" + id) history.replaceState(null, "", location.pathname + location.search);
-  if (street === "tonight" && !$("q").value) { const x = $("street").scrollLeft; drawStreet(); $("street").scrollLeft = x; }
+  if (mode === "city") { // come out where the window is
+    fly(streetBy.get(streetOf(byId.get(id))).district);
+    const w = document.querySelector(`#map [data-win="${id}"]`); w?.classList.add("found"); setTimeout(() => w?.classList.remove("found"), 4000);
+    return;
+  }
+  if (street === "tonight" && !words().length) { const x = $("street").scrollLeft; drawStreet(); $("street").scrollLeft = x; }
   const v = document.querySelector(`#street [data-win="${id}"]`);
   if (v) { face(v); v.focus({ preventScroll: true }); }
 });
 document.addEventListener("input", e => {
-  if (e.target.id === "q") drawStreet();
+  if (e.target.id === "q") { if (words().length) drawStreet(); else if (street === "tonight") setMode("city"); else drawStreet(); }
   if (e.target.id === "note" && current) { const d = store.get("drafts"); d[current] = e.target.value; store.set("drafts", d); }
 });
 addEventListener("hashchange", route);
@@ -275,8 +310,8 @@ async function sync() {
   P.forEach(p => refresh(p.id)); drawCount();
 }
 $("credits").innerHTML = sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
-drawDays(); drawCity(); drawStreet(); drawCount();
-if (!window.PREVIEW) { await sync(); if (online) drawStreet(); }
+drawDays(); drawCity(); drawChips(); setMode("city"); drawCount();
+if (!window.PREVIEW) await sync();
 if (!online) $("how").textContent = "This is a preview: lights and notes are kept only in your browser.";
 route();
 setInterval(() => { if (online && !document.hidden) sync(); else { P.forEach(p => refresh(p.id)); drawCount(); } }, 300000);

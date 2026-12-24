@@ -5,6 +5,7 @@
 
 - `public/` сам сайт, `public/admin.html` проверка записей
 - `worker/` сервер Cloudflare: общие огоньки и слова, база D1 (`schema.sql`)
+- `public/city.js` макет города: улица это год, дом это направление, окно это человек
 - `public/houses.js`, `public/keepsakes.js` рисунки домов и личных вещей
 - `tools/people.txt` все карточки, одна строка на человека
 
