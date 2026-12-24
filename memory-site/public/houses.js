@@ -1,4 +1,6 @@
 // What makes each house look like what it is: a roof piece and a shop window.
+export const CRAFTS = ["music", "film", "word", "stage", "science", "sport"];
+export const WALL = { music: "#8a3b33", film: "#3d5f66", word: "#a0662c", stage: "#75435a", science: "#56557a", sport: "#4a6644" };
 const seq = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join("");
 const COL = ["#c14f3c", "#e0b04f", "#3c5478", "#2f7a6a", "#d98a5a", "#7a4a6a", "#fff0cf"];
 const svg = (w, h, d, c) => `<svg class="${c}" viewBox="0 0 ${w} ${h}" aria-hidden="true">${d}</svg>`;

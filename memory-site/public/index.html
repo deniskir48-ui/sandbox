@@ -28,18 +28,16 @@
     <div class="kinds" id="kinds" role="group" aria-label="Part of the street"></div>
     <label class="find"><span class="vh">Find a window</span><input id="q" type="search" placeholder="Name, song, film or book" autocomplete="off"></label>
   </div>
-  <div class="stage-city"><div id="model"></div><div class="wrap chips" id="chips" role="group" aria-label="Districts and streets"></div></div>
-  <div class="stage-street">
-    <h2 class="wrap street-name" id="place"></h2>
-    <div class="street" id="street" tabindex="0" role="region" aria-label="The street"></div>
-    <div class="pave"><div class="wrap">
-      <button class="btn" type="button" id="prev"></button>
-      <button class="btn" type="button" data-walk="-1">Walk left</button>
-      <button class="btn main" type="button" data-mode-btn="up">Up above the city</button>
-      <button class="btn" type="button" data-walk="1">Walk right</button>
-      <button class="btn" type="button" id="next"></button>
-    </div></div>
-  </div>
+  <div class="horizon" role="group" aria-label="The city by the year they left"><div class="city" id="city"></div></div>
+  <h2 class="wrap street-name" id="place"></h2>
+  <div class="street" id="street" tabindex="0" role="region" aria-label="The street"></div>
+  <div class="pave"><div class="wrap">
+    <button class="btn" type="button" id="prev" hidden></button>
+    <button class="btn" type="button" data-walk="-1">Walk left</button>
+    <button class="btn main" type="button" id="random">Knock on any door</button>
+    <button class="btn" type="button" data-walk="1">Walk right</button>
+    <button class="btn" type="button" id="next" hidden></button>
+  </div></div>
 </header>
 
 <main class="days"><div class="wrap">

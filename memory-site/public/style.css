@@ -172,29 +172,47 @@ dialog{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding
 }
 .near img{filter:none}
 
-/* The model */
-[data-mode=city] .stage-street,[data-mode=street] .stage-city{display:none}
-[data-mode=city] .sky{background:radial-gradient(circle at 57% 84px,#fdf3d8 0 25px,#fdf3d822 26px 60px,transparent 61px),linear-gradient(#132b42,#27475f 34%,#4f6b7c 70%,#8d8488)}
-.top,.bar{z-index:1}
-#model{position:relative;margin-top:-14px}
-#map{display:block;width:100%;height:min(64vh,640px);min-height:min(420px,62vw);cursor:pointer;touch-action:manipulation}
-#map text{font-family:"Young Serif",Georgia,serif;pointer-events:none}
-.dname{fill:#ffe9b8}.yname{fill:#d3dbe2}
-.lawn{transition:fill .3s}.dist:hover .lawn{fill:#41685f}
-.pw{fill:#141f2d;transition:fill .8s}.pw.lit{fill:#ffdf97;stroke:#ffc45c;stroke-width:.9;filter:drop-shadow(0 0 2px #ffe2a0) drop-shadow(0 0 7px #ffb43a)}
-.pw.found{animation:found 1s ease-in-out 4}@keyframes found{50%{stroke:#fff;stroke-width:4}}
-.near .hs:hover,.near .road:hover{filter:brightness(1.25)}
-.hs,.tr{transition:opacity .4s}
-#model:not([data-craft=""]) .hs{opacity:.16}
-#model[data-craft=music] [data-craft=music],#model[data-craft=film] [data-craft=film],#model[data-craft=word] [data-craft=word],#model[data-craft=stage] [data-craft=stage],#model[data-craft=science] [data-craft=science],#model[data-craft=sport] [data-craft=sport]{opacity:1}
-#model:not([data-craft=""]) .tr{opacity:.35}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding-block:6px 20px}
-.chips button{min-height:44px;padding:6px 13px;border:0;border-radius:3px;background:#10253999}
-.chips button:hover{background:#102539}.chips button:disabled{opacity:.45;cursor:default}
-.chips small{margin-left:7px;color:var(--glow);font-size:14px}
-.kinds i{display:inline-block;width:11px;height:11px;margin-right:7px;border:1px solid #ffffff66}
-.garden{flex:none;align-self:flex-end;width:170px;height:210px}
-[data-in]{transition:opacity .45s}.away{opacity:0;pointer-events:none}
-@media(min-width:821px){.lead{max-width:50ch}.find{flex:0 1 230px}.kinds{flex:1 1 auto;flex-wrap:nowrap}.kinds button{padding-inline:10px;white-space:nowrap}.bar{flex-wrap:nowrap}}
+/* The city on the horizon */
+.horizon{position:relative;margin-top:4px;border-bottom:5px solid #1d1a24}
+.city{display:flex;align-items:flex-end;overflow-x:auto;scrollbar-width:none;max-width:1400px;margin:auto;padding:4px 8px 0}
+.city::-webkit-scrollbar{display:none}
+.block{flex:1 0 auto;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-height:104px;padding:0 4px;border:0;background:none;border-radius:4px 4px 0 0}
+.block:hover{background:#ffd58a1c}.block[aria-pressed=true]{background:#ffd58a3d}
+.sky-row{display:flex;align-items:flex-end;gap:1px}
+.tower{display:grid;grid-template-columns:repeat(var(--c),6px);gap:2px;padding:6px 3px 5px;background:#2a2230}
+.tower:hover{background:#16121c}
+.t1{padding-top:12px;clip-path:polygon(0 8px,50% 0,100% 8px,100% 100%,0 100%)}.t2{border-top:4px solid #40323f}.t3{padding-top:14px;clip-path:polygon(0 9px,30% 9px,30% 0,55% 0,55% 9px,100% 9px,100% 100%,0 100%)}
+.tower i{width:6px;height:7px;background:#6b5146;transition:background .8s}
+.tower i.lit{background:#ffe3a3;box-shadow:0 0 8px 3px #ffb84ad9}
+.era{align-self:stretch;margin:0 -4px;padding:2px 4px 3px;background:#1d1a24;font-size:14px;text-align:center;white-space:nowrap}
+.block[aria-pressed=true] .era{color:var(--glow);font-weight:600}
+
+/* Warmth */
+.sky{background:radial-gradient(circle at 57% 84px,#fdf3d8 0 25px,#fdf3d822 26px 60px,transparent 61px),linear-gradient(#1e2440,#3a3355 22%,#6d4a5c 38%,#b8674f 52%,#e79a5e 66%,#c06f4b 90%)}
+.win i{background:color-mix(in srgb,var(--w) 35%,#e8cfa8)}
+.win img,.win .noimg{filter:sepia(.55) saturate(.8) brightness(.66) contrast(1.05)}
+.win i::after{background:linear-gradient(#3a1f1a59,#3a1f1a26)}
+.win:hover img,.win:focus-visible img{filter:sepia(.25) brightness(.95)}
+.win.lit i{box-shadow:0 5px 0 #a8743a,0 0 42px 10px #ffb84ae6}
+.win.lit img,.win.lit .noimg{filter:sepia(.22) saturate(1.2) brightness(1.1)}
+.rows{position:relative;background:radial-gradient(ellipse 90% 60% at 50% 100%,#ffb35a40,transparent),linear-gradient(90deg,#0003,transparent 12% 88%,#0004),var(--w)}
+.rows::before{content:"";position:absolute;left:4px;right:4px;top:3px;height:9px;background:radial-gradient(circle at 50% 60%,#ffe9b0 0 2px,#ffb84a88 2.500px,transparent 5.500px) 0 0/22px 9px repeat-x}
+.shop{position:relative;background:linear-gradient(#0000,#ffb35a26),color-mix(in srgb,var(--w) 60%,#1a1014)}
+.shop u{background:linear-gradient(#ffe6ae,#ffc266);box-shadow:0 0 24px 5px #ffb84a80}
+.shop-art{box-shadow:0 0 20px 2px #ffb84a66}
+.post::after{box-shadow:0 0 50px 24px #ffc76a88}
+.pave{background:linear-gradient(#5a4038,#33272a);border-top-color:#7d5c4a}
+body{--road:#241d22;background:#241d22}
+.days button,footer{border-color:#4d3f42}.days span,.days time small,footer{color:#d3c6be}
+.garden{flex:none;align-self:flex-end;width:170px;height:210px;margin-inline:4px}
+.corner{flex:none;align-self:flex-end;position:relative;width:112px;height:250px;text-align:center;color:#fff3d6}
+.corner::before{content:"";position:absolute;left:54px;top:26px;bottom:0;width:5px;background:#241a1c}
+.corner b,.corner span{position:relative;display:block;width:104px;margin:auto;background:#234a40}
+.corner b{padding:8px 0 0;border:3px solid #f1e3c4;border-bottom:0;font:400 29px/1 "Young Serif",Georgia,serif}
+.corner span{padding:0 0 6px;border:3px solid #f1e3c4;border-top:0;font-size:14px}
+.corner{margin-left:14px}
 [hidden]{display:none!important}
-@media(max-width:820px){[data-mode=city] .sky{background:linear-gradient(#132b42,#27475f 34%,#4f6b7c 70%,#8d8488)}#map{height:64vw;min-height:250px}.chips{flex-wrap:nowrap;justify-content:start;overflow-x:auto;scrollbar-width:none}.chips button{flex:none}}
+@media(min-width:821px){.lead{max-width:50ch}.bar{flex-wrap:nowrap}.find{flex:0 1 250px}}
+@media(max-width:820px){.sky{background:linear-gradient(#1e2440,#3a3355 24%,#6d4a5c 42%,#b8674f 58%,#e79a5e 74%,#c06f4b)}}
+#tonight button{background:#2a1c2c8c}#tonight button:hover{background:#2a1c2c}
+@media(min-width:821px){.tower{grid-template-columns:repeat(var(--c),5px);padding-inline:2px}.tower i{width:5px;height:6px}.block{padding-inline:2px}.era{margin-inline:-2px}}
