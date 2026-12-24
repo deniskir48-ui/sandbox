@@ -5,6 +5,7 @@
 
 - `public/` сам сайт, `public/admin.html` проверка записей
 - `worker/` сервер Cloudflare: общие огоньки и слова, база D1 (`schema.sql`)
+- `public/decor.js` комнаты: афиши из песен, фильмов и книг человека, мебель по профессии (правила в `pick`)
 - `public/cosy.js` погода по сезону, дым, кот, звук
 - `public/houses.js`, `public/keepsakes.js` рисунки домов и личных вещей
 - `tools/people.txt` все карточки, одна строка на человека
@@ -14,10 +15,11 @@
 Строка в `tools/people.txt`, затем:
 
 ```bash
-cd tools && python3 build.py && python3 images.py && python3 crop.py && python3 videos.py
+cd tools && python3 build.py && python3 images.py && python3 crop.py && python3 videos.py && python3 rooms.py
 ```
 
 `build.py` берёт даты и адреса IMDb из Wikidata и печатает названия, которых там нет.
+`rooms.py` берёт родной город и автограф (`--fresh`, если добавлены новые люди).
 `videos.py` ищет официальные видео песен для проигрывателя в комнате.
 `images.py` берёт портреты и лицензии с Wikimedia Commons. Другое фото задаётся в `image_overrides.json`, кадр в `crops.json`.
 

@@ -1,6 +1,7 @@
 import { check, MAX } from "./filter.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
+import { furnish } from "./decor.js";
 import { weather, catSitting, catAsleep, smoke, toggleSound, room as soundIn, hush, pet } from "./cosy.js";
 
 const $ = id => document.getElementById(id);
@@ -169,14 +170,17 @@ function openRoom(id) {
   const p = byId.get(id); if (!p) return;
   current = id;
   const w = ways(p); thing = w[0][0];
+  const [place, signed] = window.ROOMS?.[id] || [], base = HASH ? "" : "/", face = C[id] ? IMG?.[id] || `${base}img/${id}.jpg` : "";
+  const d = furnish(p, face, place, signed, window.SIGN?.[id] || base, esc);
   $("room").innerHTML = `<div class="room" style="--w:${WALL[p.kind]}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
     <div class="in"><div class="left"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>
-    <div class="right"><h1 id="d-name">${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
+    <div class="right">${d.pane}<h1 id="d-name">${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
       <div id="player"></div><ul class="items" id="items"></ul><button class="choose" type="button" data-pick>Choose for me</button></div></div>
-    <section class="notes"><h3>Notes on the wall</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;
+    ${d.wall}${d.floor}
+    <section class="notes"><h3>Notes from visitors</h3><div class="pins"><form class="note" id="say"><label for="note">What did this person give you?</label><textarea id="note" maxlength="${MAX}" placeholder="A song from a road trip, a film you saw with your dad">${esc(store.get("drafts")[id] || "")}</textarea><label for="who">Your name, if you like</label><input id="who" maxlength="40" autocomplete="given-name"><button class="btn main">Pin the note</button><p id="said" role="status"></p></form><div id="words" style="display:contents"></div></div></section>${neighbours(p)}</div>`;
   drawThing(); refresh(id);
   document.title = `${p.name} (${p.born.slice(0, 4)}–${p.died.slice(0, 4)}) | ${HOME}`;
   if (!$("dlg").open) $("dlg").showModal();
@@ -243,6 +247,7 @@ function route() { // the address decides what is open
   if ($("dlg").open) $("dlg").close();
   if (kind === "year" && STREETS.some(s => s.key === key)) { place = districtOf(key); drawStreet(key); document.title = `${key} Street | ${HOME}`; }
 }
+const still = matchMedia("(prefers-reduced-motion:reduce)");
 const walk = d => $("street").scrollBy({ left: d * $("street").clientWidth * .8, behavior: still.matches ? "auto" : "smooth" });
 
 document.addEventListener("click", e => {
@@ -254,6 +259,7 @@ document.addEventListener("click", e => {
   else if ("cat" in d) pet(b);
   else if (b.id === "sound") { const on = toggleSound(() => { b.textContent = "Music did not load"; }); b.setAttribute("aria-pressed", on); b.textContent = on ? "Piano is playing" : "Evening piano"; }
   else if (d.play) play(d.play, d.name);
+  else if (d.show) { thing = d.show; drawThing(+d.i); $("items").scrollIntoView({ block: "center", behavior: still.matches ? "auto" : "smooth" }); $("items").querySelectorAll("a")[0] && $("items").children[+d.i]?.querySelector("a, button")?.focus({ preventScroll: true }); }
   else if (d.thing) { thing = d.thing; drawThing(); }
   else if (d.place) { place = d.place; $("q").value = ""; drawStreet(e.target.closest("[data-year]")?.dataset.year); }
   else if (d.report) call("report", { id: +d.report }).then(() => { b.disabled = true; b.textContent = "Thank you, we will look"; }, () => b.textContent = "Did not send, try again");
