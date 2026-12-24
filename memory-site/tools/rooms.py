@@ -60,6 +60,9 @@ for k,f in sig.items():
         if share>.42 or a.width<60:print("skip",k,round(share,2));continue
         a.thumbnail((360,150));o=Image.new("LA",a.size,0);o.putalpha(a);o.save(PUB/f"sign/{k}.png",optimize=True);good.add(k)
     except Exception as x:print("bad",k,x)
-out={p["id"]:[R.get(p["wiki"],{}).get("place",""),1 if p["id"] in good else 0] for p in P}
+# A postcard shows a town, not a hospital or a parish
+TOWN={"Liverpool Maternity Hospital": "Liverpool", "12 Arnold Grove": "Liverpool", "Chase Farm Hospital": "London", "Yale – New Haven Hospital": "New Haven", "Centinela Hospital Medical Center": "Inglewood", "West Suburban Medical Center": "Oak Park", "San Francisco Chinese Hospital": "San Francisco", "Methodist Hospital of Indianapolis": "Indianapolis", "Nikola Tesla Memorial Center": "Smiljan", "maternity hospital of São Paulo": "São Paulo", "UCSF Health Saint Francis Hospital": "San Francisco", "Mariinsky Hospital for the Poor": "Moscow", "Maingau Clinic of the Red Cross": "Frankfurt", "Henley House": "London", "Central Middlesex Hospital": "London", "Flower Hospital": "New York", "Brookdale University Hospital and Medical Center": "New York", "Saint Thomas Hospital": "Nashville", "Rachel Carson Homestead": "Springdale", "Rue Keyenveld – Keienveldstraat": "Brussels", "Hedvig Eleonora parish": "Stockholm", "Katarina church parish": "Stockholm", "6th arrondissement of Paris": "Paris", "9th arrondissement of Paris": "Paris", "10th arrondissement of Paris": "Paris", "17th arrondissement of Paris": "Paris"}
+town=lambda x:TOWN.get(x,x)
+out={p["id"]:[town(R.get(p["wiki"],{}).get("place","")),1 if p["id"] in good else 0] for p in P}
 (PUB/"rooms.js").write_text("// Built by tools/rooms.py: birthplace, and 1 when there is a signature in sign/.\nwindow.ROOMS = "+json.dumps(out,ensure_ascii=False,separators=(",",":"))+";\n","utf8")
 print("signatures ready",len(good))

@@ -1,4 +1,5 @@
 import { check, MAX } from "./filter.js";
+import { look } from "./look.js";
 import { TOP, shop, CRAFTS, WALL } from "./houses.js";
 import { keepsake } from "./keepsakes.js";
 import { furnish } from "./decor.js";
@@ -152,7 +153,6 @@ const OBJ = {
   Read: ["Books", `<svg viewBox="0 0 128 100"><rect x="14" y="26" width="18" height="70" fill="#2f5a52"/><rect x="32" y="14" width="22" height="82" fill="#c14f3c"/><rect x="54" y="32" width="14" height="64" fill="#e0b04f"/><rect x="68" y="20" width="18" height="76" fill="#3c5478"/><path d="M88 28l16-4 14 70-16 3z" fill="#7a4a6a"/><path d="M36 26h14M36 31h14M72 32h10M17 38h12M57 44h8M57 48h8" stroke="#fff7e6" stroke-width="2.500"/></svg>`],
   Learn: ["Life story", `<svg viewBox="0 0 128 100"><path d="M8 88l12-52h88l12 52z" fill="#4c3324"/><path d="M62 84L58 38H26L16 84z" fill="#fff7e6"/><path d="M66 84l4-46h32l10 46z" fill="#f1e3c8"/><path d="M30 46h20l1 20H27z" fill="#7f95a0"/><path d="M76 46h20M77 53h21M77 60h22M78 67h18" stroke="#8a7767" stroke-width="3"/><path d="M28 73h22" stroke="#8a7767" stroke-width="3"/></svg>`]
 };
-const lampSvg = `<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M100 0v84" stroke="#2b2320" stroke-width="4"/><circle class="bulb" cx="100" cy="142" r="17"/><path class="shade" d="M82 84h36l44 54H38z"/><path d="M38 138h124" stroke="#8e3526" stroke-width="5"/><g class="pull"><path d="M128 140v48" stroke="#d9c9a4" stroke-width="2.500" stroke-dasharray="4 3"/><circle cx="128" cy="194" r="7" fill="#e8c98e"/></g></svg>`;
 const untilText = id => { const t = litUntil(id); if (!t) return ""; const d = new Date(t); return `It stays on until ${d.toLocaleTimeString("en", { hour: "numeric", minute: "2-digit" })}, ${MON[d.getMonth()]} ${d.getDate()}.`; };
 function tellText(id) {
   const c = lights[id] || 0;
@@ -173,10 +173,10 @@ function openRoom(id) {
   current = id;
   const w = ways(p); thing = w[0][0];
   const [place, signed] = window.ROOMS?.[id] || [], base = HASH ? "" : "/", face = C[id] ? IMG?.[id] || `${base}img/${id}.jpg` : "";
-  const d = furnish(p, face, place, signed, window.SIGN?.[id] || base, esc);
-  $("room").innerHTML = `<div class="room" style="--w:${WALL[p.kind]}">
+  const l = look(p), d = furnish(p, face, place, signed, window.SIGN?.[id] || base, esc, l.era);
+  $("room").innerHTML = `<div class="room ${l.cls}" style="--w:${WALL[p.kind]};${l.css}">
     <div class="head"><button type="button" data-close>Back to the street</button><button type="button" data-copy>Copy link</button></div>
-    <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${lampSvg}</button>
+    <div class="in"><div class="left">${d.left}<div class="mid"><button class="lamp" type="button" data-light="${id}" aria-label="Pull the lamp cord">${l.lamp}</button>
       <div class="frame">${photo(p, esc(p.name))}</div><p class="tell" role="status"></p><p class="until"></p><button class="btn main pullme" type="button" data-light="${id}">Leave a light on</button>${catAsleep(id)}</div>${d.right}</div>
     <div class="right">${d.pane}<h1 id="d-name">${esc(p.name)}</h1><p class="who">${esc(p.who)}<br>${long(p.born)} – ${p.diedAbout || long(p.died)}, aged ${age(p)}<br>${streetOf(p)} Street, ${KINDS[p.kind].toLowerCase()} house</p><p class="about">${esc(p.about)}</p>
       <div class="shelf" role="group" aria-label="Ways to remember">${w.map(([k]) => `<button type="button" data-thing="${k}">${OBJ[k][1]}<span>${OBJ[k][0]}</span></button>`).join("")}${keepsake(id) || ""}</div>
