@@ -38,7 +38,7 @@ Buddy Holly|music|Singer and songwriter|Had about a year and a half of fame. The
 John Denver|music|Singer and songwriter|Sang about mountains and going home, and West Virginia made it a state song.|Take Me Home, Country Roads;Annie's Song;Leaving on a Jet Plane||
 Karen Carpenter|music|Singer and drummer of The Carpenters|Thought of herself as a drummer who sang.|Close to You~Carpenters;Rainy Days and Mondays~Carpenters;Superstar~Carpenters||
 Tom Petty|music|Singer and songwriter|Refused to let his record company raise the price of his album, and won.|Free Fallin';American Girl;Learning to Fly||
-George Michael|music|Singer and songwriter|Gave away a fortune in secret. Most of it came out only after he died.|Careless Whisper;Freedom! '90;Last Christmas~Wham!||
+George Michael|music|Singer and songwriter|Gave all the profits from Last Christmas to charity the year it came out.|Careless Whisper;Freedom! '90;Last Christmas~Wham!||
 Dusty Springfield|music|Singer|Went to Memphis nervous about singing where Aretha recorded and left with a masterpiece.|Son of a Preacher Man;I Only Want to Be with You;The Look of Love||
 Donna Summer|music|Singer|I Feel Love, made with Giorgio Moroder, showed where dance music was going.|I Feel Love;Hot Stuff;Last Dance||
 Luciano Pavarotti|music|Opera singer|A baker's son from Modena who brought opera into football stadiums.|Nessun dorma;'O sole mio;Caruso|Pavarotti (film)|
@@ -104,7 +104,7 @@ Andrei Tarkovsky|film|Director|Made only seven features. Much of Stalker had to 
 Stanley Kubrick|film|Director|Sold his first photo to Look magazine at 16. Later shot scenes by candlelight with lenses made for NASA.||2001: A Space Odyssey;Barry Lyndon;The Shining (film)|
 Satoshi Kon|film|Animation director|Finished four features that move between dream and life in a single cut.||Perfect Blue;Millennium Actress;Paprika (2006 film)|
 Isao Takahata|film|Animation director|Co-founded Studio Ghibli and made animation about hunger, memory and growing old.||Grave of the Fireflies;The Tale of the Princess Kaguya (film);Only Yesterday (1991 film)|
-Nora Ephron|film|Writer and director|Took her mother's advice that everything is copy.||When Harry Met Sally...;Sleepless in Seattle;You've Got Mail|Heartburn (novel)
+Nora Ephron|film|Writer and director|Turned the end of her marriage into a comic novel, then wrote the love stories everyone quotes.||When Harry Met Sally...;Sleepless in Seattle;You've Got Mail|Heartburn (novel)
 Rob Reiner|film|Director|Went from spoof rock documentary to fairy tale to courtroom without repeating himself.||The Princess Bride;Stand by Me (film);When Harry Met Sally...|
 Jim Henson|film|Puppeteer|Made Kermit out of his mother's old coat and half a ping-pong ball.|Rainbow Connection~Kermit the Frog|The Muppet Movie;The Dark Crystal;Labyrinth (1986 film)|
 Stan Lee|word|Comic book writer|Gave superheroes rent, doubts and teenage problems, then appeared in their films.||Spider-Man (2002 film);The Avengers (2012 film)|The Amazing Spider-Man
@@ -116,7 +116,7 @@ Anthony Bourdain|word|Chef and writer|Showed that sitting down to eat with someo
 Terry Pratchett|word|Writer|Wrote forty-one Discworld novels and forged his own sword when he was knighted.||Terry Pratchett's Hogfather;Good Omens (TV series)|Small Gods;Guards! Guards!;Mort
 Douglas Adams|word|Writer|Loved deadlines, especially the whooshing sound they made as they went by.||The Hitchhiker's Guide to the Galaxy (film)|The Hitchhiker's Guide to the Galaxy (novel);Last Chance to See
 J. R. R. Tolkien|word|Writer and scholar|Invented the languages first. The stories came to give them somewhere to be spoken.||The Lord of the Rings: The Fellowship of the Ring|The Hobbit;The Lord of the Rings;The Silmarillion
-C. S. Lewis|word|Writer|Narnia began with a picture in his head of a faun carrying an umbrella in the snow.||The Chronicles of Narnia: The Lion, the Witch and the Wardrobe;Shadowlands (1993 film)|The Lion, the Witch and the Wardrobe;A Grief Observed
+C. S. Lewis|word|Writer|Narnia began with a picture in his head of a faun carrying parcels through a snowy wood.||The Chronicles of Narnia: The Lion, the Witch and the Wardrobe;Shadowlands (1993 film)|The Lion, the Witch and the Wardrobe;A Grief Observed
 Ursula K. Le Guin|word|Writer|Sent a boy to wizard school in 1968.|||A Wizard of Earthsea;The Left Hand of Darkness;The Dispossessed
 Ray Bradbury|word|Writer|Typed the first version of Fahrenheit 451 on a coin-operated typewriter in a library basement.||Fahrenheit 451 (1966 film)|Fahrenheit 451;Dandelion Wine;The Martian Chronicles
 Kurt Vonnegut|word|Writer|Survived the bombing of Dresden in an underground meat locker. It took him over twenty years to write about it.||Slaughterhouse-Five (film)|Slaughterhouse-Five;Cat's Cradle;Breakfast of Champions
@@ -128,18 +128,18 @@ Antoine de Saint-Exupéry|word|Writer and pilot|Flew the mail over the Sahara. D
 Astrid Lindgren|word|Writer|Pippi Longstocking began as a bedtime story for her sick daughter, who made up the name.||Ronia, the Robber's Daughter (film)|Pippi Longstocking;The Brothers Lionheart
 Tove Jansson|word|Writer and artist|Created the Moomins and spent her summers on a tiny island with her partner Tuulikki.|||The Summer Book;Moominland Midwinter;Comet in Moominland
 Maya Angelou|word|Poet and writer|Was a dancer, a singer and a streetcar conductor before she wrote her first memoir.|||I Know Why the Caged Bird Sings;And Still I Rise
-Toni Morrison|word|Writer|Wrote before dawn, while her sons slept. Won the Nobel Prize in 1993.||Beloved (1998 film)|Beloved (novel);Song of Solomon (novel);The Bluest Eye
+Toni Morrison|word|Writer|Got up at four every morning to write while raising two sons on her own. Won the Nobel Prize in 1993.||Beloved (1998 film)|Beloved (novel);Song of Solomon (novel);The Bluest Eye
 Harper Lee|word|Writer|Friends gave her a year's wages for Christmas so she could write.||To Kill a Mockingbird (film)|To Kill a Mockingbird
 Gabriel García Márquez|word|Writer|Turned his grandmother's way of telling stories into a new kind of novel.|||One Hundred Years of Solitude;Love in the Time of Cholera;Chronicle of a Death Foretold
 Umberto Eco|word|Writer and scholar|Owned more than thirty thousand books and wrote a murder mystery about a library.||The Name of the Rose (film)|The Name of the Rose;Foucault's Pendulum
-Anna Akhmatova|word|Poet|For years Requiem existed only in the memories of a few friends. Writing it down was too dangerous.|||Requiem (Anna Akhmatova)
+Anna Akhmatova|word|Poet|Spent seventeen months in prison queues in Leningrad for news of her son. Requiem came out of that line.|||Requiem (Anna Akhmatova)
 Joseph Brodsky|word|Poet|Was tried in Leningrad for being a "parasite". Won the Nobel Prize at 47.||Room and a Half|Less Than One
 Anton Chekhov|word|Writer and doctor|Treated peasants for free and changed the short story between patients.||Uncle Vanya (1970 film)|The Cherry Orchard;The Lady with the Dog;Three Sisters (play)
 Terry Jones|film|Comedian, director, historian|One of Monty Python, and also a serious scholar of Chaucer.||Monty Python and the Holy Grail;Monty Python's Life of Brian|
 Bob Ross|stage|Painter and TV host|Spent twenty years in the Air Force and decided he would never shout again.||The Joy of Painting|
 Fred Rogers|stage|TV host|Made sure that every letter from a child got an answer, and swam almost every day.|Won't You Be My Neighbor?|Mister Rogers' Neighborhood;Won't You Be My Neighbor? (film)|
 Maya Plisetskaya|stage|Ballet dancer|Danced The Dying Swan for more than half a century.||yt:The Dying Swan;yt:Carmen Suite;Anna Karenina (1975 film)|
-Pina Bausch|stage|Choreographer|Asked her dancers questions and built dances from the answers.||Pina (film)|
+Pina Bausch|stage|Choreographer|Covered the stage with soil, water or thousands of carnations and let her dancers live in it.||Pina (film)|
 Anna Pavlova|stage|Ballet dancer|Took ballet to places that had never seen it, and had a dessert named after her.||yt:The Dying Swan 1925|
 Frida Kahlo|stage|Painter|Started painting in bed after a bus accident, with a mirror fixed above her.||Frida (2002 film)|
 Vincent van Gogh|stage|Painter|Made around 860 oil paintings in about ten years.|Vincent~Don McLean|Loving Vincent;At Eternity's Gate (film)|
@@ -148,7 +148,7 @@ Keith Haring|stage|Artist|Drew in chalk on empty advertising boards in the New Y
 Stephen Hawking|science|Physicist|Was told he had two years. Lived for more than fifty, and once threw a party for time travellers and sent the invitations afterwards.||The Theory of Everything (2014 film)|A Brief History of Time;Brief Answers to the Big Questions
 Yuri Gagarin|science|First person in space|Circled the Earth on 12 April 1961. The flight took 108 minutes.||Gagarin: First in Space;First Orbit|
 Neil Armstrong|science|First person on the Moon|Had his pilot's licence before he could drive.||First Man (film);Apollo 11 (2019 film)|First Man: The Life of Neil A. Armstrong
-Sally Ride|science|Astronaut and physicist|Answered an ad in a student newspaper and became the first American woman in space.||Sally (2025 film)|
+Sally Ride|science|Astronaut and physicist|Read in the student newspaper that NASA wanted women, applied, and became the first American woman in space.||Sally (2025 film)|
 Carl Sagan|science|Astronomer|Asked NASA to turn Voyager around for one last photo of the Earth.||Cosmos: A Personal Voyage;Contact (1997 American film)|Pale Blue Dot (book);Contact (novel)
 Richard Feynman|science|Physicist|Played bongos, picked safes at Los Alamos and explained physics so that it was fun.||Infinity (1996 film)|Surely You're Joking, Mr. Feynman!
 Albert Einstein|science|Physicist|Worked in a patent office when he rewrote physics. Took his violin when he travelled.||yt:Einstein speaking archive footage|Relativity: The Special and the General Theory
@@ -212,10 +212,10 @@ Drew Struzan|stage|Poster artist|Painted the posters for Star Wars, Indiana Jone
 Tom Stoppard|word|Playwright|Left school at 17, became a reporter and then wrote some of the cleverest plays in English.||Shakespeare in Love;Brazil (1985 film)|Rosencrantz and Guildenstern Are Dead;Arcadia (play)
 Sophie Kinsella|word|Writer|Sent her first Shopaholic novel to her publisher under a new name, without saying it was her.||Confessions of a Shopaholic (film)|Can You Keep a Secret? (novel)
 Mario Vargas Llosa|word|Writer|Peru's great novelist. Won the Nobel Prize in 2010.|||The Time of the Hero;The Feast of the Goat;Aunt Julia and the Scriptwriter
-Frederick Forsyth|word|Writer|Broke and out of work, he wrote The Day of the Jackal in about a month.||The Day of the Jackal (film)|The Day of the Jackal;The Odessa File
-Len Deighton|word|Writer|Wrote spy novels and drew cookery strips. The spy in the films can cook because of it.||The Ipcress File (film)|The IPCRESS File;SS-GB;Berlin Game
+Frederick Forsyth|word|Writer|Was a foreign correspondent before he wrote thrillers, and his plots read like reporting.||The Day of the Jackal (film)|The Day of the Jackal;The Odessa File
+Len Deighton|word|Writer|Wrote spy novels and cookery books, and was good at both.||The Ipcress File (film)|The IPCRESS File;SS-GB;Berlin Game
 Marjane Satrapi|word|Graphic novelist and director|Told the story of her childhood in Iran in black and white drawings.||Persepolis (film);Chicken with Plums (film)|Persepolis (comics)
-Sebastião Salgado|stage|Photographer|Photographed workers and refugees, then planted millions of trees on his family's farm.||The Salt of the Earth (2014 film)|
+Sebastião Salgado|stage|Photographer|Photographed workers and refugees, then spent decades bringing back the forest on his family's farm.||The Salt of the Earth (2014 film)|
 Giorgio Armani|stage|Fashion designer|Took the stiffness out of the suit and dressed Richard Gere in American Gigolo.||American Gigolo|
 Valentino (fashion designer)|stage|Fashion designer|A shade of red is named after him.||Valentino: The Last Emperor|
 Frank Gehry|stage|Architect|Made buildings that look as if they are moving, and a museum that revived a city.||Sketches of Frank Gehry|
