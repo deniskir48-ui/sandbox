@@ -9,6 +9,7 @@ import yaml from 'js-yaml';
 import { pageKit } from './build-articles.mjs';
 import { CSS as SCH_CSS } from './build-schools.mjs';
 import { SEC_CSS, sectionKit } from './sections.mjs';
+import { EPI_PATH, EPI_UNTIL, EPI_N } from './build-epiphany.mjs';
 
 export const NY_PATH = '/cyprus/new-year-2027/', NY_UNTIL = '2027-01-01';
 const DATA = yaml.load(fs.readFileSync(path.resolve('src/data/new-year-2027.yaml'), 'utf8'));
@@ -42,6 +43,7 @@ export function buildNewYear({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
     .nl .p { text-align: right; font-weight: 700; } .nl .p small { display: block; margin-top: 3px; color: var(--muted); font-weight: 500; font-size: .88rem; }
     @media (max-width: 640px) { .nl > li { grid-template-columns: minmax(0, 1fr) auto; } .nl .d { grid-column: 1; } .nl .d small { display: inline; margin-left: 8px; } .nl .p { grid-column: 2; grid-row: 1; max-width: 11rem; } .nl .b { grid-column: 1 / -1; } .ptab { font-size: .92rem; } .ptab th, .ptab td { padding-right: 8px; } }
     .past { margin: 16px 0 0; padding: 12px 16px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--copper); } .past[hidden] { display: none; }
+    .next ul { list-style: none; padding: 0; margin: 12px 0 0; border-top: 1px solid var(--line); } .next li { margin: 0; padding: 14px 0; border-bottom: 1px solid var(--line); } .next li[hidden] { display: none; } .next a { font-size: 1.15rem; font-weight: 700; } .next span { display: block; margin-top: 3px; max-width: 62ch; }
     #kidsprices { scroll-margin-top: 76px; } .ptab td + td { white-space: nowrap; }` });
   const s0 = shell(pre + '/', false);
   const item = (i) => `
@@ -86,6 +88,13 @@ export function buildNewYear({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       'Объявлений о перекрытии улиц на новогоднюю ночь пока не нашли. Проверим ещё раз 30 декабря.'], after: `Цены и программы проверены ${checked}. Знаете место, которого здесь нет? [Напишите нам](/about/).` },
   ];
   const kidTable = { title: t('Ужины с детьми: сравнить цены', 'Dinners with children: compare prices'), table: { head: [t('Где', 'Where'), t('Взрослый', 'Adult'), t('Ребёнок', 'Child')], rows: fam.map((i) => [i.name, i.price, EN ? i.kid.replace(/,(\d)/g, '.$1') : i.kid]) }, after: t('До какого возраста действует детская цена, у каждого отеля своё правило: уточните при брони.', 'Each hotel has its own age limit for the child price, so check when you book.') };
+  // «Что дальше» (DEC-W152): куда пойти после новогодней страницы. Крещение скрывается после праздника (data-until).
+  const next = [
+    [`${pre}${EPI_PATH}`, t('Крещение, 6 января', 'Epiphany, 6 January'), t(`Крест бросают в море, пловцы за ним ныряют. ${EPI_N} мест со временем и парковкой.`, `A cross is thrown into the sea and swimmers dive for it. ${EPI_N} places with times and parking.`), EPI_UNTIL],
+    [`${pre}${afisha}`, t('Афиша Кипра', 'What’s on in Cyprus'), t('В начале января выступят Zero People, «Несчастный случай» и Big Baby Tape. Выберите дату в календаре.', 'Concerts, shows and events for kids in January. Pick a date in the calendar.')],
+    [`${pre}/cyprus/articles/prazdniki-kipr/`, t('Праздники и выходные в 2027 году', 'Public holidays in 2027'), t('Когда длинные уик-энды и как за 5 дней отпуска отдохнуть 11.', 'When the long weekends are, and how to turn 5 days of leave into 11 days off.')],
+  ];
+  const nextHtml = `<section class="sec next"><h2 class="grp">${t('Что дальше', 'What’s next')}</h2><ul>${next.map(([u, b, x, until]) => `<li${until ? ` data-until="${until}"` : ''}><a href="${u}">${b}</a><span>${x}</span></li>`).join('')}</ul></section>`;
   const n = list.length, h1 = t('Новый год 2027 на Кипре: куда пойти', 'New Year’s Eve 2026 in Cyprus: where to go'), w = (m) => t(plural(m, 'вариант', 'варианта', 'вариантов'), m === 1 ? 'option' : 'options');
   const doc = `${head({ title: t('Новый год 2027 на Кипре: салюты, ужины, вечеринки, цены', 'New Year’s Eve 2026 in Cyprus: fireworks, dinners, parties'),
     description: t(`Куда пойти 31 декабря и 1 января: бесплатные салюты в Лимассоле и Ларнаке, ужины в отелях с детскими ценами, вечеринки на русском. ${n} ${w(n)} по городам.`, `Where to go on 31 December and 1 January: free fireworks in Limassol and Larnaca, hotel dinners with children’s prices, parties and mountain villages. ${n} options by city.`),
@@ -108,12 +117,15 @@ export function buildNewYear({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
       </ul></section>`).join('\n    ')}
     <div id="kidsprices">${section(kidTable)}</div>
     ${blocks.map(section).join('\n    ')}
+    ${nextHtml}
   </main>
   ${s0.foot}
 </div>
 <script>(function () {
   var items = [].slice.call(document.querySelectorAll('.nl > li')), found = document.getElementById('found'), cur = '';
-  if (new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Nicosia' }) > '${NY_UNTIL}') document.getElementById('past').hidden = false;
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Nicosia' });
+  if (today > '${NY_UNTIL}') document.getElementById('past').hidden = false;
+  document.querySelectorAll('.next [data-until]').forEach(function (li) { if (today > li.dataset.until) li.hidden = true; });
   function w(n) { ${EN ? "return n === 1 ? 'option' : 'options';" : "var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'вариант' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'варианта' : 'вариантов';"} }
   document.getElementById('kinds').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; cur = cur === b.dataset.v ? '' : b.dataset.v; var n = 0;
     items.forEach(function (li) { var v = !cur || (' ' + li.dataset.k + ' ').indexOf(' ' + cur + ' ') >= 0; li.hidden = !v; if (v) n++; });
