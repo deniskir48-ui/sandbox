@@ -1,0 +1,18 @@
+# week-import
+# Строка 22 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · eventshub.cy
+title: "Музыкальный вечер о Жюле Массне"
+status: published
+type: talk
+priority: 2
+date: "2027-01-12"
+time: "18:30"
+city: "Никосия"
+venue: "CVAR, Ermou 285"
+summary: "Участники послушают произведения французского композитора и обсудят их за бокалом вина."
+end_time: "20:30"
+price: "Бесплатно"
+ticket_url: "https://eventshub.cy/en/event/music-talks-january-2027-jules-massenet-2027-01-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/en/event/music-talks-january-2027-jules-massenet-2027-01-12"

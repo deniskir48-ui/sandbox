@@ -1,0 +1,19 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · feverup.com
+# Замечание редактора: До 16 лет со взрослым. Время двух сеансов по Cyprus Events Map, выбрать нужный на Fever.
+title: "Candlelight. Песни о любви из мультфильмов Disney"
+status: published
+type: concert
+priority: 1
+date: "2027-01-16"
+time: "18:00"
+city: "Никосия"
+venue: "театр Pallas"
+summary: "При свечах прозвучит музыка из «Короля Льва», «Холодного сердца», «Русалочки» и «Красавицы и Чудовища»."
+sessions: "18:00 и 20:30"
+price: "от €20,50"
+ticket_url: "https://feverup.com/m/867065/en"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/867065/en"

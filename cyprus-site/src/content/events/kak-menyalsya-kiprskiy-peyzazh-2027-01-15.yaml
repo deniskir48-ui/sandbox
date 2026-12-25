@@ -1,0 +1,17 @@
+# week-import
+# Строка 86 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · boccf.org
+# Замечание редактора: Адрес Phaneromenis 86–90. В программе фонда указана дата без времени.
+title: "Как менялся кипрский пейзаж"
+status: published
+type: talk
+priority: 3
+date: "2027-01-15"
+city: "Никосия"
+venue: "Культурный фонд Банка Кипра"
+summary: "Димитрис Венизелос покажет, что можно узнать об изменениях ландшафта по архивным фотографиям."
+price: "Бесплатно"
+ticket_url: "https://www.boccf.org/en-gb/homepage/exhibitions-actions/previous-events/negotiating-knowledge/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.boccf.org/en-gb/homepage/exhibitions-actions/previous-events/negotiating-knowledge/"

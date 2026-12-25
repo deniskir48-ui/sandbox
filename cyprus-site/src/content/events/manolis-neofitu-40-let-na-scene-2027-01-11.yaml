@@ -1,0 +1,19 @@
+# week-import
+# Строка 20 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Билеты за €10 для учащихся до 18 лет.
+title: "Манолис Неофиту. 40 лет на сцене"
+status: published
+type: concert
+priority: 2
+date: "2027-01-11"
+time: "20:00"
+city: "Лимассол"
+venue: "Pattihio"
+summary: "Кипрский пианист отметит юбилей концертом с произведениями Баха, Шопена и Брамса."
+end_time: "22:00"
+price: "€10–20"
+ticket_url: "https://cyprusnow.app/event/manolis-neophytou-40-years-on-stage-2027-01-11"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/manolis-neophytou-40-years-on-stage-2027-01-11"

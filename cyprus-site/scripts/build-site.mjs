@@ -1329,7 +1329,9 @@ const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', 
 const EV_EN_DIR = path.resolve('src/content/events-en');
 const EV_EN = new Map(fs.existsSync(EV_EN_DIR) ? fs.readdirSync(EV_EN_DIR).filter((f) => f.endsWith('.yaml')).map((f) => [f.slice(0, -5), parse(fs.readFileSync(path.join(EV_EN_DIR, f), 'utf8'))]) : []);
 // Сеансы и часы из таблицы недели («21–23, 26 декабря, 17:00–21:00») переводим сами, если в переводе события их нет (22.12).
-const SCHED_EN = [[/января/g, 'January'], [/февраля/g, 'February'], [/ноября/g, 'November'], [/декабря/g, 'December'], [/\(открытие\)/g, '(opening)'], [/(^|\s)и(?=\s)/g, '$1and'], [/(^|\s)или(?=\s)/g, '$1or'], [/(^|\s)с(?=\s)/g, '$1from'], [/(^|\s)до(?=\s)/g, '$1until']];
+const SCHED_EN = [[/января/g, 'January'], [/февраля/g, 'February'], [/ноября/g, 'November'], [/декабря/g, 'December'], [/\(открытие\)/g, '(opening)'], [/(^|\s)и(?=\s)/g, '$1and'], [/(^|\s)или(?=\s)/g, '$1or'], [/(^|\s)с(?=\s)/g, '$1from'], [/(^|\s)до(?=\s)/g, '$1until'],
+  [/часы уточняйте/g, 'check the hours'], [/время уточняйте/g, 'check the time'], [/в праздники закрыто/g, 'closed on public holidays'], [/по записи/g, 'by appointment'], [/выходные/g, 'weekends'],
+  ...Object.entries({ пн: 'Mon', вт: 'Tue', ср: 'Wed', чт: 'Thu', пт: 'Fri', сб: 'Sat', вс: 'Sun' }).map(([ru, en]) => [new RegExp(`(?<![а-яё])${ru}(?![а-яё])`, 'gi'), en])];
 for (const e of PUBLISHED) {
   const x = EV_EN.get(e.id.slice(2)); if (!x) continue;
   for (const k of ['sessions', 'hours']) if (!x[k] && typeof e[k] === 'string') {

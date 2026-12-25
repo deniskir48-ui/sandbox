@@ -1,0 +1,19 @@
+# week-import
+# Строка 42 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · tickets.thoc.org.cy
+# Замечание редактора: Выбрать 17 января в расписании театра.
+title: "«Красная Шапочка»"
+status: published
+type: kids
+priority: 2
+date: "2027-01-17"
+time: "10:30"
+city: "Никосия"
+venue: "THOC, главная сцена"
+summary: "Современная версия сказки о девочке, которая идёт через лес к бабушке."
+price: "€6"
+language: "греческий"
+ticket_url: "https://tickets.thoc.org.cy/event/15262/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/15262/"

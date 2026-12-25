@@ -1,0 +1,17 @@
+# week-import
+# Строка 134 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: В календаре Cyprus Events Map. Сверить место и вход у принимающего клуба.
+title: "«Докса Катокопиас» — МЕАП Нису"
+status: published
+type: sport
+priority: 4
+date: "2027-01-16"
+time: "14:30"
+city: "Перистерона"
+venue: "Катокопия"
+summary: "Встреча второго дивизиона Кипра."
+ticket_url: "https://cypruseventsmap.com/events/january/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/january/"

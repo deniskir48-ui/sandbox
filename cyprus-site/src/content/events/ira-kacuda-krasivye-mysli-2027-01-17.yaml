@@ -1,0 +1,19 @@
+# week-import
+# Строка 102 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: В афишах встречаются разные площадки. Сверить адрес в билете.
+title: "Ира Кацуда. «Красивые мысли»"
+status: published
+type: standup
+priority: 3
+date: "2027-01-17"
+time: "19:30"
+city: "Лимассол"
+venue: "музыкальная сцена Kyklos"
+summary: "Второй вечер кипрских гастролей греческой стендап-комикессы."
+price: "€17–20"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%AE%CF%81%CE%B1-%CE%BA%CE%B1%CF%84%CF%83%CE%BF%CF%8D%CE%B4%CE%B1-%CE%BF%CE%BC%CE%BF%CF%81%CF%86%CE%AD%CF%82-%CF%83%CE%BA%CE%AD%CF%88%CE%B5%CE%B9%CF%82-stand-up-comedy-2027-2027-01-16-2027-01-17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%AE%CF%81%CE%B1-%CE%BA%CE%B1%CF%84%CF%83%CE%BF%CF%8D%CE%B4%CE%B1-%CE%BF%CE%BC%CE%BF%CF%81%CF%86%CE%AD%CF%82-%CF%83%CE%BA%CE%AD%CF%88%CE%B5%CE%B9%CF%82-stand-up-comedy-2027-2027-01-16-2027-01-17"

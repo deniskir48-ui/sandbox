@@ -1,0 +1,19 @@
+# week-import
+# Строка 41 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Сбор в 08:45, выход в 09:00. Обязательны регистрация и предоплата. Проверить погоду и состояние тропы.
+title: "Kakopetria Challenge"
+status: published
+type: tour
+priority: 2
+date: "2027-01-17"
+time: "08:45"
+city: "Троодос"
+venue: "старт у Kannoures"
+summary: "Кольцевой поход на 21 км с набором высоты около 1 000 м. В пути примерно семь часов."
+end_time: "16:00"
+price: "€3"
+ticket_url: "https://cyprusnow.app/event/kakopetria-challenge-2027-01-17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/kakopetria-challenge-2027-01-17"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 90 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Sacred Belly Dance Journey"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-16"
+time: "11:00"
+city: "Никосия"
+venue: "Archiepiskopou Kyprianou 29"
+summary: "Участники попробуют движения восточного танца в свободном ритме."
+end_time: "12:30"
+ticket_url: "https://cypruseventsmap.com/events/sacred-belly-dance-journey/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/sacred-belly-dance-journey/"

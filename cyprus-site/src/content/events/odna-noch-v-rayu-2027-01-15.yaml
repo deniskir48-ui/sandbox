@@ -1,0 +1,19 @@
+# week-import
+# Строка 83 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Одна ночь в раю»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-15"
+end_date: "2027-01-17"
+city: "Ларнака"
+venue: "муниципальный театр Г. Ликургоса"
+summary: "Гастроли комедии Лориса Лоизидиса. В Ларнаке спектакль сыграют три вечера подряд."
+hours: "20:30"
+price: "€18–20"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CE%B1-%CE%BD%CF%8D%CE%BA%CF%84%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF-%CF%87%CE%B5%CE%B9%CE%BC%CE%B5%CF%81%CE%B9%CE%BD%CE%AE-%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CE%B4%CE%B5%CE%AF%CE%B1-%CF%83%CF%84%CE%B7-%CE%BB%CE%AC%CF%81%CE%BD%CE%B1%CE%BA%CE%B1-2027-01-15"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%B9%CE%B1-%CE%BD%CF%8D%CE%BA%CF%84%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CF%80%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CE%B9%CF%83%CE%BF-%CF%87%CE%B5%CE%B9%CE%BC%CE%B5%CF%81%CE%B9%CE%BD%CE%AE-%CF%80%CE%B5%CF%81%CE%B9%CE%BF%CE%B4%CE%B5%CE%AF%CE%B1-%CF%83%CF%84%CE%B7-%CE%BB%CE%AC%CF%81%CE%BD%CE%B1%CE%BA%CE%B1-2027-01-15"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 53 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · boccf.org
+# Замечание редактора: Пн–чт до 16:00, пт–сб до 13:00. Тел. 22 128175.
+title: "Нина Якову. «Глаза, чтобы видеть, и руки, чтобы трогать»"
+status: published
+type: exhibition
+priority: 3
+date: "2026-05-07"
+end_date: "2027-05-06"
+city: "Ларнака"
+venue: "музей Пиеридиса"
+summary: "Ретроспектива кипрской художницы и керамистки в археологическом музее."
+hours: "пн–чт 09:00–16:00, пт–сб 09:00–13:00"
+ticket_url: "https://boccf.org/en-gb/homepage/exhibitions-actions/previous-events/nina-iacovou-eyes-to-see-and-hands-to-touch/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://boccf.org/en-gb/homepage/exhibitions-actions/previous-events/nina-iacovou-eyes-to-see-and-hands-to-touch/"

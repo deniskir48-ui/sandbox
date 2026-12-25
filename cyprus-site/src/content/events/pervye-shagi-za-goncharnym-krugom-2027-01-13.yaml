@@ -1,0 +1,19 @@
+# week-import
+# Строка 63 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · tochkaceramics.com
+title: "Первые шаги за гончарным кругом"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-13"
+time: "18:00"
+city: "Никосия"
+venue: "Tochka Ceramics"
+summary: "В небольшой группе участники попробуют работать на круге и сделают собственное изделие."
+end_time: "20:00"
+price: "€50"
+language: "греческий, английский"
+ticket_url: "https://tochkaceramics.com/event/freeform-wheel-january/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tochkaceramics.com/event/freeform-wheel-january/"

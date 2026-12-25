@@ -1,0 +1,18 @@
+# week-import
+# Строка 81 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Я киприот»"
+status: published
+type: standup
+priority: 3
+date: "2027-01-15"
+time: "20:00"
+city: "Никосия"
+venue: "TGI Fridays City Centre"
+summary: "Комик Йоргос Кириаку выступит с сольной программой «Είμαι Κυπραίος»."
+price: "€12"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B5%CE%B9%CE%BC%CE%B1%CE%B9-%CE%BA%CF%85%CF%80%CF%81%CE%B1%CE%B9%CE%BF%CF%82-%CE%BF-%CE%B3%CE%B9%CF%89%CF%81%CE%BA%CE%BF%CF%82-k%CF%85%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%85-2027-01-15"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B5%CE%B9%CE%BC%CE%B1%CE%B9-%CE%BA%CF%85%CF%80%CF%81%CE%B1%CE%B9%CE%BF%CF%82-%CE%BF-%CE%B3%CE%B9%CF%89%CF%81%CE%BA%CE%BF%CF%82-k%CF%85%CF%81%CE%B9%CE%B1%CE%BA%CE%BF%CF%85-2027-01-15"

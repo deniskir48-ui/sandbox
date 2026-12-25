@@ -1,0 +1,19 @@
+# week-import
+# Строка 84 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · tickets.thoc.org.cy
+# Замечание редактора: Льготный билет €6. В этот вечер спектакль идёт в Пафосе.
+title: "«Тысяча рук»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-15"
+time: "20:30"
+city: "Пафос"
+venue: "театр Маркидио"
+summary: "Спектакль Фотиса Николау о скульпторе Яннулисе Халепасе, который после долгого перерыва вернулся к искусству."
+price: "€6–15"
+language: "греческий"
+ticket_url: "https://tickets.thoc.org.cy/event/thoc-xilia-xeria-2026/?lang=el"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/thoc-xilia-xeria-2026/?lang=el"

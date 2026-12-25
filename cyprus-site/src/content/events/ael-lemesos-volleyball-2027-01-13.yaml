@@ -1,0 +1,17 @@
+# week-import
+# Строка 118 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · volleyball.org.cy
+# Замечание редактора: По расписанию федерации волейбола.
+title: "АЕЛ — Lemesos Volleyball"
+status: published
+type: sport
+priority: 4
+date: "2027-01-13"
+time: "20:15"
+city: "Лимассол"
+venue: "Спирос Киприану"
+summary: "Женская высшая лига Кипра."
+ticket_url: "https://volleyball.org.cy/all-games"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://volleyball.org.cy/all-games"

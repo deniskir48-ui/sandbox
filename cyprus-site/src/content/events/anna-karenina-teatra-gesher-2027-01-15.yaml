@@ -1,0 +1,20 @@
+# week-import
+# Строка 7 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: 2 ч 30 мин с антрактом. Оба показа в 20:00 по SoldOut. В одной из афиш указано 19:00.
+title: "«Анна Каренина» театра «Гешер»"
+status: published
+type: theatre
+priority: 1
+date: "2027-01-15"
+end_date: "2027-01-16"
+city: "Лимассол"
+venue: "Pattihio"
+summary: "Израильский театр впервые привозит на Кипр постановку Римаса Туминаса по роману Толстого. Играют на иврите, есть русские титры."
+hours: "20:00"
+price: "от €50"
+language: "иврит, титры RU, EN, GR"
+ticket_url: "https://soldout.com.cy/en/event/gesher-theatre-anna-karenina"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/gesher-theatre-anna-karenina"

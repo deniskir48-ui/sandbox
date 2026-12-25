@@ -1,0 +1,19 @@
+# week-import
+# Строка 34 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · tochkaceramics.com
+# Замечание редактора: С 6 лет можно участвовать самостоятельно.
+title: "Детская мастерская Clay Play"
+status: published
+type: kids
+priority: 2
+date: "2027-01-16"
+time: "16:30"
+city: "Никосия"
+venue: "Tochka Ceramics"
+summary: "Дети вместе с родителями слепят из глины миску или фигурку и распишут её. Студия обожжёт и покроет работы глазурью."
+end_time: "18:00"
+price: "€30–50"
+ticket_url: "https://tochkaceramics.com/event/clay-play-january/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tochkaceramics.com/event/clay-play-january/"

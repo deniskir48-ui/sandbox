@@ -1,0 +1,17 @@
+# week-import
+# Строка 139 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Мария Вардаки"
+status: published
+type: concert
+priority: 4
+date: "2027-01-16"
+time: "22:00"
+city: "Никосия"
+venue: "DownTown Live, Строволос"
+summary: "Греческий музыкальный вечер с певицей Марией Вардаки."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%BC%CE%B1%CF%81%CE%B9%CE%B1-%CE%B2%CE%B1%CF%81%CE%B4%CE%B1%CE%BA%CE%B7-2027-01-16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%BC%CE%B1%CF%81%CE%B9%CE%B1-%CE%B2%CE%B1%CF%81%CE%B4%CE%B1%CE%BA%CE%B7-2027-01-16"

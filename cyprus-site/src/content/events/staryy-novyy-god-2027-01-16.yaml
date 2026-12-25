@@ -1,0 +1,18 @@
+# week-import
+# Строка 9 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+title: "«Старый Новый год»"
+status: published
+type: kids
+priority: 1
+date: "2027-01-16"
+time: "11:30"
+city: "Ипсонас"
+venue: "муниципальный театр"
+summary: "Ёжик и Белочка пытаются понять, как устроить первый в жизни Новый год. После спектакля детей ждут хоровод и игры."
+price: "Дети от €30, взрослые от €20"
+language: "русский"
+ticket_url: "https://soldout.com.cy/event/old-new-year--jan-2027/?lang=ru"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/event/old-new-year--jan-2027/?lang=ru"

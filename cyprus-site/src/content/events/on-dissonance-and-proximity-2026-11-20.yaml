@@ -1,0 +1,18 @@
+# week-import
+# Строка 48 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · thepearcyprus.com
+# Замечание редактора: Часы посещения уточнить по телефону 22 006624.
+title: "On Dissonance and Proximity"
+status: published
+type: exhibition
+priority: 3
+date: "2026-11-20"
+end_date: "2027-01-13"
+city: "Никосия"
+venue: "Art Seen"
+summary: "Последние дни персональной выставки Панайотиса Андреу."
+hours: "часы уточняйте: 22 006624"
+ticket_url: "https://thepearcyprus.com/events/2026-11-20-panayiotis-andreou-art-seen/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-11-20-panayiotis-andreou-art-seen/"

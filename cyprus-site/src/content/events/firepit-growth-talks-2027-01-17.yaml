@@ -1,0 +1,17 @@
+# week-import
+# Строка 103 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · risesociety.com
+# Замечание редактора: Точную точку встречи и время запросить у организатора.
+title: "Firepit Growth Talks"
+status: published
+type: talk
+priority: 3
+date: "2027-01-17"
+city: "Пафос"
+venue: "Rise Society"
+summary: "Каждый участник приносит один вопрос о развитии своего дела. Собравшиеся по очереди обсуждают вопросы у костра."
+price: "€15"
+ticket_url: "https://risesociety.com/events/risers-firepit-night/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://risesociety.com/events/risers-firepit-night/"

@@ -1,0 +1,16 @@
+# week-import
+# Строка 23 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Beats n’ Eats"
+status: published
+type: festival
+priority: 2
+date: "2027-01-13"
+time: "18:00"
+city: "Ларнака"
+venue: "Sunmoon Creative Space"
+summary: "Ставрис и Пансавва приготовят блюда современной кипрской кухни на компанию. К ужину подберут музыку и напитки."
+ticket_url: "https://cyprusnow.app/event/beats-n-eats-in-larnaca-2027-01-13"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/beats-n-eats-in-larnaca-2027-01-13"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 28 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · luma.com
+# Замечание редактора: Нужна регистрация.
+title: "Vibe Coding Club"
+status: published
+type: talk
+priority: 2
+date: "2027-01-15"
+time: "19:00"
+city: "Лимассол"
+venue: "Wagmi Coffee"
+summary: "Встреча тех, кто создаёт проекты с помощью ИИ. В этот раз весь вечер отведён для знакомств и разговоров."
+price: "Бесплатно"
+language: "английский"
+ticket_url: "https://luma.com/qdy0yelo"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://luma.com/qdy0yelo"

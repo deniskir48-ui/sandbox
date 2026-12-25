@@ -1,0 +1,20 @@
+# week-import
+# Строка 57 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: 75 минут. €12 для льготных категорий.
+title: "«Ифигения в Сплотте»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-12"
+end_date: "2027-01-13"
+city: "Никосия"
+venue: "Pantheon"
+summary: "Кипрская адаптация монолога Гэри Оуэна. В основе современной истории лежит древний миф об Ифигении."
+hours: "20:00"
+price: "€12–15"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B9%CF%86%CE%B9%CE%B3%CE%AD%CE%BD%CE%B5%CE%B9%CE%B1-%CE%B5%CE%BD-splott-2027-01-08"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B9%CF%86%CE%B9%CE%B3%CE%AD%CE%BD%CE%B5%CE%B9%CE%B1-%CE%B5%CE%BD-splott-2027-01-08"

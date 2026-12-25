@@ -1,0 +1,19 @@
+# week-import
+# Строка 60 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · thepearcyprus.com
+# Замечание редактора: Вт–пт 08:00–18:00, сб 10:00–18:00, вс 10:00–13:00.
+title: "With What Remains"
+status: published
+type: exhibition
+priority: 3
+date: "2026-11-20"
+end_date: "2027-01-31"
+city: "Никосия"
+venue: "Кипрский музей"
+summary: "Андреас Маллурис и Леонтиос Тумпурис разместили современные произведения среди археологических находок."
+hours: "вт–пт 08:00–18:00, сб 10:00–18:00, вс 10:00–13:00"
+price: "Бесплатно"
+ticket_url: "https://thepearcyprus.com/events/2026-11-20-with-what-remains-cyprus-museum/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-11-20-with-what-remains-cyprus-museum/"

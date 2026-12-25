@@ -1,0 +1,501 @@
+{
+ "_comment": "Неделя 11–17 января. Галочек «В пост?» нет, главное расставлено по образцу отметок владельца, список согласован с ним. Сверено 25.12: футбол – КОП (туры 18–19), волейбол – федерация, остальное – страницы событий. Не открылись проверке, подтверждены по cypruseventsmap.com или поиску: soldout.com.cy (6, 7, 9, 11, 32, 85), feverup.com (10), eventshub.cy (4, 22, 27, 29). 7 – 20:00 по Celebrity Gala и SoldOut, в одной афише 19:00. 56, 88, 98 – по проверке составителя. Текст владельца от 25.12 (Неофиту, Миннелли, «2 Guitars», Vibe Coding, Пивоваров, Halima Santina) весь есть в таблице.",
+ "skip": {
+  "5": "уже на сайте (luca-minnelli-2027-01-12)",
+  "14": "уже на сайте (k-pop-fever-nicosia-2027-01-17), туда добавлен второй сеанс",
+  "49": "уже на сайте (выставка Елены Адаму), продлена до 16 января",
+  "59": "уже на сайте (vera-i-identichnost-2027-01-05), продлена до 9 апреля",
+  "69": "уже на сайте до 30 мая (who-owns-the-pedestals-otkrytie-vystavki-2026-12-04)"
+ },
+ "merge": {},
+ "set": {
+  "4": {
+   "priority": 2,
+   "type": "cinema"
+  },
+  "6": {
+   "priority": 2,
+   "type": "sport"
+  },
+  "12": {
+   "priority": 1,
+   "type": "sport",
+   "city": "Камбос",
+   "venue": "Green Kampos, горы Троодос"
+  },
+  "13": {
+   "priority": 2,
+   "type": "sport"
+  },
+  "16": {
+   "priority": 2,
+   "type": "concert"
+  },
+  "45": {
+   "priority": 3,
+   "type": "sport"
+  },
+  "46": {
+   "priority": 3,
+   "type": "sport"
+  },
+  "8": {
+   "type": "sport",
+   "title": "Парусная регата для новичков"
+  },
+  "97": {
+   "type": "sport"
+  },
+  "55": {
+   "type": "sport"
+  },
+  "58": {
+   "type": "sport"
+  },
+  "61": {
+   "type": "sport"
+  },
+  "62": {
+   "type": "sport"
+  },
+  "64": {
+   "type": "sport"
+  },
+  "71": {
+   "type": "sport"
+  },
+  "74": {
+   "type": "sport"
+  },
+  "100": {
+   "type": "sport"
+  },
+  "82": {
+   "type": "sport"
+  },
+  "110": {
+   "type": "sport"
+  },
+  "104": {
+   "type": "sport"
+  },
+  "105": {
+   "type": "sport"
+  },
+  "106": {
+   "type": "sport"
+  },
+  "107": {
+   "type": "sport"
+  },
+  "112": {
+   "type": "sport"
+  },
+  "113": {
+   "type": "sport"
+  },
+  "116": {
+   "type": "sport"
+  },
+  "117": {
+   "type": "sport"
+  },
+  "118": {
+   "type": "sport"
+  },
+  "120": {
+   "type": "sport"
+  },
+  "122": {
+   "type": "sport"
+  },
+  "123": {
+   "type": "sport",
+   "city": "Агландзия",
+   "venue": "Мелконян"
+  },
+  "124": {
+   "type": "sport"
+  },
+  "125": {
+   "type": "sport"
+  },
+  "126": {
+   "type": "sport"
+  },
+  "127": {
+   "type": "sport"
+  },
+  "128": {
+   "type": "sport",
+   "city": "Агландзия",
+   "venue": "Мелконян"
+  },
+  "129": {
+   "type": "sport"
+  },
+  "131": {
+   "type": "sport"
+  },
+  "132": {
+   "type": "sport"
+  },
+  "133": {
+   "type": "sport"
+  },
+  "134": {
+   "type": "sport"
+  },
+  "135": {
+   "type": "sport"
+  },
+  "136": {
+   "type": "sport"
+  },
+  "137": {
+   "type": "sport"
+  },
+  "140": {
+   "type": "sport"
+  },
+  "141": {
+   "type": "sport"
+  },
+  "142": {
+   "type": "sport"
+  },
+  "143": {
+   "type": "sport"
+  },
+  "41": {
+   "type": "tour",
+   "city": "Троодос",
+   "venue": "старт у Kannoures"
+  },
+  "10": {
+   "type": "concert"
+  },
+  "20": {
+   "type": "concert"
+  },
+  "25": {
+   "type": "concert"
+  },
+  "27": {
+   "type": "concert",
+   "title": "Скрипка и фортепиано: Франк и Григ"
+  },
+  "29": {
+   "type": "concert",
+   "title": "Скрипка и фортепиано: Франк и Григ"
+  },
+  "39": {
+   "type": "concert"
+  },
+  "40": {
+   "type": "concert",
+   "when": "16 янв"
+  },
+  "47": {
+   "type": "concert"
+  },
+  "75": {
+   "type": "concert",
+   "city": "Лация",
+   "venue": "муниципальный театр"
+  },
+  "87": {
+   "type": "concert",
+   "when": "15 янв · 21:00"
+  },
+  "96": {
+   "type": "concert"
+  },
+  "121": {
+   "type": "concert"
+  },
+  "130": {
+   "type": "concert",
+   "city": "Никосия",
+   "venue": "DownTown Live, Строволос"
+  },
+  "139": {
+   "type": "concert",
+   "city": "Никосия",
+   "venue": "DownTown Live, Строволос"
+  },
+  "7": {
+   "type": "theatre",
+   "language": "иврит, титры RU, EN, GR",
+   "summary": "Израильский театр впервые привозит на Кипр постановку Римаса Туминаса по роману Толстого. Играют на иврите, есть русские титры."
+  },
+  "9": {
+   "type": "kids",
+   "city": "Ипсонас",
+   "venue": "муниципальный театр"
+  },
+  "11": {
+   "type": "theatre",
+   "city": "Ипсонас",
+   "venue": "муниципальный театр"
+  },
+  "42": {
+   "type": "kids"
+  },
+  "43": {
+   "type": "kids"
+  },
+  "32": {
+   "type": "kids"
+  },
+  "56": {
+   "type": "theatre"
+  },
+  "57": {
+   "type": "theatre"
+  },
+  "66": {
+   "type": "theatre",
+   "city": "Сотира",
+   "venue": "муниципальный театр"
+  },
+  "67": {
+   "type": "theatre",
+   "when": "13 янв · 19:00\n15–16 янв · 20:00\n17 янв · 18:00"
+  },
+  "68": {
+   "type": "theatre",
+   "when": "13, 15–16 янв · 20:30\n17 янв · 19:00"
+  },
+  "83": {
+   "type": "theatre"
+  },
+  "84": {
+   "type": "theatre"
+  },
+  "85": {
+   "type": "theatre",
+   "when": "15 янв · 20:30\n17 янв · 19:00"
+  },
+  "88": {
+   "type": "kids",
+   "city": "Пано Полемидия",
+   "venue": "муниципальный театр"
+  },
+  "91": {
+   "type": "theatre",
+   "city": "Пано Полемидия",
+   "venue": "муниципальный театр"
+  },
+  "92": {
+   "type": "theatre",
+   "when": "16 янв · 20:00\n17 янв · 18:00"
+  },
+  "93": {
+   "type": "theatre",
+   "when": "16 янв · 20:00\n17 янв · 18:30"
+  },
+  "94": {
+   "type": "theatre"
+  },
+  "98": {
+   "type": "kids"
+  },
+  "101": {
+   "type": "theatre"
+  },
+  "34": {
+   "type": "kids"
+  },
+  "19": {
+   "type": "cinema"
+  },
+  "36": {
+   "type": "cinema"
+  },
+  "37": {
+   "type": "cinema"
+  },
+  "15": {
+   "type": "talk",
+   "title": "Алексей Пивоваров: «Все всё понимают?»",
+   "city": "Ипсонас",
+   "venue": "муниципальный театр"
+  },
+  "24": {
+   "type": "talk"
+  },
+  "28": {
+   "type": "talk"
+  },
+  "31": {
+   "type": "talk",
+   "title": "Blunchers — субботний бранч для знакомств"
+  },
+  "54": {
+   "type": "talk"
+  },
+  "73": {
+   "type": "talk"
+  },
+  "76": {
+   "type": "talk"
+  },
+  "77": {
+   "type": "talk"
+  },
+  "86": {
+   "type": "talk",
+   "when": "15 янв"
+  },
+  "103": {
+   "type": "talk",
+   "when": "17 янв"
+  },
+  "111": {
+   "type": "talk"
+  },
+  "22": {
+   "type": "talk"
+  },
+  "63": {
+   "type": "workshop"
+  },
+  "72": {
+   "type": "workshop"
+  },
+  "78": {
+   "type": "workshop"
+  },
+  "79": {
+   "type": "workshop"
+  },
+  "99": {
+   "type": "workshop"
+  },
+  "138": {
+   "type": "workshop"
+  },
+  "108": {
+   "type": "workshop",
+   "summary": "На пяти занятиях в малой группе подростки разбирают способы учиться и справляться с волнением перед экзаменами. Первое занятие 12 января."
+  },
+  "109": {
+   "type": "workshop"
+  },
+  "89": {
+   "type": "workshop",
+   "city": "Арадиппу",
+   "venue": "Voice Box Music School"
+  },
+  "90": {
+   "type": "workshop"
+  },
+  "114": {
+   "type": "workshop"
+  },
+  "115": {
+   "type": "workshop"
+  },
+  "17": {
+   "type": "exhibition",
+   "date": "2026-12-10",
+   "end_date": "2027-02-28",
+   "hours": "пн–пт 10:00–18:00"
+  },
+  "18": {
+   "type": "exhibition",
+   "title": "Cyprus Insula: последняя неделя"
+  },
+  "21": {
+   "type": "exhibition",
+   "when": "11–14 янв · часы уточняйте"
+  },
+  "26": {
+   "type": "exhibition",
+   "when": "13–15 янв · 16:00–20:00\n16 янв · 12:00–17:00"
+  },
+  "33": {
+   "type": "exhibition"
+  },
+  "48": {
+   "type": "exhibition",
+   "date": "2026-11-20",
+   "end_date": "2027-01-13",
+   "hours": "часы уточняйте: 22 006624"
+  },
+  "50": {
+   "type": "exhibition",
+   "date": "2026-12-12",
+   "end_date": "2027-01-17",
+   "hours": "пн–пт 10:00–12:45 и 16:30–18:00, сб 10:00–13:00",
+   "summary": "В центре работ художника человеческое лицо. Выставка DULCEVULNUS открыта до 17 января."
+  },
+  "51": {
+   "type": "exhibition",
+   "date": "2026-12-11",
+   "end_date": "2027-01-17",
+   "hours": "09:00–15:30"
+  },
+  "52": {
+   "type": "exhibition",
+   "date": "2026-09-23",
+   "end_date": "2027-07-24",
+   "hours": "часы уточняйте: 22 496930"
+  },
+  "53": {
+   "type": "exhibition",
+   "date": "2026-05-07",
+   "end_date": "2027-05-06",
+   "hours": "пн–чт 09:00–16:00, пт–сб 09:00–13:00"
+  },
+  "60": {
+   "type": "exhibition",
+   "date": "2026-11-20",
+   "end_date": "2027-01-31",
+   "hours": "вт–пт 08:00–18:00, сб 10:00–18:00, вс 10:00–13:00"
+  },
+  "70": {
+   "type": "exhibition",
+   "date": "2026-12-09",
+   "end_date": "2027-05-23",
+   "hours": "ср 10:00–20:00, чт–вс 10:00–17:00"
+  },
+  "80": {
+   "type": "exhibition"
+  },
+  "23": {
+   "type": "festival"
+  },
+  "30": {
+   "type": "party"
+  },
+  "38": {
+   "type": "party",
+   "city": "Никосия",
+   "venue": "Bailemos, Строволос"
+  },
+  "65": {
+   "type": "party"
+  },
+  "35": {
+   "type": "party"
+  },
+  "44": {
+   "type": "standup"
+  },
+  "81": {
+   "type": "standup"
+  },
+  "95": {
+   "type": "standup"
+  },
+  "102": {
+   "type": "standup"
+  },
+  "119": {
+   "type": "standup",
+   "when": "13 янв"
+  }
+ }
+}

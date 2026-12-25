@@ -1,0 +1,17 @@
+# week-import
+# Строка 54 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Условия входа уточнить у организаторов.
+title: "Cyprus Stability & Security Forum"
+status: published
+type: talk
+priority: 3
+date: "2027-01-12"
+time: "15:30"
+city: "Никосия"
+venue: "The Landmark"
+summary: "Участники обсудят, как вопросы стабильности и безопасности связаны с ростом экономики острова."
+ticket_url: "https://cypruseventsmap.com/events/cyprus-stability-security-forum-perspectives-on-a-growing/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/cyprus-stability-security-forum-perspectives-on-a-growing/"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 65 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Уточнить программу у площадки.
+title: "Караоке в Music Hall"
+status: published
+type: party
+priority: 3
+date: "2027-01-13"
+time: "20:00"
+city: "Лимассол"
+venue: "Music Hall"
+summary: "Вечер для тех, кто хочет сам спеть на сцене музыкального бара."
+ticket_url: "https://cyprusnow.app/event/karaoke-night-2027-01-13"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/karaoke-night-2027-01-13"

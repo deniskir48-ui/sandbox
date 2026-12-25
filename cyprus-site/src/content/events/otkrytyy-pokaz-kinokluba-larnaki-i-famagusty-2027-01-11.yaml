@@ -1,0 +1,18 @@
+# week-import
+# Строка 19 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · events.letsgo.cy
+# Замечание редактора: Название фильма и язык субтитров в анонсе не указаны.
+title: "Открытый показ киноклуба Ларнаки и Фамагусты"
+status: published
+type: cinema
+priority: 2
+date: "2027-01-11"
+time: "20:00"
+city: "Ларнака"
+venue: "муниципальный театр Г. Ликургоса"
+summary: "Киноклуб приглашает на бесплатный вечерний сеанс в городском театре."
+price: "Бесплатно"
+ticket_url: "https://events.letsgo.cy/el/event/film-screening-larnaka-ammochostos-cinema-club-2027-01-11-2351"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.letsgo.cy/el/event/film-screening-larnaka-ammochostos-cinema-club-2027-01-11-2351"

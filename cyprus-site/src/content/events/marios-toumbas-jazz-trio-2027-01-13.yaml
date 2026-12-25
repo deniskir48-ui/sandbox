@@ -1,0 +1,19 @@
+# week-import
+# Строка 25 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Перед поездкой подтвердить дату у клуба.
+title: "Marios Toumbas Jazz Trio"
+status: published
+type: concert
+priority: 2
+date: "2027-01-13"
+time: "21:00"
+city: "Никосия"
+venue: "Sarah’s Jazz Club"
+summary: "Пианист Мариос Тумбас, контрабасист Иринеос Кулурас и барабанщик Иоаннис Вафеас сыграют джазовые стандарты и собственные пьесы."
+end_time: "23:30"
+price: "€13–15"
+ticket_url: "https://cyprusnow.app/event/the-marios-toumbas-jazz-trio-live-at-sarah-s-jazz-club-2027-01-13"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/the-marios-toumbas-jazz-trio-live-at-sarah-s-jazz-club-2027-01-13"

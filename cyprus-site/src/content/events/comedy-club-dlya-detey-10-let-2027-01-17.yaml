@@ -1,0 +1,19 @@
+# week-import
+# Строка 44 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Comedy Club для детей. 10 лет"
+status: published
+type: standup
+priority: 2
+date: "2027-01-17"
+time: "11:30"
+city: "Никосия"
+venue: "муниципальный театр"
+summary: "Йоргос Хадзипавлу выступит с юбилейным стендапом для младших школьников и их родителей."
+end_time: "12:35"
+price: "€15–20"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/comedy-club-%CE%B3%CE%B9%CE%B1-%CF%80%CE%B1%CE%B9%CE%B4%CE%B9%CE%AC-10-year-anniversary-2027-01-17"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/comedy-club-%CE%B3%CE%B9%CE%B1-%CF%80%CE%B1%CE%B9%CE%B4%CE%B9%CE%AC-10-year-anniversary-2027-01-17"

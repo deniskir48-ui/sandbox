@@ -1,0 +1,17 @@
+# week-import
+# Строка 21 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · events.visitfamagusta.com.cy
+# Замечание редактора: 14 января завершается выставка. У площадок разный режим работы.
+title: "Последние дни биеннале Айя-Напы"
+status: published
+type: exhibition
+priority: 2
+date: "2027-01-11"
+end_date: "2027-01-14"
+city: "Айя-Напа"
+venue: "центр Йоргос Сеферис и музей Thalassa"
+summary: "Работы 111 участников из 27 стран. На двух площадках показывают керамику, живопись, скульптуру, фотографию и инсталляции."
+ticket_url: "https://events.visitfamagusta.com.cy/events/agia-napa-biennale-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/events/agia-napa-biennale-2026/"

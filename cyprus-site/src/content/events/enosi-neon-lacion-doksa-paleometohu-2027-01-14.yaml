@@ -1,0 +1,17 @@
+# week-import
+# Строка 123 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: В календаре Cyprus Events Map. Сверить место и вход у принимающего клуба.
+title: "«Эноси Неон Лацион» — «Докса Палеометоху»"
+status: published
+type: sport
+priority: 4
+date: "2027-01-14"
+time: "20:30"
+city: "Агландзия"
+venue: "Мелконян"
+summary: "Игра чемпионата Кипра по футзалу."
+ticket_url: "https://cypruseventsmap.com/events/january/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/january/"

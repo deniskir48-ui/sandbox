@@ -1,0 +1,20 @@
+# week-import
+# Строка 56 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Возрастную рекомендацию уточнить у театра.
+title: "«Моё имя». История Красной Шапочки"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-12"
+end_date: "2027-01-13"
+city: "Никосия"
+venue: "Satiriko Theatre"
+summary: "Героиня сама рассказывает, что случилось с ней в лесу. Авторская версия знакомой сказки."
+hours: "20:00"
+price: "€12"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CF%84-%CF%8C%CE%BD%CE%BF%CE%BC%CE%AC-%CE%BC%CE%BF%CF%85-%CE%AD%CE%B3%CE%B9%CE%BD%CE%B1-%CE%BF%CE%BB%CF%8C%CE%BA%CE%BB%CE%B7%CF%81%CE%B7-%CE%BC%CE%B9%CE%B1-%CE%BA%CF%8C%CE%BA%CE%BA%CE%B9%CE%BD%CE%B7-%CE%BA%CE%AC%CF%80%CE%B1-2027-01-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%84-%CF%8C%CE%BD%CE%BF%CE%BC%CE%AC-%CE%BC%CE%BF%CF%85-%CE%AD%CE%B3%CE%B9%CE%BD%CE%B1-%CE%BF%CE%BB%CF%8C%CE%BA%CE%BB%CE%B7%CF%81%CE%B7-%CE%BC%CE%B9%CE%B1-%CE%BA%CF%8C%CE%BA%CE%BA%CE%B9%CE%BD%CE%B7-%CE%BA%CE%AC%CF%80%CE%B1-2027-01-12"

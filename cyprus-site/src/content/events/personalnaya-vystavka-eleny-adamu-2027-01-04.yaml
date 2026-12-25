@@ -7,12 +7,11 @@ status: published
 type: exhibition
 priority: 3
 date: "2027-01-04"
-end_date: "2027-01-09"
+end_date: "2027-01-16"
 city: "Лимассол"
 venue: "The Edit Gallery"
-summary: "До субботы открыта выставка современного искусства ΔS ≥ 0."
-open_days: ["2027-01-04", "2027-01-05", "2027-01-07", "2027-01-08", "2027-01-09"]
-sessions: "4–5 и 7–9 января"
+summary: "Выставка современного искусства ΔS ≥ 0. Галерея продлила её до 16 января."
+hours: "вт–пт 10:00–13:00 и 15:00–19:00, сб 10:00–13:00, пн по записи"
 ticket_url: "https://thepearcyprus.com/events/2026-11-27-s-0-elena-adamou-solo-exhibition/"
 sources:
   - title: "Источник из таблицы афиши"

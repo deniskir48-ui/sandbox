@@ -1,0 +1,19 @@
+# week-import
+# Строка 13 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Программа с 08:00. Семейный старт для детей до 6 лет включительно с родителями, детский для 7–12 лет.
+title: "Cyprus Road Races Grand Prix"
+status: published
+type: sport
+priority: 2
+date: "2027-01-17"
+time: "09:00"
+city: "Ларнака"
+venue: "Финикудес"
+summary: "В 09:00 стартуют бегуны на 10 км, в 09:10 на 5 км. В 10:30 дети и родители побегут 1 км вдоль моря."
+end_time: "12:00"
+price: "€5–25"
+ticket_url: "https://www.visitcyprus.com/event/cyprus-road-races-grand-prix-2027-17-1-2027/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/event/cyprus-road-races-grand-prix-2027-17-1-2027/"

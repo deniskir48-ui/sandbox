@@ -1,0 +1,16 @@
+# week-import
+# Строка 80 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Открытие выставки Thresholds"
+status: published
+type: exhibition
+priority: 3
+date: "2027-01-15"
+time: "19:00"
+city: "Никосия"
+venue: "Diatopos Art Centre"
+summary: "София Хаджипапа пишет картины китайскими пигментами на тонкой бумаге для обрядовых подношений."
+ticket_url: "https://cyprusnow.app/event/thresholds-solo-exhibition-by-sophia-hadjipapa-in-nicosia-2027-01-15"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/thresholds-solo-exhibition-by-sophia-hadjipapa-in-nicosia-2027-01-15"

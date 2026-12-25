@@ -1,0 +1,18 @@
+# week-import
+# Строка 50 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Пн–пт 10:00–12:45 и 16:30–18:00. Сб 10:00–13:00. На вс 17 января часы не указаны.
+title: "Саввас Георгиадис. «Сладкая рана»"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-12"
+end_date: "2027-01-17"
+city: "Лимассол"
+venue: "Morfi Gallery"
+summary: "В центре работ художника человеческое лицо. Выставка DULCEVULNUS открыта до 17 января."
+hours: "пн–пт 10:00–12:45 и 16:30–18:00, сб 10:00–13:00"
+ticket_url: "https://cyprusnow.app/event/dulcevulnus-sweet-wound-savvas-georgiadis-2026-12-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/dulcevulnus-sweet-wound-savvas-georgiadis-2026-12-12"

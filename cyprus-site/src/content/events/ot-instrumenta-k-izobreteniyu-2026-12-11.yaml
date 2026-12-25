@@ -1,0 +1,19 @@
+# week-import
+# Строка 51 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · thepearcyprus.com
+# Замечание редактора: В афише время 09:00–15:30. Сверить дни работы с музеем.
+title: "От инструмента к изобретению"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-11"
+end_date: "2027-01-17"
+city: "Лимассол"
+venue: "муниципальный музей Patticheio"
+summary: "Коллекция старинных инструментов кипрских каменщиков, лесорубов и мебельщиков из Каминарии."
+hours: "09:00–15:30"
+price: "Бесплатно"
+ticket_url: "https://thepearcyprus.com/events/2026-12-11-tools-to-invention-paticheia-museum/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-11-tools-to-invention-paticheia-museum/"

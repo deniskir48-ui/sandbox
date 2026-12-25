@@ -1,0 +1,18 @@
+# week-import
+# Строка 36 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · rialto.interticket.com
+# Замечание редактора: В 21:00 здесь же покажут Smaragda. На фильмы продаются отдельные билеты.
+title: "Africa Star"
+status: published
+type: cinema
+priority: 2
+date: "2027-01-16"
+time: "19:00"
+city: "Лимассол"
+venue: "Rialto"
+summary: "Фильм Адониса Флоридиса о трёх поколениях киприоток, чьи судьбы изменил один поступок в 1945 году."
+price: "€8"
+ticket_url: "https://rialto.interticket.com/program/africa-star-adjonis-phloridjis-3546"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://rialto.interticket.com/program/africa-star-adjonis-phloridjis-3546"

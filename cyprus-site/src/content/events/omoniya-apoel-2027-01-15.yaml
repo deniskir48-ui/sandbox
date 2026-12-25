@@ -1,0 +1,17 @@
+# week-import
+# Строка 82 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · volleyball.org.cy
+# Замечание редактора: По расписанию федерации волейбола.
+title: "«Омония» — АПОЭЛ"
+status: published
+type: sport
+priority: 3
+date: "2027-01-15"
+time: "20:00"
+city: "Никосия"
+venue: "Элефтерия"
+summary: "Мужская высшая лига Кипра."
+ticket_url: "https://volleyball.org.cy/all-games"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://volleyball.org.cy/all-games"

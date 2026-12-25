@@ -1,0 +1,17 @@
+# week-import
+# Строка 121 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "πδ. Мария Кувару"
+status: published
+type: concert
+priority: 4
+date: "2027-01-14"
+time: "20:00"
+city: "Никосия"
+venue: "Raw Cultural Canteen"
+summary: "Вечер на стыке музыки и визуального искусства с Марией Кувару, выступающей под именем m.ouv."
+price: "€10"
+ticket_url: "https://cypruseventsmap.com/events/maria-kouvarou-m-ouv/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/maria-kouvarou-m-ouv/"

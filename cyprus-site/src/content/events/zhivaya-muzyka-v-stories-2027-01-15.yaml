@@ -1,0 +1,17 @@
+# week-import
+# Строка 87 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: В афише начало в 21:01.
+title: "Живая музыка в Stories"
+status: published
+type: concert
+priority: 3
+date: "2027-01-15"
+time: "21:00"
+city: "Ларнака"
+venue: "Stories Cocktail & Wine Bar"
+summary: "Греческие и английские песни, блюз и рок в баре Ларнаки."
+ticket_url: "https://cypruseventsmap.com/events/live-music-session/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/live-music-session/"

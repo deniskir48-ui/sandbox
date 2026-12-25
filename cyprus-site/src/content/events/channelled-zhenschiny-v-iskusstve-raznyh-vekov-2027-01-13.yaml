@@ -1,0 +1,19 @@
+# week-import
+# Строка 26 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · xeniartspace.com
+# Замечание редактора: Ср–пт 16:00–20:00, сб 12:00–17:00.
+title: "Channelled. Женщины в искусстве разных веков"
+status: published
+type: exhibition
+priority: 2
+date: "2027-01-13"
+end_date: "2027-01-16"
+city: "Лимассол"
+venue: "XeniArtSpace, Trilogy West Tower"
+summary: "Выставка объединяет художниц разных поколений. Авторы обращаются к личным воспоминаниям и общей истории."
+sessions: "13–15 января, 16:00–20:00; 16 января, 12:00–17:00"
+price: "Бесплатно"
+ticket_url: "https://xeniartspace.com/Channelled"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://xeniartspace.com/Channelled"

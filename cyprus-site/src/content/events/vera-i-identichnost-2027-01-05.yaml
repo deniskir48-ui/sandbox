@@ -7,12 +7,11 @@ status: published
 type: exhibition
 priority: 3
 date: "2027-01-05"
-end_date: "2027-01-09"
+end_date: "2027-04-09"
 city: "Никосия"
 venue: "Византийский музей"
 summary: "Четыре реликвии из Музея истории Армении в Ереване привезли на временную выставку."
-open_days: ["2027-01-05", "2027-01-07", "2027-01-08", "2027-01-09"]
-sessions: "5, 7–9 января, часы уточняйте"
+hours: "часы уточняйте: 22 430008"
 price: "€7"
 ticket_url: "https://cyprusnow.app/event/%CF%80%CE%AF%CF%83%CF%84%CE%B7-%CE%BA%CE%B1%CE%B9-%CF%84%CE%B1%CF%85%CF%84%CF%8C%CF%84%CE%B7%CF%84%CE%B1-2027-01-05-2"
 sources:

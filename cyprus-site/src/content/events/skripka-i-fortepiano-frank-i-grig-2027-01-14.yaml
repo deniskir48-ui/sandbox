@@ -1,0 +1,18 @@
+# week-import
+# Строка 27 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · eventshub.cy
+# Замечание редактора: В пятницу дуэт выступит в Никосии.
+title: "Скрипка и фортепиано: Франк и Григ"
+status: published
+type: concert
+priority: 2
+date: "2027-01-14"
+time: "20:00"
+city: "Пафос"
+venue: "театр Маркидио"
+summary: "Константинос Анастасиадис и Елена Мителла исполнят сонаты Сезара Франка и Эдварда Грига."
+price: "от €7"
+ticket_url: "https://eventshub.cy/en/event/mousiki-domatiou-2-ntoueto-violi-me-piano-2027-01-14"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://eventshub.cy/en/event/mousiki-domatiou-2-ntoueto-violi-me-piano-2027-01-14"

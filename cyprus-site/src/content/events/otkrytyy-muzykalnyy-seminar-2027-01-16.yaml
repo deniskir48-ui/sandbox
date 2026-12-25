@@ -1,0 +1,18 @@
+# week-import
+# Строка 89 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Записаться по телефону школы.
+title: "Открытый музыкальный семинар"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-16"
+time: "11:00"
+city: "Арадиппу"
+venue: "Voice Box Music School"
+summary: "К занятиям школы приглашают всех желающих, в том числе тех, кто раньше здесь не учился."
+price: "€25"
+ticket_url: "https://cypruseventsmap.com/events/music-seminars/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/music-seminars/"

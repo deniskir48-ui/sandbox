@@ -1,0 +1,18 @@
+# week-import
+# Строка 111 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Хроническая обструктивная болезнь лёгких"
+status: published
+type: talk
+priority: 4
+date: "2027-01-12"
+time: "19:30"
+city: "Ларнака"
+venue: "культурный центр «Аммохостос»"
+summary: "Открытая лекция о жизни с ХОБЛ дома и на работе."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/january/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/january/"

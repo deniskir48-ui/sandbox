@@ -1,0 +1,20 @@
+# week-import
+# Строка 32 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: По два сеанса в субботу и воскресенье.
+title: "«Джек и бобовый стебель»"
+status: published
+type: kids
+priority: 2
+date: "2027-01-16"
+end_date: "2027-01-17"
+city: "Паралимни"
+venue: "амфитеатр Xenion"
+summary: "Семейный спектакль о мальчике, волшебных бобах и великане. В Паралимни пройдут четыре показа."
+hours: "11:00 и 15:00"
+price: "от €16"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/el/event/o-tzak-kai-i-fasolia-2026-2027"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/el/event/o-tzak-kai-i-fasolia-2026-2027"

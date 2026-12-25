@@ -1,0 +1,21 @@
+# week-import
+# Строка 85 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: 15 января в 20:30, 17 января в 19:00. Продолжительность 80 минут.
+title: "«Разговоры с мамой»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-15"
+end_date: "2027-01-17"
+city: "Никосия"
+venue: "Χώρος Ο"
+summary: "Взрослый сын пытается решить квартирный вопрос, но у его матери свои планы на жизнь."
+open_days: ["2027-01-15", "2027-01-17"]
+sessions: "15 января, 20:30; 17 января, 19:00"
+price: "€20"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/event/conversaciones-con-mama-2027/?lang=ru"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/event/conversaciones-con-mama-2027/?lang=ru"

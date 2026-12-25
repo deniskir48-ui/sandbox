@@ -1,0 +1,18 @@
+# week-import
+# Строка 17 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · ink.com
+# Замечание редактора: Открыто по будням. Тел. 96 290812.
+title: "Брюс Гилден. Lost & Found"
+status: published
+type: exhibition
+priority: 2
+date: "2026-12-10"
+end_date: "2027-02-28"
+city: "Никосия"
+venue: "Motherland Production Studio"
+summary: "Уличные портреты Нью-Йорка 1970-х с негативов, которые фотограф заново обнаружил спустя десятилетия."
+hours: "пн–пт 10:00–18:00"
+ticket_url: "https://ink.com/en/articles/693590/70s-new-york-nicosia-bruce-gildens-first-exhibition-cyprus-opens"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://ink.com/en/articles/693590/70s-new-york-nicosia-bruce-gildens-first-exhibition-cyprus-opens"

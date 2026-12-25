@@ -1,0 +1,19 @@
+# week-import
+# Строка 96 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Дополнительно минимальный заказ €15 на человека.
+title: "Димитрис Бакулис"
+status: published
+type: concert
+priority: 3
+date: "2027-01-16"
+time: "21:30"
+city: "Никосия"
+venue: "Karanti Bar"
+summary: "Живое выступление греческого автора и исполнителя в небольшом баре."
+price: "от €15"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7%CF%82-%CE%BC%CF%80%CE%AC%CE%BA%CE%BF%CF%85%CE%BB%CE%B7%CF%82-2027-01-16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7%CF%82-%CE%BC%CF%80%CE%AC%CE%BA%CE%BF%CF%85%CE%BB%CE%B7%CF%82-2027-01-16"

@@ -1,0 +1,20 @@
+# week-import
+# Строка 92 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · tickets.thoc.org.cy
+# Замечание редактора: 16 января в 20:00, 17 января в 18:00. Льготный билет €6.
+title: "«Тысяча рук»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-16"
+end_date: "2027-01-17"
+city: "Никосия"
+venue: "THOC, Новая сцена"
+summary: "Постановка по пьесе Стеллы Воскариду о жизни скульптора Яннулиса Халепаса."
+sessions: "16 января, 20:00; 17 января, 18:00"
+price: "€6–15"
+language: "греческий"
+ticket_url: "https://tickets.thoc.org.cy/event/thoc-xilia-xeria-2026/?lang=el"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/thoc-xilia-xeria-2026/?lang=el"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 119 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Время начала в анонсе не указано.
+title: "«Возвратов не принимаем»"
+status: published
+type: standup
+priority: 4
+date: "2027-01-13"
+city: "Никосия"
+venue: "Humor Beer Brewery"
+summary: "Захариас Заннетту выступит со стендапом на пивоварне."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B4%CE%B5%CE%BD-%CE%B4%CE%AD%CF%87%CE%BF%CE%BC%CE%B1%CE%B9-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AD%CF%82-2027-01-12"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B4%CE%B5%CE%BD-%CE%B4%CE%AD%CF%87%CE%BF%CE%BC%CE%B1%CE%B9-%CE%B5%CF%80%CE%B9%CF%83%CF%84%CF%81%CE%BF%CF%86%CE%AD%CF%82-2027-01-12"

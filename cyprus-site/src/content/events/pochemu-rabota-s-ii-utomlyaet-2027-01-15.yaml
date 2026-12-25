@@ -1,0 +1,18 @@
+# week-import
+# Строка 77 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · risesociety.com
+# Замечание редактора: Адрес уточнить при регистрации.
+title: "Почему работа с ИИ утомляет"
+status: published
+type: talk
+priority: 3
+date: "2027-01-15"
+time: "17:00"
+city: "Пафос"
+venue: "Rise Society"
+summary: "Практическая встреча для предпринимателей о перегрузке от постоянного переключения между инструментами ИИ."
+price: "€10"
+ticket_url: "https://risesociety.com/events/ai-mental-fatigue-workshop/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://risesociety.com/events/ai-mental-fatigue-workshop/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 38 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Включены два напитка.
+title: "Luxury Latin Party"
+status: published
+type: party
+priority: 2
+date: "2027-01-16"
+time: "21:30"
+city: "Никосия"
+venue: "Bailemos, Строволос"
+summary: "Открытый танцевальный вечер в школе латиноамериканских танцев в Никосии."
+price: "€15"
+ticket_url: "https://cyprusnow.app/event/luxury-latin-party-2027-01-16"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/luxury-latin-party-2027-01-16"

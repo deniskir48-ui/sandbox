@@ -1,0 +1,18 @@
+# week-import
+# Строка 70 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · leventisgallery.org
+# Замечание редактора: Ср до 20:00, чт–вс до 17:00.
+title: "The Afterlife of Things"
+status: published
+type: exhibition
+priority: 3
+date: "2026-12-09"
+end_date: "2027-05-23"
+city: "Никосия"
+venue: "галерея Левентиса"
+summary: "Тринадцать художников из Африки и африканской диаспоры показывают, как дать вещам вторую жизнь."
+hours: "ср 10:00–20:00, чт–вс 10:00–17:00"
+ticket_url: "https://leventisgallery.org/event/the-afterlife-of-things/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://leventisgallery.org/event/the-afterlife-of-things/"

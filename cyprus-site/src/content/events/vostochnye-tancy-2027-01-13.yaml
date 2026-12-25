@@ -1,0 +1,17 @@
+# week-import
+# Строка 114 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Уточнить возможность разового посещения.
+title: "Восточные танцы"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-13"
+time: "19:00"
+city: "Ларнака"
+venue: "Tree of Life Centre"
+summary: "Занятие по танцу живота в студии на Марку Драку, 9."
+ticket_url: "https://cypruseventsmap.com/events/belly-dance-class-at-the-tree-of-life-larnaca-tree-life/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/belly-dance-class-at-the-tree-of-life-larnaca-tree-life/"

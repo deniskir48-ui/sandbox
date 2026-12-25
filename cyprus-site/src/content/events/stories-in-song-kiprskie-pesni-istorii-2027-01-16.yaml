@@ -1,0 +1,17 @@
+# week-import
+# Строка 40 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · boccf.org
+# Замечание редактора: Адрес Phaneromenis 86–90. Подтвердить время у фонда.
+title: "Stories in Song. Кипрские песни-истории"
+status: published
+type: concert
+priority: 2
+date: "2027-01-16"
+city: "Никосия"
+venue: "Культурный фонд Банка Кипра"
+summary: "Кипрский музыкальный архив представит традицию рассказывать истории в песнях. Финал программы к закрытию выставки Cyprus Insula."
+price: "Бесплатно"
+ticket_url: "https://www.boccf.org/en-gb/homepage/exhibitions-actions/previous-events/negotiating-knowledge/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.boccf.org/en-gb/homepage/exhibitions-actions/previous-events/negotiating-knowledge/"

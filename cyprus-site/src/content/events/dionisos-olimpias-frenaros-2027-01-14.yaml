@@ -1,0 +1,17 @@
+# week-import
+# Строка 122 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · volleyball.org.cy
+# Замечание редактора: По расписанию федерации волейбола.
+title: "«Дионисос» — «Олимпиас» Френарос"
+status: published
+type: sport
+priority: 4
+date: "2027-01-14"
+time: "20:00"
+city: "Эмба"
+venue: "гимназия"
+summary: "Второй мужской дивизион Кипра."
+ticket_url: "https://volleyball.org.cy/all-games"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://volleyball.org.cy/all-games"

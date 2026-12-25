@@ -1,0 +1,19 @@
+# week-import
+# Строка 43 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · agoracy.news
+# Замечание редактора: Предусмотрены льготы.
+title: "«Кипр в сказках»"
+status: published
+type: kids
+priority: 2
+date: "2027-01-17"
+time: "11:00"
+city: "Никосия"
+venue: "Pantheon"
+summary: "Театр Piccolo покажет три кипрские сказки, в том числе «Золотые хлеба»."
+price: "€12"
+language: "греческий"
+ticket_url: "https://agoracy.news/ekdilosi/mia-kypros-paramithkia-piccolo-lefkosia-2026/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://agoracy.news/ekdilosi/mia-kypros-paramithkia-piccolo-lefkosia-2026/"

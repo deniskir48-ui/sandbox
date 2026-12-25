@@ -1,0 +1,17 @@
+# week-import
+# Строка 6 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: Время по отдельному билету SoldOut. В раннем календаре другое время. Продажа только онлайн, проверить условия Fan Card.
+title: "Евролига. «Маккаби» Тель-Авив — «Бавария»"
+status: published
+type: sport
+priority: 2
+date: "2027-01-12"
+time: "21:15"
+city: "Лимассол"
+venue: "Спирос Киприану"
+summary: "Мюнхенская «Бавария» сыграет на Кипре против «Маккаби»."
+ticket_url: "https://soldout.com.cy/en/event/maccambi-rapyd-tel-aviv-euroleague-games-cyprus"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/en/event/maccambi-rapyd-tel-aviv-euroleague-games-cyprus"

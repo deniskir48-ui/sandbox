@@ -1,0 +1,17 @@
+# week-import
+# Строка 37 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · rialto.interticket.com
+title: "Smaragda"
+status: published
+type: cinema
+priority: 2
+date: "2027-01-16"
+time: "21:00"
+city: "Лимассол"
+venue: "Rialto"
+summary: "Героиня фильма Эмилиоса Авраама устраивается аниматором в отель и неожиданно становится известной в соцсетях."
+price: "€8"
+ticket_url: "https://rialto.interticket.com/program/smaragda-aimilios-avraam-3547"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://rialto.interticket.com/program/smaragda-aimilios-avraam-3547"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 99 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · tochkaceramics.com
+title: "Керамическая шкатулка в форме фрукта"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-17"
+time: "14:00"
+city: "Никосия"
+venue: "Tochka Ceramics"
+summary: "Участники сделают из глины сосуд с крышкой в форме фрукта."
+end_time: "16:30"
+price: "€50"
+ticket_url: "https://tochkaceramics.com/event/clay-fruit-container/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tochkaceramics.com/event/clay-fruit-container/"

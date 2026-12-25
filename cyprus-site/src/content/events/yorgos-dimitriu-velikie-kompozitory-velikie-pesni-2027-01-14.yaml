@@ -1,0 +1,18 @@
+# week-import
+# Строка 75 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Йоргос Димитриу. «Великие композиторы, великие песни»"
+status: published
+type: concert
+priority: 3
+date: "2027-01-14"
+time: "20:00"
+city: "Лация"
+venue: "муниципальный театр"
+summary: "Певец представит дебютный альбом. Среди гостей заявлен Костас Македонас."
+price: "€15"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/giorgos-dimitriou-great-composers-great-songs/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/giorgos-dimitriou-great-composers-great-songs/"

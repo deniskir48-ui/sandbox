@@ -1,0 +1,18 @@
+# week-import
+# Строка 52 листа «Все события» таблицы «АФИША КИПРА  ·  11–17 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · hambismuseum.cy
+# Замечание редактора: Часы работы уточнить по телефону 22 496930.
+title: "«Сосуществование». Тассос и Хамбис"
+status: published
+type: exhibition
+priority: 3
+date: "2026-09-23"
+end_date: "2027-07-24"
+city: "Никосия"
+venue: "муниципальный музей гравюры Хамбиса"
+summary: "Гравюры греческого мастера А. Тассоса и кипрского художника Хамбиса в одной экспозиции."
+hours: "часы уточняйте: 22 496930"
+ticket_url: "https://hambismuseum.cy/shop/co-existence-a-tassos-hambis/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://hambismuseum.cy/shop/co-existence-a-tassos-hambis/"
