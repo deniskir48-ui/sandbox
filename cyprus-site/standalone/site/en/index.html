@@ -415,5 +415,6 @@
   document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
   document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today || (a.dataset.from || '') > today; });
 })();</script>
+<script src="/flamingo.js?v=56b57231" defer></script>
 </body>
 </html>

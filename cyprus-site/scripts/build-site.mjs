@@ -1939,6 +1939,14 @@ const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia
 const DATES_FILE = path.resolve('src/data/page-dates.json');
 const oldDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FILE, 'utf8')) : {};
 const { createHash } = await import('node:crypto');
+// Фламинго, которого можно поймать (DEC-W154): только главная, афиша и Гид. Хеш в адресе – чтобы новая версия не застревала в кеше.
+{
+  const v = createHash('sha1').update(fs.readFileSync(path.resolve('static/flamingo.js'))).digest('hex').slice(0, 8);
+  for (const p of ['', 'cyprus/afisha', 'cyprus/guide', 'en', 'en/cyprus/afisha', 'en/cyprus/guide']) {
+    const f = path.join(SITE_DIR, p, 'index.html'), h = fs.readFileSync(f, 'utf8');
+    fs.writeFileSync(f, h.replace(/<\/body>/, `<script src="/flamingo.js?v=${v}" defer></script>\n</body>`));
+  }
+}
 const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
