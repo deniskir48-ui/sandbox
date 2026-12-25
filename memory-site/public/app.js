@@ -27,7 +27,7 @@ const store = {
 const litUntil = id => { const t = store.get("lights")[id]; return t && t + DAY > Date.now() ? t + DAY : 0; };
 
 /* Server. Without one (preview, file on disk) everything stays in this browser. */
-let online = false, lights = {};
+let online = false, lights = {}, ready = Promise.resolve(); // the page does not wait for the server, only what a visitor does waits for it
 async function call(path, data) {
   const r = await fetch("/api/" + path, data && { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) });
   const j = await r.json();
@@ -39,7 +39,7 @@ const rank = {}; // which one you were today
 function light(id, on) {
   const l = store.get("lights"); if (on) { l[id] = Date.now(); rank[id] = lights[id] = (lights[id] || 0) + 1; } else { delete l[id]; if (lights[id]) lights[id]--; }
   store.set("lights", l); refresh(id);
-  if (online) sent = sent.then(async () => { try { const { n } = await call("lights", { person: id, on }); lights[id] = n; if (on) rank[id] = n; refresh(id); drawCount(); } catch {} });
+  if (!window.PREVIEW) sent = sent.then(async () => { await ready; if (online) try { const { n } = await call("lights", { person: id, on }); lights[id] = n; if (on) rank[id] = n; refresh(id); drawCount(); } catch {} });
 }
 
 const photo = (p, alt = "") => C[p.id] ? `<img src="${IMG?.[p.id] || `${HASH ? "" : "/"}img/${p.id}.jpg`}" alt="${alt}" width="400" height="500" loading="lazy">` : `<span class="noimg" aria-hidden="true">${esc(p.name.split(" ").map(w => w[0]).join(""))}</span>`;
@@ -139,6 +139,7 @@ function absent(w, none) {
   return `<div class="none"><b>No window by that name</b>${was ? `<p>${thanks(was)} New windows open little by little.</p>` : `<p>Check the spelling, or try a song, a film or a year. If someone is missing, tell us who.</p><form id="ask"><label for="whom">Whose window should be here?</label><div><input id="whom" maxlength="60" autocomplete="off" value="${/\d/.test(q) ? "" : esc(q)}"><button class="btn main">Ask for a window</button></div><p role="status"></p></form>`}<button class="btn" type="button" data-clear>Clear the search</button></div>`;
 }
 async function ask(data, key, out) { // answers true when it is written down
+  await ready;
   try {
     const n = online ? (await call("ask", data)).n : 1, s = store.get("asked"); s[key] = n; store.set("asked", s); out(thanks(n)); return true;
   } catch (e) { out(e.said ? e.message : "It did not send. Check your connection and try again."); }
@@ -270,7 +271,7 @@ async function drawWords(id) {
 async function say() {
   const id = current, text = $("note").value.trim(), name = $("who").value.trim(), btn = $("say").querySelector("button"), out = m => { if (current === id) $("said").textContent = m; };
   const why = check(text, name); if (why) return out(why);
-  btn.disabled = true;
+  btn.disabled = true; await ready;
   try {
     const keep = (k, f) => { const s = store.get(k); f(s); store.set(k, s); }, w = { text, name, at: Date.now() };
     if (online) await call("words", { person: id, text, name }); else keep("words", s => (s[id] ||= []).unshift(w));
@@ -297,7 +298,7 @@ async function picture(b) {
     shot = { url, data: { files: [file], text: `I left a light on for ${p.name}. ${location.href}` } };
     const can = !HASH && !!navigator.canShare?.({ files: [file] });
     $("pic").setAttribute("aria-label", "Your picture");
-    $("pic").innerHTML = `<img src="${url}" width="1080" height="1920" alt="An evening house with a lit window. I left a light on for ${esc(p.name)}, ${years(p)}.">${HASH ? "<p>On the site there are buttons here to share or save it. In this preview, press and hold the picture or right-click it.</p>" : ""}<div>${can ? `<button class="btn main" type="button" data-share>Share</button>` : ""}${HASH ? "" : `<a class="btn${can ? "" : " main"}" href="${url}" download="${file.name}">Save picture</a>`}<button class="btn" type="button" data-shut>Back to the room</button></div>`;
+    $("pic").innerHTML = `<img src="${url}" width="1080" height="1920" alt="An evening house with a lit window. I left a light on for ${esc(p.name)}, ${years(p)}.">${HASH ? "<p>On the site there are buttons here to share or save it. In this preview, press and hold the picture or right-click it.</p>" : can || !matchMedia("(pointer:coarse)").matches ? "" : "<p>If the button does nothing, press and hold the picture.</p>"}<div>${can ? `<button class="btn main" type="button" data-share>Share</button>` : ""}${HASH ? "" : `<a class="btn${can ? "" : " main"}" href="${url}" download="${file.name}">Save picture</a>`}<button class="btn" type="button" data-shut>Back to the room</button></div>`;
     $("pic").showModal();
   } catch { $("said").textContent = "The picture did not come out. Try again."; }
   finally { b.disabled = false; b.textContent = label; }
@@ -389,8 +390,12 @@ async function sync() {
 $("credits").innerHTML = `<li>Evening piano: Robert Schumann, Scenes from Childhood, recording from <a href="https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_vii._dreaming.ogg" target="_blank" rel="noopener">Musopen</a>, Public domain</li>` + sorted.filter(p => C[p.id]).map(p => `<li>${esc(p.name)}: <a href="${esc(C[p.id].src)}" target="_blank" rel="noopener">${esc(C[p.id].author)}</a>, ${esc(C[p.id].lic)}</li>`).join("");
 weather($("weather"), () => $("dlg").open);
 if (window.DEMO) { lights = window.DEMO; P.forEach(p => { if (litUntil(p.id)) lights[p.id] = (lights[p.id] || 0) + 1; }); } // made-up visitors, in the preview only
-drawDays(); drawCity(); drawStreet(); drawCount();
-if (!window.PREVIEW) { await sync(); if (online) drawStreet(); }
+$("page")?.remove(); document.body.removeAttribute("data-page"); // the plain text version has done its work
+drawDays(); drawCity(); drawStreet(); drawCount(); route();
+if (!window.PREVIEW) {
+  await (ready = sync());
+  if (online && place === "tonight" && !words().length) { const s = $("street"), x = s.scrollLeft; drawStreet(); s.scrollLeft = x; } // now it is known who shines tonight
+  if (online && current) drawWords(current);
+}
 if (!online) $("how").textContent = "This is a preview: your lights and notes are kept only in your browser, and the other visitors are made up to show how the city glows.";
-route(); $("page")?.remove(); // the plain text version has done its work
 setInterval(() => { if (online && !document.hidden) sync(); else { P.forEach(p => refresh(p.id)); drawCount(); } }, 300000);

@@ -582,3 +582,21 @@ button.cal{border:0;border-radius:0;color:#241a1c}button.cal:hover{transform:tra
 #ask p{margin:12px 0 0;font-weight:500}#ask p:empty,#ask.done :is(label,div){display:none}
 .shut{min-width:236px}.shut .shop{height:auto;min-height:74px;padding-block:10px}.shut .shop b{white-space:normal}
 .none{margin-block:48px}.none b{text-wrap:balance}.none b+p{text-wrap:balance}
+
+/* The page keeps its place while it loads: nothing jumps when the street arrives */
+.kinds:empty{min-height:44px}.count:empty{min-height:27px}.city:empty{min-height:111px}.street-name:empty{min-height:36px}.street:empty{min-height:508px}
+body[data-page]>:not(#page){display:none}
+dialog{overscroll-behavior:contain}html:has(dialog[open]){overflow:hidden}
+.items .work>div button{min-width:44px;text-align:left}
+@media(max-width:820px){
+  .kinds:empty+.count,.bar .count:empty{min-height:35px}.street:empty{min-height:526px}.city:empty{min-height:113px}
+  [data-page^="p/"] #page{text-align:center;padding-top:14px}[data-page^="p/"] #page nav{font-size:15px;min-height:44px}[data-page^="p/"] #page img{display:block;width:172px;margin:88px auto 0;filter:grayscale(1) brightness(.62)}[data-page^="p/"] #page h1{font-size:clamp(34px,9.5vw,46px);margin-top:16px}[data-page^="p/"] #page ul{list-style:none;padding:0}
+}
+@media(max-width:560px){
+  .lamp,.lamp svg{height:156px}.mid .frame{width:162px;padding:10px}.right h1{margin-top:14px}.about{margin-top:8px}.tell{margin-top:14px}.pullme{margin-top:10px}
+  .hang{top:46px}.hang .card{width:calc((100vw - 208px)/2)}
+}
+@media(max-width:340px){.hang .card{display:none}#pic img{max-height:calc(100dvh - 232px)}}
+@media(max-width:820px) and (orientation:portrait){.pullme{position:sticky;bottom:14px;z-index:5;box-shadow:0 6px 22px #0009}} /* the light is always at hand */
+@media(max-width:820px) and (max-height:720px){.about{order:8;margin-top:18px}} /* a low screen: the light first, then the story */
+@media(max-width:560px) and (max-height:600px){.lamp,.lamp svg{height:132px}.mid .frame{width:134px;padding:8px}.right h1{margin-top:10px}.hang{top:38px}.tell{margin-top:10px}}
