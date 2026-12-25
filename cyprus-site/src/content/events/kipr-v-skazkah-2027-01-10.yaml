@@ -1,0 +1,18 @@
+# week-import
+# Строка 170 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "«Кипр в сказках»"
+status: published
+type: kids
+priority: 3
+date: "2027-01-10"
+time: "11:00"
+city: "Никосия"
+venue: "Pantheon"
+summary: "Театр Piccolo покажет три кипрские народные сказки в одном спектакле."
+end_time: "12:30"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/mia-kypros-paramythkia-pantheon/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/mia-kypros-paramythkia-pantheon/"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 151 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Hovig — Festive Edition"
+status: published
+type: concert
+priority: 3
+date: "2027-01-06"
+time: "20:00"
+city: "Лимассол"
+venue: "Bordello Bar"
+summary: "Заключительное выступление из трёх праздничных концертов певца."
+ticket_url: "https://cyprusnow.app/event/hovig-festive-edition-in-limassol-2026-12-23-2027-01-06"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/hovig-festive-edition-in-limassol-2026-12-23-2027-01-06"
+tags: [christmas, christmas-other]

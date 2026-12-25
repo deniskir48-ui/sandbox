@@ -1,0 +1,19 @@
+# week-import
+# Строка 122 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Мозаика на подставке"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-05"
+time: "11:00"
+city: "Лофу"
+venue: "школа, западный зал"
+summary: "Из кусочков мозаики можно собрать подставку под чашку."
+end_time: "13:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=31"
+tags: [christmas, christmas-other]

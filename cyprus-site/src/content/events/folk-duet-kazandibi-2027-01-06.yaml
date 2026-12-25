@@ -1,0 +1,18 @@
+# week-import
+# Строка 145 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Указано время развлекательного блока.
+title: "Фолк-дуэт Kazandibi"
+status: published
+type: concert
+priority: 3
+date: "2027-01-06"
+time: "15:00"
+city: "Фикарду"
+summary: "В праздничной программе дуэт с лютней и сантуром. С 16:00 до 17:00 можно сфотографироваться с ростовыми куклами."
+end_time: "17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=30"
+tags: [christmas, christmas-other]

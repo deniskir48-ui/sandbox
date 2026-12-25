@@ -1,0 +1,16 @@
+# week-import
+# Строка 64 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Закрытие Киперунды"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "16:30"
+city: "Киперунда"
+summary: "Концерт Михалиса Эвгениу, лукумадес и ксеротигана в последний день работы деревни."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=62"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=62"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 49 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Христос Дантис"
+status: published
+type: concert
+priority: 2
+date: "2027-01-05"
+time: "21:00"
+city: "Ларнака"
+venue: "Lush Beach Bar"
+summary: "Певец и композитор выступит с греческими хитами на пляже Маккензи."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/christos-dantis-live-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christos-dantis-live-2027-01-05"

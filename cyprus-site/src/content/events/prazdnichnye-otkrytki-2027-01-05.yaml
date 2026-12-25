@@ -1,0 +1,17 @@
+# week-import
+# Строка 204 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Праздничные открытки"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-05"
+time: "14:00"
+city: "Статос – Агиос Фотиос"
+summary: "Мария Яннаку проведёт занятие по созданию открыток."
+end_time: "17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+tags: [christmas, christmas-other]

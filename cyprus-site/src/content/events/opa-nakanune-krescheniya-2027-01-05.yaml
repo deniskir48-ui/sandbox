@@ -1,0 +1,18 @@
+# week-import
+# Строка 214 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "OPA накануне Крещения"
+status: published
+type: party
+priority: 4
+date: "2027-01-05"
+time: "21:00"
+city: "Никосия"
+venue: "ARESO Bar Restaurant"
+summary: "Вечеринка с греческой музыкой от DJ Geo Papadakis."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/opa-%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%84%CF%89%CE%BD-%CF%86%CF%8E%CF%84%CF%89%CE%BD-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/opa-%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CE%BF%CE%BD%CE%AE-%CF%84%CF%89%CE%BD-%CF%86%CF%8E%CF%84%CF%89%CE%BD-2027-01-05"
+tags: [christmas, christmas-other]

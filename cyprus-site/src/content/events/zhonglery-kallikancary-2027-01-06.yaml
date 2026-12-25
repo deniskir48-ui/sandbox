@@ -1,0 +1,16 @@
+# week-import
+# Строка 68 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Жонглёры-калликанцары"
+status: published
+type: theatre
+priority: 2
+date: "2027-01-06"
+time: "17:00"
+city: "Фикарду"
+summary: "Заключительное выступление героев кипрских зимних сказок в средневековой деревне."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=30"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 53 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Denise Rabe и Flux Magnetic"
+status: published
+type: concert
+priority: 2
+date: "2027-01-05"
+time: "23:00"
+city: "Никосия"
+venue: "S//IP"
+summary: "Первый вечер техно-серии futureform. За пультом приглашённая артистка Denise Rabe."
+price: "€17"
+ticket_url: "https://cyprusnow.app/event/futureform-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/futureform-2027-01-05"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 156 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Ифигения в Сплотте»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-08"
+end_date: "2027-01-10"
+city: "Никосия"
+venue: "Pantheon"
+summary: "Кипрская постановка пьесы Гэри Оуэна переносит историю жертвоприношения Ифигении в современный Кардифф."
+hours: "20:00"
+price: "€15 / €12"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B9%CF%86%CE%B9%CE%B3%CE%AD%CE%BD%CE%B5%CE%B9%CE%B1-%CE%B5%CE%BD-splott-2027-01-08"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B9%CF%86%CE%B9%CE%B3%CE%AD%CE%BD%CE%B5%CE%B9%CE%B1-%CE%B5%CE%BD-splott-2027-01-08"

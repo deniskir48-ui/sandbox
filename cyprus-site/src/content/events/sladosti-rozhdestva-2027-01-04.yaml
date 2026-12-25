@@ -1,0 +1,18 @@
+# week-import
+# Строка 100 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Сладости Рождества"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-04"
+time: "12:00"
+city: "Киперунда"
+venue: "площадь"
+summary: "Занятие Васулы Константину о праздничных сладостях."
+sessions: "12:00–14:00 и 15:00–18:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+tags: [christmas, christmas-other]

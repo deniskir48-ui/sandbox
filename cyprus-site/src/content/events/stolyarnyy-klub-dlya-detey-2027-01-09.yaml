@@ -1,0 +1,16 @@
+# week-import
+# Строка 159 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Столярный клуб для детей"
+status: published
+type: kids
+priority: 3
+date: "2027-01-09"
+time: "08:30"
+city: "Лимассол"
+venue: "Wood Wizards"
+summary: "На занятии дети попробуют работать с деревом и сделают собственное изделие."
+ticket_url: "https://cyprusnow.app/event/saturday-club-2027-01-08"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/saturday-club-2027-01-08"

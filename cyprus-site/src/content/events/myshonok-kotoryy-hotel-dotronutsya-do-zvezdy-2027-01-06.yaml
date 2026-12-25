@@ -1,0 +1,20 @@
+# week-import
+# Строка 146 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "«Мышонок, который хотел дотронуться до звезды»"
+status: published
+type: kids
+priority: 3
+date: "2027-01-06"
+time: "15:30"
+city: "Лофу"
+venue: "начальная школа"
+summary: "Детский спектакль театра TheamArt в последний день работы деревни."
+end_time: "16:30"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=32"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=32"
+tags: [christmas, christmas-other]

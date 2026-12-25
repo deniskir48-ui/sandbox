@@ -1,0 +1,20 @@
+# week-import
+# Строка 143 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Греческие песни под гитару"
+status: published
+type: concert
+priority: 3
+date: "2027-01-06"
+time: "13:00"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "Эрмина Калогиру и Парис Парасхос исполнят народные хиты."
+end_time: "15:30"
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+tags: [christmas, christmas-other]

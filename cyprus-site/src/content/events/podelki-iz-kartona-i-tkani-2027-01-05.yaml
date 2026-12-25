@@ -1,0 +1,17 @@
+# week-import
+# Строка 201 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+title: "Поделки из картона и ткани"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-05"
+time: "11:00"
+city: "Пано Лефкара"
+summary: "Кириаки Константину покажет, как превратить упаковки от яиц и лоскуты в игрушки."
+end_time: "13:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

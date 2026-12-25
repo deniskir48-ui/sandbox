@@ -1,0 +1,18 @@
+# week-import
+# Строка 173 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Григорис Самолис в Никосии"
+status: published
+type: concert
+priority: 3
+date: "2027-01-10"
+time: "18:30"
+city: "Никосия"
+venue: "Asmation"
+summary: "Воскресный концерт критской музыки с лирой и песнями."
+price: "€20"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B3%CF%81%CE%B7%CE%B3%CF%8C%CF%81%CE%B7%CF%82-%CF%83%CE%B1%CE%BC%CF%8C%CE%BB%CE%B7%CF%82-live-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2027-01-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B3%CF%81%CE%B7%CE%B3%CF%8C%CF%81%CE%B7%CF%82-%CF%83%CE%B1%CE%BC%CF%8C%CE%BB%CE%B7%CF%82-live-%CF%83%CF%84%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1-2027-01-10"

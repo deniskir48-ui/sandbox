@@ -1,0 +1,19 @@
+# week-import
+# Строка 20 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · salonicaview.com
+# Замечание редактора: Автобус из Лакатамии в 07:30, из Кофину в 08:00, от Jumbo Linopetra в Лимассоле в 08:30. Нужна запись.
+title: "Поход по Акамасу с василопитой"
+status: published
+type: tour
+priority: 2
+date: "2027-01-10"
+time: "07:30"
+city: "Акамас"
+venue: "от Агиос-Георгиос Пейяс до пляжа Лара"
+summary: "Прогулка у моря, потом режут новогодний пирог. Кто найдёт монетку, получит ваучер на €150. Автобус в 07:30 из Лакатамии, в 08:00 из Кофину, в 08:30 от Jumbo Linopetra в Лимассоле."
+price: "€15 своим ходом, €25 автобусом"
+ticket_url: "https://www.salonicaview.com/events-cyprus/hiking-akamas-%E2%80%93-toxeftra-%E2%80%93-lara-beach-new-year%E2%80%99s-cake-cutting-2027"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.salonicaview.com/events-cyprus/hiking-akamas-%E2%80%93-toxeftra-%E2%80%93-lara-beach-new-year%E2%80%99s-cake-cutting-2027"
+tags: [christmas, christmas-other]

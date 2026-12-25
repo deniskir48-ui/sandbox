@@ -1,0 +1,16 @@
+# week-import
+# Строка 154 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · volleyball.org.cy
+title: "«Аполлон» — «Олимпиада»"
+status: published
+type: sport
+priority: 3
+date: "2027-01-07"
+time: "20:00"
+city: "Лимассол"
+venue: "зал «Аполлона»"
+summary: "Игра женского чемпионата Кипра по волейболу."
+ticket_url: "https://volleyball.org.cy/match/149810/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://volleyball.org.cy/match/149810/"

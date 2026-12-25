@@ -1,0 +1,17 @@
+# week-import
+# Строка 244 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · volleyball.org.cy
+# Замечание редактора: Расписание Кипрской федерации волейбола, 8 января.
+title: "АЕ Карава — «Финикас»"
+status: published
+type: sport
+priority: 4
+date: "2027-01-08"
+time: "20:00"
+city: "Лимассол"
+venue: "арена Спирос Киприану"
+summary: "Мужской волейбол. Игра регулярного сезона высшего дивизиона."
+ticket_url: "https://volleyball.org.cy/all-games"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://volleyball.org.cy/all-games"

@@ -1,0 +1,16 @@
+# week-import
+# Строка 153 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "АЕК — АЕЛ, футзал"
+status: published
+type: sport
+priority: 3
+date: "2027-01-07"
+time: "20:00"
+city: "Ларнака"
+venue: "Kition Sports Centre"
+summary: "Футзальные команды Ларнаки и Лимассола разыграют очки чемпионата."
+ticket_url: "https://cypruseventsmap.com/events/aek-larnaca-vs-ael-limassol-futsal-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/aek-larnaca-vs-ael-limassol-futsal-league/"

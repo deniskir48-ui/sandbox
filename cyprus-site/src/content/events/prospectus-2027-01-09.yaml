@@ -1,0 +1,17 @@
+# week-import
+# Строка 168 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Prospectus"
+status: published
+type: concert
+priority: 3
+date: "2027-01-09"
+time: "22:00"
+city: "Никосия"
+venue: "DownTown Live, Строволос"
+summary: "Субботний концерт кипрской рок-группы."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/prospectus-2027-01-09"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/prospectus-2027-01-09"

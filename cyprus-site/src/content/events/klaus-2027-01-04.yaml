@@ -1,0 +1,20 @@
+# week-import
+# Строка 30 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Язык показа уточнить.
+title: "«Клаус»"
+status: published
+type: cinema
+priority: 2
+date: "2027-01-04"
+time: "15:00"
+city: "Лофу"
+venue: "начальная школа"
+summary: "В здании школы покажут мультфильм о почтальоне и нелюдимом мастере игрушек."
+end_time: "16:45"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=30"
+tags: [christmas, christmas-other]

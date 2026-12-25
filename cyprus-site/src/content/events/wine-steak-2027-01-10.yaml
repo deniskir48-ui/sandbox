@@ -1,0 +1,19 @@
+# week-import
+# Строка 89 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Цена за человека при общем меню на четверых. Уточнить условия брони.
+title: "Wine & Steak"
+status: published
+type: festival
+priority: 2
+date: "2027-01-10"
+time: "12:00"
+city: "Троодос"
+venue: "Jubilee Hotel"
+summary: "Энолог проведёт дегустацию трёх вин из санджовезе. К ним приготовят на огне стейки Black Angus."
+end_time: "16:00"
+price: "€60"
+ticket_url: "https://cyprusnow.app/event/wine-steak-vol-1-guided-wine-steak-dinner-in-troodos-2027-01-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/wine-steak-vol-1-guided-wine-steak-dinner-in-troodos-2027-01-10"

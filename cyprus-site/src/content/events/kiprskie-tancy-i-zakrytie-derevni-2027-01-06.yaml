@@ -1,0 +1,18 @@
+# week-import
+# Строка 69 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Кипрские танцы и закрытие деревни"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "18:00"
+city: "Калопанайотис"
+venue: "верхний двор монастыря Лампадистис"
+summary: "С 18:00 до 18:45 выступит ансамбль Vourka. В 19:00 начнётся церемония закрытия."
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+tags: [christmas, christmas-other]

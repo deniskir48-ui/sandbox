@@ -1,0 +1,15 @@
+# week-import
+# Строка 239 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Sergy Rush"
+status: published
+type: party
+priority: 4
+date: "2027-01-07"
+city: "Лимассол"
+venue: "Sousami"
+summary: "Вечер электронной музыки с Sergy Rush."
+ticket_url: "https://cyprusnow.app/event/sergy-rush-2027-01-06"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/sergy-rush-2027-01-06"

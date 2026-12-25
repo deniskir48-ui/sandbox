@@ -1,0 +1,19 @@
+# week-import
+# Строка 19 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Обед в таверне с 13:00 до 15:30 оплачивается отдельно. Сверить точку сбора у организатора.
+title: "Поход вдоль реки к двум средневековым мостам"
+status: published
+type: tour
+priority: 1
+date: "2027-01-10"
+time: "10:00"
+city: "Трис Эльес"
+venue: "горы Троодос"
+summary: "Active Zone Outdoor проведёт группу по шестикилометровой тропе. После похода можно пообедать в Каминарии."
+end_time: "12:30"
+price: "Бесплатно"
+ticket_url: "https://cypruseventsmap.com/events/hiking-treis-elies-trail/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/hiking-treis-elies-trail/"

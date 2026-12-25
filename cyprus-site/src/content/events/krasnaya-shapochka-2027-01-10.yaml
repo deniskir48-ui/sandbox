@@ -1,0 +1,19 @@
+# week-import
+# Строка 88 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · tickets.thoc.org.cy
+# Замечание редактора: Около 65 минут.
+title: "«Красная Шапочка»"
+status: published
+type: kids
+priority: 2
+date: "2027-01-10"
+time: "10:30"
+city: "Никосия"
+venue: "THOC, зал Эвис Гавриэлидис"
+summary: "Кипрский театральный центр покажет современную версию сказки о путешествии девочки через лес."
+price: "€6"
+language: "греческий"
+ticket_url: "https://tickets.thoc.org.cy/event/15262/?eventid=15262&showid=105613"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://tickets.thoc.org.cy/event/15262/?eventid=15262&showid=105613"

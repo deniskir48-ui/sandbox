@@ -1,0 +1,19 @@
+# week-import
+# Строка 197 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: 4 и 6 января 15:00–17:00, 5 января 11:00–13:00.
+title: "Ткачество в музее"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Статос – Агиос Фотиос"
+venue: "музей"
+summary: "На занятии покажут традиционные приёмы работы с нитями и станком."
+sessions: "4 января, 15:00–17:00; 5 января, 11:00–13:00; 6 января, 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+tags: [christmas, christmas-other]

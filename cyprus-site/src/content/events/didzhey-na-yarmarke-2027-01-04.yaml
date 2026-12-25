@@ -1,0 +1,17 @@
+# week-import
+# Строка 196 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+title: "Диджей на ярмарке"
+status: published
+type: concert
+priority: 4
+date: "2027-01-04"
+end_date: "2027-01-05"
+city: "Пано Лефкара"
+summary: "Музыка на площадке рождественской деревни."
+sessions: "4 января, 11:00–20:00; 5 января, 17:00–20:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

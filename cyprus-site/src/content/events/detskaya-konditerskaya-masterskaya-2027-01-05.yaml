@@ -1,0 +1,19 @@
+# week-import
+# Строка 47 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · shop.georgesalain.com
+# Замечание редактора: Отдельная детская группа.
+title: "Детская кондитерская мастерская"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-05"
+time: "15:00"
+city: "Пафос"
+venue: "Georges Alain, двор Ибрагим-хана"
+summary: "Дети приготовят французский королевский пирог Galette des Rois."
+price: "€40"
+ticket_url: "https://shop.georgesalain.com/service-page/workshops-8-12-y-o"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://shop.georgesalain.com/service-page/workshops-8-12-y-o"
+tags: [christmas, christmas-other]

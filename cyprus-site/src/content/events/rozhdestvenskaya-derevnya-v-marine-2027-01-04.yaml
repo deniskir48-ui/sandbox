@@ -1,0 +1,20 @@
+# week-import
+# Строка 32 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · events.visitfamagusta.com.cy
+# Замечание редактора: 4–5 января до 20:00. На 6-е в карточке указано окончание в 17:00, уточнить праздничный график. Кино платное.
+title: "Рождественская деревня в марине"
+status: published
+type: festival
+priority: 2
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Айя-Напа"
+venue: "марина"
+summary: "Последние дни детских мастерских, кинопоказов и занятий для взрослых."
+sessions: "4–5 января, 16:00–20:00; 6 января, часы уточняйте"
+price: "Вход свободный"
+ticket_url: "https://events.visitfamagusta.com.cy/events/christmas-village-in-ayia-napa-marina/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/events/christmas-village-in-ayia-napa-marina/"
+tags: [christmas, christmas-villages]

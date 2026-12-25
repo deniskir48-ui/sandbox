@@ -1,0 +1,16 @@
+# week-import
+# Строка 137 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "No Work Tomorrow"
+status: published
+type: concert
+priority: 3
+date: "2027-01-05"
+time: "21:00"
+city: "Никосия"
+venue: "Rock City"
+summary: "Последняя из пяти праздничных ночей с роком и металом."
+ticket_url: "https://cyprusnow.app/event/no-work-tomorrow-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/no-work-tomorrow-2027-01-05"

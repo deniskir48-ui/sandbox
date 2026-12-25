@@ -1,0 +1,16 @@
+# week-import
+# Строка 75 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · apollon.com.cy
+title: "АЕЛ — «Пафос»"
+status: published
+type: sport
+priority: 3
+date: "2027-01-08"
+time: "19:00"
+city: "Лимассол"
+venue: "Alphamega Stadium"
+summary: "Лимассольский АЕЛ принимает «Пафос» в 17-м туре чемпионата."
+ticket_url: "https://www.apollon.com.cy/en/team/ael-fc/schedule/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.apollon.com.cy/en/team/ael-fc/schedule/"

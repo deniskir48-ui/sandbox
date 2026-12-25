@@ -1,0 +1,19 @@
+# week-import
+# Строка 210 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Уточнить возможность разового визита.
+title: "Кипрские народные танцы"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-05"
+time: "18:15"
+city: "Никосия"
+venue: "мастерская Agioi Omologites"
+summary: "Детские и подростковые группы разучивают традиционные танцы."
+price: "от €10"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D-%CF%87%CE%BF%CF%81%CE%BF%CF%8D-%CF%87%CE%BF%CF%81%CF%89%CE%B4%CE%AF%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D-%CF%84%CF%81%CE%B1%CE%B3%CE%BF%CF%85%CE%B4%CE%B9%CE%BF%CF%8D-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CF%84%CE%AE%CF%81%CE%B9%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D-%CF%87%CE%BF%CF%81%CE%BF%CF%8D-%CF%87%CE%BF%CF%81%CF%89%CE%B4%CE%AF%CE%B1-%CF%80%CE%B1%CF%81%CE%B1%CE%B4%CE%BF%CF%83%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D-%CF%84%CF%81%CE%B1%CE%B3%CE%BF%CF%85%CE%B4%CE%B9%CE%BF%CF%8D-2027-01-05"

@@ -1,0 +1,20 @@
+# week-import
+# Строка 108 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · thepearcyprus.com
+# Замечание редактора: На 5 января заявлен сет диджея. Часы работы 4 января уточнить у бара.
+title: "Après-M у костров"
+status: published
+type: festival
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-05"
+city: "Цада"
+venue: "Minthis, Bar-M, район Пафоса"
+summary: "На закате на террасе у огня подают глинтвейн, горячий шоколад и коктейли."
+hours: "16:00–19:00"
+price: "По меню"
+ticket_url: "https://thepearcyprus.com/events/2026-12-18-apres-m-minthis/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://thepearcyprus.com/events/2026-12-18-apres-m-minthis/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,20 @@
+# week-import
+# Строка 177 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Цена относится ко всей смене. Отдельные дни уточнить.
+title: "Творческий лагерь Art Seekers"
+status: published
+type: kids
+priority: 4
+date: "2027-01-04"
+end_date: "2027-01-05"
+city: "Пера Хорио"
+venue: "площадь деревни, район Никосии"
+summary: "Два январских дня с рисованием, готовкой и поиском сокровищ."
+hours: "07:30–14:30"
+price: "€120 за 6 дней"
+ticket_url: "https://cyprusnow.app/event/christmas-creative-camp-in-nicosia-2027-01-04"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/christmas-creative-camp-in-nicosia-2027-01-04"
+tags: [christmas, christmas-other]

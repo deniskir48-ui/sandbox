@@ -1,0 +1,16 @@
+# week-import
+# Строка 253 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Семинар судей KOMBAT Taekwondo"
+status: published
+type: talk
+priority: 4
+date: "2027-01-09"
+time: "10:00"
+city: "Пафос"
+venue: "Alexandrou Ypsilanti 10"
+summary: "Встреча для желающих стать судьями турниров по тхэквондо."
+ticket_url: "https://cypruseventsmap.com/el/events/referee-seminar/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/el/events/referee-seminar/"

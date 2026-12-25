@@ -1,0 +1,18 @@
+# week-import
+# Строка 117 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: 5 января только в 11:00. На 4 и 6 января сверить группу у организатора.
+title: "Экскурсия по Фикарду"
+status: published
+type: tour
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Фикарду"
+summary: "Кира Стамполиду покажет старую деревню с каменными домами."
+sessions: "4 января, 11:00 и 14:30; 5 января, 11:00; 6 января, 11:00 и 14:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+tags: [christmas, christmas-other]

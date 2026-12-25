@@ -1,0 +1,19 @@
+# week-import
+# Строка 16 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruspassion.com
+# Замечание редактора: Служба в 07:00. Прогулки на осликах с 11:00 до 16:00.
+title: "Крещение у реки и праздник на площади"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "07:00"
+city: "Лагия"
+venue: "район Ларнаки"
+summary: "В 09:30 освятят воду, в 11:00 выступит фокусник, в полдень придёт Айос Василис. С 13:00 живая музыка."
+end_time: "16:00"
+ticket_url: "https://cypruspassion.com/el/events-in-cyprus/lagia-epiphany-2027/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruspassion.com/el/events-in-cyprus/lagia-epiphany-2027/"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 138 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Prospectus и Димитрис Месимерис"
+status: published
+type: concert
+priority: 3
+date: "2027-01-05"
+time: "22:00"
+city: "Лимассол"
+venue: "Ravens Music Hall"
+summary: "Праздничный рок-концерт накануне Крещения."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/prospectus-feat-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B7%CF%82-live-concert-in-limassol-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/prospectus-feat-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7%CF%82-%CE%BC%CE%B5%CF%83%CE%AE%CE%BC%CE%B5%CF%81%CE%B7%CF%82-live-concert-in-limassol-2027-01-05"

@@ -1,0 +1,21 @@
+# week-import
+# Строка 17 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: Цена €50 действовала до 10 декабря.
+title: "Научный Новый год"
+status: published
+type: kids
+priority: 2
+date: "2027-01-06"
+time: "11:00"
+city: "Лимассол"
+venue: "BeSmart"
+summary: "Дети сами проведут опыты и разберутся, что случилось в новогодней лаборатории."
+end_time: "13:00"
+price: "€55"
+language: "русский"
+ticket_url: "https://soldout.com.cy/event/science-new-year/?lang=ru"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/event/science-new-year/?lang=ru"
+tags: [christmas, christmas-other]

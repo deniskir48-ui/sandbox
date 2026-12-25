@@ -1,0 +1,19 @@
+# week-import
+# Строка 211 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: По записи.
+title: "Восстановительная йога"
+status: published
+type: sport
+priority: 4
+date: "2027-01-05"
+time: "18:30"
+city: "Ларнака"
+venue: "Tree of Life Centre"
+summary: "Мягкое занятие хатха-йогой с поющими чашами. Можно прийти без опыта."
+end_time: "19:45"
+price: "€15"
+ticket_url: "https://cypruseventsmap.com/events/restorative-yoga/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/restorative-yoga/"

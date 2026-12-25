@@ -1,0 +1,21 @@
+# week-import
+# Строка 44 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Нужна запись по телефону музея.
+title: "«Добрые калликанцары»"
+status: published
+type: theatre
+priority: 2
+date: "2027-01-05"
+time: "11:00"
+city: "Никосия"
+venue: "CVAR, Severis Foundation"
+summary: "Дети разыграют сценки из кипрских легенд и сделают собственного рождественского чертёнка."
+end_time: "12:30"
+price: "€10"
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/festive-moments-oi-kaloi-kalikantzaroi/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/festive-moments-oi-kaloi-kalikantzaroi/"
+tags: [christmas, christmas-other]

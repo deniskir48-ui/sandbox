@@ -1,0 +1,16 @@
+# week-import
+# Строка 216 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Egklimata"
+status: published
+type: party
+priority: 4
+date: "2027-01-05"
+time: "22:00"
+city: "Никосия"
+venue: "ZAZZA Music Theatre"
+summary: "Вечеринка с диджеями A. Chris, Demenero и Alex M."
+ticket_url: "https://cyprusnow.app/event/egklimata-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/egklimata-2027-01-05"

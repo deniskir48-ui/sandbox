@@ -1,0 +1,532 @@
+{
+ "_comment": "Неделя 4–10 января. Владелец предупредил, что приоритеты в таблице кривые, галочек «В пост?» нет: главное расставлено заново по образцу его отметок 14–27.12, список согласован с ним перед публикацией. Все программы деревень сверены по дням 25.12: Лофу, Калопанайотис, Статос, Фикарду, Киперунда, Деринья, Какопетрия, Лефкара без ошибок; Агрос: 23, 119, 125, 178, 198, 220, 221 стояли не на те дни. 11 – начало матча 21:05 (SoldOut, Cyprus Events Map), в таблице 19:20. Не открылись проверке, подтверждены по cypruseventsmap.com: soldout.com.cy (10, 17, 80, 157, 164), feverup.com (7, 8), ra.co (50), страница фотопрогулки (18); 106, 148, 210 – по проверке составителя.",
+ "skip": {
+  "4": "уже на сайте (zero-people-limassol-2027-01-06)",
+  "5": "уже на сайте (neschastny-sluchay-limassol-2027-01-09, оба вечера)",
+  "6": "то же: второй вечер в той же карточке",
+  "9": "уже на сайте (luca-minnelli-2027-01-10)",
+  "15": "Крещение: одна карточка kreshchenie-2027-01-06 и страница /cyprus/christmas/kreshchenie/ со всеми городами",
+  "54": "то же",
+  "56": "то же",
+  "57": "то же",
+  "58": "то же",
+  "61": "то же",
+  "22": "деревня уже на сайте на весь сезон (christmas-village-kiperunda-2026-11-21)",
+  "25": "деревня уже на сайте на весь сезон (christmas-village-statos-ayos-fotios-2026-11-21)",
+  "26": "деревня уже на сайте на весь сезон (christmas-village-fikardu-2026-11-21)",
+  "27": "деревня уже на сайте на весь сезон (christmas-village-kalopanayotis-2026-11-21)",
+  "29": "деревня уже на сайте на весь сезон (christmas-village-deriniya-2026-11-21)",
+  "36": "деревня уже на сайте на весь сезон (christmas-village-agros-2026-11-21)",
+  "37": "деревня уже на сайте на весь сезон (christmas-village-kakopetriya-2026-11-21)",
+  "39": "деревня уже на сайте на весь сезон (christmas-village-lofu-2026-11-21)",
+  "41": "деревня уже на сайте на весь сезон (christmas-village-lefkara-2026-11-21)",
+  "38": "уже на сайте на весь сезон (limassol-christmas-land-2026-11-20)",
+  "40": "уже на сайте на весь сезон (nicosia-christmas-fairyland-paramythoupoli-2026-11-13)",
+  "101": "уже на сайте на весь сезон (pinocchio-christmas-theme-park-2026-11-21)",
+  "115": "уже на сайте (yannis-gaitis-identichnost-tolpy-2026-12-03)",
+  "35": "не подтвердилось: страница на cyprusnow.app 25.12 отвечает 404, на сайте Technopolis 20 и в других афишах концерта нет",
+  "95": "уже на сайте (semeynaya-progulka-po-prirodnoy-trope-2027-01-04)",
+  "96": "уже на сайте (cianotipiya-na-tkani-2027-01-03)",
+  "102": "уже на сайте (pechene-svoimi-rukami-2026-12-31, 4 января в расписании)",
+  "103": "уже на сайте (domashnie-pirozhki-purekya-2026-12-30)",
+  "105": "уже на сайте (balzam-iz-pchelinogo-voska-2026-12-28)",
+  "179": "уже на сайте (podstavki-pod-chashki-2027-01-04)",
+  "195": "уже на сайте (risuem-s-elfami-2026-12-30)",
+  "221": "по программе занятие 3 января, уже на сайте (rozhdestvenskaya-masterskaya-2027-01-03)"
+ },
+ "merge": {
+  "178": "125"
+ },
+ "set": {
+  "76": {
+   "priority": 1
+  },
+  "12": {
+   "priority": 1,
+   "type": "festival",
+   "title": "Охота на калликанцаров в CyHerbia",
+   "summary": "В ботаническом парке ищут кипрских рождественских чертят и решают загадки в лабиринте. Будут сказки и встреча с Сантой. Мастерские мыла и бомбочек для ванны оплачиваются отдельно."
+  },
+  "24": {
+   "priority": 1,
+   "type": "theatre",
+   "price": "билет в музей; кино €6, вместе с музеем +€4"
+  },
+  "10": {
+   "priority": 2,
+   "type": "concert"
+  },
+  "11": {
+   "priority": 2,
+   "when": "7 янв · 21:05",
+   "type": "sport"
+  },
+  "13": {
+   "priority": 2,
+   "type": "festival"
+  },
+  "14": {
+   "priority": 2,
+   "type": "festival"
+  },
+  "16": {
+   "priority": 2,
+   "type": "festival"
+  },
+  "17": {
+   "priority": 2,
+   "type": "kids"
+  },
+  "18": {
+   "priority": 2
+  },
+  "20": {
+   "priority": 2,
+   "when": "10 янв · 07:30",
+   "summary": "Прогулка у моря, потом режут новогодний пирог. Кто найдёт монетку, получит ваучер на €150. Автобус в 07:30 из Лакатамии, в 08:00 из Кофину, в 08:30 от Jumbo Linopetra в Лимассоле.",
+   "city": "Акамас",
+   "venue": "от Агиос-Георгиос Пейяс до пляжа Лара"
+  },
+  "73": {
+   "priority": 3,
+   "type": "sport"
+  },
+  "74": {
+   "priority": 3,
+   "type": "sport"
+  },
+  "75": {
+   "priority": 3,
+   "type": "sport"
+  },
+  "23": {
+   "when": "5 янв · 11:00–13:00 и 15:00–17:00",
+   "type": "workshop"
+  },
+  "119": {
+   "when": "6 янв · 11:00–13:00 и 15:00–17:00",
+   "type": "workshop"
+  },
+  "198": {
+   "when": "6 янв · 11:00–13:00 и 15:00–17:00",
+   "type": "workshop"
+  },
+  "220": {
+   "when": "3 янв · 11:00–13:00 и 15:00",
+   "type": "workshop"
+  },
+  "125": {
+   "when": "5 янв · 11:00–13:00 и 15:00–17:00",
+   "ticket_url": "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6",
+   "summary": "Женское общество Агроса жарит крещенские лепёшки ксеротигана и показывает, как их делают.",
+   "type": "workshop"
+  },
+  "32": {
+   "when": "4–5 янв · 16:00–20:00\n6 янв · часы уточняйте",
+   "price": "Вход свободный"
+  },
+  "93": {
+   "when": "5 янв · 10:00–12:00",
+   "type": "workshop"
+  },
+  "51": {
+   "when": "5 янв · 22:00",
+   "summary": "Психоделический рок из Греции накануне выходного дня. В 22:00 открываются двери."
+  },
+  "134": {
+   "when": "5 янв · 19:00"
+  },
+  "169": {
+   "when": "9 янв · 22:00"
+  },
+  "69": {
+   "when": "6 янв · 18:00",
+   "type": "festival"
+  },
+  "113": {
+   "when": "4, 6 янв · 20:30"
+  },
+  "157": {
+   "when": "8 янв · 20:30\n10 янв · 19:00"
+  },
+  "163": {
+   "when": "9 янв · 20:00\n10 янв · 18:00"
+  },
+  "117": {
+   "when": "4 янв · 11:00 и 14:30\n5 янв · 11:00\n6 янв · 11:00 и 14:30",
+   "summary": "Кира Стамполиду покажет старую деревню с каменными домами."
+  },
+  "139": {
+   "when": "5, 7–9 янв · часы уточняйте"
+  },
+  "194": {
+   "when": "5 янв · 18:00"
+  },
+  "196": {
+   "when": "4 янв · 11:00–20:00\n5 янв · 17:00–20:00",
+   "summary": "Музыка на площадке рождественской деревни.",
+   "type": "concert",
+   "kind": "christmas-other"
+  },
+  "197": {
+   "when": "4 янв · 15:00–17:00\n5 янв · 11:00–13:00\n6 янв · 15:00–17:00",
+   "type": "workshop"
+  },
+  "236": {
+   "when": "6, 8–9 янв · 20:30\n10 янв · 19:00"
+  },
+  "218": {
+   "when": "5 янв"
+  },
+  "219": {
+   "when": "5 янв"
+  },
+  "235": {
+   "when": "6 янв"
+  },
+  "239": {
+   "when": "7 янв",
+   "type": "party"
+  },
+  "250": {
+   "when": "8 янв"
+  },
+  "261": {
+   "when": "9 янв"
+  },
+  "172": {
+   "venue": null,
+   "type": "sport"
+  },
+  "177": {
+   "when": "4–5 янв · 07:30–14:30",
+   "price": "€120 за 6 дней",
+   "type": "kids"
+  },
+  "186": {
+   "when": "4, 6 янв · 12:00–14:00, 15:00–18:00",
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "85": {
+   "type": "sport"
+  },
+  "112": {
+   "type": "sport"
+  },
+  "153": {
+   "type": "sport"
+  },
+  "154": {
+   "type": "sport"
+  },
+  "161": {
+   "type": "sport"
+  },
+  "162": {
+   "type": "sport"
+  },
+  "174": {
+   "type": "sport"
+  },
+  "237": {
+   "type": "sport"
+  },
+  "238": {
+   "type": "sport"
+  },
+  "242": {
+   "type": "sport"
+  },
+  "243": {
+   "type": "sport"
+  },
+  "244": {
+   "type": "sport"
+  },
+  "245": {
+   "type": "sport"
+  },
+  "246": {
+   "type": "sport"
+  },
+  "247": {
+   "type": "sport"
+  },
+  "248": {
+   "type": "sport"
+  },
+  "254": {
+   "type": "sport"
+  },
+  "255": {
+   "type": "sport"
+  },
+  "256": {
+   "type": "sport"
+  },
+  "257": {
+   "type": "sport"
+  },
+  "258": {
+   "type": "sport"
+  },
+  "259": {
+   "type": "sport"
+  },
+  "260": {
+   "type": "sport"
+  },
+  "262": {
+   "type": "sport"
+  },
+  "263": {
+   "type": "sport"
+  },
+  "264": {
+   "type": "sport"
+  },
+  "199": {
+   "type": "sport"
+  },
+  "211": {
+   "type": "sport"
+  },
+  "53": {
+   "type": "concert"
+  },
+  "71": {
+   "type": "concert"
+  },
+  "86": {
+   "type": "concert"
+  },
+  "266": {
+   "type": "concert"
+  },
+  "145": {
+   "type": "concert"
+  },
+  "72": {
+   "type": "party"
+  },
+  "45": {
+   "type": "workshop"
+  },
+  "47": {
+   "type": "workshop"
+  },
+  "55": {
+   "type": "festival"
+  },
+  "59": {
+   "type": "workshop"
+  },
+  "60": {
+   "type": "workshop"
+  },
+  "62": {
+   "type": "workshop"
+  },
+  "98": {
+   "type": "workshop"
+  },
+  "99": {
+   "type": "workshop"
+  },
+  "100": {
+   "type": "workshop"
+  },
+  "118": {
+   "type": "workshop"
+  },
+  "121": {
+   "type": "workshop"
+  },
+  "123": {
+   "type": "workshop"
+  },
+  "160": {
+   "type": "workshop"
+  },
+  "180": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "181": {
+   "type": "workshop"
+  },
+  "182": {
+   "type": "workshop"
+  },
+  "184": {
+   "type": "workshop"
+  },
+  "185": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "189": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "201": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "206": {
+   "type": "workshop"
+  },
+  "210": {
+   "type": "workshop"
+  },
+  "226": {
+   "type": "workshop"
+  },
+  "227": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "228": {
+   "type": "workshop"
+  },
+  "229": {
+   "type": "workshop"
+  },
+  "233": {
+   "type": "workshop"
+  },
+  "234": {
+   "type": "workshop"
+  },
+  "240": {
+   "type": "workshop"
+  },
+  "251": {
+   "type": "workshop",
+   "kind": "christmas-other"
+  },
+  "43": {
+   "type": "festival"
+  },
+  "64": {
+   "type": "festival"
+  },
+  "65": {
+   "type": "festival"
+  },
+  "66": {
+   "type": "festival"
+  },
+  "67": {
+   "type": "festival"
+  },
+  "97": {
+   "type": "festival"
+  },
+  "108": {
+   "type": "festival",
+   "kind": "christmas-other"
+  },
+  "116": {
+   "type": "festival"
+  },
+  "140": {
+   "type": "festival"
+  },
+  "209": {
+   "type": "festival"
+  },
+  "21": {
+   "type": "kids"
+  },
+  "81": {
+   "type": "kids"
+  },
+  "170": {
+   "type": "kids"
+  },
+  "203": {
+   "type": "kids"
+  },
+  "223": {
+   "type": "kids"
+  },
+  "230": {
+   "type": "kids"
+  },
+  "146": {
+   "type": "kids"
+  },
+  "148": {
+   "type": "kids"
+  },
+  "68": {
+   "type": "theatre"
+  },
+  "78": {
+   "type": "theatre",
+   "when": "8–9 янв · 20:30"
+  },
+  "131": {
+   "type": "theatre"
+  },
+  "44": {
+   "type": "theatre"
+  },
+  "109": {
+   "type": "theatre"
+  },
+  "176": {
+   "type": "theatre"
+  },
+  "28": {
+   "type": "tour"
+  },
+  "46": {
+   "type": "tour"
+  },
+  "90": {
+   "type": "cinema"
+  },
+  "94": {
+   "type": "cinema"
+  },
+  "111": {
+   "type": "concert"
+  },
+  "191": {
+   "type": "concert",
+   "kind": "christmas-other"
+  },
+  "212": {
+   "type": "party"
+  },
+  "84": {
+   "type": "talk"
+  },
+  "252": {
+   "type": "talk"
+  },
+  "253": {
+   "type": "talk"
+  },
+  "122": {
+   "type": "workshop"
+  },
+  "104": {
+   "type": "festival"
+  },
+  "89": {
+   "type": "festival"
+  },
+  "19": {
+   "city": "Трис Эльес",
+   "venue": "горы Троодос"
+  },
+  "87": {
+   "city": "Агиос Теодорос (Лимассол)",
+   "venue": "сбор в деревне"
+  }
+ }
+}

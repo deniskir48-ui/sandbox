@@ -1,0 +1,16 @@
+# week-import
+# Строка 219 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Ставрос Константину и Элена Папапанайоту"
+status: published
+type: concert
+priority: 4
+date: "2027-01-05"
+city: "Никосия"
+venue: "Patio Cocktail Bar"
+summary: "Дуэт выступит в рамках праздничной программы бара."
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/stavros-konstantinou-elena-papapanagiotou-live-2027-01-04"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/stavros-konstantinou-elena-papapanagiotou-live-2027-01-04"

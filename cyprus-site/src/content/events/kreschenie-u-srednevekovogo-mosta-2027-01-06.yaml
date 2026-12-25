@@ -1,0 +1,19 @@
+# week-import
+# Строка 14 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Крещение у средневекового моста"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "09:30"
+city: "Калопанайотис"
+venue: "средневековый мост"
+summary: "В горной деревне воду освятят прямо у старого каменного моста. В 10:30 начнётся праздник с колбасками."
+end_time: "10:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=32"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 48 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Прогулка с альбомом по Лофу"
+status: published
+type: tour
+priority: 2
+date: "2027-01-05"
+time: "15:30"
+city: "Лофу"
+venue: "сбор у школы"
+summary: "С художницей Стефани Георгиу участники будут зарисовывать каменные дома и улочки деревни."
+end_time: "17:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=31"
+tags: [christmas, christmas-other]

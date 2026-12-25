@@ -1,0 +1,17 @@
+# week-import
+# Строка 62 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Два вида кипрского рождественского печенья"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-06"
+time: "11:30"
+city: "Статос – Агиос Фотиос"
+summary: "Участники испекут курабьедес в сахарной пудре и медовые меломакарона."
+end_time: "13:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=23"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=23"
+tags: [christmas, christmas-other]

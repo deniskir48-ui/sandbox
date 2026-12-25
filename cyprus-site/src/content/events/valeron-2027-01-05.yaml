@@ -1,0 +1,17 @@
+# week-import
+# Строка 134 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+# Замечание редактора: Время начала выступления уточнить при бронировании.
+title: "Valeron"
+status: published
+type: concert
+priority: 3
+date: "2027-01-05"
+time: "19:00"
+city: "Никосия"
+venue: "Café Mercedes"
+summary: "Живое выступление Valeron в центре Никосии."
+ticket_url: "https://cyprusnow.app/event/valeron-in-nicosia-2027-01-05"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/valeron-in-nicosia-2027-01-05"

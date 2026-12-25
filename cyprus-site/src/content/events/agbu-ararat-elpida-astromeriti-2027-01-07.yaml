@@ -1,0 +1,16 @@
+# week-import
+# Строка 237 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "AGBU Ararat — «Элпида Астромерити»"
+status: published
+type: sport
+priority: 4
+date: "2027-01-07"
+time: "20:00"
+city: "Агландзия"
+venue: "Мелконян"
+summary: "Вечерняя игра чемпионата по футзалу."
+ticket_url: "https://cypruseventsmap.com/events/agbu-ararat-vs-elpida-astromeriti-futsal-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/agbu-ararat-vs-elpida-astromeriti-futsal-league/"

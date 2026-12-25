@@ -1,0 +1,18 @@
+# week-import
+# Строка 60 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+# Замечание редактора: Зарегистрироваться до начала занятия.
+title: "Лефкарский тавас"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-06"
+time: "11:00"
+city: "Пано Лефкара"
+summary: "Гости научатся готовить фирменное блюдо Лефкары в глиняной посуде."
+sessions: "11:00–13:00 и 15:00–17:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 116 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Точные интервалы не указаны.
+title: "Искусственный снег и Санта"
+status: published
+type: festival
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Статос – Агиос Фотиос"
+summary: "Детей ждут фотографии с Сантой, подарки и снежное шоу на открытом воздухе."
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+tags: [christmas, christmas-other]

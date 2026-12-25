@@ -1,0 +1,19 @@
+# week-import
+# Строка 83 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · festivland.com
+# Замечание редактора: Уточнить стоимость выбранного занятия и вечернего входа.
+title: "Salsa District"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-09"
+time: "16:00"
+city: "Лимассол"
+venue: "Sentimiento Hall"
+summary: "С 16:00 до 19:20 три мастер-класса по сальсе, в 21:30 начнётся вечеринка."
+sessions: "16:00 и 21:30"
+price: "от €10"
+ticket_url: "https://festivland.com/events/salsadistrict"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://festivland.com/events/salsadistrict"

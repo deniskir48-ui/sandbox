@@ -1,0 +1,17 @@
+# week-import
+# Строка 184 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Из трав в чайную чашку"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-04"
+end_date: "2027-01-05"
+city: "Фикарду"
+summary: "Дети разберут сушёные травы и соберут собственный пакетик для заваривания."
+hours: "11:00 и 14:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+tags: [christmas, christmas-other]

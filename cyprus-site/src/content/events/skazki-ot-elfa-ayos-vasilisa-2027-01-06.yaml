@@ -1,0 +1,19 @@
+# week-import
+# Строка 223 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Сказки от эльфа Айос Василиса"
+status: published
+type: kids
+priority: 4
+date: "2027-01-06"
+time: "11:00"
+city: "Киперунда"
+venue: "площадь"
+summary: "Марина Константину проведёт праздничные чтения в мастерской эльфов."
+end_time: "14:00"
+language: "греческий"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=62"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=62"
+tags: [christmas, christmas-other]

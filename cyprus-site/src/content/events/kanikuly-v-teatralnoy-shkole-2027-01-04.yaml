@@ -1,0 +1,20 @@
+# week-import
+# Строка 92 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Ouralion 3. На 6 января занятий нет.
+title: "Каникулы в театральной школе"
+status: published
+type: kids
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-08"
+city: "Лимассол"
+venue: "Limassol Theatre Arts School"
+summary: "Программа с творческими заданиями и праздничными занятиями. Можно записаться на один день."
+open_days: ["2027-01-04", "2027-01-05", "2027-01-07", "2027-01-08"]
+sessions: "4–5, 7–8 января, 08:30–14:30"
+ticket_url: "https://cypruseventsmap.com/events/christmas-school-at-limassol-theatre-arts-school/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/christmas-school-at-limassol-theatre-arts-school/"
+tags: [christmas, christmas-other]

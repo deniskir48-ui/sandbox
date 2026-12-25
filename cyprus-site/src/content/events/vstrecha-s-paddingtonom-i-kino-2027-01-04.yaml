@@ -1,0 +1,20 @@
+# week-import
+# Строка 24 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · paradoxmuseumlimassol.com
+# Замечание редактора: Кино с посещением музея стоит дополнительно €4 к входному билету.
+title: "Встреча с Паддингтоном и кино"
+status: published
+type: theatre
+priority: 1
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Лимассол"
+venue: "Paradox Museum, марина"
+summary: "В музее можно встретить медвежонка. Фильмы показывают каждый день в 13:30 и 16:30."
+hours: "11:00–17:00"
+price: "билет в музей; кино €6, вместе с музеем +€4"
+ticket_url: "https://www.paradoxmuseumlimassol.com/paddington-christmas-event-at-paradox-museum-limassol/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.paradoxmuseumlimassol.com/paddington-christmas-event-at-paradox-museum-limassol/"
+tags: [christmas, christmas-other]

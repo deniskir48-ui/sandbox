@@ -1,0 +1,16 @@
+# week-import
+# Строка 74 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · cfa.com.cy
+title: "«Анортосис» — «Неа Саламина»"
+status: published
+type: sport
+priority: 3
+date: "2027-01-08"
+time: "19:00"
+city: "Ларнака"
+venue: "стадион Антонис Пападопулос"
+summary: "Дерби двух клубов из Фамагусты пройдёт в Ларнаке."
+ticket_url: "https://cfa.com.cy/Gr/news/54171"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cfa.com.cy/Gr/news/54171"

@@ -1,0 +1,16 @@
+# week-import
+# Строка 241 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Открытая сцена 2027"
+status: published
+type: talk
+priority: 4
+date: "2027-01-08"
+time: "19:00"
+city: "Никосия"
+venue: "Ktirion 53"
+summary: "Первая встреча проекта для артистов, которые ищут соавторов и хотят попробовать новые сценические форматы."
+ticket_url: "https://cyprusnow.app/event/%CE%B1%CE%BD%CE%BF%CE%B9%CF%87%CF%84%CE%AE-%CF%83%CE%BA%CE%B7%CE%BD%CE%AE-2027-2027-01-08"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B1%CE%BD%CE%BF%CE%B9%CF%87%CF%84%CE%AE-%CF%83%CE%BA%CE%B7%CE%BD%CE%AE-2027-2027-01-08"

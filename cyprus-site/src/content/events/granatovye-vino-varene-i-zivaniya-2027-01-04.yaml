@@ -1,0 +1,19 @@
+# week-import
+# Строка 31 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Гранатовые вино, варенье и зивания"
+status: published
+type: tour
+priority: 2
+date: "2027-01-04"
+time: "15:30"
+city: "Лофу"
+venue: "Agrovino, Stavrou 3"
+summary: "Димитрис Виоларис проведёт экскурсию по Agrovino и дегустацию местных продуктов из граната."
+end_time: "16:30"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/Lofou_Christmas_Village_2026-2027_EN.pdf#page=30"
+tags: [christmas, christmas-other]

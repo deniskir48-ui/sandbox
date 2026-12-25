@@ -1,0 +1,17 @@
+# week-import
+# Строка 72 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Slavic Xmas Party"
+status: published
+type: party
+priority: 2
+date: "2027-01-06"
+time: "22:00"
+city: "Лимассол"
+venue: "TZAR"
+summary: "DJ Sasha First сыграет хиты от девяностых до сегодняшнего дня."
+ticket_url: "https://cyprusnow.app/event/slavic-xmas-party-with-dj-sasha-first-2027-01-06"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/slavic-xmas-party-with-dj-sasha-first-2027-01-06"
+tags: [christmas, christmas-other]

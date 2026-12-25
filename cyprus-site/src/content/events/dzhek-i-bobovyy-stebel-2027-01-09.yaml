@@ -1,0 +1,19 @@
+# week-import
+# Строка 81 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Джек и бобовый стебель»"
+status: published
+type: kids
+priority: 2
+date: "2027-01-09"
+end_date: "2027-01-10"
+city: "Ларнака"
+venue: "Муниципальный театр им. Ликургоса"
+summary: "Спектакль о мальчике, который променял корову на волшебные бобы. Два показа в каждый из выходных."
+hours: "11:00 и 15:00"
+price: "от €16"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/jack-and-the-beanstalk-children-s-theatre-show-across-cyprus-2026-11-14-2027-01-09"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/jack-and-the-beanstalk-children-s-theatre-show-across-cyprus-2026-11-14-2027-01-09"

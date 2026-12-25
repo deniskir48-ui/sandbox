@@ -1,0 +1,19 @@
+# week-import
+# Строка 252 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · lima.events
+title: "Василопита, кофе и музей"
+status: published
+type: talk
+priority: 4
+date: "2027-01-09"
+time: "10:00"
+city: "Никосия"
+venue: "музей Левентиса и Giagia Victoria"
+summary: "В 10:00 можно присоединиться к осмотру выставки монет. В 11:15 участники разрежут новогодний пирог в кафе."
+sessions: "10:00 и 11:15"
+language: "греческий"
+ticket_url: "https://lima.events/en/events/5825"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lima.events/en/events/5825"
+tags: [christmas, christmas-other]

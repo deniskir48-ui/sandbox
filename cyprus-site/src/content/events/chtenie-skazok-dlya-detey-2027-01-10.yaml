@@ -1,0 +1,18 @@
+# week-import
+# Строка 265 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Чтение сказок для детей"
+status: published
+type: kids
+priority: 4
+date: "2027-01-10"
+time: "11:00"
+city: "Никосия"
+venue: "Театр Эна"
+summary: "Гости театра читают детям вслух и знакомят их с героями сказок."
+price: "Бесплатно"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CF%80%CE%B1%CE%B9%CE%B4%CE%B9%CE%AC-%CE%B5%CE%BB%CE%AC%CF%84%CE%B5-%CE%BD%CE%B1-%CE%B4%CE%B9%CE%B1%CE%B2%CE%AC%CF%83%CE%BF%CF%85%CE%BC%CE%B5-%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CF%8D%CE%B8%CE%B9%CE%B1-2027-01-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%80%CE%B1%CE%B9%CE%B4%CE%B9%CE%AC-%CE%B5%CE%BB%CE%AC%CF%84%CE%B5-%CE%BD%CE%B1-%CE%B4%CE%B9%CE%B1%CE%B2%CE%AC%CF%83%CE%BF%CF%85%CE%BC%CE%B5-%CF%80%CE%B1%CF%81%CE%B1%CE%BC%CF%8D%CE%B8%CE%B9%CE%B1-2027-01-10"

@@ -1,0 +1,17 @@
+# week-import
+# Строка 110 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Хор Кипрского университета"
+status: published
+type: concert
+priority: 3
+date: "2027-01-04"
+time: "18:00"
+city: "Какопетрия"
+summary: "Праздничную программу исполнит хор университетского музыкального клуба."
+end_time: "19:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=29"
+tags: [christmas, christmas-other]

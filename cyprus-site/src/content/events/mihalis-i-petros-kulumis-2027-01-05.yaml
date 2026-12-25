@@ -1,0 +1,17 @@
+# week-import
+# Строка 136 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Михалис и Петрос Кулумис"
+status: published
+type: concert
+priority: 3
+date: "2027-01-05"
+time: "20:00"
+city: "Никосия"
+venue: "Raw Cultural Canteen"
+summary: "Совместный концерт двух кипрских музыкантов."
+price: "€10"
+ticket_url: "https://cypruseventsmap.com/events/michalis-petros-kouloumis/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/michalis-petros-kouloumis/"

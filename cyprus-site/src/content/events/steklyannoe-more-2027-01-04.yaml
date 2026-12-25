@@ -1,0 +1,20 @@
+# week-import
+# Строка 113 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Стеклянное море»"
+status: published
+type: cinema
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Никосия"
+venue: "Pantheon Cinema"
+summary: "Греческий неонуар Алексиса Алексиу о вдове, которая приезжает на отдых в несезон."
+open_days: ["2027-01-04", "2027-01-06"]
+sessions: "4, 6 января, 20:30"
+price: "от €7"
+language: "греческий, английские субтитры"
+ticket_url: "https://cyprusnow.app/event/%CE%B8%CE%AC%CE%BB%CE%B1%CF%83%CF%83%CE%B1-%CE%B1%CF%80%CF%8C-%CE%B3%CF%85%CE%B1%CE%BB%CE%AF-2027-01-04"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CE%B8%CE%AC%CE%BB%CE%B1%CF%83%CF%83%CE%B1-%CE%B1%CF%80%CF%8C-%CE%B3%CF%85%CE%B1%CE%BB%CE%AF-2027-01-04"

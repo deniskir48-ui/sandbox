@@ -1,0 +1,18 @@
+# week-import
+# Строка 8 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · feverup.com
+# Замечание редактора: 60 минут. В 20:30 в этом же зале другая программа.
+title: "Candlelight. Coldplay и Imagine Dragons"
+status: published
+type: concert
+priority: 1
+date: "2027-01-08"
+time: "18:00"
+city: "Лимассол"
+venue: "The GrandResort"
+summary: "Струнные версии хитов двух групп в зале при свечах."
+price: "от €23"
+ticket_url: "https://feverup.com/m/765338"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://feverup.com/m/765338"

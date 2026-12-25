@@ -1,0 +1,17 @@
+# week-import
+# Строка 169 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Леонидас Балафас в Пернере"
+status: published
+type: concert
+priority: 3
+date: "2027-01-09"
+time: "22:00"
+city: "Паралимни"
+venue: "Koursaros, Perneras 98"
+summary: "Концерт с группой в рок-баре на востоке острова. Прозвучат старые и новые песни."
+language: "греческий"
+ticket_url: "https://cypruseventsmap.com/events/leonidas-mpalafas-koursaros/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/leonidas-mpalafas-koursaros/"

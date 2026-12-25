@@ -1,0 +1,15 @@
+# week-import
+# Строка 218 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Letloose"
+status: published
+type: concert
+priority: 4
+date: "2027-01-05"
+city: "Лимассол"
+venue: "Sousami"
+summary: "Совместный диджей-сет Rillflyninja и DJ Tei."
+ticket_url: "https://cyprusnow.app/event/letloose-w-rillflyninja-x-dj-tei-2027-01-04"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/letloose-w-rillflyninja-x-dj-tei-2027-01-04"

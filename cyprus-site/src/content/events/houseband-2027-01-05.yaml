@@ -1,0 +1,16 @@
+# week-import
+# Строка 217 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Houseband"
+status: published
+type: concert
+priority: 4
+date: "2027-01-05"
+time: "23:00"
+city: "Лимассол"
+venue: "Kiklos Mousiki, Irinis 90"
+summary: "Позднее выступление постоянной группы клуба."
+ticket_url: "https://cypruseventsmap.com/events/houseband/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/houseband/"

@@ -1,0 +1,18 @@
+# week-import
+# Строка 86 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "SAMSARA"
+status: published
+type: concert
+priority: 2
+date: "2027-01-09"
+time: "22:00"
+city: "Лимассол"
+venue: "TZAR"
+summary: "Румынская исполнительница впервые выступит на Кипре. В программе афро-хаус с арабскими мелодиями."
+end_time: "02:00"
+price: "от €45"
+ticket_url: "https://cyprusnow.app/event/samsara-afro-house-night-in-limassol-2027-01-09"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/samsara-afro-house-night-in-limassol-2027-01-09"

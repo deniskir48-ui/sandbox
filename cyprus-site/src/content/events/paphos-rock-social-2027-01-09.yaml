@@ -1,0 +1,18 @@
+# week-import
+# Строка 84 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Формат музыкальной встречи, выступление группы не заявлено.
+title: "Paphos Rock Social"
+status: published
+type: talk
+priority: 2
+date: "2027-01-09"
+time: "18:30"
+city: "Пафос"
+venue: "Groovy Garden Cafe Bar"
+summary: "Вечер знакомств под гранж, альтернативу и хард-рок начала 90-х в старом городе."
+price: "Вход свободный"
+ticket_url: "https://cypruseventsmap.com/events/paphos-rock-social-the-best-of-early-90s-rock/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/paphos-rock-social-the-best-of-early-90s-rock/"

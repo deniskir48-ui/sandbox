@@ -1,0 +1,19 @@
+# week-import
+# Строка 119 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: 99 514035
+title: "Как готовят горячее вино"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-06"
+time: "11:00"
+city: "Агрос"
+venue: "церковный зал"
+summary: "Николас Христофи познакомит с приготовлением зимнего напитка."
+sessions: "11:00–13:00 и 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 65 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Рождественский рынок в Ларнаке"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "17:00"
+city: "Ларнака"
+venue: "площадь Зухури"
+summary: "Вечерняя ярмарка в старом городе с уличной едой, сладостями и лавками мастеров."
+end_time: "20:30"
+price: "Вход свободный"
+ticket_url: "https://cyprusnow.app/event/larnaca-christmas-market-2026-2027-01-06"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/larnaca-christmas-market-2026-2027-01-06"
+tags: [christmas, christmas-other]

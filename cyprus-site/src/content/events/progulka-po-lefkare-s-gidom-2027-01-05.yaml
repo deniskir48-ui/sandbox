@@ -1,0 +1,18 @@
+# week-import
+# Строка 42 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+# Замечание редактора: Уточнить место встречи и язык.
+title: "Прогулка по Лефкаре с гидом"
+status: published
+type: tour
+priority: 2
+date: "2027-01-05"
+time: "10:00"
+city: "Пано Лефкара"
+summary: "Йоргос Милтиадус проведёт по главным достопримечательностям деревни."
+end_time: "11:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

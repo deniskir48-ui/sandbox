@@ -1,0 +1,17 @@
+# week-import
+# Строка 266 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Ученики Performing Art"
+status: published
+type: concert
+priority: 4
+date: "2027-01-10"
+time: "19:30"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Воспитанники школы Фани Иоанну выступят на клубной сцене."
+price: "€15"
+ticket_url: "https://cyprusnow.app/event/students-live-performance-by-performing-art-in-larnaca-2027-01-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/students-live-performance-by-performing-art-in-larnaca-2027-01-10"

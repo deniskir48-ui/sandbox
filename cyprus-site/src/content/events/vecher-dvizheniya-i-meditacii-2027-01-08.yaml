@@ -1,0 +1,19 @@
+# week-import
+# Строка 240 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+# Замечание редактора: Бронировать заранее.
+title: "Вечер движения и медитации"
+status: published
+type: workshop
+priority: 4
+date: "2027-01-08"
+time: "18:30"
+city: "Никосия"
+venue: "Yogi Turtle"
+summary: "Одно из четырёх занятий с дыхательными практиками и движением под музыку."
+end_time: "20:00"
+price: "€25"
+ticket_url: "https://cypruseventsmap.com/events/healing-workshop-four-sessions/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/healing-workshop-four-sessions/"

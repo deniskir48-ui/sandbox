@@ -1,0 +1,19 @@
+# week-import
+# Строка 125 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Сведено сюда: строки 178
+title: "Ксеротигана к Крещению"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-05"
+time: "11:00"
+city: "Агрос"
+venue: "площадь Каурас"
+summary: "Женское общество Агроса жарит крещенские лепёшки ксеротигана и показывает, как их делают."
+sessions: "11:00–13:00 и 15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/AGROS-WORKSHOPS-2026-UPDATES_compressed.pdf#page=6"
+tags: [christmas, christmas-other]

@@ -1,0 +1,17 @@
+# week-import
+# Строка 176 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · myticketcy.com
+title: "Nada"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-10"
+time: "20:00"
+city: "Никосия"
+venue: "Egomio, Энгоми"
+summary: "Танцевальный спектакль о двух значениях слова nada — «надежда» по-сербски и «ничто» по-испански."
+price: "€10–12"
+ticket_url: "https://www.myticketcy.com/product/nada-jan-10/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.myticketcy.com/product/nada-jan-10/"

@@ -1,0 +1,19 @@
+# week-import
+# Строка 45 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · shop.georgesalain.com
+# Замечание редактора: Название по программе кондитерской. Gâteau Saint Sylvestre был 29 декабря.
+title: "Французский пирог к Богоявлению"
+status: published
+type: workshop
+priority: 2
+date: "2027-01-05"
+time: "14:00"
+city: "Пафос"
+venue: "Georges Alain, двор Ибрагим-хана"
+summary: "Взрослые испекут Galette des Rois в кондитерской старого Пафоса."
+price: "€60"
+ticket_url: "https://shop.georgesalain.com/service-page/christmas-workshops"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://shop.georgesalain.com/service-page/christmas-workshops"
+tags: [christmas, christmas-other]

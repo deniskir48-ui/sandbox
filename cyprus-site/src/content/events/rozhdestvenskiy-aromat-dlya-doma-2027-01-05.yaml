@@ -1,0 +1,17 @@
+# week-import
+# Строка 129 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Рождественский аромат для дома"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-05"
+time: "16:30"
+city: "Какопетрия"
+summary: "Дети и взрослые создадут собственную ароматическую композицию."
+end_time: "18:30"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=30"
+tags: [christmas, christmas-other]

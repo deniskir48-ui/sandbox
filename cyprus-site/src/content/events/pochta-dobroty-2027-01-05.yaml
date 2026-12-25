@@ -1,0 +1,17 @@
+# week-import
+# Строка 203 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Почта доброты"
+status: published
+type: kids
+priority: 4
+date: "2027-01-05"
+end_date: "2027-01-06"
+city: "Статос – Агиос Фотиос"
+summary: "Творческая площадка университета Неаполис для детей и родителей."
+hours: "12:00–18:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/statos-christmas-villages-2026-2027_en.pdf#page=22"
+tags: [christmas, christmas-other]

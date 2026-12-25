@@ -1,0 +1,18 @@
+# week-import
+# Строка 94 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Фильмы и язык сеансов уточнить на месте.
+title: "Рождественский кинотеатр"
+status: published
+type: cinema
+priority: 3
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Киперунда"
+summary: "В течение дня в деревне проходят праздничные показы."
+hours: "10:30–19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+tags: [christmas, christmas-other]

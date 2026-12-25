@@ -1,0 +1,18 @@
+# week-import
+# Строка 33 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · events.visitfamagusta.com.cy
+title: "Песочная анимация и танец"
+status: published
+type: theatre
+priority: 2
+date: "2027-01-04"
+time: "17:30"
+city: "Деринья"
+venue: "Christmas Strawberry Land"
+summary: "Светлана Гончаренко и Эви Маноли соединят живые рисунки на песке с хореографией."
+end_time: "18:30"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=40"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=40"
+tags: [christmas, christmas-other]

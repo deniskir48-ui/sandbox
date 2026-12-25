@@ -1,0 +1,18 @@
+# week-import
+# Строка 67 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+title: "Василопита и танцы на закрытии Лефкары"
+status: published
+type: festival
+priority: 2
+date: "2027-01-06"
+time: "17:00"
+city: "Пано Лефкара"
+venue: "двор начальной школы"
+summary: "Выступят Divina Voices и муниципальные танцевальные группы. После разрезания пирога за пульт встанет DJ George."
+end_time: "19:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

@@ -1,0 +1,16 @@
+# week-import
+# Строка 73 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "АПОЭЛ — «Омония» в зале"
+status: published
+type: sport
+priority: 3
+date: "2027-01-07"
+time: "19:30"
+city: "Никосия"
+venue: "зал Lefkotheo"
+summary: "Никосийское дерби в чемпионате Кипра по футзалу."
+ticket_url: "https://cypruseventsmap.com/events/apoel-vs-omonia-futsal-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/apoel-vs-omonia-futsal-league/"

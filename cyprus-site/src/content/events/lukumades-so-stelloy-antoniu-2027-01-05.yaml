@@ -1,0 +1,17 @@
+# week-import
+# Строка 123 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · lefkara.travel
+title: "Лукумадес со Стеллой Антониу"
+status: published
+type: workshop
+priority: 3
+date: "2027-01-05"
+time: "11:00"
+city: "Пано Лефкара"
+summary: "Участники попробуют приготовить пончики с мёдом."
+end_time: "13:00"
+ticket_url: "https://lefkara.travel/events/lefkara-christmas-village"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://lefkara.travel/events/lefkara-christmas-village"
+tags: [christmas, christmas-other]

@@ -1,0 +1,19 @@
+# week-import
+# Строка 163 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "«Тысяча рук»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-09"
+end_date: "2027-01-10"
+city: "Никосия"
+venue: "THOC, Новая сцена"
+summary: "Драма Стеллы Воскариду о судьбе греческого скульптора. В субботу начало в 20:00, в воскресенье в 18:00."
+sessions: "9 января, 20:00; 10 января, 18:00"
+price: "€15 / €6"
+language: "греческий"
+ticket_url: "https://cyprusnow.app/event/%CF%87%CE%AF%CE%BB%CE%B9%CE%B1-%CF%87%CE%AD%CF%81%CE%B9%CE%B1-%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CE%AE-%CF%80%CE%B1%CF%81%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7-2026-2026-12-12-2027-01-09"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/%CF%87%CE%AF%CE%BB%CE%B9%CE%B1-%CF%87%CE%AD%CF%81%CE%B9%CE%B1-%CE%B8%CE%B5%CE%B1%CF%84%CF%81%CE%B9%CE%BA%CE%AE-%CF%80%CE%B1%CF%81%CE%AC%CF%83%CF%84%CE%B1%CF%83%CE%B7-2026-2026-12-12-2027-01-09"

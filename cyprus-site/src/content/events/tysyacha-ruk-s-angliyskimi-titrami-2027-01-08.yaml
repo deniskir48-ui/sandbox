@@ -1,0 +1,19 @@
+# week-import
+# Строка 77 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · rialto.interticket.com
+# Замечание редактора: 80 минут. На выходных спектакль идёт в Никосии.
+title: "«Тысяча рук» с английскими титрами"
+status: published
+type: theatre
+priority: 2
+date: "2027-01-08"
+time: "20:30"
+city: "Лимассол"
+venue: "Rialto"
+summary: "Спектакль о скульпторе Яннулисе Халепасе, его болезни и возвращении к работе."
+price: "€15 / €6"
+language: "греческий, английские субтитры"
+ticket_url: "https://rialto.interticket.com/program/khilia-kheria-stella-voskaridjou-3543"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://rialto.interticket.com/program/khilia-kheria-stella-voskaridjou-3543"

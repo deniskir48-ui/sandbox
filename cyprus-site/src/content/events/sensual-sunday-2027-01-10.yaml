@@ -1,0 +1,17 @@
+# week-import
+# Строка 175 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cyprusnow.app
+title: "Sensual Sunday"
+status: published
+type: party
+priority: 3
+date: "2027-01-10"
+time: "19:30"
+city: "Никосия"
+venue: "Bailemos, Строволос"
+summary: "Воскресная вечеринка в школе латиноамериканских танцев."
+price: "€10"
+ticket_url: "https://cyprusnow.app/event/sensual-sunday-latin-party-2027-01-10"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cyprusnow.app/event/sensual-sunday-latin-party-2027-01-10"

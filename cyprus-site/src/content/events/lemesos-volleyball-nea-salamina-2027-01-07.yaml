@@ -1,0 +1,16 @@
+# week-import
+# Строка 238 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Афиша · cypruseventsmap.com
+title: "Lemesos Volleyball — «Неа Саламина»"
+status: published
+type: sport
+priority: 4
+date: "2027-01-07"
+time: "20:00"
+city: "Лимассол"
+venue: "лицей Полемидии"
+summary: "Женская волейбольная лига. Домашняя игра команды из Лимассола."
+ticket_url: "https://cypruseventsmap.com/events/volleyball-lemesos-volleyball-vs-nea-salamis-women-s-league/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cypruseventsmap.com/events/volleyball-lemesos-volleyball-vs-nea-salamis-women-s-league/"

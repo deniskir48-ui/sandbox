@@ -1,0 +1,16 @@
+# week-import
+# Строка 112 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · cfa.com.cy
+title: "«Арис» — Krasava ENY"
+status: published
+type: sport
+priority: 3
+date: "2027-01-04"
+time: "19:00"
+city: "Лимассол"
+venue: "Alphamega Stadium"
+summary: "Заключительная встреча 16-го тура чемпионата Кипра."
+ticket_url: "https://www.cfa.com.cy/Gr/news/53760"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cfa.com.cy/Gr/news/53760"

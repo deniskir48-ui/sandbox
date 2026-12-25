@@ -1,0 +1,21 @@
+# week-import
+# Строка 12 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · cyherbia.com
+# Замечание редактора: Мастерские по мылу и бомбочкам для ванны оплачиваются отдельно.
+title: "Охота на калликанцаров в CyHerbia"
+status: published
+type: festival
+priority: 1
+date: "2027-01-06"
+time: "09:00"
+city: "Авгору"
+venue: "CyHerbia"
+summary: "В ботаническом парке ищут кипрских рождественских чертят и решают загадки в лабиринте. Будут сказки и встреча с Сантой. Мастерские мыла и бомбочек для ванны оплачиваются отдельно."
+end_time: "17:00"
+price: "€8 взрослым, €6 детям 5–12"
+language: "греческий, английский"
+ticket_url: "https://www.cyherbia.com/events/epiphany-event/"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.cyherbia.com/events/epiphany-event/"
+tags: [christmas, christmas-other]

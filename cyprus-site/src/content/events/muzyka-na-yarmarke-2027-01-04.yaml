@@ -1,0 +1,17 @@
+# week-import
+# Строка 191 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Музыка на ярмарке"
+status: published
+type: concert
+priority: 4
+date: "2027-01-04"
+end_date: "2027-01-05"
+city: "Фикарду"
+summary: "Диджей играет в деревне после дневных мастерских."
+hours: "15:00–17:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/fikardou_en.pdf#page=28"
+tags: [christmas, christmas-other]

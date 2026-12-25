@@ -132,12 +132,15 @@ def schedule(when, monday):
 
 
 def language_of(who):
-    """«Взрослые · русский» → «русский»; «греч., англ. субтитры» → «греческий, английские субтитры»."""
-    lang = who.rpartition(" · ")[2]
+    """«Взрослые · русский» → «русский»; «греч., англ. субтитры» → «греческий, английские субтитры».
+    С 04.01.2027 язык пишут с большой буквы, кодами и в любом месте: «Русский · 6+», «Семьям · GR», «GR · титры EN, TR»."""
+    who = re.sub(r"\bGR\b", "греч", re.sub(r"\bEN\b", "англ", re.sub(r"\bRU\b", "русск", who))).lower()
+    lang = " · ".join(p for p in who.split(" · ") if any(k in p for k, _ in LANGS))
     if re.search(r"уточн|не указан|несуществ|у организатора", lang, re.I):
         return None
-    if "субтитр" in lang:
-        main, _, sub = lang.partition(",")
+    m = re.search(r"субтитр|титры", lang)
+    if m:
+        main, _, sub = lang.partition(" · титры") if " · титры" in lang else lang.partition(",")
         names = [n for k, n in LANGS if k in main]
         return f"{', '.join(names)}, английские субтитры" if names and "англ" in sub else None
     names = [n for k, n in LANGS if k in lang]
@@ -200,6 +203,7 @@ def main():
             continue
         pr, when, place, title, what, check, note = (v[k] for k in ("pr", "when", "place", "title", "what", "check", "note"))
         fix = dict(sets.get(n, {}))
+        kind_fix = fix.pop("kind", None)  # вид рождественского события (christmas-other…), если правила по словам ошиблись
         when = fix.pop("when", when)  # даты и часы по программе организатора, если таблица ошиблась (в формате колонки «Когда»)
         sched = schedule(when, monday)
         if not sched:
@@ -219,6 +223,7 @@ def main():
             e["time"] = e["time"] if fix.get("time") else None  # у долгих событий время — в часах/сеансах
         christmas = title in xmas_titles
         kind, etype = xmas.kind_of(e["title"], what) if christmas else (None, type_of(e["title"], what))
+        kind = kind_fix or kind
         slug_type = e["type"] or etype  # адрес файла — по прежнему правилу, чтобы не плодить дубли при повторном импорте
         if not christmas and etype != "kids":
             etype = best_type(e["title"], what, v.get("ttype"))

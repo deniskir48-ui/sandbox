@@ -1,0 +1,17 @@
+# week-import
+# Строка 141 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+title: "Прогулка с упражнениями"
+status: published
+type: tour
+priority: 3
+date: "2027-01-06"
+time: "11:00"
+city: "Какопетрия"
+summary: "Занятие на природе с остановками для упражнений. Открыто для всех возрастов."
+end_time: "13:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=31"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kakopetria-programme.pdf#page=31"
+tags: [christmas, christmas-other]

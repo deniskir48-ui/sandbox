@@ -1427,7 +1427,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="${AFISHA.path}">Вся афиша →</a></div>
       <ul class="hpicks" id="hp">${picks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${AFISHA.path}${e.id.slice(2)}/">
+        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e) ?? AFISHA.path}">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(AFISHA.typeOf(e, false))}</span>
           <b>${esc(e.display_title ?? e.title)}</b>
           <span class="w">${esc(dateShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(e.city)}</span>

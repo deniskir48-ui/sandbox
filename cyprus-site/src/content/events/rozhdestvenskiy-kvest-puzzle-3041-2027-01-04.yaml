@@ -1,0 +1,18 @@
+# week-import
+# Строка 21 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Уточнить свободные сеансы и возраст.
+title: "Рождественский квест Puzzle 3041"
+status: published
+type: kids
+priority: 2
+date: "2027-01-04"
+end_date: "2027-01-06"
+city: "Киперунда"
+summary: "Тематическая комната с головоломками открыта три последних дня сезона."
+hours: "10:30–19:00"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/11/kyperounta-christmas-village-2026-2027.pdf#page=58"
+tags: [christmas, christmas-other]

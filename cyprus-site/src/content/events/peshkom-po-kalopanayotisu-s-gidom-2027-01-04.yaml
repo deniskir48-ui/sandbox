@@ -1,0 +1,20 @@
+# week-import
+# Строка 28 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · visitcyprus.com
+# Замечание редактора: Запись минимум за два дня, 96 516517.
+title: "Пешком по Калопанайотису с гидом"
+status: published
+type: tour
+priority: 2
+date: "2027-01-04"
+time: "12:30"
+city: "Калопанайотис"
+venue: "площадь Христодулидиса"
+summary: "Знакомство с горной деревней на прогулке от центральной площади."
+end_time: "14:00"
+price: "Бесплатно"
+ticket_url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=30"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://www.visitcyprus.com/wp-content/uploads/2026/12/ENG_Kalopanag_Christmas_Programme_2026_2027.pdf#page=30"
+tags: [christmas, christmas-other]

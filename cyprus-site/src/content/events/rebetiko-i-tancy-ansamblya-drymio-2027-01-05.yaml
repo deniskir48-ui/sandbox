@@ -1,0 +1,19 @@
+# week-import
+# Строка 133 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · events.visitfamagusta.com.cy
+title: "Ребетико и танцы ансамбля Drymio"
+status: published
+type: concert
+priority: 3
+date: "2027-01-05"
+time: "19:00"
+city: "Деринья"
+venue: "Christmas Strawberry Land"
+summary: "Ансамбль исполнит греческие городские песни. К музыкантам присоединятся танцоры из Дериньи."
+end_time: "21:30"
+language: "греческий"
+ticket_url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=41"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://events.visitfamagusta.com.cy/wp-content/uploads/2026/11/Christmas-Strawberry-Land-English-Programme-2026-2027.pdf#page=41"
+tags: [christmas, christmas-other]

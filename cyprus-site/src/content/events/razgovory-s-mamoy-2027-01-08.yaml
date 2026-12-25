@@ -1,0 +1,21 @@
+# week-import
+# Строка 157 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+# Замечание редактора: 8 января в 20:30, 10 января в 19:00. Льготные билеты в кассе.
+title: "«Разговоры с мамой»"
+status: published
+type: theatre
+priority: 3
+date: "2027-01-08"
+end_date: "2027-01-10"
+city: "Никосия"
+venue: "Χώρος Ο"
+summary: "Премьера театра «Дендро» о взрослом сыне, который приходит к матери с непростым разговором."
+open_days: ["2027-01-08", "2027-01-10"]
+sessions: "8 января, 20:30; 10 января, 19:00"
+price: "€20 / €18"
+language: "греческий"
+ticket_url: "https://soldout.com.cy/event/conversaciones-con-mama-2027/?lang=ru"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/event/conversaciones-con-mama-2027/?lang=ru"

@@ -1,0 +1,16 @@
+# week-import
+# Строка 85 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Программа · cfa.com.cy
+title: "АПОЭЛ — «Аполлон»"
+status: published
+type: sport
+priority: 2
+date: "2027-01-09"
+time: "19:00"
+city: "Никосия"
+venue: "GSP"
+summary: "Никосийский АПОЭЛ принимает команду из Лимассола в субботнем матче 17-го тура."
+ticket_url: "https://cfa.com.cy/Gr/news/54171"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://cfa.com.cy/Gr/news/54171"

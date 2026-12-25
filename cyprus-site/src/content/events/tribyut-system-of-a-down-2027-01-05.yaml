@@ -1,0 +1,17 @@
+# week-import
+# Строка 10 листа «Все события» таблицы «АФИША КИПРА  ·  4–10 ЯНВАРЯ 2027».
+# Проверка в таблице: 25.12 · Билеты · soldout.com.cy
+title: "Трибьют System of a Down"
+status: published
+type: concert
+priority: 2
+date: "2027-01-05"
+time: "22:00"
+city: "Ларнака"
+venue: "Savino Live"
+summary: "Группа The Powerhouse сыграет живой сет из песен System of a Down."
+price: "€20 / €25 на входе"
+ticket_url: "https://soldout.com.cy/event/the-powerhouse-plays-system-of-a-down-2027/?lang=ru"
+sources:
+  - title: "Источник из таблицы афиши"
+    url: "https://soldout.com.cy/event/the-powerhouse-plays-system-of-a-down-2027/?lang=ru"
