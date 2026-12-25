@@ -155,7 +155,8 @@ export const CSS = `${ART_CSS}
     /* «Ещё школы / прокаты»: строки высотой ~40px, чтобы пальцем попадать в нужную (WEB-129). */
     .more ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; } .more a { display: block; padding: 9px 0; color: var(--patina); text-underline-offset: 3px; }
     .detail[hidden] { display: none; }
-    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — серым «скоро». */
+    /* Главная Гида (DEC-W80): карточки разделов сеткой; готовые категории — ссылками с числом, остальные — одной строкой «Готовим». */
+    .gsoon { margin: 26px 0 0; color: var(--muted); max-width: 680px; } .gsoon b { color: var(--text); }
     .guide { max-width: 860px; }
     .guide ~ footer, .sch ~ footer { max-width: 860px; }
     .gcards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 26px; }
@@ -427,20 +428,23 @@ ${filterJs(false, pre)}
   const hubPage = (artifact) => {
     const href = (c) => (artifact ? live[c].art + NEWTAB : live[c].href);
     const ready = SECTIONS.filter((sec) => sec.categories.some((c) => live[c.slug]));
-    const soon = SECTIONS.filter((sec) => !sec.categories.some((c) => live[c.slug]));
+    // Чего ещё нет – одной строкой внизу, а не серыми строками, которые не нажимаются (DEC-W157).
+    // Коротко: шесть самых ходовых из 17, весь список – в src/data/taxonomy.ts. Готовый раздел отсюда пропадает сам.
+    const low = (x) => (/^Greek/.test(x) ? x : x.charAt(0).toLowerCase() + x.slice(1));
+    const soon = ['medical', 'sport', 'home-repair', 'cafes', 'boats', 'greek'].filter((c) => !live[c]).map((c) => low(EN ? CATS_EN[c] : SECTIONS.flatMap((x) => x.categories).find((x) => x.slug === c).title));
     return `
   <main class="idx guide">
     <h1>${t('Гид по Кипру', 'Cyprus guide')}</h1>
     <p class="lead">${t('Проверенные компании и сервисы Кипра: что они делают, сколько стоят и где находятся. У каждой карточки есть ссылки на официальные источники. Новые разделы появляются по мере проверки.', 'Verified companies and services in Cyprus: what they do, what they cost and where they are. Every card links to official sources. New sections are added as they are checked.')}</p>
-    <div class="gcards">${[...ready, ...soon].map((sec) => `
-      <section class="gcard${ready.includes(sec) ? ' on' : ''}">
+    <div class="gcards">${ready.map((sec) => `
+      <section class="gcard on">
         <h2>${esc(EN ? SECTIONS_EN[sec.slug] : sec.title)}</h2>
-        <ul>${[...sec.categories].sort((x, y) => !live[x.slug] - !live[y.slug]).map((c) => (live[c.slug] ? `
-          <li><a href="${href(c.slug)}"><b>${esc(EN ? CATS_EN[c.slug] : c.title)}</b><small>${esc(live[c.slug].label)} →</small></a></li>` : `
-          <li><span>${esc(EN ? CATS_EN[c.slug] : c.title)}<small>${t('скоро', 'soon')}</small></span></li>`)).join('')}
+        <ul>${sec.categories.filter((c) => live[c.slug]).map((c) => `
+          <li><a href="${href(c.slug)}"><b>${esc(EN ? CATS_EN[c.slug] : c.title)}</b><small>${esc(live[c.slug].label)} →</small></a></li>`).join('')}
         </ul>
       </section>`).join('')}
-    </div>
+    </div>${soon.length ? `
+    <p class="gsoon"><b>${t('Готовим:', 'Coming next:')}</b> ${esc(soon.join(', '))}.</p>` : ''}
   </main>`;
   };
   const hubUrl = `${SITE_URL}${HUB}`, sh = shell(HUB, false);

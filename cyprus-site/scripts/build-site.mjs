@@ -53,6 +53,7 @@ const KINDS = [
 ];
 const PLACES = JSON.parse(fs.readFileSync(path.resolve('src/data/map-places.json'), 'utf8'));
 import { trAfisha } from './i18n-afisha.mjs';
+import { FONT_FB } from './sections.mjs';
 const REG = JSON.parse(fs.readFileSync(path.resolve('src/data/regions.json'), 'utf8'));
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -393,7 +394,7 @@ const PROTO_CSS = `
       --night: #F3F5F4; --card: #FFFFFF; --card-hi: #E8EEEB; --line: #D4DDD9; --text: #13263B; --muted: #566675;
       --sky: #1B6E62; --sun: #A24F22; --warm: #A24F22; --ok: #1B6E62;
       --copper: #A24F22; --patina: #1B6E62;
-      --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif;
+      --display: "Fira Sans Extra Condensed", "Fira FB", "Onest", system-ui, sans-serif;
     }
     [data-kind="g-music"], [data-kind="christmas-villages"] { --c: #1F5FA3; } [data-kind="dating-singles"] { --c: #AD2E68; } [data-kind="dating-company"] { --c: #1B6E62; } [data-kind="g-stage"] { --c: #A8432A; } [data-kind="g-kids"] { --c: #AD2E68; }
     [data-kind="g-learn"], [data-kind="christmas-other"] { --c: #6345A8; } [data-kind="g-fest"], [data-kind="christmas-markets"] { --c: #8A5B00; }
@@ -541,7 +542,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700${proto ? '' : '&family=Unbounded:wght@600;700;800'}${proto ? '&family=Fira+Sans+Extra+Condensed:wght@600;700' : ''}&display=swap">
-  <style>
+  <style>${FONT_FB}
     /* Вечерний Кипр в декабре: ночное небо, гирлянда, голубой и оранжевый «Гида по Кипру». Сознательно одна тёмная тема.
        Раскладка: заголовок → строка фильтров → один список плиток; карточка события открывается поверх списка. */
     :root {
@@ -549,7 +550,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
       --night: #0a1120; --card: #111a2e; --card-hi: #16223b; --line: #22304d; --text: #eef3f9; --muted: #9fb0c8;
       --sky: #9fd5f2; --sun: #f26b21; --warm: #ffd38a; --ok: #7ee2b8;
       --gutter: max(16px, env(safe-area-inset-left, 0px));
-      --display: "Unbounded", "Onest", system-ui, sans-serif; --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Unbounded", "Onest", system-ui, sans-serif; --body: "Onest", "Onest FB", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     html { background: var(--night); }
     body { margin: 0; background: var(--night); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.5;
@@ -606,7 +607,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     @media (max-width: 479px) { .xbanner { padding: 10px 14px; } .xbanner small { display: none; } .xbanner .ic { width: 24px; height: 24px; } }
     .xbanner .go { margin-left: auto; color: var(--warm); font-size: 1.3rem; }
     .xbanner:hover { border-color: #3d5689; }
-    .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+    .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; }
     .fnav a { color: var(--sky); text-underline-offset: 3px; } .fnav span { color: var(--text); }
   
     /* Фильтры — как на больших афишах: поиск, лента дней на две недели, ряд видов кнопками, район и переключатели.
@@ -2011,11 +2012,20 @@ const oldDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FI
     fs.writeFileSync(f, h.replace(/<\/body>/, `<script src="/flamingo.js?v=${v}" defer></script>\n</body>`));
   }
 }
+// Строка фильтров под меню, когда список прокрутили (DEC-W157): страницы Гида, «Концерты» и «Новый год» – всюду, где есть кнопки фильтров и счётчик найденного.
+{
+  const v = createHash('sha1').update(fs.readFileSync(path.resolve('static/filters.js'))).digest('hex').slice(0, 8);
+  for (const p of pages.concat([...NOINDEX])) {
+    const f = path.join(SITE_DIR, p, 'index.html'); if (!fs.existsSync(f)) continue;
+    const h = fs.readFileSync(f, 'utf8');
+    if (h.includes('class="found"') && /class="chips/.test(h)) fs.writeFileSync(f, h.replace(/<\/body>/, `<script src="/filters.js?v=${v}" defer></script>\n</body>`));
+  }
+}
 const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
 // Дата меняется от содержания, а не от оформления: общий стиль стоит внутри каждой страницы, и правка одного шрифта «обновляла» 800 страниц (DEC-W155).
-const contentOf = (html) => html.replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/flamingo\.js[^>]*><\/script>\n?/, '')
+const contentOf = (html) => html.replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters)\.js[^>]*><\/script>\n?/g, '')
   .replace(/<p class="acts">[\s\S]*?<\/p>/g, '');  // кнопки «Билеты» и «Карта» повторяют строки фактов
 const newDates = {};
 for (const p of pages) {

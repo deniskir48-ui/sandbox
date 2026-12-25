@@ -127,10 +127,13 @@ export function buildNewYear({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, na
   if (today > '${NY_UNTIL}') document.getElementById('past').hidden = false;
   document.querySelectorAll('.next [data-until]').forEach(function (li) { if (today > li.dataset.until) li.hidden = true; });
   function w(n) { ${EN ? "return n === 1 ? 'option' : 'options';" : "var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'вариант' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'варианта' : 'вариантов';"} }
-  document.getElementById('kinds').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; cur = cur === b.dataset.v ? '' : b.dataset.v; var n = 0;
+  document.getElementById('kinds').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; cur = cur === b.dataset.v ? '' : b.dataset.v; history.replaceState(null, '', cur ? '?kind=' + cur : location.pathname); apply(); });
+  function apply() { var n = 0;
     items.forEach(function (li) { var v = !cur || (' ' + li.dataset.k + ' ').indexOf(' ' + cur + ' ') >= 0; li.hidden = !v; if (v) n++; });
     document.querySelectorAll('.area').forEach(function (a) { a.hidden = !a.querySelector('li:not([hidden])'); });
-    document.querySelectorAll('#kinds .chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.v === cur)); }); found.textContent = n + ' ' + w(n); });
+    document.querySelectorAll('#kinds .chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.v === cur)); }); found.textContent = n + ' ' + w(n); }
+  // Выбор – в адресе: можно поделиться, и «назад» его не сбрасывает.
+  var k0 = (new URLSearchParams(location.search).get('kind') || '').replace(/[^a-z-]/g, ''); if (k0 && document.querySelector('#kinds .chip[data-v="' + k0 + '"]')) { cur = k0; apply(); }
 })();</script>
 </body>
 </html>

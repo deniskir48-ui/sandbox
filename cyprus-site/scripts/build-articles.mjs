@@ -4,6 +4,7 @@
  * Markdown → HTML: micromark + GFM (таблицы). Заголовкам можно задать якорь: «## Осмотр {#inspection}».
  * Облик — как у афиши («Медь и афишная тумба», DEC-W51). Вызывается из scripts/build-site.mjs.
  */
+import { FONT_FB } from './sections.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
@@ -52,14 +53,14 @@ export function render(md) {
   return html;
 }
 
-export const CSS = `
+export const CSS = `${FONT_FB}
     /* Статьи в облике сайта: известняк, чернила, медь и патина; узкий плакатный шрифт в заголовках, Onest в тексте.
        Колонка текста ~68 знаков; шаги — крупными медными цифрами. */
     :root {
       color-scheme: light;
       --night: #F3F5F4; --card: #FFFFFF; --line: #D4DDD9; --text: #13263B; --muted: #566675; --copper: #A24F22; --patina: #1B6E62;
       --gutter: max(16px, env(safe-area-inset-left, 0px));
-      --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif; --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Fira Sans Extra Condensed", "Fira FB", "Onest", system-ui, sans-serif; --body: "Onest", "Onest FB", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     html { background: var(--night); }
     body { margin: 0; background: var(--night); color: var(--text); font-family: var(--body); font-size: 17px; line-height: 1.6;
@@ -135,7 +136,7 @@ export const CSS = `
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
-    .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
+    .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 `;
 
 // Общие для страниц раздела шапка, подвал и <head> (статьи, каталог школ).

@@ -13,13 +13,25 @@
 <meta property="og:image" content="https://citycompas.com/cyprus/afisha/finalnyy-koncert-v-derine-2027-01-06/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
 <style>
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0400-04FF; size-adjust: 79.4%; ascent-override: 118.4%; descent-override: 34.0%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 79.6%; ascent-override: 118.1%; descent-override: 33.9%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0030-0039; size-adjust: 80.5%; ascent-override: 116.8%; descent-override: 33.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0020, U+00A0; size-adjust: 66.6%; ascent-override: 141.1%; descent-override: 40.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0400-04FF; size-adjust: 104.7%; ascent-override: 92.6%; descent-override: 29.6%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 105.4%; ascent-override: 92.0%; descent-override: 29.4%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0030-0039; size-adjust: 104.5%; ascent-override: 92.8%; descent-override: 29.7%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0020, U+00A0; size-adjust: 97.2%; ascent-override: 99.8%; descent-override: 31.9%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0400-04FF; size-adjust: 98.7%; ascent-override: 98.3%; descent-override: 31.4%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 99.4%; ascent-override: 97.6%; descent-override: 31.2%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0030-0039; size-adjust: 105%; ascent-override: 92.4%; descent-override: 29.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0020, U+00A0; size-adjust: 100%; ascent-override: 97.0%; descent-override: 31.0%; line-gap-override: 0%; }
     /* Статьи в облике сайта: известняк, чернила, медь и патина; узкий плакатный шрифт в заголовках, Onest в тексте.
        Колонка текста ~68 знаков; шаги – крупными медными цифрами. */
     :root {
       color-scheme: light;
       --night: #F3F5F4; --card: #FFFFFF; --line: #D4DDD9; --text: #13263B; --muted: #566675; --copper: #A24F22; --patina: #1B6E62;
       --gutter: max(16px, env(safe-area-inset-left, 0px));
-      --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif; --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Fira Sans Extra Condensed", "Fira FB", "Onest", system-ui, sans-serif; --body: "Onest", "Onest FB", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     html { background: var(--night); }
     body { margin: 0; background: var(--night); color: var(--text); font-family: var(--body); font-size: 17px; line-height: 1.6;
@@ -95,7 +107,7 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
-    .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
+    .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
     .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .facts a, .acts a { color: var(--patina); text-underline-offset: 3px; }

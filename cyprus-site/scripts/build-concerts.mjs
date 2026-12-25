@@ -160,12 +160,12 @@ export function buildConcerts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   ${s0.foot}
 </div>
 <script>(function () {
-  var items = [].slice.call(document.querySelectorAll('.cl > li')), found = document.getElementById('found'), empty = document.getElementById('empty'), st = { kinds: '', cities: '' },
+  var items = [].slice.call(document.querySelectorAll('.cl > li')), found = document.getElementById('found'), empty = document.getElementById('empty'), st = { kinds: '', cities: '' }, KEY = { kinds: 'kind', cities: 'city' },
     today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Nicosia' }).format(new Date());
   function w(n) { ${EN ? "return n === 1 ? 'concert' : 'concerts';" : "var a = n % 10, b = n % 100; return a === 1 && b !== 11 ? 'концерт' : a >= 2 && a <= 4 && (b < 12 || b > 14) ? 'концерта' : 'концертов';"} }
   function has(s, v) { return !v || (' ' + s + ' ').indexOf(' ' + v + ' ') >= 0; }
   function live(li) { return li.dataset.u >= today; }
-  function apply() {
+  function apply(push) {
     var n = 0;
     items.forEach(function (li) { var v = live(li) && has(li.dataset.k, st.kinds) && has(li.dataset.c, st.cities); li.hidden = !v; if (v) n++; });
     document.querySelectorAll('.mon').forEach(function (m) { m.hidden = !m.querySelector('.cl > li:not([hidden])'); });
@@ -173,8 +173,11 @@ export function buildConcerts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
     ['kinds', 'cities'].forEach(function (g) { document.querySelectorAll('#' + g + ' .chip').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.v === st[g])); var s = b.querySelector('small'); if (!s) return;
       s.textContent = items.filter(function (li) { return live(li) && has(g === 'kinds' ? li.dataset.k : li.dataset.c, b.dataset.v) && (g === 'kinds' ? has(li.dataset.c, st.cities) : has(li.dataset.k, st.kinds)); }).length; }); });
+    if (push) { var q = new URLSearchParams(); ['kinds', 'cities'].forEach(function (g) { if (st[g]) q.set(KEY[g], st[g]); }); history.replaceState(null, '', q.toString() ? '?' + q : location.pathname); }
   }
-  ['kinds', 'cities'].forEach(function (g) { document.getElementById(g).addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; st[g] = st[g] === b.dataset.v ? '' : b.dataset.v; apply(); }); });
+  ['kinds', 'cities'].forEach(function (g) { document.getElementById(g).addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (!b) return; st[g] = st[g] === b.dataset.v ? '' : b.dataset.v; apply(true); }); });
+  // Выбор – в адресе, как в Гиде: можно поделиться, и «назад» его не сбрасывает.
+  var q = new URLSearchParams(location.search); ['kinds', 'cities'].forEach(function (g) { var v = q.get(KEY[g]); if (v && document.querySelector('#' + g + ' .chip[data-v="' + v.replace(/[^a-z-]/g, '') + '"]')) st[g] = v; });
   apply();
 })();</script>
 </body>

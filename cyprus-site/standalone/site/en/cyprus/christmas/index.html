@@ -22,13 +22,25 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Fira+Sans+Extra+Condensed:wght@600;700&display=swap">
   <style>
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0400-04FF; size-adjust: 79.4%; ascent-override: 118.4%; descent-override: 34.0%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 79.6%; ascent-override: 118.1%; descent-override: 33.9%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0030-0039; size-adjust: 80.5%; ascent-override: 116.8%; descent-override: 33.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Fira FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0020, U+00A0; size-adjust: 66.6%; ascent-override: 141.1%; descent-override: 40.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0400-04FF; size-adjust: 104.7%; ascent-override: 92.6%; descent-override: 29.6%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 105.4%; ascent-override: 92.0%; descent-override: 29.4%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0030-0039; size-adjust: 104.5%; ascent-override: 92.8%; descent-override: 29.7%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 400 500; src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Roboto"); unicode-range: U+0020, U+00A0; size-adjust: 97.2%; ascent-override: 99.8%; descent-override: 31.9%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0400-04FF; size-adjust: 98.7%; ascent-override: 98.3%; descent-override: 31.4%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 99.4%; ascent-override: 97.6%; descent-override: 31.2%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0030-0039; size-adjust: 105%; ascent-override: 92.4%; descent-override: 29.5%; line-gap-override: 0%; }
+    @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0020, U+00A0; size-adjust: 100%; ascent-override: 97.0%; descent-override: 31.0%; line-gap-override: 0%; }
     
     :root {
       color-scheme: dark;
       --night: #0a1120; --card: #111a2e; --card-hi: #16223b; --line: #22304d; --text: #eef3f9; --muted: #9fb0c8;
       --sky: #9fd5f2; --sun: #f26b21; --warm: #ffd38a; --ok: #7ee2b8;
       --gutter: max(16px, env(safe-area-inset-left, 0px));
-      --display: "Unbounded", "Onest", system-ui, sans-serif; --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --display: "Unbounded", "Onest", system-ui, sans-serif; --body: "Onest", "Onest FB", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
     html { background: var(--night); }
     body { margin: 0; background: var(--night); color: var(--text); font-family: var(--body); font-size: 16px; line-height: 1.5;
@@ -84,7 +96,7 @@
     @media (max-width: 479px) { .xbanner { padding: 10px 14px; } .xbanner small { display: none; } .xbanner .ic { width: 24px; height: 24px; } }
     .xbanner .go { margin-left: auto; color: var(--warm); font-size: 1.3rem; }
     .xbanner:hover { border-color: #3d5689; }
-    .fnav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; }
+    .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; }
     .fnav a { color: var(--sky); text-underline-offset: 3px; } .fnav span { color: var(--text); }
   
     
@@ -256,7 +268,7 @@
       --night: #F3F5F4; --card: #FFFFFF; --card-hi: #E8EEEB; --line: #D4DDD9; --text: #13263B; --muted: #566675;
       --sky: #1B6E62; --sun: #A24F22; --warm: #A24F22; --ok: #1B6E62;
       --copper: #A24F22; --patina: #1B6E62;
-      --display: "Fira Sans Extra Condensed", "Onest", system-ui, sans-serif;
+      --display: "Fira Sans Extra Condensed", "Fira FB", "Onest", system-ui, sans-serif;
     }
     [data-kind="g-music"], [data-kind="christmas-villages"] { --c: #1F5FA3; } [data-kind="dating-singles"] { --c: #AD2E68; } [data-kind="dating-company"] { --c: #1B6E62; } [data-kind="g-stage"] { --c: #A8432A; } [data-kind="g-kids"] { --c: #AD2E68; }
     [data-kind="g-learn"], [data-kind="christmas-other"] { --c: #6345A8; } [data-kind="g-fest"], [data-kind="christmas-markets"] { --c: #8A5B00; }
