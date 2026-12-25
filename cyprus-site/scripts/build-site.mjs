@@ -1950,9 +1950,11 @@ const { createHash } = await import('node:crypto');
 const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
+// Дата меняется от содержания, а не от оформления: общий стиль стоит внутри каждой страницы, и правка одного шрифта «обновляла» 800 страниц (DEC-W155).
+const contentOf = (html) => html.replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/flamingo\.js[^>]*><\/script>\n?/, '');
 const newDates = {};
 for (const p of pages) {
-  const f = path.join(SITE_DIR, p, 'index.html'), h = createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 16);
+  const f = path.join(SITE_DIR, p, 'index.html'), h = createHash('sha1').update(contentOf(fs.readFileSync(f, 'utf8'))).digest('hex').slice(0, 16);
   const o = oldDates[p];
   let d = o && o.h === h ? o.d : null;
   if (!d && !o && !SHALLOW) { try { d = execSync(`git log -1 --format=%cs -- "${path.relative(process.cwd(), f)}"`, { encoding: 'utf8' }).trim() || null; } catch { d = null; } }

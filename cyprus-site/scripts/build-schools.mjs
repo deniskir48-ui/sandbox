@@ -100,7 +100,7 @@ export const CSS = `${ART_CSS}
     .sel { display: grid; gap: 3px; font-size: .8rem; color: var(--muted); font-weight: 600; }
     .sel select { appearance: none; -webkit-appearance: none; min-height: 40px; box-sizing: border-box; width: 100%; padding: 8px 30px 8px 12px; border-radius: 10px;
       border: 1px solid var(--line); background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23566675' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;
-      color: var(--text); font: 500 .95rem var(--body); }
+      color: var(--text); font: 500 16px var(--body); } /* меньше 16px – iPhone сам приближает страницу */
     .sel select.on { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
     .sel select:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
     .found { display: flex; align-items: center; gap: 12px; margin: 14px 0 6px; color: var(--muted); font-size: .92rem; }
