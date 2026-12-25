@@ -282,7 +282,9 @@ const GARLAND = `  <svg class="garland" viewBox="0 0 800 50" preserveAspectRatio
 const TREE_SVG = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.tree}</svg>`;
 
 // Плашка «Знакомства на Рождество» (DEC-W85): на «Рождестве» — сразу под заголовком, на афише — под плашкой Рождества.
-const datingBanner = (artifact) => `  <a class="xbanner dating" href="${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.heart}</svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
+// Прячется после последнего события раздела (25.12.2026: до этого висел и в январе).
+const datingUntil = () => DATING.events.map((e) => e.end_date ?? e.date).sort().pop();
+const datingBanner = (artifact) => !datingUntil() ? '' : `  <a class="xbanner dating" href="${artifact ? SITE_URL : ''}/cyprus/christmas/znakomstva/${artifact ? '" target="_blank" rel="noopener' : ''}" data-until="${datingUntil()}"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS.heart}</svg><span><b>Знакомства на Рождество</b><small>Свидания, вечеринки для одиноких и встречи, куда можно прийти одному</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
 // Большие концерты 2027 (DEC-W110): события с меткой big-concert — своя страница-подборка и плашка на главной и афише, пока продажа идёт.
 // Детские лагеря на каникулах (DEC-W116): плашка на афише и главной до 8 января.
 const { loadCamps, CAMPS_PATH } = await import('./build-camps.mjs');
@@ -1773,7 +1775,7 @@ fs.writeFileSync(path.join(SITE_DIR, '404.html'), `<!doctype html>
     const OTHER_EN = { workshop: 'Workshop', concert: 'Concert', kids: 'For kids', theatre: 'Theatre and shows' };
     const TYPE_FULL_EN = { ...EV_TYPE_EN, theatre: 'Theatre and shows', tour: 'Tour and walk', talk: 'Talk and meetup', kids: 'For kids', other: 'Other' };
     const xban = (cls, href, icon, b, sm, until) => `  <a class="xbanner${cls ? ` ${cls}` : ''}" href="${href}"${until ? ` data-until="${until}"` : ''}>${icon}<span><b>${b}</b><small>${sm}</small></span><span class="go" aria-hidden="true">→</span></a>\n`;
-    const datingBan = () => xban('dating', `/en${DATING.path}`, svg('heart'), 'Meet people this Christmas', 'Dates, singles parties and meetups you can go to on your own');
+    const datingBan = () => (datingUntil() ? xban('dating', `/en${DATING.path}`, svg('heart'), 'Meet people this Christmas', 'Dates, singles parties and meetups you can go to on your own', datingUntil()) : '');
     const lastDay = (l) => l.reduce((m, e) => ((e.end_date ?? e.date) > m ? (e.end_date ?? e.date) : m), '');
     const EN_AF = { ...AFISHA, path: `/en${AFISHA.path}`, nav: "What's on", tab: "What's on", artifactUrl: null, og: AFISHA.og,
       title: "What's on in Cyprus this week: concerts, shows, festivals", ogTitle: "What's on in Cyprus: concerts, shows, festivals",
