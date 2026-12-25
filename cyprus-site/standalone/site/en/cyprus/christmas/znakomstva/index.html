@@ -192,6 +192,10 @@
     @media (min-width: 900px) { .evs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     .evs > li { display: flex; }
     .evs > li[hidden] { display: none; }
+    
+    .js .evs:not(.on) > li:nth-child(n + 13), .js .evs.on > li:not(.v) { display: none; }
+    
+    .flt #fbar ~ .xbanner { display: none; }
     .ev { box-sizing: border-box; flex: 1; display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 13px 12px 12px; background: color-mix(in srgb, var(--c) 13%, var(--night)); border: 1px solid color-mix(in srgb, var(--c) 42%, var(--night)); border-radius: 16px; color: inherit; text-decoration: none; transition: border-color .15s, background .15s; }
     @media (min-width: 640px) { .ev { padding: 15px 14px 14px; } }
     .ev:hover { border-color: var(--c); background: color-mix(in srgb, var(--c) 20%, var(--night)); }
@@ -336,7 +340,7 @@
     .s-kind { text-transform: none; letter-spacing: 0; font-size: .9rem; }
     .sheet h2 { font-size: 2rem; font-weight: 700; line-height: 1.02; }
     .s-summary { color: #2b3d50; }
-    .s-map { background: var(--copper); color: #fff; }
+    .s-map { background: var(--copper); color: #fff; } .s-map.sec { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); }
     .s-rel h3 { text-transform: none; letter-spacing: 0; font-size: .9rem; color: var(--muted); }
     .s-status { background: color-mix(in srgb, var(--copper) 12%, transparent); color: var(--copper); }
     .s-status.now { background: color-mix(in srgb, var(--patina) 12%, transparent); color: var(--patina); }
@@ -390,7 +394,7 @@
 
   
     <div class="lhead"><h2 id="list-h">All events</h2><span id="count" aria-live="polite"></span></div>
-    <div id="list">
+    <div id="list"><script>document.documentElement.classList.add('js')</script>
       <ul class="evs" id="evs">
         <li data-id="e-rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24" data-kind="dating-company" data-start="2026-12-24" data-end="2026-12-24" data-time="19:00" data-prio="2" data-reg="Limassol" data-q="christmas supra at a shared table leila limassol shared table">
           <a class="ev" href="/en/cyprus/afisha/rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24/" data-id="e-rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24">
@@ -534,6 +538,7 @@
       <dl class="s-facts" id="s-facts"></dl>
       <p class="s-summary" id="s-summary"></p>
       <div class="s-actions">
+        <a class="s-map" id="s-tix" href="#" target="_blank" rel="noopener" hidden>Tickets ↗</a>
         <a class="s-map" id="s-map" href="#" target="_blank" rel="noopener">Open in Google Maps ↗</a>
         <button type="button" class="s-btn" id="s-share"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button>
         <button type="button" class="s-btn" id="s-cal"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Add to calendar</button>
@@ -542,11 +547,10 @@
     </div>
   </div>
   <div class="toast" id="toast" role="status" hidden></div>
-  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"Christmas morning at Mouflon Coffee Co.","startDate":"2026-12-25T08:00:00+02:00","endDate":"2026-12-25T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mouflon Coffee Co.","address":{"@type":"PostalAddress","streetAddress":"Pinias 59","addressLocality":"Pernera","addressCountry":"CY"}},"description":"The coffee shop invites those spending Christmas alone to come, have a coffee, talk and spend part of the festive morning together.","url":"https://citycompas.com/en/cyprus/afisha/mouflon-christmas-morning-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/mouflon-christmas-morning-2026-12-25/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"VIP Christmas dinner for singles (True Match)","startDate":"2026-12-25T19:30:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Limassol","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"A dinner for eight Russian-speaking singles: four men and four women at one table, followed by the singles party.","url":"https://citycompas.com/en/cyprus/afisha/true-match-vip-xmas-dinner-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/true-match-vip-xmas-dinner-2026-12-25/og.png"],"offers":{"@type":"Offer","price":250,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"Christmas Latin Party","startDate":"2026-12-25T21:30:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bailemos Dance School","address":{"@type":"PostalAddress","addressLocality":"Nicosia","addressCountry":"CY"}},"description":"A dance evening with DJ LP. The programme features salsa and bachata in equal measure.","url":"https://citycompas.com/en/cyprus/afisha/christmas-latin-party-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/christmas-latin-party-2026-12-25/og.png"],"offers":{"@type":"Offer","price":20,"priceCurrency":"EUR","url":"https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios"}},{"@context":"https://schema.org","@type":"Event","name":"Red Xmas: singles party (True Match)","startDate":"2026-12-25T21:45:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Limassol","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"Icebreaker games after Christmas dinner, for up to 80 guests. Dancing from midnight until 04:00.","url":"https://citycompas.com/en/cyprus/afisha/true-match-red-xmas-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/true-match-red-xmas-2026-12-25/og.png"],"offers":{"@type":"Offer","price":35,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"Blunchers: shared table","startDate":"2026-12-26T11:00:00+02:00","endDate":"2026-12-26T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Meraki Market Café","address":{"@type":"PostalAddress","addressLocality":"Chlorakas","addressCountry":"CY"}},"description":"A weekly meeting of expats of different nationalities. You can join at any point during the meeting.","url":"https://citycompas.com/en/cyprus/afisha/blunchers-2026-12-26/","image":["https://citycompas.com/en/cyprus/afisha/blunchers-2026-12-26/og.png"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"On Foot from Kato Drys to Lefkara","startDate":"2026-12-27T10:00:00+02:00","endDate":"2026-12-27","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Kato Drys → Pano Lefkara, Larnaca district","address":{"@type":"PostalAddress","addressLocality":"Kato Drys → Pano Lefkara, Larnaca district","addressCountry":"CY"}},"description":"An 8 km Cyprus Hike Club hike with 347 metres of elevation gain and a visit to the Christmas village.","url":"https://citycompas.com/en/cyprus/afisha/peshkom-iz-kato-dris-v-lefkaru-2026-12-27/","image":["https://citycompas.com/en/cyprus/afisha/peshkom-iz-kato-dris-v-lefkaru-2026-12-27/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"Latin night with a treasure hunt","startDate":"2027-01-02T22:00:00+02:00","endDate":"2027-01-02","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sentimiento Hall","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"Salsa, bachata, kizomba and zouk. Between dances guests solve clues.","url":"https://citycompas.com/en/cyprus/afisha/latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02/","image":["https://citycompas.com/en/cyprus/afisha/latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"Hike along the Karkotis river","startDate":"2027-01-03T10:45:00+02:00","endDate":"2027-01-03T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Meeting point: Saint Nicholas church","address":{"@type":"PostalAddress","addressLocality":"Kakopetria","addressCountry":"CY"}},"description":"An 8.7 km route along the Karkotis river and past the old mines. Organiser’s phone: 99 412298.","url":"https://citycompas.com/en/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/","image":["https://citycompas.com/en/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/og.png"]}]</script>
   
   <script>
     (function () {
-      var DATA = {"e-rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24":{"kind":"Shared table","icon":"people","group":"dating-company","title":"Christmas Supra at a Shared Table","orig":"","facts":[["When","Thursday, 24 December, 19:00"],["Where","Limassol · LEILA"],["Price","€180"],["Details","thepearcyprus.com","https://thepearcyprus.com/events/2026-12-24-leila-christmas-supra/"],["Page","Open separately","/en/cyprus/afisha/rozhdestvenskaya-supra-za-obschim-stolom-2026-12-24/"]],"summary":"A Georgian feast at one long table. Each dish will be paired with wine, and there will be gifts for the guests.","map":"https://www.google.com/maps/search/?api=1&query=LEILA%2C%20Limassol%2C%20Cyprus","start":"2026-12-24","end":"2026-12-24","park":false,"time":"19:00","endTime":"","place":"LEILA, Limassol"},"e-mouflon-christmas-morning-2026-12-25":{"kind":"Morning at the coffee shop","icon":"people","group":"dating-company","title":"Christmas morning at Mouflon Coffee Co.","orig":"","facts":[["When","Friday, 25 December, 08:00–14:00"],["Where","Pernera · Mouflon Coffee Co."],["Address","Pinias 59"],["Booking","No booking required",null],["Page","Open separately","/en/cyprus/afisha/mouflon-christmas-morning-2026-12-25/"]],"summary":"The coffee shop invites those spending Christmas alone to come, have a coffee, talk and spend part of the festive morning together.","map":"https://www.google.com/maps/search/?api=1&query=Mouflon%20Coffee%20Co.%2C%20Pernera%2C%20Cyprus","start":"2026-12-25","end":"2026-12-25","park":false,"time":"08:00","endTime":"14:00","place":"Mouflon Coffee Co., Pernera"},"e-true-match-vip-xmas-dinner-2026-12-25":{"kind":"Dinner","icon":"heart","group":"dating-singles","title":"VIP Christmas dinner for singles (True Match)","orig":"","facts":[["When","Friday, 25 December, 19:30"],["Where","Limassol"],["Price","€250"],["Language","Russian"],["Page","Open separately","/en/cyprus/afisha/true-match-vip-xmas-dinner-2026-12-25/"]],"summary":"A dinner for eight Russian-speaking singles: four men and four women at one table, followed by the singles party.","map":"https://www.google.com/maps/search/?api=1&query=Limassol%2C%20Cyprus","start":"2026-12-25","end":"2026-12-25","park":false,"time":"19:30","endTime":"","place":"Limassol"},"e-christmas-latin-party-2026-12-25":{"kind":"Dancing","icon":"people","group":"dating-company","title":"Christmas Latin Party","orig":"","facts":[["When","Friday, 25 December, 21:30"],["Where","Nicosia · Bailemos Dance School"],["Price","€20, two drinks included"],["Details","danz.ly","https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios"],["Page","Open separately","/en/cyprus/afisha/christmas-latin-party-2026-12-25/"]],"summary":"A dance evening with DJ LP. The programme features salsa and bachata in equal measure.","map":"https://www.google.com/maps/search/?api=1&query=Bailemos%20Dance%20School%2C%20Nicosia%2C%20Cyprus","start":"2026-12-25","end":"2026-12-25","park":false,"time":"21:30","endTime":"","place":"Bailemos Dance School, Nicosia"},"e-true-match-red-xmas-2026-12-25":{"kind":"Party","icon":"heart","group":"dating-singles","title":"Red Xmas: singles party (True Match)","orig":"","facts":[["When","Friday, 25 December, 21:45"],["Where","Limassol"],["Price","€50, early bird €35"],["Page","Open separately","/en/cyprus/afisha/true-match-red-xmas-2026-12-25/"]],"summary":"Icebreaker games after Christmas dinner, for up to 80 guests. Dancing from midnight until 04:00.","map":"https://www.google.com/maps/search/?api=1&query=Limassol%2C%20Cyprus","start":"2026-12-25","end":"2026-12-25","park":false,"time":"21:45","endTime":"","place":"Limassol"},"e-blunchers-2026-12-26":{"kind":"Expat meeting","icon":"people","group":"dating-company","title":"Blunchers: shared table","orig":"","facts":[["When","Saturday, 26 December, 11:00–14:00"],["Where","Chlorakas · Meraki Market Café"],["Price","Free, you pay for your own order"],["Language","English"],["Details","facebook.com","https://www.facebook.com/blunchers/"],["Page","Open separately","/en/cyprus/afisha/blunchers-2026-12-26/"]],"summary":"A weekly meeting of expats of different nationalities. You can join at any point during the meeting.","map":"https://www.google.com/maps/search/?api=1&query=Meraki%20Market%20Caf%C3%A9%2C%20Chloraka%2C%20Cyprus","start":"2026-12-26","end":"2026-12-26","park":false,"time":"11:00","endTime":"14:00","place":"Meraki Market Café, Chlorakas"},"e-peshkom-iz-kato-dris-v-lefkaru-2026-12-27":{"kind":"Hike","icon":"people","group":"dating-company","title":"On Foot from Kato Drys to Lefkara","orig":"","facts":[["When","Sunday, 27 December, 10:00"],["Where","Kato Drys → Pano Lefkara, Larnaca district"],["Details","cyprusnow.app","https://cyprusnow.app/event/kato-drys-pano-lefkara-christmas-edition-hike-11-2026-12-27"],["Page","Open separately","/en/cyprus/afisha/peshkom-iz-kato-dris-v-lefkaru-2026-12-27/"]],"summary":"An 8 km Cyprus Hike Club hike with 347 metres of elevation gain and a visit to the Christmas village.","map":null,"start":"2026-12-27","end":"2026-12-27","park":false,"time":"10:00","endTime":"","place":"Kato Drys → Pano Lefkara, Larnaca district"},"e-latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02":{"kind":"Dancing","icon":"people","group":"dating-company","title":"Latin night with a treasure hunt","orig":"","facts":[["When","Saturday, 2 January 2027, 22:00"],["Where","Limassol · Sentimiento Hall"],["Details","cyprusnow.app","https://cyprusnow.app/event/sbkz-new-year-latin-night-thegoldentreasure-2027-01-02"],["Page","Open separately","/en/cyprus/afisha/latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02/"]],"summary":"Salsa, bachata, kizomba and zouk. Between dances guests solve clues.","map":"https://www.google.com/maps/search/?api=1&query=Sentimiento%20Hall%2C%20Limassol%2C%20Cyprus","start":"2027-01-02","end":"2027-01-02","park":false,"time":"22:00","endTime":"","place":"Sentimiento Hall, Limassol"},"e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03":{"kind":"Hike","icon":"people","group":"dating-company","title":"Hike along the Karkotis river","orig":"","facts":[["When","Sunday, 3 January 2027, 10:45–15:00"],["Where","Kakopetria · Meeting point: Saint Nicholas church"],["Details","kakopetriaxmasvillage.com","https://kakopetriaxmasvillage.com/uploads/schedule/el/schedule.pdf#page=28"],["Page","Open separately","/en/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/"]],"summary":"An 8.7 km route along the Karkotis river and past the old mines. Organiser’s phone: 99 412298.","map":"https://www.google.com/maps/search/?api=1&query=Kakopetria%2C%20Cyprus","start":"2027-01-03","end":"2027-01-03","park":false,"time":"10:45","endTime":"15:00","place":"Meeting point: Saint Nicholas church, Kakopetria"}};
+      var DATA = null, DATA_URL = '/en/cyprus/christmas/znakomstva/events.json?v=a3682c61';
       var MON = ["January","February","March","April","May","June","July","August","September","October","November","December"], MON_S = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], WD = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
       var ICONS = {"park":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"9.5\" r=\"6.5\"/><circle cx=\"12\" cy=\"9.5\" r=\"1.2\"/><path d=\"M12 3v5.3M12 10.7V16M5.5 9.5h5.3M13.2 9.5h5.3M10.8 15.9 8.5 21M13.2 15.9l2.3 5.1M6.5 21h11\"/></svg>","village":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3.5 11 12 4l8.5 7M5.5 9.5V20h13V9.5M10 20v-5h4v5M15.5 6.9V4.5H18V9\"/></svg>","tree":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3 7.5 9H10l-4 5.5h3.5L5 20h14l-4.5-5.5H18L14 9h2.5zM12 20v2\"/></svg>","market":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4.5 4h15l2 5h-19zM9.5 4 9 9M14.5 4l.5 5M5 9v11M19 9v11M3 20h18M5 14h14\"/></svg>","workshop":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"6.5\" cy=\"17.5\" r=\"3\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"3\"/><path d=\"M8.6 15.4 17 3.5M15.4 15.4 7 3.5\"/></svg>","concert":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"7.5\" cy=\"17.5\" r=\"3\"/><path d=\"M10.5 17.5V4l7.5 3.5\"/></svg>","kids":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 16c-3.5 0-6-3.4-6-7a6 6 0 0 1 12 0c0 3.6-2.5 7-6 7zM11 17.5h2L12 16zM12 17.5c-1.5 1.5 1.5 2.5 0 4.5\"/></svg>","ticket":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7.5A1.5 1.5 0 0 1 5.5 6h13A1.5 1.5 0 0 1 20 7.5V10a2 2 0 0 0 0 4v2.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 16.5V14a2 2 0 0 0 0-4z\"/><path d=\"M14.5 6.5v2M14.5 11v2M14.5 15.5v2\"/></svg>","star":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z\"/></svg>","mountain":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 19.5 9.5 8.5l4 6.5 2.5-3.8 5 8.3z\"/><circle cx=\"17\" cy=\"5.8\" r=\"1.8\"/></svg>","calendar":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.5\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M7.5 14h2M11 14h2M14.5 14h2M7.5 17h2M11 17h2\"/></svg>","pin":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 21s-6.5-5.6-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z\"/><circle cx=\"12\" cy=\"10.5\" r=\"2.3\"/></svg>","grid":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"4\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"4\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/><rect x=\"13\" y=\"13\" width=\"7\" height=\"7\" rx=\"1.5\"/></svg>","school":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M2.5 9 12 4.5 21.5 9 12 13.5z\"/><path d=\"M6.5 11v5c1.5 1.6 3.4 2.5 5.5 2.5s4-.9 5.5-2.5v-5M21.5 9v5.5\"/></svg>","book":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z\"/></svg>","search":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m15.5 15.5 5 5\"/></svg>","share":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6\"/></svg>","plus":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"2.5\"/><path d=\"M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5\"/></svg>","heart":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z\"/></svg>","people":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"8.5\" r=\"3\"/><circle cx=\"16.5\" cy=\"9.5\" r=\"2.4\"/><path d=\"M3.5 19.5c.4-3.3 2.6-5.3 5.5-5.3s5.1 2 5.5 5.3M14.5 14.6c.6-.3 1.3-.4 2-.4 2.3 0 3.9 1.7 4.2 4.3\"/></svg>","holiday":"<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"4\" y=\"10.5\" width=\"16\" height=\"9.5\" rx=\"1\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"3.5\" rx=\"1\"/><path d=\"M12 7v13M12 7c-1.2-3.2-5.5-3.6-4.8-.6M12 7c1.2-3.2 5.5-3.6 4.8-.6\"/></svg>"}, KIND_ICON = {"dating-singles":"heart","dating-company":"people"};
       var SHARE = "https://citycompas.com/en/cyprus/christmas/znakomstva/";
@@ -587,7 +591,8 @@
       var over = function (x) { return !x.long && x.start === today && !!x.time && nowHM() >= endHM(x); };
       var running = function (x) { return !x.long && x.start === today && !!x.time && x.time <= nowHM() && !over(x); };
       all('#evs > li, .pc').forEach(function (n) { if (over(n.dataset)) n.remove(); });
-      var items = all('#evs > li'), list = el('evs'), pcs = all('.pc'), byId = {};
+      var items = all('#evs > li'), list = el('evs'), pcs = all('.pc'), byId = {}, onScreen = [];
+      items.concat(pcs).forEach(function (n) { n.x = Object.assign({}, n.dataset); });
       items.forEach(function (li) { byId[li.dataset.id] = li; });
 
       var shortD = function (iso) { return d(iso).getUTCDate() + ' ' + MON_S[d(iso).getUTCMonth()]; };
@@ -599,7 +604,7 @@
       };
       var plural = function (n, one, few, many) { return n === 1 ? one : few; };
       var weekend = function (iso) { var wd = d(iso).getUTCDay(); if (wd === 0) return [iso]; var sat = plus(iso, 6 - wd); return [sat, plus(sat, 1)]; };
-      var seasonEnd = items.reduce(function (m, li) { return li.dataset.end > m ? li.dataset.end : m; }, today);
+      var seasonEnd = items.reduce(function (m, li) { return li.x.end > m ? li.x.end : m; }, today);
       var we1 = weekend(today);
 
       var whenLabel = function (x) {
@@ -607,7 +612,7 @@
         if (running(x)) return x.et && x.et > x.time ? 'On now, until ' + x.et : 'On now, since ' + x.time;
         return (x.start === today ? 'Today' : x.start === tomorrow ? 'Tomorrow' : dayLabel(x.start)) + (x.time ? ', ' + x.time : '');
       };
-      var labels = function () { items.concat(pcs).forEach(function (n) { var w = whenLabel(n.dataset), t = n.querySelector('.ev-date'); if (w && t) t.textContent = w; }); };
+      var labels = function () { onScreen.concat(pcs).forEach(function (n) { var w = whenLabel(n.x), t = n.querySelector('.ev-date'); if (w && t) t.textContent = w; }); };
       labels();
 
       var daysEl = el('days'), MONTH0 = today.slice(5, 7);
@@ -623,20 +628,20 @@
 
       var LAYERS = false, state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }, shown = 0;
       try { var qc = new URLSearchParams(location.search).get('c'); if (qc) state.cs = qc.split(',').filter(Boolean); } catch (e) {}
-      var openOn = function (n, x) { return n.dataset.days ? n.dataset.days.split(' ').indexOf(x) >= 0 : n.dataset.start <= x && x <= n.dataset.end; };
+      var openOn = function (n, x) { return n.x.days ? n.x.days.split(' ').indexOf(x) >= 0 : n.x.start <= x && x <= n.x.end; };
       var match = function (n, s) {
-        if (s.kind && n.dataset.kind !== s.kind) return false;
-        if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.dataset.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
-        if (LAYERS && !s.all && !(s.cs && s.cs.length) && !s.q && +(n.dataset.prio || 3) >= 3) return false;
-        if (s.reg && n.dataset.reg.split('|').indexOf(s.reg) < 0) return false;
-        if (s.free && !n.dataset.free) return false;
-        if (s.ru && !n.dataset.ru) return false;
-        if (s.q && !s.q.split(' ').every(function (w) { return n.dataset.q.indexOf(w) >= 0; })) return false;
-        if (s.days) return s.days.some(function (x) { return n.dataset.long ? openOn(n, x) : n.dataset.start === x; });
+        if (s.kind && n.x.kind !== s.kind) return false;
+        if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.x.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
+        if (LAYERS && !s.all && !(s.cs && s.cs.length) && !s.q && +(n.x.prio || 3) >= 3) return false;
+        if (s.reg && n.x.reg.split('|').indexOf(s.reg) < 0) return false;
+        if (s.free && !n.x.free) return false;
+        if (s.ru && !n.x.ru) return false;
+        if (s.q && !s.q.split(' ').every(function (w) { return n.x.q.indexOf(w) >= 0; })) return false;
+        if (s.days) return s.days.some(function (x) { return n.x.long ? openOn(n, x) : n.x.start === x; });
         return true;
       };
       var regSel = el('f-reg');
-      all('#f-reg option').forEach(function (o) { if (o.value && !items.some(function (li) { return li.dataset.reg.split('|').indexOf(o.value) >= 0; })) o.remove(); });
+      all('#f-reg option').forEach(function (o) { if (o.value && !items.some(function (li) { return li.x.reg.split('|').indexOf(o.value) >= 0; })) o.remove(); });
       var any = function () { return !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length || state.all); };
       function sync() {
         all('#days .chip[data-v]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === state.v || (b === other && state.v.indexOf('x:') === 0))); });
@@ -651,22 +656,23 @@
         if (el('f-free')) el('f-free').setAttribute('aria-pressed', String(state.free));
         el('q-clear').hidden = !el('f-q').value;
         el('clear').hidden = !any();
+        document.documentElement.classList.toggle('flt', !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length));
       }
 
       var equalize = function () {
-        var tiles = all('#list .ev');
-        tiles.forEach(function (t) { t.style.minHeight = ''; });
+        var tiles = onScreen.map(function (li) { return li.firstElementChild; });
+        tiles.forEach(function (t) { if (t) t.style.minHeight = ''; });
         var h = 0;
-        tiles.forEach(function (t) { if (t.offsetParent) h = Math.max(h, t.getBoundingClientRect().height); });
-        if (h) tiles.forEach(function (t) { t.style.minHeight = Math.ceil(h) + 'px'; });
+        tiles.forEach(function (t) { if (t && t.offsetParent) h = Math.max(h, t.getBoundingClientRect().height); });
+        if (h) tiles.forEach(function (t) { if (t) t.style.minHeight = Math.ceil(h) + 'px'; });
       };
       var effDay = function (n) {
-        var from = state.days ? state.days[0] : today, eff = n.dataset.start < from ? from : n.dataset.start;
-        if (n.dataset.days) eff = n.dataset.days.split(' ').filter(function (x) { return x >= from; })[0] || n.dataset.end;
+        var from = state.days ? state.days[0] : today, eff = n.x.start < from ? from : n.x.start;
+        if (n.x.days) eff = n.x.days.split(' ').filter(function (x) { return x >= from; })[0] || n.x.end;
         return eff;
       };
-      var dateKey = function (n) { return effDay(n) + (n.dataset.long ? '1' : '0') + (n.dataset.time || '00:00') + n.dataset.start; };
-      var sortKey = function (n) { return (n.dataset.prio || '3') + dateKey(n); };
+      var dateKey = function (n) { return effDay(n) + (n.x.long ? '1' : '0') + (n.x.time || '00:00') + n.x.start; };
+      var sortKey = function (n) { return (n.x.prio || '3') + dateKey(n); };
       var wide = function () { return matchMedia('(min-width: 900px)').matches; };
       var page = function () { return wide() ? 16 : 12; };
       var periodText = function () {
@@ -676,7 +682,7 @@
       };
       var dayCol = function (n) {
         var box = n.querySelector('.ev-day'); if (!box) return;
-        var x = n.dataset, iso = x.long && x.start <= today && !state.days ? x.end : effDay(n), pre;
+        var x = n.x, iso = x.long && x.start <= today && !state.days ? x.end : effDay(n), pre;
         if (x.long && x.start <= today && !state.days) pre = 'until';
         else pre = iso === today ? 'today' : iso === tomorrow ? 'tomorrow' : WD[d(iso).getUTCDay()];
         var we = !x.long && [0, 6].indexOf(d(iso).getUTCDay()) >= 0;
@@ -684,14 +690,15 @@
         box.innerHTML = '<small' + (we ? ' class="we"' : '') + '>' + pre + '</small><b>' + d(iso).getUTCDate() + '</b><small>' + MON_S[d(iso).getUTCMonth()] + '</small>';
       };
       function render(keep) {
-        items.forEach(dayCol);
-        items.sort(function (a, b) { var x = sortKey(a), y = sortKey(b); return x < y ? -1 : x > y ? 1 : 0; });
-        items.forEach(function (li) { list.appendChild(li); });
+        items.forEach(function (n) { n.k = sortKey(n); });
+        items.sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : 0; });
         var vis = items.filter(function (li) { return match(li, state); });
         if (!keep) shown = page();
         var limit = vis.length - shown <= 2 ? vis.length : shown;
-        items.forEach(function (li) { li.hidden = true; });
-        vis.forEach(function (li, i) { li.hidden = i >= limit; });
+        onScreen.forEach(function (li) { li.classList.remove('v'); });
+        onScreen = vis.slice(0, limit);
+        onScreen.forEach(function (li) { dayCol(li); li.classList.add('v'); list.appendChild(li); });
+        list.classList.add('on'); labels();
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Show more: ' + Math.min(rest, page());
         el('empty').hidden = vis.length > 0;
@@ -746,7 +753,7 @@
       });
 
       var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-      var eventDays = {}; items.forEach(function (li) { if (!li.dataset.long) eventDays[li.dataset.start] = 1; });
+      var eventDays = {}; items.forEach(function (li) { if (!li.x.long) eventDays[li.x.start] = 1; });
       var cal = el('cal'), calYM = today.slice(0, 7);
       var ym = function (iso, n) { var y = +iso.slice(0, 4), m = +iso.slice(5, 7) - 1 + n; y += Math.floor(m / 12); m = ((m % 12) + 12) % 12; return y + '-' + (m < 9 ? '0' : '') + (m + 1); };
       function drawCal() {
@@ -800,7 +807,7 @@
       el('clear').addEventListener('click', resetAll);
       sync(); render();
       setInterval(function () {
-        var gone = items.concat(pcs).filter(function (n) { return over(n.dataset); });
+        var gone = items.concat(pcs).filter(function (n) { return over(n.x); });
         labels();
         if (!gone.length) return;
         gone.forEach(function (n) { n.remove(); });
@@ -817,14 +824,29 @@
       var toast = function (t) { var x = el('toast'); x.textContent = t; x.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { x.hidden = true; }, 2200); };
       function related(id) {
         var me = byId[id]; if (!me) return [];
-        var reg = me.dataset.reg.split('|')[0], x = DATA[id];
-        var dayOf = me.dataset.long ? (state.days ? state.days[0] : (x.start > today ? x.start : today)) : x.start;
+        var reg = me.x.reg.split('|')[0], x = DATA[id];
+        var dayOf = me.x.long ? (state.days ? state.days[0] : (x.start > today ? x.start : today)) : x.start;
         return items.filter(function (n) {
-          return n !== me && reg && n.dataset.reg.split('|').indexOf(reg) >= 0 && (n.dataset.long ? openOn(n, dayOf) : n.dataset.start === dayOf);
-        }).sort(function (a, b) { var p = sortKey(a), q = sortKey(b); return p < q ? -1 : p > q ? 1 : 0; }).slice(0, 4).map(function (n) { return { id: n.dataset.id, day: dayOf, reg: reg }; });
+          return n !== me && reg && n.x.reg.split('|').indexOf(reg) >= 0 && (n.x.long ? openOn(n, dayOf) : n.x.start === dayOf);
+        }).sort(function (a, b) { var p = sortKey(a), q = sortKey(b); return p < q ? -1 : p > q ? 1 : 0; }).slice(0, 4).map(function (n) { return { id: n.x.id, day: dayOf, reg: reg }; });
+      }
+      var waiting = null;
+      function need(cb) {
+        if (DATA) return cb();
+        if (waiting) return waiting.push(cb);
+        waiting = [cb];
+        fetch(DATA_URL).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { DATA = j; }).catch(function () {
+          var a = last || document.querySelector('.ev[data-id="' + location.hash.slice(1) + '"]'), h = a && a.getAttribute('href');
+          if (/^#e-/.test(location.hash)) {
+            if (h && h.charAt(0) !== '#') location.href = h;
+            else { history.replaceState(history.state, '', location.pathname + location.search); toast('Could not load. Check your connection and tap again'); }
+          }
+        }).then(function () { var w = waiting; waiting = null; if (DATA) w.forEach(function (f) { f(); }); });
       }
       function show() {
-        var id = location.hash.slice(1), x = DATA[id];
+        var id = location.hash.slice(1);
+        if (!DATA && /^e-/.test(id)) return need(show);
+        var x = DATA && DATA[id];
         if (!x) { cur = null; shade.hidden = true; document.body.classList.remove('locked'); if (keepY !== null) { window.scrollTo(0, keepY); keepY = null; } if (last) { last.focus({ preventScroll: true }); last = null; } return; }
         if (shade.hidden) keepY = window.scrollY;
         cur = id;
@@ -841,7 +863,8 @@
           row.appendChild(dt); row.appendChild(dd); f.appendChild(row);
         });
         el('s-summary').textContent = x.summary; el('s-summary').hidden = !x.summary;
-        var m = el('s-map'); m.hidden = !x.map; if (x.map) m.href = x.map;
+        var m = el('s-map'), tx = el('s-tix'); m.hidden = !x.map; if (x.map) m.href = x.map;
+        tx.hidden = !x.tix; if (x.tix) tx.href = x.tix; m.classList.toggle('sec', !!x.tix);
         var rel = related(id), r = el('s-rel');
         r.innerHTML = ''; r.hidden = !rel.length;
         if (rel.length) {
@@ -893,7 +916,9 @@
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !shade.hidden) close(); });
       window.addEventListener('hashchange', show);
       show();
+      window.addEventListener('load', function () { setTimeout(function () { need(function () {}); }, 1200); });
     })();
   </script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Event","name":"Christmas morning at Mouflon Coffee Co.","startDate":"2026-12-25T08:00:00+02:00","endDate":"2026-12-25T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Mouflon Coffee Co.","address":{"@type":"PostalAddress","streetAddress":"Pinias 59","addressLocality":"Pernera","addressCountry":"CY"}},"description":"The coffee shop invites those spending Christmas alone to come, have a coffee, talk and spend part of the festive morning together.","url":"https://citycompas.com/en/cyprus/afisha/mouflon-christmas-morning-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/mouflon-christmas-morning-2026-12-25/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"VIP Christmas dinner for singles (True Match)","startDate":"2026-12-25T19:30:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Limassol","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"A dinner for eight Russian-speaking singles: four men and four women at one table, followed by the singles party.","url":"https://citycompas.com/en/cyprus/afisha/true-match-vip-xmas-dinner-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/true-match-vip-xmas-dinner-2026-12-25/og.png"],"offers":{"@type":"Offer","price":250,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"Christmas Latin Party","startDate":"2026-12-25T21:30:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Bailemos Dance School","address":{"@type":"PostalAddress","addressLocality":"Nicosia","addressCountry":"CY"}},"description":"A dance evening with DJ LP. The programme features salsa and bachata in equal measure.","url":"https://citycompas.com/en/cyprus/afisha/christmas-latin-party-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/christmas-latin-party-2026-12-25/og.png"],"offers":{"@type":"Offer","price":20,"priceCurrency":"EUR","url":"https://danz.ly/event/event-2026-12-25-apostolos-varnavas-agios-makarios"}},{"@context":"https://schema.org","@type":"Event","name":"Red Xmas: singles party (True Match)","startDate":"2026-12-25T21:45:00+02:00","endDate":"2026-12-25","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Limassol","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"Icebreaker games after Christmas dinner, for up to 80 guests. Dancing from midnight until 04:00.","url":"https://citycompas.com/en/cyprus/afisha/true-match-red-xmas-2026-12-25/","image":["https://citycompas.com/en/cyprus/afisha/true-match-red-xmas-2026-12-25/og.png"],"offers":{"@type":"Offer","price":35,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"Blunchers: shared table","startDate":"2026-12-26T11:00:00+02:00","endDate":"2026-12-26T14:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Meraki Market Café","address":{"@type":"PostalAddress","addressLocality":"Chlorakas","addressCountry":"CY"}},"description":"A weekly meeting of expats of different nationalities. You can join at any point during the meeting.","url":"https://citycompas.com/en/cyprus/afisha/blunchers-2026-12-26/","image":["https://citycompas.com/en/cyprus/afisha/blunchers-2026-12-26/og.png"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":0,"priceCurrency":"EUR"}},{"@context":"https://schema.org","@type":"Event","name":"On Foot from Kato Drys to Lefkara","startDate":"2026-12-27T10:00:00+02:00","endDate":"2026-12-27","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Kato Drys → Pano Lefkara, Larnaca district","address":{"@type":"PostalAddress","addressLocality":"Kato Drys → Pano Lefkara, Larnaca district","addressCountry":"CY"}},"description":"An 8 km Cyprus Hike Club hike with 347 metres of elevation gain and a visit to the Christmas village.","url":"https://citycompas.com/en/cyprus/afisha/peshkom-iz-kato-dris-v-lefkaru-2026-12-27/","image":["https://citycompas.com/en/cyprus/afisha/peshkom-iz-kato-dris-v-lefkaru-2026-12-27/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"Latin night with a treasure hunt","startDate":"2027-01-02T22:00:00+02:00","endDate":"2027-01-02","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Sentimiento Hall","address":{"@type":"PostalAddress","addressLocality":"Limassol","addressCountry":"CY"}},"description":"Salsa, bachata, kizomba and zouk. Between dances guests solve clues.","url":"https://citycompas.com/en/cyprus/afisha/latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02/","image":["https://citycompas.com/en/cyprus/afisha/latinoamerikanskaya-noch-s-poiskom-sokrovisch-2027-01-02/og.png"]},{"@context":"https://schema.org","@type":"Event","name":"Hike along the Karkotis river","startDate":"2027-01-03T10:45:00+02:00","endDate":"2027-01-03T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Meeting point: Saint Nicholas church","address":{"@type":"PostalAddress","addressLocality":"Kakopetria","addressCountry":"CY"}},"description":"An 8.7 km route along the Karkotis river and past the old mines. Organiser’s phone: 99 412298.","url":"https://citycompas.com/en/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/","image":["https://citycompas.com/en/cyprus/afisha/iz-troodosa-v-kakopetriyu-peshkom-2027-01-03/og.png"]}]</script>
 </body>
 </html>

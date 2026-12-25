@@ -21,6 +21,7 @@ const DICT = [
   ["'Показать ещё '", "'Show more: '"], ["'Нашлось'", "'Found'"], ["'Интересное'", "'Worth a look'"], ["'Показать все события: ещё '", "'Show all events: '"],
   ["'Ещё ' + (rel[0].day === today ? 'сегодня' : rel[0].day === tomorrow ? 'завтра'", "'More ' + (rel[0].day === today ? 'today' : rel[0].day === tomorrow ? 'tomorrow'"],
   ["'Ссылка скопирована'", "'Link copied'"],
+  ["'Не загрузилось. Проверьте интернет и нажмите ещё раз'", "'Could not load. Check your connection and tap again'"],
   ["'Сегодня'", "'Today'"], ["'Завтра'", "'Tomorrow'"], ["'Выходные'", "'Weekend'"], ["'Все события'", "'All events'"], ["'Весь Кипр'", "'All of Cyprus'"],
   // Разметка.
   ['placeholder="Название, место или город"', 'placeholder="Name, venue or city"'], ['aria-label="Поиск по афише"', 'aria-label="Search events"'],
@@ -31,7 +32,7 @@ const DICT = [
   ['aria-label="Фильтры"', 'aria-label="Filters"'], ['aria-label="Разделы сайта"', 'aria-label="Site sections"'], ['aria-label="Разделы"', 'aria-label="Sections"'],
   ['aria-label="Популярное"', 'aria-label="Popular"'], ['aria-label="Закрыть"', 'aria-label="Close"'],
   ['Ничего не нашлось. ', 'Nothing found. '], ['>Сбросить фильтры<', '>Reset filters<'], ['>Главное<', '>Highlights<'], ['>Все события<', '>All events<'],
-  ['>Бесплатно<', '>Free<'], ['>На русском<', '>In Russian<'], ['Открыть на карте ↗', 'Open in Google Maps ↗'], ['Поделиться', 'Share'], ['В календарь', 'Add to calendar'],
+  ['>Бесплатно<', '>Free<'], ['>Билеты ↗<', '>Tickets ↗<'], ['>На русском<', '>In Russian<'], ['Открыть на карте ↗', 'Open in Google Maps ↗'], ['Поделиться', 'Share'], ['В календарь', 'Add to calendar'],
   ['>Весь Кипр<', '>All of Cyprus<'], ['City Compas: гид по Кипру. Всё о Кипре в одном месте.', 'City Compas: Cyprus guide. Everything about Cyprus in one place.'],
   ['"Страница","Открыть отдельно"', '"Page","Open separately"'],
   // Районы (везде одинаково: и подписи, и значения фильтра).
