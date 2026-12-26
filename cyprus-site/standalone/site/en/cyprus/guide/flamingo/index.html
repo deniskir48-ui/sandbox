@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -222,7 +224,7 @@
   <main class="sch">
     <p class="crumb"><a href="/en/cyprus/guide/">Guide</a> · Leisure and entertainment</p>
     <h1>Where to see flamingos in Cyprus</h1>
-    <p class="lead">Every winter flamingos come to the salt lakes of Larnaca and Akrotiri. Here are 10 places: where to watch from, where to park and when to go. All of them are free.</p>
+    <p class="lead">Every winter flamingos come to the salt lakes of Larnaca and Akrotiri. Here are 10 places: where to watch from, where to park and when to go. All of them are free.</p><p class="shrow"><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
     <p class="now"><b>It is flamingo season.</b> Most birds are here from December to February. In Larnaca start at Hala Sultan Tekke, or at Pattichio Park with children. In Limassol start at the Akrotiri environmental centre.</p>
     <div class="chips fchips" role="group" aria-label="Area">
       <button class="chip" type="button" data-r="" aria-pressed="true">All <small>10</small></button>
@@ -240,7 +242,7 @@
         <p class="tx">The classic viewpoint on the west bank of Larnaca Salt Lake. The shore starts right behind the mosque.</p>
         <dl><dt>Parking</dt><dd>Free car park by the mosque, 3 minutes’ walk to the shore.</dd><dt>Light</dt><dd>Best in the afternoon, with the sun behind you and on the birds.</dd></dl>
         <ul><li>The birds move around. If there are none by the mosque, walk south along the shore: the next spot is about a kilometre away.</li><li>The mosque is open 8:30–17:00, free entry. No visitors during Friday prayers; closed on 25 December and 1 January.</li><li>The path gets muddy after rain, so wear shoes you do not mind ruining.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.885,33.60942" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8862,33.6107" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.885,33.60942" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8862,33.6107" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="south-shore" data-r="larnaca">
         <h2><i>2</i>South shore by the airport</h2>
@@ -248,7 +250,7 @@
         <p class="tx">Marked as Flamingo observatory spot on Google Maps. You can see the lake almost from the car, and there are picnic tables.</p>
         <dl><dt>Parking</dt><dd>Free parking by the shore, a couple of minutes from the water.</dd><dt>Light</dt><dd>You look north, so the sun is not in your eyes all day.</dd></dl>
         <ul><li>Handy on the way to or from the airport: the terminal is very close.</li><li>A path along the shore leads to the mosque.</li><li>No drones: this is an airport zone.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.88023,33.61691" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8812,33.6174" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.88023,33.61691" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8812,33.6174" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="pattichio" data-r="larnaca">
         <h2><i>3</i>Pattichio Park</h2>
@@ -256,7 +258,7 @@
         <p class="tx">A city park on the north shore of the lake. It reopened in August 2026 after an upgrade with two viewing platforms over the lake, a circular bridge among the trees, a playground and a café.</p>
         <dl><dt>Parking</dt><dd>Free paved car park in the park, 3 minutes’ walk to the platforms.</dd><dt>Light</dt><dd>The lake is to the south, so daytime photos are against the light. Sunsets are beautiful.</dd></dl>
         <ul><li>The most comfortable spot in Larnaca: there are toilets, and the paths suit a pushchair.</li><li>Another 500 metres along the shore brings you to a bird hide.</li><li>The lake trail runs through the park to the Kamares Aqueduct.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.90694,33.62655" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.90538,33.62554" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.90694,33.62655" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.90538,33.62554" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="artemidos" data-r="larnaca">
         <h2><i>4</i>Trail from Artemidos Avenue</h2>
@@ -264,7 +266,7 @@
         <p class="tx">The east shore of the lake and the start of the 4 km trail. The shore begins right by the car park, with the mosque on the far side.</p>
         <dl><dt>Parking</dt><dd>Free unpaved car park at the start of the trail.</dd><dt>Light</dt><dd>Best in the morning: you look west with the sun behind you. At sunset the mosque is a silhouette.</dd></dl>
         <ul><li>Walk north towards Pattichio Park: the shore is close all the way.</li><li>The trail is not a loop: you return the same way.</li><li>The Artemidos Ave. – Salt Lake bus stop is nearby.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.8956,33.63082" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.89821,33.62979" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.8956,33.63082" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.89821,33.62979" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="spiros" data-r="larnaca">
         <h2><i>5</i>Spiros and Meneou, south of the airport</h2>
@@ -272,7 +274,7 @@
         <p class="tx">A chain of shallow lakes between the airport and the sea. On 22 November more than 1,500 flamingos were counted at Spiros Pool, when the main lake had fewer than a hundred.</p>
         <dl><dt>Parking</dt><dd>Roadside space on the lake side, opposite the entrance to Yialos Village. BirdLife Cyprus groups meet here.</dd><dt>Light</dt><dd>The lake is north of the road, so the sun is not a problem.</dd></dl>
         <ul><li>Try here if there is nobody by the mosque: it is about 10–15 minutes by car.</li><li>No facilities; watch from the roadside. Do not drive onto the salt flat, cars get stuck.</li><li>Spiros Pool itself is a little further, towards the beach. We have not checked whether parking is allowed there.</li><li>A second spot is Soros lake in Meneou, a kilometre away. It gets shallow in dry weather.</li><li>On 27 February at 9:00 a BirdLife Cyprus lakes walk starts here. See their calendar, linked below, for terms and booking.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.84913,33.62123" target="_blank" rel="noopener">Directions ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.84411,33.61485" target="_blank" rel="noopener">Directions: Soros lake in Meneou ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.84913,33.62123" target="_blank" rel="noopener">Directions ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.84411,33.61485" target="_blank" rel="noopener">Directions: Soros lake in Meneou ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="oroklini" data-r="larnaca">
         <h2><i>6</i>Oroklini Lake</h2>
@@ -280,7 +282,7 @@
         <p class="tx">A small lake with two bird hides. Flamingos are not here every day, but the birds are closer and you can sit under a roof.</p>
         <dl><dt>Parking</dt><dd>South hide: free parking right next to it. The north hide with the information kiosk is on Spyrou Kyprianou road and has its own parking.</dd><dt>Light</dt><dd>From the south hide you look north, so the sun is not a problem.</dd></dl>
         <ul><li>The south hide is better: it overlooks most of the lake.</li><li>Do not go past the fence.</li><li>Worth it without flamingos too: lapwings, stilts and ducks.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.964,33.6555" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.96389,33.65535" target="_blank" rel="noopener">Viewpoint ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.97068,33.65436" target="_blank" rel="noopener">Directions: north hide ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.964,33.6555" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.96389,33.65535" target="_blank" rel="noopener">Viewpoint ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.97068,33.65436" target="_blank" rel="noopener">Directions: north hide ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="akrotiri-centre" data-r="limassol">
         <h2><i>7</i>Environmental centre in Akrotiri village</h2>
@@ -288,7 +290,7 @@
         <p class="tx">The best spot near Limassol. The deck overlooks the whole salt lake and has four telescopes. Entry is free.</p>
         <dl><dt>Parking</dt><dd>Visitor parking at the centre.</dd><dt>Light</dt><dd>You look north, so the sun is not a problem.</dd></dl>
         <ul><li>Open weekdays 7:30–14:00 and Sunday 9:00–13:00; closed on Saturdays and public holidays. Websites give different hours, so call first: +357 25 826562.</li><li>The birds are usually far away: without a telescope or binoculars you see pink dots.</li><li>Melani, a rare black flamingo, comes here. She was seen again in November.</li><li>There is an exhibition about local birds and a playground.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60007,32.96075" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60064,32.96034" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60007,32.96075" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60064,32.96034" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="cats" data-r="limassol">
         <h2><i>8</i>Kourteli Trail by the cat monastery</h2>
@@ -296,7 +298,7 @@
         <p class="tx">The south-east shore of Akrotiri Salt Lake. An easy trail leads from the Monastery of St Nicholas of the Cats to a viewpoint by the lake.</p>
         <dl><dt>Parking</dt><dd>Free car park by the monastery. The trail starts opposite its gates and takes 15–20 minutes to the viewpoint.</dd><dt>Light</dt><dd>Best in the morning: you look west with the sun behind you.</dd></dl>
         <ul><li>Come here when the environmental centre is closed: the trail is always open.</li><li>Expect big puddles after rain. Do not go past the end-of-trail sign.</li><li>Bring binoculars, the birds often stay in the middle of the lake.</li><li>Dozens of cats live at the monastery; children love it.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60088,32.98644" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60693,32.98561" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60088,32.98644" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60693,32.98561" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="ladys-mile" data-r="limassol">
         <h2><i>9</i>Lady’s Mile and the Zakaki hide</h2>
@@ -304,7 +306,7 @@
         <p class="tx">Behind Lady’s Mile beach there are shallow lagoons where flamingos feed right by the road. On 15 November more than 250 were seen at the Zakaki run-off.</p>
         <dl><dt>Parking</dt><dd>Several free parking areas by the beach. The Zakaki hide has its own small paved one.</dd><dt>Light</dt><dd>Best in the morning: the lagoons are west of the road.</dd></dl>
         <ul><li>Drive slowly along the beach and look away from the sea.</li><li>The road is unpaved, with potholes and puddles after rain.</li><li>Reeds block part of the view from the Zakaki hide, and flamingos are not always visible from it.</li><li>You can also walk: the 4.3 km Lady’s Mile trail starts behind the football stadium.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.621,33.00566" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.6215,33.004" target="_blank" rel="noopener">Viewpoint ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.64293,33.00386" target="_blank" rel="noopener">Directions: Zakaki hide ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.621,33.00566" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.6215,33.004" target="_blank" rel="noopener">Viewpoint ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.64293,33.00386" target="_blank" rel="noopener">Directions: Zakaki hide ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="paralimni" data-r="east">
         <h2><i>10</i>Paralimni Lake</h2>
@@ -312,7 +314,7 @@
         <p class="tx">A shallow lake on the edge of town, the closest to Ayia Napa and Protaras. When there is plenty of water the flamingos come near the shore. In a dry winter the lake is empty.</p>
         <dl><dt>Parking</dt><dd>Birdwatchers leave the car behind the Super Action store, next to Lidl, and walk along the lake. We have not checked whether lake visitors may park there.</dd><dt>Light</dt><dd>Best in the morning: you are on the east shore with the sun behind you.</dd></dl>
         <ul><li>Check first whether there is water: we found no flamingo reports from here this winter.</li><li>No hides or benches; watch from the shore.</li><li>Around 1 February BirdLife Cyprus usually runs a birdwatching day here.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=35.04812,33.97369" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=35.04292,33.97067" target="_blank" rel="noopener">Viewpoint ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=35.04812,33.97369" target="_blank" rel="noopener">Directions to the parking ↗</a><a href="https://www.google.com/maps/search/?api=1&query=35.04292,33.97067" target="_blank" rel="noopener">Viewpoint ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
     </div>
     <section class="sec"><h2 class="grp">Where they were seen this winter</h2><table class="ptab"><thead><tr><th scope="col">Date</th><th scope="col">Where</th><th scope="col">How many</th></tr></thead><tbody><tr><td>13 December</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Akrotiri Salt Lake</a></td><td>300+</td></tr><tr><td>22 November</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Spiros Pool by Larnaca Airport</a></td><td>1500+</td></tr><tr><td>17 November</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Larnaca Salt Lake</a></td><td>92</td></tr><tr><td>15 November</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Zakaki run-off, near Lady&#39;s Mile</a></td><td>250+</td></tr><tr><td>12 November</td><td><a href="https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri" target="_blank" rel="noopener">Akrotiri Salt Lake</a></td><td>1000+</td></tr></tbody></table><p>These are observers’ reports, not a full count. See the <a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">BirdLife Cyprus page</a> for the latest: it is updated every few days.</p></section><section class="sec"><h2 class="grp">When to go</h2><table class="ptab"><thead><tr><th scope="col">Month</th><th scope="col">What to expect</th></tr></thead><tbody><tr><td>November</td><td>The first flocks arrive after rain</td></tr><tr><td>December – February</td><td>The best time, most birds</td></tr><tr><td>March</td><td>Some birds are still here</td></tr><tr><td>April – October</td><td>The lakes dry up, few or no birds</td></tr></tbody></table><p>It all depends on rain: flamingos feed in shallow water and leave when a lake dries out or gets too deep.</p><p>Come in the morning or an hour and a half before sunset. The sun sets at about 16:40 in late December, 16:55 in mid-January and 17:10 in early February. On windy days the birds stay further from the shore.</p></section><section class="sec"><h2 class="grp">How not to scare them</h2><ul><li>Do not walk or drive into the lake, even if it looks dry. At Larnaca Salt Lake it is forbidden.</li><li>If the birds raise their heads and start walking away, you are too close.</li><li>Leave the drone at home: the Larnaca lakes are in the airport zone, and Akrotiri is a military area.</li><li>Keep dogs on a lead and do not feed the birds.</li></ul></section><section class="sec"><h2 class="grp">What to bring</h2><ul><li>Binoculars. Without them distant flocks are just pink dots.</li><li>For photos, a lens from 300 mm. A phone is enough only if you are lucky.</li><li>A warm windproof jacket: the lakes are open to the wind.</li><li>Shoes for mud and some water: there are almost no shops by the viewpoints.</li></ul></section>
@@ -373,5 +375,6 @@
   }
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); boot(); } }, { rootMargin: '300px' }); io.observe(box); } else boot();
 })();</script>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

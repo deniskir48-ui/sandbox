@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -245,7 +247,7 @@
       <dt>Cities</dt><dd>Famagusta, Iskele, Long Beach</dd><dt>Office</dt><dd>Famagusta, İsmet İnönü Blv, near the EMU university</dd><dt>Airports</dt><dd>Ercan; meeting in Larnaca with the car handed over on the north side</dd><dt>Delivery</dt><dd>free in Famagusta, Iskele, Long Beach and the Derynia crossing point</dd>
       <dt>Phone</dt><dd><a href="tel:+905469961004">+90 546 996 1004</a></dd><dt>Messengers</dt><dd>WhatsApp <a href="https://wa.me/905469961004" target="_blank" rel="noopener">+90 546 996 1004</a>, Telegram <a href="https://t.me/kiprarent_bot" target="_blank" rel="noopener">@kiprarent_bot</a></dd><dt>Email</dt><dd><a href="mailto:info@kiprarent.com">info@kiprarent.com</a></dd><dt>Website</dt><dd><a href="https://kiprarent.com/" target="_blank" rel="noopener">kiprarent.com</a></dd>
     </dl>
-    <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kipra%20Rent%20A%20Car%2C%20Famagusta%2C%20%C4%B0smet%20%C4%B0n%C3%B6n%C3%BC%20Blv%2C%20near%20the%20EMU%20university%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a></div>
+    <div class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kipra%20Rent%20A%20Car%2C%20Famagusta%2C%20%C4%B0smet%20%C4%B0n%C3%B6n%C3%BC%20Blv%2C%20near%20the%20EMU%20university%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></div>
     <section class="sec"><h2 class="grp">Prices</h2><table class="ptab"><thead><tr><th scope="col">Class, automatic</th><th scope="col">1 day</th><th scope="col">2 days</th><th scope="col">3–29 days</th><th scope="col">30+ days</th></tr></thead><tbody><tr><td>Economy</td><td class="pr">€76</td><td class="pr">€40</td><td class="pr">€29</td><td class="pr">€23</td></tr><tr><td>Comfort</td><td class="pr">€85</td><td class="pr">€63</td><td class="pr">€46</td><td class="pr">€37</td></tr><tr><td>Family, 7 seats</td><td class="pr">€95</td><td class="pr">€80</td><td class="pr">€55</td><td class="pr">€49</td></tr></tbody></table><p>Price per day; it changes with the season.</p></section>
     <section class="sec"><h2 class="grp">What is added to the price</h2><table class="ptab fees"><tbody><tr><td>Airport</td><td>Ercan €56, Larnaca with a transfer €85, each way</td></tr></tbody></table></section>
     <section class="sec"><h2 class="grp">Good to know</h2><ul><li>Full CASCO cover can be added when booking for a fee.</li></ul></section>
@@ -266,5 +268,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

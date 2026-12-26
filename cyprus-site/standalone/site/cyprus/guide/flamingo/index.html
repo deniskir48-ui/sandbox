@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -222,7 +224,7 @@
   <main class="sch">
     <p class="crumb"><a href="/cyprus/guide/">Гид</a> · Досуг и развлечения</p>
     <h1>Где посмотреть фламинго на Кипре</h1>
-    <p class="lead">Каждую зиму фламинго прилетают на солёные озёра Ларнаки и Акротири. Собрали 10 мест: откуда смотреть, где поставить машину и в какое время ехать. Все места бесплатные.</p>
+    <p class="lead">Каждую зиму фламинго прилетают на солёные озёра Ларнаки и Акротири. Собрали 10 мест: откуда смотреть, где поставить машину и в какое время ехать. Все места бесплатные.</p><p class="shrow"><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
     <p class="now"><b>Сейчас сезон.</b> Больше всего птиц с декабря по февраль. Если вы в Ларнаке, начните с мечети Хала Султан Текке, а если едете с детьми – с парка Паттихио. В Лимассоле начните с экоцентра в Акротири.</p>
     <div class="chips fchips" role="group" aria-label="Где">
       <button class="chip" type="button" data-r="" aria-pressed="true">Все <small>10</small></button>
@@ -240,7 +242,7 @@
         <p class="tx">Классическая точка на западном берегу Солёного озера Ларнаки. Берег начинается сразу за мечетью.</p>
         <dl><dt>Машина</dt><dd>Бесплатная стоянка у мечети, до берега 3 минуты пешком.</dd><dt>Свет</dt><dd>Лучше после обеда: солнце за спиной и светит на птиц.</dd></dl>
         <ul><li>Птицы переходят с места на место. Если у мечети пусто, пройдите по берегу на юг, до следующей точки около километра.</li><li>Мечеть открыта с 8:30 до 17:00, вход бесплатный. Во время пятничной молитвы не пускают, 25 декабря и 1 января закрыто.</li><li>После дождя тропа раскисает, нужна обувь, которую не жалко.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.885,33.60942" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8862,33.6107" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.885,33.60942" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8862,33.6107" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="south-shore" data-r="larnaca">
         <h2><i>2</i>Южный берег у аэропорта</h2>
@@ -248,7 +250,7 @@
         <p class="tx">На Google Картах точка подписана Flamingo observatory spot. Озеро видно почти от машины, рядом столы для пикника.</p>
         <dl><dt>Машина</dt><dd>Бесплатная стоянка у берега, до воды пара минут.</dd><dt>Свет</dt><dd>Смотрите на север, поэтому солнце не слепит весь день.</dd></dl>
         <ul><li>Удобно по дороге в аэропорт или обратно: терминал совсем рядом.</li><li>Отсюда по дорожке вдоль берега можно дойти до мечети.</li><li>Дрон запускать нельзя: это зона аэропорта.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.88023,33.61691" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8812,33.6174" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.88023,33.61691" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.8812,33.6174" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="pattichio" data-r="larnaca">
         <h2><i>3</i>Парк Паттихио</h2>
@@ -256,7 +258,7 @@
         <p class="tx">Городской парк на северном берегу озера. После реконструкции его открыли в августе 2026 года: появились две смотровые площадки над озером, круговой мост среди деревьев, площадка для детей и кафе.</p>
         <dl><dt>Машина</dt><dd>Бесплатная асфальтовая стоянка в парке, до площадок 3 минуты пешком.</dd><dt>Свет</dt><dd>Озеро отсюда к югу, поэтому днём снимать придётся против света. Зато красивые закаты.</dd></dl>
         <ul><li>Самое удобное место в Ларнаке: есть туалеты, дорожки подходят для коляски.</li><li>Ещё 500 метров по берегу – и будет укрытие для наблюдения за птицами.</li><li>Через парк идёт тропа вдоль озера, до акведука Камарес.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.90694,33.62655" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.90538,33.62554" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.90694,33.62655" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.90538,33.62554" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="artemidos" data-r="larnaca">
         <h2><i>4</i>Тропа с проспекта Артемидос</h2>
@@ -264,7 +266,7 @@
         <p class="tx">Восточный берег озера, начало тропы на 4 км. Берег начинается у самой стоянки, мечеть видно на другой стороне.</p>
         <dl><dt>Машина</dt><dd>Бесплатная грунтовая стоянка у начала тропы.</dd><dt>Свет</dt><dd>Лучше утром: смотрите на запад и солнце за спиной. На закате мечеть видна силуэтом.</dd></dl>
         <ul><li>Идите по тропе на север, в сторону парка Паттихио: берег рядом всю дорогу.</li><li>Тропа не кольцевая: обратно возвращаетесь тем же путём.</li><li>Рядом остановка автобуса Artemidos Ave. – Salt Lake.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.8956,33.63082" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.89821,33.62979" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.8956,33.63082" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.89821,33.62979" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="spiros" data-r="larnaca">
         <h2><i>5</i>Спирос и Менеу, к югу от аэропорта</h2>
@@ -272,7 +274,7 @@
         <p class="tx">Цепочка мелких озёр между аэропортом и морем. 22 ноября у Spiros Pool насчитали больше 1500 фламинго, когда на главном озере было меньше ста.</p>
         <dl><dt>Машина</dt><dd>Карман у дороги со стороны озера, напротив въезда в Yialos Village. Здесь встречается группа BirdLife Cyprus.</dd><dt>Свет</dt><dd>Озеро лежит к северу от дороги, солнце не мешает.</dd></dl>
         <ul><li>Проверьте это место, если у мечети никого нет: до него минут 10–15 на машине.</li><li>Удобств нет, смотрите с обочины. На солончак не заезжайте, машина завязнет.</li><li>Сам Spiros Pool чуть дальше, в сторону пляжа. Есть ли там разрешённая стоянка, мы не проверяли.</li><li>Вторая точка – озеро Сорос в Менеу, в километре отсюда. В сухую погоду оно мелеет.</li><li>27 февраля в 9:00 отсюда начинается экскурсия BirdLife Cyprus по озёрам. Условия и запись – в календаре общества, ссылка внизу.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.84913,33.62123" target="_blank" rel="noopener">Маршрут ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.84411,33.61485" target="_blank" rel="noopener">Маршрут: озеро Сорос в Менеу ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.84913,33.62123" target="_blank" rel="noopener">Маршрут ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.84411,33.61485" target="_blank" rel="noopener">Маршрут: озеро Сорос в Менеу ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="oroklini" data-r="larnaca">
         <h2><i>6</i>Озеро Ороклини</h2>
@@ -280,7 +282,7 @@
         <p class="tx">Маленькое озеро с двумя укрытиями. Фламинго бывают не каждый день, зато птицы ближе и сидеть можно под крышей.</p>
         <dl><dt>Машина</dt><dd>Южное укрытие: бесплатная стоянка прямо у него. Северное, с информационным киоском, стоит у дороги Spyrou Kyprianou, там тоже своя стоянка.</dd><dt>Свет</dt><dd>Из южного укрытия смотрите на север, солнце не мешает.</dd></dl>
         <ul><li>Южное укрытие лучше: оттуда видна большая часть озера.</li><li>За ограду заходить нельзя.</li><li>Без фламинго тоже интересно: чибисы, ходулочники, утки.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.964,33.6555" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.96389,33.65535" target="_blank" rel="noopener">Точка обзора ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.97068,33.65436" target="_blank" rel="noopener">Маршрут: северное укрытие ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.964,33.6555" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.96389,33.65535" target="_blank" rel="noopener">Точка обзора ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.97068,33.65436" target="_blank" rel="noopener">Маршрут: северное укрытие ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="akrotiri-centre" data-r="limassol">
         <h2><i>7</i>Экоцентр в деревне Акротири</h2>
@@ -288,7 +290,7 @@
         <p class="tx">Лучшая точка у Лимассола. С площадки видно всё Солёное озеро, на ней стоят четыре телескопа. Вход бесплатный.</p>
         <dl><dt>Машина</dt><dd>Стоянка у центра для посетителей.</dd><dt>Свет</dt><dd>Смотрите на север, солнце не мешает.</dd></dl>
         <ul><li>Открыто в будни 7:30–14:00, в воскресенье 9:00–13:00. В субботу и праздники закрыто. Часы на разных сайтах отличаются, лучше позвонить: +357 25 826562.</li><li>Птицы обычно далеко: без телескопа или бинокля видны розовые точки.</li><li>Сюда прилетает Мелани, редкий чёрный фламинго. В ноябре её снова видели.</li><li>Внутри выставка про местных птиц и детская площадка.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60007,32.96075" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60064,32.96034" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60007,32.96075" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60064,32.96034" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="cats" data-r="limassol">
         <h2><i>8</i>Тропа Куртели у «кошачьего» монастыря</h2>
@@ -296,7 +298,7 @@
         <p class="tx">Юго-восточный берег озера Акротири. От монастыря Святого Николая лёгкая тропа ведёт к смотровой точке у озера.</p>
         <dl><dt>Машина</dt><dd>Бесплатная стоянка у монастыря. Тропа начинается напротив его ворот, до точки 15–20 минут.</dd><dt>Свет</dt><dd>Лучше утром: смотрите на запад и солнце за спиной.</dd></dl>
         <ul><li>Сюда стоит ехать, когда экоцентр закрыт: тропа открыта всегда.</li><li>После дождя на тропе большие лужи. За знак конца тропы не ходите.</li><li>Возьмите бинокль, птицы часто держатся на середине озера.</li><li>В монастыре живут десятки кошек, детям понравится.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60088,32.98644" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60693,32.98561" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.60088,32.98644" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.60693,32.98561" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="ladys-mile" data-r="limassol">
         <h2><i>9</i>Lady&#39;s Mile и укрытие в Закаки</h2>
@@ -304,7 +306,7 @@
         <p class="tx">За пляжем Lady&#39;s Mile мелкие лагуны, фламинго кормятся прямо у дороги. 15 ноября у стока Закаки видели больше 250.</p>
         <dl><dt>Машина</dt><dd>У пляжа несколько бесплатных стоянок. У укрытия в Закаки своя асфальтовая, на пару машин.</dd><dt>Свет</dt><dd>Лучше утром: лагуны к западу от дороги.</dd></dl>
         <ul><li>Медленно проедьте вдоль пляжа и смотрите в сторону от моря.</li><li>Дорога грунтовая, после дождя бывают ямы и лужи.</li><li>Из укрытия в Закаки часть вида закрывает тростник, фламинго оттуда видны не всегда.</li><li>Можно и пешком: тропа Lady&#39;s Mile, 4,3 км, начинается за футбольным стадионом.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.621,33.00566" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.6215,33.004" target="_blank" rel="noopener">Точка обзора ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.64293,33.00386" target="_blank" rel="noopener">Маршрут: укрытие в Закаки ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=34.621,33.00566" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=34.6215,33.004" target="_blank" rel="noopener">Точка обзора ↗</a><a href="https://www.google.com/maps/dir/?api=1&destination=34.64293,33.00386" target="_blank" rel="noopener">Маршрут: укрытие в Закаки ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
       <article class="spot" id="paralimni" data-r="east">
         <h2><i>10</i>Озеро Паралимни</h2>
@@ -312,7 +314,7 @@
         <p class="tx">Мелкое озеро на краю города, ближайшее к Айя-Напе и Протарасу. Когда воды много, фламинго подходят близко к берегу. В сухую зиму озеро пустое.</p>
         <dl><dt>Машина</dt><dd>Наблюдатели оставляют машину за магазином Super Action, рядом с Lidl, и идут вдоль озера. Разрешена ли там стоянка для гостей озера, мы не проверяли.</dd><dt>Свет</dt><dd>Лучше утром: вы на восточном берегу и солнце за спиной.</dd></dl>
         <ul><li>Сначала узнайте, есть ли вода: этой зимой сообщений о фламинго здесь мы не нашли.</li><li>Укрытий и лавочек нет, смотрите с берега.</li><li>Около 1 февраля BirdLife Cyprus обычно проводит здесь день наблюдения за птицами.</li></ul>
-        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=35.04812,33.97369" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=35.04292,33.97067" target="_blank" rel="noopener">Точка обзора ↗</a></p>
+        <p class="lk"><a href="https://www.google.com/maps/dir/?api=1&destination=35.04812,33.97369" target="_blank" rel="noopener">Маршрут к стоянке ↗</a><a href="https://www.google.com/maps/search/?api=1&query=35.04292,33.97067" target="_blank" rel="noopener">Точка обзора ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
       </article>
     </div>
     <section class="sec"><h2 class="grp">Где их видели этой зимой</h2><table class="ptab"><thead><tr><th scope="col">Дата</th><th scope="col">Где</th><th scope="col">Сколько</th></tr></thead><tbody><tr><td>13 декабря</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Солёное озеро Акротири</a></td><td>300+</td></tr><tr><td>22 ноября</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Spiros Pool у аэропорта Ларнаки</a></td><td>1500+</td></tr><tr><td>17 ноября</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Солёное озеро Ларнаки</a></td><td>92</td></tr><tr><td>15 ноября</td><td><a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">Сток Закаки, рядом с Lady&#39;s Mile</a></td><td>250+</td></tr><tr><td>12 ноября</td><td><a href="https://cyprus-mail.com/2026/11/12/flamingos-and-rare-melani-return-to-akrotiri" target="_blank" rel="noopener">Солёное озеро Акротири</a></td><td>1000+</td></tr></tbody></table><p>Это сообщения наблюдателей, а не полный подсчёт. Свежие записи смотрите на <a href="https://birdlifecyprus.org/guide-to-birdwatching/recent-sightings/" target="_blank" rel="noopener">странице BirdLife Cyprus</a>: её обновляют каждые несколько дней.</p></section><section class="sec"><h2 class="grp">Когда ехать</h2><table class="ptab"><thead><tr><th scope="col">Месяц</th><th scope="col">Чего ждать</th></tr></thead><tbody><tr><td>Ноябрь</td><td>После дождей прилетают первые стаи</td></tr><tr><td>Декабрь – февраль</td><td>Лучшее время, птиц больше всего</td></tr><tr><td>Март</td><td>Часть птиц ещё здесь</td></tr><tr><td>Апрель – октябрь</td><td>Озёра пересыхают, птиц мало или нет</td></tr></tbody></table><p>Всё зависит от дождей: фламинго кормятся на мелководье и улетают, когда озеро высыхает или становится слишком глубоким.</p><p>Приезжайте утром или за полтора часа до заката. В конце декабря солнце садится около 16:40, в середине января около 16:55, в начале февраля около 17:10. В ветреный день птицы держатся дальше от берега.</p></section><section class="sec"><h2 class="grp">Как не спугнуть</h2><ul><li>Не заходите и не заезжайте в озеро, даже если оно кажется сухим. На Солёном озере Ларнаки это запрещено.</li><li>Если птицы подняли головы и пошли прочь, вы слишком близко.</li><li>Дрон оставьте дома: озёра Ларнаки в зоне аэропорта, а Акротири – военная территория.</li><li>Собаку держите на поводке, птиц не кормите.</li></ul></section><section class="sec"><h2 class="grp">Что взять</h2><ul><li>Бинокль. Без него дальние стаи – просто розовые точки.</li><li>Для фото объектив от 300 мм. Телефона хватит, только если повезёт.</li><li>Куртку от ветра: у озёр открытое место.</li><li>Обувь для грязи и воду: магазинов у точек почти нет.</li></ul></section>
@@ -373,5 +375,6 @@
   }
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); boot(); } }, { rootMargin: '300px' }); io.observe(box); } else boot();
 })();</script>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

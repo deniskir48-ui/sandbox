@@ -1285,14 +1285,16 @@ ${proto ? PROTO_CSS : ''}  </style>
       // «Поделиться»: системное меню, где оно есть; иначе ссылка копируется. Ссылка всегда на страницу сайта.
       el('s-share').addEventListener('click', function () {
         if (!cur) return;
-        share(SHARE + '#' + cur, DATA[cur].title);
+        // Есть своя страница – ссылка на неё (у неё своя картинка), нет – на карточку в афише. В тексте – когда, где и сколько.
+        var x = DATA[cur], F = function (i) { return x.facts.filter(function (p) { return i.indexOf(p[0]) >= 0; })[0]; }, pg = F(['Страница', 'Page']), w = F(['Когда', 'When']), g = F(['Где', 'Where']), c = F(['Стоимость', 'Price']);
+        share(pg ? new URL(pg[2], SHARE).href : SHARE + '#' + cur, x.title, [x.title, w && w[1], [g && g[1], c && c[1]].filter(Boolean).join(', ')].filter(Boolean).join('\\n'));
       });
-      function share(url, title) {
+      function share(url, title, text) {
         var copy = function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast('Ссылка скопирована'); }, function () { toast(url); });
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text ? text + '\\n' + url : url).then(function () { toast(text ? 'Скопировано. Вставьте в чат' : 'Ссылка скопирована'); }, function () { toast(url); });
           else toast(url);
         };
-        if (navigator.share) navigator.share({ title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
+        if (navigator.share) navigator.share(text ? { title: title, text: text, url: url } : { title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
         else copy();
       }
 ${artifact ? '' : `      // «В календарь»: файл .ics — его открывают календари iPhone, Android и Outlook.
@@ -2083,6 +2085,31 @@ const pages = [];
   const f = path.join(dir, e.name);
   if (e.isDirectory()) walk(f); else if (e.name === 'index.html') { const p = `/${path.relative(SITE_DIR, dir).split(path.sep).join('/')}/`.replace(/\/+$/, '/'); if (!NOINDEX.has(p)) pages.push(p); }
 } })(SITE_DIR);
+// «Поделиться» на карточках и страницах (DEC-W162): кнопка ставится сборкой, чтобы при загрузке ничего не прыгало. Афиша, «Рождество» и «Знакомства» делятся из карточки события.
+{
+  const v = createHash('sha1').update(fs.readFileSync(path.resolve('static/share.js'))).digest('hex').slice(0, 8);
+  const skip = /^\/(en\/)?(about\/|cyprus\/(guide\/|articles\/|afisha\/|christmas\/(znakomstva\/)?)?)?$/;
+  const n = { acts: 0, row: 0 };
+  // Своё сообщение вместо заголовка, где есть чем зацепить.
+  const SAY = { '/cyprus/articles/prazdniki-kipr/': '5 дней отпуска – 11 дней отдыха. Все праздники Кипра на 2027 год', '/en/cyprus/articles/prazdniki-kipr/': '5 days of leave, 11 days off. All Cyprus public holidays in 2027' };
+  for (const p of [...new Set(pages.concat([...NOINDEX]))]) {
+    const f = path.join(SITE_DIR, p, 'index.html'); if (skip.test(p) || !fs.existsSync(f)) continue;
+    let h = fs.readFileSync(f, 'utf8'); if (h.includes('<button type="button" class="shr"') || h.includes('id="s-share"')) continue;
+    if (/<p class="past"><b>/.test(h)) continue;  // прошедшее событие звать некого
+    const say = SAY[p], btn = `<button type="button" class="shr"${say ? ` data-t="${esc(say)}"` : ''}>${svg('share')}${p.startsWith('/en/') ? 'Share' : 'Поделиться'}</button>`, row = `<p class="shrow">${btn}</p>`;
+    if (/class="spot"/.test(h)) h = h.replace(/(<p class="(?:acts|lk)">)([\s\S]*?)(<\/p>)/g, (_, a, b, c) => a + b + btn + c);
+    const before = h;
+    if (!/class="spot"/.test(h)) h = h.replace(/(<(div|p) class="acts"[^>]*>)([\s\S]*?)(<\/\2>)/, (_, a, t, b, c) => a + b + btn + c);
+    if (h !== before) n.acts++;
+    else {  // статьи, подборки и карточки без кнопок: под заголовком – после строки с датой, вступления или самого заголовка
+      const m = /<main[^>]*>/.exec(h), at = m ? m.index : 0, tail = h.slice(at);
+      const re = [/<p class="meta">[\s\S]*?<\/p>/, /<p class="lead">[\s\S]*?<\/p>/, /<h1[^>]*>[\s\S]*?<\/h1>/].map((x) => x.exec(tail)).filter((x) => x && x.index < 6000).sort((a, b) => b.index - a.index)[0];
+      if (!re) continue; const k = at + re.index + re[0].length; h = h.slice(0, k) + row + h.slice(k); n.row++;
+    }
+    fs.writeFileSync(f, h.replace(/<\/body>/, `<script src="/share.js?v=${v}" defer></script>\n</body>`));
+  }
+  console.log(`«Поделиться»: на карточках ${n.acts}, под заголовком ${n.row}`);
+}
 // lastmod (16.12): дата последнего настоящего изменения страницы, а не дата сборки. Хеш содержимого и дата хранятся
 // в src/data/page-dates.json; у новой для журнала страницы дата берётся из git (последний коммит этого файла), иначе сегодня.
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
@@ -2109,7 +2136,7 @@ const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
 // Дата меняется от содержания, а не от оформления: общий стиль стоит внутри каждой страницы, и правка одного шрифта «обновляла» 800 страниц (DEC-W155).
-const contentOf = (html) => html.replace(/\n {4,6}<a class="tgl"[\s\S]*?<\/a>|<a class="tgf"[\s\S]*?<\/a>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters)\.js[^>]*><\/script>\n?/g, '')
+const contentOf = (html) => html.replace(/\n {4,6}<a class="tgl"[\s\S]*?<\/a>|<a class="tgf"[\s\S]*?<\/a>|<p class="shrow">[\s\S]*?<\/p>|<button type="button" class="shr"[^>]*>[\s\S]*?<\/button>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters|share)\.js[^>]*><\/script>\n?/g, '')
   .replace(/<p class="acts">[\s\S]*?<\/p>/g, '');  // кнопки «Билеты» и «Карта» повторяют строки фактов
 const newDates = {};
 for (const p of pages) {

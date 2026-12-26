@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -224,7 +226,7 @@
   <main class="sch">
     <p class="crumb"><a href="/en/cyprus/guide/">Guide</a> · Leisure and entertainment</p>
     <h1>Where to see donkeys in Cyprus</h1>
-    <p class="lead">In Cyprus you can feed donkeys by hand, pet them and take them for a walk. Here are six places that welcome visitors: how many donkeys they have, when they open and what it costs.</p>
+    <p class="lead">In Cyprus you can feed donkeys by hand, pet them and take them for a walk. Here are six places that welcome visitors: how many donkeys they have, when they open and what it costs.</p><p class="shrow"><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
     <p class="now"><b>Where to start.</b> Golden Donkeys in Skarinou has the most donkeys. From Limassol, Apesia Hills is closer; from Paphos, go to Trakkos or Argonaftis.</p>
     <div class="chips fchips" role="group" aria-label="Area">
       <button class="chip" type="button" data-r="" aria-pressed="true">All <small>6</small></button>
@@ -243,7 +245,7 @@
         <p class="tx">The biggest donkey farm on the island, halfway between Larnaca and Limassol. You can feed, brush and pet the donkeys and take them for a walk; children ride with a member of staff.</p>
         <dl><dt>Hours</dt><dd>November to March 10:00–17:00, April to October 10:00–19:00, daily. Closed on 25 December, 1 January and Easter Sunday.</dd><dt>Price</dt><dd>At the farm’s own events in 2025, entry without lunch was €5, or €3 for children. The website lists no prices, so call to check.</dd></dl>
         <ul><li>There is also a playground, a restaurant, an old olive press and a shop with donkey milk cosmetics.</li><li>From September to May there is a Sunday buffet.</li><li>No answer? The farm’s second number is +357 99 563727.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8181669,33.33394" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799620736">Call</a><a class="ln" href="https://goldendonkeys.com/" target="_blank" rel="noopener">Website ↗</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8181669,33.33394" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799620736">Call</a><a class="ln" href="https://goldendonkeys.com/" target="_blank" rel="noopener">Website ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="camel-park" data-r="larnaca">
         <h2><i>2</i>Camel Park, Mazotos</h2>
@@ -251,7 +253,7 @@
         <p class="tx">The stars here are the camels, about 60 of them, but children can ride donkeys too. The park also has ponies, alpacas, lemurs, deer and ostriches.</p>
         <dl><dt>Hours</dt><dd>November to March 9:00–17:00, April to October 9:00–19:00.</dd><dt>Price</dt><dd>Entry €8, children €5. A donkey ride for a child is €5.</dd></dl>
         <ul><li>From April to October the ticket includes the pool.</li><li>If you only want donkeys, choose a farm: they are not the main thing here.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8000904,33.5075802" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35724991243">Call</a><a class="ln" href="https://camel-park.com/" target="_blank" rel="noopener">Website ↗</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8000904,33.5075802" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35724991243">Call</a><a class="ln" href="https://camel-park.com/" target="_blank" rel="noopener">Website ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="apesia-hills" data-r="limassol">
         <h2><i>3</i>Apesia Hills, Apesia</h2>
@@ -259,7 +261,7 @@
         <p class="tx">A farm in the foothills, about 17 km from Limassol. Ride a donkey or walk beside one over the hills to the herd, then taste donkey milk.</p>
         <dl><dt>Hours</dt><dd>Daily 9:00–19:00.</dd><dt>Price</dt><dd>Pay on site. A 2024 review mentions €6 for entry and €4 for children; rides are extra.</dd></dl>
         <ul><li>There is a playground, a café, a shop and a pool in summer.</li><li>If you miss the turn in the village, call the farm and they will guide you.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apesia%20Hills%20Donkey%20Riding%20Park%2C%20Apesia%2C%20Cyprus" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35796713034">Call</a><a class="ln" href="https://www.instagram.com/apesiahills_farm" target="_blank" rel="noopener">Instagram ↗</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Apesia%20Hills%20Donkey%20Riding%20Park%2C%20Apesia%2C%20Cyprus" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35796713034">Call</a><a class="ln" href="https://www.instagram.com/apesiahills_farm" target="_blank" rel="noopener">Instagram ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="argonaftis" data-r="paphos">
         <h2><i>4</i>Argonaftis, Kelokedara</h2>
@@ -267,7 +269,7 @@
         <p class="tx">A farm in the hills above Paphos with donkey rides, tours and village food in its own restaurant.</p>
         <dl><dt>Hours</dt><dd>Usually 9:00–18:00, until 17:00 on Thursdays and 22:00 on Saturdays. Call before you go.</dd><dt>Price</dt><dd>Depends on the programme, ask by phone.</dd></dl>
         <ul><li>If you only want to see and feed the donkeys, say so when you call: the farm also sells full programmes with a ride and food.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8235933,32.6333622" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799667388">Call</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.8235933,32.6333622" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799667388">Call</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="trakkos" data-r="paphos">
         <h2><i>5</i>Trakkos Donkey Farm, Kathikas</h2>
@@ -275,7 +277,7 @@
         <p class="tx">A small farm with a café in a village between Paphos and Polis. Buy a bag of carob pods and feed the donkeys by hand.</p>
         <dl><dt>Hours</dt><dd>Listings say daily 10:30–19:00. Call ahead in winter.</dd><dt>Price</dt><dd>According to 2025 reviews, entry is €2 and a bag of feed is €3.</dd></dl>
         <ul><li>The café has drinks, snacks and local honey. Do not count on a full lunch.</li><li>It combines well with a trip to Polis or Akamas.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.9064996,32.4178688" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799680199">Call</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=34.9064996,32.4178688" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35799680199">Call</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
       <article class="spot" id="achna" data-r="famagusta">
         <h2><i>6</i>Achna Lake Donkey Park, Achna</h2>
@@ -283,7 +285,7 @@
         <p class="tx">A park by the Achna reservoir. You can give the donkeys treats and pet them, and children can ride. It is not open for walk-ins: visits are by appointment or during the park’s events.</p>
         <dl><dt>Hours</dt><dd>By prior arrangement.</dd><dt>Price</dt><dd>Depends on the programme, ask when you book.</dd></dl>
         <ul><li>You can “adopt” a donkey: the money supports the park and its animals.</li><li>The closest one to Ayia Napa and Protaras.</li></ul>
-        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.048581508856,33.812853027982" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35797851296">Call</a><a class="ln" href="https://achnalakepark.com/en/" target="_blank" rel="noopener">Website ↗</a></p>
+        <p class="acts"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=35.048581508856,33.812853027982" target="_blank" rel="noopener">Directions ↗</a><a class="btn sec" href="tel:+35797851296">Call</a><a class="ln" href="https://achnalakepark.com/en/" target="_blank" rel="noopener">Website ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       </article>
     </div>
     <section class="sec"><h2 class="grp">Compare the farms</h2><table class="ptab"><thead><tr><th scope="col">Place</th><th scope="col">Donkeys</th><th scope="col">Entry, adult / child</th></tr></thead><tbody><tr><td><a href="#golden-donkeys">Golden Donkeys Farm</a></td><td>about 200</td><td class="pr">€5 / €3*</td></tr><tr><td><a href="#camel-park">Camel Park</a></td><td>not stated</td><td class="pr">€8 / €5</td></tr><tr><td><a href="#apesia-hills">Apesia Hills</a></td><td>80</td><td class="pr">€6 / €4*</td></tr><tr><td><a href="#argonaftis">Argonaftis</a></td><td>38</td><td>ask by phone</td></tr><tr><td><a href="#trakkos">Trakkos Donkey Farm</a></td><td>more than 40</td><td class="pr">€2*</td></tr><tr><td><a href="#achna">Achna Lake Donkey Park</a></td><td>22</td><td>when booking</td></tr></tbody></table><p>* Price from reviews or last year’s announcements, check before you go.</p></section><section class="sec"><h2 class="grp">How to behave around donkeys</h2><ul><li>Feed them only what the farm sells. Bread and sweets are bad for donkeys.</li><li>Hold the food on an open palm and do not stand behind the animal.</li><li>Riding is for children. The Donkey Sanctuary suggests a limit of about 50 kg, and only for a large, healthy, adult donkey.</li><li>In summer come in the morning or towards evening: it is hard for both you and the donkeys to walk in the heat.</li><li>Look at whether they have shade, water and room to move. If not, skip the ride.</li></ul></section><section class="sec"><h2 class="grp">What is no longer open</h2><p>The donkey sanctuary in Vouni village has closed, although old guides still send people there. If you see it on a list, check the date of the article.</p></section><section class="sec"><h2 class="grp">A little about Cyprus donkeys</h2><ul><li>Donkeys have lived on the island for more than 6,000 years.</li><li>There are two kinds: large dark brown ones with a pale belly, and smaller light grey ones, about one in five.</li><li>They live for around 30 years and are protected in Cyprus.</li></ul></section>
@@ -342,5 +344,6 @@
   }
   if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); boot(); } }, { rootMargin: '300px' }); io.observe(box); } else boot();
 })();</script>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

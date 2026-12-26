@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -226,7 +228,7 @@
       
       <dt>Телефон</dt><dd><a href="tel:+35796070777">+357 96 070777</a></dd><dt>Бронь</dt><dd><a href="https://playtomic.com/clubs/padel-syndicate" target="_blank" rel="noopener">Playtomic</a></dd>
     </dl>
-    <div class="acts"><a class="btn" href="https://playtomic.com/clubs/padel-syndicate" target="_blank" rel="noopener">Забронировать в Playtomic ↗</a><a class="btn" href="tel:+35796070777">Позвонить</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query_place_id=ChIJod_y2YUz5xQRGHEmTuqduu0&query=Padel%20Syndicate%2C%20April%201st%20Street%20280%2C%20Limassol%203117%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts"><a class="btn" href="https://playtomic.com/clubs/padel-syndicate" target="_blank" rel="noopener">Забронировать в Playtomic ↗</a><a class="btn" href="tel:+35796070777">Позвонить</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query_place_id=ChIJod_y2YUz5xQRGHEmTuqduu0&query=Padel%20Syndicate%2C%20April%201st%20Street%20280%2C%20Limassol%203117%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></div>
     <section class="sec"><h2 class="grp">Сколько стоит</h2><table class="ptab"><thead><tr><th scope="col">Когда</th><th scope="col">1 час, корт</th><th scope="col">1,5 часа с человека</th></tr></thead><tbody><tr><td>Дешёвые и дорогие часы</td><td class="pr">€36–40</td><td class="pr">€13,50–15</td></tr></tbody></table><p>С человека – если играете вчетвером. Цена за корт, не за человека. Источник: padel-limassol.com, проверено 23 декабря 2026 года.</p></section>
     <section class="sec"><h2 class="grp">Что есть в клубе</h2><p class="flg amen"><span>Прокат ракеток</span><span>Раздевалка</span><span>Шкафчики</span><span>Кафе или бар</span><span>Магазин ракеток</span><span>Запись игры на камеру</span><span>Бесплатная парковка</span></p></section>
     <section class="sec"><h2 class="grp">Полезно знать</h2><ul><li>Подойдёт, если нужна компания: клуб проводит лиги и турниры «американо», где партнёров меняют по ходу игры.</li><li>Камеры записывают матч и считают статистику.</li><li>Тренеры из Испании.</li></ul></section>
@@ -241,5 +243,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

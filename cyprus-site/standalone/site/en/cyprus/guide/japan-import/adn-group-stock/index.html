@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -214,7 +216,7 @@
     <p class="crumb"><a href="/en/cyprus/guide/">Guide</a> · <a href="/en/cyprus/guide/japan-import/">Import from Japan</a> · <a href="/en/cyprus/guide/japan-import/?city=paphos">Paphos</a></p>
     <h1>ADN Group Stock</h1>
     <p class="meta">A Japanese exporter with car handover in Paphos</p>
-    <p class="lead">A rare case of a fully open quote: the website shows every line from the price in Japan to the plates.</p>
+    <p class="lead">A rare case of a fully open quote: the website shows every line from the price in Japan to the plates.</p><p class="shrow"><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
     <section class="sec"><h2 class="grp">Terms</h2><table class="ptab cond"><tbody><tr><td>Fee</td><td class="pr">€1,320 in the website’s example</td></tr><tr><td>Payment</td><td>half the fee before purchase, the car and shipping by transfer to Japan, the rest on arrival</td></tr><tr><td>Delivery time</td><td>3.5 months from purchase to arrival</td></tr><tr><td>Transit insurance</td><td>included in the freight</td></tr></tbody></table></section>
 <section class="sec"><h2 class="grp">Example prices</h2><table class="ptab"><thead><tr><th scope="col">Car with plates</th><th scope="col">Price</th></tr></thead><tbody><tr><td>Toyota Yaris Cross Z, 2026</td><td class="pr">€20,739</td></tr><tr><td>Toyota GR86 SZ, 2024</td><td class="pr">€22,581</td></tr><tr><td>Honda Stepwagon e:HEV, 2026</td><td class="pr">€26,555</td></tr><tr><td>BMW X3 20d, 2023</td><td class="pr">€40,669</td></tr></tbody></table><p>Examples from the company’s website. The BMW was built outside Japan, so its price includes 10% duty.</p></section>
 <section class="sec"><h2 class="grp">Good to know</h2><ul><li>Waiting for space on a ship takes from two weeks to a month and a half; the voyage itself is about two months.</li><li>The bill of lading is issued in your name.</li></ul></section>
@@ -248,5 +250,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

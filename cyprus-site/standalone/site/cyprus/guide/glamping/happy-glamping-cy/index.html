@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -219,7 +221,7 @@
       <dt>Что сдают</dt><dd>3 деревянных шале: Pervolaria с 2 спальнями, Evilion и Evaeron с одной</dd><dt>Вместимость</dt><dd>до 4 гостей (по Booking.com)</dd><dt>Что есть</dt><dd>мини-кухня, терраса с видом на горы, велосипеды</dd>
       <dt>Телефон</dt><dd><a href="tel:+35799082534">+357 99 082534</a></dd><dt>Сайт</dt><dd><a href="https://www.happyglampingcy.com/" target="_blank" rel="noopener">happyglampingcy.com</a></dd>
     </dl>
-    <div class="acts"><a class="btn" href="https://www.booking.com/hotel/cy/happy-glampers.html" target="_blank" rel="noopener">Цены и даты на Booking.com ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Happy%20Glamping%20CY%2C%20Pentashinou%20Road%2C%20Agios%20Theodoros%2C%20Larnaca%207730%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts"><a class="btn" href="https://www.booking.com/hotel/cy/happy-glampers.html" target="_blank" rel="noopener">Цены и даты на Booking.com ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Happy%20Glamping%20CY%2C%20Pentashinou%20Road%2C%20Agios%20Theodoros%2C%20Larnaca%207730%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></div>
     <section class="sec"><h2 class="grp">Какое шале выбрать</h2><ul><li>Pervolaria: две спальни, стоит во фруктовом саду рядом с курами. Удобно семье.</li><li>Evilion и Evaeron: по одной спальне, на склоне, с видом на долину. Удобно паре или двум парам рядом.</li></ul></section><section class="sec"><h2 class="grp">Кому подойдёт</h2><ul><li>Семье с детьми: настоящая ферма, куры и огород.</li><li>Тем, кто хочет покататься на велосипеде по долине.</li></ul></section><section class="sec"><h2 class="grp">Что спросить при брони</h2><p>Сайт давно не обновлялся, поэтому условия уточняйте по телефону или на Booking.com.</p><ul><li>Цену за ночь и минимальное число ночей.</li><li>Есть ли отопление, если едете зимой.</li><li>Можно ли с питомцем.</li></ul></section>
     <h2 class="grp">Источники</h2><ul class="src"><li><a href="https://www.happyglampingcy.com/" target="_blank" rel="noopener">happyglampingcy.com</a></li><li><a href="https://www.booking.com/hotel/cy/happy-glampers.html" target="_blank" rel="noopener">booking.com/hotel/cy/happy-glampers.html</a></li></ul>
     <p class="meta">Проверено 23 декабря 2026 года. Цены и условия меняются по сезонам: перед бронью уточняйте у хозяев.</p>
@@ -232,5 +234,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

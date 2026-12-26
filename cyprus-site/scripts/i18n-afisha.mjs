@@ -22,6 +22,7 @@ const DICT = [
   ["'Показать ещё '", "'Show more: '"], ["'Нашлось'", "'Found'"], ["'Интересное'", "'Worth a look'"], ["'Показать все события: ещё '", "'Show all events: '"],
   ["'Ещё ' + (rel[0].day === today ? 'сегодня' : rel[0].day === tomorrow ? 'завтра'", "'More ' + (rel[0].day === today ? 'today' : rel[0].day === tomorrow ? 'tomorrow'"],
   ["'Ссылка скопирована'", "'Link copied'"],
+  ["'Скопировано. Вставьте в чат'", "'Copied. Paste it into a chat'"],
   ["'Не загрузилось. Проверьте интернет и нажмите ещё раз'", "'Could not load. Check your connection and tap again'"],
   ["'Сегодня'", "'Today'"], ["'Завтра'", "'Tomorrow'"], ["'Выходные'", "'Weekend'"], ["'Все события'", "'All events'"], ["'Весь Кипр'", "'All of Cyprus'"],
   // Разметка.

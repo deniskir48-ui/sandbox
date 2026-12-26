@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -256,7 +258,7 @@
     <dl class="facts"><dt>Возраст и стаж</dt><dd>от 21 года (часть машин от 25), стаж от 3 лет</dd><dt>Права не из ЕС и МВУ</dt><dd>права не на латинице только с МВУ; после 6 месяцев в ЕС могут потребовать права ЕС</dd><dt>Без кредитной карты</dt><dd class="na">не указано</dd><dt>Оплата</dt><dd>карта со сроком действия минимум 30 дней после возврата</dd><dt>Депозит</dt><dd>по брони</dd><dt>Топливо</dt><dd>полный бак, вернуть полным</dd><dt>Выезд на север</dt><dd class="na">не указано</dd><dt>Русский язык</dt><dd class="na">не указано</dd></dl>
     
     <h2 class="grp">Источники</h2><ul class="src"><li><a href="https://www.sixt.com/car-rental/cyprus/" target="_blank" rel="noopener">sixt.com/car-rental/cyprus</a></li><li><a href="https://www.sixt.com/shared/t-c/sixt_CY_en.pdf" target="_blank" rel="noopener">sixt.com/shared/t-c/sixt_CY_en.pdf</a></li></ul>
-    <p class="meta">Проверено 30 ноября и 1 декабря 2026 года, цены и доплаты 23 декабря 2026 года. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.</p>
+    <p class="meta">Проверено 30 ноября и 1 декабря 2026 года, цены и доплаты 23 декабря 2026 года. «Не указано» значит, что прокат не публикует это на сайте или в условиях; это не значит, что ограничения или платежа нет. Условия, депозит и требования к правам меняются: перед бронью сверяйте с прокатом.</p><p class="shrow"><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></p>
     <nav class="more" aria-label="Другие прокаты"><h2>Ещё прокаты в Ларнаке</h2><ul><li><a href="/cyprus/guide/car-rental/avis/">Avis</a></li><li><a href="/cyprus/guide/car-rental/budget/">Budget</a></li><li><a href="/cyprus/guide/car-rental/enterprise-alamo-national/">Enterprise / Alamo / National</a></li><li><a href="/cyprus/guide/car-rental/europcar/">Europcar</a></li><li><a href="/cyprus/guide/car-rental/goldcar/">Goldcar</a></li><li><a href="/cyprus/guide/car-rental/green-motion/">Green Motion</a></li><li><a href="/cyprus/guide/car-rental/hertz/">Hertz</a></li><li><a href="/cyprus/guide/car-rental/ridenow/">RideNow</a></li><li><a href="/cyprus/guide/car-rental/7777-rent-a-car/">7777 Rent a Car</a></li><li><a href="/cyprus/guide/car-rental/anemayia/">Anemayia</a></li><li><a href="/cyprus/guide/car-rental/astra/">Astra</a></li><li><a href="/cyprus/guide/car-rental/autotrust/">AutoTrust</a></li><li><a href="/cyprus/guide/car-rental/larnaca/">Все 37 прокатов в Ларнаке →</a></li></ul></nav>
   </main>
   <footer>
@@ -266,5 +268,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

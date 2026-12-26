@@ -9482,14 +9482,16 @@
       // «Поделиться»: системное меню, где оно есть; иначе ссылка копируется. Ссылка всегда на страницу сайта.
       el('s-share').addEventListener('click', function () {
         if (!cur) return;
-        share(SHARE + '#' + cur, DATA[cur].title);
+        // Есть своя страница – ссылка на неё (у неё своя картинка), нет – на карточку в афише. В тексте – когда, где и сколько.
+        var x = DATA[cur], F = function (i) { return x.facts.filter(function (p) { return i.indexOf(p[0]) >= 0; })[0]; }, pg = F(['Страница', 'Page']), w = F(['Когда', 'When']), g = F(['Где', 'Where']), c = F(['Стоимость', 'Price']);
+        share(pg ? new URL(pg[2], SHARE).href : SHARE + '#' + cur, x.title, [x.title, w && w[1], [g && g[1], c && c[1]].filter(Boolean).join(', ')].filter(Boolean).join('\n'));
       });
-      function share(url, title) {
+      function share(url, title, text) {
         var copy = function () {
-          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast('Ссылка скопирована'); }, function () { toast(url); });
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text ? text + '\n' + url : url).then(function () { toast(text ? 'Скопировано. Вставьте в чат' : 'Ссылка скопирована'); }, function () { toast(url); });
           else toast(url);
         };
-        if (navigator.share) navigator.share({ title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
+        if (navigator.share) navigator.share(text ? { title: title, text: text, url: url } : { title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
         else copy();
       }
       function close() {

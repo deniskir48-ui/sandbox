@@ -107,6 +107,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     /* Каталог школ: плитки-строки, фильтр городов – как чипы афиши. */
@@ -219,7 +221,7 @@
       <dt>Что сдают</dt><dd>купольные дома, «космодомик» и сафари-палатки</dd><dt>Что есть</dt><dd>бани на дровах, купели, барбекю, батуты и пинг-понг, парковка</dd><dt>Животные</dt><dd>можно, €20</dd><dt>Цена</dt><dd>ночь в купольном доме или «космодомике» от €180 без НДС (по сайту)</dd>
       <dt>Телефон</dt><dd><a href="tel:+35796676670">+357 96 676670</a></dd><dt>Сайт</dt><dd><a href="https://geometry-park.com/" target="_blank" rel="noopener">geometry-park.com</a></dd>
     </dl>
-    <div class="acts"><a class="btn" href="https://wa.me/35796676670" target="_blank" rel="noopener">Написать в WhatsApp ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Geometry%20Park%2C%20Agios%20Theodoros%207730%2C%20Larnaca%20(Q9HW%2B7R)%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a></div>
+    <div class="acts"><a class="btn" href="https://wa.me/35796676670" target="_blank" rel="noopener">Написать в WhatsApp ↗</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Geometry%20Park%2C%20Agios%20Theodoros%207730%2C%20Larnaca%20(Q9HW%2B7R)%2C%20Cyprus" target="_blank" rel="noopener">Открыть на карте ↗</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Поделиться</button></div>
     <section class="sec"><h2 class="grp">Сколько стоит</h2><table class="ptab"><tbody><tr><td>Ночь в купольном доме или «космодомике»</td><td class="pr">от €180</td></tr><tr><td>Баня на 2 часа, до 6 гостей</td><td class="pr">от €120</td></tr><tr><td>Романтический ужин в прозрачном куполе, 3 часа</td><td class="pr">€250</td></tr><tr><td>Питомец</td><td class="pr">€20</td></tr><tr><td>Гость на день без ночёвки</td><td class="pr">€20</td></tr></tbody></table><p>Купол, баня и ужин указаны без НДС, поэтому спросите итоговую сумму. Все цены на баню есть в карточке <a href="/cyprus/guide/spa/geometry-park/">бани Geometry Park</a>.</p></section><section class="sec"><h2 class="grp">Кому подойдёт</h2><ul><li>Компании, которая едет в баню и не хочет ночью возвращаться домой.</li><li>Семье: есть батуты, мячи, пинг-понг, для малышей стульчики и кроватки.</li><li>Если важна полная тишина, спросите, нет ли в эти дни праздника: парк сдают под свадьбы и дни рождения.</li></ul></section><section class="sec"><h2 class="grp">Полезно знать</h2><ul><li>До моря и таверн около 5 минут на машине.</li><li>После 22:00 громкая музыка запрещена.</li><li>Ранний заезд и поздний выезд обсуждают отдельно.</li></ul></section>
     <h2 class="grp">Источники</h2><ul class="src"><li><a href="https://geometry-park.com/" target="_blank" rel="noopener">geometry-park.com</a></li><li><a href="https://geometry-park.com/romantic" target="_blank" rel="noopener">geometry-park.com/romantic</a></li></ul>
     <p class="meta">Проверено 23 декабря 2026 года. Цены и условия меняются по сезонам: перед бронью уточняйте у хозяев.</p>
@@ -232,5 +234,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>

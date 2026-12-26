@@ -108,6 +108,8 @@
 
     footer { max-width: 720px; margin: 44px auto 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: grid; gap: 8px; }
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
+    .shr { display: inline-flex; align-items: center; gap: 7px; min-height: 42px; box-sizing: border-box; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--text); font: 600 .95rem var(--body); cursor: pointer; } .shr svg { width: 18px; height: 18px; flex: none; } .shr:hover { border-color: var(--text); } .shr:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .acts .shr { order: 1; } .acts a:not(.btn) { order: 2; } .shrow { margin: 16px 0 0; } .shr-t { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; max-width: calc(100vw - 32px); box-sizing: border-box; padding: 11px 18px; border-radius: 999px; background: var(--text); color: #fff; font: 600 .92rem var(--body); } .shr-t[hidden] { display: none; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
     .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
@@ -145,7 +147,7 @@
     <div class="body">
       <p>The Powerhouse play a live set of System of a Down songs.</p>
       <ul class="facts"><li><b>When</b><span>Tuesday, 5 January 2027, 22:00</span></li><li><b>Where</b><span>Larnaca, Savino Live</span></li><li><b>Price</b><span>€20, €25 at the door</span></li><li><b>Tickets</b><span><a href="https://soldout.com.cy/event/the-powerhouse-plays-system-of-a-down-2027/?lang=ru" target="_blank" rel="noopener">soldout.com.cy ↗</a></span></li></ul>
-      <p class="acts"><a class="btn" href="https://soldout.com.cy/event/the-powerhouse-plays-system-of-a-down-2027/?lang=ru" target="_blank" rel="noopener">Tickets ↗</a><a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Savino%20Live%2C%20Larnaca%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a><a href="/en/cyprus/afisha/">All main events</a></p>
+      <p class="acts"><a class="btn" href="https://soldout.com.cy/event/the-powerhouse-plays-system-of-a-down-2027/?lang=ru" target="_blank" rel="noopener">Tickets ↗</a><a class="btn sec" href="https://www.google.com/maps/search/?api=1&query=Savino%20Live%2C%20Larnaca%2C%20Cyprus" target="_blank" rel="noopener">Open in Google Maps ↗</a><a href="/en/cyprus/afisha/">All main events</a><button type="button" class="shr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v12M7.5 8 12 3.5 16.5 8M5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6"/></svg>Share</button></p>
       
       <h2 class="evg">Also on 5 January 2027 · Larnaca</h2><ul class="evl nx"><li><a href="/en/cyprus/afisha/hristos-dantis-2027-01-05/"><small>21:00 · Concert</small><b>Christos Dantis</b></a></li></ul><h2 class="evg">More at Savino Live</h2><ul class="evl nx"><li><a href="/en/cyprus/afisha/backdoor-blues-band-2026-12-28/"><small>28 December 2026</small><b>Backdoor Blues Band</b></a></li><li><a href="/en/cyprus/afisha/retro-diskoteka-s-dj-raffi-g-2026-12-30/"><small>30 December 2026</small><b>Retro disco with DJ Raffi G</b></a></li></ul>
       
@@ -158,5 +160,6 @@
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>
+<script src="/share.js?v=a8772570" defer></script>
 </body>
 </html>
