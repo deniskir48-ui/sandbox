@@ -679,7 +679,23 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     /* Заголовок над списком: что показано и сколько. */
     .lhead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 26px 0 12px; }
     .lhead h2 { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.2; margin: 0; }
-    .lhead span { flex: none; color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
+    .vw { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); align-self: center; } #count { margin-left: auto; }
+    .vw button { min-height: 34px; padding: 6px 13px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 600 .88rem var(--body); cursor: pointer; } .vw button[aria-pressed="true"] { background: var(--text); color: #fff; } .vw button:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+    .vw .vp { display: inline-flex; align-items: center; gap: 5px; } .vw .vp[hidden] { display: none; } .vp svg { width: 15px; height: 15px; fill: #AD2E68; } .vw .vp[aria-pressed="true"] svg { fill: #fff; }
+    @media (max-width: 560px) { .lhead:has(.vw) { flex-wrap: wrap; } .vw { flex: 1 0 100%; box-sizing: border-box; } .vw button { flex: 1; min-height: 38px; } .vw .vp { flex: 0 0 74px; justify-content: center; } }
+    .hv { position: absolute; right: -8px; top: 8px; width: 44px; height: 44px; border: 0; background: none; padding: 0; display: grid; place-items: center; cursor: pointer; } .hv svg, .fav svg { width: 22px; height: 22px; fill: none; stroke: #8FA0AC; stroke-width: 1.8; } .hv[aria-pressed="true"] svg, .fav[aria-pressed="true"] svg { fill: #AD2E68; stroke: #AD2E68; } .hv:hover svg { stroke: #AD2E68; } .hv:focus-visible { outline: 2px solid var(--copper); outline-offset: -4px; border-radius: 12px; }
+    .fav svg { width: 18px; height: 18px; stroke: currentColor; } .evs > li:has(.hv) { position: relative; } .evs > li:has(.hv) .ev { padding-right: 40px; }
+    .planb { margin: 0 0 14px; padding: 14px 16px; border-radius: 14px; background: #FBEFF4; } .planb[hidden] { display: none; } .planb p { margin: 0 0 10px; } .planb div { display: flex; flex-wrap: wrap; gap: 8px; } .planb .go { background: #AD2E68; border-color: #AD2E68; color: #fff; } .planb .chip[hidden] { display: none; }
+    .emw { position: relative; margin: 0 0 6px; } .emw[hidden] { display: none; } .onmap #list { display: none; }
+    .emap { height: min(68vh, 560px); min-height: 360px; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; }
+    .emap-p { position: absolute; left: 8px; right: 8px; top: 8px; max-height: 46%; overflow: auto; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 6px 24px rgba(19, 38, 59, .18); z-index: 3; } .emap-p[hidden] { display: none; }
+    @media (max-width: 520px) { .emap { height: 400px; } }
+    @media (min-width: 760px) { .emap-p { right: auto; width: 340px; max-height: calc(100% - 90px); } }
+    .mp-h { position: sticky; top: 0; display: flex; align-items: baseline; gap: 8px; padding: 12px 8px 8px 14px; background: var(--card); } .mp-h b { font: 700 1.2rem/1.15 var(--display); } .mp-h span { color: var(--muted); font-size: .88rem; }
+    .mp-h button { margin-left: auto; align-self: center; width: 36px; height: 36px; border: 0; background: none; color: var(--text); font: 500 1.5rem/1 var(--body); cursor: pointer; } .emap-p p { margin: 0; padding: 0 14px 8px; color: var(--muted); font-size: .85rem; }
+    .emap-p ul { list-style: none; margin: 0; padding: 0; } .emap-p li { border-top: 1px solid var(--line); } .mev { display: grid; gap: 2px; padding: 10px 14px; color: var(--text); text-decoration: none; } .mev small { color: var(--copper); font-weight: 600; font-size: .85rem; } .mev b { font-weight: 600; line-height: 1.3; } .mev:hover b { text-decoration: underline; text-underline-offset: 3px; }
+    .emap-f { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 10px 0 0; } .emap-f p { flex: 1; min-width: 220px; margin: 0; color: var(--muted); font-size: .88rem; } .me { width: 16px; height: 16px; border-radius: 50%; background: #1F5FA3; border: 3px solid #fff; box-shadow: 0 0 0 2px #1F5FA3; }
+    .lhead #count, .lhead #picks-when { flex: none; color: var(--muted); font-size: .88rem; font-variant-numeric: tabular-nums; }
     /* «Главное» — первый приоритет из таблицы недели: крупные карточки лентой (на компьютере — сеткой по три). */
     .picks[hidden] { display: none; }
     /* Пока скрипт не выбрал «Главное», место под карточки занято: иначе всё ниже прыгает при загрузке (CLS, DEC-W90). */
@@ -816,7 +832,13 @@ ${proto ? PROTO_CSS : ''}  </style>
     </section>
 
   ${cfg.banner ? (proto ? cfg.banner(artifact).replaceAll('<span class="go" aria-hidden="true">→</span>', '') : cfg.banner(artifact)) : ''}
-    <div class="lhead"><h2 id="list-h">Все события</h2><span id="count" aria-live="polite"></span></div>
+    <div class="lhead"><h2 id="list-h">Все события</h2><span id="count" aria-live="polite"></span>${artifact ? '' : '<span class="vw" role="group" aria-label="Вид"><button type="button" id="v-list" aria-pressed="true">Список</button><button type="button" id="v-map" aria-pressed="false">Карта</button><button type="button" id="v-plan" class="vp" aria-pressed="false" aria-label="Мой план" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C5.7 15.6 3 12.4 3 8.9 3 6.2 5.1 4.2 7.7 4.200c1.7 0 3.3.9 4.3 2.4 1-1.5 2.6-2.4 4.3-2.4 2.6 0 4.7 2 4.7 4.7 0 3.5-2.7 6.7-9 11.400z"/></svg><span id="plan-n"></span></button></span>'}</div>${artifact ? '' : `
+    <div class="planb" id="planb" hidden><p id="plan-t"></p><div><button type="button" class="chip go" id="plan-s"></button><button type="button" class="chip" id="plan-a" hidden>Сохранить всё себе</button><button type="button" class="chip" id="plan-c" hidden>Очистить план</button></div></div>
+    <div class="emw" id="emw" hidden>
+      <div class="emap" id="emap" role="region" aria-label="Карта событий"></div>
+      <div class="emap-p" id="emap-p" hidden></div>
+      <div class="emap-f"><button type="button" class="chip" id="emap-n">${svg('pin')}Рядом со мной</button><p id="emap-h" aria-live="polite"></p></div>
+    </div>`}
     <div id="list"><script>document.documentElement.classList.add('js')</script>
       <ul class="evs" id="evs">${list.map(card).join('')}
       </ul>
@@ -850,7 +872,8 @@ ${proto ? PROTO_CSS : ''}  </style>
         <a class="s-map" id="s-tix" href="#" target="_blank" rel="noopener" hidden>Билеты ↗</a>
         <a class="s-map" id="s-map" href="#" target="_blank" rel="noopener">Открыть на карте ↗</a>
         <button type="button" class="s-btn" id="s-share">${svg('share')}Поделиться</button>${artifact ? '' : `
-        <button type="button" class="s-btn" id="s-cal">${svg('plus')}В календарь</button>`}
+        <button type="button" class="s-btn" id="s-cal">${svg('plus')}В календарь</button>
+        <button type="button" class="s-btn fav" id="s-fav" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C5.7 15.6 3 12.4 3 8.9 3 6.2 5.1 4.2 7.7 4.200c1.7 0 3.3.9 4.3 2.4 1-1.5 2.6-2.4 4.3-2.4 2.6 0 4.7 2 4.7 4.7 0 3.5-2.7 6.7-9 11.400z"/></svg><span>В план</span></button>`}
       </div>
       <div class="s-rel" id="s-rel" hidden></div>
     </div>
@@ -950,8 +973,36 @@ ${proto ? PROTO_CSS : ''}  </style>
       var LAYERS = ${!!cfg.collections}, state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }, shown = 0;
       // Подборки из адреса: ?c=deti,stage (WEB-128).
       try { var qc = new URLSearchParams(location.search).get('c'); if (qc) state.cs = qc.split(',').filter(Boolean); } catch (e) {}
+      // Вид «Карта» (DEC-W161): ?view=map; скрипт карты грузится при первом открытии.
+      var onMap = false, mapTag = null; try { onMap = !!el('v-map') && new URLSearchParams(location.search).get('view') === 'map'; } catch (e) {}
+      function drawMap(vis) {
+        var last = plus(today, 6), near = !state.days && !state.q, l = near ? vis.filter(function (n) { return effDay(n) <= last; }) : vis;
+        var data = { url: MAP_URL, range: near ? span([today, last]) : '', key: [state.v, state.reg, state.kind, state.q, state.free, state.cs.join()].join('|'), list: l.map(function (n) { var t = n.querySelector('.ev-title'); return { id: n.x.id, title: t ? t.textContent : '', when: whenLabel(n.x) || (n.querySelector('.ev-date') || {}).textContent || '' }; }) };
+        el('count').textContent = l.length + ' ' + plural(l.length, 'событие', 'события', 'событий');
+        if (window.CCMap) return CCMap.update(data);
+        var first = !mapTag; if (first) { mapTag = document.createElement('script'); mapTag.src = MAP_JS; document.head.appendChild(mapTag); }
+        mapTag.onload = function () { if (onMap) CCMap.update(data); }; mapTag.onerror = function () { mapTag = null; el('emap-h').textContent = 'Карта не загрузилась. Откройте список.'; };
+      }
+      // «Мой план» (DEC-W161): сердечки хранятся в браузере человека, на сервер ничего не уходит. Ссылка ?plan=… – короткие метки событий:
+      // друг открывает её, отмечает, куда пойдёт, и отправляет свою обратно.
+      var HEART = el('v-plan') ? el('v-plan').querySelector('svg').outerHTML : '', plan = [], sent = null;
+      var tag = function (id) { var h = 2166136261; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
+      try { plan = JSON.parse(localStorage.getItem('cc-plan') || '[]').filter(function (x) { return typeof x === 'string'; }); } catch (e) {}
+      try { var qp = new URLSearchParams(location.search).get('plan'); if (qp && el('v-plan')) { var by = {}; items.forEach(function (n) { by[tag(n.x.id)] = n.x.id; }); sent = qp.split('-').map(function (t) { return by[t]; }).filter(Boolean); state.plan = true; } } catch (e) {}
+      var liked = function (id) { return plan.indexOf(id) >= 0; }, mine = function () { return plan.filter(function (id) { return byId[id]; }); };
+      function like(id) { var i = plan.indexOf(id); if (i >= 0) plan.splice(i, 1); else plan.push(id); keep(); if (state.plan && !sent) render(true); }
+      function keep() { try { localStorage.setItem('cc-plan', JSON.stringify(plan)); } catch (e) {} hearts(); planBar(); }
+      function heart(li) { if (!HEART || li.querySelector('.hv')) return; var b = document.createElement('button'); b.type = 'button'; b.className = 'hv'; b.innerHTML = HEART; b.addEventListener('click', function () { like(li.x.id); }); li.appendChild(b); }
+      function hearts() { onScreen.forEach(function (li) { var b = li.querySelector('.hv'); if (!b) return; var on = liked(li.x.id); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Убрать из плана' : 'Добавить в план'); });
+        var f = el('s-fav'); if (f && cur) { f.setAttribute('aria-pressed', String(liked(cur))); f.querySelector('span').textContent = liked(cur) ? 'В плане' : 'В план'; } }
+      function planBar() { if (!el('v-plan')) return; var n = mine().length; el('v-plan').hidden = !n && !state.plan; el('plan-n').textContent = n || ''; if (sent) n = sent.filter(liked).length; el('planb').hidden = !state.plan; if (!state.plan) return;
+        el('plan-t').textContent = sent ? (sent.length ? 'Вам прислали план. Отметьте сердечком, куда пойдёте, и отправьте свой выбор обратно.' : 'События из этого плана уже прошли.') : n ? 'Отправьте ссылку друзьям: они отметят, куда хотят, и пришлют свой выбор.' : 'Здесь пока пусто. Нажимайте на сердечки у событий.';
+        el('plan-s').hidden = !n; el('plan-s').textContent = sent ? 'Отправить мой выбор: ' + n : 'Поделиться планом'; el('plan-a').hidden = !sent || !sent.some(function (id) { return !liked(id); }); el('plan-c').hidden = !!sent || !n; }
+      function setView(m) { state.plan = false; sent = null; onMap = m; view(); sync(); render(true); }
+      function view() { if (!el('v-map')) return; el('emw').hidden = !onMap; document.documentElement.classList.toggle('onmap', onMap); el('v-map').setAttribute('aria-pressed', String(onMap)); el('v-list').setAttribute('aria-pressed', String(!onMap && !state.plan)); el('v-plan').setAttribute('aria-pressed', String(!!state.plan)); planBar(); }
       var openOn = function (n, x) { return n.x.days ? n.x.days.split(' ').indexOf(x) >= 0 : n.x.start <= x && x <= n.x.end; };
       var match = function (n, s) {
+        if (s.plan) return (sent || plan).indexOf(n.x.id) >= 0;
         if (s.kind && n.x.kind !== s.kind) return false;
         if (s.cs && s.cs.length && !s.cs.every(function (c) { return (' ' + (n.x.c || '') + ' ').indexOf(' ' + c + ' ') >= 0; })) return false;
         // Без подборки и поиска на афише — главное и интересное (приоритет 1–2); остальное — по кнопке «Показать все» (WEB-128).
@@ -973,16 +1024,16 @@ ${proto ? PROTO_CSS : ''}  </style>
         all('#opts .chip[data-k]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.k === state.kind)); });
         // У каждой подборки — сколько событий будет, если её нажать (вместе с уже выбранным); где ноль — кнопка бледная.
         all('#opts .chip[data-c]').forEach(function (b) {
-          var on = state.cs.indexOf(b.dataset.c) >= 0, s2 = Object.assign({}, state, { cs: on ? state.cs : state.cs.concat(b.dataset.c) });
+          var on = state.cs.indexOf(b.dataset.c) >= 0, s2 = Object.assign({}, state, { plan: false, cs: on ? state.cs : state.cs.concat(b.dataset.c) });
           var n = items.filter(function (li) { return match(li, s2); }).length;
           b.setAttribute('aria-pressed', String(on)); b.querySelector('.n').textContent = n; b.classList.toggle('zero', !n && !on);
         });
-        try { history.replaceState(history.state, '', location.pathname + (state.cs.length ? '?c=' + state.cs.join(',') : '') + location.hash); } catch (e) {}
+        try { history.replaceState(history.state, '', location.pathname + (function (a) { return a.length ? '?' + a.join('&') : ''; })([state.cs.length ? 'c=' + state.cs.join(',') : '', onMap ? 'view=map' : '', state.plan && sent ? 'plan=' + sent.map(tag).join('-') : ''].filter(Boolean)) + location.hash); } catch (e) {}
         var pl = regSel.parentNode; pl.querySelector('.pick-t').textContent = regSel.value || 'Весь Кипр'; pl.classList.toggle('on', !!regSel.value);
         if (el('f-free')) el('f-free').setAttribute('aria-pressed', String(state.free));
         el('q-clear').hidden = !el('f-q').value;
         el('clear').hidden = !any();
-        document.documentElement.classList.toggle('flt', !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length));
+        document.documentElement.classList.toggle('flt', !!(state.v || state.reg || state.kind || state.q || state.free || state.ru || state.cs.length || state.plan));
       }
 
       // Все плитки одной высоты: по самой высокой видимой.
@@ -1030,12 +1081,12 @@ ${proto ? PROTO_CSS : ''}  </style>
         var limit = vis.length - shown <= 2 ? vis.length : shown;
         onScreen.forEach(function (li) { li.classList.remove('v'); });
         onScreen = vis.slice(0, limit);
-        onScreen.forEach(function (li) { dayCol(li); li.classList.add('v'); list.appendChild(li); });
+        onScreen.forEach(function (li) { dayCol(li); heart(li); li.classList.add('v'); list.appendChild(li); }); hearts();
         list.classList.add('on'); labels();
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Показать ещё ' + Math.min(rest, page());
-        el('empty').hidden = vis.length > 0;
-        el('list-h').textContent = any() ? 'Нашлось' : LAYERS ? 'Интересное' : 'Все события';
+        el('empty').hidden = vis.length > 0 || !!state.plan;
+        el('list-h').textContent = state.plan ? (sent ? 'План от друга' : 'Мой план') : any() ? 'Нашлось' : LAYERS ? 'Интересное' : 'Все события';
         // «Показать все события»: сколько скрыто слоями (приоритет 3–4) при тех же фильтрах.
         if (LAYERS) { var hid = state.all || state.cs.length || state.q ? 0 : items.filter(function (li) { return match(li, Object.assign({}, state, { all: true })); }).length - vis.length;
           el('all').hidden = !hid || !more.hidden; el('all').textContent = 'Показать все события: ещё ' + hid; }
@@ -1046,14 +1097,14 @@ ${proto ? PROTO_CSS : ''}  </style>
           var horizon = plus(today, 7);
           var top = pcs.filter(function (n) { return match(n, state) && (state.days || effDay(n) <= horizon); })
             .sort(function (a, b) { var x = dateKey(a), y = dateKey(b); return x < y ? -1 : x > y ? 1 : 0; });
-          var cap = 15, showPicks = vis.length > 12 && top.length >= 3 && !state.q;
+          var cap = 15, showPicks = vis.length > 12 && top.length >= 3 && !state.q && !state.plan;
           pcs.forEach(function (n) { n.hidden = true; });
           top.forEach(function (n, i) { n.hidden = i >= cap; el('pcs').appendChild(n); });
           el('picks').hidden = !showPicks; el('picks').classList.remove('pending');
           el('picks-when').textContent = periodText();
           el('pcs').scrollLeft = 0; pkNav();
         }
-        equalize();
+        if (onMap) drawMap(vis); else equalize();
       }
       // После смены фильтра результат должен быть виден: если начало результатов выше полосы фильтров или далеко внизу — прокручиваем к нему.
       var reveal = function () {
@@ -1061,7 +1112,7 @@ ${proto ? PROTO_CSS : ''}  </style>
         var y = tgt.getBoundingClientRect().top;
         if (y < fb || y > innerHeight * 0.62) window.scrollTo({ top: window.scrollY + y - fb - 8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
       };
-      var apply = function () { sync(); render(); reveal(); };
+      var apply = function () { if (state.plan) { state.plan = false; sent = null; view(); } sync(); render(); reveal(); };
       var setDays = function (v, days) { state.v = v; state.days = days; if (v.indexOf('x:') !== 0) other.querySelector('span').textContent = ''; closeCal(); apply(); };
       daysEl.addEventListener('click', function (e) {
         var b = e.target.closest('.chip'); if (!b || b.id === 'tb-search') return;
@@ -1140,13 +1191,19 @@ ${proto ? PROTO_CSS : ''}  </style>
         var i = state.cs.indexOf(b.dataset.c); if (i >= 0) state.cs.splice(i, 1); else state.cs.push(b.dataset.c); apply();
       });
       function resetAll() {
-        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false };
+        state = { v: '', days: null, reg: '', kind: '', q: '', free: false, ru: false, cs: [], all: false }; sent = null; view();
         regSel.value = ''; qIn.value = ''; other.querySelector('span').textContent = ''; sRow.hidden = true; tbS.setAttribute('aria-expanded', 'false');
         closeCal(); sync(); render();
       }
       el('reset').addEventListener('click', resetAll);
       el('clear').addEventListener('click', resetAll);
-      sync(); render();
+      if (el('v-map')) { el('v-map').addEventListener('click', function () { if (!onMap) setView(true); }); el('v-list').addEventListener('click', function () { if (onMap || state.plan) setView(false); });
+        el('v-plan').addEventListener('click', function () { if (state.plan && !sent) return; sent = null; state.plan = true; onMap = false; view(); sync(); render(); });
+        el('plan-a').addEventListener('click', function () { (sent || []).forEach(function (id) { if (!liked(id)) plan.push(id); }); keep(); });
+        el('plan-c').addEventListener('click', function () { plan = []; keep(); render(); });
+        el('s-fav').addEventListener('click', function () { if (cur) like(cur); });
+        el('plan-s').addEventListener('click', function () { var ids = sent ? sent.filter(liked) : mine(); if (!ids.length) ids = mine(); share(SHARE + '?plan=' + ids.map(tag).join('-'), 'Куда идём'); }); }
+      view(); sync(); render();
       setInterval(function () {
         var gone = items.concat(pcs).filter(function (n) { return over(n.x); });
         labels();
@@ -1223,19 +1280,21 @@ ${proto ? PROTO_CSS : ''}  </style>
             r.appendChild(a);
           });
         }
-        shade.hidden = false; el('sheet').scrollTop = 0; document.body.classList.add('locked'); el('s-close').focus();
+        hearts(); shade.hidden = false; el('sheet').scrollTop = 0; document.body.classList.add('locked'); el('s-close').focus();
       }
       // «Поделиться»: системное меню, где оно есть; иначе ссылка копируется. Ссылка всегда на страницу сайта.
       el('s-share').addEventListener('click', function () {
         if (!cur) return;
-        var url = SHARE + '#' + cur, title = DATA[cur].title;
+        share(SHARE + '#' + cur, DATA[cur].title);
+      });
+      function share(url, title) {
         var copy = function () {
           if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { toast('Ссылка скопирована'); }, function () { toast(url); });
           else toast(url);
         };
         if (navigator.share) navigator.share({ title: title, url: url }).catch(function (e) { if (!e || e.name !== 'AbortError') copy(); });
         else copy();
-      });
+      }
 ${artifact ? '' : `      // «В календарь»: файл .ics — его открывают календари iPhone, Android и Outlook.
       var pad = function (n) { return (n < 10 ? '0' : '') + n; };
       var icsEsc = function (t) { return String(t).replace(/\\\\/g, '\\\\\\\\').replace(/[,;]/g, function (c) { return '\\\\' + c; }).replace(/\\n/g, '\\\\n'); };
@@ -1257,7 +1316,7 @@ ${artifact ? '' : `      // «В календарь»: файл .ics — его 
         if (history.length > 1 && last) history.back(); else { location.hash = ''; }
       }
       document.addEventListener('click', function (e) {
-        var a = e.target.closest('.ev, .pc'); if (!a) return; last = a;
+        var a = e.target.closest('.ev, .pc, .mev'); if (!a) return; last = a;
         // Ссылка на страницу события: обычный клик открывает карточку здесь же; Ctrl/Cmd/средняя кнопка — страницу в новой вкладке.
         if (a.getAttribute('href').charAt(0) !== '#' && a.dataset.id && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button)) { e.preventDefault(); location.hash = a.dataset.id; }
       });
@@ -1275,10 +1334,28 @@ ${artifact ? '' : `  <script type="application/ld+json">${jsonLd(list.filter((e)
 }
 
 // Подробности событий (карточка по нажатию) – отдельным файлом events.json рядом со страницей: в самой афише они занимали 800 КБ из 2,5 МБ (DEC-W156).
+// Точки для карты событий (DEC-W161): src/data/geo.json. Известно место – точка места, нет – центр города или деревни; «Онлайн» и «несколько городов» без точки.
+const GEO = JSON.parse(fs.readFileSync(path.resolve('src/data/geo.json'), 'utf8'));
+const mapData = (ids, en) => {
+  const places = [], idx = new Map(), ev = {}, all = new Map(ALL.map((e) => [e.id, e]));
+  for (const id of ids) {
+    const e = all.get(id); if (!e) continue;
+    // Сразу в нескольких городах – точки нет («Спилья, Троодос» – одно место).
+    if (!GEO.cities[e.city] && (e.city ?? '').split(/\s*[,/]\s*/).filter((x) => GEO.cities[x] && x !== 'Троодос').length > 1) continue;
+    const c = GEO.cities[e.city] ? e.city : (e.city ?? '').split(/\s*[,/]\s*/)[0], g = GEO.venues[`${c}|${e.venue}`], p = g ?? GEO.cities[c]; if (!p) continue;
+    const key = p.join();
+    if (!idx.has(key)) { idx.set(key, places.length); places.push([p[0], p[1], g ? g[2] ?? e.venue : en ? evCityEn(e) : c, g ? 1 : 0]); }
+    ev[id] = idx.get(key);
+  }
+  return JSON.stringify({ places, ev });
+};
+{ const no = [...new Set(ALL.filter((e) => !GEO.cities[e.city] && !(e.city ?? '').split(/\s*[,/]\s*/).some((x) => GEO.cities[x])).map((e) => e.city))]; if (no.length) console.log(`карта событий: нет точки в src/data/geo.json для: ${no.join(', ')}`); }
 const splitData = (doc, dir) => doc.replace(/\/\*DATA\*\/([\s\S]*?)\/\*ATAD\*\//, (_, json) => {
   fs.mkdirSync(path.join(SITE_DIR, dir), { recursive: true });
   fs.writeFileSync(path.join(SITE_DIR, dir, 'events.json'), json);
-  return `null, DATA_URL = '${dir}events.json?v=${createHash('sha1').update(json).digest('hex').slice(0, 8)}'`;
+  const v = (t) => createHash('sha1').update(t).digest('hex').slice(0, 8), geo = mapData(Object.keys(JSON.parse(json)), dir.startsWith('/en/'));
+  fs.writeFileSync(path.join(SITE_DIR, dir, 'events-map.json'), geo);
+  return `null, DATA_URL = '${dir}events.json?v=${v(json)}', MAP_URL = '${dir}events-map.json?v=${v(geo)}', MAP_JS = '/afisha-map.js?v=${v(fs.readFileSync(path.resolve('static/afisha-map.js')))}'`;
 });
 
 // Страницы для артефактов Claude (предпросмотр) — без ссылок на разделы сайта.
