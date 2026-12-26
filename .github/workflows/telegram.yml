@@ -1,0 +1,28 @@
+name: Telegram-канал
+# Новый файл в telegram/posts/ публикуется в канал один раз (DEC-W160). Изменение старых файлов и повторный запуск ничего не публикуют.
+on:
+  push:
+    branches: [ccr-0513f59b-8n490q]
+    paths: ['telegram/posts/**']
+permissions:
+  contents: read
+concurrency: telegram
+jobs:
+  send:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.CYPRUS_GUIDE_DENIS_BOT }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          mapfile -t files < <(git diff --name-only --diff-filter=A "$BEFORE" HEAD -- telegram/posts | sort)
+          [ ${#files[@]} -eq 0 ] && { echo "Новых записей нет"; exit 0; }
+          node telegram/send.mjs "${files[@]}"
