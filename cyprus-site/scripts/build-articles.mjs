@@ -4,7 +4,7 @@
  * Markdown → HTML: micromark + GFM (таблицы). Заголовкам можно задать якорь: «## Осмотр {#inspection}».
  * Облик — как у афиши («Медь и афишная тумба», DEC-W51). Вызывается из scripts/build-site.mjs.
  */
-import { FONT_FB } from './sections.mjs';
+import { FONT_FB, TG_FOOT } from './sections.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
@@ -153,7 +153,7 @@ export function pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, css, lang = 
     foot: `<footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
     <span>${esc(SITE_NAME)}${EN ? ': Cyprus guide. Everything about Cyprus in one place.' : ': гид по Кипру. Всё о Кипре в одном месте.'}</span>
-    <nav class="fnav" aria-label="${EN ? 'Site sections' : 'Разделы сайта'}">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}${(EN ? '/en/about/' : '/about/') === current ? `<span>${EN ? 'About' : 'О проекте'}</span>` : `<a href="${artifact ? SITE_URL : ''}${EN ? '/en/about/' : '/about/'}">${EN ? 'About' : 'О проекте'}</a>`}</nav>
+    <nav class="fnav" aria-label="${EN ? 'Site sections' : 'Разделы сайта'}">${nav.map((n) => (n.path === current ? `<span>${esc(n.nav)}</span>` : `<a href="${artifact ? (n.art ? `${n.art}" target="_blank" rel="noopener` : `${SITE_URL}${n.path}`) : n.path}">${esc(n.nav)}</a>`)).join('')}${(EN ? '/en/about/' : '/about/') === current ? `<span>${EN ? 'About' : 'О проекте'}</span>` : `<a href="${artifact ? SITE_URL : ''}${EN ? '/en/about/' : '/about/'}">${EN ? 'About' : 'О проекте'}</a>`}${EN || artifact ? '' : TG_FOOT}</nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>`,
   });

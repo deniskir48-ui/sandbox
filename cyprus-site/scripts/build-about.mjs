@@ -4,6 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { TG_URL } from './sections.mjs';
 import { pageKit, CSS as ART_CSS } from './build-articles.mjs';
 
 // Автор и почта — по решению владельца (16.12): имя и Threads, отдельная почта для сайта.
@@ -31,7 +32,7 @@ const T = {
       'Часы работы, цены и программы меняются, поэтому перед визитом лучше уточнить у заведения или организатора.',
     ],
     whoH: 'Кто делает сайт',
-    who: (a) => `${a}. Threads: <a href="${THREADS}" target="_blank" rel="noopener">@junky2s</a>.`,
+    who: (a) => `${a}. Threads: <a href="${THREADS}" target="_blank" rel="noopener">@junky2s</a>. Канал с подборками на выходные: <a href="${TG_URL}" target="_blank" rel="noopener">Telegram</a>.`,
     fixH: 'Нашли ошибку или хотите добавить место?',
     fix: (m) => `Напишите на <a href="mailto:${m}">${m}</a>: исправим ошибку, добавим событие или компанию после проверки.`,
   },

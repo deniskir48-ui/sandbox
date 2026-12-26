@@ -109,6 +109,10 @@
     footer .brand { display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 700; }
     .fnav { display: flex; flex-wrap: wrap; gap: 0 20px; } .fnav a, .fnav span { padding: 9px 0; } .fnav a { color: var(--patina); text-underline-offset: 3px; } .fnav span { color: var(--text); }
 
+    .tgl { display: flex; align-items: center; gap: 12px; margin: 28px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+    .tgl svg { flex: none; width: 34px; height: 34px; } .tgl .tt { flex: 1; min-width: 0; display: grid; gap: 2px; } .tgl b, .body .tgl b { font: 700 1.25rem/1.15 var(--display); color: var(--text); } .tgl small { color: var(--muted); font-size: .92rem; line-height: 1.35; }
+    .tgl i { flex: none; font: 600 .92rem var(--body); padding: 10px 15px; border-radius: 999px; background: #1B6E62; color: #fff; } .tgl:hover b { text-decoration: underline; text-underline-offset: 3px; } .tgl:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    @media (max-width: 420px) { .tgl { gap: 10px; padding: 14px 12px; } .tgl svg { width: 30px; height: 30px; } .tgl i { padding: 10px 12px; font-size: .86rem; } }
     .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
     .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .facts a, .acts a { color: var(--patina); text-underline-offset: 3px; }
     .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; font-weight: 600; } .acts a:not(.btn) { padding: 9px 0; } .acts .btn + a:not(.btn) { margin-right: 6px; } .acts .btn { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff; text-decoration: none; } .acts .btn.sec { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); } .acts .btn:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
@@ -144,12 +148,13 @@
       <h2 class="evg">Полезно знать</h2><ul class="tips"><li>Отходит каждые полчаса с 17:00 до 21:00 от площади 28 Октября.</li><li>25 и 26 декабря не ходит.</li><li>Поездки продолжатся <a href="/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/">28–30 декабря, 2 и 3 января</a>.</li></ul>
       <h2 class="evg">Ещё на площадке площадь 28 Октября</h2><ul class="evl"><li><a href="/cyprus/afisha/po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28/"><small>28 декабря – 3 января 2027</small><b>По вечернему Пафосу на красном Love Bus</b></a></li><li><a href="/cyprus/afisha/parad-rozhdestvenskih-retroavtomobiley-2026-12-29/"><small>29 декабря</small><b>Парад рождественских ретроавтомобилей</b></a></li></ul>
       
+      <a class="tgl" href="https://t.me/anothercypruschat" target="_blank" rel="noopener"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#1B6E62"/><path d="M7.5 16.7l17-6.700c.9-.3 1.6.2 1.3 1.4l-2.900 13.6c-.2 1-.8 1.200-1.6.8l-4.400-3.300-2.100 2.100c-.3.3-.5.4-.9.4l.3-4.500 8.200-7.400c.4-.3-.1-.5-.5-.2l-10.100 6.400-4.400-1.400c-.9-.3-.9-.9.1-1.2z" fill="#fff"/></svg><span class="tt"><b>Куда пойти на выходных</b><small>Короткая подборка по пятницам в Telegram</small></span><i>Подписаться</i></a>
     </div>
   </main>
   <footer>
     <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#A24F22"/><path d="M16 3.6c-5.5 0-9.6 4.1-9.6 9.4 0 6.7 9.6 15.2 9.6 15.2s9.6-8.5 9.6-15.2c0-5.3-4.1-9.4-9.6-9.4z" fill="#F3F5F4"/><circle cx="16" cy="13" r="5.8" fill="#A24F22"/><path d="M19.4 9.6l-2.3 4.5-2.2-2.2z" fill="#13263B"/><path d="M12.6 16.4l2.3-4.5 2.2 2.2z" fill="#F3F5F4"/></svg>City Compas</span>
     <span>City Compas: гид по Кипру. Всё о Кипре в одном месте.</span>
-    <nav class="fnav" aria-label="Разделы сайта"><a href="/cyprus/afisha/">Афиша</a><span>Рождество на Кипре</span><a href="/cyprus/guide/">Гид по Кипру</a><a href="/cyprus/articles/">Статьи</a><a href="/about/">О проекте</a></nav>
+    <nav class="fnav" aria-label="Разделы сайта"><a href="/cyprus/afisha/">Афиша</a><span>Рождество на Кипре</span><a href="/cyprus/guide/">Гид по Кипру</a><a href="/cyprus/articles/">Статьи</a><a href="/about/">О проекте</a><a class="tgf" href="https://t.me/anothercypruschat" target="_blank" rel="noopener">Telegram</a></nav>
   </footer>
   <script>(function () { var b = document.querySelector('.topbar'); addEventListener('scroll', function () { b.classList.toggle('stuck', scrollY > 4); }, { passive: true }); })();</script>
 </div>

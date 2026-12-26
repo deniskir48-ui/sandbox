@@ -53,7 +53,7 @@ const KINDS = [
 ];
 const PLACES = JSON.parse(fs.readFileSync(path.resolve('src/data/map-places.json'), 'utf8'));
 import { trAfisha } from './i18n-afisha.mjs';
-import { FONT_FB } from './sections.mjs';
+import { FONT_FB, TG_CSS, TG_ROW, TG_FOOT } from './sections.mjs';
 const REG = JSON.parse(fs.readFileSync(path.resolve('src/data/regions.json'), 'utf8'));
 
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -542,7 +542,7 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700${proto ? '' : '&family=Unbounded:wght@600;700;800'}${proto ? '&family=Fira+Sans+Extra+Condensed:wght@600;700' : ''}&display=swap">
-  <style>${FONT_FB}
+  <style>${FONT_FB}${TG_CSS}
     /* Вечерний Кипр в декабре: ночное небо, гирлянда, голубой и оранжевый «Гида по Кипру». Сознательно одна тёмная тема.
        Раскладка: заголовок → строка фильтров → один список плиток; карточка события открывается поверх списка. */
     :root {
@@ -823,7 +823,8 @@ ${proto ? PROTO_CSS : ''}  </style>
       <button type="button" class="more" id="more" hidden></button>
       <button type="button" class="more" id="all" hidden></button>
       <p class="empty" id="empty" hidden>Ничего не нашлось. <button type="button" id="reset">Сбросить фильтры</button></p>
-    </div>${cfg.after ? `
+    </div>${artifact || LANG === 'en' ? '' : `
+    ${TG_ROW}`}${cfg.after ? `
     <p class="after">${cfg.after}</p>` : ''}${cfg.extra && !artifact ? `
     ${cfg.extra()}` : ''}
 
@@ -832,7 +833,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
       <span>${esc(SITE_NAME)}: гид по Кипру. Всё о Кипре в одном месте.</span>${artifact ? '' : `
       <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>
-      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}<a href="/about/">О проекте</a></nav>`}
+      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}<a href="/about/">О проекте</a>${LANG === 'en' ? '' : TG_FOOT}</nav>`}
     </footer>
   </div>
   
@@ -1444,7 +1445,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     .hguide b { font: 700 1.3rem/1.1 var(--display); } .hguide span { color: var(--muted); font-size: .92rem; } .hguide small { color: var(--copper); font-weight: 600; }
     .harts { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); } .harts li { border-bottom: 1px solid var(--line); }
     .harts a { display: grid; gap: 4px; padding: 14px 0; color: inherit; text-decoration: none; } .harts b { font: 700 1.3rem/1.1 var(--display); } .harts span { color: var(--muted); }
-    .home ~ footer { max-width: 1040px; }`;
+    .home ~ footer { max-width: 1040px; }${TG_CSS}`;
   const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, css: HOME_CSS });
   const plural = (n, a, b, c) => (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? b : c);
   const picks = ALL.filter((e) => !tags(e).includes('dating') && isPick(e)).sort((a, b) => key(a).localeCompare(key(b)));
@@ -1481,6 +1482,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
         </a></li>`).join('')}
       </ul>
       <div class="hcols">${COLLECTIONS.map((c) => `<a href="${AFISHA.path}?c=${c.t}">${svg(c.icon)}${esc(c.label)}</a>`).join('')}</div>
+      ${TG_ROW}
     </section>
 
     <section class="hsec hban" aria-label="Сезон">
@@ -1601,7 +1603,7 @@ fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
 {
   const { pageKit, CSS: ART_CSS } = await import('./build-articles.mjs');
   const kitNav = NAV.map((p) => ({ path: p.path, tab: p.tab, nav: p.nav, icon: p.tabIcon, art: p.artifactUrl }));
-  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: kitNav, css: ART_CSS + `
+  const { head, shell } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav: kitNav, css: ART_CSS + TG_CSS + `
     .body .facts { list-style: none; padding: 0; margin: 18px 0; display: grid; gap: 8px; } .facts li { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; }
     .facts b { color: var(--muted); font-weight: 500; font-size: .92rem; } .facts a, .acts a { color: var(--patina); text-underline-offset: 3px; }
     .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 18px; font-weight: 600; } .acts a:not(.btn) { padding: 9px 0; } .acts .btn + a:not(.btn) { margin-right: 6px; } .acts .btn { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; padding: 9px 18px; border-radius: 999px; background: var(--copper); color: #fff; text-decoration: none; } .acts .btn.sec { background: transparent; color: var(--text); box-shadow: inset 0 0 0 1px var(--line); } .acts .btn:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
@@ -1674,6 +1676,7 @@ fs.writeFileSync(path.join(SITE_DIR, '_redirects'), [
       ${G ? `${G.more}${e.description && !G.full ? `<h2 class="evg">О месте</h2><p>${esc(e.description)}</p>` : ''}` : ''}
       ${past ? '' : (({ day1, venue }) => `${day1.length ? `<h2 class="evg">Ещё ${esc(full(e.date))} · ${esc(e.city)}</h2><ul class="evl">${day1.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(x.time ?? 'весь день')} · ${esc(cfgOf(x).typeOf(x, true))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}${venue.length ? `<h2 class="evg">Ещё на площадке ${esc(e.venue)}</h2><ul class="evl">${venue.map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}`)(related(e, upcoming))}
       ${past ? `<h2 class="evg">Ближайшие события</h2><ul class="evl">${similar(e, upcoming).map((x) => `<li><a href="${AFISHA.path}${x.id.slice(2)}/"><small>${esc(isLong(x) ? (x.date <= TODAY_CY ? `до ${full(x.end_date)}` : `${full(x.date)} – ${full(x.end_date)}`) : full(x.date))} · ${esc(x.city)}</small><b>${esc(x.display_title ?? x.title)}</b></a></li>`).join('')}</ul>` : ''}
+      ${TG_ROW}
     </div>
   </main>
   ${s.foot}
@@ -2029,7 +2032,7 @@ const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
 // Дата меняется от содержания, а не от оформления: общий стиль стоит внутри каждой страницы, и правка одного шрифта «обновляла» 800 страниц (DEC-W155).
-const contentOf = (html) => html.replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters)\.js[^>]*><\/script>\n?/g, '')
+const contentOf = (html) => html.replace(/\n {4,6}<a class="tgl"[\s\S]*?<\/a>|<a class="tgf"[\s\S]*?<\/a>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters)\.js[^>]*><\/script>\n?/g, '')
   .replace(/<p class="acts">[\s\S]*?<\/p>/g, '');  // кнопки «Билеты» и «Карта» повторяют строки фактов
 const newDates = {};
 for (const p of pages) {

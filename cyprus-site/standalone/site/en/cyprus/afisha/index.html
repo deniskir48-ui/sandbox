@@ -34,6 +34,10 @@
     @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0021-002F, U+003A-007E, U+00A1-024F, U+2010-2027, U+20AC; size-adjust: 99.4%; ascent-override: 97.6%; descent-override: 31.2%; line-gap-override: 0%; }
     @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0030-0039; size-adjust: 105%; ascent-override: 92.4%; descent-override: 29.5%; line-gap-override: 0%; }
     @font-face { font-family: "Onest FB"; font-weight: 600 700; src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Roboto Bold"), local("Roboto-Bold"); unicode-range: U+0020, U+00A0; size-adjust: 100%; ascent-override: 97.0%; descent-override: 31.0%; line-gap-override: 0%; }
+    .tgl { display: flex; align-items: center; gap: 12px; margin: 28px 0 0; padding: 14px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); color: var(--text); text-decoration: none; }
+    .tgl svg { flex: none; width: 34px; height: 34px; } .tgl .tt { flex: 1; min-width: 0; display: grid; gap: 2px; } .tgl b, .body .tgl b { font: 700 1.25rem/1.15 var(--display); color: var(--text); } .tgl small { color: var(--muted); font-size: .92rem; line-height: 1.35; }
+    .tgl i { flex: none; font: 600 .92rem var(--body); padding: 10px 15px; border-radius: 999px; background: #1B6E62; color: #fff; } .tgl:hover b { text-decoration: underline; text-underline-offset: 3px; } .tgl:focus-visible { outline: 2px solid var(--patina); outline-offset: 2px; }
+    @media (max-width: 420px) { .tgl { gap: 10px; padding: 14px 12px; } .tgl svg { width: 30px; height: 30px; } .tgl i { padding: 10px 12px; font-size: .86rem; } }
     
     :root {
       color-scheme: dark;
