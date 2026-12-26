@@ -342,7 +342,7 @@
   function el(cls, html, label) { var e = document.createElement('button'); e.type = 'button'; e.className = cls; e.innerHTML = html; e.setAttribute('aria-label', label); return e; }
   function lang() { var f = EN ? ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']] : ['coalesce', ['get', 'name:ru'], ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
     M.getStyle().layers.forEach(function (l) { if (l.type === 'symbol' && l.layout && l.layout['text-field'] && JSON.stringify(l.layout['text-field']).indexOf('name') > -1) M.setLayoutProperty(l.id, 'text-field', f); }); }
-  function pop(s) { return '<b>' + s.k + '. ' + s.n + '</b><span>' + s.w + '</span><a href="' + go(s.p) + '" target="_blank" rel="noopener">' + (EN ? 'Drive to the parking' : 'Маршрут к стоянке') + ' ↗</a><a href="#' + s.id + '">' + (EN ? 'Details' : 'Подробнее') + ' ↓</a>'; }
+  function pop(s) { return '<b>' + s.k + '. ' + s.n + '</b><span>' + s.w + '</span><a href="' + (s.to || go(s.p)) + '" target="_blank" rel="noopener">' + (s.to ? (EN ? 'Directions' : 'Маршрут') : EN ? 'Drive to the parking' : 'Маршрут к стоянке') + ' ↗</a><a href="#' + s.id + '">' + (EN ? 'Details' : 'Подробнее') + ' ↓</a>'; }
   // Издалека – одна птица на район (число мест), вблизи – каждая на своей точке; соседние чуть раздвигаются, чтобы не закрывать друг друга.
   function spread() { var far = M.getZoom() < 10;
     groups.forEach(function (g) { g.getElement().style.display = far ? '' : 'none'; }); pins.forEach(function (p, i) { p.getElement().style.display = far && S[i].g ? 'none' : ''; });
@@ -359,7 +359,7 @@
         locale: EN ? {} : { 'CooperativeGesturesHandler.WindowsHelpText': 'Чтобы приблизить, крутите колесо с Ctrl', 'CooperativeGesturesHandler.MacHelpText': 'Чтобы приблизить, крутите колесо с ⌘', 'CooperativeGesturesHandler.MobileHelpText': 'Двигайте карту двумя пальцами', 'NavigationControl.ZoomIn': 'Приблизить', 'NavigationControl.ZoomOut': 'Отдалить', 'Popup.Close': 'Закрыть' } });
       M.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right'); M.on('error', function () {});
       M.on('load', function () { lang();
-        S.forEach(function (s) { (s.x ? [s.p, s.x] : [s.p]).forEach(function (p) { var e = el('ppin', 'P', (EN ? 'Parking: ' : 'Стоянка: ') + s.n); e.addEventListener('click', function () { window.open(go(p), '_blank', 'noopener'); }); parks.push(new maplibregl.Marker({ element: e }).setLngLat([p[1], p[0]]).addTo(M)); });
+        S.forEach(function (s) { (s.x ? [s.p, s.x] : s.p ? [s.p] : []).forEach(function (p) { var e = el('ppin', 'P', (EN ? 'Parking: ' : 'Стоянка: ') + s.n); e.addEventListener('click', function () { window.open(go(p), '_blank', 'noopener'); }); parks.push(new maplibregl.Marker({ element: e }).setLngLat([p[1], p[0]]).addTo(M)); });
           var b = el('fpin', document.getElementById('fbird').innerHTML + '<i>' + s.k + '</i>', s.k + '. ' + s.n), pu = new maplibregl.Popup({ offset: 34, maxWidth: '240px', className: 'fpop' }).setHTML(pop(s));
           pins.push(new maplibregl.Marker({ element: b, anchor: 'bottom' }).setLngLat([s.v[1], s.v[0]]).setPopup(pu).addTo(M)); });
         R.forEach(function (r) { var a = S.filter(function (s) { return s.r === r.id; }); if (a.length < 2) return; a.forEach(function (s) { s.g = true; });

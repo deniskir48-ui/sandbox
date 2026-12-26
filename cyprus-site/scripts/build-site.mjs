@@ -1349,6 +1349,9 @@ const courtsLive = buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 // Где смотреть фламинго (DEC-W130): одна страница с картой.
 const { buildFlamingo } = await import('./build-flamingo.mjs');
 const flamingoLive = buildFlamingo({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
+// Где посмотреть осликов (DEC-W158): та же карта, свои места.
+const { buildDonkeys } = await import('./build-donkeys.mjs');
+const donkeysLive = buildDonkeys({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 // О проекте (DEC-W121).
 const { buildAbout } = await import('./build-about.mjs');
 buildAbout({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
@@ -1362,7 +1365,7 @@ const { buildTruck } = await import('./build-truck.mjs');
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
 const { buildXmasDays } = await import('./build-xmas-days.mjs');
 buildXmasDays({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav });
-buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...daypassLive, ...glampLive, ...vetsLive, ...courtsLive, ...flamingoLive } });
+buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: guideNav, artifactOut: path.resolve('standalone/schools.html'), guideOut: path.resolve('standalone/guide.html'), live: { ...rentalsLive, ...japanLive, ...spaLive, ...daypassLive, ...glampLive, ...vetsLive, ...courtsLive, ...flamingoLive, ...donkeysLive } });
 // Английская версия (WEB-130): /en/ — главная, Гид, частные школы (шаг 1), аренда авто (шаг 2). Заказ из Японии пока на русском: в Гиде ссылка с пометкой.
 const EN_NAV = [{ path: '/en/cyprus/guide/', tab: 'Guide', nav: 'Cyprus guide', icon: 'grid', art: null }];
 // Главные события афиши на английском (WEB-130): src/content/events-en/<событие>.yaml — переведённые название, текст и поля.
@@ -1405,11 +1408,12 @@ const enGlamp = buildGlamping({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
 const enVets = buildVets({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCourts = buildCourts({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enFlamingo = buildFlamingo({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
+const enDonkeys = buildDonkeys({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 buildAbout({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enCamps = buildCamps({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 buildTruck({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en' });
 const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, nav: EN_NAV, lang: 'en', live: {
-  ...enRentals, ...enJapan, ...enSpa, ...enDaypass, ...enGlamp, ...enVets, ...enCourts, ...enFlamingo } });
+  ...enRentals, ...enJapan, ...enSpa, ...enDaypass, ...enGlamp, ...enVets, ...enCourts, ...enFlamingo, ...enDonkeys } });
 // Главная (WEB-127, DEC-W101): что это за сайт; главное на неделе из афиши; сезонные плашки; разделы Гида; свежие статьи.
 // Всё из уже собранных данных. Какие события «на этой неделе» и какие плашки ещё в сезоне — решает скрипт страницы по дате на Кипре.
 {

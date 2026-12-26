@@ -1,0 +1,128 @@
+# Где посмотреть осликов (DEC-W158): /cyprus/guide/donkeys/ и /en/…, scripts/build-donkeys.mjs.
+# Только места, куда пускают посетителей. v – точка на карте (OpenStreetMap, карты с сайтов ферм и справочников).
+# Приют в Вуни закрыт. «Дипотамос» в старых путеводителях – телефоны те же, что у Golden Donkeys, отдельно не ставим.
+checked: "2026-12-26"
+regions:
+  - { id: larnaca, ru: "Ларнака", en: "Larnaca" }
+  - { id: limassol, ru: "Лимассол", en: "Limassol" }
+  - { id: paphos, ru: "Пафос", en: "Paphos" }
+  - { id: famagusta, ru: "Район Айя-Напы", en: "Ayia Napa area" }
+spots:
+  - id: golden-donkeys
+    region: larnaca
+    v: [34.8181669, 33.33394]
+    phone: "+357 99 620736"
+    site: "https://goldendonkeys.com/"
+    count: { ru: "около 200", en: "about 200" }
+    ru: { name: "Golden Donkeys Farm, Скарину", tag: "Самая большая ферма",
+      text: "Самая большая ослиная ферма острова, на полпути между Ларнакой и Лимассолом. Осликов можно кормить, расчёсывать, гладить и водить на прогулку, а детей катают вместе с работником фермы.",
+      hours: "Ноябрь – март 10:00–17:00, апрель – октябрь 10:00–19:00, каждый день. Закрыто 25 декабря, 1 января и в пасхальное воскресенье.",
+      price: "На праздниках фермы в 2025 году вход без обеда стоил €5, детям €3. На сайте цен нет, уточните по телефону.",
+      fee: "€5 / €3*",
+      tips: ["Ещё здесь есть детская площадка, ресторан, старый пресс для оливок и лавка с косметикой на ослином молоке.", "С сентября по май по воскресеньям накрывают шведский стол."] }
+    en: { name: "Golden Donkeys Farm, Skarinou", tag: "The biggest farm",
+      text: "The biggest donkey farm on the island, halfway between Larnaca and Limassol. You can feed, brush and pet the donkeys and take them for a walk; children ride with a member of staff.",
+      hours: "November to March 10:00–17:00, April to October 10:00–19:00, daily. Closed on 25 December, 1 January and Easter Sunday.",
+      price: "At the farm’s own events in 2025, entry without lunch was €5, or €3 for children. The website lists no prices, so call to check.",
+      fee: "€5 / €3*",
+      tips: ["There is also a playground, a restaurant, an old olive press and a shop with donkey milk cosmetics.", "From September to May there is a Sunday buffet."] }
+  - id: camel-park
+    region: larnaca
+    v: [34.8000904, 33.5075802]
+    phone: "+357 24 991243"
+    site: "https://camel-park.com/"
+    count: { ru: "не указано", en: "not stated" }
+    ru: { name: "Camel Park, Мазотос", tag: "Ослики и верблюды",
+      text: "Главные здесь верблюды, их около 60, но для детей есть и катание на осликах. Ещё в парке живут пони, альпаки, лемуры, олени и страусы.",
+      hours: "Ноябрь – март 9:00–17:00, апрель – октябрь 9:00–19:00.",
+      price: "Вход €8, детям €5. Катание ребёнка на ослике €5.",
+      fee: "€8 / €5",
+      tips: ["С апреля по октябрь в билет входит бассейн.", "Если нужны только ослики, лучше ехать на ферму: в парке они не главные."] }
+    en: { name: "Camel Park, Mazotos", tag: "Donkeys and camels",
+      text: "The stars here are the camels, about 60 of them, but children can ride donkeys too. The park also has ponies, alpacas, lemurs, deer and ostriches.",
+      hours: "November to March 9:00–17:00, April to October 9:00–19:00.",
+      price: "Entry €8, children €5. A donkey ride for a child is €5.",
+      fee: "€8 / €5",
+      tips: ["From April to October the ticket includes the pool.", "If you only want donkeys, choose a farm: they are not the main thing here."] }
+  - id: apesia-hills
+    region: limassol
+    v: [34.798367, 32.989274]
+    q: "Apesia Hills Donkey Riding Park, Apesia, Cyprus"
+    phone: "+357 96 713034"
+    site: "https://www.instagram.com/apesiahills_farm"
+    count: { ru: "80", en: "80" }
+    ru: { name: "Apesia Hills, Апесия", tag: "Ближе всего к Лимассолу",
+      text: "Ферма в предгорьях, примерно в 17 км от Лимассола. Верхом на ослике или рядом с ним можно пройти по холмам к стаду, а потом попробовать ослиное молоко.",
+      hours: "Каждый день 9:00–19:00.",
+      price: "На месте. По отзыву 2024 года, вход €6, детям €4, катание оплачивают отдельно.",
+      fee: "€6 / €4*",
+      tips: ["Есть детская площадка, кафе, лавка, а летом бассейн.", "Если не найдёте поворот в деревне, позвоните: на ферме подскажут дорогу."] }
+    en: { name: "Apesia Hills, Apesia", tag: "Closest to Limassol",
+      text: "A farm in the foothills, about 17 km from Limassol. Ride a donkey or walk beside one over the hills to the herd, then taste donkey milk.",
+      hours: "Daily 9:00–19:00.",
+      price: "Pay on site. A 2024 review mentions €6 for entry and €4 for children; rides are extra.",
+      fee: "€6 / €4*",
+      tips: ["There is a playground, a café, a shop and a pool in summer.", "If you miss the turn in the village, call the farm and they will guide you."] }
+  - id: argonaftis
+    region: paphos
+    v: [34.8235933, 32.6333622]
+    phone: "+357 99 667388"
+    # Сайт argonaftis.com 26.12.2026 не открывался (ошибка 503), поэтому ссылки нет.
+    count: { ru: "38", en: "38" }
+    ru: { name: "Argonaftis, Келокедара", tag: "Прогулка верхом и обед",
+      text: "Ферма в холмах над Пафосом. Здесь катают на осликах, водят экскурсии и угощают деревенской едой в своём ресторане.",
+      hours: "Каждый день 9:00–17:00. Перед поездкой лучше позвонить.",
+      price: "Зависит от программы, уточните по телефону.",
+      fee: "по телефону",
+      tips: ["Если хотите просто посмотреть и покормить осликов, скажите об этом сразу: ферма продаёт и целые программы с катанием и едой."] }
+    en: { name: "Argonaftis, Kelokedara", tag: "A ride and a meal",
+      text: "A farm in the hills above Paphos with donkey rides, tours and village food in its own restaurant.",
+      hours: "Daily 9:00–17:00. Call before you go.",
+      price: "Depends on the programme, ask by phone.",
+      fee: "ask by phone",
+      tips: ["If you only want to see and feed the donkeys, say so when you call: the farm also sells full programmes with a ride and food."] }
+  - id: trakkos
+    region: paphos
+    v: [34.9064996, 32.4178688]
+    phone: "+357 99 680199"
+    count: { ru: "больше 40", en: "more than 40" }
+    ru: { name: "Trakkos Donkey Farm, Катикас", tag: "Коротко по дороге к Акамасу",
+      text: "Небольшая ферма с кафе в деревне между Пафосом и Полисом. Берёте пакетик рожкового дерева и кормите осликов с рук.",
+      hours: "По данным справочников, каждый день 10:30–19:00. Зимой лучше позвонить.",
+      price: "По отзывам 2025 года, вход €2, пакетик корма €3.",
+      fee: "€2*",
+      tips: ["В кафе напитки, закуски и местный мёд. На полноценный обед не рассчитывайте.", "Удобно совместить с поездкой в Полис или Акамас."] }
+    en: { name: "Trakkos Donkey Farm, Kathikas", tag: "A short stop on the way to Akamas",
+      text: "A small farm with a café in a village between Paphos and Polis. Buy a bag of carob pods and feed the donkeys by hand.",
+      hours: "Listings say daily 10:30–19:00. Call ahead in winter.",
+      price: "According to 2025 reviews, entry is €2 and a bag of feed is €3.",
+      fee: "€2*",
+      tips: ["The café has drinks, snacks and local honey. Do not count on a full lunch.", "It combines well with a trip to Polis or Akamas."] }
+  - id: achna
+    region: famagusta
+    v: [35.048581508856, 33.812853027982]
+    phone: "+357 97 851296"
+    site: "https://achnalakepark.com/en/"
+    count: { ru: "22", en: "22" }
+    ru: { name: "Achna Lake Donkey Park, Ахна", tag: "Только по записи",
+      text: "Парк у водохранилища Ахна. Осликов можно угостить и погладить, детей катают. Просто так парк не открыт: принимают по записи и на своих праздниках.",
+      hours: "По предварительной договорённости.",
+      price: "Зависит от программы, уточните при записи.",
+      fee: "при записи",
+      tips: ["Парк предлагает «усыновить» ослика: деньги идут на содержание животных.", "Ближе всего к Айя-Напе и Протарасу."] }
+    en: { name: "Achna Lake Donkey Park, Achna", tag: "By appointment only",
+      text: "A park by the Achna reservoir. You can give the donkeys treats and pet them, and children can ride. It is not open for walk-ins: visits are by appointment or during the park’s events.",
+      hours: "By prior arrangement.",
+      price: "Depends on the programme, ask when you book.",
+      fee: "when booking",
+      tips: ["You can “adopt” a donkey: the money supports the park and its animals.", "The closest one to Ayia Napa and Protaras."] }
+sources:
+  - ["Cyprus Mail: ослики Кипра и фермы, 25.12.2026", "Cyprus Mail: donkeys and donkey farms, 25 December 2026", "https://cyprus-mail.com/2026/12/25/donkeys-years-celebrating-the-islands-beloved-beast-of-burden"]
+  - ["Golden Donkeys Farm: часы и контакты", "Golden Donkeys Farm: hours and contacts", "https://goldendonkeys.com/contact/"]
+  - ["Larnaka Region: праздник на Golden Donkeys Farm, цены входа", "Larnaka Region: event at Golden Donkeys Farm, entry prices", "https://larnakaregion.com/event-detail/-carnival-event-golden-donkeys-farm-skarinou"]
+  - ["Camel Park: билеты", "Camel Park: tickets", "https://camel-park.com/tickets/"]
+  - ["Camel Park: часы", "Camel Park: opening hours", "https://camel-park.com/opening-hours/"]
+  - ["Apesia Hills: отзывы на Wanderlog", "Apesia Hills: reviews on Wanderlog", "https://wanderlog.com/place/details/576263/apesia-hills-donkey-riding-park"]
+  - ["Trakkos Donkey Farm на Cyprus Bites", "Trakkos Donkey Farm on Cyprus Bites", "https://cyprusbites.com/restaurant/trakkos-donkey-farm"]
+  - ["Achna Lake Park", "Achna Lake Park", "https://achnalakepark.com/en/activities/5-family-excursions/"]
+  - ["Countryfile: можно ли ездить на осликах, советы The Donkey Sanctuary", "Countryfile: should we ride donkeys, advice from The Donkey Sanctuary", "https://countryfile.com/animals/horses/should-we-ride-donkeys"]

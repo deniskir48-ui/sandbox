@@ -16,7 +16,24 @@ const MON_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 // Фламинго: стоит на одной ноге, голова внизу справа.
 const BIRD = `<svg viewBox="0 0 44 52" width="38" height="45" aria-hidden="true"><path d="M20 30v19M20 49h5" stroke="#D9566F" stroke-width="2.2" fill="none" stroke-linecap="round"/><path d="M24 30l5 7-6 4" stroke="#D9566F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 26c1-9 10-14 19-12 7 1 10 6 8 11-2 6-9 8-15 7-5 0-9-2-12-6z" fill="#F58CA0"/><path d="M4 26c6 1 13-1 18-6-1 7-7 11-13 10-2-1-4-2-5-4z" fill="#E8607A"/><path d="M29 19c7-1 9-6 6-10-2-3-6-3-7 0" stroke="#F58CA0" stroke-width="4.2" fill="none" stroke-linecap="round"/><circle cx="29" cy="8.500" r="3.600" fill="#F58CA0"/><path d="M26.500 9.500c-3 .5-4.500 2.500-4 5.500 1.500 0 4-1.500 5.500-3.500z" fill="#fff"/><path d="M23 12.500c-.6.8-.7 1.600-.5 2.500.9 0 2-.5 3-1.300z" fill="#13263B"/><circle cx="29.500" cy="7.700" r=".9" fill="#13263B"/></svg>`;
 
-const mapScript = (S, R, EN) => `<script>(function () {
+// Стили и карта общие со страницей «Где посмотреть осликов» (build-donkeys.mjs).
+export const MAP_CSS = `
+    .grp { font: 700 1.35rem/1.1 var(--display); margin: 32px 0 0; }
+    .now { margin: 18px 0 0; padding: 14px 16px; background: #FDEEF1; border-radius: 14px; } .now b { font-weight: 700; }
+    .fmap { height: 460px; margin: 16px 0 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; } .fmap[hidden] { display: none; } @media (max-width: 520px) { .fmap { height: 400px; } }
+    .fpin { position: relative; width: 38px; height: 45px; border: 0; padding: 0; background: none; cursor: pointer; z-index: 2; filter: drop-shadow(0 2px 2px rgba(19, 38, 59, .28)); } .fpin svg { display: block; } .fpin:hover, .fpin:focus-visible { z-index: 5; }
+    .fpin i { position: absolute; right: -3px; bottom: 8px; min-width: 18px; height: 18px; border-radius: 9px; background: #13263B; color: #fff; font: 700 11px/18px var(--body); text-align: center; }
+    .fpin.grp1 { width: 52px; height: 61px; } .fpin.grp1 svg { width: 52px; height: 61px; } .fpin.grp1 i { right: auto; left: 50%; transform: translateX(-50%); bottom: -14px; padding: 0 8px; white-space: nowrap; height: 20px; line-height: 20px; border-radius: 10px; }
+    .ppin { width: 22px; height: 22px; border: 2px solid #fff; border-radius: 6px; background: #1F5FA3; color: #fff; font: 800 12px/1 var(--body); padding: 0; cursor: pointer; box-shadow: 0 1px 4px rgba(19, 38, 59, .35); z-index: 1; }
+    .fpop { z-index: 6; } .fpop .maplibregl-popup-content { border-radius: 12px; padding: 12px 30px 12px 14px; font: 400 .92rem/1.4 var(--body); color: var(--text); display: grid; gap: 5px; } .fpop b { font-weight: 700; } .fpop span { color: var(--muted); } .fpop a { color: var(--patina); font-weight: 600; } .fpop .maplibregl-popup-close-button { font-size: 20px; width: 30px; height: 30px; }
+    .fsrc { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }
+    .spots { display: grid; gap: 14px; margin: 18px 0 0; } .spot { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; scroll-margin-top: 80px; } .spot[hidden] { display: none; }
+    .spot h2 { font: 700 1.4rem/1.15 var(--display); margin: 0; display: flex; gap: 10px; align-items: baseline; } .spot h2 i { flex: none; width: 28px; height: 28px; border-radius: 14px; background: #13263B; color: #fff; font: 700 .9rem/28px var(--body); text-align: center; }
+    .spot .rg { margin: 8px 0 0; color: var(--muted); font-size: .92rem; } .spot .rg b { color: #A8324A; font-weight: 700; } .spot p.tx { margin: 10px 0 0; }
+    .spot dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 8px 14px; margin: 14px 0 0; } .spot dt { color: var(--muted); font-size: .9rem; padding-top: 2px; } .spot dd { margin: 0; } @media (max-width: 520px) { .spot dl { grid-template-columns: 1fr; gap: 2px; } .spot dd + dt { margin-top: 8px; } }
+    .spot ul { margin: 14px 0 0; padding-left: 20px; } .spot li { margin: 5px 0; } .spot .lk { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; font-weight: 600; } .spot .lk a { color: var(--patina); text-underline-offset: 3px; }
+    .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; } .src a { color: var(--patina); text-underline-offset: 3px; }`;
+export const mapScript = (S, R, EN) => `<script>(function () {
   var S = ${JSON.stringify(S)}, R = ${JSON.stringify(R)}, EN = ${EN}, box = document.getElementById('fmap'), chips = document.querySelectorAll('.fchips .chip'), M = null, pins = [], parks = [], groups = [], cur = '';
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   function go(p) { return 'https://www.google.com/maps/dir/?api=1&destination=' + p[0] + ',' + p[1]; }
@@ -29,7 +46,7 @@ const mapScript = (S, R, EN) => `<script>(function () {
   function el(cls, html, label) { var e = document.createElement('button'); e.type = 'button'; e.className = cls; e.innerHTML = html; e.setAttribute('aria-label', label); return e; }
   function lang() { var f = EN ? ['coalesce', ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']] : ['coalesce', ['get', 'name:ru'], ['get', 'name:en'], ['get', 'name_en'], ['get', 'name:latin'], ['get', 'name']];
     M.getStyle().layers.forEach(function (l) { if (l.type === 'symbol' && l.layout && l.layout['text-field'] && JSON.stringify(l.layout['text-field']).indexOf('name') > -1) M.setLayoutProperty(l.id, 'text-field', f); }); }
-  function pop(s) { return '<b>' + s.k + '. ' + s.n + '</b><span>' + s.w + '</span><a href="' + go(s.p) + '" target="_blank" rel="noopener">' + (EN ? 'Drive to the parking' : 'Маршрут к стоянке') + ' ↗</a><a href="#' + s.id + '">' + (EN ? 'Details' : 'Подробнее') + ' ↓</a>'; }
+  function pop(s) { return '<b>' + s.k + '. ' + s.n + '</b><span>' + s.w + '</span><a href="' + (s.to || go(s.p)) + '" target="_blank" rel="noopener">' + (s.to ? (EN ? 'Directions' : 'Маршрут') : EN ? 'Drive to the parking' : 'Маршрут к стоянке') + ' ↗</a><a href="#' + s.id + '">' + (EN ? 'Details' : 'Подробнее') + ' ↓</a>'; }
   // Издалека – одна птица на район (число мест), вблизи – каждая на своей точке; соседние чуть раздвигаются, чтобы не закрывать друг друга.
   function spread() { var far = M.getZoom() < 10;
     groups.forEach(function (g) { g.getElement().style.display = far ? '' : 'none'; }); pins.forEach(function (p, i) { p.getElement().style.display = far && S[i].g ? 'none' : ''; });
@@ -46,7 +63,7 @@ const mapScript = (S, R, EN) => `<script>(function () {
         locale: EN ? {} : { 'CooperativeGesturesHandler.WindowsHelpText': 'Чтобы приблизить, крутите колесо с Ctrl', 'CooperativeGesturesHandler.MacHelpText': 'Чтобы приблизить, крутите колесо с ⌘', 'CooperativeGesturesHandler.MobileHelpText': 'Двигайте карту двумя пальцами', 'NavigationControl.ZoomIn': 'Приблизить', 'NavigationControl.ZoomOut': 'Отдалить', 'Popup.Close': 'Закрыть' } });
       M.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right'); M.on('error', function () {});
       M.on('load', function () { lang();
-        S.forEach(function (s) { (s.x ? [s.p, s.x] : [s.p]).forEach(function (p) { var e = el('ppin', 'P', (EN ? 'Parking: ' : 'Стоянка: ') + s.n); e.addEventListener('click', function () { window.open(go(p), '_blank', 'noopener'); }); parks.push(new maplibregl.Marker({ element: e }).setLngLat([p[1], p[0]]).addTo(M)); });
+        S.forEach(function (s) { (s.x ? [s.p, s.x] : s.p ? [s.p] : []).forEach(function (p) { var e = el('ppin', 'P', (EN ? 'Parking: ' : 'Стоянка: ') + s.n); e.addEventListener('click', function () { window.open(go(p), '_blank', 'noopener'); }); parks.push(new maplibregl.Marker({ element: e }).setLngLat([p[1], p[0]]).addTo(M)); });
           var b = el('fpin', document.getElementById('fbird').innerHTML + '<i>' + s.k + '</i>', s.k + '. ' + s.n), pu = new maplibregl.Popup({ offset: 34, maxWidth: '240px', className: 'fpop' }).setHTML(pop(s));
           pins.push(new maplibregl.Marker({ element: b, anchor: 'bottom' }).setLngLat([s.v[1], s.v[0]]).setPopup(pu).addTo(M)); });
         R.forEach(function (r) { var a = S.filter(function (s) { return s.r === r.id; }); if (a.length < 2) return; a.forEach(function (s) { s.g = true; });
@@ -70,22 +87,7 @@ export function buildFlamingo({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, n
   const spots = D.regions.flatMap((r) => D.spots.filter((s) => s.region === r.id)), n = spots.length;
   if (n !== D.spots.length) throw new Error('flamingo.yaml: у точки неизвестный region');
   const reg = Object.fromEntries(D.regions.map((r) => [r.id, L(r)]));
-  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + SEC_CSS + `
-    .grp { font: 700 1.35rem/1.1 var(--display); margin: 32px 0 0; }
-    .now { margin: 18px 0 0; padding: 14px 16px; background: #FDEEF1; border-radius: 14px; } .now b { font-weight: 700; }
-    .fmap { height: 460px; margin: 16px 0 0; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #E8EEF0; } .fmap[hidden] { display: none; } @media (max-width: 520px) { .fmap { height: 400px; } }
-    .fpin { position: relative; width: 38px; height: 45px; border: 0; padding: 0; background: none; cursor: pointer; z-index: 2; filter: drop-shadow(0 2px 2px rgba(19, 38, 59, .28)); } .fpin svg { display: block; } .fpin:hover, .fpin:focus-visible { z-index: 5; }
-    .fpin i { position: absolute; right: -3px; bottom: 8px; min-width: 18px; height: 18px; border-radius: 9px; background: #13263B; color: #fff; font: 700 11px/18px var(--body); text-align: center; }
-    .fpin.grp1 { width: 52px; height: 61px; } .fpin.grp1 svg { width: 52px; height: 61px; } .fpin.grp1 i { right: auto; left: 50%; transform: translateX(-50%); bottom: -14px; padding: 0 8px; white-space: nowrap; height: 20px; line-height: 20px; border-radius: 10px; }
-    .ppin { width: 22px; height: 22px; border: 2px solid #fff; border-radius: 6px; background: #1F5FA3; color: #fff; font: 800 12px/1 var(--body); padding: 0; cursor: pointer; box-shadow: 0 1px 4px rgba(19, 38, 59, .35); z-index: 1; }
-    .fpop { z-index: 6; } .fpop .maplibregl-popup-content { border-radius: 12px; padding: 12px 30px 12px 14px; font: 400 .92rem/1.4 var(--body); color: var(--text); display: grid; gap: 5px; } .fpop b { font-weight: 700; } .fpop span { color: var(--muted); } .fpop a { color: var(--patina); font-weight: 600; } .fpop .maplibregl-popup-close-button { font-size: 20px; width: 30px; height: 30px; }
-    .fsrc { margin: 8px 0 0; font-size: .8rem; color: var(--muted); }
-    .spots { display: grid; gap: 14px; margin: 18px 0 0; } .spot { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; scroll-margin-top: 80px; } .spot[hidden] { display: none; }
-    .spot h2 { font: 700 1.4rem/1.15 var(--display); margin: 0; display: flex; gap: 10px; align-items: baseline; } .spot h2 i { flex: none; width: 28px; height: 28px; border-radius: 14px; background: #13263B; color: #fff; font: 700 .9rem/28px var(--body); text-align: center; }
-    .spot .rg { margin: 8px 0 0; color: var(--muted); font-size: .92rem; } .spot .rg b { color: #A8324A; font-weight: 700; } .spot p.tx { margin: 10px 0 0; }
-    .spot dl { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 8px 14px; margin: 14px 0 0; } .spot dt { color: var(--muted); font-size: .9rem; padding-top: 2px; } .spot dd { margin: 0; } @media (max-width: 520px) { .spot dl { grid-template-columns: 1fr; gap: 2px; } .spot dd + dt { margin-top: 8px; } }
-    .spot ul { margin: 14px 0 0; padding-left: 20px; } .spot li { margin: 5px 0; } .spot .lk { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 14px 0 0; font-weight: 600; } .spot .lk a { color: var(--patina); text-underline-offset: 3px; }
-    .src { margin: 10px 0 0; padding-left: 20px; } .src li { margin: 4px 0; } .src a { color: var(--patina); text-underline-offset: 3px; }` });
+  const { shell, head } = pageKit({ SITE_URL, SITE_NAME, MARK, svg, esc, nav, lang, css: SCH_CSS + SEC_CSS + MAP_CSS });
   const s0 = shell(HUB, false);
   const card = (s, i) => { const x = L(s), same = s.walk === 0; return `
       <article class="spot" id="${s.id}" data-r="${s.region}">
