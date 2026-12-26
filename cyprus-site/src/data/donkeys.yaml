@@ -19,13 +19,13 @@ spots:
       hours: "Ноябрь – март 10:00–17:00, апрель – октябрь 10:00–19:00, каждый день. Закрыто 25 декабря, 1 января и в пасхальное воскресенье.",
       price: "На праздниках фермы в 2025 году вход без обеда стоил €5, детям €3. На сайте цен нет, уточните по телефону.",
       fee: "€5 / €3*",
-      tips: ["Ещё здесь есть детская площадка, ресторан, старый пресс для оливок и лавка с косметикой на ослином молоке.", "С сентября по май по воскресеньям накрывают шведский стол."] }
+      tips: ["Ещё здесь есть детская площадка, ресторан, старый пресс для оливок и лавка с косметикой на ослином молоке.", "С сентября по май по воскресеньям накрывают шведский стол.", "Не дозвонились? Второй номер фермы: +357 99 563727."] }
     en: { name: "Golden Donkeys Farm, Skarinou", tag: "The biggest farm",
       text: "The biggest donkey farm on the island, halfway between Larnaca and Limassol. You can feed, brush and pet the donkeys and take them for a walk; children ride with a member of staff.",
       hours: "November to March 10:00–17:00, April to October 10:00–19:00, daily. Closed on 25 December, 1 January and Easter Sunday.",
       price: "At the farm’s own events in 2025, entry without lunch was €5, or €3 for children. The website lists no prices, so call to check.",
       fee: "€5 / €3*",
-      tips: ["There is also a playground, a restaurant, an old olive press and a shop with donkey milk cosmetics.", "From September to May there is a Sunday buffet."] }
+      tips: ["There is also a playground, a restaurant, an old olive press and a shop with donkey milk cosmetics.", "From September to May there is a Sunday buffet.", "No answer? The farm’s second number is +357 99 563727."] }
   - id: camel-park
     region: larnaca
     v: [34.8000904, 33.5075802]
@@ -67,17 +67,18 @@ spots:
     region: paphos
     v: [34.8235933, 32.6333622]
     phone: "+357 99 667388"
+    # Часы – Google Карты, прислал владелец 26.12.2026 (в Cyprus Mail 25.12 – 9:00–17:00 каждый день).
     # Сайт argonaftis.com 26.12.2026 не открывался (ошибка 503), поэтому ссылки нет.
     count: { ru: "38", en: "38" }
     ru: { name: "Argonaftis, Келокедара", tag: "Прогулка верхом и обед",
       text: "Ферма в холмах над Пафосом. Здесь катают на осликах, водят экскурсии и угощают деревенской едой в своём ресторане.",
-      hours: "Каждый день 9:00–17:00. Перед поездкой лучше позвонить.",
+      hours: "Обычно 9:00–18:00, в четверг до 17:00, в субботу до 22:00. Перед поездкой лучше позвонить.",
       price: "Зависит от программы, уточните по телефону.",
       fee: "по телефону",
       tips: ["Если хотите просто посмотреть и покормить осликов, скажите об этом сразу: ферма продаёт и целые программы с катанием и едой."] }
     en: { name: "Argonaftis, Kelokedara", tag: "A ride and a meal",
       text: "A farm in the hills above Paphos with donkey rides, tours and village food in its own restaurant.",
-      hours: "Daily 9:00–17:00. Call before you go.",
+      hours: "Usually 9:00–18:00, until 17:00 on Thursdays and 22:00 on Saturdays. Call before you go.",
       price: "Depends on the programme, ask by phone.",
       fee: "ask by phone",
       tips: ["If you only want to see and feed the donkeys, say so when you call: the farm also sells full programmes with a ride and food."] }
