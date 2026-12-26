@@ -833,7 +833,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       <span class="brand"><svg width="22" height="22" viewBox="0 0 32 32" aria-hidden="true">${MARK}</svg>${esc(SITE_NAME)}</span>
       <span>${esc(SITE_NAME)}: гид по Кипру. Всё о Кипре в одном месте.</span>${artifact ? '' : `
       <nav class="fnav" aria-label="Разделы сайта">${NAV.map((p) => p === cfg ? `<span>${esc(p.nav)}</span>` : `<a href="${p.path}">${esc(p.nav)}</a>`).join('')}</nav>
-      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}<a href="/about/">О проекте</a>${LANG === 'en' ? '' : TG_FOOT}</nav>`}
+      <nav class="fnav" aria-label="Популярное">${FOOT_LINKS.filter(([h]) => h !== cfg.path).map(([h, t]) => `<a href="${h}">${esc(t)}</a>`).join('')}${LANG === 'en' ? '<a href="/en/about/">About</a>' : `<a href="/about/">О проекте</a>${TG_FOOT}`}</nav>`}
     </footer>
   </div>
   
