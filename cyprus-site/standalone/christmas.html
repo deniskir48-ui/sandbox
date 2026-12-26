@@ -159,8 +159,9 @@
     .lhead h2 { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.2; margin: 0; }
     .vw { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); align-self: center; } #count { margin-left: auto; }
     .vw button { min-height: 34px; padding: 6px 13px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 600 .88rem var(--body); cursor: pointer; } .vw button[aria-pressed="true"] { background: var(--text); color: #fff; } .vw button:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
-    .vw .vp { display: inline-flex; align-items: center; gap: 5px; } .vw .vp[hidden] { display: none; } .vp svg { width: 15px; height: 15px; fill: #AD2E68; } .vw .vp[aria-pressed="true"] svg { fill: #fff; }
-    @media (max-width: 560px) { .lhead:has(.vw) { flex-wrap: wrap; } .vw { flex: 1 0 100%; box-sizing: border-box; } .vw button { flex: 1; min-height: 38px; } .vw .vp { flex: 0 0 74px; justify-content: center; } }
+    .vw .vp { display: inline-flex; align-items: center; gap: 5px; } .vp svg { width: 15px; height: 15px; fill: #AD2E68; } .vw .vp[aria-pressed="true"] svg { fill: #fff; }
+    @media (max-width: 560px) { .lhead:has(.vw) { flex-wrap: wrap; } .vw { flex: 1 0 100%; box-sizing: border-box; } .vw button { flex: 1; min-height: 38px; } .vw .vp { justify-content: center; } }
+    #plan-n:empty { display: none; } #plan-n { min-width: 20px; box-sizing: border-box; padding: 1px 6px; border-radius: 999px; background: #AD2E68; color: #fff; font-size: .8rem; text-align: center; } .vw .vp[aria-pressed="true"] #plan-n { background: #fff; color: #13263B; }
     .hv { position: absolute; right: -8px; top: 8px; width: 44px; height: 44px; border: 0; background: none; padding: 0; display: grid; place-items: center; cursor: pointer; } .hv svg, .fav svg { width: 22px; height: 22px; fill: none; stroke: #8FA0AC; stroke-width: 1.8; } .hv[aria-pressed="true"] svg, .fav[aria-pressed="true"] svg { fill: #AD2E68; stroke: #AD2E68; } .hv:hover svg { stroke: #AD2E68; } .hv:focus-visible { outline: 2px solid var(--copper); outline-offset: -4px; border-radius: 12px; }
     .fav svg { width: 18px; height: 18px; stroke: currentColor; } .evs > li:has(.hv) { position: relative; } .evs > li:has(.hv) .ev { padding-right: 40px; }
     .planb { margin: 0 0 14px; padding: 14px 16px; border-radius: 14px; background: #FBEFF4; } .planb[hidden] { display: none; } .planb p { margin: 0 0 10px; } .planb div { display: flex; flex-wrap: wrap; gap: 8px; } .planb .go { background: #AD2E68; border-color: #AD2E68; color: #fff; } .planb .chip[hidden] { display: none; }
@@ -179,17 +180,17 @@
     /* Пока скрипт не выбрал «Главное», место под карточки занято: иначе всё ниже прыгает при загрузке (CLS, DEC-W90). */
     .picks.pending .strip { min-height: 259px; } @media (min-width: 900px) { .picks.pending .strip { min-height: 400px; } }
     .picks .strip { gap: 10px; padding-bottom: 2px; scroll-snap-type: x mandatory; }
-    .pc { flex: none; width: min(80vw, 300px); scroll-snap-align: start; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; padding: 16px 16px 15px;
+    .pcw { position: relative; display: flex; flex: none; width: min(80vw, 300px); scroll-snap-align: start; box-sizing: border-box; } .pcw[hidden] { display: none; } .pcw .hv { right: 4px; top: 6px; } .pcw .ev-type { padding-right: 36px; }
+    .pc { flex: 1; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; padding: 16px 16px 15px;
       border-radius: 18px; color: inherit; text-decoration: none;
       background: linear-gradient(165deg, color-mix(in srgb, var(--c) 28%, var(--night)), color-mix(in srgb, var(--c) 9%, var(--night)) 72%);
       border: 1px solid color-mix(in srgb, var(--c) 52%, var(--night)); transition: border-color .15s; }
-    .pc[hidden] { display: none; }
     .pc:hover { border-color: var(--c); }
     .pc-title { font-family: var(--display); font-weight: 700; font-size: 1.04rem; line-height: 1.28; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-why { color: #cfdae7; font-size: .88rem; line-height: 1.42; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-foot { margin-top: auto; display: grid; gap: 2px; padding-top: 4px; }
     /* На компьютере «Главное» — тоже лента по три карточки со стрелками (раньше сетка из 6, остальное было не долистать). */
-    @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pc { width: calc((100% - 20px) / 3); } }
+    @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pcw { width: calc((100% - 20px) / 3); } }
     .picks .lhead { justify-content: flex-start; gap: 12px; } #picks-when { margin-left: auto; }
     .pk-nav { display: none; gap: 6px; } @media (min-width: 900px) { .pk-nav { display: inline-flex; } }
     .pk-nav button { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 1.1rem/1 var(--body); cursor: pointer; }
@@ -409,138 +410,138 @@
     <section class="picks pending" id="picks" aria-labelledby="picks-h">
       <div class="lhead"><h2 id="picks-h">Главное</h2><span id="picks-when"></span><span class="pk-nav"><button type="button" id="pk-prev" aria-label="Назад">‹</button><button type="button" id="pk-next" aria-label="Дальше">›</button></span></div>
       <div class="strip" id="pcs">
-        <a class="pc" href="#e-odin-doma-2-1-2026-12-25" data-id="e-odin-doma-2-1-2026-12-25" data-kind="christmas-other" data-start="2026-12-25" data-end="2026-12-25" data-time="20:00" data-prio="1" data-reg="Лимассол" data-ru="1" data-q="«один дома 2.1» music hall, georgiou a’ 89a гермасойя праздник мусик халл георгиу а а" hidden>
+        <div class="pcw" data-id="e-odin-doma-2-1-2026-12-25" data-kind="christmas-other" data-start="2026-12-25" data-end="2026-12-25" data-time="20:00" data-prio="1" data-reg="Лимассол" data-ru="1" data-q="«один дома 2.1» music hall, georgiou a’ 89a гермасойя праздник мусик халл георгиу а а" hidden><a class="pc" href="#e-odin-doma-2-1-2026-12-25" data-id="e-odin-doma-2-1-2026-12-25">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">«Один дома 2.1»</span>
           <span class="pc-why">Рождественская вечеринка с живым исполнением хитов 90-х и нулевых.</span>
           <span class="pc-foot"><span class="ev-date">пт, 25 дек</span><span class="ev-city">Гермасойя</span><span class="ev-tags"><span class="tag ru">На русском</span></span></span>
-        </a>
-        <a class="pc" href="#e-rozhdestvo-s-paddingtonom-2026-12-26" data-id="e-rozhdestvo-s-paddingtonom-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-27" data-time="" data-prio="1" data-reg="Лимассол" data-long="1" data-q="рождество с паддингтоном paradox museum, марина лимассол детям парадокс мусеум" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-rozhdestvo-s-paddingtonom-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-27" data-time="" data-prio="1" data-reg="Лимассол" data-long="1" data-q="рождество с паддингтоном paradox museum, марина лимассол детям парадокс мусеум" hidden><a class="pc" href="#e-rozhdestvo-s-paddingtonom-2026-12-26" data-id="e-rozhdestvo-s-paddingtonom-2026-12-26">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-kids"/></svg>Детям</span>
           <span class="pc-title">Рождество с Паддингтоном</span>
           <span class="pc-why">Получасовые спектакли, встреча и фото с медвежонком, музей оптических иллюзий. Начало в 11:00, 12:15, 13:30, 14:30, 15:30 и 16:30.</span>
           <span class="pc-foot"><span class="ev-date">26–27 дек</span><span class="ev-city">Лимассол</span></span>
-        </a>
-        <a class="pc" href="#e-shou-dronov-nad-lefkaroy-2026-12-26" data-id="e-shou-dronov-nad-lefkaroy-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-26" data-time="18:00" data-prio="1" data-reg="Ларнака" data-et="18:15" data-q="шоу дронов над лефкарой рождественская деревня, район ларнаки пано-лефкара праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-shou-dronov-nad-lefkaroy-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-26" data-time="18:00" data-prio="1" data-reg="Ларнака" data-et="18:15" data-q="шоу дронов над лефкарой рождественская деревня, район ларнаки пано-лефкара праздник" hidden><a class="pc" href="#e-shou-dronov-nad-lefkaroy-2026-12-26" data-id="e-shou-dronov-nad-lefkaroy-2026-12-26">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Шоу дронов над Лефкарой</span>
           <span class="pc-why">Световое представление Grizzly Entertainment начнётся после второго выступления воздушных гимнастов.</span>
           <span class="pc-foot"><span class="ev-date">сб, 26 дек</span><span class="ev-city">Пано-Лефкара</span></span>
-        </a>
-        <a class="pc" href="#e-xmas-festival-v-etko-2026-12-26" data-id="e-xmas-festival-v-etko-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-26" data-time="19:00" data-prio="1" data-reg="Лимассол" data-q="xmas festival в etko etko, hangar и garden лимассол праздник ксмас фестивал етко етко хангар гарден" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-xmas-festival-v-etko-2026-12-26" data-kind="christmas-other" data-start="2026-12-26" data-end="2026-12-26" data-time="19:00" data-prio="1" data-reg="Лимассол" data-q="xmas festival в etko etko, hangar и garden лимассол праздник ксмас фестивал етко етко хангар гарден" hidden><a class="pc" href="#e-xmas-festival-v-etko-2026-12-26" data-id="e-xmas-festival-v-etko-2026-12-26">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Xmas Festival в ETKO</span>
           <span class="pc-why">На сцене Hangar — рождественское шоу Love Generation, в Garden — DISKOTEK от Mix FM; DEVV и MARYME сыграют хиты 2000-х и 2010-х. Один билет на обе сцены.</span>
           <span class="pc-foot"><span class="ev-date">сб, 26 дек</span><span class="ev-city">Лимассол</span></span>
-        </a>
-        <a class="pc" href="#e-classic-cars-in-the-city-2026-12-27" data-id="e-classic-cars-in-the-city-2026-12-27" data-kind="christmas-other" data-start="2026-12-27" data-end="2026-12-27" data-time="11:00" data-prio="1" data-reg="Никосия" data-et="17:00" data-q="classic cars in the city проспект макариу никосия праздник классик карс ин те кити" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-classic-cars-in-the-city-2026-12-27" data-kind="christmas-other" data-start="2026-12-27" data-end="2026-12-27" data-time="11:00" data-prio="1" data-reg="Никосия" data-et="17:00" data-q="classic cars in the city проспект макариу никосия праздник классик карс ин те кити" hidden><a class="pc" href="#e-classic-cars-in-the-city-2026-12-27" data-id="e-classic-cars-in-the-city-2026-12-27">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Classic Cars in the City</span>
           <span class="pc-why">Выставка классических и старинных автомобилей на центральном проспекте.</span>
           <span class="pc-foot"><span class="ev-date">вс, 27 дек</span><span class="ev-city">Никосия</span></span>
-        </a>
-        <a class="pc" href="#e-odin-doma-pod-otkrytym-nebom-2026-12-27" data-id="e-odin-doma-pod-otkrytym-nebom-2026-12-27" data-kind="christmas-other" data-start="2026-12-27" data-end="2026-12-27" data-time="19:15" data-prio="1" data-reg="Айя-Напа и Протарас" data-q="«один дома» под открытым небом марина, ayia thekla 52 айя-напа праздник аииа текла" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-odin-doma-pod-otkrytym-nebom-2026-12-27" data-kind="christmas-other" data-start="2026-12-27" data-end="2026-12-27" data-time="19:15" data-prio="1" data-reg="Айя-Напа и Протарас" data-q="«один дома» под открытым небом марина, ayia thekla 52 айя-напа праздник аииа текла" hidden><a class="pc" href="#e-odin-doma-pod-otkrytym-nebom-2026-12-27" data-id="e-odin-doma-pod-otkrytym-nebom-2026-12-27">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">«Один дома» под открытым небом</span>
           <span class="pc-why">Кевин остаётся дома один на Рождество и защищает свой дом от грабителей. Вечерний показ Starlit Screens.</span>
           <span class="pc-foot"><span class="ev-date">вс, 27 дек</span><span class="ev-city">Айя-Напа</span></span>
-        </a>
-        <a class="pc" href="#e-po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28" data-id="e-po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28" data-kind="christmas-other" data-start="2026-12-28" data-end="2027-01-03" data-time="" data-prio="1" data-reg="Пафос" data-long="1" data-days="2026-12-28 2026-12-29 2026-12-30 2027-01-02 2027-01-03" data-free="1" data-q="по вечернему пафосу на красном love bus площадь 28 октября пафос праздник лове бус" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28" data-kind="christmas-other" data-start="2026-12-28" data-end="2027-01-03" data-time="" data-prio="1" data-reg="Пафос" data-long="1" data-days="2026-12-28 2026-12-29 2026-12-30 2027-01-02 2027-01-03" data-free="1" data-q="по вечернему пафосу на красном love bus площадь 28 октября пафос праздник лове бус" hidden><a class="pc" href="#e-po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28" data-id="e-po-vechernemu-pafosu-na-krasnom-love-bus-2026-12-28">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">По вечернему Пафосу на красном Love Bus</span>
           <span class="pc-why">Каждые полчаса с площади отправляется автобус по украшенным к праздникам улицам города.</span>
           <span class="pc-foot"><span class="ev-date">28 дек – 3 янв</span><span class="ev-city">Пафос</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-parad-rozhdestvenskih-retroavtomobiley-2026-12-29" data-id="e-parad-rozhdestvenskih-retroavtomobiley-2026-12-29" data-kind="christmas-other" data-start="2026-12-29" data-end="2026-12-29" data-time="18:30" data-prio="1" data-reg="Пафос" data-q="парад рождественских ретроавтомобилей площадь 28 октября пафос праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-parad-rozhdestvenskih-retroavtomobiley-2026-12-29" data-kind="christmas-other" data-start="2026-12-29" data-end="2026-12-29" data-time="18:30" data-prio="1" data-reg="Пафос" data-q="парад рождественских ретроавтомобилей площадь 28 октября пафос праздник" hidden><a class="pc" href="#e-parad-rozhdestvenskih-retroavtomobiley-2026-12-29" data-id="e-parad-rozhdestvenskih-retroavtomobiley-2026-12-29">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Парад рождественских ретроавтомобилей</span>
           <span class="pc-why">Колонна украшенных машин проедет от площади мимо средневекового замка и по улицам города.</span>
           <span class="pc-foot"><span class="ev-date">вт, 29 дек</span><span class="ev-city">Пафос</span></span>
-        </a>
-        <a class="pc" href="#e-zabeg-santa-klausov-u-morya-2026-12-30" data-id="e-zabeg-santa-klausov-u-morya-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="16:00" data-prio="1" data-reg="Айя-Напа и Протарас" data-free="1" data-q="забег санта-клаусов у моря марина айя-напа праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-zabeg-santa-klausov-u-morya-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="16:00" data-prio="1" data-reg="Айя-Напа и Протарас" data-free="1" data-q="забег санта-клаусов у моря марина айя-напа праздник" hidden><a class="pc" href="#e-zabeg-santa-klausov-u-morya-2026-12-30" data-id="e-zabeg-santa-klausov-u-morya-2026-12-30">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Забег Санта-Клаусов у моря</span>
           <span class="pc-why">Последний забег года по марине: бежать или идти, участвуют все возрасты. Разминка в 16:00, старт в 16:15, красные колпаки дают бесплатно.</span>
           <span class="pc-foot"><span class="ev-date">ср, 30 дек</span><span class="ev-city">Айя-Напа</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-festival-supov-2026-12-30" data-id="e-festival-supov-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="18:30" data-prio="1" data-reg="Ларнака" data-q="фестиваль супов площадь апостолоса лукаса, район ларнаки арадиппу праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-festival-supov-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="18:30" data-prio="1" data-reg="Ларнака" data-q="фестиваль супов площадь апостолоса лукаса, район ларнаки арадиппу праздник" hidden><a class="pc" href="#e-festival-supov-2026-12-30" data-id="e-festival-supov-2026-12-30">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Фестиваль супов</span>
           <span class="pc-why">В центре Арадиппу пройдёт уличный гастрономический праздник Soup Fest.</span>
           <span class="pc-foot"><span class="ev-date">ср, 30 дек</span><span class="ev-city">Арадиппу</span></span>
-        </a>
-        <a class="pc" href="#e-odin-doma-2-pod-otkrytym-nebom-2026-12-30" data-id="e-odin-doma-2-pod-otkrytym-nebom-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="19:15" data-prio="1" data-reg="Айя-Напа и Протарас" data-q="«один дома 2» под открытым небом марина, starlit screens айя-напа праздник старлит скринс" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-odin-doma-2-pod-otkrytym-nebom-2026-12-30" data-kind="christmas-other" data-start="2026-12-30" data-end="2026-12-30" data-time="19:15" data-prio="1" data-reg="Айя-Напа и Протарас" data-q="«один дома 2» под открытым небом марина, starlit screens айя-напа праздник старлит скринс" hidden><a class="pc" href="#e-odin-doma-2-pod-otkrytym-nebom-2026-12-30" data-id="e-odin-doma-2-pod-otkrytym-nebom-2026-12-30">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">«Один дома 2» под открытым небом</span>
           <span class="pc-why">На этот раз Кевин встречает праздники в Нью-Йорке. Последний сеанс года в марине.</span>
           <span class="pc-foot"><span class="ev-date">ср, 30 дек</span><span class="ev-city">Айя-Напа</span></span>
-        </a>
-        <a class="pc" href="#e-novyy-god-na-molose-2026-12-31" data-id="e-novyy-god-na-molose-2026-12-31" data-kind="christmas-other" data-start="2026-12-31" data-end="2026-12-31" data-time="22:00" data-prio="1" data-reg="Лимассол" data-et="01:00" data-free="1" data-q="новый год на молосе молос, скейт-парк лимассол праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-novyy-god-na-molose-2026-12-31" data-kind="christmas-other" data-start="2026-12-31" data-end="2026-12-31" data-time="22:00" data-prio="1" data-reg="Лимассол" data-et="01:00" data-free="1" data-q="новый год на молосе молос, скейт-парк лимассол праздник" hidden><a class="pc" href="#e-novyy-god-na-molose-2026-12-31" data-id="e-novyy-god-na-molose-2026-12-31">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Новый год на Молосе</span>
           <span class="pc-why">Встреча Нового года у моря с DJ Bereck и фейерверком. Музыка до часа ночи.</span>
           <span class="pc-foot"><span class="ev-date">чт, 31 дек</span><span class="ev-city">Лимассол</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-novogodniy-salyut-na-finikudes-2026-12-31" data-id="e-novogodniy-salyut-na-finikudes-2026-12-31" data-kind="christmas-other" data-start="2026-12-31" data-end="2026-12-31" data-time="23:00" data-prio="1" data-reg="Ларнака" data-et="01:00" data-free="1" data-q="новогодний салют на финикудес набережная финикудес ларнака праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-novogodniy-salyut-na-finikudes-2026-12-31" data-kind="christmas-other" data-start="2026-12-31" data-end="2026-12-31" data-time="23:00" data-prio="1" data-reg="Ларнака" data-et="01:00" data-free="1" data-q="новогодний салют на финикудес набережная финикудес ларнака праздник" hidden><a class="pc" href="#e-novogodniy-salyut-na-finikudes-2026-12-31" data-id="e-novogodniy-salyut-na-finikudes-2026-12-31">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Новогодний салют на Финикудес</span>
           <span class="pc-why">Диджей начнёт играть в 23:00. В полночь над морем запустят фейерверк, после него ещё час можно будет потанцевать.</span>
           <span class="pc-foot"><span class="ev-date">чт, 31 дек</span><span class="ev-city">Ларнака</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-deborah-de-luca-v-etko-2027-01-01" data-id="e-deborah-de-luca-v-etko-2027-01-01" data-kind="christmas-other" data-start="2027-01-01" data-end="2027-01-01" data-time="19:00" data-prio="1" data-reg="Лимассол" data-q="deborah de luca в etko etko, hangar лимассол праздник деборах де лука етко етко хангар" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-deborah-de-luca-v-etko-2027-01-01" data-kind="christmas-other" data-start="2027-01-01" data-end="2027-01-01" data-time="19:00" data-prio="1" data-reg="Лимассол" data-q="deborah de luca в etko etko, hangar лимассол праздник деборах де лука етко етко хангар" hidden><a class="pc" href="#e-deborah-de-luca-v-etko-2027-01-01" data-id="e-deborah-de-luca-v-etko-2027-01-01">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Deborah De Luca в ETKO</span>
           <span class="pc-why">Новогодний техно-сет итальянской диджейницы в ангаре бывшей винодельни.</span>
           <span class="pc-foot"><span class="ev-date">пт, 1 янв</span><span class="ev-city">Лимассол</span></span>
-        </a>
-        <a class="pc" href="#e-shestvie-kallikancarov-2027-01-02" data-id="e-shestvie-kallikancarov-2027-01-02" data-kind="christmas-other" data-start="2027-01-02" data-end="2027-01-02" data-time="15:30" data-prio="1" data-reg="Троодос" data-et="16:30" data-free="1" data-q="шествие калликанцаров район никосии калопанайотис праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-shestvie-kallikancarov-2027-01-02" data-kind="christmas-other" data-start="2027-01-02" data-end="2027-01-02" data-time="15:30" data-prio="1" data-reg="Троодос" data-et="16:30" data-free="1" data-q="шествие калликанцаров район никосии калопанайотис праздник" hidden><a class="pc" href="#e-shestvie-kallikancarov-2027-01-02" data-id="e-shestvie-kallikancarov-2027-01-02">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Шествие калликанцаров</span>
           <span class="pc-why">Герои кипрских зимних поверий пройдут от ресторана Theoxenia по верхней дороге к рождественской деревне.</span>
           <span class="pc-foot"><span class="ev-date">сб, 2 янв</span><span class="ev-city">Калопанайотис</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03" data-id="e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="10:45" data-prio="1" data-reg="Троодос" data-et="15:00" data-q="поход вдоль реки каркотис сбор у церкви святого николая какопетрия праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="10:45" data-prio="1" data-reg="Троодос" data-et="15:00" data-q="поход вдоль реки каркотис сбор у церкви святого николая какопетрия праздник" hidden><a class="pc" href="#e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03" data-id="e-iz-troodosa-v-kakopetriyu-peshkom-2027-01-03">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Поход вдоль реки Каркотис</span>
           <span class="pc-why">Маршрут 8,7 км вдоль реки Каркотис и мимо старых рудников. Телефон организатора: 99 412298.</span>
           <span class="pc-foot"><span class="ev-date">вс, 3 янв</span><span class="ev-city">Какопетрия</span></span>
-        </a>
-        <a class="pc" href="#e-s-santa-klausami-po-agrosu-2027-01-03" data-id="e-s-santa-klausami-po-agrosu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="12:00" data-prio="1" data-reg="Троодос" data-q="с санта-клаусами по агросу площадь каурас, район лимассола агрос праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-s-santa-klausami-po-agrosu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="12:00" data-prio="1" data-reg="Троодос" data-q="с санта-клаусами по агросу площадь каурас, район лимассола агрос праздник" hidden><a class="pc" href="#e-s-santa-klausami-po-agrosu-2027-01-03" data-id="e-s-santa-klausami-po-agrosu-2027-01-03">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">С Санта-Клаусами по Агросу</span>
           <span class="pc-why">Можно бежать, идти пешком или ехать на велосипеде. В программе медали и дипломы.</span>
           <span class="pc-foot"><span class="ev-date">вс, 3 янв</span><span class="ev-city">Агрос</span></span>
-        </a>
-        <a class="pc" href="#e-ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03" data-id="e-ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="14:30" data-prio="1" data-reg="Айя-Напа и Протарас" data-et="17:00" data-q="экскурсия на клубничную плантацию christmas strawberry land, район фамагусты деринья праздник чристмас стравберри ланд" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="14:30" data-prio="1" data-reg="Айя-Напа и Протарас" data-et="17:00" data-q="экскурсия на клубничную плантацию christmas strawberry land, район фамагусты деринья праздник чристмас стравберри ланд" hidden><a class="pc" href="#e-ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03" data-id="e-ekskursiya-na-klubnichnuyu-plantaciyu-2027-01-03">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Экскурсия на клубничную плантацию</span>
           <span class="pc-why">Викторас Караяннис проведёт экскурсию по плантации в Деринье.</span>
           <span class="pc-foot"><span class="ev-date">вс, 3 янв</span><span class="ev-city">Деринья</span></span>
-        </a>
-        <a class="pc" href="#e-shou-dronov-nad-lofu-2027-01-03" data-id="e-shou-dronov-nad-lofu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="17:30" data-prio="1" data-reg="Лимассол" data-et="18:00" data-free="1" data-q="шоу дронов над лофу район лимассола лофу праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-shou-dronov-nad-lofu-2027-01-03" data-kind="christmas-other" data-start="2027-01-03" data-end="2027-01-03" data-time="17:30" data-prio="1" data-reg="Лимассол" data-et="18:00" data-free="1" data-q="шоу дронов над лофу район лимассола лофу праздник" hidden><a class="pc" href="#e-shou-dronov-nad-lofu-2027-01-03" data-id="e-shou-dronov-nad-lofu-2027-01-03">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Шоу дронов над Лофу</span>
           <span class="pc-why">У начальной школы пройдёт получасовое световое шоу Grizzly Entertainment с музыкой. Сразу после него начнётся концерт.</span>
           <span class="pc-foot"><span class="ev-date">вс, 3 янв</span><span class="ev-city">Лофу</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-vstrecha-s-paddingtonom-i-kino-2027-01-04" data-id="e-vstrecha-s-paddingtonom-i-kino-2027-01-04" data-kind="christmas-other" data-start="2027-01-04" data-end="2027-01-06" data-time="" data-prio="1" data-reg="Лимассол" data-long="1" data-q="встреча с паддингтоном и кино paradox museum, марина лимассол театр и шоу парадокс мусеум" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-vstrecha-s-paddingtonom-i-kino-2027-01-04" data-kind="christmas-other" data-start="2027-01-04" data-end="2027-01-06" data-time="" data-prio="1" data-reg="Лимассол" data-long="1" data-q="встреча с паддингтоном и кино paradox museum, марина лимассол театр и шоу парадокс мусеум" hidden><a class="pc" href="#e-vstrecha-s-paddingtonom-i-kino-2027-01-04" data-id="e-vstrecha-s-paddingtonom-i-kino-2027-01-04">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Театр и шоу</span>
           <span class="pc-title">Встреча с Паддингтоном и кино</span>
           <span class="pc-why">В музее можно встретить медвежонка. Фильмы показывают каждый день в 13:30 и 16:30.</span>
           <span class="pc-foot"><span class="ev-date">4–6 янв</span><span class="ev-city">Лимассол</span></span>
-        </a>
-        <a class="pc" href="#e-kreshchenie-2027-01-06" data-id="e-kreshchenie-2027-01-06" data-kind="christmas-other" data-start="2027-01-06" data-end="2027-01-06" data-time="" data-prio="1" data-reg="Лимассол|Ларнака|Пафос|Айя-Напа и Протарас|Никосия" data-free="1" data-q="крещение: крест бросают в море гавани, пляжи и озера лимассол, ларнака, пафос, айя-напа, никосия праздник" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-kreshchenie-2027-01-06" data-kind="christmas-other" data-start="2027-01-06" data-end="2027-01-06" data-time="" data-prio="1" data-reg="Лимассол|Ларнака|Пафос|Айя-Напа и Протарас|Никосия" data-free="1" data-q="крещение: крест бросают в море гавани, пляжи и озера лимассол, ларнака, пафос, айя-напа, никосия праздник" hidden><a class="pc" href="#e-kreshchenie-2027-01-06" data-id="e-kreshchenie-2027-01-06">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Крещение: крест бросают в море</span>
           <span class="pc-why">Священники бросают крест в воду, а пловцы ныряют за ним. Обычно всё начинается между 10:00 и 11:00, время по городам на странице праздника.</span>
           <span class="pc-foot"><span class="ev-date">ср, 6 янв</span><span class="ev-city">Лимассол, Ларнака, Пафос, Айя-Напа, Никосия</span><span class="ev-tags"><span class="tag free">Бесплатно</span></span></span>
-        </a>
-        <a class="pc" href="#e-ohota-na-kallikancarov-v-lesu-2027-01-06" data-id="e-ohota-na-kallikancarov-v-lesu-2027-01-06" data-kind="christmas-other" data-start="2027-01-06" data-end="2027-01-06" data-time="09:00" data-prio="1" data-reg="Айя-Напа и Протарас" data-et="17:00" data-q="охота на калликанцаров в cyherbia cyherbia авгору праздник кихербиа кихербиа" hidden>
+        </a></div>
+        <div class="pcw" data-id="e-ohota-na-kallikancarov-v-lesu-2027-01-06" data-kind="christmas-other" data-start="2027-01-06" data-end="2027-01-06" data-time="09:00" data-prio="1" data-reg="Айя-Напа и Протарас" data-et="17:00" data-q="охота на калликанцаров в cyherbia cyherbia авгору праздник кихербиа кихербиа" hidden><a class="pc" href="#e-ohota-na-kallikancarov-v-lesu-2027-01-06" data-id="e-ohota-na-kallikancarov-v-lesu-2027-01-06">
           <span class="ev-type"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-holiday"/></svg>Праздник</span>
           <span class="pc-title">Охота на калликанцаров в CyHerbia</span>
           <span class="pc-why">В ботаническом парке ищут кипрских рождественских чертят и решают загадки в лабиринте. Будут сказки и встреча с Сантой. Мастерские мыла и бомбочек для ванны оплачиваются отдельно.</span>
           <span class="pc-foot"><span class="ev-date">ср, 6 янв</span><span class="ev-city">Авгору</span></span>
-        </a>
+        </a></div>
       </div>
     </section>
 
@@ -9112,7 +9113,7 @@
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
       // Прошедшее убираем; баннер Рождества — до конца сезона.
       all('.xbanner').forEach(function (b) { b.hidden = b.dataset.until < today || (b.dataset.from || '') > today; });
-      all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
+      all('#evs > li, .pcw').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
       // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет — через 2 часа после начала.
       // Через полночь (23:00–02:00) не убираем до конца дня.
       var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -9124,8 +9125,8 @@
       var endHM = function (x) { return x.et && x.et > x.time ? x.et : x.et ? '24:00' : addH(x.time, 2); };
       var over = function (x) { return !x.long && x.start === today && !!x.time && nowHM() >= endHM(x); };
       var running = function (x) { return !x.long && x.start === today && !!x.time && x.time <= nowHM() && !over(x); };
-      all('#evs > li, .pc').forEach(function (n) { if (over(n.dataset)) n.remove(); });
-      var items = all('#evs > li'), list = el('evs'), pcs = all('.pc'), byId = {}, onScreen = [];
+      all('#evs > li, .pcw').forEach(function (n) { if (over(n.dataset)) n.remove(); });
+      var items = all('#evs > li'), list = el('evs'), pcs = all('.pcw'), byId = {}, onScreen = [];
       items.concat(pcs).forEach(function (n) { n.x = Object.assign({}, n.dataset); });
       items.forEach(function (li) { byId[li.dataset.id] = li; });
 
@@ -9185,17 +9186,17 @@
       var HEART = el('v-plan') ? el('v-plan').querySelector('svg').outerHTML : '', plan = [], sent = null;
       var tag = function (id) { var h = 2166136261; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
       try { plan = JSON.parse(localStorage.getItem('cc-plan') || '[]').filter(function (x) { return typeof x === 'string'; }); } catch (e) {}
-      try { var qp = new URLSearchParams(location.search).get('plan'); if (qp && el('v-plan')) { var by = {}; items.forEach(function (n) { by[tag(n.x.id)] = n.x.id; }); sent = qp.split('-').map(function (t) { return by[t]; }).filter(Boolean); state.plan = true; } } catch (e) {}
+      try { var qp = new URLSearchParams(location.search).get('plan'); if (qp === 'my' && el('v-plan')) state.plan = true; else if (qp && el('v-plan')) { var by = {}; items.forEach(function (n) { by[tag(n.x.id)] = n.x.id; }); sent = qp.split('-').map(function (t) { return by[t]; }).filter(Boolean); state.plan = true; } } catch (e) {}
       var liked = function (id) { return plan.indexOf(id) >= 0; }, mine = function () { return plan.filter(function (id) { return byId[id]; }); };
       function like(id) { var i = plan.indexOf(id); if (i >= 0) plan.splice(i, 1); else plan.push(id); keep(); if (state.plan && !sent) render(true); }
-      function keep() { try { localStorage.setItem('cc-plan', JSON.stringify(plan)); } catch (e) {} hearts(); planBar(); }
+      function keep() { try { var en = JSON.parse(localStorage.getItem('cc-plan-e') || '{}'); plan.forEach(function (id) { if (byId[id]) en[id] = byId[id].x.end; }); localStorage.setItem('cc-plan-e', JSON.stringify(en)); localStorage.setItem('cc-plan', JSON.stringify(plan)); } catch (e) {} hearts(); planBar(); }
       function heart(li) { if (!HEART || li.querySelector('.hv')) return; var b = document.createElement('button'); b.type = 'button'; b.className = 'hv'; b.innerHTML = HEART; b.addEventListener('click', function () { like(li.x.id); }); li.appendChild(b); }
-      function hearts() { onScreen.forEach(function (li) { var b = li.querySelector('.hv'); if (!b) return; var on = liked(li.x.id); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Убрать из плана' : 'Добавить в план'); });
+      function hearts() { onScreen.concat(pcs).forEach(function (li) { var b = li.querySelector('.hv'); if (!b) return; var on = liked(li.x.id); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Убрать из плана' : 'Добавить в план'); });
         var f = el('s-fav'); if (f && cur) { f.setAttribute('aria-pressed', String(liked(cur))); f.querySelector('span').textContent = liked(cur) ? 'В плане' : 'В план'; } }
-      function planBar() { if (!el('v-plan')) return; var n = mine().length; el('v-plan').hidden = !n && !state.plan; el('plan-n').textContent = n || ''; if (sent) n = sent.filter(liked).length; el('planb').hidden = !state.plan; if (!state.plan) return;
+      function planBar() { if (!el('v-plan')) return; var n = mine().length; el('plan-n').textContent = n || ''; window.__ccPlan = { n: n, off: !!state.plan }; document.dispatchEvent(new CustomEvent('cc-plan', { detail: window.__ccPlan })); if (sent) n = sent.filter(liked).length; el('planb').hidden = !state.plan; if (!state.plan) return;
         el('plan-t').textContent = sent ? (sent.length ? 'Вам прислали план. Отметьте сердечком, куда пойдёте, и отправьте свой выбор обратно.' : 'События из этого плана уже прошли.') : n ? 'Отправьте ссылку друзьям: они отметят, куда хотят, и пришлют свой выбор.' : 'Здесь пока пусто. Нажимайте на сердечки у событий.';
         el('plan-s').hidden = !n; el('plan-s').textContent = sent ? 'Отправить мой выбор: ' + n : 'Поделиться планом'; el('plan-a').hidden = !sent || !sent.some(function (id) { return !liked(id); }); el('plan-c').hidden = !!sent || !n; }
-      function setView(m) { state.plan = false; sent = null; onMap = m; view(); sync(); render(true); }
+      function setView(m) { var was = state.plan; state.plan = false; sent = null; onMap = m; view(); sync(); render(!was); }  // из плана – заново: «Главное» там было скрыто
       function view() { if (!el('v-map')) return; el('emw').hidden = !onMap; document.documentElement.classList.toggle('onmap', onMap); el('v-map').setAttribute('aria-pressed', String(onMap)); el('v-list').setAttribute('aria-pressed', String(!onMap && !state.plan)); el('v-plan').setAttribute('aria-pressed', String(!!state.plan)); planBar(); }
       var openOn = function (n, x) { return n.x.days ? n.x.days.split(' ').indexOf(x) >= 0 : n.x.start <= x && x <= n.x.end; };
       var match = function (n, s) {
@@ -9278,7 +9279,7 @@
         var limit = vis.length - shown <= 2 ? vis.length : shown;
         onScreen.forEach(function (li) { li.classList.remove('v'); });
         onScreen = vis.slice(0, limit);
-        onScreen.forEach(function (li) { dayCol(li); heart(li); li.classList.add('v'); list.appendChild(li); }); hearts();
+        onScreen.forEach(function (li) { dayCol(li); heart(li); li.classList.add('v'); list.appendChild(li); }); pcs.forEach(heart); hearts();
         list.classList.add('on'); labels();
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Показать ещё ' + Math.min(rest, page());

@@ -222,6 +222,8 @@ const dayEnd = (e) => {
   const m = +last[1].split(':')[0] * 60 + +last[1].split(':')[1] + 120;
   return m >= 1440 ? '24:00' : `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
 };
+// Во сколько убрать сегодняшнее с главной: конец, а без него – через 2 часа после начала; за полночь – не убираем до конца дня (как на афише).
+const overAt = (e) => { if (isLong(e) || !e.time) return ''; const t = dayEnd(e); if (t) return t > e.time ? t : ''; const m = +e.time.split(':')[0] * 60 + +e.time.split(':')[1] + 120; return m >= 1440 ? '' : `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; };
 // «Главное» — приоритет 1, но без того, что идёт дольше недели (рождественские деревни и парки, выставки на месяц):
 // иначе они сидят в главном весь сезон (решение владельца 05.12, DEC-W99). На своих страницах и в списке они остаются.
 // Отдельная страница события (DEC-W106): только у главного и интересного (приоритет 1–2), у «Знакомств»
@@ -518,12 +520,12 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
         </li>`;
   // «Главное» — события первого приоритета из таблицы недели: крупнее, с одной строкой о том, что будет.
   const pickCard = (e) => `
-        <a class="pc" href="${evHref(e)}" ${attrs(e)} hidden>
+        <div class="pcw" ${attrs(e)} hidden><a class="pc" href="${evHref(e)}" data-id="${e.id}">
           <span class="ev-type">${use(cfg.iconOf(e))}${esc(cfg.typeOf(e, false))}</span>
           <span class="pc-title">${esc(e.display_title ?? e.title)}</span>
           ${e.summary ? `<span class="pc-why">${esc(e.summary)}</span>` : ''}
           <span class="pc-foot"><span class="ev-date">${esc(dateShort(e))}</span><span class="ev-city">${esc(e.city)}</span>${tagsOf(e)}</span>
-        </a>`;
+        </a></div>`;
   const toggles = { free: list.some(isFree), ru: list.some(isRu) };
 
   // Данные для карточки события — только публичные поля.
@@ -681,8 +683,9 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     .lhead h2 { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.2; margin: 0; }
     .vw { display: inline-flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); align-self: center; } #count { margin-left: auto; }
     .vw button { min-height: 34px; padding: 6px 13px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 600 .88rem var(--body); cursor: pointer; } .vw button[aria-pressed="true"] { background: var(--text); color: #fff; } .vw button:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
-    .vw .vp { display: inline-flex; align-items: center; gap: 5px; } .vw .vp[hidden] { display: none; } .vp svg { width: 15px; height: 15px; fill: #AD2E68; } .vw .vp[aria-pressed="true"] svg { fill: #fff; }
-    @media (max-width: 560px) { .lhead:has(.vw) { flex-wrap: wrap; } .vw { flex: 1 0 100%; box-sizing: border-box; } .vw button { flex: 1; min-height: 38px; } .vw .vp { flex: 0 0 74px; justify-content: center; } }
+    .vw .vp { display: inline-flex; align-items: center; gap: 5px; } .vp svg { width: 15px; height: 15px; fill: #AD2E68; } .vw .vp[aria-pressed="true"] svg { fill: #fff; }
+    @media (max-width: 560px) { .lhead:has(.vw) { flex-wrap: wrap; } .vw { flex: 1 0 100%; box-sizing: border-box; } .vw button { flex: 1; min-height: 38px; } .vw .vp { justify-content: center; } }
+    #plan-n:empty { display: none; } #plan-n { min-width: 20px; box-sizing: border-box; padding: 1px 6px; border-radius: 999px; background: #AD2E68; color: #fff; font-size: .8rem; text-align: center; } .vw .vp[aria-pressed="true"] #plan-n { background: #fff; color: #13263B; }
     .hv { position: absolute; right: -8px; top: 8px; width: 44px; height: 44px; border: 0; background: none; padding: 0; display: grid; place-items: center; cursor: pointer; } .hv svg, .fav svg { width: 22px; height: 22px; fill: none; stroke: #8FA0AC; stroke-width: 1.8; } .hv[aria-pressed="true"] svg, .fav[aria-pressed="true"] svg { fill: #AD2E68; stroke: #AD2E68; } .hv:hover svg { stroke: #AD2E68; } .hv:focus-visible { outline: 2px solid var(--copper); outline-offset: -4px; border-radius: 12px; }
     .fav svg { width: 18px; height: 18px; stroke: currentColor; } .evs > li:has(.hv) { position: relative; } .evs > li:has(.hv) .ev { padding-right: 40px; }
     .planb { margin: 0 0 14px; padding: 14px 16px; border-radius: 14px; background: #FBEFF4; } .planb[hidden] { display: none; } .planb p { margin: 0 0 10px; } .planb div { display: flex; flex-wrap: wrap; gap: 8px; } .planb .go { background: #AD2E68; border-color: #AD2E68; color: #fff; } .planb .chip[hidden] { display: none; }
@@ -701,17 +704,17 @@ function buildPage(cfg, { artifact = false, proto = true } = {}) {
     /* Пока скрипт не выбрал «Главное», место под карточки занято: иначе всё ниже прыгает при загрузке (CLS, DEC-W90). */
     .picks.pending .strip { min-height: 259px; } @media (min-width: 900px) { .picks.pending .strip { min-height: 400px; } }
     .picks .strip { gap: 10px; padding-bottom: 2px; scroll-snap-type: x mandatory; }
-    .pc { flex: none; width: min(80vw, 300px); scroll-snap-align: start; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; padding: 16px 16px 15px;
+    .pcw { position: relative; display: flex; flex: none; width: min(80vw, 300px); scroll-snap-align: start; box-sizing: border-box; } .pcw[hidden] { display: none; } .pcw .hv { right: 4px; top: 6px; } .pcw .ev-type { padding-right: 36px; }
+    .pc { flex: 1; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 9px; padding: 16px 16px 15px;
       border-radius: 18px; color: inherit; text-decoration: none;
       background: linear-gradient(165deg, color-mix(in srgb, var(--c) 28%, var(--night)), color-mix(in srgb, var(--c) 9%, var(--night)) 72%);
       border: 1px solid color-mix(in srgb, var(--c) 52%, var(--night)); transition: border-color .15s; }
-    .pc[hidden] { display: none; }
     .pc:hover { border-color: var(--c); }
     .pc-title { font-family: var(--display); font-weight: 700; font-size: 1.04rem; line-height: 1.28; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-why { color: #cfdae7; font-size: .88rem; line-height: 1.42; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .pc-foot { margin-top: auto; display: grid; gap: 2px; padding-top: 4px; }
     /* На компьютере «Главное» — тоже лента по три карточки со стрелками (раньше сетка из 6, остальное было не долистать). */
-    @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pc { width: calc((100% - 20px) / 3); } }
+    @media (min-width: 900px) { .picks .strip { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } .pcw { width: calc((100% - 20px) / 3); } }
     .picks .lhead { justify-content: flex-start; gap: 12px; } #picks-when { margin-left: auto; }
     .pk-nav { display: none; gap: 6px; } @media (min-width: 900px) { .pk-nav { display: inline-flex; } }
     .pk-nav button { width: 34px; height: 34px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: 600 1.1rem/1 var(--body); cursor: pointer; }
@@ -832,7 +835,7 @@ ${proto ? PROTO_CSS : ''}  </style>
     </section>
 
   ${cfg.banner ? (proto ? cfg.banner(artifact).replaceAll('<span class="go" aria-hidden="true">→</span>', '') : cfg.banner(artifact)) : ''}
-    <div class="lhead"><h2 id="list-h">Все события</h2><span id="count" aria-live="polite"></span>${artifact ? '' : '<span class="vw" role="group" aria-label="Вид"><button type="button" id="v-list" aria-pressed="true">Список</button><button type="button" id="v-map" aria-pressed="false">Карта</button><button type="button" id="v-plan" class="vp" aria-pressed="false" aria-label="Мой план" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C5.7 15.6 3 12.4 3 8.9 3 6.2 5.1 4.2 7.7 4.200c1.7 0 3.3.9 4.3 2.4 1-1.5 2.6-2.4 4.3-2.4 2.6 0 4.7 2 4.7 4.7 0 3.5-2.7 6.7-9 11.400z"/></svg><span id="plan-n"></span></button></span>'}</div>${artifact ? '' : `
+    <div class="lhead"><h2 id="list-h">Все события</h2><span id="count" aria-live="polite"></span>${artifact ? '' : '<span class="vw" role="group" aria-label="Вид"><button type="button" id="v-list" aria-pressed="true">Список</button><button type="button" id="v-map" aria-pressed="false">Карта</button><button type="button" id="v-plan" class="vp" aria-pressed="false" ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3C5.7 15.6 3 12.4 3 8.9 3 6.2 5.1 4.2 7.7 4.200c1.7 0 3.3.9 4.3 2.4 1-1.5 2.6-2.4 4.3-2.4 2.6 0 4.7 2 4.7 4.7 0 3.5-2.7 6.7-9 11.400z"/></svg><span>План</span><span id="plan-n"></span></button></span>'}</div>${artifact ? '' : `
     <div class="planb" id="planb" hidden><p id="plan-t"></p><div><button type="button" class="chip go" id="plan-s"></button><button type="button" class="chip" id="plan-a" hidden>Сохранить всё себе</button><button type="button" class="chip" id="plan-c" hidden>Очистить план</button></div></div>
     <div class="emw" id="emw" hidden>
       <div class="emap" id="emap" role="region" aria-label="Карта событий"></div>
@@ -915,7 +918,7 @@ ${proto ? PROTO_CSS : ''}  </style>
       all('.tabs a[aria-current][href="#"]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }); });
       // Прошедшее убираем; баннер Рождества — до конца сезона.
       all('.xbanner').forEach(function (b) { b.hidden = b.dataset.until < today || (b.dataset.from || '') > today; });
-      all('#evs > li, .pc').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
+      all('#evs > li, .pcw').forEach(function (n) { if (n.dataset.end < today) n.remove(); });
       // Сегодняшнее, что уже закончилось, тоже убираем: по времени окончания, а если его нет — через 2 часа после начала.
       // Через полночь (23:00–02:00) не убираем до конца дня.
       var pad2 = function (n) { return (n < 10 ? '0' : '') + n; };
@@ -927,8 +930,8 @@ ${proto ? PROTO_CSS : ''}  </style>
       var endHM = function (x) { return x.et && x.et > x.time ? x.et : x.et ? '24:00' : addH(x.time, 2); };
       var over = function (x) { return !x.long && x.start === today && !!x.time && nowHM() >= endHM(x); };
       var running = function (x) { return !x.long && x.start === today && !!x.time && x.time <= nowHM() && !over(x); };
-      all('#evs > li, .pc').forEach(function (n) { if (over(n.dataset)) n.remove(); });
-      var items = all('#evs > li'), list = el('evs'), pcs = all('.pc'), byId = {}, onScreen = [];
+      all('#evs > li, .pcw').forEach(function (n) { if (over(n.dataset)) n.remove(); });
+      var items = all('#evs > li'), list = el('evs'), pcs = all('.pcw'), byId = {}, onScreen = [];
       items.concat(pcs).forEach(function (n) { n.x = Object.assign({}, n.dataset); });
       items.forEach(function (li) { byId[li.dataset.id] = li; });
 
@@ -988,17 +991,17 @@ ${proto ? PROTO_CSS : ''}  </style>
       var HEART = el('v-plan') ? el('v-plan').querySelector('svg').outerHTML : '', plan = [], sent = null;
       var tag = function (id) { var h = 2166136261; for (var i = 0; i < id.length; i++) { h ^= id.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); };
       try { plan = JSON.parse(localStorage.getItem('cc-plan') || '[]').filter(function (x) { return typeof x === 'string'; }); } catch (e) {}
-      try { var qp = new URLSearchParams(location.search).get('plan'); if (qp && el('v-plan')) { var by = {}; items.forEach(function (n) { by[tag(n.x.id)] = n.x.id; }); sent = qp.split('-').map(function (t) { return by[t]; }).filter(Boolean); state.plan = true; } } catch (e) {}
+      try { var qp = new URLSearchParams(location.search).get('plan'); if (qp === 'my' && el('v-plan')) state.plan = true; else if (qp && el('v-plan')) { var by = {}; items.forEach(function (n) { by[tag(n.x.id)] = n.x.id; }); sent = qp.split('-').map(function (t) { return by[t]; }).filter(Boolean); state.plan = true; } } catch (e) {}
       var liked = function (id) { return plan.indexOf(id) >= 0; }, mine = function () { return plan.filter(function (id) { return byId[id]; }); };
       function like(id) { var i = plan.indexOf(id); if (i >= 0) plan.splice(i, 1); else plan.push(id); keep(); if (state.plan && !sent) render(true); }
-      function keep() { try { localStorage.setItem('cc-plan', JSON.stringify(plan)); } catch (e) {} hearts(); planBar(); }
+      function keep() { try { var en = JSON.parse(localStorage.getItem('cc-plan-e') || '{}'); plan.forEach(function (id) { if (byId[id]) en[id] = byId[id].x.end; }); localStorage.setItem('cc-plan-e', JSON.stringify(en)); localStorage.setItem('cc-plan', JSON.stringify(plan)); } catch (e) {} hearts(); planBar(); }
       function heart(li) { if (!HEART || li.querySelector('.hv')) return; var b = document.createElement('button'); b.type = 'button'; b.className = 'hv'; b.innerHTML = HEART; b.addEventListener('click', function () { like(li.x.id); }); li.appendChild(b); }
-      function hearts() { onScreen.forEach(function (li) { var b = li.querySelector('.hv'); if (!b) return; var on = liked(li.x.id); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Убрать из плана' : 'Добавить в план'); });
+      function hearts() { onScreen.concat(pcs).forEach(function (li) { var b = li.querySelector('.hv'); if (!b) return; var on = liked(li.x.id); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', on ? 'Убрать из плана' : 'Добавить в план'); });
         var f = el('s-fav'); if (f && cur) { f.setAttribute('aria-pressed', String(liked(cur))); f.querySelector('span').textContent = liked(cur) ? 'В плане' : 'В план'; } }
-      function planBar() { if (!el('v-plan')) return; var n = mine().length; el('v-plan').hidden = !n && !state.plan; el('plan-n').textContent = n || ''; if (sent) n = sent.filter(liked).length; el('planb').hidden = !state.plan; if (!state.plan) return;
+      function planBar() { if (!el('v-plan')) return; var n = mine().length; el('plan-n').textContent = n || ''; window.__ccPlan = { n: n, off: !!state.plan }; document.dispatchEvent(new CustomEvent('cc-plan', { detail: window.__ccPlan })); if (sent) n = sent.filter(liked).length; el('planb').hidden = !state.plan; if (!state.plan) return;
         el('plan-t').textContent = sent ? (sent.length ? 'Вам прислали план. Отметьте сердечком, куда пойдёте, и отправьте свой выбор обратно.' : 'События из этого плана уже прошли.') : n ? 'Отправьте ссылку друзьям: они отметят, куда хотят, и пришлют свой выбор.' : 'Здесь пока пусто. Нажимайте на сердечки у событий.';
         el('plan-s').hidden = !n; el('plan-s').textContent = sent ? 'Отправить мой выбор: ' + n : 'Поделиться планом'; el('plan-a').hidden = !sent || !sent.some(function (id) { return !liked(id); }); el('plan-c').hidden = !!sent || !n; }
-      function setView(m) { state.plan = false; sent = null; onMap = m; view(); sync(); render(true); }
+      function setView(m) { var was = state.plan; state.plan = false; sent = null; onMap = m; view(); sync(); render(!was); }  // из плана – заново: «Главное» там было скрыто
       function view() { if (!el('v-map')) return; el('emw').hidden = !onMap; document.documentElement.classList.toggle('onmap', onMap); el('v-map').setAttribute('aria-pressed', String(onMap)); el('v-list').setAttribute('aria-pressed', String(!onMap && !state.plan)); el('v-plan').setAttribute('aria-pressed', String(!!state.plan)); planBar(); }
       var openOn = function (n, x) { return n.x.days ? n.x.days.split(' ').indexOf(x) >= 0 : n.x.start <= x && x <= n.x.end; };
       var match = function (n, s) {
@@ -1081,7 +1084,7 @@ ${proto ? PROTO_CSS : ''}  </style>
         var limit = vis.length - shown <= 2 ? vis.length : shown;
         onScreen.forEach(function (li) { li.classList.remove('v'); });
         onScreen = vis.slice(0, limit);
-        onScreen.forEach(function (li) { dayCol(li); heart(li); li.classList.add('v'); list.appendChild(li); }); hearts();
+        onScreen.forEach(function (li) { dayCol(li); heart(li); li.classList.add('v'); list.appendChild(li); }); pcs.forEach(heart); hearts();
         list.classList.add('on'); labels();
         var rest = vis.length - limit, more = el('more');
         more.hidden = rest <= 0; if (rest > 0) more.textContent = 'Показать ещё ' + Math.min(rest, page());
@@ -1554,7 +1557,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">Главное на этой неделе</h2><a href="${AFISHA.path}">Вся афиша →</a></div>
       <ul class="hpicks" id="hp">${picks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e) ?? AFISHA.path}">
+        <li data-id="${e.id}" data-start="${e.date}" data-end="${e.end_date ?? e.date}"${overAt(e) ? ` data-o="${overAt(e)}"` : ''}${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e) ?? AFISHA.path}">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(AFISHA.typeOf(e, false))}</span>
           <b>${esc(e.display_title ?? e.title)}</b>
           <span class="w">${esc(dateShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(e.city)}</span>
@@ -1586,8 +1589,8 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 <script>(function () {
   // Дата на Кипре; «на этой неделе» — то, что идёт сегодня или начнётся в ближайшие 7 дней; первые 6 по дате.
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
-  var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
-  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
+  var hm = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date()); var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
+  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && !(li.dataset.end === today && li.dataset.o && hm >= li.dataset.o) && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
   document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today || (a.dataset.from || '') > today; });
 })();</script>
 </body>
@@ -1622,7 +1625,7 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
     <section class="hsec" aria-labelledby="h-week">
       <div class="hhead"><h2 id="h-week">This week’s highlights</h2><a href="/en/cyprus/afisha/">All events →</a></div>
       <ul class="hpicks" id="hp">${enPicks.map((e) => `
-        <li data-start="${e.date}" data-end="${e.end_date ?? e.date}"${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e, true) ? pathOf(e, true) : '/en/cyprus/afisha/'}">
+        <li data-id="${e.id}" data-start="${e.date}" data-end="${e.end_date ?? e.date}"${overAt(e) ? ` data-o="${overAt(e)}"` : ''}${shownNow.has(e.id) ? '' : ' hidden'}><a href="${pathOf(e, true) ? pathOf(e, true) : '/en/cyprus/afisha/'}">
           <span class="k">${svg(AFISHA.iconOf(e))}${esc(EV_TYPE_EN[e.type] ?? 'Event')}</span>
           <b>${esc(e.en.title)}</b>
           <span class="w">${esc(dShort(e))}${e.time && !isLong(e) ? `, ${esc(e.time)}` : ''} · ${esc(evCityEn(e))}</span>
@@ -1652,8 +1655,8 @@ const enSchools = buildSchools({ SITE_DIR, SITE_URL, SITE_NAME, MARK, svg, esc, 
 </div>
 <script>(function () {
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/Nicosia' });
-  var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
-  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
+  var hm = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Nicosia', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(new Date()); var d = new Date(today + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + 7); var h = d.toISOString().slice(0, 10), n = 0;
+  document.querySelectorAll('#hp li').forEach(function (li) { var ok = li.dataset.end >= today && !(li.dataset.end === today && li.dataset.o && hm >= li.dataset.o) && li.dataset.start <= h && n < 6; li.hidden = !ok; if (ok) n++; });
   document.querySelectorAll('.hban a[data-until]').forEach(function (a) { a.hidden = !a.dataset.until || a.dataset.until < today || (a.dataset.from || '') > today; });
 })();</script>
 </body>
@@ -2123,6 +2126,14 @@ const oldDates = fs.existsSync(DATES_FILE) ? JSON.parse(fs.readFileSync(DATES_FI
     fs.writeFileSync(f, h.replace(/<\/body>/, `<script src="/flamingo.js?v=${v}" defer></script>\n</body>`));
   }
 }
+// «Мой план»: плашка и сердечки на главной (DEC-W163).
+{
+  const v = createHash('sha1').update(fs.readFileSync(path.resolve('static/plan.js'))).digest('hex').slice(0, 8);
+  for (const p of ['', 'en', ...['', 'en/'].flatMap((l) => ['cyprus/afisha', 'cyprus/christmas', 'cyprus/christmas/znakomstva'].map((x) => l + x))]) {
+    const f = path.join(SITE_DIR, p, 'index.html'); if (!fs.existsSync(f)) continue;
+    fs.writeFileSync(f, fs.readFileSync(f, 'utf8').replace(/<\/body>/, `<script src="/plan.js?v=${v}" defer></script>\n</body>`));
+  }
+}
 // Строка фильтров под меню, когда список прокрутили (DEC-W157): страницы Гида, «Концерты» и «Новый год» – всюду, где есть кнопки фильтров и счётчик найденного.
 {
   const v = createHash('sha1').update(fs.readFileSync(path.resolve('static/filters.js'))).digest('hex').slice(0, 8);
@@ -2136,7 +2147,7 @@ const { execSync } = await import('node:child_process');
 // На сервере выкладки история git короткая (fetch-depth 50): даты из неё неверные, там новой странице ставим сегодня.
 const SHALLOW = (() => { try { return execSync('git rev-parse --is-shallow-repository', { encoding: 'utf8' }).trim() === 'true'; } catch { return true; } })();
 // Дата меняется от содержания, а не от оформления: общий стиль стоит внутри каждой страницы, и правка одного шрифта «обновляла» 800 страниц (DEC-W155).
-const contentOf = (html) => html.replace(/\n {4,6}<a class="tgl"[\s\S]*?<\/a>|<a class="tgf"[\s\S]*?<\/a>|<p class="shrow">[\s\S]*?<\/p>|<button type="button" class="shr"[^>]*>[\s\S]*?<\/button>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters|share)\.js[^>]*><\/script>\n?/g, '')
+const contentOf = (html) => html.replace(/\n {4,6}<a class="tgl"[\s\S]*?<\/a>|<a class="tgf"[\s\S]*?<\/a>|<p class="shrow">[\s\S]*?<\/p>|<button type="button" class="shr"[^>]*>[\s\S]*?<\/button>/g, '').replace(/<style[^>]*>[\s\S]*?<\/style>/g, '').replace(/<script src="\/(flamingo|filters|share|plan)\.js[^>]*><\/script>\n?/g, '')
   .replace(/<p class="acts">[\s\S]*?<\/p>/g, '');  // кнопки «Билеты» и «Карта» повторяют строки фактов
 const newDates = {};
 for (const p of pages) {
