@@ -2217,10 +2217,10 @@ items:
     notes:
       ru:
       - Вход свободный, билеты не нужны.
-      - На 23 декабря объявлений о перекрытии улиц мы не нашли.
+      - На 30 декабря объявлений о перекрытии улиц мы не нашли. Приезжайте с запасом времени.
       en:
       - Admission is free and no tickets are needed.
-      - As of 23 December we have found no road closure notices.
+      - As of 30 December we have found no road closure notices. Allow extra time to get there.
   novyy-god-na-molose-2026-12-31:
     lead:
       ru: 'Городская вечеринка у моря: DJ Bereck и фейерверк.'
@@ -2234,11 +2234,13 @@ items:
       ru:
       - Вход свободный, билеты не нужны.
       - 'Справки в муниципалитете: 77 777788.'
-      - На 23 декабря объявлений о перекрытии улиц мы не нашли.
+      - По 31 декабря в старом центре города бесплатны муниципальные парковки, паркоматы и счётчики на улицах, кроме парковки на Andrea Themistokleous.
+      - На 30 декабря объявлений о перекрытии улиц мы не нашли. Приезжайте с запасом времени.
       en:
       - Admission is free and no tickets are needed.
       - 'Municipality information line: 77 777788.'
-      - As of 23 December we have found no road closure notices.
+      - Until 31 December, municipal car parks and street parking meters in the old town centre are free, except the car park on Andrea Themistokleous.
+      - As of 30 December we have found no road closure notices. Allow extra time to get there.
   deborah-de-luca-v-etko-2027-01-01:
     lead:
       ru: Итальянская техно-диджейка из Неаполя впервые играет в Лимассоле. В 2022 году она выступала на первом BEONIX.
